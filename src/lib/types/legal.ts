@@ -98,7 +98,10 @@ export type StateContractHook =
   | 'jury_waiver'
   | 'settlement_1542'
   | 'usury_promissory'
-  | 'consumer_udap';
+  | 'consumer_udap'
+  | 'real_estate_deed_recording'
+  | 'real_estate_disclosure_closing'
+  | 'mechanics_lien_construction';
 
 export interface LegalTemplateEntry {
   id: string;
@@ -189,6 +192,36 @@ export type ComparativeFaultRule =
   | 'modified_51'
   | 'contributory';
 
+export interface StateRealEstateQuirks {
+  deedExecution: {
+    witnessCount: number;
+    notaryRequired: boolean;
+    spousalOrHomesteadRule: string;
+    transferTaxNote: string;
+    recordingOffice: string;
+    closingCustom: 'attorney_state' | 'title_escrow_state' | 'hybrid';
+  };
+  landlordTenantQuirks: {
+    noticeOfEntryHours: string;
+    rentControlOrJustCause: string;
+    depositTrustOrInterestRule: string;
+    shortTermRentalNote: string;
+  };
+  salesAndFinancingQuirks: {
+    securityInstrument: 'deed_of_trust' | 'mortgage' | 'both';
+    foreclosureType: 'judicial' | 'non_judicial' | 'both';
+    sellerDisclosureStatute: string;
+    attorneyReviewPeriod?: string;
+    landContractProtectionNote: string;
+  };
+  constructionAndLiens: {
+    preliminaryNoticeRule: string;
+    statutoryLienWaiverForms: boolean;
+    statutoryLienCitation: string;
+    contractorLicenseAndDepositRule: string;
+  };
+}
+
 export interface StateLawProfile {
   id: string;
   stateCode: string;
@@ -232,6 +265,7 @@ export interface StateLawProfile {
     habitabilitySummary: string;
     evictionNoticeNonPayment: string;
   };
+  realEstateQuirks?: StateRealEstateQuirks;
   privacyEvidenceAndConsumer: {
     recordingConsent: 'one_party' | 'all_party' | 'mixed';
     recordingConsentSummary: string;

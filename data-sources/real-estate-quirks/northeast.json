@@ -1,0 +1,350 @@
+{
+  "CT": {
+    "deedExecution": {
+      "witnessCount": 2,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "No dower or curtesy; a non-owner spouse need not sign to convey separately titled real estate, though Connecticut provides a $250,000 homestead exemption against creditors (Conn. Gen. Stat. § 52-352b) and surviving spouses hold a statutory elective share at death.",
+      "transferTaxNote": "Tiered state real estate conveyance tax (Conn. Gen. Stat. § 12-494): 0.75% up to $800,000, 1.25% from $800,000 to $2.5M, and 2.25% above $2.5M (mansion tier), plus a 0.25% municipal conveyance tax (up to 0.50% in targeted municipalities).",
+      "recordingOffice": "Town Clerk (municipal-level Land Records)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "Reasonable notice (Conn. Gen. Stat. § 47a-16; typically 24 hours in practice)",
+      "rentControlOrJustCause": "No statewide rent control, but municipalities with population ≥25,000 must establish Fair Rent Commissions (Conn. Gen. Stat. § 7-148b) to adjudicate unconscionable rent increases; good-cause eviction protections apply to tenants aged 62+ or with qualifying disabilities in buildings of 5+ units (Conn. Gen. Stat. § 47a-23c).",
+      "depositTrustOrInterestRule": "Capped at 2 months' rent (1 month if tenant is 62+); must be held in an escrow account at a Connecticut financial institution and earn annual statutory interest set by the Banking Commissioner (Conn. Gen. Stat. § 47a-21).",
+      "shortTermRentalNote": "Subject to 15% state room occupancy tax (Conn. Gen. Stat. § 12-408); municipalities may regulate or restrict STRs through local zoning ordinances."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "Conn. Gen. Stat. § 20-327b requires a Residential Property Condition Report for 1–4 family dwellings; failure to provide it triggers a $500 credit to the buyer at closing.",
+      "attorneyReviewPeriod": "",
+      "landContractProtectionNote": "Installment land contracts are generally treated as equitable mortgages; forfeiture clauses are disfavored and sellers typically must pursue judicial foreclosure rather than summary eviction when the buyer has substantial equity."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Subcontractors must serve a written Notice of Intent to Claim a Lien on the owner within 90 days after ceasing to furnish services or materials (Conn. Gen. Stat. § 49-35), and record a Certificate of Mechanic's Lien within 90 days (§ 49-34).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Conn. Gen. Stat. § 49-33 et seq.",
+      "contractorLicenseAndDepositRule": "Home Improvement Contractors must register with the CT Dept. of Consumer Protection (Conn. Gen. Stat. § 20-418 et seq.); written contracts with a 3-day cancellation notice are mandatory; no statewide statutory percentage deposit cap."
+    }
+  },
+  "DE": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy abolished (12 Del. C. § 511); a non-titled spouse need not join a conveyance of individually owned real estate, though a surviving spouse holds a one-third elective share of the elective estate.",
+      "transferTaxNote": "Combined 4% realty transfer tax (30 Del. C. § 5402): 2.5% state plus 1.5% county/municipal (or 3% state where no local tax applies), customarily split 50/50 between buyer and seller; first-time homebuyers receive a 0.5% state exemption on the first $400,000.",
+      "recordingOffice": "County Recorder of Deeds (New Castle, Kent, or Sussex County)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "48 hours (25 Del. C. § 5509; entry between 8:00 a.m. and 9:00 p.m.)",
+      "rentControlOrJustCause": "No statewide rent control or general just-cause eviction for standard residential leases; rent-justification limits apply to manufactured home communities (25 Del. C. § 7050 et seq.).",
+      "depositTrustOrInterestRule": "Capped at 1 month's rent for leases of 1 year or longer (25 Del. C. § 5514); must be held in a federally insured escrow bank account in Delaware with account location disclosed to the tenant; no statutory interest required.",
+      "shortTermRentalNote": "Subject to 8% Delaware Public Accommodations Tax (30 Del. C. § 6102) on rentals of fewer than 5 consecutive months; coastal municipalities (e.g., Rehoboth Beach, Lewes) impose additional local rental taxes and licensing."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "Buyer Property Protection Act (6 Del. C. § 2570 et seq.) mandates a written Seller's Disclosure of Real Property Condition Report for 1–4 unit residential properties, plus a mandatory Radon Disclosure.",
+      "attorneyReviewPeriod": "",
+      "landContractProtectionNote": "25 Del. C. § 314 imposes recording and disclosure requirements on installment land contracts; residential buyers who build substantial equity are generally protected from strict forfeiture through judicial foreclosure principles."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "No mandatory pre-work preliminary notice; general contractors must file a Statement of Claim in Superior Court within 180 days of completion, and subcontractors within 120 days (25 Del. C. § 2711).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "25 Del. C. § 2701 et seq.",
+      "contractorLicenseAndDepositRule": "Contractors must obtain a Delaware business license from the Division of Revenue (30 Del. C. § 2502); no statewide statutory cap on residential contractor deposits."
+    }
+  },
+  "DC": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy abolished (D.C. Code § 19-102); a non-titled spouse need not join a conveyance of separately titled real estate, though marital property is subject to equitable distribution upon divorce and statutory elective share at death.",
+      "transferTaxNote": "Dual Deed Recordation Tax (buyer) and Deed Transfer Tax (seller) (D.C. Code §§ 42-1103, 47-903): 1.1% each for residential transfers under $400,000, and 1.45% each for transfers $400,000 and above (2.9% combined; commercial ≥$2M is 2.5% each / 5.0% combined); qualifying first-time DC homebuyers pay a reduced 0.725% recordation tax.",
+      "recordingOffice": "DC Office of Tax and Revenue — Recorder of Deeds",
+      "closingCustom": "hybrid"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "48 hours written notice (D.C. Code § 42-3505.51)",
+      "rentControlOrJustCause": "Strict Rent Stabilization Program under the Rental Housing Act of 1985 (D.C. Code § 42-3502.05) covering most pre-1976 buildings of 5+ units; universal just-cause eviction (10 enumerated grounds, D.C. Code § 42-3505.01); Tenant Opportunity to Purchase Act (TOPA, D.C. Code § 42-3404.02) grants tenants a statutory right of first refusal on sales.",
+      "depositTrustOrInterestRule": "Capped at 1 month's rent; must be held in an interest-bearing escrow account at a DC financial institution, with accrued interest paid to the tenant for tenancies lasting 12+ months (14 DCMR §§ 308–311).",
+      "shortTermRentalNote": "Short-Term Rental Regulation Act (D.C. Code § 30-201.01 et seq.) requires a DLCP license, limits STRs to the host's primary residence, caps unhosted vacation rentals at 90 nights per calendar year, and imposes a 15.95% transient accommodations tax."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "both",
+      "sellerDisclosureStatute": "D.C. Code § 42-1301 et seq. requires a Seller's Disclosure Statement for 1–4 unit residential properties prior to or at contract execution.",
+      "attorneyReviewPeriod": "",
+      "landContractProtectionNote": "Installment land contracts are uncommon in DC and are generally treated as equitable security instruments subject to statutory notice and Foreclosure Mediation Program protections rather than summary forfeiture."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "No pre-work preliminary notice required; a Notice of Mechanic's Lien must be recorded with the Recorder of Deeds within 90 days after project completion or termination and served on the owner within 5 business days (D.C. Code § 40-301.02).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "D.C. Code § 40-301.01 et seq.",
+      "contractorLicenseAndDepositRule": "Home Improvement Contractors must be licensed and bonded with DLCP (16 DCMR § 800 et seq.); unlicensed contractors are strictly barred from accepting advance deposits or enforcing home improvement contracts."
+    }
+  },
+  "MA": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Homestead Act (M.G.L. c. 188) provides $125,000 automatic protection and up to $1,000,000 declared homestead (increased effective Aug 2024); a non-owner spouse MUST join in the deed or execute a release of homestead rights when conveying a principal residence.",
+      "transferTaxNote": "State deed excise tax is $4.56 per $1,000 (0.456%) statewide (M.G.L. c. 64D, § 1), except Barnstable County (Cape Cod) at $6.48 per $1,000; Martha's Vineyard and Nantucket impose an additional 2% Land Bank fee paid by the buyer.",
+      "recordingOffice": "County Registry of Deeds (plus Land Court for registered land)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "Reasonable notice (M.G.L. c. 186, § 15B(1)(a); typically 24 hours; entry limited to enumerated statutory purposes)",
+      "rentControlOrJustCause": "Statewide preemption prohibits local rent control (M.G.L. c. 40P); no general statewide just-cause eviction statute, though all evictions require judicial summary process under M.G.L. c. 239.",
+      "depositTrustOrInterestRule": "Capped at 1 month's rent (M.G.L. c. 186, § 15B); must be held in a separate interest-bearing escrow account in a Massachusetts bank with written bank receipt within 30 days, Statement of Condition within 10 days, and annual interest up to 5% (or actual bank rate); technical violations trigger mandatory treble damages and attorney's fees.",
+      "shortTermRentalNote": "M.G.L. c. 64G requires statewide Mass. DOR registration, $1M liability insurance, 5.7% state room occupancy excise, plus up to 6% local option tax (6.5% in Boston) and 3% community impact fee; Boston restricts STRs to owner-occupied units."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Caveat emptor jurisdiction with no general statutory seller disclosure form; mandatory disclosures are limited to lead paint (M.G.L. c. 111, § 197A) and Title 5 septic inspection (310 CMR 15.301), though licensed brokers must disclose known material defects under M.G.L. c. 93A.",
+      "attorneyReviewPeriod": "",
+      "landContractProtectionNote": "Installment land contracts are rare; courts scrutinize forfeiture provisions and may treat long-term residential land contracts as equitable mortgages requiring foreclosure if the buyer has substantial equity."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Strict statutory filing sequence (M.G.L. c. 254): claimants must record a Notice of Contract (and sub-subcontractors must serve a Notice of Identification within 30 days of commencing work) before statutory deadlines, followed by a recorded Statement of Account.",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "M.G.L. c. 254, § 1 et seq.",
+      "contractorLicenseAndDepositRule": "Home Improvement Contractor (HIC) registration and Construction Supervisor License (CSL) required (M.G.L. c. 142A); advance deposit is strictly capped at the lesser of one-third of the contract price or the actual cost of special-order materials."
+    }
+  },
+  "MD": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy abolished (Md. Code, Est. & Trusts § 3-202); a non-titled spouse need not sign to convey separately owned property, though tenancy by the entirety requires both spouses to join. Every deed also requires a Certificate of Preparation signed by a Maryland attorney or party (Md. Code, Real Prop. § 3-104(f)).",
+      "transferTaxNote": "Layered taxes: 0.5% State Transfer Tax (Md. Code, Tax-Prop. § 13-203; 0.25% exemption for first-time Maryland homebuyers), plus County Transfer Tax (0.5%–1.5% by county) and County Recordation Tax (typically $2.50–$7.00+ per $500 of consideration).",
+      "recordingOffice": "Circuit Court Clerk (Land Records Department) in each county or Baltimore City",
+      "closingCustom": "hybrid"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statewide statutory minimum notice hours; governed by lease terms and local county ordinances (e.g., 24 hours in Montgomery and Prince George's Counties)",
+      "rentControlOrJustCause": "No statewide rent control, but Montgomery County (capped at CPI-U + 3%, max 6%) and Prince George's County enforce local rent stabilization; no statewide just-cause eviction (local rules exist in Baltimore City and Takoma Park).",
+      "depositTrustOrInterestRule": "Capped at 1 month's rent effective Oct 1, 2024 (Md. Code, Real Prop. § 8-203); must be deposited in a federally insured Maryland escrow account within 30 days and earn simple interest at the greater of 1.5% per annum or the U.S. Treasury yield curve rate.",
+      "shortTermRentalNote": "Subject to 6% Maryland sales and use tax (Md. Code, Tax-Gen. § 11-101) plus local county lodging taxes; local jurisdictions (e.g., Baltimore City, Montgomery County, Ocean City) require STR licenses and primary-residence restrictions."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "both",
+      "sellerDisclosureStatute": "Md. Code, Real Prop. § 10-702 requires single-family residential sellers to deliver either a Maryland Residential Property Disclosure Statement or a Property Disclaimer Statement (known latent defects must still be disclosed even if disclaiming).",
+      "attorneyReviewPeriod": "",
+      "landContractProtectionNote": "Maryland Land Installment Contracts Act (Md. Code, Real Prop. § 10-101 et seq.) mandates written contracts recorded within 15 days, gives buyers the right to demand a deed/mortgage after paying 40% of the cash price, and bars strict forfeiture without statutory notice/foreclosure."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Subcontractors must serve a Notice of Intention to Claim a Lien on the owner within 120 days of last furnishing work/materials (Md. Code, Real Prop. § 9-104); petition to establish a lien must be filed in Circuit Court within 180 days (no lien attaches until court order).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Md. Code, Real Prop. § 9-101 et seq.",
+      "contractorLicenseAndDepositRule": "Maryland Home Improvement Commission (MHIC) license required (Md. Code, Bus. Reg. § 8-301); upfront deposit is strictly capped at one-third of the total contract price (Md. Code, Bus. Reg. § 8-617)."
+    }
+  },
+  "ME": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "No dower or curtesy, but surviving spouses hold a statutory elective share (18-C M.R.S. § 2-201 et seq.) and Maine provides an $80,000 homestead exemption ($160,000 if 60+ or disabled, 14 M.R.S. § 4422); non-owner spouses customarily sign deeds to waive marital/homestead claims.",
+      "transferTaxNote": "Real Estate Transfer Tax is $4.40 per $1,000 ($2.20 per $500) of value, split 50/50 between buyer and seller (36 M.R.S. § 4641-A); a Real Estate Transfer Tax Declaration (RETTD) must accompany recording.",
+      "recordingOffice": "County Registry of Deeds",
+      "closingCustom": "hybrid"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "24 hours (14 M.R.S. § 6025; except in emergencies)",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction; Portland enforces a local rent control ordinance (capped at 70% of CPI-U, max 10% total annual increase) and 90-day advance notice for rent increases.",
+      "depositTrustOrInterestRule": "Capped at 2 months' rent (14 M.R.S. § 6032); must be held in a separate bank account beyond the reach of the landlord's creditors with account location disclosed upon request; no statewide interest requirement.",
+      "shortTermRentalNote": "Subject to 9% Maine lodging tax (36 M.R.S. § 1811); municipalities including Portland and Bar Harbor enforce local STR registration caps and licensing ordinances."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "33 M.R.S. § 173 requires sellers of 1–4 unit residential properties to disclose private water supply, heating system, private waste disposal/septic, and known hazardous materials (including arsenic, radon, lead, and meth).",
+      "attorneyReviewPeriod": "",
+      "landContractProtectionNote": "14 M.R.S. § 6203-F requires sellers under residential bond-for-deed / land installment contracts to provide a 60-day right-to-cure notice before termination, and substantial buyer equity triggers mortgage foreclosure protections."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "No mandatory pre-work preliminary notice; claimants without a direct owner contract must record a sworn lien statement in the Registry of Deeds within 90 days after last furnishing labor/materials (10 M.R.S. § 3253) and file suit within 120 days.",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "10 M.R.S. § 3251 et seq.",
+      "contractorLicenseAndDepositRule": "No general statewide residential contractor license (specialty trades are licensed); Home Construction Contracts Act (10 M.R.S. § 1487) mandates written contracts for jobs >$3,000 and strictly caps down payments at one-third of the total contract price."
+    }
+  },
+  "NH": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Strict homestead release rule (RSA 480:5-a): homestead right is $120,000 per person ($240,000 for married couples); a non-titled spouse MUST sign the deed to release homestead rights when conveying the family residence, or the conveyance remains subject to the spouse's homestead right.",
+      "transferTaxNote": "Flat Real Estate Transfer Tax of $15.00 per $1,000 (1.5% total), split equally at $7.50 per $1,000 (0.75%) paid by seller and $7.50 per $1,000 (0.75%) paid by buyer (RSA 78-B:1).",
+      "recordingOffice": "County Registry of Deeds",
+      "closingCustom": "hybrid"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "Reasonable notice (RSA 540-A:3, IV; no fixed statutory hour count, typically 24 hours)",
+      "rentControlOrJustCause": "No rent control; however, RSA 540:2 requires 'good cause' (enumerated statutory grounds including nonpayment, lease violation, or 'other good cause' with 30 days' notice) to evict residential tenants in restricted property (generally multi-unit or non-owner-occupied 4+ unit buildings).",
+      "depositTrustOrInterestRule": "Capped at the greater of 1 month's rent or $100 (RSA 540-A:6); must be held in trust in a New Hampshire bank or credit union separate from the landlord's funds, and tenancies lasting 1 year or longer must earn interest at a regular NH savings account rate.",
+      "shortTermRentalNote": "Subject to 8.5% NH Meals and Rooms Tax (RSA 78-A); no statewide STR ban, though towns may regulate STRs through local zoning and safety ordinances."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "RSA 477:4-d requires written disclosure of water supply, sewage disposal, and insulation for residential property, plus mandatory radon, arsenic, and lead notifications (RSA 477:4-a).",
+      "attorneyReviewPeriod": "",
+      "landContractProtectionNote": "Installment land contracts are uncommon; courts may enforce clear forfeiture terms, though equitable relief against unconscionable forfeiture is available where the buyer has paid a substantial portion of the purchase price."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Subcontractors must give written notice to the owner before furnishing labor/materials (or afterward, limiting the lien to unpaid funds due the general contractor) and provide a written account every 30 days (RSA 447:5–8); lien is perfected by court writ of attachment within 120 days of last work.",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "N.H. Rev. Stat. Ann. (RSA) § 447:1 et seq.",
+      "contractorLicenseAndDepositRule": "No statewide general contractor license (specialty trades such as electricians and plumbers are licensed); no statewide statutory cap on residential contractor deposits."
+    }
+  },
+  "NJ": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Statutory right of joint possession in the principal matrimonial residence (N.J.S.A. 3B:28-3): a non-titled spouse MUST join in the deed or execute a release when conveying the principal matrimonial residence.",
+      "transferTaxNote": "Graduated Realty Transfer Fee paid by seller (N.J.S.A. 46:15-7, with partial exemptions for seniors/blind/disabled) PLUS a 1% 'Mansion Tax' paid by the buyer on residential, commercial, and farm transfers exceeding $1,000,000 (N.J.S.A. 46:15-7.2); non-resident sellers face GIT/REP estimated tax withholding.",
+      "recordingOffice": "County Clerk (or County Register of Deeds and Mortgages in Essex and Hudson Counties)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "1 day / 24 hours reasonable notice (N.J.A.C. 5:10-5.1(c) for multiple dwellings)",
+      "rentControlOrJustCause": "NJ Anti-Eviction Act (N.J.S.A. 2A:18-61.1) prohibits eviction of most residential tenants (except owner-occupied 2–3 family homes) without one of 18 statutory 'good causes', even upon lease expiration; over 100 municipalities also enforce local rent control.",
+      "depositTrustOrInterestRule": "Rent Security Deposit Act (N.J.S.A. 46:8-19): capped at 1.5 months' rent; must be deposited in an interest-bearing NJ bank account or insured money market fund with written bank/account/rate notice within 30 days and annual interest paid or credited to the tenant.",
+      "shortTermRentalNote": "Subject to 6.625% NJ sales tax + 5% state hotel occupancy fee + local municipal occupancy taxes (N.J.S.A. 54:32B-3) for transient accommodations; municipalities (e.g., Jersey City, Hoboken) impose strict owner-occupancy and permitting caps."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "No single universal FSBO disclosure statute, but licensed brokers must obtain a Seller's Property Condition Disclosure Statement, and statutory disclosures are mandatory for Flood Risk (N.J.S.A. 46:8-50 / P.L. 2023, c. 93), Private Well Testing Act, and lead paint.",
+      "attorneyReviewPeriod": "3 business days (mandatory clause in all broker-prepared residential contracts under N.J. State Bar Ass'n v. N.J. Ass'n of Realtor Boards, 93 N.J. 470 (1983))",
+      "landContractProtectionNote": "Installment land contracts are generally treated as equitable mortgages; sellers typically must pursue judicial foreclosure under the Fair Foreclosure Act (N.J.S.A. 2A:50-53 et seq.) rather than summary eviction when the buyer has equitable title."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Residential projects require filing a Notice of Unpaid Balance and Right to File Lien (NUB) within 60 days of last work AND completing mandatory AAA arbitration before filing a lien claim within 120 days (N.J.S.A. 2A:44A-21); commercial projects have no NUB prerequisite (lien due within 90 days).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "New Jersey Construction Lien Law, N.J.S.A. 2A:44A-1 et seq.",
+      "contractorLicenseAndDepositRule": "Home Improvement Contractors must register with the NJ Division of Consumer Affairs (N.J.S.A. 56:8-138) and carry $500,000 commercial general liability insurance; written contracts with a 3-day cancellation right are required for jobs >$500; no fixed statutory deposit percentage cap."
+    }
+  },
+  "NY": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy abolished for marriages and acquisitions after Aug 31, 1930 (N.Y. Real Prop. Law § 190); a non-titled spouse need not sign to convey separately owned property, though surviving spouses hold a statutory right of election (N.Y. EPTL § 5-1.1-A).",
+      "transferTaxNote": "State Real Estate Transfer Tax is $4 per $1,000 (0.4%), rising to 0.65% for NYC residential ≥$3M or commercial ≥$2M (N.Y. Tax Law § 1402); statewide 1% Mansion Tax paid by buyer on residential transfers ≥$1M (escalating in NYC from 1.25% at $2M up to 3.9% at $25M+); NYC also levies RPTT (1%–1.425% residential, up to 2.625% commercial) and Mortgage Recording Tax.",
+      "recordingOffice": "County Clerk (NYC boroughs except Staten Island use the NYC City Register via ACRIS)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "Reasonable notice (case law and NYC Housing Maintenance Code generally require 24 hours for inspections and 1 week for repairs, except emergencies)",
+      "rentControlOrJustCause": "NYC Rent Stabilization (strengthened by HSTPA 2019) covers ~1M units; NY Good Cause Eviction Law (N.Y. Real Prop. Law Art. 6-A, enacted April 2024) applies in NYC and opt-in upstate municipalities, capping unreasonable rent increases (lesser of CPI + 5% or 10%) and requiring good cause for non-renewal (with exemptions for small landlords ≤10 units, post-2009 builds, and luxury units >245% FMR).",
+      "depositTrustOrInterestRule": "Capped at 1 month's rent statewide (HSTPA 2019, N.Y. Gen. Oblig. Law § 7-108); buildings with 6+ units must hold deposits in an interest-bearing NY bank account and pay interest minus up to a 1% administrative fee to the tenant (N.Y. Gen. Oblig. Law § 7-103).",
+      "shortTermRentalNote": "NYC Local Law 18 (enforced Sept 2023) prohibits unhosted rentals <30 days, requiring host registration with OSE, host physical presence during the stay, and a maximum of 2 paying guests; statewide STR registry and sales/occupancy tax collection enacted in late 2024."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "Property Condition Disclosure Act (PCDA, N.Y. Real Prop. Law § 462): effective March 20, 2024, New York REPEALED the $500 credit opt-out — 1–4 family residential sellers must deliver a completed Property Condition Disclosure Statement (including expanded flood-risk questions) unless a narrow statutory exemption applies.",
+      "attorneyReviewPeriod": "",
+      "landContractProtectionNote": "N.Y. Real Prop. Law § 294 permits recording of land contracts; NY courts treat long-term residential land contracts as equitable mortgages requiring judicial foreclosure rather than summary eviction once the buyer has built substantial equity."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "No pre-work preliminary notice required; Notice of Mechanic's Lien must be filed with the County Clerk within 4 months of last work for single-family residential property (8 months for commercial/multi-family) and served on the owner within 30 days (N.Y. Lien Law §§ 10–11).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "N.Y. Lien Law § 3 et seq.",
+      "contractorLicenseAndDepositRule": "No statewide general contractor license (licensed locally, e.g., NYC DCWP, Nassau, Suffolk, and Westchester Counties); N.Y. Gen. Bus. Law § 771 mandates written home improvement contracts >$500 and requires advance deposits to be held in an escrow account or backed by a bond."
+    }
+  },
+  "PA": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy abolished (20 Pa.C.S. § 2105); a non-titled spouse need not sign to convey separately owned property, though tenancy by the entirety requires both spouses to join and surviving spouses hold a statutory elective share (20 Pa.C.S. § 2203).",
+      "transferTaxNote": "State Realty Transfer Tax is 1% (72 P.S. § 8102-C) plus Local Realty Transfer Tax of at least 1% (2% combined statewide standard, customarily split 50/50); home-rule cities are much higher — Philadelphia total is 4.278% (1% state + 3.278% city) and Pittsburgh total is 5% (1% state + 4% local).",
+      "recordingOffice": "County Recorder of Deeds (Philadelphia: Department of Records)",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statewide statutory notice hours (24 hours is customary and required by local ordinances such as Philadelphia)",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction; Philadelphia enforces a local Good Cause Eviction ordinance for residential leases of less than 1 year (Phila. Code § 9-804(12)).",
+      "depositTrustOrInterestRule": "Landlord and Tenant Act (68 P.S. §§ 250.511a–511b): capped at 2 months' rent in Year 1 and 1 month's rent in Year 2+; deposits >$100 must be held in an escrow account (or bonded), and starting in Year 3 landlords must pay earned interest minus up to a 1% administrative fee annually.",
+      "shortTermRentalNote": "Subject to 6% PA Hotel Occupancy Tax (72 P.S. § 7210) plus county room taxes; Philadelphia requires a Limited Lodging Operator License and zoning compliance for STRs."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "Real Estate Seller Disclosure Law (RESDL, 68 Pa.C.S. § 7301 et seq.) requires sellers of 1–4 unit residential properties to deliver a written Property Disclosure Statement prior to signing an agreement of sale.",
+      "attorneyReviewPeriod": "",
+      "landContractProtectionNote": "Installment Land Contract Law (68 P.S. § 901 et seq.) applies in cities of the first and second class (Philadelphia and Pittsburgh), requiring 30 days' written notice to cure before termination and limiting forfeiture; Act 6 pre-foreclosure notice protections may also apply statewide."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "On projects ≥$1.5M registered in the PA State Construction Notices Directory, subcontractors must file a Notice of Furnishing within 45 days of first work (49 P.S. § 1501.3); all subcontractors must serve a Formal Notice of Intent to Lien at least 30 days before filing a claim (due within 6 months of completion, 49 P.S. §§ 1501–1502).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Pennsylvania Mechanics' Lien Law of 1963, 49 P.S. § 1101 et seq.",
+      "contractorLicenseAndDepositRule": "Home Improvement Consumer Protection Act (HICPA, 73 P.S. § 517.1 et seq.) requires Attorney General registration for contractors doing ≥$5,000/yr; for contracts >$5,000, deposits are strictly capped at one-third of the contract price plus the cost of special-order materials."
+    }
+  },
+  "RI": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy abolished (R.I. Gen. Laws § 33-25-1); a non-titled spouse need not sign to convey separately owned property, though surviving spouses receive a statutory life estate in real estate owned at death (R.I. Gen. Laws § 33-25-2) and RI provides a $500,000 homestead exemption (R.I. Gen. Laws § 9-26-4.1).",
+      "transferTaxNote": "Real Estate Conveyance Tax (R.I. Gen. Laws § 44-25-1, paid by seller) is $4.60 per $1,000 (0.46%) up to $800,000, plus an additional $4.60 per $1,000 (0.92% total) on the residential portion exceeding $800,000; non-resident sellers face 6% (individual) or 7% (corporate) withholding.",
+      "recordingOffice": "City or Town Clerk (municipal-level Land Evidence Records)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "48 hours / 2 days (R.I. Gen. Laws § 34-18-26)",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction; landlords must provide 60 days' written notice for rent increases (120 days for month-to-month tenants aged 62+, R.I. Gen. Laws § 34-18-16.1).",
+      "depositTrustOrInterestRule": "Capped at 1 month's rent (R.I. Gen. Laws § 34-18-19; an additional 1-month furniture deposit is allowed if furnished with >$5,000 of furniture); no statutory escrow account or interest requirement.",
+      "shortTermRentalNote": "R.I. Gen. Laws § 42-63.1-14 requires all STRs (<30 days) to register with the RI Dept. of Business Regulation; subject to 7% state sales tax plus 1% local hotel tax (and 5% state hotel tax where applicable)."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "R.I. Gen. Laws § 5-20.8-2 mandates a detailed Real Estate Sales Disclosure form for 1–4 unit residential properties prior to signing a transfer agreement.",
+      "attorneyReviewPeriod": "",
+      "landContractProtectionNote": "Installment land contracts are uncommon; Rhode Island courts apply equitable principles to prevent unconscionable forfeiture where a buyer has substantial equity."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "General contractors must include a statutory Notice of Possible Mechanic's Lien in the contract or serve it within 10 business days of starting work (R.I. Gen. Laws § 34-28-4.1); all claimants must record and mail a Notice of Intention within 200 days of furnishing work/materials (§ 34-28-4).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "R.I. Gen. Laws § 34-28-1 et seq.",
+      "contractorLicenseAndDepositRule": "Contractors' Registration and Licensing Board (CRLB) registration is required (R.I. Gen. Laws § 5-65-3); written contracts are required for jobs ≥$1,000; no fixed statewide percentage deposit cap."
+    }
+  },
+  "VT": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Strict homestead joinder rule (27 V.S.A. § 141): homestead exemption is $125,000 (27 V.S.A. § 101); a non-titled spouse MUST join in a deed or mortgage (except purchase-money mortgages) conveying a homestead, or the conveyance is wholly inoperative as to the homestead.",
+      "transferTaxNote": "Property Transfer Tax (32 V.S.A. § 9602, paid by buyer, updated Aug 2024): primary residences pay 0.5% on first $200,000 ($250,000 for VHFA-assisted buyers) and 1.45% on the excess; non-primary/second homes pay 3.62% (3.4% + 0.22% Clean Water Surcharge); commercial/other pay 1.45%. Non-resident sellers face 2.5% withholding, and short-term land flips (<6 years) can trigger Vermont Land Gains Tax (32 V.S.A. § 10001).",
+      "recordingOffice": "Town or City Clerk (municipal-level Land Records)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "48 hours (9 V.S.A. § 4460; entry between 9:00 a.m. and 9:00 p.m.)",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction; Burlington has a charter-authorized local just-cause eviction ordinance (with exemptions for owner-occupied duplexes and triplexes).",
+      "depositTrustOrInterestRule": "No statewide cap on deposit amount, escrow account, or interest (9 V.S.A. § 4461), though Burlington and Brattleboro cap deposits at 1 month's rent and require interest-bearing escrow accounts; statewide return deadline is 14 days (60 days for seasonal rentals).",
+      "shortTermRentalNote": "Subject to 9% Vermont Rooms & Meals Tax plus a 3% Short-Term Rental Surcharge enacted in 2024 (12% total state tax, 32 V.S.A. § 9241) plus 1% local option tax where applicable; hosts must post health/safety notices and comply with local municipal registries (e.g., Burlington)."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "No general statutory residential seller disclosure form (caveat emptor with common-law duty to disclose known material defects); brokers widely use the Seller's Property Information Report (SPIR), and statutory disclosures apply to smoke/CO detectors, lead paint, and wastewater permits.",
+      "attorneyReviewPeriod": "",
+      "landContractProtectionNote": "12 V.S.A. § 4931 et seq. and Vermont case law generally require judicial foreclosure (rather than strict forfeiture) to terminate a buyer's equitable interest under a residential installment land contract."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "No pre-work preliminary notice required; claimant must record a written Notice of Memorandum of Lien in the Town Clerk's office within 180 days from when payment becomes due (9 V.S.A. § 1921) and file suit with a writ of attachment within 180 days of recording (§ 1924).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "9 V.S.A. § 1921 et seq.",
+      "contractorLicenseAndDepositRule": "Residential Contractor Registry with the VT Office of Professional Regulation is required for contractors doing jobs ≥$10,000 (26 V.S.A. § 5501 et seq.); written contracts are required for jobs ≥$10,000; no statewide statutory cap on deposit percentage."
+    }
+  }
+}

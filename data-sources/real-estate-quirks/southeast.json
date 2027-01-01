@@ -1,0 +1,350 @@
+{
+  "AL": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Non-owning spouse must join in any conveyance or mortgage of the homestead (Ala. Code § 6-10-3; Ala. Const. Art. X § 205) or the instrument is void; dower and curtesy were abolished (Ala. Code § 43-8-57).",
+      "transferTaxNote": "Deed recording privilege tax of $0.50 per $500 of net equity conveyed (excluding assumed or new purchase-money mortgages) under Ala. Code § 40-22-1, plus mortgage privilege tax of $0.15 per $100 of indebtedness (Ala. Code § 40-22-2).",
+      "recordingOffice": "Office of the Judge of Probate (County Probate Court)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "2 days' (48 hours) advance notice posted on the primary entry door or given to tenant for non-emergency entry (Ala. Code § 35-9A-303).",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction; local rent control is expressly preempted by Ala. Code § 11-80-8.1.",
+      "depositTrustOrInterestRule": "Maximum 1 month's rent for residential security deposits excluding pet/special deposits (Ala. Code § 35-9A-201); no statutory interest or separate trust account required; must return or itemize within 60 days.",
+      "shortTermRentalNote": "Regulated locally via zoning and municipal permits; subject to 4%–5% state transient occupancy (lodging) tax (Ala. Code § 40-26-1) plus local lodging taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Strict caveat emptor ('buyer beware') state for used residential real estate with no mandatory statutory seller disclosure form; exceptions apply for fiduciary relationships, specific buyer inquiries, and known health/safety defects (Moore v. Prudential Residential Services).",
+      "attorneyReviewPeriod": "No statutory attorney review period; governed by contract.",
+      "landContractProtectionNote": "Installment land contracts (bonds for title) are generally enforced by contract terms; no comprehensive statutory forfeiture-cure act exists, though courts may grant equitable relief or require foreclosure if the buyer has substantial equity."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Subcontractors and materialmen without direct owner privity should serve a pre-furnishing notice to owner for a full-price lien (Ala. Code § 35-11-210); otherwise recovery is limited to the unpaid balance owed to the general contractor upon serving notice before filing the lien (Ala. Code § 35-11-218).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Ala. Code §§ 35-11-210 to 35-11-234",
+      "contractorLicenseAndDepositRule": "Alabama Home Builders Licensure Board license required for residential projects over $10,000 (Ala. Code § 34-14A-2); general contractor license required for commercial projects $50,000+ (Ala. Code § 34-8-1); no statutory cap on upfront contractor deposits."
+    }
+  },
+  "AR": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy remain in effect (Ark. Code Ann. § 28-11-301 et seq.); non-owning spouse must join in conveying or encumbering the homestead (Ark. Code Ann. § 18-12-403) and expressly relinquish dower/curtesy and homestead rights.",
+      "transferTaxNote": "Real property transfer tax of $3.30 per $1,000 of consideration exceeding $100 (Ark. Code Ann. § 26-60-105), typically split 50/50 by custom; tax affidavit required for recording.",
+      "recordingOffice": "County Circuit Clerk / Ex-Officio Recorder",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statutory advance notice period for landlord entry; governed by lease terms (Ark. Code Ann. § 18-17-602 prohibits unreasonable refusal of access without specifying hours).",
+      "rentControlOrJustCause": "No rent control or just-cause eviction; local rent control is prohibited by Ark. Code Ann. § 14-16-601. Arkansas uniquely retains a criminal 'failure to vacate' statute (Ark. Code Ann. § 18-16-101) alongside civil unlawful detainer.",
+      "depositTrustOrInterestRule": "Maximum 2 months' rent for landlords owning 6 or more units (Ark. Code Ann. § 18-16-304); no statutory interest or separate trust account required; must return or itemize within 60 days (Ark. Code Ann. § 18-16-305).",
+      "shortTermRentalNote": "Regulated at the municipal level; subject to state gross receipts (sales) tax, 2% state tourism tax (Ark. Code Ann. § 26-63-402), and local advertising and promotion (A&P) taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "both",
+      "foreclosureType": "both",
+      "sellerDisclosureStatute": "Caveat emptor baseline with no mandatory statutory seller property disclosure form; licensed real estate agents must disclose known material defects and obtain a written seller disclosure or disclaimer under AREC regulations.",
+      "attorneyReviewPeriod": "No statutory attorney review period; governed by contract.",
+      "landContractProtectionNote": "Installment land contracts are generally enforced according to forfeiture clauses when time is of the essence, though Arkansas courts may grant equitable relief against harsh forfeiture when the buyer has paid substantial equity."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "On residential projects (1–4 units), the general contractor must give a statutory pre-construction notice to the owner before work starts (Ark. Code Ann. § 18-44-115(a)); on commercial projects, subcontractors/suppliers must send notice within 75 days of furnishing (Ark. Code Ann. § 18-44-115(b)); all claimants must serve a 10-day notice of intent to file lien (Ark. Code Ann. § 18-44-114).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Ark. Code Ann. §§ 18-44-101 to 18-44-135",
+      "contractorLicenseAndDepositRule": "Arkansas Contractors Licensing Board license required for residential home improvement over $2,000, new residential construction, and commercial projects $50,000+ (Ark. Code Ann. § 17-25-101 et seq.); no statutory cap on upfront contractor deposits."
+    }
+  },
+  "FL": {
+    "deedExecution": {
+      "witnessCount": 2,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Florida Constitution Art. X § 4(c) strictly requires spousal joinder to alienate or mortgage homestead property regardless of whether the spouse is on title; non-homestead recital is required when a married grantor conveys non-homestead property. Deeds also require 2 subscribing witnesses with witness post-office addresses (Fla. Stat. §§ 689.01, 695.26).",
+      "transferTaxNote": "Documentary stamp tax on deeds is $0.70 per $100 statewide, except Miami-Dade County ($0.60 per $100 for single-family residential; plus $0.45/$100 surtax on non-single-family) under Fla. Stat. § 201.02; mortgages incur $0.35/$100 doc stamps and 2 mills ($0.002) nonrecurring intangible tax (Fla. Stat. §§ 199.133, 201.08).",
+      "recordingOffice": "Clerk of the Circuit Court (County Comptroller / Official Records)",
+      "closingCustom": "hybrid"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "24 hours' advance notice for routine repairs and inspections between 7:30 a.m. and 8:00 p.m. (Fla. Stat. § 83.53(2)).",
+      "rentControlOrJustCause": "Local rent control and local tenant-rights/just-cause ordinances are broadly preempted by the state (Fla. Stat. §§ 125.0103, 166.043, and 83.425).",
+      "depositTrustOrInterestRule": "Must be held in a separate Florida bank account (non-interest-bearing or interest-bearing paying 75% of annualized average interest or 5% simple interest) or backed by a surety bond, with written bank-location notice within 30 days (Fla. Stat. § 83.49).",
+      "shortTermRentalNote": "Local governments are preempted from prohibiting STRs or regulating their duration/frequency unless grandfathered prior to June 1, 2011 (Fla. Stat. § 509.032(7)(b)); DBPR vacation rental license and state/county tourist development taxes apply."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "Common-law duty under Johnson v. Davis, 480 So. 2d 625 (Fla. 1985), requires residential sellers to disclose all known facts materially affecting property value not readily observable; statutory disclosures also apply for flood history (Fla. Stat. § 689.302), radon, HOA/condo summaries, and coastal erosion.",
+      "attorneyReviewPeriod": "No statutory attorney review period for standard single-family resales (statutory 3-day rescission applies to condo resales under Fla. Stat. § 718.503 and HOA disclosure summaries under Fla. Stat. § 720.401; 15 days for developer condo sales).",
+      "landContractProtectionNote": "Under Fla. Stat. § 697.01, an agreement for deed (installment land contract) is deemed a mortgage, requiring full judicial foreclosure rather than summary forfeiture upon buyer default."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Subcontractors and suppliers without direct owner privity must serve a Notice to Owner (NTO) within 45 days of first furnishing labor/materials and before final payment (Fla. Stat. § 713.06); owners must record a Notice of Commencement before work begins (Fla. Stat. § 713.13).",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "Fla. Stat. Ch. 713, Part I (§§ 713.001–713.37)",
+      "contractorLicenseAndDepositRule": "DBPR state-certified or county-registered license required under Fla. Stat. Ch. 489; residential contractors accepting a deposit over 10% of the contract price must apply for permits within 30 days and start work within 90 days of permit issuance (Fla. Stat. § 489.126)."
+    }
+  },
+  "GA": {
+    "deedExecution": {
+      "witnessCount": 2,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy were abolished (O.C.G.A. § 53-1-1); non-owning spouse is not required to join in conveying or encumbering individually titled real estate or homestead. Deeds require attestation by 1 unofficial witness plus 1 official witness/notary (O.C.G.A. §§ 44-2-15, 44-5-30).",
+      "transferTaxNote": "Real estate transfer tax of $1.00 per $1,000 ($0.10 per $100) of consideration exceeding $100 (O.C.G.A. § 48-6-1), plus intangible recording tax on long-term (>3 years) Security Deeds of $1.50 per $500 of the note, capped at $25,000 (O.C.G.A. § 48-6-61).",
+      "recordingOffice": "Clerk of Superior Court (County Deed Room)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statutory advance notice period for landlord entry; governed by lease terms and the implied covenant of quiet enjoyment.",
+      "rentControlOrJustCause": "No rent control or just-cause eviction; local rent control is expressly prohibited by O.C.G.A. § 44-7-19.",
+      "depositTrustOrInterestRule": "Maximum 2 months' rent for residential security deposits (O.C.G.A. § 44-7-30.1); landlords owning more than 10 units or using a management agent must hold deposits in an escrow account or post a surety bond (O.C.G.A. §§ 44-7-31, 44-7-32); no interest required; 30-day return rule.",
+      "shortTermRentalNote": "Regulated locally by municipalities and counties (e.g., Atlanta permits, Savannah zoning overlays); subject to state sales tax, $5/night state hotel-motel fee (O.C.G.A. § 48-13-50.3), and local hotel-motel excise taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Caveat emptor baseline with no mandatory statutory residential seller disclosure form, though sellers cannot actively conceal latent defects; real estate licensees must disclose known adverse material facts under BRRETA (O.C.G.A. § 10-6A-5). Note: Georgia uses a title-conveying Security Deed (Deed to Secure Debt, O.C.G.A. § 44-14-60) with fast first-Tuesday non-judicial foreclosure.",
+      "attorneyReviewPeriod": "No statutory attorney review period; standard GAR contracts rely on a negotiated Due Diligence Period allowing termination for any reason.",
+      "landContractProtectionNote": "Bonds for title / installment land contracts are enforceable; if the buyer has paid substantial equity or taken possession, Georgia courts may require ejectment or equitable foreclosure rather than summary dispossessory eviction."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "If the owner or general contractor files a Notice of Commencement within 15 days of starting work, lower-tier subcontractors and suppliers without GC privity must send a Notice to Contractor within 30 days of first furnishing or NOC filing (O.C.G.A. § 44-14-361.5).",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "O.C.G.A. §§ 44-14-361 to 44-14-369",
+      "contractorLicenseAndDepositRule": "State Licensing Board for Residential and Commercial General Contractors license required for projects $2,500+ (O.C.G.A. § 43-41-17); no statutory cap on upfront contractor deposits."
+    }
+  },
+  "KY": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy remain in force (KRS § 392.020); a non-owning spouse must join in the deed to release dower/curtesy rights (except purchase-money mortgages under KRS § 392.040). Deeds must also include a sworn consideration certificate signed by both grantor and grantee (KRS § 382.135).",
+      "transferTaxNote": "Real estate transfer tax of $0.50 per $500 of full value declared in the consideration certificate (KRS § 142.050), payable by the grantor unless agreed otherwise.",
+      "recordingOffice": "County Clerk",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "2 days' (48 hours) advance notice in jurisdictions that have adopted URLTA (KRS § 383.615, including Louisville/Jefferson and Lexington/Fayette); no statutory notice period in non-URLTA counties.",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction; local rent control is preempted by KRS § 65.875. Kentucky's URLTA (KRS §§ 383.500–383.715) applies only in counties/cities that locally adopt it.",
+      "depositTrustOrInterestRule": "In URLTA jurisdictions, deposits must be held in a separate account in a state/federally regulated bank with account number disclosed to the tenant, plus mandatory move-in/move-out inspection lists (KRS § 383.580); no interest requirement and no statutory cap.",
+      "shortTermRentalNote": "Regulated locally (e.g., Louisville and Lexington require annual STR registration and zoning compliance); subject to 6% state sales tax, 1% state transient room tax (KRS § 142.400), and local transient room taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "KRS § 324.360 mandates a Seller's Disclosure of Property Conditions form on single-family residential sales involving a licensed real estate agent.",
+      "attorneyReviewPeriod": "No statutory attorney review period; governed by contract.",
+      "landContractProtectionNote": "Under Sebastian v. Floyd, 585 S.W.2d 381 (Ky. 1979), installment land contracts are treated as equitable mortgages; sellers cannot enforce forfeiture clauses and must pursue judicial foreclosure upon buyer default."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Subcontractors and suppliers without direct owner privity must send written notice of intent to claim a lien to the owner within 75 days of last furnishing for claims under $1,000, or within 120 days for claims over $1,000—shortened to 75 days on owner-occupied residential property regardless of amount (KRS § 376.010(3)–(4)).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "KRS §§ 376.010 to 376.260",
+      "contractorLicenseAndDepositRule": "No statewide general residential contractor license (regulated at city/county level); specialty trades (electrical, plumbing, HVAC) are state-licensed; no statutory cap on upfront contractor deposits."
+    }
+  },
+  "LA": {
+    "deedExecution": {
+      "witnessCount": 2,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Civil-law community property state (La. Civ. Code art. 2334 et seq.); concurrence of both spouses is strictly required to alienate, encumber, or lease community immovables (La. Civ. Code art. 2347). Deeds and mortgages are customarily executed by Authentic Act before a notary and 2 witnesses (La. Civ. Code art. 1833).",
+      "transferTaxNote": "No statewide real estate transfer tax; Orleans Parish (New Orleans) levies a local documentary transaction tax of $325 per real estate transfer.",
+      "recordingOffice": "Clerk of Parish Court / Parish Recorder of Mortgages and Register of Conveyances",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statutory advance notice period for landlord entry under the Louisiana Civil Code (La. Civ. Code art. 2693 et seq.); governed by lease terms and the lessor's warranty of peaceful possession.",
+      "rentControlOrJustCause": "No rent control or just-cause eviction; local rent control is preempted by La. R.S. 9:3258. Written leases may validly waive the statutory 5-day notice to vacate upon default (La. Code Civ. Proc. art. 4701).",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits, no separate trust account or interest requirement; landlord must return or itemize within 1 month after lease termination (La. R.S. 9:3251).",
+      "shortTermRentalNote": "Heavily regulated at the parish/municipal level (notably New Orleans's strict STR permit limits and operator residency rules); subject to state and parish sales and occupancy taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "Louisiana Residential Property Disclosure Act (La. R.S. 9:3196 et seq.) mandates a standard disclosure form; Louisiana also imposes a civil-law implied warranty against 'redhibitory' (hidden) defects (La. Civ. Code art. 2520) unless expressly waived in an 'as-is' clause.",
+      "attorneyReviewPeriod": "No statutory attorney review period; governed by contract.",
+      "landContractProtectionNote": "Bond for deed contracts are regulated by La. R.S. 9:2941–2948: seller must obtain a written mortgage-holder guarantee to release the lien upon payoff, payments must be escrowed through a Louisiana bank/escrow agent, and cancellation requires 45 days' certified-mail notice of default (La. R.S. 9:2945)."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Under the Louisiana Private Works Act, material suppliers on residential projects must send a Notice of Nonpayment within 75 days of each month of delivery (La. R.S. 9:4802(G)(3)); equipment lessors must send notice within 30 days of delivery; general contractors on projects over $100,000 must record a Notice of Contract before work starts to preserve lien rights (La. R.S. 9:4811).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "La. R.S. 9:4801 to 9:4855 (Louisiana Private Works Act)",
+      "contractorLicenseAndDepositRule": "Louisiana State Licensing Board for Contractors license required for residential construction $75,000+, home improvement $7,500–$75,000, and commercial projects $50,000+ (La. R.S. 37:2150.1 et seq.); no general statutory cap on upfront deposits."
+    }
+  },
+  "MS": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Non-owning spouse must sign any conveyance or deed of trust encumbering the homestead (Miss. Code Ann. § 89-1-29) or the instrument is void; dower and curtesy were abolished (Miss. Code Ann. § 93-3-5).",
+      "transferTaxNote": "No state or local real estate transfer tax or mortgage recording tax; only nominal county recording fees apply.",
+      "recordingOffice": "Chancery Clerk (County Land Records)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statutory advance notice period for landlord entry under the Mississippi Residential Landlord and Tenant Act (Miss. Code Ann. § 89-8-1 et seq.); governed by lease terms.",
+      "rentControlOrJustCause": "No rent control or just-cause eviction; local rent control is prohibited by Miss. Code Ann. § 21-17-5(2)(h).",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits, no separate trust account or interest requirement; landlord must return or itemize within 45 days after termination (Miss. Code Ann. § 89-8-21).",
+      "shortTermRentalNote": "Regulated at the municipal/county level (e.g., Oxford, Biloxi, and Gulf Coast cities enforce zoning overlays and permit caps); subject to 7% state sales tax and local tourism/lodging taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Miss. Code Ann. §§ 89-1-501 to 89-1-523 mandate a Property Condition Disclosure Statement (PCDS) for transfers of 1–4 unit residential properties involving a licensed real estate broker or agent.",
+      "attorneyReviewPeriod": "No statutory attorney review period; governed by contract.",
+      "landContractProtectionNote": "Installment land contracts are governed by contract and common law; Mississippi has no comprehensive statutory forfeiture-cure act, though chancery courts may grant equitable relief against unconscionable forfeitures."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Sub-subcontractors and suppliers without direct GC privity must send a Notice to Contractor within 30 days of first furnishing on commercial/bonded projects (Miss. Code Ann. § 85-7-407); on single-family residential projects, subcontractors/suppliers must send a Pre-Lien Notice to the owner at least 10 days before filing a lien (Miss. Code Ann. § 85-7-409).",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "Miss. Code Ann. §§ 85-7-401 to 85-7-433",
+      "contractorLicenseAndDepositRule": "Mississippi State Board of Contractors license required for residential construction over $50,000, residential remodeling over $10,000, and commercial projects over $50,000 (Miss. Code Ann. §§ 31-3-1 et seq., 73-59-1 et seq.); no statutory cap on upfront deposits."
+    }
+  },
+  "NC": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Non-owning spouse must join in conveying real property to waive statutory marital elective/life-estate rights (N.C.G.S. § 29-30), unless waived by a valid free-trader or separation agreement; purchase-money deeds of trust do not require spousal joinder (N.C.G.S. § 39-13).",
+      "transferTaxNote": "State excise tax (revenue stamps) of $1.00 per $500 ($2.00 per $1,000) of consideration paid by seller (N.C.G.S. § 105-228.30); 7 coastal counties (e.g., Dare, Currituck, Camden) levy an additional 1% local land transfer tax.",
+      "recordingOffice": "County Register of Deeds",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statutory advance notice period for landlord entry in N.C.G.S. Ch. 42; governed by lease terms and the implied covenant of quiet enjoyment.",
+      "rentControlOrJustCause": "No rent control or just-cause eviction; local rent control is expressly preempted by N.C.G.S. § 42-14.1.",
+      "depositTrustOrInterestRule": "Maximum 2 weeks' rent (week-to-week), 1.5 months' rent (month-to-month), or 2 months' rent (longer terms); must be held in a trust account in a licensed NC bank or backed by a surety bond with written bank notice within 30 days (N.C.G.S. §§ 42-50, 42-51); no interest required; 30-day (up to 60-day interim) accounting rule.",
+      "shortTermRentalNote": "Vacation rentals under 90 days are governed by the North Carolina Vacation Rental Act (N.C.G.S. Ch. 42A), requiring written agreements, trust-account handling of advance payments, and expedited eviction; local registration mandates are limited under Schroeder v. City of Wilmington."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Residential Property Disclosure Act (N.C.G.S. Ch. 47E) mandates the Residential Property and Owners' Association Disclosure Statement (RPOADS) and Mineral and Oil and Gas Rights (MOG) Disclosure; sellers may check 'No Representation' on RPOADS items (buyer beware), though brokers must disclose known material facts.",
+      "attorneyReviewPeriod": "No statutory attorney review period; standard NC Offer to Purchase and Contract uses a non-refundable 'Due Diligence Fee' paid directly to the seller for an unrestricted termination window prior to the Due Diligence Date.",
+      "landContractProtectionNote": "Contracts for deed are strictly regulated under N.C.G.S. Ch. 47H: must be recorded within 5 business days, prohibit forfeiture without a 30-day written cure notice, require title/lien disclosures, and give the buyer a 3-business-day right to cancel."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "On private projects costing $40,000+ (excluding owner-occupied single-family residences), owners must designate a Lien Agent (liensnc.com) and subcontractors/suppliers must serve a Notice to Lien Agent within 15 days of first furnishing labor/materials to preserve lien priority (N.C.G.S. § 44A-11.2).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "N.C.G.S. §§ 44A-7 to 44A-24.13",
+      "contractorLicenseAndDepositRule": "NC Licensing Board for General Contractors license required for any project costing $40,000 or more (N.C.G.S. § 87-1); no general statutory cap on upfront contractor deposits."
+    }
+  },
+  "SC": {
+    "deedExecution": {
+      "witnessCount": 2,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy were abolished (S.C. Code Ann. § 20-5-10; Boan v. Watson); non-owning spouse is not required to join in conveying or mortgaging individually owned real estate or homestead. Deeds require 2 subscribing witnesses (the notary may serve as the second witness under S.C. Code Ann. § 27-7-10).",
+      "transferTaxNote": "Deed recording fee of $1.85 per $500 ($3.70 per $1,000) of value ($1.30 state plus $0.55 county), payable by grantor unless agreed otherwise (S.C. Code Ann. § 12-24-10); requires an Affidavit for Taxable or Exempt Transfers.",
+      "recordingOffice": "County Register of Deeds (or Clerk of Court in counties without a separate Register of Deeds)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "24 hours' advance notice for routine entry at reasonable times (S.C. Code Ann. § 27-40-530(c)); entry without notice is permitted for emergencies or scheduled services stated in the lease.",
+      "rentControlOrJustCause": "No rent control or just-cause eviction; local rent control is prohibited by S.C. Code Ann. § 27-39-60.",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits, no separate trust account or interest requirement; landlord must return or itemize within 30 days after termination and delivery of possession (S.C. Code Ann. § 27-40-410).",
+      "shortTermRentalNote": "Regulated at the municipal/county level (e.g., Charleston, Myrtle Beach, Hilton Head permit and zoning caps); subject to 7% state accommodations tax (5% sales + 2% accommodations) plus local accommodations taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "South Carolina Residential Property Condition Disclosure Act (S.C. Code Ann. §§ 27-50-10 to 27-50-110) requires a mandatory Residential Property Condition Disclosure Statement for 1–4 unit residential transfers unless exempt or waived in writing.",
+      "attorneyReviewPeriod": "No statutory attorney review period; governed by contract.",
+      "landContractProtectionNote": "Under Lewis v. Premium Investment Corp., 351 S.C. 167 (2002), installment land contracts create an equitable interest in the buyer, and South Carolina courts generally disallow strict forfeiture—requiring judicial foreclosure—when the buyer has acquired substantial equity."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "If the general contractor files a Notice of Project Commencement within 15 days of starting work, sub-subcontractors and suppliers to subcontractors must serve a Notice of Furnishing Labor or Materials to preserve lien rights (S.C. Code Ann. § 29-5-23).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "S.C. Code Ann. §§ 29-5-10 to 29-5-440",
+      "contractorLicenseAndDepositRule": "SC Residential Builders Commission license required for residential projects over $5,000 (S.C. Code Ann. § 40-59-30); commercial general contractor license required for projects over $10,000 (S.C. Code Ann. § 40-11-30); no statutory cap on upfront contractor deposits."
+    }
+  },
+  "TN": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy were abolished (Tenn. Code Ann. § 31-2-102), but a non-owning spouse must join in conveying or encumbering the homestead to waive homestead rights (Tenn. Const. Art. XI § 11; Tenn. Code Ann. § 26-2-301).",
+      "transferTaxNote": "State realty transfer tax of $0.37 per $100 of consideration or property value, whichever is greater (Tenn. Code Ann. § 67-4-409(a)), plus mortgage recordation tax of $0.115 per $100 on indebtedness exceeding $2,000 (Tenn. Code Ann. § 67-4-409(b)).",
+      "recordingOffice": "County Register of Deeds",
+      "closingCustom": "hybrid"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "24 hours' advance notice required to show the unit to prospective tenants during the final 30 days of the lease if reserved in the lease (Tenn. Code Ann. § 66-28-403(e)(5)); no specific statutory hour requirement for routine repairs (reasonable notice applies in URLTA counties with population >75,000).",
+      "rentControlOrJustCause": "No rent control or just-cause eviction; local rent control is expressly preempted by Tenn. Code Ann. § 66-35-102.",
+      "depositTrustOrInterestRule": "In URLTA counties (population >75,000), security deposits must be held in a separate bank or financial institution account with location disclosed to tenant (Tenn. Code Ann. § 66-28-301); no statutory cap or interest requirement; 30-day return rule.",
+      "shortTermRentalNote": "Tennessee Short-Term Rental Unit Act (Tenn. Code Ann. § 13-7-601 et seq.) grandfathers existing lawful STRs against subsequent local bans; local permitting applies to new STRs (e.g., Nashville owner-occupied vs. non-owner-occupied permits) plus state sales and local occupancy taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Tennessee Residential Property Disclosure Act (Tenn. Code Ann. §§ 66-5-201 to 66-5-210) requires a Residential Property Condition Disclosure Statement for 1–4 unit sales unless the buyer signs a written waiver/as-is disclaimer (Tenn. Code Ann. § 66-5-202).",
+      "attorneyReviewPeriod": "No statutory attorney review period; governed by contract.",
+      "landContractProtectionNote": "Installment land contracts are generally enforceable by contract, though Tennessee courts disfavor forfeitures where the buyer has paid substantial equity and may treat the contract as an equitable mortgage requiring foreclosure or restitution."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Remote contractors (subcontractors/suppliers without direct owner privity) on non-residential or non-owner-occupied projects must serve a Notice of Nonpayment within 90 days of the last day of each month labor/materials were furnished (Tenn. Code Ann. § 66-11-145); remote contractors have no lien rights on 1–4 unit owner-occupied residential property (Tenn. Code Ann. § 66-11-146).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Tenn. Code Ann. §§ 66-11-101 to 66-11-150",
+      "contractorLicenseAndDepositRule": "TN Board for Licensing Contractors license required for projects $25,000+ (home improvement license for $3,000–$24,999 in designated counties under Tenn. Code Ann. § 62-6-501); home improvement contractors cannot demand an upfront deposit exceeding 1/3 of the contract price (Tenn. Code Ann. § 62-6-508)."
+    }
+  },
+  "VA": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy were abolished (Va. Code Ann. § 64.2-301); a non-owning spouse is not required to join in conveying or encumbering individually titled real estate, though marital status is customarily stated on deeds.",
+      "transferTaxNote": "State grantor's tax of $0.50 per $500 ($1.00/$1,000) paid by seller (plus regional WMATA/congestion relief grantor's taxes in Northern Virginia and Hampton Roads), AND state recordation tax of $0.25 per $100 on deeds and deeds of trust plus 1/3 local recordation tax paid by buyer (Va. Code Ann. §§ 58.1-801, 58.1-802, 58.1-803).",
+      "recordingOffice": "Clerk of the Circuit Court",
+      "closingCustom": "hybrid"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "72 hours' advance notice for routine maintenance not requested by the tenant; no specific advance notice required when entry is for a tenant-requested repair (Va. Code Ann. § 55.1-1229(A)(4)).",
+      "rentControlOrJustCause": "No rent control or just-cause eviction (as a Dillon Rule state, localities lack authority to enact rent control without General Assembly authorization).",
+      "depositTrustOrInterestRule": "Maximum 2 months' rent for residential security deposits (Va. Code Ann. § 55.1-1226); no statutory interest requirement and no separate trust account required for private owners (real estate licensees must use escrow); 45-day return/itemization rule.",
+      "shortTermRentalNote": "Localities may establish STR registries and enforce zoning ordinances under Va. Code Ann. § 15.2-983; subject to state retail sales tax and local transient occupancy taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Virginia Residential Property Disclosure Act (Va. Code Ann. §§ 55.1-700 to 55.1-714) is strictly 'buyer beware'—seller delivers a statutory acknowledgment form disclaiming representations and directing the buyer to inspect, with narrow mandatory disclosures (military air installations, defective drywall, septic waivers, pending building-code violations, and HOA/condo packets).",
+      "attorneyReviewPeriod": "No statutory attorney review period for standard resales (3-day statutory cancellation right upon receipt of HOA/POA or condo resale certificate under Va. Code Ann. § 55.1-2312).",
+      "landContractProtectionNote": "Installment land contracts are governed by contract and common law; Virginia has no comprehensive statutory forfeiture-cure act, though equity courts may relieve against unconscionable forfeitures."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "On 1–2 family residential projects where the owner designates a Mechanics' Lien Agent (MLA) on the building permit, all claimants must serve a Notice to Mechanics' Lien Agent within 30 days of first furnishing labor/materials (Va. Code Ann. § 43-4.01).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Va. Code Ann. §§ 43-1 to 43-23.2",
+      "contractorLicenseAndDepositRule": "DPOR Board for Contractors license required for projects $1,000+ (Class C: $1,000–$10,000; Class B: $10,000–$120,000; Class A: $120,000+) under Va. Code Ann. § 54.1-1100 et seq.; no general statewide cap on upfront contractor deposits."
+    }
+  },
+  "WV": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Dower and curtesy were abolished (W. Va. Code § 43-1-1); non-owning spouse is not required to join in conveying individually owned real estate, though W. Va. Code § 43-1-2 requires notice to a spouse for certain conveyances made during marriage to address marital elective-share rights.",
+      "transferTaxNote": "Excise tax on the privilege of transferring real property is $1.10 state plus county rate ($0.55 to $1.65, typically $1.10–$1.65) per $500 of value—commonly $2.20 to $2.75 per $500 total ($4.40–$5.50/$1,000)—paid by grantor unless agreed otherwise (W. Va. Code § 11-22-2).",
+      "recordingOffice": "Clerk of the County Commission (County Clerk)",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statutory advance notice period for landlord entry in W. Va. Code Ch. 37, Art. 6; governed by lease terms and reasonable notice.",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction; local rent control is not authorized under state law.",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits, no separate trust account or interest requirement; landlord must return or itemize within 60 days after termination of tenancy or 45 days after a new tenant occupies, whichever is shorter (W. Va. Code § 37-6A-2).",
+      "shortTermRentalNote": "Regulated at the municipal/county level; subject to 6% state consumers sales tax and local hotel occupancy tax (up to 6% under W. Va. Code § 7-18-1 et seq.)."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Caveat emptor baseline with no mandatory statutory residential seller disclosure form; sellers must still disclose known latent material defects and cannot commit fraud, and licensed brokers must disclose known material defects (W. Va. Code § 30-40-26).",
+      "attorneyReviewPeriod": "No statutory attorney review period; governed by contract.",
+      "landContractProtectionNote": "Installment land contracts are generally enforceable by contract, though West Virginia courts scrutinize forfeiture clauses under equitable principles and may treat the contract as an equitable mortgage or require restitution if forfeiture would be unconscionable."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "No pre-work preliminary notice is required; subcontractors and suppliers must serve a Notice of Mechanic's Lien on the owner and record it within 100 days after completing work or last furnishing materials (W. Va. Code §§ 38-2-8 to 38-2-11).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "W. Va. Code §§ 38-2-1 to 38-2-39",
+      "contractorLicenseAndDepositRule": "WV Contractor Licensing Board license required for residential projects $5,000+ and commercial projects $25,000+ (W. Va. Code § 30-42-6); no statutory cap on upfront contractor deposits."
+    }
+  }
+}

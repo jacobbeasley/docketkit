@@ -1,0 +1,350 @@
+{
+  "IA": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Strict spousal joinder required to convey or encumber a homestead (Iowa Code § 561.13); non-owner spouse also holds a statutory dower/distributive one-third share in non-homestead real property (Iowa Code § 633.211) requiring spousal release on deeds.",
+      "transferTaxNote": "Real Estate Transfer Tax of $0.80 per $500 (or fraction thereof) of consideration above the first $500 (Iowa Code § 428A.1), accompanied by a Declaration of Value and Groundwater Hazard Statement where applicable (Iowa Code § 558.69).",
+      "recordingOffice": "County Recorder",
+      "closingCustom": "attorney_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "24 hours' advance notice required for non-emergency entry at reasonable times (Iowa Code § 562A.19).",
+      "rentControlOrJustCause": "Statewide preemption prohibits local rent control (Iowa Code § 364.3(9)); no statewide just-cause eviction mandate.",
+      "depositTrustOrInterestRule": "Security deposit capped at 2 months' rent and must be held in a federally insured bank or credit union trust account separate from personal funds; interest earned during the first 5 years of tenancy belongs to the landlord (Iowa Code § 562A.12).",
+      "shortTermRentalNote": "State law restricts cities and counties from prohibiting or regulating short-term rentals more stringently than other residential properties, except for health, safety, noise, and nuisance ordinances (Iowa Code § 414.1(1)(e), § 335.3)."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "both",
+      "sellerDisclosureStatute": "Iowa Real Estate Disclosures Act (Iowa Code ch. 558A) requires a written Residential Property Seller Disclosure Statement for 1-to-4-unit residential transfers.",
+      "attorneyReviewPeriod": "No statutory attorney review period; Iowa attorneys customarily review abstracts of title and issue title opinions prior to closing (private title insurance is prohibited under Iowa Code § 515.48(10) and replaced by Iowa Title Guaranty).",
+      "landContractProtectionNote": "Forfeiture of real estate contracts is strictly governed by Iowa Code ch. 656, requiring written Notice of Forfeiture served on the vendee with a 30-day statutory cure period (Iowa Code § 656.2–.4)."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Residential projects require the general contractor or owner-builder to post a Notice of Commencement on the Iowa Mechanics' Notice and Lien Registry (MNLR) within 10 days of commencement, and subcontractors/suppliers must post a Preliminary Notice on the MNLR to preserve lien rights (Iowa Code § 572.13A, § 572.13B).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Iowa Code ch. 572 (Mechanic's Lien)",
+      "contractorLicenseAndDepositRule": "Construction contractors earning $2,000+ annually must register with the Iowa Division of Labor (Iowa Code ch. 91C); no statewide statutory cap on residential contractor deposits."
+    }
+  },
+  "IL": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Spousal joinder and express homestead waiver required to convey or mortgage a marital homestead (735 ILCS 5/12-904; 765 ILCS 5/27); dower and curtesy were abolished (755 ILCS 5/2-9).",
+      "transferTaxNote": "State transfer tax of $0.50 per $500 plus county tax of $0.25 per $500 (35 ILCS 200/31-10); many home-rule municipalities impose substantial local transfer taxes (e.g., City of Chicago $5.25 per $500 combined buyer/seller rate).",
+      "recordingOffice": "County Recorder of Deeds (Cook County Clerk – Recordings Division)",
+      "closingCustom": "hybrid"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statewide statutory notice-of-entry period; Chicago RLTO requires 2 days' (48 hours') advance notice for non-emergency entry (Chicago Mun. Code § 5-12-050).",
+      "rentControlOrJustCause": "Statewide preemption bars local rent control (50 ILCS 825/5); Chicago RLTO and Cook County RTLO impose strict tenant protections, and Chicago's Fair Notice Ordinance requires 60–120 days' notice for non-renewals or rent increases depending on tenancy length.",
+      "depositTrustOrInterestRule": "Statewide Security Deposit Interest Act requires annual interest on deposits held 6+ months for residential properties of 25+ units (765 ILCS 715/1); Chicago RLTO (§ 5-12-080) requires segregated federally insured interest-bearing accounts and annual interest for covered units regardless of building size.",
+      "shortTermRentalNote": "Regulated at the municipal level; Chicago enforces a Shared Housing Ordinance requiring platform registration, host licensing, prohibited-buildings lists, and a 4% shared housing surcharge (Chicago Mun. Code ch. 4-14)."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "Residential Real Property Disclosure Act (765 ILCS 77) plus Illinois Radon Awareness Act (420 ILCS 46).",
+      "attorneyReviewPeriod": "5 business days customary in Chicagoland/Northern Illinois under Multi-Board Residential Real Estate Contract for attorney modification and inspection review; not mandated by statute.",
+      "landContractProtectionNote": "Installment Sales Contract Act (765 ILCS 67) mandates written disclosures, recording within 10 days, a 90-day cure period for defaults, and judicial foreclosure under the Illinois Mortgage Foreclosure Law (735 ILCS 5/15-1106) if the contract term exceeds 5 years and unpaid principal is under 80% of the purchase price."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Subcontractors on existing owner-occupied single-family residences must serve a 60-day notice after first furnishing labor/materials (770 ILCS 60/5(b)(ii)), and all subcontractors must serve a 90-day notice after last furnishing (770 ILCS 60/24).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Illinois Mechanics Lien Act (770 ILCS 60)",
+      "contractorLicenseAndDepositRule": "No statewide general contractor license (roofers licensed statewide under 225 ILCS 335; local licensing in Chicago and other municipalities). Home Repair and Remodeling Act (815 ILCS 513) requires written contracts and a consumer rights brochure for work over $1,000; no statutory deposit cap."
+    }
+  },
+  "IN": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "No spousal joinder required to convey separately titled real estate (dower and curtesy abolished under Ind. Code § 29-1-2-11), except when property is held as tenants by the entirety (Ind. Code § 32-17-3-1).",
+      "transferTaxNote": "No state real estate transfer tax; Sales Disclosure Form (State Form 46021) and nominal filing fee required for most conveyances (Ind. Code § 6-1.1-5.5).",
+      "recordingOffice": "County Recorder (with prior endorsement by County Auditor)",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "Reasonable written or oral notice required before non-emergency entry at reasonable times (Ind. Code § 32-31-5-6(g)); no fixed statutory hour count.",
+      "rentControlOrJustCause": "Statewide preemption bars local rent control (Ind. Code § 32-31-1-20) and restricts municipalities from regulating landlord-tenant relationships more strictly than state law (Ind. Code § 32-31-1-22).",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits and no requirement to hold in a separate trust account or pay interest; itemized statement and balance must be returned within 45 days of lease termination (Ind. Code § 32-31-3-12).",
+      "shortTermRentalNote": "State law protects owner-occupied short-term rentals from local bans, though municipalities may require permits and restrict non-owner-occupied STRs in residential zones (Ind. Code ch. 36-1-24)."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "Residential Real Estate Sales Disclosure Act (Ind. Code ch. 32-21-5) requires State Form 46234 for 1-to-4-unit residential transfers.",
+      "attorneyReviewPeriod": "No statutory or customary attorney review period.",
+      "landContractProtectionNote": "Under Skendzel v. Marshall (261 Ind. 226 (1973)), forfeiture of a residential land contract is disfavored; once the buyer has paid more than a minimal equity amount (unless the buyer abandoned the property), the seller must pursue judicial mortgage foreclosure rather than forfeiture."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Subcontractors and suppliers on Class 2 (1-to-2-family residential) projects must record and mail a pre-lien notice within 60 days of first furnishing for new construction or within 30 days for remodeling/repair (Ind. Code § 32-28-3-1(h)–(i)).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Indiana Mechanic's Lien Statute (Ind. Code ch. 32-28-3)",
+      "contractorLicenseAndDepositRule": "No statewide general contractor license (local licensing in Indianapolis and other municipalities); Home Improvement Contracts Act (Ind. Code ch. 24-5-11) mandates written contracts over $150 with specific disclosures, but sets no statutory deposit cap."
+    }
+  },
+  "KS": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Strict constitutional and statutory spousal joinder required to alienate or encumber a homestead (Kan. Const. art. 15, § 9; K.S.A. § 60-2301); non-owner spouse also holds a statutory one-half interest in non-homestead real property conveyed without consent (K.S.A. § 59-505).",
+      "transferTaxNote": "No state real estate transfer tax or mortgage registration fee (repealed effective January 1, 2019); Real Estate Sales Validation Questionnaire required for recording (K.S.A. § 79-1437c).",
+      "recordingOffice": "County Register of Deeds",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "Reasonable notice required before non-emergency entry at reasonable hours (K.S.A. § 58-2557); no fixed statutory hour count.",
+      "rentControlOrJustCause": "Statewide preemption prohibits local rent control (K.S.A. § 12-16,120); no statewide just-cause eviction mandate.",
+      "depositTrustOrInterestRule": "Security deposit capped at 1 month's rent for unfurnished units (1.5 months furnished, plus up to 0.5 month pet deposit); no statutory trust-account segregation or interest requirement (K.S.A. § 58-2550).",
+      "shortTermRentalNote": "No statewide short-term rental preemption; municipalities regulate STRs through local zoning, transient guest taxes, and permitting ordinances."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "No comprehensive statewide residential seller disclosure statute; brokers must disclose known adverse material facts (K.S.A. § 58-30,106), and sellers must provide statutory radon disclosure (K.S.A. § 58-3078a) and offender-registry notice (K.S.A. § 58-3078).",
+      "attorneyReviewPeriod": "No statutory or customary attorney review period.",
+      "landContractProtectionNote": "No comprehensive land contract statute; Kansas courts apply equitable principles and frequently require judicial foreclosure rather than forfeiture when the buyer has accumulated substantial equity."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Subcontractors and suppliers on residential property must deliver a Warning Statement to the owner for existing residential property/remodeling (K.S.A. § 60-1103a) or file a Notice of Intent to Perform for new residential construction (K.S.A. § 60-1103b) to preserve lien rights.",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Kansas Mechanic's Lien Act (K.S.A. § 60-1101 et seq.)",
+      "contractorLicenseAndDepositRule": "No statewide general contractor license (regulated at city/county level); roofing contractors must register statewide under the Kansas Roofing Registration Act (K.S.A. § 50-6,121 et seq.); no statutory deposit cap."
+    }
+  },
+  "MI": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Statutory dower was abolished effective April 6, 2017 (MCL § 558.30); however, spousal joinder is required to convey or mortgage property held as tenants by the entirety or to alienate a constitutional homestead (Mich. Const. art. X, § 3; MCL § 600.6023).",
+      "transferTaxNote": "State Real Estate Transfer Tax of $3.75 per $500 (0.75%, MCL § 207.525) plus County Transfer Tax of $0.55 per $500 ($0.75 in Wayne County; MCL § 207.504).",
+      "recordingOffice": "County Register of Deeds",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statewide statutory notice-of-entry period; governed by lease terms and the implied covenant of quiet enjoyment (24 hours customary).",
+      "rentControlOrJustCause": "Statewide preemption bars local rent control (MCL § 123.411); no statewide just-cause eviction mandate, though Ann Arbor and Detroit enforce local tenant-protection/right-to-renew ordinances.",
+      "depositTrustOrInterestRule": "Security deposit capped at 1.5 months' rent (MCL § 554.602); must be deposited in a regulated financial institution (or backed by a surety bond) with bank details disclosed within 14 days (MCL § 554.603–.604); no statutory interest required.",
+      "shortTermRentalNote": "No statewide STR preemption; Michigan courts have upheld local township and municipal zoning bans on short-term rentals in single-family residential districts."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "both",
+      "sellerDisclosureStatute": "Michigan Seller Disclosure Act (MCL § 565.951 et seq.) requires a statutory Seller's Disclosure Statement for 1-to-4-unit residential transfers.",
+      "attorneyReviewPeriod": "No statutory or customary attorney review period.",
+      "landContractProtectionNote": "Summary forfeiture under MCL § 600.5726 et seq. requires a 15-day notice of forfeiture and provides a 90-day redemption period (extended to 6 months if 50% or more of the purchase price has been paid under MCL § 600.5744); judicial foreclosure is an alternative remedy."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Owners or lessees must record and post a Notice of Commencement (MCL § 570.1108); subcontractors and suppliers must serve a Notice of Furnishing within 20 days of first furnishing labor or materials (MCL § 570.1109).",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "Michigan Construction Lien Act (MCL § 570.1101 et seq.)",
+      "contractorLicenseAndDepositRule": "Residential Builders and Maintenance & Alteration Contractors must be licensed statewide by LARA for work totaling $600+ (MCL § 339.2401 et seq.); no statutory deposit cap, though the Michigan Builders' Trust Fund Act (MCL § 570.151) imposes strict trust duties on contract funds."
+    }
+  },
+  "MN": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Strict spousal joinder required to convey or mortgage a homestead regardless of how title is held (Minn. Stat. § 507.02); marital status of the grantor must be stated on every deed (Minn. Stat. § 507.021).",
+      "transferTaxNote": "State Deed Tax of 0.33% ($1.65 per $500) of net consideration (0.34% in Hennepin and Ramsey Counties; Minn. Stat. § 287.21), plus Mortgage Registry Tax of 0.23% (0.24% in Hennepin/Ramsey; Minn. Stat. § 287.035) and Certificate of Real Estate Value (eCRV) for sales over $3,000.",
+      "recordingOffice": "County Recorder (Abstract property) / County Registrar of Titles (Torrens registered property)",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "At least 24 hours' advance notice specifying a time window between 8:00 a.m. and 8:00 p.m. required for non-emergency entry (Minn. Stat. § 504B.211).",
+      "rentControlOrJustCause": "Statewide preemption bars local rent control unless approved by local voters via ballot initiative (Minn. Stat. § 471.9996); St. Paul voters enacted a 3% annual rent stabilization cap (with new-construction and other exemptions).",
+      "depositTrustOrInterestRule": "No statutory cap on security deposit amount, but landlords must pay 1% simple non-compounded annual interest on residential security deposits (Minn. Stat. § 504B.178, subd. 2).",
+      "shortTermRentalNote": "No statewide STR preemption; municipalities regulate STRs through local licensing, rental-registration, and zoning rules (e.g., Minneapolis, St. Paul, Duluth)."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "both",
+      "sellerDisclosureStatute": "Minnesota Seller's Property Disclosure Statute (Minn. Stat. § 513.52–.61), plus mandatory well (§ 103I.235), subsurface sewage treatment system (§ 115.55), and methamphetamine production (§ 152.0275) disclosures.",
+      "attorneyReviewPeriod": "No statutory or customary attorney review period.",
+      "landContractProtectionNote": "Statutory cancellation of a contract for deed requires personal service of notice with a 60-day statutory cure period (Minn. Stat. § 559.21), plus residential investor-seller protections (Minn. Stat. ch. 559A) requiring disclosures, recording within 4 months, and a 90-day cancellation notice for covered transactions."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "General contractors must include statutory pre-lien notice language in the written contract (or serve within 10 days), and subcontractors/suppliers must serve a pre-lien notice within 45 days of first furnishing labor or materials (Minn. Stat. § 514.011; exceptions apply for larger commercial/multi-unit projects).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Minnesota Mechanic's Lien Statute (Minn. Stat. ch. 514)",
+      "contractorLicenseAndDepositRule": "Residential building contractors and remodelers earning $15,000+ in gross annual receipts must be licensed by the Minnesota Department of Labor and Industry (Minn. Stat. § 326B.805); no statutory deposit cap, though licensees contribute to the Contractor Recovery Fund."
+    }
+  },
+  "MO": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Spousal joinder required to convey or encumber property held as tenants by the entirety; non-owner spouse retains a statutory right to challenge transfers in fraud of marital rights (RSMo § 474.150(2)), so title insurers routinely require spousal signature or marital waiver.",
+      "transferTaxNote": "No state real estate transfer tax; standard county recording fees apply (Certificate of Value required in select counties such as St. Louis County, St. Charles County, and Jackson County).",
+      "recordingOffice": "County Recorder of Deeds (and City of St. Louis Recorder of Deeds)",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statewide statutory notice-of-entry period; governed by lease terms and common-law quiet enjoyment (24 hours customary).",
+      "rentControlOrJustCause": "Statewide preemption prohibits local rent control (RSMo § 441.043); no statewide just-cause eviction mandate.",
+      "depositTrustOrInterestRule": "Security deposit capped at 2 months' rent (RSMo § 535.300); must be held in a federally insured bank or credit union account separate from personal funds, with no requirement to pay interest to the tenant.",
+      "shortTermRentalNote": "No statewide STR preemption; municipalities (including Kansas City and St. Louis) enforce local STR registration, zoning limits, and occupancy taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "both",
+      "sellerDisclosureStatute": "No comprehensive statewide residential seller disclosure statute; specific statutory disclosures apply for methamphetamine production (RSMo § 442.606) and solid waste/demolition landfills (§ 260.213), with standardized forms customary in brokerage practice.",
+      "attorneyReviewPeriod": "No statutory or customary attorney review period.",
+      "landContractProtectionNote": "No comprehensive residential land contract statute; forfeiture clauses are enforceable if clearly drafted, though Missouri courts may grant equitable relief or treat a contract for deed as an equitable mortgage where forfeiture would be unconscionable."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Original contractors must provide a statutory Notice to Owner prior to receiving payment on residential property (RSMo § 429.012); residential repair/remodeling subcontractors require a signed Consent of Owner (RSMo § 429.013); new residential construction uses a recorded Notice of Rights and Claimant Notice of Rights (RSMo § 429.016).",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "Missouri Mechanic's Lien Statute (RSMo ch. 429)",
+      "contractorLicenseAndDepositRule": "No statewide general contractor license (regulated by local jurisdictions such as Kansas City and St. Louis County); no statewide statutory cap on residential contractor deposits."
+    }
+  },
+  "ND": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Strict spousal joinder required to convey or encumber a homestead—both spouses must execute and acknowledge the same instrument or separate instruments (N.D.C.C. § 47-18-05); dower and curtesy are abolished (N.D.C.C. § 14-07-09).",
+      "transferTaxNote": "No state real estate transfer tax; Statement of Full Consideration (or exemption claim) must appear on the face of the deed for recording (N.D.C.C. § 11-18-02.2).",
+      "recordingOffice": "County Recorder",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "Reasonable notice required before non-emergency entry at reasonable times (N.D.C.C. § 47-16-07.3); no fixed statutory hour count.",
+      "rentControlOrJustCause": "Statewide preemption bars local rent control (N.D.C.C. § 47-16-02.1); no statewide just-cause eviction mandate.",
+      "depositTrustOrInterestRule": "Security deposit generally capped at 1 month's rent (up to 2 months for tenants with felony convictions or prior eviction judgments, plus pet deposit up to $2,500 or 2 months' rent); must be held in a federally insured interest-bearing account, with interest payable to the tenant for tenancies of 9 months or longer (N.D.C.C. § 47-16-07.1).",
+      "shortTermRentalNote": "No statewide STR preemption; local municipalities regulate short-term rentals via zoning, business licensing, and lodging taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "No general statewide residential seller disclosure statute; brokers must disclose known adverse material facts (N.D.C.C. § 43-23-06.1), and sellers customarily use voluntary standardized disclosure forms.",
+      "attorneyReviewPeriod": "No statutory or customary attorney review period.",
+      "landContractProtectionNote": "Cancellation of a contract for deed requires either judicial action or statutory notice of cancellation under N.D.C.C. ch. 32-18, granting a 6-month (or 1-year in specified default circumstances) statutory cure/redemption period (N.D.C.C. § 32-18-04)."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "No early project-start preliminary notice; however, all lien claimants must serve written notice of intent to file a construction lien at least 10 days before recording the lien (N.D.C.C. § 35-27-02).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "North Dakota Construction Lien Statute (N.D.C.C. ch. 35-27)",
+      "contractorLicenseAndDepositRule": "Contractors performing work valued over $4,000 must hold a state contractor license from the North Dakota Secretary of State (N.D.C.C. ch. 43-07; Class A–D tiers); no statutory cap on contractor deposits."
+    }
+  },
+  "NE": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Strict spousal joinder required to convey or encumber a homestead—both spouses must execute and acknowledge the same instrument (Neb. Rev. Stat. § 40-104); dower and curtesy were abolished (Neb. Rev. Stat. § 30-2312).",
+      "transferTaxNote": "Documentary Stamp Tax of $2.25 per $1,000 (or fraction thereof) of value (Neb. Rev. Stat. § 76-901), accompanied by Form 521 Real Estate Transfer Statement for recording.",
+      "recordingOffice": "County Register of Deeds",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "24 hours' advance notice required before non-emergency entry at reasonable times (Neb. Rev. Stat. § 76-1423).",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction statute; local rent control is not authorized.",
+      "depositTrustOrInterestRule": "Security deposit capped at 1 month's rent (plus up to 0.25 month pet deposit; Neb. Rev. Stat. § 76-1416); no statutory trust-account segregation or interest requirement.",
+      "shortTermRentalNote": "State law prohibits counties and municipalities from banning short-term rentals solely based on STR classification, though local health, safety, zoning, and lodging-tax ordinances remain enforceable (Neb. Rev. Stat. § 18-1758, § 23-187)."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "both",
+      "foreclosureType": "both",
+      "sellerDisclosureStatute": "Nebraska Seller Property Condition Disclosure Act (Neb. Rev. Stat. § 76-2,120) requires written disclosure for residential real property sales, plus Sanitary and Improvement District (SID) disclosure where applicable (§ 31-727.03).",
+      "attorneyReviewPeriod": "No statutory or customary attorney review period.",
+      "landContractProtectionNote": "Nebraska generally treats installment land contracts as equitable mortgages; upon default, sellers typically must pursue judicial foreclosure rather than strict forfeiture unless the buyer's equity is minimal and forfeiture is equitable."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "No mandatory preliminary notice for subcontractors or suppliers to preserve lien rights, though claimants may record a Notice of Right to Assert a Lien and owners may record a Notice of Commencement (Neb. Rev. Stat. § 52-135, § 52-145).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Nebraska Construction Lien Act (Neb. Rev. Stat. § 52-125 et seq.)",
+      "contractorLicenseAndDepositRule": "Contractors must register with the Nebraska Department of Labor under the Contractor Registration Act (Neb. Rev. Stat. § 48-2101 et seq.) with proof of workers' compensation and liability insurance; no statutory deposit cap."
+    }
+  },
+  "OH": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Ohio retains statutory dower (ORC § 2103.02): a non-owner spouse holds an inchoate one-third life estate in real property owned during marriage and must join in the deed or mortgage to release dower.",
+      "transferTaxNote": "County Real Property Conveyance Fee of $1.00 per $1,000 mandatory plus up to $3.00 per $1,000 permissive county tax (totaling $1.00–$4.00 per $1,000 depending on county; ORC § 319.54, § 322.02), plus DTE 100 Conveyance Fee Statement.",
+      "recordingOffice": "County Recorder (with prior transfer endorsement by County Auditor)",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "Reasonable notice required before non-emergency entry at reasonable times; 24 hours is presumed reasonable by statute (ORC § 5321.04(A)(8)).",
+      "rentControlOrJustCause": "Statewide preemption bars local rent control (ORC § 5321.20); no statewide just-cause eviction mandate, though Columbus, Cleveland, and Cincinnati enforce local pay-to-stay and tenant-notice ordinances.",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits and no trust-account segregation requirement, but deposits exceeding the greater of $50 or 1 month's rent held for 6+ months accrue 5% annual interest on the excess amount (ORC § 5321.16(A)).",
+      "shortTermRentalNote": "No statewide STR preemption; municipalities regulate short-term rentals via local zoning, registration, and transient occupancy taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "Ohio Residential Property Disclosure Act (ORC § 5302.30) requires the state-prescribed Residential Property Disclosure Form for 1-to-4-unit residential transfers.",
+      "attorneyReviewPeriod": "No statutory or customary attorney review period.",
+      "landContractProtectionNote": "Ohio Land Installment Contracts Act (ORC ch. 5313) mandates written disclosures, recording within 20 days, a 30-day default notice, and judicial foreclosure (rather than forfeiture) if the vendee has paid for 5 or more years or paid 20% or more of the purchase price (ORC § 5313.07)."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "If the owner records a Notice of Commencement (ORC § 1311.04), subcontractors and suppliers must serve a Notice of Furnishing within 21 days of first performing work or delivering materials (ORC § 1311.05); residential home construction projects carry special payment-in-full owner protections (ORC § 1311.011).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Ohio Mechanic's Lien Statute (ORC ch. 1311)",
+      "contractorLicenseAndDepositRule": "No statewide general residential contractor license (commercial specialty trades licensed via OCILB under ORC ch. 4740; local municipal licensing common); Home Construction Service Suppliers Act (ORC ch. 4722) requires written contracts over $25,000 and limits initial down payments to 10% (75% for special-order materials)."
+    }
+  },
+  "SD": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Strict spousal joinder required to convey or encumber a homestead—both spouses must concur in and sign the same joint instrument (SDCL § 43-31-17); dower and curtesy are abolished (SDCL § 25-2-9).",
+      "transferTaxNote": "Real Estate Transfer Fee of $0.50 per $500 (0.10%) of value (SDCL § 43-4-21), accompanied by a Certificate of Real Estate Value (SDCL § 7-9-7).",
+      "recordingOffice": "County Register of Deeds",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "24 hours' advance notice required before non-emergency entry at reasonable times unless otherwise agreed in the lease (SDCL § 43-32-32).",
+      "rentControlOrJustCause": "Statewide preemption bars local rent control (SDCL § 6-1-13); no statewide just-cause eviction mandate.",
+      "depositTrustOrInterestRule": "Security deposit capped at 1 month's rent (unless special conditions pose a danger to maintenance of the premises; SDCL § 43-32-6.1); no statutory trust-account segregation or interest requirement.",
+      "shortTermRentalNote": "No statewide STR preemption; counties and municipalities regulate STRs through local zoning, permits, and state/local sales and tourism taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "both",
+      "foreclosureType": "both",
+      "sellerDisclosureStatute": "South Dakota Property Condition Disclosure Statute (SDCL § 43-4-37 to § 43-4-44) requires a detailed statutory Seller's Property Condition Disclosure Statement for residential transfers.",
+      "attorneyReviewPeriod": "No statutory or customary attorney review period.",
+      "landContractProtectionNote": "Foreclosure of an installment real estate contract requires a judicial action under SDCL ch. 21-50, in which the court sets an equitable cure period (minimum 10 days) before strict foreclosure takes effect."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "If the owner or general contractor files and posts a Notice of Project Commencement (SDCL § 44-9-50), sub-tier subcontractors and suppliers must serve a Notice of Furnishing Labor or Materials within 60 days after last furnishing (SDCL § 44-9-53).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "South Dakota Mechanic's and Materialmen's Lien Statute (SDCL ch. 44-9)",
+      "contractorLicenseAndDepositRule": "No statewide general contractor license (contractors must hold a South Dakota Contractor's Excise Tax license from the Department of Revenue under SDCL ch. 10-46A; local municipal licensing applies); no statutory deposit cap."
+    }
+  },
+  "WI": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Wisconsin is a Marital Property (community property) state (Wis. Stat. ch. 766); strict spousal joinder is required to convey or encumber a homestead regardless of title (Wis. Stat. § 706.02(1)(f)), and marital property classification affects non-homestead conveyances.",
+      "transferTaxNote": "Real Estate Transfer Fee of $3.00 per $1,000 (0.30%) of value (Wis. Stat. § 77.22), accompanied by an electronic Wisconsin Real Estate Transfer Return (eRETR).",
+      "recordingOffice": "County Register of Deeds",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "At least 12 hours' advance notice required before non-emergency entry at reasonable times (Wis. Stat. § 704.05(2); Wis. Admin. Code § ATCP 134.09(2)).",
+      "rentControlOrJustCause": "Statewide preemption bars local rent control and local eviction-moratorium ordinances (Wis. Stat. § 66.1015); no statewide just-cause eviction mandate.",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits and no statewide trust-account or interest requirement; strict itemized return within 21 days and nonstandard rental provision disclosure rules apply under Wis. Admin. Code § ATCP 134.06.",
+      "shortTermRentalNote": "State law prohibits municipalities from banning short-term rentals of 7 consecutive days or longer (Wis. Stat. § 66.1014), though municipalities may cap total annual rental days at 180 days and require local permits plus state tourist rooming house licensing."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "Wisconsin Real Estate Condition Report Statute (Wis. Stat. ch. 709, § 709.02) requires a statutory Real Estate Condition Report for 1-to-4-unit residential transfers.",
+      "attorneyReviewPeriod": "No statutory attorney review period; transactions customarily use state-approved WB-11 Residential Offer to Purchase forms issued by the Department of Safety and Professional Services (DSPS).",
+      "landContractProtectionNote": "No non-judicial forfeiture; upon default under a land contract, the vendor must file a judicial strict foreclosure action (Wis. Stat. § 846.30), in which the court sets a minimum 7-working-day redemption period (often 30–90+ days equitably) before title reverts."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Prime contractors on 1-to-4-family residential projects must include a statutory Identification Notice in the written contract (or serve within 10 days of first work; Wis. Stat. § 779.02(2)(a)); subcontractors and suppliers must serve a 60-day Identification Notice within 60 days of first furnishing (§ 779.02(2)(b)), and all claimants must serve a 30-day Notice of Intent to File Lien before filing (§ 779.06(2)).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Wisconsin Construction Lien Law (Wis. Stat. ch. 779, subch. I)",
+      "contractorLicenseAndDepositRule": "One- and two-family dwelling contractors must hold a state Dwelling Contractor Credential and Dwelling Contractor Qualifier certification from DSPS (Wis. Stat. § 101.654); Home Improvement Practices rule (Wis. Admin. Code ch. ATCP 110) regulates contracts and disclosures with no fixed statutory deposit cap."
+    }
+  }
+}

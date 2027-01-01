@@ -12,6 +12,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, '..');
 const STATES_DIR = path.join(ROOT, 'data-sources', 'states');
+const RE_QUIRKS_DIR = path.join(ROOT, 'data-sources', 'real-estate-quirks');
 const OUT_PATH = path.join(ROOT, 'public', 'data', 'state-law.json');
 
 export const EXPECTED_STATE_CODES = [
@@ -149,6 +150,18 @@ export function buildStateLawBundle() {
   const states = [];
   const allErrors = [];
 
+  // Load regional 51-state real estate quirk profiles if present
+  const reQuirksByCode = new Map();
+  if (fs.existsSync(RE_QUIRKS_DIR)) {
+    const quirkFiles = fs.readdirSync(RE_QUIRKS_DIR).filter((f) => f.endsWith('.json')).sort();
+    for (const qf of quirkFiles) {
+      const parsed = JSON.parse(fs.readFileSync(path.join(RE_QUIRKS_DIR, qf), 'utf8'));
+      for (const [stCode, quirkObj] of Object.entries(parsed)) {
+        reQuirksByCode.set(stCode.toUpperCase(), quirkObj);
+      }
+    }
+  }
+
   for (const code of EXPECTED_STATE_CODES) {
     const filePath = path.join(STATES_DIR, `${code}.json`);
     if (!fs.existsSync(filePath)) {
@@ -157,6 +170,9 @@ export function buildStateLawBundle() {
     }
     try {
       const parsed = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+      if (reQuirksByCode.has(code)) {
+        parsed.realEstateQuirks = reQuirksByCode.get(code);
+      }
       const errs = validateStateProfile(parsed, code);
       if (errs.length > 0) {
         allErrors.push(...errs);

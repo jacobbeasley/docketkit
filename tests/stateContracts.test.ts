@@ -25,20 +25,21 @@ beforeAll(() => {
 });
 
 describe('51-Jurisdiction Personal & Business Contract Template KB', () => {
-  it('includes 44+ comprehensive personal and business contract templates across all major categories', () => {
-    expect(templatesDs.templates.length).toBeGreaterThanOrEqual(44);
+  it('includes 68+ comprehensive personal and business contract templates across all major categories (incl. 29 real estate templates)', () => {
+    expect(templatesDs.templates.length).toBeGreaterThanOrEqual(68);
     expect(statesDs.states.length).toBe(51);
+    expect(statesDs.states.every((s) => Boolean(s.realEstateQuirks))).toBe(true);
 
     const personal = templatesDs.templates.filter((t) => t.audience === 'personal');
     const business = templatesDs.templates.filter(
       (t) => (t.audience ?? 'business') === 'business' || t.audience === 'both'
     );
-    expect(personal.length).toBeGreaterThanOrEqual(21);
-    expect(business.length).toBeGreaterThanOrEqual(24);
+    expect(personal.length).toBeGreaterThanOrEqual(31);
+    expect(business.length).toBeGreaterThanOrEqual(34);
 
     const ids = new Set(templatesDs.templates.map((t) => t.id));
     const requiredCoreIds = [
-      // Personal Real Estate
+      // Real Estate (29 templates: Residential, Commercial, Deeds, Financing & Construction)
       'tpl-residential-lease',
       'tpl-residential-sublease',
       'tpl-roommate-agreement',
@@ -46,6 +47,28 @@ describe('51-Jurisdiction Personal & Business Contract Template KB', () => {
       'tpl-eviction-notice-pay-or-quit',
       'tpl-real-estate-purchase-offer',
       'tpl-quitclaim-deed',
+      'tpl-commercial-lease-agreement',
+      'tpl-commercial-sublease-agreement',
+      'tpl-lease-amendment-extension',
+      'tpl-short-term-vacation-rental',
+      'tpl-property-management-agreement',
+      'tpl-rental-application-screening',
+      'tpl-notice-to-enter-premises',
+      'tpl-security-deposit-itemization',
+      'tpl-general-warranty-deed',
+      'tpl-special-warranty-deed',
+      'tpl-commercial-real-estate-psa',
+      'tpl-rent-to-own-lease-option',
+      'tpl-seller-financing-land-contract',
+      'tpl-co-ownership-tic-agreement',
+      'tpl-easement-and-right-of-way',
+      'tpl-residential-construction-remodel',
+      'tpl-private-mortgage-deed-of-trust',
+      'tpl-month-to-month-rental',
+      'tpl-move-in-out-inspection-checklist',
+      'tpl-residential-pet-addendum',
+      'tpl-purchase-counteroffer-repair-addendum',
+      'tpl-buyer-broker-representation-agreement',
       // Personal Finance & Sales
       'tpl-personal-loan-agreement',
       'tpl-promissory-note',
@@ -221,5 +244,32 @@ describe('51-Jurisdiction Personal & Business Contract Template KB', () => {
     expect(toolRes.stateComplianceAlerts.some((a) => /New York Residential Lease Law/i.test(a))).toBe(true);
     expect(toolRes.renderedMarkdown).toContain('Empire Holdings LLC');
     expect(toolRes.renderedMarkdown).toContain('State-Specific Statutory Addendum — New York (NY)');
+  });
+
+  it('injects accurate per-state real estate quirks for deeds (FL 2-witness), mortgages (TX Deed of Trust), sales (NY PCDA), and construction (CA statutory lien waivers)', () => {
+    const fl = statesDs.states.find((s) => s.stateCode === 'FL')!;
+    const tx = statesDs.states.find((s) => s.stateCode === 'TX')!;
+    const ny = statesDs.states.find((s) => s.stateCode === 'NY')!;
+    const ca = statesDs.states.find((s) => s.stateCode === 'CA')!;
+
+    const deedTpl = templatesDs.templates.find((t) => t.id === 'tpl-general-warranty-deed')!;
+    const flDeed = assembleStateSpecificContract(deedTpl, fl);
+    expect(flDeed.renderedMarkdown).toMatch(/2 subscribing witness/i);
+    expect(flDeed.renderedMarkdown).toMatch(/homestead/i);
+
+    const mtgTpl = templatesDs.templates.find((t) => t.id === 'tpl-private-mortgage-deed-of-trust')!;
+    const txMtg = assembleStateSpecificContract(mtgTpl, tx);
+    expect(txMtg.renderedMarkdown).toMatch(/DEED OF TRUST/i);
+    expect(txMtg.renderedMarkdown).toMatch(/non judicial/i);
+
+    const psaTpl = templatesDs.templates.find((t) => t.id === 'tpl-commercial-real-estate-psa')!;
+    const nyPsa = assembleStateSpecificContract(psaTpl, ny);
+    expect(nyPsa.renderedMarkdown).toMatch(/attorney/i);
+    expect(nyPsa.renderedMarkdown).toMatch(/PCDA|Property Condition Disclosure/i);
+
+    const constrTpl = templatesDs.templates.find((t) => t.id === 'tpl-residential-construction-remodel')!;
+    const caConstr = assembleStateSpecificContract(constrTpl, ca);
+    expect(caConstr.renderedMarkdown).toMatch(/mandates statutory lien waiver forms/i);
+    expect(caConstr.renderedMarkdown).toMatch(/8132|7159|1,000|10%/i);
   });
 });

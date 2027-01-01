@@ -1,0 +1,1128 @@
+[
+  {
+    "id": "tpl-general-warranty-deed",
+    "kind": "template",
+    "audience": "both",
+    "title": "General Warranty Deed",
+    "category": "real_estate",
+    "aliases": [
+      "Full Warranty Deed",
+      "Statutory Warranty Deed",
+      "Real Property Conveyance Deed",
+      "Fee Simple Warranty Deed"
+    ],
+    "summary": "Clean-room General Warranty Deed conveying fee simple title to real property with the fullest set of traditional title covenants—seisin, right to convey, freedom from encumbrances, quiet enjoyment, general warranty against all lawful claims, and further assurances—complete with recording header, vesting, homestead/spousal joinder, and notarial acknowledgment.",
+    "stateClauseHooks": [
+      "governing_law",
+      "real_estate_deed_recording",
+      "community_property"
+    ],
+    "notarizationOrWitnessNote": "A General Warranty Deed MUST be signed by the Grantor(s) and formally acknowledged before a Notary Public (and witnessed by one or two subscribing witnesses in states such as Florida, Georgia, South Carolina, Connecticut, or Louisiana) to be eligible for county land-records recording.",
+    "variables": [
+      {
+        "key": "execution_date",
+        "label": "Execution Date",
+        "placeholder": "June 15, 2026",
+        "required": true,
+        "helpText": "Date the Grantor executes this General Warranty Deed."
+      },
+      {
+        "key": "preparer_name_address",
+        "label": "Instrument Prepared By",
+        "placeholder": "Alex Rivera, Esq., 200 Main Street, Suite 400, Austin, TX 78701",
+        "required": true,
+        "helpText": "Name and mailing address of the attorney or party who prepared the deed (required for recording in most states)."
+      },
+      {
+        "key": "return_recording_to",
+        "label": "After Recording Return To",
+        "placeholder": "Jordan & Taylor Ellis, 842 Cedar Ridge Lane, Austin, TX 78704",
+        "required": true,
+        "helpText": "Name and address where the county recorder should mail the recorded deed and future tax bills."
+      },
+      {
+        "key": "tax_parcel_id",
+        "label": "Assessor's Parcel Number (APN)",
+        "placeholder": "APN 04-1829-0042-0000",
+        "required": true,
+        "helpText": "County tax parcel or folio identification number for the real property."
+      },
+      {
+        "key": "grantor_name",
+        "label": "Grantor Full Legal Name(s)",
+        "placeholder": "Morgan Lee Vance and Casey Ann Vance",
+        "required": true,
+        "helpText": "Exact legal name(s) of the current owner(s) conveying title, matching the prior recorded deed."
+      },
+      {
+        "key": "grantor_marital_status",
+        "label": "Grantor Marital Status",
+        "placeholder": "a married couple (or 'an unmarried individual')",
+        "required": true,
+        "helpText": "Marital status of the Grantor(s) for homestead, dower/curtesy, and community property compliance."
+      },
+      {
+        "key": "grantor_address",
+        "label": "Grantor Mailing Address",
+        "placeholder": "1150 Willow Creek Drive, Dallas, TX 75201",
+        "required": true,
+        "helpText": "Current mailing address of the Grantor(s)."
+      },
+      {
+        "key": "grantee_name",
+        "label": "Grantee Full Legal Name(s)",
+        "placeholder": "Jordan Ellis and Taylor Ellis",
+        "required": true,
+        "helpText": "Full legal name(s) of the buyer(s) or recipient(s) taking title."
+      },
+      {
+        "key": "grantee_vesting",
+        "label": "Manner of Taking Title (Vesting)",
+        "placeholder": "as joint tenants with right of survivorship (or 'as community property', 'as tenants in common', 'as sole and separate property')",
+        "required": true,
+        "helpText": "Exact form of title vesting desired by the Grantee(s)."
+      },
+      {
+        "key": "grantee_address",
+        "label": "Grantee Mailing Address",
+        "placeholder": "842 Cedar Ridge Lane, Austin, TX 78704",
+        "required": true,
+        "helpText": "Mailing address of the Grantee(s) for official notices and tax statements."
+      },
+      {
+        "key": "consideration_amount",
+        "label": "Consideration Amount",
+        "placeholder": "$485,000.00 (or '$10.00 and other good and valuable consideration')",
+        "required": true,
+        "helpText": "Purchase price or nominal consideration stated on the face of the deed (check state transfer-tax disclosure rules)."
+      },
+      {
+        "key": "property_street_address",
+        "label": "Property Street Address",
+        "placeholder": "842 Cedar Ridge Lane, Austin, TX 78704",
+        "required": true,
+        "helpText": "Common street address of the real property being conveyed."
+      },
+      {
+        "key": "county_and_state",
+        "label": "County and State of Property",
+        "placeholder": "Travis County, Texas",
+        "required": true,
+        "helpText": "County and state where the real property is situated and where the deed will be recorded."
+      },
+      {
+        "key": "legal_description",
+        "label": "Full Legal Description",
+        "placeholder": "Lot 14, Block B, Cedar Ridge Subdivision, Section 2, according to the plat recorded in Volume 88, Page 112, Plat Records of Travis County, Texas.",
+        "required": true,
+        "helpText": "Complete metes-and-bounds or lot-and-block legal description copied verbatim from the prior deed or title commitment."
+      },
+      {
+        "key": "permitted_exceptions",
+        "label": "Permitted Encumbrances & Exceptions",
+        "placeholder": "General real property taxes for the current year not yet due and payable; recorded utility easements, covenants, conditions, and restrictions of record; and applicable zoning ordinances.",
+        "required": true,
+        "helpText": "Specific title exceptions excluded from the Grantor's warranty."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Texas",
+        "required": true,
+        "helpText": "State in which the real property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "County recorders enforce strict formatting requirements—including top-page recording margins (often 2 to 3 inches on page 1), minimum font sizes, preparer statements, and transfer-tax affidavits or preliminary change-of-ownership reports.",
+      "In community-property and homestead states, a non-titled spouse must typically join in executing the deed to validly convey marital or homestead real estate.",
+      "States such as Florida, Georgia, South Carolina, and Connecticut require subscribing witnesses in addition to notarization; several states also prescribe statutory short-form warranty wording."
+    ],
+    "templateMarkdown": "# GENERAL WARRANTY DEED\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Real property deeds are subject to strict state statutory wording, county margin/formatting rules, transfer taxes, and title-insurance requirements. Have a licensed real estate attorney or title company in {{governing_state}} review this instrument prior to execution and recording.\n\n**Recording Requested By / Prepared By:** {{preparer_name_address}}  \n**After Recording Return To & Send Tax Statements To:** {{return_recording_to}}  \n**Assessor's Parcel Number (APN):** {{tax_parcel_id}}\n\n---\n\n## 1. Parties & Recording Information\nThis General Warranty Deed (\"Deed\") is made and executed on **{{execution_date}}**, by and between:\n\n- **Grantor:** {{grantor_name}}, {{grantor_marital_status}}, whose mailing address is {{grantor_address}} (\"Grantor\"); and\n- **Grantee:** {{grantee_name}}, taking title **{{grantee_vesting}}**, whose mailing address is {{grantee_address}} (\"Grantee\").\n\nThe terms \"Grantor\" and \"Grantee\" include their respective heirs, personal representatives, successors, and assigns where the context permits or requires.\n\n## 2. Consideration & Conveyance (Granting Clause)\nFor and in consideration of the sum of **{{consideration_amount}}**, and other good and valuable consideration, the receipt and legal sufficiency of which are hereby acknowledged, Grantor does hereby **GRANT, BARGAIN, SELL, CONVEY, AND WARRANT** unto Grantee, Grantee's heirs, successors, and assigns forever, all of Grantor's right, title, and interest in and to the real property described in Section 3 below.\n\n## 3. Property Description & Appurtenances\nThe real property conveyed by this Deed is situated in **{{county_and_state}}**, commonly known as **{{property_street_address}}** (Tax Parcel ID: **{{tax_parcel_id}}**), and more particularly described as follows (the \"Property\"):\n\n> {{legal_description}}\n\nTOGETHER WITH all buildings, improvements, fixtures, tenements, hereditaments, easements, rights-of-way, water and mineral rights (unless previously severed of record), and appurtenances thereto belonging or in anywise appertaining, and all estate, right, title, interest, claim, and demand whatsoever of Grantor, either in law or in equity, in and to the Property.\n\n## 4. Vesting & Habendum Clause\nTO HAVE AND TO HOLD the Property, together with all improvements and appurtenances, unto Grantee, **{{grantee_vesting}}**, and unto Grantee's heirs, successors, and assigns in fee simple forever.\n\n## 5. General Covenants of Title & Warranty\nGrantor, for Grantor and Grantor's heirs, executors, administrators, successors, and assigns, hereby covenants with Grantee and Grantee's heirs, successors, and assigns that:\n\n1. **Covenant of Seisin:** Grantor is lawfully seized of an indefeasible estate in fee simple in and to the Property;\n2. **Right to Convey:** Grantor has good right, full power, and lawful authority to grant, sell, and convey the Property in the manner set forth herein;\n3. **Freedom from Encumbrances:** The Property is free and clear of all liens, mortgages, judgments, taxes, assessments, and other encumbrances, except solely for the Permitted Exceptions listed in Section 6;\n4. **Quiet Enjoyment:** Grantee shall quietly and peaceably possess and enjoy the Property without lawful interruption or eviction by any person claiming paramount title;\n5. **General Warranty:** Grantor shall forever **WARRANT AND DEFEND** the title to the Property unto Grantee and Grantee's heirs, successors, and assigns against the lawful claims and demands of all persons whomsoever, whether arising prior to or during Grantor's period of ownership, subject only to Section 6; and\n6. **Further Assurances:** Grantor will execute and deliver such further reasonable instruments as may be necessary to perfect or confirm the title hereby conveyed.\n\n## 6. Permitted Exceptions & Tax Proration\nThis conveyance and the warranties set forth in Section 5 are made expressly subject to the following Permitted Exceptions: **{{permitted_exceptions}}**. Real property taxes and assessments for the current tax year are assumed or prorated between Grantor and Grantee as agreed at closing, and Grantee assumes payment of all taxes and assessments becoming due after the date of closing.\n\n## 7. Homestead, Spousal Joinder & Community Property\nGrantor represents that Grantor's marital status is accurately stated in Section 1 as **{{grantor_marital_status}}**. If the Property constitutes marital, community, or homestead property under the laws of **{{governing_state}}**, any spouse executing this Deed joins herein for the purpose of conveying all community, homestead, dower, curtesy, or statutory marital rights in and to the Property.\n\n## 8. Governing Law & Recording Compliance\nThis Deed shall be construed, interpreted, and enforced in accordance with the real property laws of the State of **{{governing_state}}**. If any non-material clerical recital fails to conform to local recording practice, the substantive conveyance and warranties herein shall remain in full force and effect.\n\n## 9. Execution, Witnessing & Notarial Acknowledgment\nIN WITNESS WHEREOF, Grantor has executed this General Warranty Deed on **{{execution_date}}**.\n\n**Grantor Signature(s):**\n\nSignature: ___________________________________  Date: _______________  \nPrinted Name: {{grantor_name}}\n\nSignature (Co-Grantor / Spouse, if applicable): ___________________________  Date: _______________  \nPrinted Name: ___________________________________\n\n**Subscribing Witnesses (where required by state law):**\n1. Witness Signature: ___________________________  Printed Name: ___________________________\n2. Witness Signature: ___________________________  Printed Name: ___________________________\n\n---\n\n### NOTARIAL ACKNOWLEDGMENT\n\nState of {{governing_state}}  \nCounty of ___________________________\n\nOn this ____ day of ________________, 20____, before me, the undersigned Notary Public, personally appeared **{{grantor_name}}**, known to me (or satisfactorily proven on the basis of satisfactory evidence) to be the person(s) whose name(s) is/are subscribed to this General Warranty Deed, and acknowledged that they executed the same for the purposes and consideration therein expressed.\n\nNotary Public Signature: ___________________________________  \nMy Commission Expires: ___________________________________  \n[NOTARIAL SEAL]\n"
+  },
+  {
+    "id": "tpl-special-warranty-deed",
+    "kind": "template",
+    "audience": "both",
+    "title": "Special (Limited) Warranty Deed",
+    "category": "real_estate",
+    "aliases": [
+      "Limited Warranty Deed",
+      "Bargain and Sale Deed with Covenant Against Grantor's Acts",
+      "Grant Deed",
+      "Commercial Special Warranty Deed"
+    ],
+    "summary": "Clean-room Special (Limited) Warranty Deed conveying fee simple title where the Grantor warrants title solely against defects, liens, or encumbrances arising by, through, or under the Grantor during the Grantor's period of ownership—widely used in commercial sales, entity transfers, trusts, and REO conveyances.",
+    "stateClauseHooks": [
+      "governing_law",
+      "real_estate_deed_recording"
+    ],
+    "notarizationOrWitnessNote": "Must be executed by an authorized signatory of the Grantor and notarized (plus subscribing witnesses in states that mandate witnesses for deed recording). Entity grantors (LLCs, corporations, trusts) should attach or maintain a corporate resolution or certificate of trust confirming signing authority.",
+    "variables": [
+      {
+        "key": "execution_date",
+        "label": "Execution Date",
+        "placeholder": "July 1, 2026",
+        "required": true,
+        "helpText": "Date this Special Warranty Deed is signed by Grantor."
+      },
+      {
+        "key": "preparer_name_address",
+        "label": "Instrument Prepared By",
+        "placeholder": "Samira Patel, Esq., 500 Peachtree Street NE, Suite 1200, Atlanta, GA 30308",
+        "required": true,
+        "helpText": "Name and address of the deed preparer required by county recording offices."
+      },
+      {
+        "key": "return_recording_to",
+        "label": "After Recording Return To",
+        "placeholder": "Northstar Holdings LLC, 900 Commerce Plaza, Atlanta, GA 30303",
+        "required": true,
+        "helpText": "Recipient name and address for the recorded deed and tax notices."
+      },
+      {
+        "key": "tax_parcel_id",
+        "label": "Assessor's Parcel Number (APN)",
+        "placeholder": "Parcel ID 14-0082-0005-019-4",
+        "required": true,
+        "helpText": "County tax parcel or map/lot identifier for the property."
+      },
+      {
+        "key": "grantor_name",
+        "label": "Grantor Legal Name",
+        "placeholder": "Summit Commercial Properties, LLC",
+        "required": true,
+        "helpText": "Exact legal name of the seller or entity conveying the property."
+      },
+      {
+        "key": "grantor_entity_type",
+        "label": "Grantor Legal Status / Entity Type",
+        "placeholder": "a Georgia limited liability company (or 'an individual', 'Trustee of the Smith Family Trust')",
+        "required": true,
+        "helpText": "Entity formation state and type, fiduciary capacity, or individual status."
+      },
+      {
+        "key": "grantor_address",
+        "label": "Grantor Mailing Address",
+        "placeholder": "1200 Piedmont Ave, Suite 300, Atlanta, GA 30309",
+        "required": true,
+        "helpText": "Principal business or mailing address of Grantor."
+      },
+      {
+        "key": "grantee_name",
+        "label": "Grantee Legal Name",
+        "placeholder": "Northstar Holdings LLC",
+        "required": true,
+        "helpText": "Exact legal name of the purchaser or recipient taking title."
+      },
+      {
+        "key": "grantee_vesting",
+        "label": "Grantee Vesting / Entity Status",
+        "placeholder": "a Delaware limited liability company, in fee simple",
+        "required": true,
+        "helpText": "How Grantee is taking title (entity status or co-ownership vesting)."
+      },
+      {
+        "key": "grantee_address",
+        "label": "Grantee Mailing Address",
+        "placeholder": "900 Commerce Plaza, Atlanta, GA 30303",
+        "required": true,
+        "helpText": "Official mailing address of Grantee."
+      },
+      {
+        "key": "consideration_amount",
+        "label": "Consideration Amount",
+        "placeholder": "$1,250,000.00 (or '$10.00 and other good and valuable consideration')",
+        "required": true,
+        "helpText": "Stated consideration for the conveyance."
+      },
+      {
+        "key": "property_street_address",
+        "label": "Property Street Address",
+        "placeholder": "2450 Industrial Parkway, Atlanta, GA 30340",
+        "required": true,
+        "helpText": "Common street address of the conveyed property."
+      },
+      {
+        "key": "county_and_state",
+        "label": "County and State of Property",
+        "placeholder": "Fulton County, Georgia",
+        "required": true,
+        "helpText": "County and state where the property is located."
+      },
+      {
+        "key": "legal_description",
+        "label": "Full Legal Description",
+        "placeholder": "All that tract or parcel of land lying and being in Land Lot 82 of the 14th District, Fulton County, Georgia, designated as Tract 3 on Plat Book 214, Page 47.",
+        "required": true,
+        "helpText": "Complete legal description matching the title commitment or survey."
+      },
+      {
+        "key": "permitted_exceptions",
+        "label": "Permitted Exceptions",
+        "placeholder": "Ad valorem taxes not yet due and payable; recorded easements, covenants, restrictions, and rights-of-way; existing tenant leases disclosed to Grantee; and matters shown on the current ALTA/NSPS survey.",
+        "required": true,
+        "helpText": "Encumbrances and title matters to which the conveyance is expressly subject."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Georgia",
+        "required": true,
+        "helpText": "State whose laws govern this deed."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Terminology varies by state: Ohio and Georgia commonly use 'Limited Warranty Deed,' New York and New Jersey use 'Bargain and Sale Deed with Covenant Against Grantor's Acts,' and California uses a statutory 'Grant Deed' with implied limited covenants.",
+      "Because a Special Warranty Deed does not cover title defects predating Grantor's ownership, Grantees should obtain an Owner's Policy of Title Insurance covering the full prior chain of title.",
+      "Verify state documentary stamp taxes, real estate transfer tax declarations, and non-resident withholding forms required at recording."
+    ],
+    "templateMarkdown": "# SPECIAL (LIMITED) WARRANTY DEED\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Special warranty deeds limit the Grantor's liability to claims arising during the Grantor's period of ownership and must comply with state statutory recording rules. Consult a licensed real estate attorney in {{governing_state}} before signing or recording.\n\n**Prepared By:** {{preparer_name_address}}  \n**After Recording Return To:** {{return_recording_to}}  \n**Assessor's Parcel Number (APN):** {{tax_parcel_id}}\n\n---\n\n## 1. Parties & Instrument Preparation\nThis Special (Limited) Warranty Deed (\"Deed\") is made effective as of **{{execution_date}}**, by and between:\n\n- **Grantor:** {{grantor_name}}, {{grantor_entity_type}}, having a mailing address at {{grantor_address}} (\"Grantor\"); and\n- **Grantee:** {{grantee_name}}, {{grantee_vesting}}, having a mailing address at {{grantee_address}} (\"Grantee\").\n\n## 2. Consideration & Grant of Title\nIn consideration of **{{consideration_amount}}**, and other good and valuable consideration paid by Grantee, the receipt and sufficiency of which are hereby acknowledged, Grantor does hereby **GRANT, BARGAIN, SELL, ALIEN, REMISE, RELEASE, AND CONVEY** unto Grantee, and Grantee's successors and assigns forever, all of Grantor's right, title, and interest in and to the real property described in Section 3.\n\n## 3. Property Description & Appurtenances\nThe real property conveyed hereby is located in **{{county_and_state}}**, commonly known as **{{property_street_address}}** (Tax Parcel ID: **{{tax_parcel_id}}**), and legally described as follows (the \"Property\"):\n\n> {{legal_description}}\n\nTOGETHER WITH all buildings, structures, fixtures, easements, rights-of-way, privileges, hereditaments, and appurtenances belonging or in anywise appertaining to the Property.\n\n## 4. Habendum & Vesting\nTO HAVE AND TO HOLD the Property, together with all appurtenances, unto Grantee, **{{grantee_vesting}}**, and Grantee's successors and assigns in fee simple forever, subject to the Permitted Exceptions set forth in Section 6.\n\n## 5. Special (Limited) Warranty of Title\nGrantor hereby covenants with Grantee, and Grantee's successors and assigns, that Grantor will **SPECIALLY WARRANT AND DEFEND** the title to the Property solely against the lawful claims and demands of all persons claiming **by, through, or under Grantor, and not otherwise**, subject to the Permitted Exceptions in Section 6. Specifically:\n\n1. Grantor warrants that Grantor has not done, suffered, or permitted any act, lien, encumbrance, or conveyance during Grantor's period of ownership that would impair title to the Property, except as disclosed in Section 6.\n2. **Exclusion of Prior Chain-of-Title Claims:** Grantor makes NO warranty, express or implied, against title defects, liens, encumbrances, or adverse claims that arose prior to Grantor's acquisition of title or through any person not claiming by, through, or under Grantor. Any statutory implied warranties inconsistent with this limited warranty are disclaimed to the fullest extent permitted by **{{governing_state}}** law.\n\n## 6. Permitted Encumbrances & As-Is Condition\nThis conveyance and the limited warranty in Section 5 are expressly subject to: **{{permitted_exceptions}}**. Except as expressly set forth in this Deed or in any surviving written purchase agreement between the parties, Grantee accepts the physical condition of the Property on an \"AS-IS, WHERE-IS\" basis.\n\n## 7. Authority of Grantor & Governing Law\nGrantor represents that the individual(s) executing this Deed on behalf of Grantor have been duly authorized to do so and that all necessary entity, trust, or corporate approvals have been obtained. This Deed shall be governed by and construed in accordance with the laws of the State of **{{governing_state}}**.\n\n## 8. Execution & Notarial Acknowledgment\nIN WITNESS WHEREOF, Grantor has caused this Special (Limited) Warranty Deed to be duly executed on **{{execution_date}}**.\n\n**Grantor:** {{grantor_name}} ({{grantor_entity_type}})\n\nBy: ___________________________________  Date: _______________  \nPrinted Name: ___________________________________  \nTitle / Capacity (if entity or trust): ___________________________________\n\n**Subscribing Witnesses (where required by state law):**\n1. Witness Signature: ___________________________  Printed Name: ___________________________\n2. Witness Signature: ___________________________  Printed Name: ___________________________\n\n---\n\n### NOTARIAL ACKNOWLEDGMENT\n\nState of {{governing_state}}  \nCounty of ___________________________\n\nOn this ____ day of ________________, 20____, before me, the undersigned Notary Public, personally appeared ___________________________________, personally known to me (or proved on the basis of satisfactory evidence) to be the person who executed this Special (Limited) Warranty Deed on behalf of **{{grantor_name}}**, and acknowledged that they executed the same voluntarily as the act and deed of Grantor for the purposes therein stated.\n\nNotary Public Signature: ___________________________________  \nMy Commission Expires: ___________________________________  \n[NOTARIAL SEAL]\n"
+  },
+  {
+    "id": "tpl-commercial-real-estate-psa",
+    "kind": "template",
+    "audience": "business",
+    "title": "Commercial Real Estate Purchase & Sale Agreement (PSA)",
+    "category": "real_estate",
+    "aliases": [
+      "Commercial Property Purchase Agreement",
+      "Commercial Real Estate Contract",
+      "CRE PSA",
+      "Commercial Building Sale Contract"
+    ],
+    "summary": "Comprehensive business-to-business Commercial Real Estate Purchase & Sale Agreement covering earnest money escrow, free-look due diligence period, ALTA title/survey review, Seller representations, as-is environmental disclaimers, closing deliverables and prorations, casualty/condemnation, liquidated damages, and jury trial waiver.",
+    "stateClauseHooks": [
+      "governing_law",
+      "real_estate_disclosure_closing",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "A Commercial PSA does not typically require notarization to be legally binding, though it must be in writing and signed by authorized officers or managers of both parties to satisfy the Statute of Frauds. The closing deed and assignments executed pursuant to this PSA will require notarization.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "August 1, 2026",
+        "required": true,
+        "helpText": "Date the PSA becomes effective upon execution by both parties."
+      },
+      {
+        "key": "seller_name",
+        "label": "Seller Legal Name",
+        "placeholder": "Crestview Industrial Holdings, LLC",
+        "required": true,
+        "helpText": "Full legal name and entity type of the commercial property seller."
+      },
+      {
+        "key": "seller_address",
+        "label": "Seller Notice Address",
+        "placeholder": "300 Market Street, Suite 900, Denver, CO 80202",
+        "required": true,
+        "helpText": "Official address for contractual notices to Seller."
+      },
+      {
+        "key": "buyer_name",
+        "label": "Buyer Legal Name",
+        "placeholder": "Front Range Logistics Fund IV, LP",
+        "required": true,
+        "helpText": "Full legal name and entity type of the commercial purchaser."
+      },
+      {
+        "key": "buyer_address",
+        "label": "Buyer Notice Address",
+        "placeholder": "1550 Wewatta Street, Floor 4, Denver, CO 80202",
+        "required": true,
+        "helpText": "Official address for contractual notices to Buyer."
+      },
+      {
+        "key": "property_address",
+        "label": "Commercial Property Address",
+        "placeholder": "4800 E. 48th Avenue, Denver, CO 80216",
+        "required": true,
+        "helpText": "Street address of the commercial real estate being sold."
+      },
+      {
+        "key": "legal_description_ref",
+        "label": "Legal Description / Exhibit Reference",
+        "placeholder": "Lot 2, Commerce Center Filing No. 3, City and County of Denver, Colorado (as more fully described on Exhibit A)",
+        "required": true,
+        "helpText": "Parcel identifier, legal description, or reference to attached Exhibit A."
+      },
+      {
+        "key": "purchase_price",
+        "label": "Purchase Price",
+        "placeholder": "$4,750,000.00",
+        "required": true,
+        "helpText": "Total gross purchase price for the commercial property."
+      },
+      {
+        "key": "earnest_money_deposit",
+        "label": "Earnest Money Deposit",
+        "placeholder": "$100,000.00 (deposited within 3 business days of Effective Date)",
+        "required": true,
+        "helpText": "Amount and timing of earnest money deposited into escrow."
+      },
+      {
+        "key": "escrow_agent_name",
+        "label": "Title Company / Escrow Agent",
+        "placeholder": "First National Commercial Title Insurance Company, Denver, CO",
+        "required": true,
+        "helpText": "Title and escrow company holding the earnest money and conducting closing."
+      },
+      {
+        "key": "due_diligence_days",
+        "label": "Due Diligence Period (Days)",
+        "placeholder": "45",
+        "required": true,
+        "helpText": "Calendar days from the Effective Date for Buyer's physical, environmental, and financial inspections."
+      },
+      {
+        "key": "title_objection_days",
+        "label": "Title & Survey Objection Deadline (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Calendar days from the Effective Date for Buyer to deliver written title or survey objections."
+      },
+      {
+        "key": "closing_date",
+        "label": "Target Closing Date",
+        "placeholder": "October 15, 2026 (or 30 days after expiration of Due Diligence Period)",
+        "required": true,
+        "helpText": "Scheduled date for transfer of title and funding of purchase price."
+      },
+      {
+        "key": "closing_cost_allocation",
+        "label": "Closing Cost Allocation",
+        "placeholder": "Seller pays owner's base title policy and transfer tax; Buyer pays lender's title policy, survey, and recording fees; escrow fees split 50/50",
+        "required": true,
+        "helpText": "Allocation of title insurance, transfer taxes, survey, and escrow charges."
+      },
+      {
+        "key": "broker_disclosure",
+        "label": "Brokerage Disclosure",
+        "placeholder": "Seller is represented by Apex Commercial Realty; Buyer is represented by Summit Advisors; commission paid by Seller per separate listing agreement",
+        "required": true,
+        "helpText": "Identification of any real estate brokers and who is responsible for brokerage commissions."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Colorado",
+        "required": true,
+        "helpText": "State where the commercial property is located."
+      },
+      {
+        "key": "venue_county",
+        "label": "Exclusive Venue County",
+        "placeholder": "City and County of Denver, Colorado",
+        "required": true,
+        "helpText": "County where state or federal courts have exclusive venue over disputes."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Enforceability of pre-dispute contractual jury trial waivers varies by state (e.g., generally unenforceable in California and Georgia state courts, but widely enforced in commercial agreements in New York, Texas, Illinois, and Delaware).",
+      "Commercial liquidated damages clauses (retaining earnest money upon Buyer default) must represent a reasonable pre-estimate of damages rather than a penalty; California Civil Code §§ 1675–1677 require specific separate initialing for certain real property liquidated damages clauses.",
+      "Commercial sales frequently require FIRPTA non-foreign status affidavits (26 U.S.C. § 1445), state transfer-tax declarations, tenant estoppel certificates, and Phase I Environmental Site Assessments (ASTM E1527-21) to establish CERCLA innocent-landowner defenses."
+    ],
+    "templateMarkdown": "# COMMERCIAL REAL ESTATE PURCHASE & SALE AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Commercial real estate acquisitions involve complex title, environmental, tax, zoning, and financing issues. Engage experienced commercial real estate counsel in {{governing_state}} before executing this Agreement.\n\nThis Commercial Real Estate Purchase & Sale Agreement (\"Agreement\") is entered into as of **{{effective_date}}** (the \"Effective Date\") by and between:\n\n- **Seller:** {{seller_name}}, with a notice address at {{seller_address}} (\"Seller\"); and\n- **Buyer:** {{buyer_name}}, with a notice address at {{buyer_address}} (\"Buyer\").\n\n## 1. Parties & Property Conveyed\nSubject to the terms and conditions of this Agreement, Seller agrees to sell and convey to Buyer, and Buyer agrees to purchase from Seller, all of Seller's right, title, and interest in and to the commercial real property located at **{{property_address}}**, legally described as **{{legal_description_ref}}** (the \"Land\"), together with: (a) all buildings, parking areas, and permanent improvements on the Land; (b) all appurtenant easements and rights-of-way; (c) all assignable tenant leases, security deposits, and service contracts approved by Buyer; and (d) all tangible personal property owned by Seller and used exclusively in operating the improvements (collectively, the \"Property\").\n\n## 2. Purchase Price & Earnest Money Escrow\nThe total purchase price for the Property is **{{purchase_price}}** (the \"Purchase Price\"). Buyer shall deposit **{{earnest_money_deposit}}** (the \"Earnest Money\") with **{{escrow_agent_name}}** (\"Escrow Agent\") to be held in an insured escrow account. At Closing, the Earnest Money shall be credited toward the Purchase Price, and Buyer shall pay the balance of the Purchase Price, adjusted for prorations under Section 7, by wire transfer of immediately available federal funds.\n\n## 3. Due Diligence & Inspection Period\nBuyer shall have **{{due_diligence_days}} calendar days** following the Effective Date (the \"Due Diligence Period\") to conduct, at Buyer's sole expense, physical inspections, Phase I environmental assessments, zoning reviews, financial audits, and tenant lease reviews. Within five (5) business days after the Effective Date, Seller shall deliver copies of existing rent rolls, leases, operating statements, surveys, title policies, and environmental reports in Seller's possession. Buyer shall maintain commercial general liability insurance during entry and indemnify Seller against physical damage or mechanics' liens caused by Buyer's inspectors. Prior to 5:00 p.m. local time on the last day of the Due Diligence Period, Buyer may terminate this Agreement for any reason or no reason by written notice to Seller and Escrow Agent, whereupon the Earnest Money shall be promptly refunded to Buyer. If Buyer does not timely terminate, the Earnest Money shall become non-refundable except upon Seller default, casualty/condemnation under Section 8, or failure of an express closing condition.\n\n## 4. Title Examination, Survey & Cure\nEscrow Agent shall issue a current commitment for an ALTA Owner's Policy of Title Insurance, and Buyer may obtain an updated ALTA/NSPS survey. Within **{{title_objection_days}} calendar days** after the Effective Date, Buyer may deliver written objections to any unpermitted title or survey exceptions. Seller shall have ten (10) business days to elect in writing whether to cure such objections prior to Closing; provided, however, that Seller shall be obligated to pay off and release all voluntary monetary liens (mortgages, deeds of trust, and tax liens) at Closing. If Seller declines to cure any non-monetary objection, Buyer may elect within five (5) business days either to terminate this Agreement and receive a full refund of the Earnest Money or to waive the objection and proceed to Closing.\n\n## 5. Seller Representations, Warranties & Covenants\nSeller represents and warrants to Buyer as of the Effective Date and as of Closing that: (a) Seller is duly organized, validly existing, and authorized to execute and perform this Agreement; (b) Seller is not a \"foreign person\" within the meaning of FIRPTA (26 U.S.C. § 1445); (c) Seller has received no written notice of pending condemnation, material zoning violations, or litigation materially affecting the Property that has not been disclosed to Buyer; and (d) the rent roll and lease copies delivered to Buyer are true and complete in all material respects. Between the Effective Date and Closing, Seller shall operate and maintain the Property in its ordinary course and shall not enter into new leases or materially modify existing leases without Buyer's prior written consent (not to be unreasonably withheld during the Due Diligence Period). Seller's representations shall survive Closing for nine (9) months.\n\n## 6. As-Is Condition & Environmental Disclaimers\nEXCEPT FOR THE EXPRESS REPRESENTATIONS IN SECTION 5 AND THE SPECIAL WARRANTIES OF TITLE IN THE CLOSING DEED, BUYER ACKNOWLEDGES THAT BUYER IS A SOPHISTICATED COMMERCIAL INVESTOR RELYING ON ITS OWN DUE DILIGENCE UNDER SECTION 3 AND IS PURCHASING THE PROPERTY IN ITS \"AS-IS, WHERE-IS, WITH ALL FAULTS\" CONDITION, WITHOUT IMPLIED WARRANTIES OF MERCHANTABILITY, HABITABILITY, OR FITNESS FOR A PARTICULAR PURPOSE, INCLUDING WITH RESPECT TO ENVIRONMENTAL OR HAZARDOUS MATERIALS CONDITIONS.\n\n## 7. Closing Date, Deliverables, Prorations & Costs\nClosing shall occur through Escrow Agent on **{{closing_date}}** (the \"Closing Date\"). At Closing, Seller shall deliver: (i) a duly executed and notarized Special Warranty Deed; (ii) a Bill of Sale for personal property; (iii) an Assignment and Assumption of Leases and Security Deposits; (iv) a FIRPTA Affidavit; and (v) a standard owner's title affidavit. Real estate taxes, collected rents, utility charges, and assumed operating contracts shall be prorated as of 11:59 p.m. on the day preceding Closing. Closing costs shall be allocated as follows: **{{closing_cost_allocation}}**.\n\n## 8. Risk of Loss, Casualty & Condemnation\nSeller bears the risk of loss until Closing. If, prior to Closing, the Property suffers fire or other casualty causing damage estimated to exceed five percent (5%) of the Purchase Price, or if any material portion of the Property becomes subject to eminent domain or condemnation proceedings, Buyer may terminate this Agreement within ten (10) business days of written notice and receive a full refund of the Earnest Money. If Buyer does not terminate (or if damage is 5% or less), the parties shall proceed to Closing and Seller shall assign all insurance proceeds or condemnation awards (plus credit any insurance deductible) to Buyer.\n\n## 9. Default, Liquidated Damages & Remedies\nIf Buyer defaults in its obligation to close after all conditions precedent are satisfied and fails to cure within five (5) business days after written notice, Seller's sole and exclusive remedy shall be to terminate this Agreement and receive the Earnest Money as agreed liquidated damages (not as a penalty), the parties acknowledging that actual damages are difficult to ascertain. If Seller defaults and fails to cure within five (5) business days after written notice, Buyer may elect either to: (a) terminate this Agreement, receive a full refund of the Earnest Money, and recover Buyer's documented third-party out-of-pocket due diligence expenses up to $50,000; or (b) seek specific performance of this Agreement.\n\n## 10. Brokerage, Assignment & Notices\n**Brokerage:** {{broker_disclosure}}. Each party shall indemnify the other against any claim for undisclosed brokerage commissions. Buyer may assign this Agreement at Closing to a single-purpose entity affiliated with or controlled by Buyer upon written notice to Seller, provided Buyer remains liable prior to Closing. All notices must be in writing and delivered by nationally recognized overnight courier, certified mail, or email with confirmed delivery to the addresses stated above.\n\n## 11. Governing Law, Venue & Jury Trial Waiver\nThis Agreement shall be governed by and construed under the laws of the State of **{{governing_state}}**, without regard to conflict-of-law principles. Any legal action arising out of this Agreement shall be brought exclusively in the state or federal courts located in **{{venue_county}}**. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, EACH PARTY KNOWINGLY, VOLUNTARILY, AND IRREVOCABLY WAIVES ANY RIGHT TO A TRIAL BY JURY IN ANY ACTION OR PROCEEDING ARISING OUT OF OR RELATING TO THIS AGREEMENT OR THE PROPERTY.\n\n## 12. Execution & Signatures\nThis Agreement may be executed in counterparts and by electronic signature, each of which shall be deemed an original. IN WITNESS WHEREOF, Seller and Buyer have executed this Commercial Real Estate Purchase & Sale Agreement as of **{{effective_date}}**.\n\n**Seller:** {{seller_name}}\nSignature: ___________________________________  Date: _______________  \nPrinted Name & Title: ___________________________________\n\n**Buyer:** {{buyer_name}}\nSignature: ___________________________________  Date: _______________  \nPrinted Name & Title: ___________________________________\n"
+  },
+  {
+    "id": "tpl-rent-to-own-lease-option",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Residential Lease with Option to Purchase (Rent-to-Own)",
+    "category": "real_estate",
+    "aliases": [
+      "Rent-to-Own Agreement",
+      "Lease-Option Contract",
+      "Residential Lease with Purchase Option",
+      "Lease to Own Home Agreement"
+    ],
+    "summary": "Balanced Residential Lease with Option to Purchase combining a fixed-term residential tenancy with an exclusive purchase option, clearly separating option consideration, monthly rent credits, exercise procedures, statutory residential disclosures, maintenance allocation, and consumer-protective default rules.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease",
+      "real_estate_disclosure_closing"
+    ],
+    "notarizationOrWitnessNote": "While the lease-option itself is enforceable when signed in writing, recording a short-form Memorandum of Option in the county land records (which requires notarized signatures by both parties) is strongly recommended to protect the Tenant-Buyer's purchase option against subsequent liens or sales.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "September 1, 2026",
+        "required": true,
+        "helpText": "Date this Lease with Option to Purchase is signed."
+      },
+      {
+        "key": "landlord_seller_name",
+        "label": "Landlord / Seller Full Legal Name(s)",
+        "placeholder": "Patricia Morales",
+        "required": true,
+        "helpText": "Legal name(s) of the property owner granting the lease and purchase option."
+      },
+      {
+        "key": "landlord_address",
+        "label": "Landlord / Seller Notice Address",
+        "placeholder": "720 Pinehurst Way, Raleigh, NC 27609",
+        "required": true,
+        "helpText": "Mailing address for rent, notices, and option exercise delivery."
+      },
+      {
+        "key": "tenant_buyer_name",
+        "label": "Tenant / Buyer Full Legal Name(s)",
+        "placeholder": "Devon Brooks and Jamie Brooks",
+        "required": true,
+        "helpText": "Full legal name(s) of the resident(s) holding the lease and purchase option."
+      },
+      {
+        "key": "property_address",
+        "label": "Residential Property Address",
+        "placeholder": "314 Oak Hollow Court, Raleigh, NC 27612",
+        "required": true,
+        "helpText": "Full street address of the residential property."
+      },
+      {
+        "key": "lease_start_date",
+        "label": "Lease Start Date",
+        "placeholder": "October 1, 2026",
+        "required": true,
+        "helpText": "Date Tenant-Buyer takes possession under the lease."
+      },
+      {
+        "key": "lease_end_date",
+        "label": "Lease End Date",
+        "placeholder": "September 30, 2028",
+        "required": true,
+        "helpText": "End date of the initial lease term."
+      },
+      {
+        "key": "monthly_rent",
+        "label": "Monthly Rent Amount",
+        "placeholder": "$2,400.00",
+        "required": true,
+        "helpText": "Total monthly rent due on the 1st of each month."
+      },
+      {
+        "key": "rent_credit_monthly",
+        "label": "Monthly Rent Credit Toward Purchase",
+        "placeholder": "$350.00 per timely monthly rent payment",
+        "required": true,
+        "helpText": "Portion of each timely rent payment credited toward the purchase price upon option exercise (enter '$0.00' if none)."
+      },
+      {
+        "key": "security_deposit",
+        "label": "Refundable Security Deposit",
+        "placeholder": "$2,400.00",
+        "required": true,
+        "helpText": "Refundable lease security deposit held separately from the option fee (must comply with state caps)."
+      },
+      {
+        "key": "option_consideration_fee",
+        "label": "Option Consideration Fee",
+        "placeholder": "$7,500.00",
+        "required": true,
+        "helpText": "Upfront consideration paid for the exclusive right to purchase, credited to the purchase price at closing."
+      },
+      {
+        "key": "option_purchase_price",
+        "label": "Option Purchase Price",
+        "placeholder": "$385,000.00",
+        "required": true,
+        "helpText": "Agreed purchase price (or appraisal formula) if Tenant-Buyer exercises the option."
+      },
+      {
+        "key": "option_expiration_date",
+        "label": "Option Expiration Date",
+        "placeholder": "August 31, 2028",
+        "required": true,
+        "helpText": "Final deadline by which Tenant-Buyer must deliver written notice exercising the option."
+      },
+      {
+        "key": "maintenance_responsibility",
+        "label": "Maintenance & Repair Allocation",
+        "placeholder": "Landlord remains responsible for structural, roof, HVAC, and statutory habitability repairs; Tenant handles routine upkeep, lawn care, and minor repairs under $150",
+        "required": true,
+        "helpText": "Division of maintenance duties (note: landlords generally cannot waive statutory habitability duties)."
+      },
+      {
+        "key": "closing_days_after_exercise",
+        "label": "Closing Timeline After Exercise (Days)",
+        "placeholder": "45",
+        "required": true,
+        "helpText": "Calendar days after delivery of the Option Exercise Notice to complete closing."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "North Carolina",
+        "required": true,
+        "helpText": "State where the residential property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Several states (including Texas under Tex. Prop. Code Ch. 5 Subch. D, North Carolina under N.C. Gen. Stat. Ch. 47G, and Maryland) heavily regulate residential lease-option agreements as executory contracts, requiring mandatory disclosures, title verification, and strict notice-and-cure protections.",
+      "Mortgage lenders often limit how much 'rent credit' can count toward a buyer's down payment (generally only the amount exceeding documented fair market rent).",
+      "Landlords cannot shift non-waivable statutory habitability obligations onto a residential tenant during the lease period."
+    ],
+    "templateMarkdown": "# RESIDENTIAL LEASE WITH OPTION TO PURCHASE (RENT-TO-OWN)\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Residential lease-option agreements are strictly regulated in many states (including statutory executory-contract rules, disclosures, and mortgage lender underwriting standards). Consult a licensed real estate attorney in {{governing_state}} before signing.\n\nThis Residential Lease with Option to Purchase (\"Agreement\") is made on **{{effective_date}}** by and between:\n\n- **Landlord / Seller:** {{landlord_seller_name}}, with a notice address at {{landlord_address}} (\"Landlord\"); and\n- **Tenant / Buyer:** {{tenant_buyer_name}} (\"Tenant\").\n\n## 1. Parties & Subject Property\nLandlord hereby leases to Tenant, and grants Tenant an exclusive option to purchase, the residential real property located at **{{property_address}}** (the \"Property\"), together with all existing fixtures and appliances. Tenant shall occupy the Property solely as a private residence and comply with all applicable HOA rules and local ordinances.\n\n## 2. Residential Lease Term, Rent & Security Deposit\nThe residential lease term commences on **{{lease_start_date}}** and ends on **{{lease_end_date}}** (the \"Lease Term\"). Tenant shall pay monthly rent of **{{monthly_rent}}** on the 1st day of each calendar month to Landlord at the address above (or via agreed electronic transfer). Upon signing, Tenant shall also pay a refundable Security Deposit of **{{security_deposit}}**, which Landlord shall hold and account for strictly in accordance with **{{governing_state}}** landlord-tenant statutes, separate from the Option Consideration described in Section 4.\n\n## 3. Grant of Exclusive Option to Purchase\nIn consideration of the Option Consideration Fee paid under Section 4 and Tenant's performance of this Agreement, Landlord grants Tenant the exclusive, irrevocable right and option (the \"Option\") to purchase the Property for the purchase price of **{{option_purchase_price}}** (the \"Purchase Price\"). The Option may be exercised at any time during the Lease Term on or before 5:00 p.m. local time on **{{option_expiration_date}}** (the \"Option Expiration Date\"). During the Option period, Landlord shall not sell, transfer, or further encumber the Property in a manner that impairs Tenant's ability to acquire marketable title.\n\n## 4. Option Consideration & Monthly Rent Credits\nUpon execution of this Agreement, Tenant shall pay Landlord an Option Consideration Fee of **{{option_consideration_fee}}**. In addition, for each month during the Lease Term in which Tenant pays monthly rent in full on or before the 5th day of the month, Landlord shall credit **{{rent_credit_monthly}}** toward the Purchase Price (collectively, the \"Rent Credits\"). If Tenant exercises the Option and closes the purchase, 100% of the Option Consideration Fee and all accrued Rent Credits shall be applied as a credit toward the Purchase Price at Closing (subject to any mortgage lender underwriting guidelines). If Tenant elects not to exercise the Option before the Option Expiration Date, the Option Consideration Fee and Rent Credits shall be retained by Landlord as consideration for keeping the Property off the market, except where refund is required due to Landlord's default, inability to deliver marketable title, or applicable **{{governing_state}}** statute.\n\n## 5. Manner of Exercising Option & Closing Procedure\nTo exercise the Option, Tenant must deliver written notice of exercise (\"Exercise Notice\") to Landlord on or before **{{option_expiration_date}}** via certified mail or personal delivery with signed receipt. Within **{{closing_days_after_exercise}} calendar days** after delivery of the Exercise Notice, the parties shall close the sale through a licensed title company or closing attorney in **{{governing_state}}**. At Closing, Landlord shall convey good, marketable, and insurable fee simple title by General Warranty Deed, free of all mortgages, tax liens, and monetary encumbrances not expressly assumed by Tenant. Real estate taxes, HOA dues, and rent shall be prorated as of the Closing Date.\n\n## 6. Title, Financing & Mandatory Residential Disclosures\nLandlord represents that Landlord holds fee simple title to the Property and shall disclose any existing mortgage or lien prior to signing. Tenant shall be responsible for obtaining purchase financing if needed, and Landlord agrees to cooperate reasonably with Tenant's lender, appraiser, and home inspector. Landlord shall provide all mandatory federal and **{{governing_state}}** residential disclosures—including the federal Lead-Based Paint Disclosure (for pre-1978 homes) and statutory Seller's Property Condition Disclosure—prior to execution of this Agreement.\n\n## 7. Maintenance, Repairs, Insurance & Improvements\n**Maintenance Allocation:** {{maintenance_responsibility}}. Nothing in this Section waives Landlord's non-waivable statutory duty to maintain the Property in habitable condition under **{{governing_state}}** law. Landlord shall maintain homeowner's hazard insurance on the structure; Tenant shall maintain renter's insurance covering Tenant's personal property and personal liability. Tenant shall not make structural alterations without Landlord's prior written consent.\n\n## 8. Default, Forfeiture Limitations & Non-Exercise\nIf Tenant fails to pay rent or materially breaches the lease provisions of this Agreement, Landlord must deliver written notice and any cure period required under **{{governing_state}}** landlord-tenant and option-contract statutes before terminating the tenancy or Option. No automatic forfeiture of Tenant's Option rights shall occur unless expressly permitted by **{{governing_state}}** law after expiration of statutory notice and cure periods. If Tenant does not exercise the Option by **{{option_expiration_date}}**, the Option shall expire, the lease shall continue through **{{lease_end_date}}**, and the Security Deposit shall be returned in accordance with state law.\n\n## 9. Memorandum of Option, Assignment & Governing Law\nAt Tenant's request and expense, Landlord agrees to execute a notarized short-form Memorandum of Option suitable for recording in the county land records to give public notice of Tenant's Option. Tenant may not assign this Lease or Option without Landlord's prior written consent, not to be unreasonably withheld. This Agreement is governed by the laws of the State of **{{governing_state}}**.\n\n## 10. Execution & Signatures\nIN WITNESS WHEREOF, the parties have executed this Residential Lease with Option to Purchase as of **{{effective_date}}**.\n\n**Landlord / Seller:**\nSignature: ___________________________________  Date: _______________  \nPrinted Name: {{landlord_seller_name}}\n\n**Tenant / Buyer:**\nSignature: ___________________________________  Date: _______________  \nPrinted Name: {{tenant_buyer_name}}\n"
+  },
+  {
+    "id": "tpl-seller-financing-land-contract",
+    "kind": "template",
+    "audience": "both",
+    "title": "Seller-Financed Real Estate Land Contract (Contract for Deed)",
+    "category": "real_estate",
+    "aliases": [
+      "Contract for Deed",
+      "Installment Land Contract",
+      "Bond for Deed",
+      "Owner-Financed Real Estate Contract"
+    ],
+    "summary": "Clean-room Seller-Financed Real Estate Land Contract (Contract for Deed) under which the Buyer takes possession and equitable title while paying the purchase price in installments directly to the Seller, including usury savings, underlying-mortgage safeguards, tax/insurance escrows, statutory cure and foreclosure/forfeiture compliance, and deed delivery upon payoff.",
+    "stateClauseHooks": [
+      "governing_law",
+      "usury_promissory",
+      "real_estate_disclosure_closing",
+      "real_estate_deed_recording"
+    ],
+    "notarizationOrWitnessNote": "A Land Contract (or a Memorandum of Land Contract) MUST be notarized (and witnessed where required by state law) and recorded in the county land records promptly after execution to protect the Buyer's equitable interest against subsequent liens, judgments, or transfers by the Seller.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "October 1, 2026",
+        "required": true,
+        "helpText": "Date this Land Contract is executed."
+      },
+      {
+        "key": "vendor_seller_name",
+        "label": "Seller (Vendor) Legal Name(s)",
+        "placeholder": "Robert & Elena Holloway",
+        "required": true,
+        "helpText": "Full legal name(s) of the property owner providing seller financing."
+      },
+      {
+        "key": "vendor_address",
+        "label": "Seller (Vendor) Notice Address",
+        "placeholder": "1400 Meadowbrook Lane, Columbus, OH 43215",
+        "required": true,
+        "helpText": "Address for installment payments and official notices to Seller."
+      },
+      {
+        "key": "vendee_buyer_name",
+        "label": "Buyer (Vendee) Legal Name(s)",
+        "placeholder": "Marcus Vance",
+        "required": true,
+        "helpText": "Full legal name(s) of the purchaser acquiring equitable title."
+      },
+      {
+        "key": "vendee_address",
+        "label": "Buyer (Vendee) Notice Address",
+        "placeholder": "612 Sycamore Avenue, Columbus, OH 43206",
+        "required": true,
+        "helpText": "Mailing address for official notices to Buyer."
+      },
+      {
+        "key": "property_address",
+        "label": "Property Street Address",
+        "placeholder": "612 Sycamore Avenue, Columbus, OH 43206",
+        "required": true,
+        "helpText": "Common street address of the property sold under this contract."
+      },
+      {
+        "key": "legal_description",
+        "label": "Full Legal Description",
+        "placeholder": "Lot 47 of the Sycamore Park Addition, City of Columbus, Franklin County, Ohio, as recorded in Plat Book 19, Page 204.",
+        "required": true,
+        "helpText": "Complete legal description required for recording."
+      },
+      {
+        "key": "purchase_price",
+        "label": "Total Purchase Price",
+        "placeholder": "$260,000.00",
+        "required": true,
+        "helpText": "Total agreed purchase price for the property."
+      },
+      {
+        "key": "down_payment",
+        "label": "Down Payment",
+        "placeholder": "$30,000.00",
+        "required": true,
+        "helpText": "Initial down payment paid by Buyer at contract execution."
+      },
+      {
+        "key": "financed_principal",
+        "label": "Financed Principal Balance",
+        "placeholder": "$230,000.00",
+        "required": true,
+        "helpText": "Principal balance financed by Seller (Purchase Price minus Down Payment)."
+      },
+      {
+        "key": "annual_interest_rate",
+        "label": "Annual Interest Rate (%)",
+        "placeholder": "6.75% per annum",
+        "required": true,
+        "helpText": "Fixed annual interest rate (must comply with state usury limits and IRS Applicable Federal Rate rules)."
+      },
+      {
+        "key": "monthly_payment",
+        "label": "Monthly Principal & Interest Payment",
+        "placeholder": "$1,491.78",
+        "required": true,
+        "helpText": "Regular monthly installment payment amount."
+      },
+      {
+        "key": "payment_start_date",
+        "label": "First Installment Due Date",
+        "placeholder": "November 1, 2026",
+        "required": true,
+        "helpText": "Date the first monthly installment is due."
+      },
+      {
+        "key": "balloon_or_maturity_date",
+        "label": "Final Maturity / Balloon Date",
+        "placeholder": "October 1, 2031 (5-year balloon, amortized over 30 years)",
+        "required": true,
+        "helpText": "Date on which all remaining unpaid principal and accrued interest become due in full."
+      },
+      {
+        "key": "grace_period_days",
+        "label": "Payment Grace Period (Days)",
+        "placeholder": "10",
+        "required": true,
+        "helpText": "Calendar days after a payment due date before a late fee applies."
+      },
+      {
+        "key": "cure_notice_days",
+        "label": "Default Notice & Cure Period (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Minimum days of written notice to cure a payment or performance default (must meet or exceed state statutory minimums)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Ohio",
+        "required": true,
+        "helpText": "State where the real property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Residential seller-financed land contracts may trigger federal Dodd-Frank / SAFE Act / Truth in Lending Act (TILA) loan-originator and ability-to-repay rules unless a statutory seller-financing exemption applies (e.g., 1-property or 3-property exemptions with specific rate/balloon restrictions).",
+      "Many states prohibit summary forfeiture once the Buyer has built substantial equity or paid for a statutory period (e.g., Ohio Rev. Code Ch. 5313 requires judicial foreclosure after 5 years or 20% paid; Texas Prop. Code Ch. 5 imposes strict recording, annual accounting, and conversion rights).",
+      "Check any existing mortgage on the property for a 'due-on-sale' clause before entering into a land contract."
+    ],
+    "templateMarkdown": "# SELLER-FINANCED REAL ESTATE LAND CONTRACT (CONTRACT FOR DEED)\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Land contracts are subject to strict state foreclosure/forfeiture statutes, recording mandates, usury caps, and federal Dodd-Frank/TILA seller-financing regulations. Consult a licensed real estate attorney in {{governing_state}} prior to execution.\n\nThis Seller-Financed Real Estate Land Contract (\"Contract\") is entered into on **{{effective_date}}** by and between:\n\n- **Seller (Vendor):** {{vendor_seller_name}}, whose notice address is {{vendor_address}} (\"Seller\"); and\n- **Buyer (Vendee):** {{vendee_buyer_name}}, whose notice address is {{vendee_address}} (\"Buyer\").\n\n## 1. Parties & Real Property Description\nSeller agrees to sell and convey, and Buyer agrees to purchase, upon the terms and conditions set forth herein, the real property located at **{{property_address}}**, together with all buildings, fixtures, and appurtenances, legally described as follows (the \"Property\"):\n\n> {{legal_description}}\n\n## 2. Purchase Price, Down Payment & Seller Financing Terms\nThe total Purchase Price for the Property is **{{purchase_price}}**, payable as follows:\n\n1. **Down Payment:** Buyer pays **{{down_payment}}** upon execution of this Contract, receipt of which is acknowledged by Seller.\n2. **Financed Principal Balance:** The remaining principal balance of **{{financed_principal}}** shall accrue interest from the Effective Date at the fixed rate of **{{annual_interest_rate}}**.\n3. **Installment Payments:** Buyer shall pay Seller monthly installments of principal and interest in the amount of **{{monthly_payment}}**, commencing on **{{payment_start_date}}**, and continuing on the same day of each month thereafter until **{{balloon_or_maturity_date}}**, when the entire unpaid principal balance and all accrued interest shall be due and payable in full.\n\n## 3. Payment Schedule, Prepayment & Usury Savings Clause\nPayments shall be applied first to accrued interest, then to escrow items (if applicable), and the remainder to principal. If any installment is not received within **{{grace_period_days}} calendar days** after its due date, Buyer shall pay a late charge of five percent (5%) of the overdue installment (or the maximum permitted by **{{governing_state}}** law, if lower). Buyer may prepay all or any portion of the unpaid principal balance at any time without penalty. **Usury Savings:** Notwithstanding anything herein to the contrary, Seller shall never charge or collect interest in excess of the maximum lawful rate permitted under **{{governing_state}}** usury statutes; any excess payment shall be automatically credited to principal or refunded to Buyer.\n\n## 4. Possession, Equitable Title & Retention of Legal Title\nBuyer shall receive immediate possession and equitable title to the Property upon execution of this Contract and payment of the Down Payment. Seller shall retain legal record title to the Property solely as security for Buyer's full payment and performance of this Contract until payoff under Section 7.\n\n## 5. Taxes, Assessments & Hazard Insurance\nFrom and after the Effective Date, Buyer shall timely pay all real property taxes, special assessments, and HOA dues levied against the Property (with current-year taxes prorated as of the Effective Date). Buyer shall continuously maintain all-risk homeowner's hazard insurance in an amount at least equal to the full replacement cost of the improvements (or the unpaid principal balance), naming Seller as an additional insured / loss payee as Seller's interest appears, and shall furnish proof of coverage annually. Seller shall provide Buyer with an annual written accounting statement showing principal paid, interest paid, and remaining balance.\n\n## 6. Maintenance, Waste & Underlying Mortgages\nBuyer shall maintain the Property in good repair, comply with all housing and zoning codes, and commit no waste. Buyer shall not make structural alterations that diminish the value of the Property without Seller's prior written consent. **Underlying Encumbrances:** Seller represents that any existing mortgage or lien on the Property has been disclosed in writing to Buyer prior to signing, that Seller shall keep all underlying obligations strictly current, and that Seller shall not place any new mortgage or lien on the Property exceeding the remaining balance owed by Buyer without Buyer's written consent. If Seller defaults on an underlying lien, Buyer may pay the lienholder directly and credit such payments dollar-for-dollar against installments due under Section 2.\n\n## 7. Statutory Disclosures & Title Delivery Upon Payoff\nSeller shall deliver all federal and **{{governing_state}}** residential property disclosures (including Lead-Based Paint disclosures for pre-1978 dwellings) prior to execution. Upon Buyer's payment in full of all principal, interest, and other sums due under this Contract, Seller shall, within fifteen (15) days, execute and deliver to Buyer a recordable **General Warranty Deed** conveying good and marketable fee simple title to the Property, free and clear of all liens and encumbrances created or suffered by Seller.\n\n## 8. Default, Statutory Notice to Cure & Foreclosure/Forfeiture\nIf Buyer fails to make any required payment or materially breaches this Contract, Seller shall deliver written notice specifying the default and granting Buyer at least **{{cure_notice_days}} calendar days** (or any longer cure period mandated by **{{governing_state}}** law) to cure the default. If Buyer fails to cure within the notice period, Seller may pursue only those remedies—such as judicial foreclosure, non-judicial foreclosure, or statutory forfeiture—strictly permitted under **{{governing_state}}** law, honoring all statutory equity-protection, redemption, and reinstatement rights of Buyer.\n\n## 9. Recording, Assignment & Governing Law\nPromptly after execution, either party may record this Contract (or a notarized Memorandum of Land Contract) in the official land records of the county where the Property is located. Neither party may assign its obligations in violation of applicable law, though Seller may assign its right to receive payments upon written notice to Buyer. This Contract is governed by the laws of the State of **{{governing_state}}**.\n\n## 10. Execution & Notarial Acknowledgment\nIN WITNESS WHEREOF, Seller and Buyer have executed this Land Contract as of **{{effective_date}}**.\n\n**Seller (Vendor):**\nSignature: ___________________________________  Date: _______________  \nPrinted Name: {{vendor_seller_name}}\n\n**Buyer (Vendee):**\nSignature: ___________________________________  Date: _______________  \nPrinted Name: {{vendee_buyer_name}}\n\n---\n\n### NOTARIAL ACKNOWLEDGMENT\n\nState of {{governing_state}}  \nCounty of ___________________________\n\nOn this ____ day of ________________, 20____, before me, the undersigned Notary Public, personally appeared **{{vendor_seller_name}}** and **{{vendee_buyer_name}}**, known to me (or satisfactorily proven) to be the persons whose names are subscribed to this Land Contract, and acknowledged that they executed the same for the purposes therein stated.\n\nNotary Public Signature: ___________________________________  \nMy Commission Expires: ___________________________________  \n[NOTARIAL SEAL]\n"
+  },
+  {
+    "id": "tpl-co-ownership-tic-agreement",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Real Estate Co-Ownership / Tenancy-in-Common (TIC) Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Tenancy in Common Agreement",
+      "Co-Ownership Property Agreement",
+      "Unmarried Co-Buyers Real Estate Agreement",
+      "Shared Home Ownership Contract"
+    ],
+    "summary": "Comprehensive Tenancy-in-Common (TIC) Agreement for friends, family members, or unmarried partners co-owning residential or vacation real estate—defining undivided ownership shares, down-payment accounting, monthly expense splits, reserve funds, occupancy rules, decision voting, right of first refusal, buyout valuation, default liens, and partition limits.",
+    "stateClauseHooks": [
+      "governing_law",
+      "community_property",
+      "real_estate_deed_recording"
+    ],
+    "notarizationOrWitnessNote": "Notarizing this TIC Agreement (or a short-form Memorandum of Co-Ownership Agreement) allows it to be recorded in the county land records, putting future lenders, heirs, and third-party purchasers on constructive notice of the right of first refusal, reimbursement liens, and partition waiver.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "November 1, 2026",
+        "required": true,
+        "helpText": "Date the Co-Ownership Agreement takes effect."
+      },
+      {
+        "key": "co_owner_names",
+        "label": "Co-Owner Full Legal Names",
+        "placeholder": "Avery Chen and Jordan Patel",
+        "required": true,
+        "helpText": "Full legal names of all co-owners taking title as tenants in common."
+      },
+      {
+        "key": "ownership_percentages",
+        "label": "Undivided Ownership Percentages",
+        "placeholder": "Avery Chen: 60% undivided interest; Jordan Patel: 40% undivided interest",
+        "required": true,
+        "helpText": "Exact fractional or percentage share owned by each co-owner (must total 100%)."
+      },
+      {
+        "key": "property_address",
+        "label": "Property Street Address",
+        "placeholder": "1940 Lakeview Terrace, Seattle, WA 98102",
+        "required": true,
+        "helpText": "Street address of the co-owned real property."
+      },
+      {
+        "key": "legal_description_ref",
+        "label": "Legal Description / Parcel ID",
+        "placeholder": "King County Parcel #412300-0185 (Lot 8, Block 4, Lakeview Addition)",
+        "required": true,
+        "helpText": "County parcel number or legal description of the property."
+      },
+      {
+        "key": "initial_contributions",
+        "label": "Initial Capital Contributions",
+        "placeholder": "Avery Chen contributed $120,000 toward down payment and closing costs; Jordan Patel contributed $80,000 toward down payment and closing costs",
+        "required": true,
+        "helpText": "Breakdown of each co-owner's upfront cash contribution at acquisition."
+      },
+      {
+        "key": "monthly_expense_allocation",
+        "label": "Monthly Expense Allocation",
+        "placeholder": "Mortgage principal/interest, property taxes, hazard insurance, and major repairs split in proportion to Ownership Percentages (60% / 40%); daily utilities split equally (50% / 50%)",
+        "required": true,
+        "helpText": "How mortgage, taxes, insurance, HOA dues, utilities, and repairs are divided."
+      },
+      {
+        "key": "reserve_account_details",
+        "label": "Joint Reserve Account Terms",
+        "placeholder": "Co-Owners shall maintain a joint checking account funded with $500/month total until a $15,000 capital-repair reserve is reached",
+        "required": true,
+        "helpText": "Joint bank account and maintenance reserve rules."
+      },
+      {
+        "key": "occupancy_and_use_terms",
+        "label": "Occupancy & Use Terms",
+        "placeholder": "Both Co-Owners may occupy the Property as their primary residence (or specify exclusive unit assignments / vacation scheduling calendar)",
+        "required": true,
+        "helpText": "Rules governing who lives in or uses the property and whether third-party rentals are permitted."
+      },
+      {
+        "key": "decision_voting_threshold",
+        "label": "Decision-Making Threshold",
+        "placeholder": "Unanimous written consent required for sale, refinancing, leases exceeding 30 days, or capital improvements over $2,500; majority ownership vote for routine management",
+        "required": true,
+        "helpText": "Voting threshold for routine vs. major property decisions."
+      },
+      {
+        "key": "buyout_valuation_method",
+        "label": "Buyout Valuation Method",
+        "placeholder": "Fair market value determined by a mutually selected licensed appraiser (or average of two independent appraisals), less estimated 6% selling costs and existing mortgage payoff",
+        "required": true,
+        "helpText": "Formula for pricing a departing co-owner's equity share."
+      },
+      {
+        "key": "rofr_notice_days",
+        "label": "Right of First Refusal Window (Days)",
+        "placeholder": "45",
+        "required": true,
+        "helpText": "Days remaining co-owners have to match a third-party offer or exercise a buyout."
+      },
+      {
+        "key": "default_cure_days",
+        "label": "Default Cure Period (Days)",
+        "placeholder": "15",
+        "required": true,
+        "helpText": "Days a co-owner has to cure a missed contribution after written notice."
+      },
+      {
+        "key": "dispute_resolution_method",
+        "label": "Dispute Resolution Method",
+        "placeholder": "Mandatory mediation for 30 days, followed by binding arbitration before a single neutral arbitrator",
+        "required": true,
+        "helpText": "Process for resolving deadlocks or disputes among co-owners."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Washington",
+        "required": true,
+        "helpText": "State where the co-owned property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Unlike Joint Tenancy with Right of Survivorship, a Tenancy-in-Common share passes to a deceased co-owner's estate or heirs rather than automatically to the surviving co-owner; each co-owner should coordinate this agreement with a will or revocable trust.",
+      "In community-property states (such as Washington, California, Texas, and Arizona), if a co-owner is married or marries later, a spousal acknowledgment or separate-property agreement may be needed to prevent community-property claims from clouding the co-ownership arrangement.",
+      "Many states have enacted the Uniform Partition of Heirs Property Act (UPHPA) or limit permanent waivers of partition; time-limited or buyout-first partition restrictions are generally far more enforceable than absolute perpetual waivers."
+    ],
+    "templateMarkdown": "# REAL ESTATE CO-OWNERSHIP / TENANCY-IN-COMMON (TIC) AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Co-ownership agreements affect title, mortgage liability, taxes, estate planning, and partition rights. Each co-owner should have independent legal counsel licensed in {{governing_state}} review this Agreement prior to signing.\n\nThis Real Estate Co-Ownership / Tenancy-in-Common Agreement (\"Agreement\") is entered into as of **{{effective_date}}** by and among **{{co_owner_names}}** (each a \"Co-Owner\" and collectively the \"Co-Owners\").\n\n## 1. Parties, Property & Undivided Percentage Interests\nThe Co-Owners hold (or are concurrently acquiring) fee simple title as **Tenants in Common**—and NOT as joint tenants with right of survivorship or as a general partnership—in the real property located at **{{property_address}}**, identified as **{{legal_description_ref}}** (the \"Property\"). The Co-Owners' undivided percentage interests in the Property (\"Ownership Percentages\") are: **{{ownership_percentages}}**. Each Co-Owner's share of net sale proceeds, refinancing proceeds, and tax attributes shall follow their Ownership Percentage, subject to any reimbursement adjustments under Section 8.\n\n## 2. Initial Capital Contributions & Financing\nThe Co-Owners acknowledge their initial acquisition contributions as follows: **{{initial_contributions}}**. If the Property is encumbered by a joint mortgage or deed of trust, the Co-Owners acknowledge that they are jointly and severally liable to the lender, but as between themselves each Co-Owner is responsible solely for their agreed share under Section 3. No Co-Owner may pledge, encumber, or place a second lien against their undivided interest without the unanimous written consent of all Co-Owners.\n\n## 3. Ongoing Expenses, Reserve Account & Accounting\n**Expense Allocation:** {{monthly_expense_allocation}}. **Reserve Account:** {{reserve_account_details}}. All contributions shall be deposited into the joint account at least five (5) days before mortgage or bill due dates. The Co-Owners shall maintain transparent records of all deposits, mortgage payments, tax bills, and capital improvements, accessible to every Co-Owner at all times.\n\n## 4. Occupancy, Use, Rental & Maintenance\n**Occupancy & Use:** {{occupancy_and_use_terms}}. Each occupying Co-Owner shall maintain the Property in clean, habitable condition, avoid illegal or hazardous activities, and refrain from causing damage beyond ordinary wear and tear. Any rental income derived from approved third-party leasing shall be deposited into the joint account and applied first to Property expenses, with net profits distributed according to Ownership Percentages.\n\n## 5. Management, Decision-Making & Major Expenditures\n**Voting Threshold:** {{decision_voting_threshold}}. Emergency repairs necessary to prevent imminent property damage or safety hazards may be authorized by any Co-Owner after reasonable attempts to notify the others, with costs shared in accordance with Section 3. Capital improvements made by a Co-Owner without required written approval shall be at that Co-Owner's sole expense and shall not alter Ownership Percentages.\n\n## 6. Restrictions on Transfer & Right of First Refusal\nNo Co-Owner may sell, transfer, or convey all or any portion of their undivided interest to an unrelated third party without first offering it in writing to the other Co-Owner(s) on the same price and material terms (or at the buyout value under Section 7 if no third-party offer exists). The non-selling Co-Owner(s) shall have **{{rofr_notice_days}} calendar days** from receipt of written notice to elect to purchase the selling Co-Owner's interest. Any permitted transferee must execute a written joinder agreeing to be bound by this Agreement.\n\n## 7. Voluntary Buyout, Death, Disability & Marital Property\nAny Co-Owner may exit the co-ownership by delivering written buyout notice to the other Co-Owner(s), who shall have **{{rofr_notice_days}} calendar days** to elect to purchase the exiting Co-Owner's interest at the valuation determined as follows: **{{buyout_valuation_method}}**. Closing of a buyout (including refinancing or releasing the exiting Co-Owner from any joint mortgage) shall occur within ninety (90) days of election; if the remaining Co-Owner(s) do not elect to buy out the interest, the Property shall be listed for sale on the open market with a licensed real estate broker. Upon a Co-Owner's death, their interest passes to their estate or trust, subject to the surviving Co-Owner(s)' buyout option under this Section. Each Co-Owner agrees to obtain any spousal consent required under **{{governing_state}}** community-property or marital-property laws to keep this Agreement fully enforceable.\n\n## 8. Default, Reimbursement Lien & Partition Waiver\nIf a Co-Owner fails to pay their share of expenses under Section 3 and fails to cure within **{{default_cure_days}} calendar days** after written notice, any non-defaulting Co-Owner may advance the unpaid amount. Such advance shall bear interest at eight percent (8%) per annum (or the maximum lawful rate in **{{governing_state}}**, if lower), constitute an equitable reimbursement lien against the defaulting Co-Owner's equity share, and be repaid off the top from any sale, buyout, or refinancing proceeds. **Partition Limitation:** To the fullest extent permitted by **{{governing_state}}** law, each Co-Owner waives the right to file a judicial partition action unless and until the Co-Owner has first complied in good faith with the buyout and open-market sale procedures in Section 7.\n\n## 9. Dispute Resolution, Recording & Governing Law\n**Dispute Resolution:** {{dispute_resolution_method}}. Upon request of any Co-Owner, the Co-Owners shall execute a notarized Memorandum of this Agreement for recording in the county land records. This Agreement shall be governed by and construed under the laws of the State of **{{governing_state}}**.\n\n## 10. Execution & Notarial Acknowledgment\nIN WITNESS WHEREOF, the Co-Owners have executed this Tenancy-in-Common Agreement as of **{{effective_date}}**.\n\n**Co-Owner 1:**\nSignature: ___________________________________  Date: _______________  \nPrinted Name: ___________________________________\n\n**Co-Owner 2:**\nSignature: ___________________________________  Date: _______________  \nPrinted Name: ___________________________________\n\n*(Add additional signature lines for additional Co-Owners as needed.)*\n\n---\n\n### NOTARIAL ACKNOWLEDGMENT\n\nState of {{governing_state}}  \nCounty of ___________________________\n\nOn this ____ day of ________________, 20____, before me, the undersigned Notary Public, personally appeared **{{co_owner_names}}**, known to me (or satisfactorily proven) to be the persons whose names are subscribed to this Agreement, and acknowledged that they executed the same voluntarily for the purposes therein stated.\n\nNotary Public Signature: ___________________________________  \nMy Commission Expires: ___________________________________  \n[NOTARIAL SEAL]\n"
+  },
+  {
+    "id": "tpl-easement-and-right-of-way",
+    "kind": "template",
+    "audience": "both",
+    "title": "Real Estate Easement & Right-of-Way Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Driveway Easement Agreement",
+      "Ingress and Egress Easement",
+      "Utility Easement Agreement",
+      "Access Right-of-Way Grant"
+    ],
+    "summary": "Clean-room Real Estate Easement & Right-of-Way Agreement granting an appurtenant or in-gross easement for driveway ingress/egress, utilities, or drainage—defining dominant and servient parcels, exact easement corridor, non-interference, maintenance and repair cost sharing, indemnification, relocation/termination, and recording acknowledgment.",
+    "stateClauseHooks": [
+      "governing_law",
+      "real_estate_deed_recording"
+    ],
+    "notarizationOrWitnessNote": "Because an easement creates an interest in real property that binds future owners, this Agreement MUST be signed by the Grantor (and Grantee if assuming maintenance obligations), notarized (plus witnesses where required by state law), and recorded in the county land records. Existing mortgage lenders on the Servient Parcel should also sign a Lender Consent / Subordination so foreclosure cannot extinguish the easement.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "December 1, 2026",
+        "required": true,
+        "helpText": "Date the Easement Agreement is executed."
+      },
+      {
+        "key": "grantor_name",
+        "label": "Grantor (Servient Estate Owner) Name",
+        "placeholder": "Greenfield Farms, LLC",
+        "required": true,
+        "helpText": "Full legal name of the landowner granting the easement across their property."
+      },
+      {
+        "key": "grantor_address",
+        "label": "Grantor Mailing Address",
+        "placeholder": "4200 County Road 18, Bozeman, MT 59718",
+        "required": true,
+        "helpText": "Mailing address for notices to Grantor."
+      },
+      {
+        "key": "grantee_name",
+        "label": "Grantee (Dominant Estate Owner) Name",
+        "placeholder": "Hannah Lindqvist and Omar Hassan",
+        "required": true,
+        "helpText": "Full legal name of the neighbor, utility, or party receiving the easement rights."
+      },
+      {
+        "key": "grantee_address",
+        "label": "Grantee Mailing Address",
+        "placeholder": "4210 County Road 18, Bozeman, MT 59718",
+        "required": true,
+        "helpText": "Mailing address for notices to Grantee."
+      },
+      {
+        "key": "servient_parcel_description",
+        "label": "Servient Parcel Legal Description",
+        "placeholder": "Tract A of Certificate of Survey No. 2841, Gallatin County, Montana (4200 County Road 18)",
+        "required": true,
+        "helpText": "Legal description and parcel ID of the land burdened by the easement."
+      },
+      {
+        "key": "dominant_parcel_description",
+        "label": "Dominant Parcel Legal Description (or 'In Gross')",
+        "placeholder": "Tract B of Certificate of Survey No. 2841, Gallatin County, Montana (4210 County Road 18)",
+        "required": true,
+        "helpText": "Legal description of the benefitted parcel (or state 'Not Applicable — Easement in Gross' if not tied to land)."
+      },
+      {
+        "key": "easement_type",
+        "label": "Easement Type & Exclusivity",
+        "placeholder": "non-exclusive, appurtenant easement",
+        "required": true,
+        "helpText": "Specify whether exclusive or non-exclusive, and appurtenant (runs with dominant land) or in gross."
+      },
+      {
+        "key": "easement_purpose",
+        "label": "Permitted Easement Purpose",
+        "placeholder": "pedestrian and vehicular ingress and egress, emergency vehicle access, and installation and maintenance of underground electric, water, and telecommunications utility lines",
+        "required": true,
+        "helpText": "Exact uses authorized within the easement corridor."
+      },
+      {
+        "key": "easement_area_description",
+        "label": "Easement Corridor Dimensions & Location",
+        "placeholder": "A thirty (30) foot wide strip along the eastern boundary of the Servient Parcel, as depicted on the attached Survey Exhibit A",
+        "required": true,
+        "helpText": "Precise width, length, and surveyed location of the easement area."
+      },
+      {
+        "key": "consideration_amount",
+        "label": "Consideration Amount",
+        "placeholder": "$10.00 and other good and valuable consideration (or '$5,000.00')",
+        "required": true,
+        "helpText": "Monetary or nominal consideration paid for granting the easement."
+      },
+      {
+        "key": "duration_terms",
+        "label": "Duration of Easement",
+        "placeholder": "Perpetual, running with the land forever unless terminated in writing under Section 8",
+        "required": true,
+        "helpText": "Specify perpetual duration or a fixed term / terminating condition."
+      },
+      {
+        "key": "maintenance_obligations",
+        "label": "Maintenance & Cost-Sharing Terms",
+        "placeholder": "Grantee shall maintain the gravel roadway and drainage culverts in good passable condition; snow removal and grading costs shall be shared 50% by Grantor and 50% by Grantee based on proportionate use",
+        "required": true,
+        "helpText": "Who maintains the roadway/utilities and how maintenance expenses are allocated."
+      },
+      {
+        "key": "county_and_state",
+        "label": "County and State of Recording",
+        "placeholder": "Gallatin County, Montana",
+        "required": true,
+        "helpText": "County and state where the easement will be recorded."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Montana",
+        "required": true,
+        "helpText": "State whose real property laws govern this Easement Agreement."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Always attach a licensed surveyor's metes-and-bounds legal description and sketch (Exhibit A) to prevent boundary ambiguity or title-company exceptions.",
+      "If the Servient Parcel has an existing mortgage, a foreclosure of that prior mortgage can wipe out a later-recorded easement unless the lender signs a Subordination or Consent agreement.",
+      "If an easement crosses a shared driveway used by multiple parcels, confirm compliance with local county road-maintenance and fire-department width standards."
+    ],
+    "templateMarkdown": "# REAL ESTATE EASEMENT & RIGHT-OF-WAY AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Easements permanently affect real property title, marketability, and lender rights. Consult a licensed real estate attorney and land surveyor in {{governing_state}} before executing and recording this Agreement.\n\nThis Real Estate Easement & Right-of-Way Agreement (\"Agreement\") is made and entered into as of **{{effective_date}}** by and between:\n\n- **Grantor:** {{grantor_name}}, with a mailing address at {{grantor_address}} (\"Grantor\"); and\n- **Grantee:** {{grantee_name}}, with a mailing address at {{grantee_address}} (\"Grantee\").\n\n## 1. Parties & Affected Parcels\nGrantor is the fee simple owner of the real property located in **{{county_and_state}}** described as: **{{servient_parcel_description}}** (the \"Servient Parcel\"). Grantee is the owner of the benefitted property (or beneficiary of the right-of-way) described as: **{{dominant_parcel_description}}** (the \"Dominant Parcel\").\n\n## 2. Grant of Easement & Consideration\nFor and in consideration of **{{consideration_amount}}**, the receipt and legal sufficiency of which are hereby acknowledged, Grantor hereby grants, bargains, sells, and conveys unto Grantee, and Grantee's heirs, successors, and assigns, a **{{easement_type}}** (the \"Easement\") over, upon, across, and (where authorized) beneath the Easement Area described in Section 3.\n\n## 3. Scope, Location & Permitted Use\nThe Easement is granted for the following permitted purposes: **{{easement_purpose}}**. The Easement shall be confined strictly to the following location (the \"Easement Area\"): **{{easement_area_description}}**. Grantee, together with Grantee's guests, invitees, contractors, utility providers, and emergency responders, may use the Easement Area solely for the permitted purposes and shall not overburden the Servient Parcel or park vehicles within the Easement Area.\n\n## 4. Duration & Running with the Land\n**Duration:** {{duration_terms}}. To the extent this Easement is appurtenant, all rights, benefits, burdens, and maintenance covenants set forth herein shall run with the land and be binding upon and inure to the benefit of the respective heirs, successors, and assigns of Grantor and Grantee as owners of the Servient Parcel and Dominant Parcel.\n\n## 5. Non-Interference & Reserved Rights of Grantor\nGrantor reserves the right to use and enjoy the Easement Area for any lawful purpose that does not unreasonably obstruct, impair, or interfere with Grantee's exercise of the Easement rights granted herein. Grantor shall not erect permanent buildings, fences without unlocked or mutually accessible gates, or barriers across the Easement Area. Grantee shall close all gates after passage (if applicable) and minimize noise, dust, and disturbance to the Servient Parcel.\n\n## 6. Construction, Maintenance & Cost Sharing\n**Maintenance Obligations:** {{maintenance_obligations}}. Any party performing excavation, grading, or utility installation within the Easement Area shall obtain all required permits, comply with utility-locate (811) laws, prevent mechanics' liens from attaching to the other party's parcel, and promptly restore disturbed surface areas to their prior or improved condition. Any damage caused by the negligence, heavy equipment, or misuse of a party (or its contractors) shall be repaired promptly at that party's sole expense.\n\n## 7. Indemnification, Insurance & Compliance with Law\nEach party agrees to indemnify, defend, and hold harmless the other party from and against third-party claims for bodily injury, death, or property damage to the extent caused by the indemnifying party's (or its invitees' or contractors') negligent or willful acts or omissions in using or maintaining the Easement Area. Both parties shall maintain standard liability insurance covering their respective parcels and use of the Easement Area and shall comply with all federal, state, and local laws.\n\n## 8. Relocation, Termination & Abandonment\nGrantor may not unilaterally relocate the Easement Area without Grantee's prior written consent (not to be unreasonably withheld if Grantor bears 100% of relocation, survey, and recording costs and the relocated corridor provides substantially equivalent access and utility). This Easement may be modified or terminated only by a written instrument executed, notarized, and recorded by the then-current owners of both the Servient Parcel and Dominant Parcel, or as otherwise provided by **{{governing_state}}** law governing abandonment.\n\n## 9. Recording, Successors & Governing Law\nThis Agreement shall be recorded in the official land records of **{{county_and_state}}**. Grantor warrants that Grantor has lawful authority to grant this Easement. This Agreement shall be governed by and construed in accordance with the laws of the State of **{{governing_state}}**.\n\n## 10. Execution & Notarial Acknowledgment\nIN WITNESS WHEREOF, Grantor and Grantee have executed this Real Estate Easement & Right-of-Way Agreement as of **{{effective_date}}**.\n\n**Grantor:** {{grantor_name}}\nSignature: ___________________________________  Date: _______________  \nPrinted Name & Title: ___________________________________\n\n**Grantee:** {{grantee_name}}\nSignature: ___________________________________  Date: _______________  \nPrinted Name & Title: ___________________________________\n\n---\n\n### NOTARIAL ACKNOWLEDGMENT\n\nState of {{governing_state}}  \nCounty of ___________________________\n\nOn this ____ day of ________________, 20____, before me, the undersigned Notary Public, personally appeared the authorized signatory for **{{grantor_name}}** and **{{grantee_name}}**, known to me (or satisfactorily proven) to be the persons whose names are subscribed to this Easement Agreement, and acknowledged that they executed the same voluntarily for the purposes therein expressed.\n\nNotary Public Signature: ___________________________________  \nMy Commission Expires: ___________________________________  \n[NOTARIAL SEAL]\n"
+  },
+  {
+    "id": "tpl-residential-construction-remodel",
+    "kind": "template",
+    "audience": "both",
+    "title": "Residential Construction & Home Improvement Contract",
+    "category": "real_estate",
+    "aliases": [
+      "Home Improvement Contract",
+      "Residential Remodeling Agreement",
+      "General Contractor Construction Agreement",
+      "Home Renovation Contract"
+    ],
+    "summary": "Thorough Residential Construction & Home Improvement Contract covering contractor licensing, scope of work and permits, capped deposits and milestone progress payments, written change orders, mechanics' lien notices and lien waivers, insurance, punch list and workmanship warranty, and statutory consumer cancellation rights.",
+    "stateClauseHooks": [
+      "governing_law",
+      "mechanics_lien_construction",
+      "consumer_udap"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not typically required for a residential construction contract, though several states require a notarized Notice of Commencement to be recorded before work begins. Ensure all state-mandated consumer notices (such as 3-day right to cancel and statutory mechanics' lien warnings) are attached verbatim.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "May 10, 2026",
+        "required": true,
+        "helpText": "Date this Home Improvement Contract is signed."
+      },
+      {
+        "key": "owner_name",
+        "label": "Homeowner Full Legal Name(s)",
+        "placeholder": "Daniel Kim and Priya Nair",
+        "required": true,
+        "helpText": "Full legal name(s) of the residential property owner(s)."
+      },
+      {
+        "key": "owner_address",
+        "label": "Homeowner Notice Address",
+        "placeholder": "518 Birchwood Lane, San Diego, CA 92103",
+        "required": true,
+        "helpText": "Mailing address for notices to Homeowner."
+      },
+      {
+        "key": "contractor_name",
+        "label": "Contractor Legal Business Name",
+        "placeholder": "Pacific Craft Builders, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the general contractor or remodeling company."
+      },
+      {
+        "key": "contractor_license_number",
+        "label": "Contractor License Number",
+        "placeholder": "State License #B-1048921 (Active)",
+        "required": true,
+        "helpText": "State contractor license or registration number required for residential work."
+      },
+      {
+        "key": "contractor_address",
+        "label": "Contractor Business Address",
+        "placeholder": "2100 Harbor Drive, Suite 150, San Diego, CA 92101",
+        "required": true,
+        "helpText": "Principal business address for notices and cancellation delivery."
+      },
+      {
+        "key": "project_address",
+        "label": "Project Site Address",
+        "placeholder": "518 Birchwood Lane, San Diego, CA 92103",
+        "required": true,
+        "helpText": "Street address where construction or remodeling work will be performed."
+      },
+      {
+        "key": "scope_of_work_summary",
+        "label": "Scope of Work & Specifications Summary",
+        "placeholder": "Full kitchen and primary bathroom remodel, including demolition, rough plumbing/electrical, cabinetry installation, quartz countertops, tile work, and finish painting per attached Plans & Specifications (Exhibit A)",
+        "required": true,
+        "helpText": "Detailed summary of work, materials, and plans incorporated into the contract."
+      },
+      {
+        "key": "contract_price",
+        "label": "Total Fixed Contract Price",
+        "placeholder": "$78,500.00",
+        "required": true,
+        "helpText": "Total agreed price for labor, materials, supervision, and permits (excluding approved Change Orders)."
+      },
+      {
+        "key": "deposit_amount",
+        "label": "Initial Deposit Amount",
+        "placeholder": "$1,000.00 (subject to state statutory deposit cap)",
+        "required": true,
+        "helpText": "Upfront down payment (check strict state caps—e.g., California limits deposits to the lesser of 10% or $1,000)."
+      },
+      {
+        "key": "payment_schedule",
+        "label": "Milestone Progress Payment Schedule",
+        "placeholder": "20% upon completion of demolition and rough-ins; 30% upon cabinet and tile delivery/installation; 30% upon countertop and fixture installation; final 20% (less Deposit) upon Substantial Completion, final inspection sign-off, and punch-list completion",
+        "required": true,
+        "helpText": "Progress payments tied directly to verifiable construction milestones."
+      },
+      {
+        "key": "start_date",
+        "label": "Estimated Start Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Approximate date physical work will commence at the Project Site."
+      },
+      {
+        "key": "substantial_completion_date",
+        "label": "Estimated Substantial Completion Date",
+        "placeholder": "August 28, 2026",
+        "required": true,
+        "helpText": "Target date for substantial completion of the Work."
+      },
+      {
+        "key": "workmanship_warranty_months",
+        "label": "Workmanship Warranty Period (Months)",
+        "placeholder": "12",
+        "required": true,
+        "helpText": "Number of months after Substantial Completion during which Contractor warrants labor and workmanship."
+      },
+      {
+        "key": "insurance_coverage_limits",
+        "label": "Required Contractor Insurance Limits",
+        "placeholder": "$1,000,000 per occurrence / $2,000,000 aggregate Commercial General Liability and statutory Workers' Compensation coverage",
+        "required": true,
+        "helpText": "Minimum liability and workers' compensation coverage Contractor must maintain."
+      },
+      {
+        "key": "cancellation_notice_days",
+        "label": "Statutory Consumer Cancellation Window (Business Days)",
+        "placeholder": "3",
+        "required": true,
+        "helpText": "Business days after signing for homeowner cancellation (3 business days under FTC Cooling-Off Rule / most state home-improvement statutes; 5 business days for seniors in states such as California)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "California",
+        "required": true,
+        "helpText": "State where the residential project is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Many states enforce strict Home Improvement Contract statutes (e.g., California Bus. & Prof. Code § 7159, New York Gen. Bus. Law § 771, Massachusetts G.L. c. 142A, Pennsylvania HICPA) capping upfront deposits, requiring exact boldface statutory notices, and mandating detachable 'Notice of Cancellation' forms.",
+      "Under the FTC Cooling-Off Rule (16 C.F.R. Part 429) and state consumer-protection statutes, home-solicited contracts generally grant homeowners at least 3 business days (and 5 business days for seniors in states like California) to cancel without penalty.",
+      "Always collect Conditional and Unconditional Lien Waivers (using state statutory forms where mandated) with each progress and final payment to prevent unpaid subcontractors or suppliers from recording a mechanics' lien against the home."
+    ],
+    "templateMarkdown": "# RESIDENTIAL CONSTRUCTION & HOME IMPROVEMENT CONTRACT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Residential home improvement contracts are heavily regulated by state consumer-protection, contractor-licensing, deposit-cap, and mechanics' lien statutes. Attach all statutory notices required by {{governing_state}} law and consult a qualified construction attorney before signing.\n\nThis Residential Construction & Home Improvement Contract (\"Contract\") is entered into as of **{{effective_date}}** by and between:\n\n- **Owner:** {{owner_name}}, residing at {{owner_address}} (\"Owner\"); and\n- **Contractor:** {{contractor_name}}, License No. **{{contractor_license_number}}**, with a business address at {{contractor_address}} (\"Contractor\").\n\n## 1. Parties, Licensing & Project Site\nContractor represents that Contractor holds an active, valid license (**{{contractor_license_number}}**) in good standing to perform the residential construction work described herein at **{{project_address}}** (the \"Project Site\"). Contractor shall maintain its license in good standing throughout the duration of this Contract.\n\n## 2. Scope of Work, Plans & Permits\nContractor shall furnish all labor, supervision, tools, equipment, and specified materials necessary to complete the following work in a good, workmanlike manner in compliance with applicable building codes (the \"Work\"): **{{scope_of_work_summary}}**. Contractor shall obtain and pay for (or coordinate with Owner as specified in Exhibit A) all required municipal building permits, inspections, and approvals prior to commencing permitted work.\n\n## 3. Contract Price, Deposit & Progress Payment Schedule\nOwner agrees to pay Contractor the total fixed Contract Price of **{{contract_price}}**, subject to written Change Orders under Section 5:\n\n1. **Initial Deposit:** **{{deposit_amount}}**, payable upon execution of this Contract (never to exceed the maximum upfront deposit permitted under **{{governing_state}}** home improvement statutes).\n2. **Progress Payments:** **{{payment_schedule}}**. No progress payment shall exceed the fair value of work actually performed and materials actually delivered to the Project Site.\n\n## 4. Project Schedule, Delays & Substantial Completion\nContractor shall commence the Work on or about **{{start_date}}** and achieve Substantial Completion on or about **{{substantial_completion_date}}**, time being of reasonable importance. \"Substantial Completion\" means the Work is sufficiently complete in accordance with this Contract (including passing all required municipal building inspections) so that Owner can occupy and use the renovated area for its intended residential purpose, subject only to minor punch-list items. Schedule extensions shall be granted in writing solely for Owner-requested Change Orders, permit-office delays beyond Contractor's control, severe weather, or force majeure events.\n\n## 5. Written Change Orders\nNo extra work, deletion, material substitution, or change affecting the Contract Price or schedule shall be performed or billed unless documented in a written **Change Order** signed by both Owner and Contractor before the extra work begins, specifying: (a) the exact scope of the change; (b) the fixed cost adjustment or credit; and (c) the impact on the Substantial Completion date. Oral change directives are not binding.\n\n## 6. Subcontractors, Mechanics' Lien Notices & Lien Waivers\nContractor may engage licensed, insured subcontractors to perform portions of the Work, provided Contractor remains fully responsible for their workmanship, supervision, and timely payment. **Mechanics' Lien Protection:** Contractor shall provide all preliminary lien notices required by **{{governing_state}}** law. As an express condition precedent to every progress payment and final payment, Contractor shall deliver to Owner valid Conditional Lien Waivers (for the current draw) and Unconditional Lien Waivers (for all prior draws) from Contractor and all major subcontractors and material suppliers, using statutory forms where prescribed by **{{governing_state}}** law.\n\n## 7. Insurance, Indemnification & Site Safety\nBefore starting work, Contractor shall deliver Certificates of Insurance evidencing: **{{insurance_coverage_limits}}**. Contractor shall keep the Project Site reasonably clean, protect Owner's existing furnishings and adjacent areas from dust and damage, and remove construction debris regularly. Contractor shall indemnify and hold harmless Owner from third-party claims for bodily injury, property damage, or unpaid subcontractor liens arising out of Contractor's negligent acts, omissions, or breach of this Contract.\n\n## 8. Inspections, Punch List & Workmanship Warranty\nPrior to final payment, Owner and Contractor shall conduct a joint walkthrough and prepare a written Punch List of any incomplete or non-conforming items, which Contractor shall promptly correct. Contractor warrants that all labor and workmanship performed under this Contract shall be free from defects for **{{workmanship_warranty_months}} months** following Substantial Completion (or any longer statutory warranty period under **{{governing_state}}** law), and shall assign all manufacturer warranties for appliances, fixtures, and materials to Owner.\n\n## 9. Statutory Right to Cancel, Default & Termination\n**Consumer Right to Cancel:** Where applicable under federal or **{{governing_state}}** home improvement law, Owner may cancel this Contract without penalty or obligation within **{{cancellation_notice_days}} business days** after signing by delivering written notice of cancellation to Contractor at {{contractor_address}} (attach any state-mandated statutory Notice of Cancellation form). Either party may terminate this Contract for material breach if the breaching party fails to cure within seven (7) calendar days after written notice. Upon termination for Contractor default, Owner may retain unpaid funds to complete the Work with a replacement contractor and recover any reasonable excess completion cost.\n\n## 10. Dispute Resolution & Governing Law\nBefore initiating litigation or arbitration, the parties agree to meet in good faith (and, if unresolved, participate in non-binding mediation) to resolve any dispute. Nothing herein limits either party's right to file a complaint with the **{{governing_state}}** contractors' licensing board or pursue small-claims remedies. This Contract shall be governed by the laws of the State of **{{governing_state}}**.\n\n## 11. Execution & Signatures\nIN WITNESS WHEREOF, Owner and Contractor have executed this Residential Construction & Home Improvement Contract as of **{{effective_date}}**.\n\n**Owner(s):**\nSignature: ___________________________________  Date: _______________  \nPrinted Name: {{owner_name}}\n\n**Contractor:** {{contractor_name}} (License #{{contractor_license_number}})\nSignature: ___________________________________  Date: _______________  \nPrinted Name & Title: ___________________________________\n"
+  }
+]

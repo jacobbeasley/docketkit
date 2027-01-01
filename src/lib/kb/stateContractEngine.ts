@@ -92,15 +92,22 @@ export function buildStateContractOverlay(
 
   if (hooks.includes('residential_lease')) {
     const lt = state.realEstateAndLandlordTenant;
+    const req = state.realEstateQuirks?.landlordTenantQuirks;
     alerts.push(
-      `${state.stateName} Residential Lease Law: Security Deposit Cap = ${lt.securityDepositCap}; Return Deadline = ${lt.securityDepositReturnDays}; Non-Payment Notice = ${lt.evictionNoticeNonPayment}.`
+      `${state.stateName} Residential Lease Law: Security Deposit Cap = ${lt.securityDepositCap}; Return Deadline = ${lt.securityDepositReturnDays}; Non-Payment Notice = ${lt.evictionNoticeNonPayment}${req ? `; Entry Notice = ${req.noticeOfEntryHours}` : ''}.`
     );
     clauses.push(
       `### ${state.stateName} Residential Landlord-Tenant Statutory Disclosures\n` +
         `- **Security Deposit Cap:** ${lt.securityDepositCap}.\n` +
         `- **Security Deposit Return Deadline:** ${lt.securityDepositReturnDays}.\n` +
         `- **Implied Warranty of Habitability:** ${lt.habitabilitySummary}.\n` +
-        `- **Statutory Non-Payment Notice Baseline:** ${lt.evictionNoticeNonPayment}.`
+        `- **Statutory Non-Payment Notice Baseline:** ${lt.evictionNoticeNonPayment}.` +
+        (req
+          ? `\n- **Landlord Notice of Entry:** ${req.noticeOfEntryHours}.\n` +
+            `- **Rent Control / Just-Cause Rules:** ${req.rentControlOrJustCause}.\n` +
+            `- **Deposit Trust Account / Interest:** ${req.depositTrustOrInterestRule}.\n` +
+            `- **Short-Term Rental Compliance:** ${req.shortTermRentalNote}.`
+          : '')
     );
   }
 
@@ -240,6 +247,62 @@ export function buildStateContractOverlay(
     clauses.push(
       `### ${state.stateName} Consumer Protection & Statutory Disclosure Notice\n` +
         `Nothing in this Agreement waives non-waivable statutory consumer rights or remedies under **${state.stateName}** unfair and deceptive practices law (${pe.udapStatute}).`
+    );
+  }
+
+  if (hooks.includes('real_estate_deed_recording')) {
+    const dq = state.realEstateQuirks?.deedExecution;
+    const witnessLine = dq
+      ? dq.witnessCount > 0
+        ? `Requires **${dq.witnessCount} subscribing witness(es)** PLUS **Notary Public acknowledgment**`
+        : 'Requires **Notary Public acknowledgment** (no additional subscribing witnesses required by state statute)'
+      : 'Execute before a commissioned Notary Public (and two subscribing witnesses where required by state statute)';
+    alerts.push(
+      `${state.stateName} Deed & Recording Formalities: ${witnessLine.replace(/\*\*/g, '')}${dq ? ` | Spousal/Homestead: ${dq.spousalOrHomesteadRule} | Transfer Tax: ${dq.transferTaxNote}` : ''}.`
+    );
+    clauses.push(
+      `### ${state.stateName} Deed Execution, Homestead & Recording Requirements\n` +
+        `- **Execution Formalities:** ${witnessLine}.\n` +
+        (dq
+          ? `- **Spousal / Homestead Joinder:** ${dq.spousalOrHomesteadRule}.\n` +
+            `- **Transfer Tax / Non-Disclosure Note:** ${dq.transferTaxNote}.\n` +
+            `- **Recording Office & Closing Custom:** Record with the **${dq.recordingOffice}** (${dq.closingCustom.replace(/_/g, ' ')}).`
+          : `- **Recording Office:** Record in the county/parish land records where the real property is located.`)
+    );
+  }
+
+  if (hooks.includes('real_estate_disclosure_closing')) {
+    const sq = state.realEstateQuirks?.salesAndFinancingQuirks;
+    const dq = state.realEstateQuirks?.deedExecution;
+    alerts.push(
+      `${state.stateName} Real Estate Sales & Financing Quirks: ${sq ? `Security Instrument = ${sq.securityInstrument.replace(/_/g, ' ').toUpperCase()} (${sq.foreclosureType.replace(/_/g, ' ')} foreclosure); Seller Disclosure = ${sq.sellerDisclosureStatute}${sq.attorneyReviewPeriod ? `; Attorney Review = ${sq.attorneyReviewPeriod}` : ''}` : 'Verify mandatory seller property condition disclosures, earnest-money escrow, and federal Lead-Based Paint (pre-1978, 42 U.S.C. § 4852d)'}.`
+    );
+    clauses.push(
+      `### ${state.stateName} Real Estate Disclosure, Financing & Closing Addendum\n` +
+        `- **Federal Lead-Based Paint Disclosure (42 U.S.C. § 4852d):** For any residential dwelling built prior to 1978, Seller must deliver the EPA/HUD lead-based paint pamphlet, disclose known hazards, and allow a 10-day inspection period unless waived.\n` +
+        (sq
+          ? `- **${state.stateName} Seller Property Disclosure:** ${sq.sellerDisclosureStatute}.\n` +
+            `- **Security Instrument & Foreclosure Custom:** **${sq.securityInstrument.replace(/_/g, ' ').toUpperCase()}** (${sq.foreclosureType.replace(/_/g, ' ')} foreclosure).` +
+            (sq.attorneyReviewPeriod ? `\n- **Attorney Review Period:** ${sq.attorneyReviewPeriod}.` : '') +
+            (dq ? `\n- **Closing Practice:** ${dq.closingCustom.replace(/_/g, ' ')} (${dq.transferTaxNote}).` : '') +
+            `\n- **Land Contract / Seller-Financing Protections:** ${sq.landContractProtectionNote}.`
+          : `- **State Disclosures:** Comply with all mandatory ${state.stateName} residential/commercial seller disclosure and earnest-money escrow statutes.`)
+    );
+  }
+
+  if (hooks.includes('mechanics_lien_construction')) {
+    const cq = state.realEstateQuirks?.constructionAndLiens;
+    alerts.push(
+      `${state.stateName} Construction & Mechanics' Lien Law: ${cq ? `Preliminary Notice = ${cq.preliminaryNoticeRule}; Statutory Lien Waivers = ${cq.statutoryLienWaiverForms ? `REQUIRED (${cq.statutoryLienCitation})` : `Standard commercial forms (${cq.statutoryLienCitation})`}; Licensing/Deposit = ${cq.contractorLicenseAndDepositRule}` : 'Verify state contractor licensing, mechanics’ lien preliminary notice, and 3-day federal home-solicitation rescission (16 CFR Part 429)'}.`
+    );
+    clauses.push(
+      `### ${state.stateName} Construction, Contractor Licensing & Mechanics' Lien Disclosures\n` +
+        (cq
+          ? `- **Preliminary Notice Requirement:** ${cq.preliminaryNoticeRule}.\n` +
+            `- **Statutory Lien Waiver Forms:** ${cq.statutoryLienWaiverForms ? `**${state.stateName} mandates statutory lien waiver forms**` : 'No single mandatory statutory form; use clear conditional/unconditional waivers'} (${cq.statutoryLienCitation}).\n` +
+            `- **Contractor Licensing & Deposit Cap:** ${cq.contractorLicenseAndDepositRule}.\n`
+          : '') +
+        `- **Federal 3-Business-Day Right of Rescission (16 CFR Part 429):** Where this contract qualifies as a covered home-solicitation sale, Owner has three (3) business days to cancel in writing.`
     );
   }
 

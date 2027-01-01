@@ -847,6 +847,32 @@ const CLAUSES = [
     proCustomerFallback: 'Permit Customer free assignment to Affiliates and M&A successors upon written notice; require Vendor to obtain Customer’s consent before assigning to a competitor or materially less creditworthy entity.',
     proVendorPosition: 'Allow Vendor free assignment in M&A/financing; require Customer consent for assignment to a direct Vendor competitor or if seat/usage volume materially expands.',
     negotiationTips: ['Always verify whether a "deemed assignment upon change of control (>50% voting stock)" clause exists during M&A diligence — it can force renegotiating key customer/vendor deals before closing.']
+  },
+  {
+    id: 'clause-commercial-lease-cam-nnn',
+    kind: 'clause',
+    title: 'Commercial Lease CAM / Triple-Net (NNN) Pass-Throughs & Audit Rights',
+    pillar: 'payment_force_majeure',
+    aliases: ['CAM', 'NNN', 'triple net', 'operating expenses', 'commercial lease', 'expense cap', 'audit rights'],
+    summary: 'Controls how landlords pass through Common Area Maintenance (CAM), property taxes, and insurance in commercial leases, preventing hidden capital-expenditure or administrative-fee bloat.',
+    riskSignals: ['Uncapped CAM pass-throughs including landlord capital replacements (roof/HVAC), leasing commissions, or executive overhead', 'No annual reconciliation statement or tenant right to audit operating expense books'],
+    standardBalanced: 'Tenant pays its Pro Rata Share of Operating Expenses (CAM, real estate taxes, and property insurance), provided that: (a) controllable CAM increases are capped at 5% per year on a non-cumulative basis; (b) Operating Expenses exclude structural/capital replacements (unless amortized over useful life to reduce operating costs), leasing commissions, landlord financing costs, and fines; and (c) Tenant has 90 days after annual reconciliation to audit books, with Landlord reimbursing audit costs if overcharges exceed 5%.',
+    proCustomerFallback: 'Cap controllable CAM at 3–4% non-cumulative, exclude all capital expenditures and management fees above 3% of gross rents, and provide a 180-day audit window with reimbursement if overcharges exceed 3%.',
+    proVendorPosition: 'Include all customary building operating, maintenance, security, tax, insurance, and 5% management/administrative fees, with a 60-day audit window conducted by a non-contingency CPA.',
+    negotiationTips: ['In NNN leases, always define "controllable vs. uncontrollable" CAM expenses and explicitly exclude structural roof/foundation replacements and landlord legal/brokerage fees.']
+  },
+  {
+    id: 'clause-real-estate-earnest-money-contingencies',
+    kind: 'clause',
+    title: 'Real Estate Earnest Money Escrow, Inspection, Financing & Appraisal Contingencies',
+    pillar: 'termination_renewal',
+    aliases: ['earnest money', 'inspection contingency', 'financing contingency', 'appraisal contingency', 'real estate PSA', 'escrow deposit'],
+    summary: 'Protects buyer earnest money deposits during due diligence, inspection, loan underwriting, and appraisal while giving sellers clear cure periods and liquidated-damages remedies upon unjustified buyer default.',
+    riskSignals: ['Non-refundable "hard" earnest money from Day 1 with no inspection, title, or financing contingency', 'Missing escrow holder instructions or ambiguous notice deadline causing inadvertent contingency waiver'],
+    standardBalanced: 'Buyer shall deposit Earnest Money with the named Escrow/Title Company within three (3) business days of Effective Date. Buyer’s obligation to close is conditioned upon satisfactory physical/environmental inspection, clear marketable title, financing commitment, and appraisal at or above Purchase Price within the stated contingency periods. If Buyer timely terminates in writing under an unsatisfied contingency, Escrow Holder shall promptly refund the Earnest Money in full.',
+    proCustomerFallback: 'Keep all contingencies active until affirmative written removal (no passive/automatic waiver), require Seller to cure title defects or credit repair costs, and limit Seller’s sole remedy for buyer breach to retention of Earnest Money.',
+    proVendorPosition: 'Set tight 10-day inspection and 21-day financing windows with automatic waiver if Buyer does not object in writing, and convert Earnest Money to non-refundable liquidated damages upon expiration of due diligence.',
+    negotiationTips: ['Always verify whether the governing state uses passive contingency expiration vs. affirmative written removal (e.g., California CAR forms require written contingency removal).']
   }
 ];
 

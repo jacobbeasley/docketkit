@@ -1,0 +1,1014 @@
+[
+  {
+    "id": "tpl-commercial-lease-agreement",
+    "kind": "template",
+    "audience": "business",
+    "title": "Commercial Lease Agreement (NNN / Gross / Modified Gross)",
+    "category": "real_estate",
+    "aliases": [
+      "Triple Net Lease",
+      "NNN Commercial Lease",
+      "Office Lease Agreement",
+      "Retail Space Lease",
+      "Industrial Warehouse Lease"
+    ],
+    "summary": "Comprehensive commercial lease agreement adaptable for Triple Net (NNN), Full-Service Gross, or Modified Gross rent structures. Covers premises description, permitted use, base rent and escalations, CAM/tax/insurance pass-throughs, tenant improvements, signage, maintenance allocation, commercial insurance, indemnification, SNDA, default remedies, renewal options, and jury waiver.",
+    "stateClauseHooks": [
+      "governing_law",
+      "auto_renewal",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Commercial leases with terms exceeding one year (or three years in certain jurisdictions) may require notarization or subscribing witnesses to record a Memorandum of Lease in county land records or to satisfy state conveyancing statutes.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date this Commercial Lease Agreement is executed."
+      },
+      {
+        "key": "landlord_name",
+        "label": "Landlord Legal Name",
+        "placeholder": "Meridian Commercial Properties LLC",
+        "required": true,
+        "helpText": "Full legal name of the commercial property owner or lessor entity."
+      },
+      {
+        "key": "landlord_address",
+        "label": "Landlord Notice Address",
+        "placeholder": "500 Commerce Plaza, Suite 1200, Chicago, IL 60606",
+        "required": true,
+        "helpText": "Mailing address for formal legal notices and rent remittances."
+      },
+      {
+        "key": "tenant_name",
+        "label": "Tenant Legal Name",
+        "placeholder": "Northstar Retail Group Inc.",
+        "required": true,
+        "helpText": "Full legal name of the business entity or individual leasing the space."
+      },
+      {
+        "key": "tenant_entity_type",
+        "label": "Tenant Entity Type & State",
+        "placeholder": "a Delaware corporation",
+        "required": true,
+        "helpText": "Legal structure and state of formation of Tenant (e.g., a Texas LLC)."
+      },
+      {
+        "key": "premises_address",
+        "label": "Leased Premises Address & Suite",
+        "placeholder": "1420 West Fulton Market, Suite 210, Chicago, IL 60607",
+        "required": true,
+        "helpText": "Full street address, building name, and suite or unit designation."
+      },
+      {
+        "key": "rentable_square_feet",
+        "label": "Rentable Square Feet (RSF)",
+        "placeholder": "4,500",
+        "required": true,
+        "helpText": "Approximate rentable square footage of the leased premises."
+      },
+      {
+        "key": "permitted_use",
+        "label": "Permitted Commercial Use",
+        "placeholder": "general business offices and specialty retail showroom",
+        "required": true,
+        "helpText": "Specific business activities authorized within the premises."
+      },
+      {
+        "key": "lease_structure",
+        "label": "Lease Rent Structure",
+        "placeholder": "Triple Net (NNN)",
+        "required": true,
+        "helpText": "Specify Triple Net (NNN), Full-Service Gross, or Modified Gross."
+      },
+      {
+        "key": "commencement_date",
+        "label": "Lease Commencement Date",
+        "placeholder": "July 1, 2026",
+        "required": true,
+        "helpText": "Date the lease term begins and possession is delivered."
+      },
+      {
+        "key": "expiration_date",
+        "label": "Lease Expiration Date",
+        "placeholder": "June 30, 2031",
+        "required": true,
+        "helpText": "Final date of the initial lease term."
+      },
+      {
+        "key": "base_monthly_rent",
+        "label": "Initial Base Monthly Rent",
+        "placeholder": "$11,250.00",
+        "required": true,
+        "helpText": "Initial monthly base rent excluding additional rent or NNN pass-throughs."
+      },
+      {
+        "key": "annual_escalation_rate",
+        "label": "Annual Rent Escalation",
+        "placeholder": "3.0%",
+        "required": true,
+        "helpText": "Annual percentage increase (or fixed step/CPI formula) applied to base rent."
+      },
+      {
+        "key": "tenant_pro_rata_share",
+        "label": "Tenant Pro Rata Share (%)",
+        "placeholder": "18.5%",
+        "required": true,
+        "helpText": "Tenant's proportionate share of building operating expenses, CAM, taxes, and insurance (enter 0% for Full-Service Gross)."
+      },
+      {
+        "key": "security_deposit",
+        "label": "Security Deposit Amount",
+        "placeholder": "$22,500.00",
+        "required": true,
+        "helpText": "Cash security deposit or letter of credit amount required at signing."
+      },
+      {
+        "key": "insurance_coverage_limit",
+        "label": "Commercial General Liability Limit",
+        "placeholder": "$2,000,000 per occurrence / $4,000,000 aggregate",
+        "required": true,
+        "helpText": "Minimum Commercial General Liability (CGL) insurance coverage Tenant must maintain."
+      },
+      {
+        "key": "renewal_option_terms",
+        "label": "Renewal Option Terms",
+        "placeholder": "one (1) option to renew for five (5) years with 180 days' prior written notice",
+        "required": true,
+        "helpText": "Option to extend or auto-renewal terms and required notice window."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Illinois",
+        "required": true,
+        "helpText": "State where the commercial real property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Commercial leases receive far fewer statutory consumer protections than residential leases; courts generally enforce negotiated NNN pass-throughs, holdover penalties, and waivers as written.",
+      "Pre-dispute jury trial waivers are unenforceable in California and Georgia even in commercial contracts, and several states enforce strict notice rules for automatic renewal provisions in commercial leases.",
+      "States vary on whether a commercial landlord has an affirmative duty to mitigate damages after a tenant abandons the premises, and on statutory lien rights against tenant personal property."
+    ],
+    "templateMarkdown": "# COMMERCIAL LEASE AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Commercial real estate leases allocate substantial financial, environmental, and casualty liabilities. Consult qualified commercial real estate counsel licensed in {{governing_state}} before executing this Agreement.\n\nThis Commercial Lease Agreement (\"Lease\") is made and entered into as of **{{effective_date}}** by and between:\n\n- **Landlord:** {{landlord_name}}, having a notice address at {{landlord_address}} (\"Landlord\"); and\n- **Tenant:** {{tenant_name}}, {{tenant_entity_type}} (\"Tenant\").\n\n## 1. Demised Premises & Common Areas\nLandlord hereby leases to Tenant, and Tenant hereby leases from Landlord, the commercial space located at **{{premises_address}}**, comprising approximately **{{rentable_square_feet}} rentable square feet** (the \"Premises\"), situated within Landlord's building and parcel (the \"Property\"). Tenant, together with its employees, customers, and invitees, is granted a non-exclusive license to use the Common Areas of the Property (including parking areas, lobbies, corridors, and loading zones) subject to Landlord's reasonable, uniformly applied building rules and regulations.\n\n## 2. Lease Term, Delivery & Renewal Option\nThe initial term of this Lease (the \"Term\") commences on **{{commencement_date}}** (the \"Commencement Date\") and expires at 11:59 p.m. on **{{expiration_date}}** (the \"Expiration Date\"), unless earlier terminated pursuant to this Lease. Landlord shall deliver possession of the Premises in broom-clean condition with base building mechanical, electrical, and plumbing systems in working order. Provided Tenant is not then in uncured material default, Tenant shall have the following renewal rights: **{{renewal_option_terms}}**. Any holdover occupancy after expiration without Landlord's written consent shall create a tenancy at sufferance at 150% of the Base Rent then in effect, plus all Additional Rent.\n\n## 3. Permitted Use & Compliance with Laws\nTenant shall use and occupy the Premises solely for **{{permitted_use}}** and for no other purpose without Landlord's prior written consent. Tenant shall obtain and maintain all business licenses, occupancy certificates, and zoning permits required for its operations and shall comply with all applicable federal, state, and local laws, including the Americans with Disabilities Act (ADA) within the interior of the Premises. Tenant shall not store, generate, or release Hazardous Materials on the Property except in de minimis quantities customary for standard office or cleaning supplies handled in strict compliance with environmental laws.\n\n## 4. Rent Structure, Base Rent & Operating Expenses\nThis Lease is structured as a **{{lease_structure}}** lease.\n\n1. **Base Rent:** Tenant shall pay Landlord initial Base Rent of **{{base_monthly_rent}}** per month, payable in advance on the first (1st) day of each calendar month without offset or deduction. On each anniversary of the Commencement Date, Base Rent shall escalate by **{{annual_escalation_rate}}**.\n2. **Additional Rent & Pass-Throughs:** Under a Triple Net (NNN) or Modified Gross structure, Tenant shall pay as Additional Rent Tenant's Pro Rata Share of **{{tenant_pro_rata_share}}** of the Property's Common Area Maintenance (CAM) charges, real estate taxes and assessments, and Landlord's property and liability insurance premiums, payable in monthly estimated installments with an annual reconciliation statement delivered within 120 days after each calendar year. Under a Full-Service Gross structure, operating expenses are included in Base Rent except for Tenant's excess utility consumption or after-hours HVAC requests.\n3. **Late Charges & Interest:** Any installment of Base Rent or Additional Rent not received within five (5) business days after its due date shall incur a late fee of five percent (5%) of the overdue amount plus default interest at the lesser of 12% per annum or the maximum rate permitted under {{governing_state}} law.\n\n## 5. Security Deposit\nConcurrently with execution of this Lease, Tenant shall deposit with Landlord the sum of **{{security_deposit}}** as security for Tenant's faithful performance of all obligations hereunder. Landlord may apply all or any portion of the Security Deposit to cure an uncured Event of Default, and Tenant shall replenish any applied amount within ten (10) business days after written demand. Landlord shall return any unapplied balance within thirty (30) days after expiration of the Term and surrender of the Premises in the required condition, subject to {{governing_state}} law.\n\n## 6. Maintenance, Alterations & Signage\nLandlord shall maintain and repair the roof, exterior walls, structural foundation, and Common Areas of the Property (recoverable through CAM where applicable under Section 4). Tenant shall maintain the interior, non-structural portions of the Premises, including interior glass, doors, lighting, and dedicated HVAC maintenance contracts, in good working order. Tenant shall not make structural alterations or improvements exceeding $5,000 without Landlord's prior written approval of plans and licensed contractors, and Tenant shall keep the Property free of mechanic's liens. Tenant may install exterior or directory signage only in accordance with Landlord's sign criteria and municipal sign ordinances.\n\n## 7. Insurance, Waiver of Subrogation & Indemnification\nThroughout the Term, Tenant shall maintain at its sole expense: (a) Commercial General Liability (CGL) insurance with minimum limits of **{{insurance_coverage_limit}}**, naming Landlord and its property manager as additional insureds; (b) \"All-Risk\" property insurance covering Tenant's trade fixtures, inventory, and leasehold improvements at full replacement cost; and (c) statutory workers' compensation coverage. Each party hereby waives all rights of subrogation against the other for property losses covered by insurance. Tenant shall indemnify, defend, and hold harmless Landlord from third-party claims arising out of Tenant's use of the Premises or negligence, except to the extent caused by Landlord's gross negligence or willful misconduct.\n\n## 8. Assignment, Subletting & Subordination (SNDA)\nTenant shall not assign this Lease or sublet all or any portion of the Premises without Landlord's prior written consent, which shall not be unreasonably withheld, conditioned, or delayed. No assignment or subletting releases Tenant from primary liability unless expressly agreed in writing by Landlord. This Lease is subordinate to all existing and future mortgages or deeds of trust encumbering the Property, provided that any lender agrees to recognize Tenant's occupancy so long as Tenant is not in default (non-disturbance). Tenant agrees to execute a customary Subordination, Non-Disturbance, and Attornment Agreement (SNDA) and Estoppel Certificate within ten (10) business days of request.\n\n## 9. Casualty, Condemnation & Default Remedies\nIf fire or other casualty renders more than 25% of the Premises untenantable and Landlord cannot restore the Premises within 180 days, either party may terminate this Lease upon written notice, with Base Rent abating proportionately during restoration. If a material portion of the Premises is taken by eminent domain, this Lease shall terminate as of the taking date. An Event of Default occurs if Tenant fails to pay rent within five (5) business days after written notice, fails to cure any non-monetary breach within thirty (30) days after written notice, or becomes insolvent. Upon an Event of Default, Landlord may terminate the Lease, re-enter the Premises in compliance with {{governing_state}} law, recover accrued and accelerated/mitigated damages as permitted by law, and pursue all remedies at law or equity.\n\n## 10. Governing Law, Jury Waiver & Miscellaneous\nThis Lease is governed by and construed in accordance with the laws of the State of **{{governing_state}}**, without regard to conflict-of-law rules. TO THE FULLEST EXTENT PERMITTED BY {{governing_state}} LAW, LANDLORD AND TENANT KNOWINGLY AND VOLUNTARILY WAIVE TRIAL BY JURY IN ANY ACTION OR PROCEEDING ARISING OUT OF THIS LEASE OR TENANT'S OCCUPANCY OF THE PREMISES. All notices must be in writing and delivered via certified mail, nationally recognized overnight courier, or personal delivery to the addresses stated herein. This Lease constitutes the entire agreement of the parties and may be amended only in writing signed by both parties.\n\n## 11. Signatures\nIN WITNESS WHEREOF, Landlord and Tenant have caused this Commercial Lease Agreement to be duly executed as of {{effective_date}}.\n\n**LANDLORD: {{landlord_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: ___________________________\n\n**TENANT: {{tenant_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: ___________________________\n"
+  },
+  {
+    "id": "tpl-commercial-sublease-agreement",
+    "kind": "template",
+    "audience": "business",
+    "title": "Commercial Sublease Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Office Sublease Agreement",
+      "Commercial Sublet Contract",
+      "Business Space Sublease",
+      "Retail Sublease"
+    ],
+    "summary": "Commercial sublease agreement allowing an existing commercial tenant (Sublandlord) to sublet all or part of its leased commercial premises to a Subtenant. Incorporates the Master Lease, conditions effectiveness on Master Landlord written consent, defines sublease rent and NNN/utility pass-throughs, allocates furniture/FF&E, requires dual additional-insured coverage, and preserves Sublandlord cure rights.",
+    "stateClauseHooks": [
+      "governing_law",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is rarely required for a commercial sublease unless a memorandum is recorded, but obtaining the Master Landlord's formal written Consent to Sublease is essential to prevent an immediate default under the Master Lease.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "July 1, 2026",
+        "required": true,
+        "helpText": "Date this Commercial Sublease Agreement is signed."
+      },
+      {
+        "key": "sublandlord_name",
+        "label": "Sublandlord Legal Name",
+        "placeholder": "Apex Software Systems LLC",
+        "required": true,
+        "helpText": "Legal name of the existing tenant under the Master Lease."
+      },
+      {
+        "key": "subtenant_name",
+        "label": "Subtenant Legal Name",
+        "placeholder": "Brightline Analytics Inc.",
+        "required": true,
+        "helpText": "Legal name of the business subleasing the premises."
+      },
+      {
+        "key": "master_landlord_name",
+        "label": "Master Landlord Legal Name",
+        "placeholder": "Tower Realty Partners LP",
+        "required": true,
+        "helpText": "Legal name of the building owner/landlord under the Master Lease."
+      },
+      {
+        "key": "master_lease_date",
+        "label": "Master Lease Execution Date",
+        "placeholder": "March 15, 2023",
+        "required": true,
+        "helpText": "Date the underlying Master Lease was originally executed."
+      },
+      {
+        "key": "subleased_premises_address",
+        "label": "Subleased Premises Address",
+        "placeholder": "200 Market Street, Floor 9, Suite 900, San Francisco, CA 94105",
+        "required": true,
+        "helpText": "Full street address and suite description of the subleased space."
+      },
+      {
+        "key": "subleased_rsf",
+        "label": "Subleased Square Footage (RSF)",
+        "placeholder": "3,200",
+        "required": true,
+        "helpText": "Rentable square footage being subleased (whole or partial space)."
+      },
+      {
+        "key": "permitted_use",
+        "label": "Permitted Commercial Use",
+        "placeholder": "general executive and technology offices",
+        "required": true,
+        "helpText": "Business use permitted under both the Master Lease and this Sublease."
+      },
+      {
+        "key": "sublease_start_date",
+        "label": "Sublease Commencement Date",
+        "placeholder": "August 1, 2026",
+        "required": true,
+        "helpText": "Date Subtenant takes possession of the subleased premises."
+      },
+      {
+        "key": "sublease_end_date",
+        "label": "Sublease Expiration Date",
+        "placeholder": "February 28, 2028",
+        "required": true,
+        "helpText": "End date of the sublease (must not exceed the Master Lease expiration date)."
+      },
+      {
+        "key": "monthly_sublease_rent",
+        "label": "Monthly Sublease Base Rent",
+        "placeholder": "$9,600.00",
+        "required": true,
+        "helpText": "Base monthly rent payable by Subtenant to Sublandlord."
+      },
+      {
+        "key": "operating_expense_allocation",
+        "label": "Operating Expense & Utility Allocation",
+        "placeholder": "Subtenant pays 100% of separately metered electricity/internet plus Subtenant's pro rata share of Master Lease CAM escalations over the 2026 base year",
+        "required": true,
+        "helpText": "How CAM, NNN pass-throughs, utilities, and janitorial costs are shared."
+      },
+      {
+        "key": "security_deposit",
+        "label": "Subtenant Security Deposit",
+        "placeholder": "$19,200.00",
+        "required": true,
+        "helpText": "Security deposit paid by Subtenant to Sublandlord."
+      },
+      {
+        "key": "furniture_and_condition",
+        "label": "Premises Condition & Included FF&E",
+        "placeholder": "Delivered AS-IS with existing conference table, 18 workstations, and reception furniture per Exhibit B",
+        "required": true,
+        "helpText": "Condition at delivery and whether existing furniture/equipment is included."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "California",
+        "required": true,
+        "helpText": "State where the commercial property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Because there is generally no privity of contract between a Master Landlord and a Subtenant, termination of the Master Lease automatically terminates the Sublease unless the Master Landlord grants a separate non-disturbance or recognition agreement.",
+      "Many Master Leases require the Sublandlord to remit 50% to 100% of any 'bonus rent' or sublease profits to the Master Landlord and to pay Master Landlord's legal review fee for consent.",
+      "Pre-dispute jury trial waivers are unenforceable in California and Georgia; verify enforceability in the governing state before relying on Section 9."
+    ],
+    "templateMarkdown": "# COMMERCIAL SUBLEASE AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Subleasing commercial property without strict compliance with the Master Lease can trigger an immediate lease default. Consult qualified real estate counsel licensed in {{governing_state}} before signing.\n\nThis Commercial Sublease Agreement (\"Sublease\") is entered into on **{{effective_date}}** by and between:\n\n- **Sublandlord:** {{sublandlord_name}} (\"Sublandlord\"); and\n- **Subtenant:** {{subtenant_name}} (\"Subtenant\").\n\n## 1. Recitals & Master Lease Reference\nSublandlord is the current tenant under that certain commercial lease dated **{{master_lease_date}}** (together with all amendments, the \"Master Lease\") with **{{master_landlord_name}}** (\"Master Landlord\"), covering commercial premises located at **{{subleased_premises_address}}**. A true and complete copy of the Master Lease (with confidential financial terms redacted where applicable) is attached hereto as Exhibit A. Subtenant acknowledges receipt and review of the Master Lease.\n\n## 2. Subleased Premises, Condition & FF&E\nSubject to Master Landlord's consent pursuant to Section 4, Sublandlord hereby subleases to Subtenant approximately **{{subleased_rsf}} rentable square feet** at **{{subleased_premises_address}}** (the \"Subleased Premises\"). Subtenant shall use the Subleased Premises solely for **{{permitted_use}}** in full compliance with the Master Lease. **Delivery Condition & FF&E:** {{furniture_and_condition}}. Subtenant shall maintain all included furniture, fixtures, and equipment in good condition (ordinary wear and tear excepted) and surrender them upon expiration.\n\n## 3. Sublease Term & Master Lease Survival\nThe term of this Sublease (the \"Sublease Term\") shall commence on **{{sublease_start_date}}** and expire on **{{sublease_end_date}}**, unless sooner terminated in accordance with this Sublease or upon earlier termination of the Master Lease. Subtenant acknowledges that this Sublease is expressly subordinate to the Master Lease and shall automatically terminate upon any lawful termination of the Master Lease, provided Sublandlord covenants not to voluntarily surrender or cause a default under the Master Lease during the Sublease Term.\n\n## 4. Condition Precedent: Master Landlord Consent\nThis Sublease is strictly conditioned upon receipt of Master Landlord's written Consent to Sublease within thirty (30) days after the Effective Date. Sublandlord shall use commercially reasonable efforts to obtain such consent, and Subtenant shall promptly provide financial statements, business references, and certificates of insurance reasonably requested by Master Landlord. If Master Landlord refuses consent or fails to respond within such period, either party may terminate this Sublease upon written notice, and Sublandlord shall refund all prepaid rent and the Security Deposit to Subtenant.\n\n## 5. Sublease Rent, Expenses & Security Deposit\n1. **Base Sublease Rent:** Subtenant shall pay Sublandlord monthly rent of **{{monthly_sublease_rent}}** in advance on the first (1st) day of each calendar month during the Sublease Term.\n2. **Operating Expenses & Utilities:** {{operating_expense_allocation}}.\n3. **Security Deposit:** Upon execution hereof, Subtenant shall deliver a Security Deposit of **{{security_deposit}}** to Sublandlord to secure Subtenant's performance. Sublandlord shall return any unapplied balance within thirty (30) days after Subtenant vacates and surrenders the Subleased Premises in compliance with this Sublease and the Master Lease.\n\n## 6. Incorporation of Master Lease Terms\nExcept as expressly modified by this Sublease, all covenants, rules, maintenance duties, alteration restrictions, and surrender obligations imposed on the \"Tenant\" under the Master Lease are incorporated herein by reference and assumed by Subtenant with respect to the Subleased Premises. Sublandlord shall have all rights and remedies against Subtenant that Master Landlord holds against Sublandlord under the Master Lease. Sublandlord shall not be liable for Master Landlord's failure to perform building services, provided Sublandlord uses commercially reasonable efforts to enforce Master Landlord's obligations upon Subtenant's written request.\n\n## 7. Insurance & Indemnification\nPrior to taking possession, Subtenant shall procure and maintain all insurance policies and coverage limits required of the tenant under the Master Lease, naming **both {{sublandlord_name}} and {{master_landlord_name}}** (and their respective property managers and lenders) as additional insureds on Subtenant's Commercial General Liability policy, with full mutual waivers of subrogation. Subtenant shall indemnify, defend, and hold harmless Sublandlord and Master Landlord from any claims, damages, or liabilities arising out of Subtenant's occupancy, negligence, or breach of this Sublease or the Master Lease.\n\n## 8. Default, Shortened Cure Periods & Remedies\nTo enable Sublandlord to cure defaults before Master Landlord exercises remedies under the Master Lease, any notice or cure period afforded to Subtenant under this Sublease shall be shortened by three (3) business days (but never fewer than two (2) business days for monetary defaults and five (5) business days for non-monetary defaults) relative to the corresponding cure period in the Master Lease. Upon an uncured default by Subtenant, Sublandlord may exercise all remedies available under the Master Lease and {{governing_state}} law, including termination, re-entry, and recovery of damages and reasonable attorneys' fees.\n\n## 9. Governing Law, Jury Waiver & Entire Agreement\nThis Sublease is governed by the laws of the State of **{{governing_state}}**. TO THE FULLEST EXTENT PERMITTED BY {{governing_state}} LAW, SUBLANDLORD AND SUBTENANT WAIVE TRIAL BY JURY IN ANY DISPUTE ARISING UNDER THIS SUBLEASE. Subtenant shall not further assign this Sublease or sub-sublet any portion of the Subleased Premises without the prior written consent of both Sublandlord and Master Landlord. This Sublease, together with Exhibit A and Master Landlord's written consent, represents the entire agreement of the parties.\n\n## 10. Signatures & Master Landlord Consent\nIN WITNESS WHEREOF, the parties have executed this Commercial Sublease Agreement as of {{effective_date}}.\n\n**SUBLANDLORD: {{sublandlord_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: ___________________________\n\n**SUBTENANT: {{subtenant_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: ___________________________\n\n**ACKNOWLEDGED & CONSENTED TO BY MASTER LANDLORD: {{master_landlord_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: ___________________________\n"
+  },
+  {
+    "id": "tpl-lease-amendment-extension",
+    "kind": "template",
+    "audience": "both",
+    "title": "Lease Amendment & Renewal / Extension Addendum",
+    "category": "real_estate",
+    "aliases": [
+      "Lease Renewal Agreement",
+      "Lease Extension Addendum",
+      "Commercial Lease Amendment",
+      "Residential Lease Modification"
+    ],
+    "summary": "Versatile addendum for amending an existing residential or commercial lease agreement, extending the lease term, adjusting base rent or security deposit, modifying occupancy or pet/parking terms, and ratifying all unmodified provisions of the original lease.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease"
+    ],
+    "notarizationOrWitnessNote": "Generally does not require notarization unless the original lease was notarized or recorded, or the extended total term triggers state witness/notarization requirements for long-term leases.",
+    "variables": [
+      {
+        "key": "amendment_date",
+        "label": "Amendment Effective Date",
+        "placeholder": "April 15, 2026",
+        "required": true,
+        "helpText": "Date this Lease Amendment & Extension takes effect."
+      },
+      {
+        "key": "amendment_number",
+        "label": "Amendment Number",
+        "placeholder": "First Amendment",
+        "required": true,
+        "helpText": "Sequential label (e.g., First Amendment, Second Amendment)."
+      },
+      {
+        "key": "landlord_name",
+        "label": "Landlord Legal Name",
+        "placeholder": "Oakwood Holdings LLC",
+        "required": true,
+        "helpText": "Full legal name of the Landlord under the original lease."
+      },
+      {
+        "key": "tenant_name",
+        "label": "Tenant Legal Name(s)",
+        "placeholder": "Morgan Lee and Devon Brooks",
+        "required": true,
+        "helpText": "Full legal name(s) of all Tenants signing the amendment."
+      },
+      {
+        "key": "original_lease_date",
+        "label": "Original Lease Date",
+        "placeholder": "June 1, 2025",
+        "required": true,
+        "helpText": "Execution date of the underlying lease being modified."
+      },
+      {
+        "key": "premises_address",
+        "label": "Leased Premises Address",
+        "placeholder": "742 Evergreen Terrace, Suite 104, Denver, CO 80202",
+        "required": true,
+        "helpText": "Full street address and unit/suite number of the leased property."
+      },
+      {
+        "key": "current_expiration_date",
+        "label": "Current Lease Expiration Date",
+        "placeholder": "May 31, 2026",
+        "required": true,
+        "helpText": "Expiration date of the lease prior to this extension."
+      },
+      {
+        "key": "extended_expiration_date",
+        "label": "New Extended Expiration Date",
+        "placeholder": "May 31, 2027",
+        "required": true,
+        "helpText": "New lease end date (or state 'Unchanged' if only amending other terms)."
+      },
+      {
+        "key": "new_monthly_rent",
+        "label": "Amended Monthly Rent",
+        "placeholder": "$2,400.00",
+        "required": true,
+        "helpText": "New monthly rent amount applicable during the extended or amended period."
+      },
+      {
+        "key": "rent_effective_date",
+        "label": "New Rent Effective Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date on which the amended monthly rent takes effect."
+      },
+      {
+        "key": "deposit_adjustment",
+        "label": "Security Deposit Adjustment",
+        "placeholder": "No change; existing $2,250.00 deposit remains held under original terms",
+        "required": true,
+        "helpText": "Specify any additional deposit due or confirm no change to existing deposit."
+      },
+      {
+        "key": "additional_modifications",
+        "label": "Other Amended Lease Terms",
+        "placeholder": "Tenant is granted one additional reserved parking space (#14) at $75/month; pet addendum updated to allow one domestic dog under 40 lbs.",
+        "required": true,
+        "helpText": "Describe any other specific clause changes (utilities, space, roommates, concessions, etc.)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Colorado",
+        "required": true,
+        "helpText": "State where the leased property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "For residential tenancies, rent increases in rent-stabilized or rent-controlled jurisdictions (such as parts of California, New York, Oregon, and Washington, D.C.) are capped by statute and require specific advance written notice periods.",
+      "If a guarantor signed the original commercial or residential lease, obtain the guarantor's written reaffirmation on this amendment so the extension does not inadvertently discharge the guaranty.",
+      "Ensure any security deposit increase complies with state statutory deposit caps (often one to two months' rent for residential properties)."
+    ],
+    "templateMarkdown": "# LEASE AMENDMENT & EXTENSION ADDENDUM\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Verify compliance with local rent-increase notice rules, deposit caps, and statutory disclosures in {{governing_state}} before signing.\n\nThis **{{amendment_number}}** to Lease Agreement (\"Amendment\") is made and entered into as of **{{amendment_date}}** by and between:\n\n- **Landlord:** {{landlord_name}} (\"Landlord\"); and\n- **Tenant:** {{tenant_name}} (\"Tenant\").\n\n## 1. Reference to Original Lease\nLandlord and Tenant are parties to that certain Lease Agreement dated **{{original_lease_date}}** (together with any prior written amendments, the \"Original Lease\") covering the premises located at **{{premises_address}}** (the \"Premises\"). The Original Lease is currently scheduled to expire on **{{current_expiration_date}}**. Capitalized terms not defined in this Amendment have the meanings set forth in the Original Lease.\n\n## 2. Extension of Lease Term\nThe Term of the Original Lease is hereby extended through and including **{{extended_expiration_date}}** (the \"Extended Term\"), unless earlier terminated in accordance with the Original Lease. All options, notice requirements, and holdover provisions of the Original Lease shall apply to the Extended Term except as expressly modified herein.\n\n## 3. Modification of Rent\nCommencing on **{{rent_effective_date}}**, Tenant's monthly rent for the Premises shall be **{{new_monthly_rent}}**, payable in the same manner, on the same due date, and subject to the same late-charge provisions set forth in the Original Lease. Until {{rent_effective_date}}, Tenant shall continue paying rent at the rate currently specified in the Original Lease.\n\n## 4. Security Deposit Adjustment\n**Security Deposit Status:** {{deposit_adjustment}}. Landlord shall continue to hold, account for, and return the Security Deposit in strict accordance with the Original Lease and {{governing_state}} law.\n\n## 5. Additional Specific Amendments\nIn addition to the term, rent, and deposit terms above, the Original Lease is hereby amended as follows:\n\n{{additional_modifications}}\n\n## 6. Ratification, Conflicts & No Default\nExcept as expressly amended by this Amendment, all terms, covenants, conditions, and remedies of the Original Lease remain unchanged, are hereby ratified and confirmed, and continue in full force and effect. In the event of any conflict between the Original Lease and this Amendment, the terms of this Amendment shall control. Each party represents that, as of {{amendment_date}}, it is not aware of any uncured material default by the other party under the Original Lease.\n\n## 7. Governing Law & Counterparts\nThis Amendment is governed by the laws of the State of **{{governing_state}}**. This Amendment may be executed in counterparts and via electronic signature, each of which shall be deemed an original and together constitute one binding instrument.\n\n## 8. Signatures\nIN WITNESS WHEREOF, Landlord and Tenant have executed this {{amendment_number}} as of {{amendment_date}}.\n\n**LANDLORD: {{landlord_name}}**\nSignature: ______________________________  Date: _______________\n\n**TENANT(S): {{tenant_name}}**\nSignature: ______________________________  Date: _______________\n\n**GUARANTOR REAFFIRMATION (if applicable):**\nGuarantor consents to this Amendment and reaffirms all obligations under the original Guaranty.\nSignature: ______________________________  Date: _______________\n"
+  },
+  {
+    "id": "tpl-short-term-vacation-rental",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Short-Term / Vacation Rental Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Vacation Home Rental Contract",
+      "Airbnb Direct Booking Agreement",
+      "STR Guest Agreement",
+      "Transient Occupancy Rental Agreement"
+    ],
+    "summary": "Short-term and vacation rental agreement for transient stays (typically under 30 days). Covers check-in/check-out times, maximum occupancy and quiet hours, itemized rental rate and transient occupancy taxes, cancellation and refund policy, refundable damage deposit, house rules, pool/amenity risk disclosure, right of entry, and non-tenancy transient license status.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease",
+      "consumer_udap"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for short-term vacation rentals. Electronic signature or click-to-accept execution is standard, provided all mandatory fees and cancellation terms are clearly disclosed prior to payment.",
+    "variables": [
+      {
+        "key": "booking_date",
+        "label": "Agreement / Booking Date",
+        "placeholder": "May 12, 2026",
+        "required": true,
+        "helpText": "Date the guest confirms and executes the rental agreement."
+      },
+      {
+        "key": "host_name",
+        "label": "Host / Property Owner Name",
+        "placeholder": "Coastal Retreat Holdings LLC",
+        "required": true,
+        "helpText": "Legal name of the property owner or authorized vacation rental host."
+      },
+      {
+        "key": "host_contact",
+        "label": "Host 24/7 Local Contact Info",
+        "placeholder": "(805) 555-0194 / stays@coastalretreat.example",
+        "required": true,
+        "helpText": "Emergency phone number and email for guest support during the stay."
+      },
+      {
+        "key": "guest_name",
+        "label": "Primary Guest Full Name",
+        "placeholder": "Elena Ramirez",
+        "required": true,
+        "helpText": "Full legal name of the adult guest (minimum age 21 or 25) responsible for the stay."
+      },
+      {
+        "key": "property_address",
+        "label": "Vacation Property Address",
+        "placeholder": "318 Ocean Breeze Lane, Santa Barbara, CA 93101",
+        "required": true,
+        "helpText": "Full street address of the short-term rental property."
+      },
+      {
+        "key": "str_permit_number",
+        "label": "Local STR Permit / License Number",
+        "placeholder": "STR-2026-04819 (or 'N/A if exempt')",
+        "required": true,
+        "helpText": "Municipal short-term rental registration or transient occupancy tax certificate number."
+      },
+      {
+        "key": "checkin_datetime",
+        "label": "Check-In Date & Time",
+        "placeholder": "July 10, 2026 at 4:00 PM",
+        "required": true,
+        "helpText": "Scheduled arrival date and earliest check-in time."
+      },
+      {
+        "key": "checkout_datetime",
+        "label": "Check-Out Date & Time",
+        "placeholder": "July 15, 2026 at 11:00 AM",
+        "required": true,
+        "helpText": "Scheduled departure date and mandatory check-out time."
+      },
+      {
+        "key": "max_guests",
+        "label": "Maximum Overnight Guests",
+        "placeholder": "6 guests (no unauthorized daytime events or parties)",
+        "required": true,
+        "helpText": "Maximum permitted number of overnight occupants and visitor limits."
+      },
+      {
+        "key": "total_rental_charges",
+        "label": "Itemized Rent, Cleaning Fee & Taxes",
+        "placeholder": "$2,250.00 lodging ($450/night x 5 nights) + $225.00 cleaning fee + $297.00 local transient occupancy tax = $2,772.00 total",
+        "required": true,
+        "helpText": "Transparent all-in breakdown of nightly rate, mandatory cleaning/resort fees, and applicable occupancy taxes."
+      },
+      {
+        "key": "damage_deposit",
+        "label": "Refundable Damage Deposit",
+        "placeholder": "$500.00",
+        "required": true,
+        "helpText": "Security/damage deposit amount or credit card authorization hold."
+      },
+      {
+        "key": "cancellation_policy",
+        "label": "Cancellation & Refund Policy",
+        "placeholder": "100% refund if cancelled at least 14 days before check-in; 50% refund if cancelled 7–13 days prior; non-refundable within 7 days of check-in",
+        "required": true,
+        "helpText": "Clear schedule for guest cancellations and refunds."
+      },
+      {
+        "key": "house_rules_summary",
+        "label": "Key House Rules (Smoking, Pets, Quiet Hours)",
+        "placeholder": "No smoking/vaping indoors; no pets; quiet hours 10:00 PM to 8:00 AM; maximum 2 parked vehicles in driveway",
+        "required": true,
+        "helpText": "Core occupancy rules, noise ordinances, parking limits, and pet/smoking restrictions."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "California",
+        "required": true,
+        "helpText": "State where the vacation rental property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Many cities and counties strictly regulate short-term rentals (requiring permits, primary-residence verification, minimum night stays, and transient occupancy tax collection); confirm local zoning and HOA rules before hosting.",
+      "Stays lasting 28 to 30+ consecutive days can automatically convert a transient guest into a statutory residential tenant under state law, requiring formal judicial eviction rather than immediate removal.",
+      "State consumer protection and 'junk fee' statutes (including California SB 478 and FTC lodging fee rules) require all mandatory fees (such as cleaning fees) to be transparently disclosed upfront."
+    ],
+    "templateMarkdown": "# SHORT-TERM / VACATION RENTAL AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Short-term rentals are subject to municipal zoning, HOA restrictions, transient occupancy tax laws, and consumer fee-disclosure statutes in {{governing_state}}. Consult a local attorney before use.\n\nThis Short-Term / Vacation Rental Agreement (\"Agreement\") is entered into on **{{booking_date}}** by and between:\n\n- **Host / Owner:** {{host_name}}, Local Contact: {{host_contact}} (\"Host\"); and\n- **Primary Guest:** {{guest_name}} (\"Guest\").\n\n## 1. Property & Transient License Status\nHost grants Guest a revocable, non-transferable license to occupy the furnished vacation residence located at **{{property_address}}** (the \"Property\") (Local Permit / Registration: **{{str_permit_number}}**). The parties expressly agree that this Agreement is a **short-term transient lodging license** and does not create a residential landlord-tenant relationship or permanent tenancy under {{governing_state}} law. Guest shall not establish residency, receive personal mail, or hold over beyond check-out.\n\n## 2. Stay Dates, Check-In & Check-Out\n- **Check-In:** {{checkin_datetime}}\n- **Check-Out:** {{checkout_datetime}}\n\nAccess instructions will be provided after receipt of full payment and execution of this Agreement. Unauthorized late check-out may incur an additional fee of up to one (1) full nightly rate if it disrupts scheduled turnover cleaning or subsequent reservations.\n\n## 3. Occupancy Limits & House Rules\nOccupancy of the Property is strictly limited to **{{max_guests}}**. Guest must be at least 21 years of age and remain on-site throughout the stay. Guest and all members of Guest's party agree to comply with the following House Rules: **{{house_rules_summary}}**. Any unauthorized party, illegal activity, or material violation of noise or occupancy limits constitutes grounds for immediate revocation of this license and removal without refund, in addition to reimbursement of any municipal fines assessed against Host.\n\n## 4. Itemized Rates, Taxes & Payment\nThe complete, all-in itemized price for Guest's stay (including all mandatory fees and applicable transient occupancy taxes) is: **{{total_rental_charges}}**. Payment must be received in full prior to check-in. Host shall remit collected transient occupancy taxes to the applicable taxing authorities as required by law.\n\n## 5. Refundable Damage Deposit\nGuest shall provide a refundable damage deposit (or pre-authorized payment hold) of **{{damage_deposit}}** prior to check-in. Within seven (7) to fourteen (14) days after check-out (or any shorter period mandated by {{governing_state}} law), Host shall release or refund the deposit less documented, itemized deductions for physical damage beyond ordinary wear and tear, missing inventory, excessive cleaning (such as smoke remediation or biohazard cleanup), or unreturned keys/access devices.\n\n## 6. Cancellation & Force Majeure\n**Cancellation Policy:** {{cancellation_policy}}. All cancellation notices must be submitted in writing. If the Property becomes uninhabitable prior to or during the stay due to fire, severe weather, mandatory government evacuation, or major utility outage not caused by Guest, Host shall refund the unused portion of the rental charges as Guest's sole remedy. Travel insurance is strongly recommended.\n\n## 7. Safety, Privacy & Host Right of Entry\nHost warrants that the Property is equipped with working smoke detectors, carbon monoxide alarms, and a fire extinguisher. Any exterior security cameras or noise-decibel monitors (which never record audio or interior spaces) must be disclosed to Guest prior to booking in compliance with {{governing_state}} privacy laws. Host or maintenance personnel may enter the Property with reasonable advance notice for urgent repairs, or immediately without notice in an emergency threatening safety or property.\n\n## 8. Assumption of Risk & Liability\nGuest assumes responsibility for the safety and supervision of all guests and minor children during the stay, particularly around any pools, hot tubs, decks, stairs, fireplaces, or recreational equipment. To the fullest extent permitted by {{governing_state}} law, Host is not responsible for loss or theft of Guest's personal belongings or for interruptions of third-party utilities (such as internet or municipal power) beyond Host's control. Nothing in this Agreement waives liability for Host's gross negligence, willful misconduct, or non-waivable statutory duties.\n\n## 9. Governing Law & Signatures\nThis Agreement is governed by the laws of the State of **{{governing_state}}** and represents the entire agreement between Host and Guest.\n\n**HOST / OWNER: {{host_name}}**\nSignature: ______________________________  Date: _______________\n\n**PRIMARY GUEST: {{guest_name}}**\nSignature: ______________________________  Date: _______________\n"
+  },
+  {
+    "id": "tpl-property-management-agreement",
+    "kind": "template",
+    "audience": "business",
+    "title": "Property Management Agreement (Residential & Commercial)",
+    "category": "real_estate",
+    "aliases": [
+      "Real Estate Management Contract",
+      "Landlord Property Manager Agreement",
+      "Commercial Property Management Contract",
+      "Rental Management Agreement"
+    ],
+    "summary": "Comprehensive property management agreement appointing a licensed real estate manager to lease, operate, maintain, and account for residential or commercial rental property. Covers management fees, leasing commissions, trust account handling, maintenance spending caps, monthly financial reporting, Fair Housing compliance, insurance, indemnification, termination, auto-renewal, and jury waiver.",
+    "stateClauseHooks": [
+      "governing_law",
+      "auto_renewal",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is typically not required, though the Property Manager must hold an active real estate broker or property management license if required by the state where the managed property is located.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date this Property Management Agreement takes effect."
+      },
+      {
+        "key": "owner_name",
+        "label": "Property Owner Legal Name",
+        "placeholder": "Crestview Investment Properties LLC",
+        "required": true,
+        "helpText": "Full legal name of the property owner."
+      },
+      {
+        "key": "owner_address",
+        "label": "Owner Notice Address",
+        "placeholder": "900 Peachtree Street NE, Suite 1500, Atlanta, GA 30309",
+        "required": true,
+        "helpText": "Owner's mailing address for statements and legal notices."
+      },
+      {
+        "key": "manager_name",
+        "label": "Property Manager Legal Name",
+        "placeholder": "Keystone Real Estate Management Inc.",
+        "required": true,
+        "helpText": "Legal name of the property management company or licensed broker."
+      },
+      {
+        "key": "manager_license_number",
+        "label": "Manager Real Estate License #",
+        "placeholder": "GA-BK-0049218 (or 'Exempt under state law')",
+        "required": true,
+        "helpText": "State real estate broker or property management license number."
+      },
+      {
+        "key": "managed_property_address",
+        "label": "Managed Property Address & Type",
+        "placeholder": "2400 Highland Avenue, Atlanta, GA 30307 (12-unit mixed-use residential/retail building)",
+        "required": true,
+        "helpText": "Street address and description of the residential or commercial property being managed."
+      },
+      {
+        "key": "initial_term_months",
+        "label": "Initial Term (Months)",
+        "placeholder": "12",
+        "required": true,
+        "helpText": "Length of the initial management term in months."
+      },
+      {
+        "key": "renewal_notice_days",
+        "label": "Non-Renewal / Termination Notice (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Advance written notice required to prevent renewal or terminate."
+      },
+      {
+        "key": "management_fee_rate",
+        "label": "Monthly Management Fee",
+        "placeholder": "8% of gross collected monthly rent (minimum $250/month)",
+        "required": true,
+        "helpText": "Ongoing monthly compensation paid to the Manager."
+      },
+      {
+        "key": "leasing_fee",
+        "label": "New Tenant Placement / Leasing Fee",
+        "placeholder": "50% of first full month's rent for new leases; $250 flat fee for renewals",
+        "required": true,
+        "helpText": "Commission for marketing, screening, and executing new or renewal leases."
+      },
+      {
+        "key": "maintenance_spending_limit",
+        "label": "Repair Approval Threshold",
+        "placeholder": "$500.00",
+        "required": true,
+        "helpText": "Maximum single non-emergency repair Manager may authorize without Owner's prior written approval."
+      },
+      {
+        "key": "operating_reserve_amount",
+        "label": "Owner Operating Reserve",
+        "placeholder": "$2,500.00",
+        "required": true,
+        "helpText": "Minimum cash reserve Owner maintains in Manager's trust account for property expenses."
+      },
+      {
+        "key": "disbursement_day",
+        "label": "Monthly Statement & Payout Day",
+        "placeholder": "15th",
+        "required": true,
+        "helpText": "Day of each month by which Manager delivers financial statements and remits net owner proceeds."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Georgia",
+        "required": true,
+        "helpText": "State where the managed real property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Most states require third-party property managers who lease property and collect rent for others to hold an active state real estate broker license and to deposit rent and security deposits into segregated, state-compliant trust/escrow accounts.",
+      "State automatic-renewal statutes (e.g., New York, Illinois, California, Wisconsin) may restrict or require conspicuous notice for auto-renewing business service contracts.",
+      "Pre-dispute jury trial waivers are unenforceable in Georgia and California; confirm local enforceability before relying on Section 9."
+    ],
+    "templateMarkdown": "# PROPERTY MANAGEMENT AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Property management licensing, escrow trust accounting, and Fair Housing compliance are strictly regulated under {{governing_state}} and federal law. Consult qualified real estate counsel before signing.\n\nThis Property Management Agreement (\"Agreement\") is entered into on **{{effective_date}}** by and between:\n\n- **Owner:** {{owner_name}}, with a notice address of {{owner_address}} (\"Owner\"); and\n- **Manager:** {{manager_name}}, License No. **{{manager_license_number}}** (\"Manager\").\n\n## 1. Appointment & Managed Property\nOwner hereby appoints Manager as Owner's exclusive agent to lease, operate, manage, and maintain the real property located at **{{managed_property_address}}** (the \"Property\"), and Manager accepts such appointment subject to the terms of this Agreement. Manager shall perform its duties as an independent contractor with the care, skill, and diligence customary for professional property managers in {{governing_state}}.\n\n## 2. Term, Renewal & Termination\nThis Agreement shall commence on **{{effective_date}}** and continue for an initial term of **{{initial_term_months}} months**. Thereafter, this Agreement shall automatically renew on a month-to-month basis (or successive annual terms where permitted by {{governing_state}} law) unless either party delivers written notice of non-renewal at least **{{renewal_notice_days}} days** prior to the end of the then-current term. Either party may terminate this Agreement for uncured material breach after fifteen (15) days' written notice, or immediately upon loss of Manager's required license, insolvency, or fraud. Upon termination, Manager shall promptly transfer all keys, leases, tenant files, security deposits, and net owner funds (less accrued fees and documented obligations) within thirty (30) days.\n\n## 3. Leasing, Screening & Fair Housing Compliance\nManager is authorized to advertise vacancies, show the Property, screen prospective tenants using objective written criteria, negotiate and execute leases on Owner-approved forms, collect rents and security deposits, issue statutory notices, and coordinate lawful eviction proceedings through Owner-approved legal counsel. Both Owner and Manager shall strictly comply with the federal Fair Housing Act, the Americans with Disabilities Act (ADA), the Fair Credit Reporting Act (FCRA), and all {{governing_state}} and local anti-discrimination and landlord-tenant laws.\n\n## 4. Maintenance, Repairs & Spending Authority\nManager shall arrange routine maintenance, landscaping, and necessary repairs using qualified, insured vendors. Manager may incur single non-emergency repair expenses up to **{{maintenance_spending_limit}}** without Owner's prior written consent. Any single non-emergency expenditure exceeding {{maintenance_spending_limit}} requires Owner's prior written approval, except that Manager may authorize immediate emergency repairs necessary to protect life, prevent structural damage, or restore essential habitability services, with prompt notice to Owner. Manager shall disclose any affiliated vendor relationships or markups in writing.\n\n## 5. Trust Accounting, Operating Reserve & Reporting\nManager shall deposit all collected rents and security deposits into segregated, FDIC-insured trust/escrow accounts in strict compliance with {{governing_state}} real estate commission rules, and shall never commingle Owner funds with Manager's operating funds. Owner agrees to fund and maintain an Operating Reserve of **{{operating_reserve_amount}}** in the trust account for routine property expenses. On or before the **{{disbursement_day}}** day of each calendar month, Manager shall deliver an itemized monthly income-and-expense statement and disburse net proceeds to Owner, along with an annual year-end tax summary (Form 1099) as required by law.\n\n## 6. Manager Compensation\nAs full compensation for services hereunder, Owner agrees to pay Manager:\n\n1. **Monthly Management Fee:** {{management_fee_rate}}, deductible monthly from collected gross receipts.\n2. **Leasing / Renewal Fee:** {{leasing_fee}}.\n3. **Pass-Through Costs:** Actual out-of-pocket costs for approved advertising, legal/eviction court costs, and third-party vendor invoices.\n\n## 7. Insurance & Indemnification\nOwner shall maintain Commercial General Liability and property casualty insurance on the Property with customary coverage limits and shall name **{{manager_name}}** as an additional insured on Owner's liability policy. Manager shall maintain Errors & Omissions (E&O) insurance, employee dishonesty/fidelity bonding, and statutory workers' compensation coverage. Owner shall indemnify, defend, and hold Manager harmless from third-party claims arising out of the condition or ownership of the Property, except to the extent caused by Manager's negligence, willful misconduct, or breach of this Agreement. Manager shall indemnify Owner for claims resulting from Manager's negligence, fraud, or unlawful conduct.\n\n## 8. Owner Representations\nOwner represents that Owner holds lawful title or authority to lease the Property, that the Property is not subject to undisclosed foreclosure or code-enforcement orders, and that Owner has disclosed all known material defects, lead-based paint (for pre-1978 residential buildings), and environmental hazards.\n\n## 9. Governing Law, Jury Waiver & Entire Agreement\nThis Agreement is governed by the laws of the State of **{{governing_state}}**. TO THE FULLEST EXTENT PERMITTED BY {{governing_state}} LAW, OWNER AND MANAGER WAIVE TRIAL BY JURY IN ANY LITIGATION ARISING OUT OF THIS AGREEMENT. This Agreement constitutes the complete understanding of the parties and may be amended only in writing signed by both parties.\n\n## 10. Signatures\nIN WITNESS WHEREOF, Owner and Manager have executed this Property Management Agreement as of {{effective_date}}.\n\n**OWNER: {{owner_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: ___________________________\n\n**MANAGER: {{manager_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: ___________________________\n"
+  },
+  {
+    "id": "tpl-rental-application-screening",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Residential Rental Application & Tenant Screening Consent",
+    "category": "real_estate",
+    "aliases": [
+      "Tenant Application Form",
+      "Apartment Rental Application",
+      "Background & Credit Check Consent",
+      "Tenant Screening Authorization"
+    ],
+    "summary": "Residential rental application and standalone Fair Credit Reporting Act (FCRA) consumer report authorization. Collects applicant identity, residential history, employment/income verification, household/vehicle/pet details, discloses application fee terms and written screening criteria, and documents applicant consent to credit, eviction, and lawful background screening.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease",
+      "privacy_recording"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required. Under the federal Fair Credit Reporting Act (FCRA), consumer report authorization must be clear, conspicuous, and signed (physically or electronically) by each adult applicant.",
+    "variables": [
+      {
+        "key": "application_date",
+        "label": "Application Date",
+        "placeholder": "May 18, 2026",
+        "required": true,
+        "helpText": "Date the prospective tenant submits the application."
+      },
+      {
+        "key": "landlord_or_manager_name",
+        "label": "Landlord / Property Manager Name",
+        "placeholder": "Parkside Residential Management LLC",
+        "required": true,
+        "helpText": "Name of the landlord or management company receiving the application."
+      },
+      {
+        "key": "property_address",
+        "label": "Rental Property Address",
+        "placeholder": "615 Cedar Lane, Apt 2C, Seattle, WA 98109",
+        "required": true,
+        "helpText": "Address and unit number of the residential dwelling applied for."
+      },
+      {
+        "key": "desired_move_in_date",
+        "label": "Desired Move-In Date",
+        "placeholder": "July 1, 2026",
+        "required": true,
+        "helpText": "Target lease start date."
+      },
+      {
+        "key": "monthly_rent",
+        "label": "Advertised Monthly Rent",
+        "placeholder": "$2,100.00",
+        "required": true,
+        "helpText": "Monthly rent for the unit being applied for."
+      },
+      {
+        "key": "application_fee",
+        "label": "Application / Screening Fee",
+        "placeholder": "$45.00 (actual cost of third-party screening report; refundable if unused)",
+        "required": true,
+        "helpText": "Screening fee amount and refund policy (must comply with state statutory caps)."
+      },
+      {
+        "key": "applicant_full_name",
+        "label": "Applicant Full Legal Name",
+        "placeholder": "Jordan Taylor Kim",
+        "required": true,
+        "helpText": "Full legal name of the adult applicant."
+      },
+      {
+        "key": "applicant_contact",
+        "label": "Applicant Phone & Email",
+        "placeholder": "(206) 555-0148 / jordan.kim@example.com",
+        "required": true,
+        "helpText": "Primary phone number and email address for application communications."
+      },
+      {
+        "key": "current_residence",
+        "label": "Current Address & Monthly Rent",
+        "placeholder": "1104 Pine St, Apt 502, Seattle, WA 98101 ($1,950/month; 24 months)",
+        "required": true,
+        "helpText": "Current residential address, monthly housing payment, and length of stay."
+      },
+      {
+        "key": "employment_income_summary",
+        "label": "Current Employer & Gross Monthly Income",
+        "placeholder": "Cascade Health Systems — Operations Analyst — $7,400/month gross",
+        "required": true,
+        "helpText": "Employer name, position, and verifiable gross monthly income (including lawful non-wage income sources)."
+      },
+      {
+        "key": "household_and_pets",
+        "label": "Proposed Occupants & Pets",
+        "placeholder": "1 adult occupant; 1 domestic cat (10 lbs)",
+        "required": true,
+        "helpText": "Number of proposed occupants and any pets (assistance animals are accommodated separately under Fair Housing laws)."
+      },
+      {
+        "key": "screening_agency_name",
+        "label": "Consumer Reporting Agency Name",
+        "placeholder": "TransUnion SmartMove / ResidentVerify",
+        "required": true,
+        "helpText": "Name of the third-party tenant screening company providing credit/background reports."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Washington",
+        "required": true,
+        "helpText": "State where the rental property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Several states and cities cap application fees (e.g., $20 in New York, actual cost cap in California and Washington, prohibited in Massachusetts) or require landlords to accept portable reusable tenant screening reports.",
+      "Fair Housing laws and local 'Fair Chance' ordinances (such as in Seattle, Cook County, New York City, and New Jersey) restrict or prohibit consideration of criminal arrest records, sealed eviction records, or source-of-income (e.g., housing vouchers).",
+      "Under the federal Fair Credit Reporting Act (15 U.S.C. § 1681m), if an application is denied or approved on less favorable terms (such as a higher deposit) based in whole or in part on a consumer report, the landlord MUST issue a written Adverse Action Notice."
+    ],
+    "templateMarkdown": "# RESIDENTIAL RENTAL APPLICATION & TENANT SCREENING CONSENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Tenant screening is governed by the federal Fair Housing Act, the Fair Credit Reporting Act (FCRA), and {{governing_state}} / local fee-cap and fair-chance ordinances. Consult qualified counsel before use.\n\n- **Date of Application:** {{application_date}}\n- **Landlord / Property Manager:** {{landlord_or_manager_name}}\n- **Property Applied For:** {{property_address}}\n- **Desired Move-In Date:** {{desired_move_in_date}} | **Monthly Rent:** {{monthly_rent}}\n\n## 1. Applicant Information & Household Details\n1. **Applicant Full Legal Name:** {{applicant_full_name}}\n2. **Phone & Email:** {{applicant_contact}}\n3. **Current Residence & Housing Payment:** {{current_residence}}\n4. **Employment & Verifiable Income:** {{employment_income_summary}}\n5. **Proposed Occupants & Pets:** {{household_and_pets}}\n\n*(Note: Do not submit Social Security Numbers or government ID copies over unsecured email; sensitive identifiers shall be entered directly into the encrypted portal of the screening agency listed in Section 4.)*\n\n## 2. Equal Housing Opportunity & Written Screening Criteria\n{{landlord_or_manager_name}} complies strictly with the federal Fair Housing Act and all {{governing_state}} and local anti-discrimination laws, and does not discriminate on the basis of race, color, religion, sex, disability, familial status, national origin, sexual orientation, gender identity, lawful source of income (including housing vouchers where protected), or any other protected class. Applications are evaluated objectively based on verifiable income/ability to pay, rental payment history, credit history, and lawful background criteria disclosed to Applicant prior to collecting any fee.\n\n## 3. Application Fee Disclosure & Non-Binding Status\nThe application/screening fee is **{{application_fee}}**, which shall not exceed the maximum permitted under {{governing_state}} law. Submission of this Application and payment of the screening fee **does not** create a lease or guarantee approval; a tenancy is formed only upon written approval and execution of a formal Lease Agreement by all parties. If the unit is rented to a prior applicant before Applicant's screening report is ordered, any unexpended screening fee shall be promptly refunded.\n\n## 4. FCRA Authorization for Consumer & Background Reports\nApplicant hereby authorizes **{{landlord_or_manager_name}}** and its designated consumer reporting agency, **{{screening_agency_name}}**, to obtain consumer reports, credit reports, rental/eviction history (where permitted by law), employment/income verifications, and lawful background checks solely for the purpose of evaluating this rental application. Applicant further authorizes current and prior landlords and employers to verify information provided herein.\n\n1. **Adverse Action Rights:** If {{landlord_or_manager_name}} takes any adverse action (such as denying the application, requiring a co-signer, or increasing the security deposit) based in whole or in part on information in a consumer report, {{landlord_or_manager_name}} shall provide Applicant with a written Adverse Action Notice identifying the consumer reporting agency and informing Applicant of the right to obtain a free copy of the report and dispute inaccurate information under the FCRA.\n2. **Privacy & Data Security:** Applicant's personal data shall be stored securely, used exclusively for tenancy evaluation and compliance with {{governing_state}} law, and disposed of securely in accordance with the FTC Disposal Rule once no longer required.\n\n## 5. Applicant Certification & Signature\nI, **{{applicant_full_name}}**, certify that all information provided in this Application is true, accurate, and complete to the best of my knowledge. I understand that material misrepresentation or omission may result in denial of this Application or termination of any resulting lease in accordance with {{governing_state}} law.\n\n**APPLICANT SIGNATURE:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{applicant_full_name}}\n"
+  },
+  {
+    "id": "tpl-notice-to-enter-premises",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Landlord Notice of Entry / Inspection",
+    "category": "real_estate",
+    "aliases": [
+      "24-Hour Notice to Enter",
+      "Notice of Property Inspection",
+      "Landlord Right of Entry Notice",
+      "Notice to Enter Dwelling Unit"
+    ],
+    "summary": "Formal written advance notice from a landlord or property manager to a residential tenant prior to entering a leased dwelling for repairs, safety inspections, pest control, or property showings. Documents statutory notice timing, scheduled entry window, specific purpose, authorized entrants, and tenant rescheduling contact.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required, but retaining proof of service (such as date-stamped posting, hand-delivery log, email confirmation, or mailing receipt) is important to verify statutory advance notice was timely given.",
+    "variables": [
+      {
+        "key": "notice_date",
+        "label": "Date of Notice",
+        "placeholder": "May 20, 2026",
+        "required": true,
+        "helpText": "Calendar date this notice is issued and served."
+      },
+      {
+        "key": "landlord_name",
+        "label": "Landlord / Property Manager Name",
+        "placeholder": "Summit Residential Properties LLC",
+        "required": true,
+        "helpText": "Name of the landlord or authorized property management company."
+      },
+      {
+        "key": "landlord_contact",
+        "label": "Landlord Phone & Email",
+        "placeholder": "(303) 555-0182 / maintenance@summitres.example",
+        "required": true,
+        "helpText": "Contact information for the tenant to confirm or request a reasonable reschedule."
+      },
+      {
+        "key": "tenant_name",
+        "label": "Tenant Full Name(s)",
+        "placeholder": "Avery Nguyen and Samira Ortiz",
+        "required": true,
+        "helpText": "Full name(s) of the tenant(s) occupying the premises."
+      },
+      {
+        "key": "premises_address",
+        "label": "Leased Premises Address",
+        "placeholder": "1550 Blake Street, Apt 604, Denver, CO 80202",
+        "required": true,
+        "helpText": "Full street address and apartment/unit number."
+      },
+      {
+        "key": "advance_notice_hours",
+        "label": "Advance Notice Period Provided",
+        "placeholder": "48 hours",
+        "required": true,
+        "helpText": "Amount of advance notice given (e.g., 24 hours, 48 hours, or 2 days per state statute)."
+      },
+      {
+        "key": "entry_date",
+        "label": "Scheduled Date of Entry",
+        "placeholder": "May 22, 2026",
+        "required": true,
+        "helpText": "Date on which entry is scheduled to occur."
+      },
+      {
+        "key": "entry_time_window",
+        "label": "Scheduled Entry Time Window",
+        "placeholder": "10:00 AM to 12:00 PM",
+        "required": true,
+        "helpText": "Reasonable daytime time window for entry."
+      },
+      {
+        "key": "purpose_of_entry",
+        "label": "Specific Lawful Purpose of Entry",
+        "placeholder": "Annual HVAC filter replacement, smoke/CO detector testing, and inspection of reported kitchen sink leak",
+        "required": true,
+        "helpText": "Specific statutory reason for entering (repairs, inspection, showing to prospective tenants/buyers, etc.)."
+      },
+      {
+        "key": "authorized_persons",
+        "label": "Authorized Person(s) Entering",
+        "placeholder": "Landlord representative (Marcus Vance) and licensed technician from Mile High HVAC",
+        "required": true,
+        "helpText": "Names or roles of individuals authorized to enter the dwelling."
+      },
+      {
+        "key": "service_method",
+        "label": "Method of Notice Delivery",
+        "placeholder": "Posted on front entry door and sent via email per Lease Agreement",
+        "required": true,
+        "helpText": "How this notice was delivered to the tenant."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Colorado",
+        "required": true,
+        "helpText": "State where the leased property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Minimum statutory advance notice varies by state: most states require 24 hours (e.g., California, Oregon, Florida for repairs, Arizona), while several require 48 hours (e.g., Washington, Virginia for routine maintenance, Maine, Hawaii) or 'reasonable notice'.",
+      "Entry must generally occur during normal business or reasonable daytime hours (commonly 8:00 AM to 5:00 PM or 6:00 PM) unless the tenant explicitly agrees otherwise or an immediate emergency exists.",
+      "Repeated or pretextual entries without lawful cause can violate the tenant's statutory covenant of quiet enjoyment and trigger statutory damages."
+    ],
+    "templateMarkdown": "# LANDLORD NOTICE OF ENTRY / INSPECTION\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Verify the minimum statutory notice period, permitted hours, and service methods required under {{governing_state}} law and your Lease Agreement before entering.\n\n- **Date of Notice:** {{notice_date}}\n- **To Tenant(s):** {{tenant_name}}\n- **Premises Address:** {{premises_address}}\n- **From Landlord / Manager:** {{landlord_name}}\n\n## 1. Statutory Advance Notice of Entry\nPLEASE TAKE NOTICE that pursuant to your Lease Agreement and applicable **{{governing_state}}** landlord-tenant law, Landlord or Landlord's authorized representative intends to enter the Premises located at **{{premises_address}}** following **{{advance_notice_hours}}** advance notice.\n\n## 2. Scheduled Date, Time Window & Purpose\n- **Scheduled Entry Date:** {{entry_date}}\n- **Approximate Time Window:** {{entry_time_window}}\n- **Specific Purpose of Entry:** {{purpose_of_entry}}\n- **Authorized Person(s) Entering:** {{authorized_persons}}\n\n## 3. Tenant Presence, Pets & Rescheduling\nYou are welcome, but not required, to be present during the scheduled entry. If you will not be present, authorized personnel will use the management passkey, complete the stated work promptly, and securely relock the Premises upon departure. For the safety of your pets and visiting personnel, please ensure any pets are safely secured during the entry window. If the scheduled time creates a substantial hardship or you need to request an alternative reasonable daytime window, please contact **{{landlord_name}}** as soon as possible at **{{landlord_contact}}**.\n\n## 4. Respect for Quiet Enjoyment\nEntry will be strictly limited to the purpose stated in Section 2 and conducted in a courteous, professional manner respecting your privacy and personal property in accordance with {{governing_state}} law.\n\n## 5. Certificate of Service & Signature\nI certify that this Landlord Notice of Entry was served on Tenant(s) on **{{notice_date}}** via: **{{service_method}}**.\n\n**ISSUED BY: {{landlord_name}}**\nSignature: ______________________________  Date: _______________\nContact: {{landlord_contact}}\n"
+  },
+  {
+    "id": "tpl-security-deposit-itemization",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Security Deposit Accounting & Itemized Deduction Letter",
+    "category": "real_estate",
+    "aliases": [
+      "Security Deposit Return Letter",
+      "Itemized Deduction Statement",
+      "Move-Out Deposit Accounting",
+      "Deposit Disposition Notice"
+    ],
+    "summary": "Formal post-move-out security deposit accounting and itemized deduction statement from landlord to former tenant. Documents original deposit held, statutory accrued interest (if applicable), itemized lawful deductions excluding normal wear and tear, supporting receipts/estimates, net refund enclosed or balance due, and tenant dispute contact details.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required, but sending this statement via Certified Mail or another trackable method specified by state law before the statutory deadline is critical to avoid double or treble damages penalties.",
+    "variables": [
+      {
+        "key": "statement_date",
+        "label": "Statement Date",
+        "placeholder": "June 14, 2026",
+        "required": true,
+        "helpText": "Date this security deposit accounting statement is issued and mailed."
+      },
+      {
+        "key": "landlord_name",
+        "label": "Landlord / Property Manager Name",
+        "placeholder": "Maple Street Rentals LLC",
+        "required": true,
+        "helpText": "Name of the landlord or property manager issuing the accounting."
+      },
+      {
+        "key": "landlord_contact",
+        "label": "Landlord Return Address & Contact",
+        "placeholder": "410 Oakridge Blvd, Suite 200, Austin, TX 78701 | (512) 555-0177 | billing@maplestreet.example",
+        "required": true,
+        "helpText": "Landlord's mailing address, phone, and email for questions or disputes."
+      },
+      {
+        "key": "tenant_name",
+        "label": "Former Tenant Full Name(s)",
+        "placeholder": "Taylor Morgan and Casey Rivera",
+        "required": true,
+        "helpText": "Full legal name(s) of the departing tenant(s)."
+      },
+      {
+        "key": "tenant_forwarding_address",
+        "label": "Tenant Forwarding Address",
+        "placeholder": "890 Congress Ave, Apt 1102, Austin, TX 78701",
+        "required": true,
+        "helpText": "Forwarding mailing address provided by the tenant (or last known address if none provided)."
+      },
+      {
+        "key": "premises_address",
+        "label": "Former Rental Property Address",
+        "placeholder": "1245 Maple Street, Unit 4B, Austin, TX 78704",
+        "required": true,
+        "helpText": "Street address and unit number of the vacated rental premises."
+      },
+      {
+        "key": "move_out_date",
+        "label": "Move-Out & Key Surrender Date",
+        "placeholder": "May 31, 2026",
+        "required": true,
+        "helpText": "Date tenant vacated and surrendered possession and keys."
+      },
+      {
+        "key": "original_deposit_held",
+        "label": "Original Security Deposit Held",
+        "placeholder": "$2,250.00",
+        "required": true,
+        "helpText": "Total refundable security deposit originally collected from tenant."
+      },
+      {
+        "key": "accrued_interest",
+        "label": "Accrued Statutory Interest (if applicable)",
+        "placeholder": "$0.00 (not required in Texas)",
+        "required": true,
+        "helpText": "Accrued interest owed if required by state or municipal law (enter $0.00 if none)."
+      },
+      {
+        "key": "itemized_deductions",
+        "label": "Itemized Lawful Deductions",
+        "placeholder": "1. Repair of broken bedroom window pane (Invoice #4412, GlassCo): $240.00\n2. Deep cleaning of kitchen oven & refrigerator beyond move-in condition (Invoice #889, Sparkle Clean): $160.00\nTotal Deductions: $400.00",
+        "required": true,
+        "helpText": "Line-by-line list of lawful deductions with specific descriptions and dollar amounts (excluding ordinary wear and tear)."
+      },
+      {
+        "key": "total_deductions",
+        "label": "Total Deductions Amount",
+        "placeholder": "$400.00",
+        "required": true,
+        "helpText": "Sum of all itemized deductions."
+      },
+      {
+        "key": "net_refund_or_balance",
+        "label": "Net Refund Enclosed (or Balance Due)",
+        "placeholder": "$1,850.00 refund check enclosed (Check #2048)",
+        "required": true,
+        "helpText": "Final net refund amount and payment method, or remaining balance owed if deductions exceed the deposit."
+      },
+      {
+        "key": "delivery_method",
+        "label": "Delivery / Mailing Method",
+        "placeholder": "USPS Certified Mail, Return Receipt Requested, and courtesy email",
+        "required": true,
+        "helpText": "Method used to deliver this statement and any refund check."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Texas",
+        "required": true,
+        "helpText": "State where the former rental property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Strict statutory return deadlines apply in every state (e.g., 14 days in New York, Vermont, and Hawaii; 21 days in California, Minnesota, and Wisconsin; 30 days in Texas, Illinois, and New Jersey; up to 45–60 days in select states). Missing the deadline can forfeit the right to make any deductions and expose the landlord to double or treble statutory damages.",
+      "Landlords may NEVER deduct for ordinary wear and tear (such as minor scuffs, faded paint, or normal carpet wear). Several states (including California and New York) also require attaching itemized vendor invoices/receipts and before-and-after photographs for deductions exceeding statutory thresholds.",
+      "Certain states and municipalities (such as Massachusetts, Chicago, New Jersey, and Washington, D.C.) require paying statutory annual interest on residential security deposits."
+    ],
+    "templateMarkdown": "# SECURITY DEPOSIT ACCOUNTING & ITEMIZED DEDUCTION LETTER\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Security deposit return deadlines, required documentation (such as receipts or move-out photos), and statutory interest rules are strictly enforced in {{governing_state}}. Consult a local attorney if a dispute arises.\n\n- **Date of Statement:** {{statement_date}}\n- **Sent Via:** {{delivery_method}}\n- **To Former Tenant(s):** {{tenant_name}}\n- **Forwarding Address:** {{tenant_forwarding_address}}\n- **Former Rental Premises:** {{premises_address}}\n- **Move-Out / Surrender Date:** {{move_out_date}}\n\n## 1. Summary of Security Deposit Accounting\nPursuant to your Lease Agreement and **{{governing_state}}** landlord-tenant law, **{{landlord_name}}** provides this written accounting of your Security Deposit following your move-out from **{{premises_address}}** on **{{move_out_date}}**:\n\n- **Original Security Deposit Held:** {{original_deposit_held}}\n- **Accrued Statutory Interest (if applicable):** {{accrued_interest}}\n- **Less Total Itemized Deductions (see Section 2):** {{total_deductions}}\n- **Final Disposition (Net Refund / Balance):** {{net_refund_or_balance}}\n\n## 2. Itemized Statement of Deductions\nIn accordance with {{governing_state}} law, deductions are limited solely to unpaid rent/utilities, cleaning required to restore the Premises to the level of cleanliness at move-in, or repair of tenant-caused damage **excluding ordinary wear and tear**:\n\n{{itemized_deductions}}\n\n## 3. Supporting Documentation & Receipts\nCopies of itemized vendor invoices, receipts, or good-faith repair estimates (where work is in progress) supporting the deductions listed in Section 2 are attached hereto or available upon written request in compliance with {{governing_state}} law. If any listed deduction reflects a good-faith estimate for repairs not yet completed, final receipts and any resulting adjustment will be provided within the statutory follow-up period.\n\n## 4. Refund Delivery & Dispute Procedure\nAny net refund shown in Section 1 is being transmitted as stated above (**{{net_refund_or_balance}}**). Acceptance or cashing of a partial refund check does not waive any statutory rights Tenant may have under {{governing_state}} law unless expressly agreed in a separate written settlement. If you have questions regarding any item in this accounting or wish to dispute a deduction, please contact **{{landlord_name}}** in writing at **{{landlord_contact}}**.\n\n## 5. Signature & Certification\nI certify that the foregoing Security Deposit accounting is true, accurate, and prepared in good faith in accordance with {{governing_state}} law.\n\n**ISSUED BY: {{landlord_name}}**\nSignature: ______________________________  Date: _______________\nContact & Return Address: {{landlord_contact}}\n"
+  }
+]

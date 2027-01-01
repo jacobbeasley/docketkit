@@ -1,0 +1,147 @@
+{
+  "AK": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Opt-in community property state under the Alaska Community Property Act (AS 34.77); default is separate property unless spouses execute a written community property agreement or trust. Spousal joinder is required to convey or encumber a family home/homestead (AS 34.15.010(b); homestead exemption under AS 09.38.010).",
+      "transferTaxNote": "$0 state real estate transfer tax; Alaska imposes no state or local real estate transfer or recording tax (flat recording fees only).",
+      "recordingOffice": "Alaska Department of Natural Resources (DNR) Recorder's Office (34 Recording Districts statewide)",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "24 hours' advance notice at reasonable times for non-emergency entry (AS 34.03.140(c)).",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction mandate; 30-day written notice to terminate month-to-month tenancies (AS 34.03.290).",
+      "depositTrustOrInterestRule": "Capped at 2 months' rent unless monthly rent exceeds $2,000 (AS 34.03.070(a)). Must be held in a trust account in a bank, savings and loan, or licensed escrow agent (AS 34.03.070(c)); no statewide interest requirement. Return within 14 days (or 30 days if deductions apply or tenant fails to give proper notice).",
+      "shortTermRentalNote": "No statewide STR prohibition; regulated locally through municipal transient occupancy/bed taxes and permitting (e.g., Anchorage, Juneau, Sitka, Homer)."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Alaska Residential Real Property Transfer Disclosure Statement mandatory for 1-4 unit residential transfers (AS 34.70.010-.200), with a 3-day buyer rescission right if delivered after offer.",
+      "attorneyReviewPeriod": "No statutory attorney review period; transactions rely on negotiated inspection and financing contingencies in standard broker forms.",
+      "landContractProtectionNote": "No comprehensive statutory land contract forfeiture act; forfeiture clauses are strictly scrutinized in equity (Curry v. Tucker), and courts may require judicial foreclosure or equitable restitution when the buyer holds substantial equity."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Optional/protective Notice of Right to Lien (AS 34.35.064) may be given before or during work; shifts burden to owner to prove non-consent and preserves the full 120-day lien filing window if the owner records a Notice of Completion (otherwise shortened to 15 days).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "AS 34.35.050-.120 (Mechanics' and Materialmen's Liens; AS 34.35.117 voids advance waivers for future work and waivers by individual laborers)",
+      "contractorLicenseAndDepositRule": "Registration required with Alaska CBPL under AS 08.18 with surety bond ($25,000 general / $20,000 mechanical / $10,000 specialty) and residential contractor endorsement for 1-4 unit homes (AS 08.18.025). No statutory deposit cap, though away-from-office home solicitations carry a 5-business-day cancellation right (AS 45.02.350)."
+    }
+  },
+  "CA": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Community property state (Fam. Code § 760); both spouses must join in executing any instrument selling, conveying, or encumbering community real property (Fam. Code § 1102). Automatic homestead exemption (Civ. Proc. Code § 704.730) protects equity against judgment creditors.",
+      "transferTaxNote": "County Documentary Transfer Tax of $1.10 per $1,000 ($0.55 per $500, Rev. & Tax. Code § 11911), plus substantial charter-city transfer taxes (e.g., San Francisco tiered up to 6%, Oakland, and City of Los Angeles Measure ULA 'mansion tax' of 4% on sales over ~$5.15M and 5.5% over ~$10.3M, indexed annually).",
+      "recordingOffice": "County Recorder (58 California counties)",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "24 hours' written notice presumed reasonable for non-emergency entry during normal business hours (Civ. Code § 1954).",
+      "rentControlOrJustCause": "Tenant Protection Act of 2019 (AB 1482, Civ. Code §§ 1946.2, 1947.12) caps annual rent increases at 5% + local CPI (max 10%) and requires just-cause eviction after 12 months (exempts buildings <15 years old and most single-family homes with statutory notice); stricter local rent control ordinances apply in cities like LA, SF, Oakland, Berkeley, and Santa Monica (subject to Costa-Hawkins, Civ. Code § 1954.50).",
+      "depositTrustOrInterestRule": "AB 12 (Civ. Code § 1950.5, eff. July 1, 2024) caps residential security deposits at 1 month's rent (2 months' rent exception for small landlords owning <=2 properties totaling <=4 units, unless tenant is a service member). No statewide trust/interest mandate, though several municipalities (e.g., SF, LA, Berkeley, Santa Monica) require annual interest payments. Return within 21 days.",
+      "shortTermRentalNote": "Heavily regulated at the city/county level (e.g., San Francisco 90-day unhosted cap + primary-residence requirement; Los Angeles Home-Sharing Ordinance 120-day cap; Coastal Commission restrictions in coastal zones) plus local Transient Occupancy Taxes (TOT)."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Transfer Disclosure Statement (TDS, Civ. Code § 1102 et seq.) and Natural Hazard Disclosure Statement (NHD, Civ. Code § 1103 et seq.) mandatory for 1-4 unit residential sales; buyers receive a 3-day (personal delivery) or 5-day (mail/electronic) statutory rescission window if delivered after offer.",
+      "attorneyReviewPeriod": "No statutory attorney review period; transactions use CAR standardized forms with negotiated inspection/investigation contingencies (default 17 days).",
+      "landContractProtectionNote": "Installment land sale contracts (Civ. Code §§ 2985-2985.6) are treated largely like mortgages; under Petersen v. Hartell and Barkis v. Scott, a willfully defaulting buyer with substantial equity has a right of redemption or restitution, making non-judicial forfeiture practically unavailable."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "20-day Preliminary Notice (Civ. Code § 8200) required for subcontractors, material suppliers, and design professionals (and direct contractors if there is a construction lender) within 20 days of first furnishing labor/materials to preserve full lien and stop payment notice rights.",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "Civ. Code §§ 8000-8848 (Mechanics Liens; mandatory 4 statutory waiver and release forms under Civ. Code §§ 8132, 8134, 8136, 8138)",
+      "contractorLicenseAndDepositRule": "CSLB license required for projects >= $1,000 (Bus. & Prof. Code § 7048, raised from $500 by AB 2622 eff. Jan 1, 2025; unlicensed contractors face strict disgorgement under § 7031). Home improvement contract down-payment strictly capped at the lesser of $1,000 or 10% of the contract price (Bus. & Prof. Code § 7159.5)."
+    }
+  },
+  "HI": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Common-law (separate) property state recognizing Tenancy by the Entirety (HRS § 509-2) for married couples and reciprocal beneficiaries, which offers strong creditor protection and requires both spouses' signatures to convey or encumber.",
+      "transferTaxNote": "State Conveyance Tax (HRS § 247-2) uses an all-or-nothing single-tier bracket applied to the entire price: 0.10% (<$600k) up to 1.00% ($10M+) for buyers eligible for a county homeowner exemption, and 0.15% (<$600k) up to 1.25% ($10M+) for non-homeowner-exempt buyers (investors/second homes).",
+      "recordingOffice": "Hawaii Bureau of Conveyances (Regular System) and Office of the Assistant Registrar of the Land Court (Torrens System) — dual statewide recording system",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "At least 2 days' advance notice for non-emergency entry at reasonable hours (HRS § 521-53(b)).",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction mandate; 45-day landlord notice (28-day tenant notice) to terminate month-to-month tenancies (HRS § 521-71).",
+      "depositTrustOrInterestRule": "Capped at 1 month's rent (plus up to 1 additional month's rent for an allowed pet, excluding service/assistance animals) under HRS § 521-44. No statewide interest requirement; strict 14-day return deadline with itemized receipts or landlord forfeits right to retain any portion.",
+      "shortTermRentalNote": "Among the strictest STR regimes in the U.S.: county ordinances (e.g., Oahu Bill 41 requiring 90-day minimum stays outside resort zones; Maui, Kauai, and Hawaii Island strict zoning and permits) plus state Transient Accommodations Tax (TAT) and county surcharges."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "both",
+      "sellerDisclosureStatute": "Mandatory Seller's Real Property Disclosure Statement (SRPDS) under HRS Chapter 508D requiring disclosure of all material facts within 10 calendar days of contract acceptance, with a 15-calendar-day buyer rescission period after receipt.",
+      "attorneyReviewPeriod": "No statutory attorney review period; Hawaii Association of Realtors (HAR) Purchase Contract uses negotiated due diligence, J-1 inspection, and disclosure review contingencies.",
+      "landContractProtectionNote": "Agreements of Sale (installment land contracts) are widely used in Hawaii; under Jenkins v. Wise, courts refuse strict forfeiture when the buyer has substantial equity and instead order judicial foreclosure or equitable cure."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "No pre-work preliminary notice required; however, Hawaii is uniquely judicial—claimants must file an Application for Mechanic's Lien in Circuit Court within 45 days after the date of completion (HRS § 507-43) and obtain a probable-cause court order before the lien attaches.",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "HRS §§ 507-41 to 507-49 (Mechanic's and Materialman's Liens)",
+      "contractorLicenseAndDepositRule": "DCCA Contractors License Board license required for any project exceeding $1,500 (labor + materials) or requiring a building permit (HRS Ch. 444); residential contractors must provide written lien-rights and bonding disclosures (HRS § 444-25.5). No statutory deposit cap."
+    }
+  },
+  "OR": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Common-law (separate) property state recognizing Tenancy by the Entirety for married couples (ORS 93.180); homestead exemption under ORS 18.395 does not require a non-title-holding spouse's signature to convey separately owned property unless held by the entirety.",
+      "transferTaxNote": "Oregon Constitution (Art. IX, § 15) prohibits state and local real estate transfer taxes statewide, except for grandfathered Washington County ($1.00 per $1,000, split 50/50 by custom).",
+      "recordingOffice": "County Clerk / County Recorder (36 Oregon counties)",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "24 hours' actual notice at reasonable times for non-emergency entry (ORS 90.322).",
+      "rentControlOrJustCause": "First statewide rent control and just-cause law (SB 608, amended by SB 611; ORS 90.323, 90.427): no rent increase in first 12 months, annual cap is the lesser of 10% or 7% + West Region CPI (with 90 days' notice; exempts buildings <15 years old), and just-cause eviction required after 12 months of occupancy (plus relocation assistance in Portland and qualifying landlord-based terminations).",
+      "depositTrustOrInterestRule": "No statewide cap on deposit amount (local rules like Portland FAIR Ordinance cap deposits at 1-1.5 months' rent and require separate bank accounts); no statewide interest requirement; 31-day deadline to return deposit and itemized accounting (ORS 90.300).",
+      "shortTermRentalNote": "Statewide Transient Lodging Tax (TLT) plus local TLT and strict municipal registration/residency caps in cities like Portland (Accessory Short-Term Rental permits), Bend, and coastal counties."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Seller's Property Disclosure Statement required for 1-4 unit residential transfers (ORS 105.464); buyers have a 5-business-day statutory right to revoke their offer after delivery of the disclosure (ORS 105.475).",
+      "attorneyReviewPeriod": "No statutory attorney review period; Oregon Real Estate Forms (OREF) rely on negotiated inspection, title, and disclosure revocation periods.",
+      "landContractProtectionNote": "Statutory non-judicial forfeiture for land sale contracts is strictly governed by ORS 93.905-.940: seller must serve and record a Notice of Default with a mandatory cure period (60 to 120 days depending on percentage of purchase price paid) before recording an Affidavit of Forfeiture."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Notice of Right to a Lien (ORS 87.021) required for subcontractors/suppliers without a direct owner contract; covers labor/materials furnished from 8 business days prior to delivery forward. Residential direct contractors must deliver the CCB Information Notice to Owner About Construction Liens (ORS 87.093) on contracts over $2,000.",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "ORS 87.001-.093 (Construction Liens)",
+      "contractorLicenseAndDepositRule": "Oregon Construction Contractors Board (CCB) license, surety bond, and written contract (required for residential work >$2,000) mandated under ORS Ch. 701; unlicensed contractors are barred from filing liens or suing (ORS 701.131). No statutory deposit cap."
+    }
+  },
+  "WA": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Community property state (RCW 26.16.030); both spouses or state-registered domestic partners must join in executing any instrument conveying or encumbering community real property. Automatic homestead protection under RCW 6.13.",
+      "transferTaxNote": "State Real Estate Excise Tax (REET, RCW 82.45.060) uses graduated stair-step rates paid by seller: 1.10% (up to $551k), 1.28% ($551k-$1.551M), 2.75% ($1.551M-$3.051M), and 3.00% (over $3.051M), plus local REET (typically 0.25%-0.50%).",
+      "recordingOffice": "County Auditor (39 Washington counties; King County Recorder's Office)",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "2 days' written notice for non-emergency entry, reduced to 1 day's written notice to show the unit to prospective tenants or purchasers (RCW 59.18.150(6)).",
+      "rentControlOrJustCause": "Statewide rent stabilization enacted by HB 1217 (May 2025, RCW 59.18.700): prohibits rent increases during the first 12 months and caps annual increases at the lesser of 7% + CPI or 10% (with 90 days' notice; exempts buildings <=12 years old, sunsets July 1, 2040). Statewide just-cause eviction protections apply under RCW 59.18.650 (HB 1236).",
+      "depositTrustOrInterestRule": "No statewide deposit cap (Seattle limits to 1 month's rent); deposit must be placed in a trust account in a Washington financial institution or licensed escrow agent with written disclosure of account location (RCW 59.18.270), plus a mandatory move-in condition checklist (RCW 59.18.260). No statewide interest requirement; 30-day return deadline (RCW 59.18.280).",
+      "shortTermRentalNote": "Statewide STR operator requirements under RCW 64.37 (consumer safety disclosures, $1M liability insurance, state/local lodging taxes) plus strict local licensing and unit caps (e.g., Seattle 2-unit cap)."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Form 17 Seller Disclosure Statement mandatory for residential, unimproved, and commercial transfers (RCW Ch. 64.06); buyers have a 3-business-day statutory right to rescind after delivery unless expressly waived.",
+      "attorneyReviewPeriod": "No statutory attorney review period; NWMLS forms rely on negotiated inspection, financing, and Form 17 review contingencies.",
+      "landContractProtectionNote": "Washington Real Estate Contract Forfeiture Act (RCW Ch. 61.30) provides the exclusive non-judicial forfeiture procedure: seller must serve and record a Notice of Intent to Forfeit with at least a 90-day statutory cure period before recording a Declaration of Forfeiture (judicial foreclosure also permitted)."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Notice of Right to Claim a Lien (RCW 60.04.031) required within 60 days of first furnishing labor/materials for subcontractors/suppliers without a direct owner contract (shortened to 10 days for new single-family residential construction to protect prior work). Direct contractors on residential projects >=$1,000 must give a Model Disclosure Statement (RCW 18.27.114).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "RCW Chapter 60.04 (Mechanics' and Materialmen's Liens)",
+      "contractorLicenseAndDepositRule": "Washington L&I contractor registration, surety bond ($30,000 general / $15,000 specialty, increased eff. July 1, 2024 under RCW 18.27.040), and general liability insurance required; unregistered contractors cannot sue to collect (RCW 18.27.080). No statewide statutory deposit cap."
+    }
+  }
+}

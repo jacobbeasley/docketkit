@@ -1,0 +1,784 @@
+[
+  {
+    "id": "tpl-private-mortgage-deed-of-trust",
+    "kind": "template",
+    "audience": "both",
+    "title": "Private Residential Mortgage / Deed of Trust (Secured Real Estate Loan)",
+    "category": "real_estate",
+    "aliases": [
+      "Private Mortgage Agreement",
+      "Residential Deed of Trust",
+      "Seller-Financed Mortgage Instrument",
+      "Private Real Estate Security Instrument",
+      "Home Loan Lien Agreement"
+    ],
+    "summary": "Clean-room security instrument establishing a mortgage or deed of trust lien against residential real property to secure a private or seller-financed promissory note. Covers lien grant, property legal description, payment and prepayment terms, borrower covenants for taxes and hazard insurance, due-on-sale restrictions, default notice, foreclosure remedies, and lien release upon payoff.",
+    "stateClauseHooks": [
+      "governing_law",
+      "usury_promissory",
+      "real_estate_deed_recording",
+      "real_estate_disclosure_closing"
+    ],
+    "notarizationOrWitnessNote": "A residential mortgage or deed of trust MUST be notarized (and witnessed where required by state recording statutes, such as Florida, Georgia, or South Carolina) in the exact acknowledgment form required by the county recorder in the state where the property is located in order to be recorded and perfected against third parties.",
+    "variables": [
+      {
+        "key": "instrument_date",
+        "label": "Instrument Execution Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date this Mortgage or Deed of Trust is executed."
+      },
+      {
+        "key": "instrument_type",
+        "label": "Security Instrument Form",
+        "placeholder": "Deed of Trust (or Mortgage, per state practice)",
+        "required": true,
+        "helpText": "Specify whether your state uses a Mortgage (judicial foreclosure) or Deed of Trust (three-party with Trustee)."
+      },
+      {
+        "key": "borrower_name",
+        "label": "Borrower (Mortgagor / Trustor) Full Legal Name(s)",
+        "placeholder": "Jordan Avery and Morgan Avery",
+        "required": true,
+        "helpText": "Full legal names of all property owners granting the lien, matching the vested deed."
+      },
+      {
+        "key": "borrower_address",
+        "label": "Borrower Mailing Address",
+        "placeholder": "412 Cedar Ridge Lane, Austin, TX 78704",
+        "required": true,
+        "helpText": "Official notice address for the Borrower."
+      },
+      {
+        "key": "lender_name",
+        "label": "Lender (Mortgagee / Beneficiary) Full Legal Name",
+        "placeholder": "Elena Vance",
+        "required": true,
+        "helpText": "Full legal name of the private lender or seller-financing holder."
+      },
+      {
+        "key": "lender_address",
+        "label": "Lender Notice & Payment Address",
+        "placeholder": "880 Congress Ave, Suite 400, Austin, TX 78701",
+        "required": true,
+        "helpText": "Mailing address for loan payments and statutory notices to the Lender."
+      },
+      {
+        "key": "trustee_name_and_address",
+        "label": "Trustee Name & Address (Deed of Trust Only)",
+        "placeholder": "Lone Star Title & Escrow, LLC, 500 Main St, Austin, TX 78701 (or 'N/A — Mortgage State')",
+        "required": true,
+        "helpText": "Qualified third-party trustee if using a Deed of Trust; enter 'N/A — Mortgage State' if using a two-party Mortgage."
+      },
+      {
+        "key": "property_address",
+        "label": "Encumbered Property Street Address",
+        "placeholder": "412 Cedar Ridge Lane, Austin, TX 78704",
+        "required": true,
+        "helpText": "Physical street address of the residential real property securing the loan."
+      },
+      {
+        "key": "legal_description",
+        "label": "Assessor Parcel Number & Legal Description",
+        "placeholder": "Lot 14, Block B, Cedar Ridge Subdivision, Travis County, TX; APN 04-1234-0567",
+        "required": true,
+        "helpText": "Exact legal description copied from the vesting deed or title commitment, plus parcel ID."
+      },
+      {
+        "key": "principal_amount",
+        "label": "Secured Principal Amount",
+        "placeholder": "$320,000.00",
+        "required": true,
+        "helpText": "Original principal face amount of the accompanying Promissory Note."
+      },
+      {
+        "key": "annual_interest_rate",
+        "label": "Annual Interest Rate",
+        "placeholder": "6.25% per annum (fixed)",
+        "required": true,
+        "helpText": "Stated annual interest rate; must comply with state usury caps and IRS Applicable Federal Rate (AFR) rules."
+      },
+      {
+        "key": "monthly_payment_amount",
+        "label": "Scheduled Monthly Payment",
+        "placeholder": "$1,970.29 (principal and interest, due on the 1st of each month)",
+        "required": true,
+        "helpText": "Regular installment amount and due date matching the Promissory Note."
+      },
+      {
+        "key": "maturity_date",
+        "label": "Final Maturity Date",
+        "placeholder": "June 1, 2056 (or June 1, 2033 balloon maturity)",
+        "required": true,
+        "helpText": "Date by which all remaining principal and accrued interest must be paid in full."
+      },
+      {
+        "key": "late_charge_terms",
+        "label": "Grace Period & Late Charge",
+        "placeholder": "15-day grace period; 4% of overdue principal and interest installment",
+        "required": true,
+        "helpText": "Grace period and late fee rate consistent with state residential mortgage limits."
+      },
+      {
+        "key": "prepayment_terms",
+        "label": "Prepayment Terms",
+        "placeholder": "Borrower may prepay principal in whole or in part at any time without penalty",
+        "required": true,
+        "helpText": "Specify whether prepayment is permitted without penalty (federal law restricts prepayment penalties on most residential loans)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State & Recording County",
+        "placeholder": "Texas (Travis County)",
+        "required": true,
+        "helpText": "State and county where the real property is situated and where this instrument will be recorded."
+      }
+    ],
+    "jurisdictionNotes": [
+      "States divide between 'mortgage states' (two-party judicial foreclosure) and 'deed of trust states' (three-party with a neutral Trustee and non-judicial power of sale); using the wrong form can invalidate non-judicial remedies or delay enforcement.",
+      "Private and seller-financed residential loans may trigger federal Dodd-Frank / SAFE Act Loan Originator rules, TILA/RESPA ability-to-repay requirements, and state usury or mortgage-tax recording statutes unless an exemption applies.",
+      "County recorders enforce strict formatting margins, preparer/return-to headers, parcel numbers, and statutory notary acknowledgment blocks; verify local recording standards before closing."
+    ],
+    "templateMarkdown": "# PRIVATE RESIDENTIAL {{instrument_type}}\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal, tax, or lending advice. Private residential mortgages and deeds of trust are subject to strict state recording statutes, foreclosure procedures, usury limits, and federal lending regulations (including TILA, RESPA, and SAFE Act exemptions). Have a licensed real estate attorney or title company in **{{governing_state}}** review and prepare final recordable documents.\n\n## 1. Parties, Security Instrument Form & Grant of Lien\nThis **{{instrument_type}}** (\"Security Instrument\") is executed on **{{instrument_date}}** by and among:\n\n- **Borrower (Mortgagor / Trustor):** {{borrower_name}}, whose mailing address is {{borrower_address}} (\"Borrower\");\n- **Lender (Mortgagee / Beneficiary):** {{lender_name}}, whose mailing address is {{lender_address}} (\"Lender\"); and\n- **Trustee (if Deed of Trust):** {{trustee_name_and_address}} (\"Trustee\").\n\nTo secure the prompt payment and performance of the Secured Obligation described in Section 3, Borrower hereby irrevocably mortgages, grants, bargains, sells, and conveys the Property described in Section 2 to Lender (or, if this Security Instrument is a Deed of Trust, to Trustee in trust with power of sale for the benefit of Lender), together with all existing and future improvements, easements, appurtenances, fixtures, and rents, subject to the terms of this Security Instrument.\n\n## 2. Encumbered Real Property Description\nThis Security Instrument encumbers the residential real property situated in **{{governing_state}}**, commonly known as **{{property_address}}**, and legally described as follows (the \"Property\"):\n\n> **Legal Description / Parcel ID:** {{legal_description}}\n\nBorrower warrants that Borrower lawfully holds fee simple title to the Property, has full authority to grant this lien, and will defend title against all lawful claims except recorded easements, covenants, and prior liens expressly disclosed in writing to Lender prior to {{instrument_date}}.\n\n## 3. Secured Obligation & Promissory Note Terms\nThis Security Instrument secures repayment of a Promissory Note of even date herewith executed by Borrower in favor of Lender (the \"Note\"), together with all lawful renewals, extensions, modifications, and protective advances made under Section 5, on the following core terms:\n\n- **Original Principal Amount:** {{principal_amount}}\n- **Interest Rate:** {{annual_interest_rate}}\n- **Scheduled Monthly Payment:** {{monthly_payment_amount}}\n- **Final Maturity Date:** {{maturity_date}}\n\nAll payments shall be delivered to Lender at {{lender_address}} or such other address or electronic account as Lender designates in writing.\n\n## 4. Prepayment, Late Charges & Application of Payments\n**Prepayment:** {{prepayment_terms}}. Any partial prepayment shall be applied to unpaid principal only after all accrued interest and lawful charges are current and shall not postpone the due date of subsequent monthly installments unless Lender agrees in writing.\n\n**Late Charges:** {{late_charge_terms}}, subject to maximum statutory caps under {{governing_state}} law. Unless applicable law requires otherwise, each timely payment shall be applied first to accrued interest, second to principal, third to any protective advances made by Lender under Section 5, and fourth to lawful late charges.\n\n## 5. Borrower Covenants: Taxes, Hazard Insurance & Maintenance\nUntil the Secured Obligation is paid in full, Borrower covenants and agrees to:\n\n1. **Property Taxes & Assessments:** Pay all real estate taxes, municipal assessments, and homeowners association (HOA) dues prior to delinquency and furnish paid receipts to Lender upon reasonable written request.\n2. **Hazard Insurance:** Maintain continuous property hazard insurance (and flood insurance if located in a federally designated special flood hazard area) in an amount not less than the full insurable replacement cost of the improvements or the unpaid principal balance, naming Lender as **Mortgagee / Loss Payee** with at least thirty (30) days' advance written notice of cancellation.\n3. **Maintenance & Waste:** Keep the Property in good repair, comply with all building and zoning codes, and refrain from committing waste, unauthorized demolition, or material impairment of Lender's collateral value.\n4. **Protective Advances:** If Borrower fails to pay taxes, maintain insurance, or prevent waste after written notice, Lender may (but is not obligated to) advance reasonable sums to protect the Property, and such sums shall bear interest at the Note rate and be secured by this Security Instrument.\n\n## 6. Transfer of Property (Due-on-Sale) & Subordinate Liens\nExcept for transfers protected by federal law under the Garn-St. Germain Depository Institutions Act (such as certain transfers to a spouse, child, or living trust where Borrower remains an occupant), if all or any part of the Property or any legal or beneficial interest therein is sold or transferred without Lender's prior written consent, Lender may require immediate payment in full of all sums secured by this Security Instrument. Borrower shall not place any subordinate mortgage or voluntary lien on the Property without prior written notice to Lender.\n\n## 7. Events of Default & Notice of Cure\nEach of the following constitutes an Event of Default:\n\n1. Borrower fails to pay any installment of principal or interest when due and such failure continues beyond the applicable grace period stated in Section 4;\n2. Borrower fails to pay property taxes, maintain required hazard insurance, or perform any other material covenant in Section 5 or Section 6;\n3. Any material representation made by Borrower in connection with this loan proves false in a manner that impairs Lender's security; or\n4. A bankruptcy, receivership, or foreclosure of a superior lien is commenced against the Property.\n\nBefore accelerating the debt, Lender shall deliver written notice to Borrower at {{borrower_address}} specifying the default, the action required to cure it, a cure period of at least thirty (30) calendar days (or any longer period mandated by {{governing_state}} law), and Borrower's right to reinstate or assert defenses.\n\n## 8. Remedies, Acceleration & Foreclosure\nIf an Event of Default is not cured within the period specified in Section 7, Lender may declare the entire unpaid principal balance, accrued interest, and lawful charges immediately due and payable, and may invoke judicial foreclosure or (if this Security Instrument is a Deed of Trust and permitted by {{governing_state}} law) instruct Trustee to exercise the statutory power of sale in strict compliance with all notice, publication, reinstatement, and redemption laws of {{governing_state}}. Proceeds of any foreclosure sale shall be applied first to lawful sale expenses and trustee/attorney fees permitted by statute, second to all sums secured by this Security Instrument, and any surplus to the person(s) legally entitled thereto.\n\n## 9. Release, Reconveyance & Satisfaction of Lien\nUpon full payment of all principal, accrued interest, and lawful charges secured hereby, Lender shall execute and record a statutory Satisfaction of Mortgage, Release of Lien, or Request for Full Reconveyance within the timeframe mandated by {{governing_state}} law, at no unauthorized fee to Borrower beyond statutory recording charges where permitted.\n\n## 10. Governing Law, Recording & Severability\nThis Security Instrument shall be governed by and construed in accordance with the laws of **{{governing_state}}** and applicable federal law. No interest or charge collected under the Note or this Security Instrument shall exceed the maximum rate permitted by applicable usury law; any excess shall be credited to principal or refunded. If any clause is held unenforceable, the remaining provisions shall remain valid and enforceable. All notices shall be in writing and sent by certified mail or tracked courier to the addresses in Section 1.\n\n## 11. Execution & Acknowledgment Block\nIN WITNESS WHEREOF, Borrower has executed this {{instrument_type}} as of **{{instrument_date}}**.\n\n**Borrower(s):**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{borrower_name}}\n\n**Witnesses (if required by {{governing_state}} recording law):**\nWitness 1 Signature: ______________________  Printed Name: ______________________\nWitness 2 Signature: ______________________  Printed Name: ______________________\n\n---\n**NOTARY PUBLIC ACKNOWLEDGMENT**\nState of ________________________  )  ss.\nCounty of _______________________  )\n\nOn this ____ day of ______________, 20____, before me, the undersigned Notary Public, personally appeared **{{borrower_name}}**, known to me (or proved to me on the basis of satisfactory evidence) to be the person(s) whose name(s) is/are subscribed to this instrument and acknowledged that they executed the same for the purposes therein contained.\n\nNotary Public Signature: ______________________________\nMy Commission Expires: ______________________________  [Official Seal]\n"
+  },
+  {
+    "id": "tpl-month-to-month-rental",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Month-to-Month Residential Rental Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Periodic Residential Tenancy Agreement",
+      "Monthly Rental Contract",
+      "At-Will Residential Lease",
+      "Flexible Month-to-Month Lease"
+    ],
+    "summary": "Clean-room periodic residential rental agreement designed specifically for ongoing month-to-month tenancies. Addresses automatic monthly renewal, rent payment and late fees, security deposit compliance, notice procedures for rent adjustments or termination, habitability, right of entry, and statutory disclosures.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for month-to-month residential rental agreements; however, both Landlord and Tenant should retain signed copies along with any legally required move-in disclosures.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Date",
+        "placeholder": "May 1, 2026",
+        "required": true,
+        "helpText": "Date this Month-to-Month Rental Agreement is signed."
+      },
+      {
+        "key": "landlord_name",
+        "label": "Landlord Legal Name",
+        "placeholder": "Jordan Ellis",
+        "required": true,
+        "helpText": "Full legal name of the property owner or authorized managing agent."
+      },
+      {
+        "key": "landlord_address",
+        "label": "Landlord Notice Address",
+        "placeholder": "410 Oakridge Blvd, Suite 200, Portland, OR 97205",
+        "required": true,
+        "helpText": "Mailing address for official notices and rent delivery."
+      },
+      {
+        "key": "tenant_name",
+        "label": "Tenant Full Legal Name(s)",
+        "placeholder": "Taylor Morgan",
+        "required": true,
+        "helpText": "Full legal names of all adult tenants signing the agreement."
+      },
+      {
+        "key": "property_address",
+        "label": "Rental Premises Address",
+        "placeholder": "812 Alder Street, Apt 3A, Portland, OR 97205",
+        "required": true,
+        "helpText": "Street address and unit number of the rented dwelling."
+      },
+      {
+        "key": "commencement_date",
+        "label": "Tenancy Start Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date the month-to-month tenancy begins."
+      },
+      {
+        "key": "monthly_rent",
+        "label": "Monthly Rent Amount",
+        "placeholder": "$1,950.00",
+        "required": true,
+        "helpText": "Base rent payable for each monthly rental period."
+      },
+      {
+        "key": "rent_due_day",
+        "label": "Rent Due Day of Month",
+        "placeholder": "1st",
+        "required": true,
+        "helpText": "Calendar day each month when rent is due in advance."
+      },
+      {
+        "key": "payment_methods",
+        "label": "Accepted Payment Methods",
+        "placeholder": "ACH transfer, online resident portal, or check",
+        "required": true,
+        "helpText": "Methods by which Tenant may pay monthly rent (check state laws prohibiting single-method electronic mandates)."
+      },
+      {
+        "key": "late_fee_terms",
+        "label": "Grace Period & Late Fee Terms",
+        "placeholder": "5-day grace period; $50.00 late fee (subject to state statutory cap)",
+        "required": true,
+        "helpText": "Grace period and late fee amount compliant with state and local law."
+      },
+      {
+        "key": "security_deposit",
+        "label": "Security Deposit Amount",
+        "placeholder": "$1,950.00",
+        "required": true,
+        "helpText": "Refundable security deposit amount (verify local statutory cap)."
+      },
+      {
+        "key": "deposit_return_days",
+        "label": "Deposit Return Deadline (Days)",
+        "placeholder": "31",
+        "required": true,
+        "helpText": "Statutory deadline after move-out to return the deposit or itemized accounting."
+      },
+      {
+        "key": "utilities_allocation",
+        "label": "Utilities Allocation",
+        "placeholder": "Landlord pays water, sewer, and trash; Tenant pays electricity, gas, and internet",
+        "required": true,
+        "helpText": "Clear breakdown of which utilities are paid by Landlord versus Tenant."
+      },
+      {
+        "key": "termination_notice_days",
+        "label": "Written Termination Notice Period (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Minimum advance written notice to end the tenancy (note: many states require 60 or 90 days for landlords after 12 months of occupancy)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Oregon",
+        "required": true,
+        "helpText": "State where the rental property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Several states and cities restrict 'no-cause' termination of month-to-month tenancies once a tenant has resided in the unit for 12 months or more, requiring statutory 'just cause' and/or relocation assistance.",
+      "Notice periods for rent increases and landlord-initiated termination are frequently longer than 30 days (often 60 to 90 days) and may be subject to statewide or municipal rent-stabilization caps.",
+      "Pre-1978 dwellings require federal Lead-Based Paint disclosure and the EPA pamphlet; state and local ordinances may also mandate flood, mold, radon, or bedbug disclosures."
+    ],
+    "templateMarkdown": "# MONTH-TO-MONTH RESIDENTIAL RENTAL AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Month-to-month tenancies are heavily regulated by state statutes and local ordinances, including just-cause eviction laws, rent-increase notice periods, and deposit caps. Consult a qualified attorney licensed in **{{governing_state}}** before signing.\n\n## 1. Parties & Rental Premises\nThis Month-to-Month Residential Rental Agreement (\"Agreement\") is made on **{{effective_date}}** by and between:\n\n- **Landlord:** {{landlord_name}}, with a notice address of {{landlord_address}} (\"Landlord\"); and\n- **Tenant:** {{tenant_name}} (collectively, \"Tenant\").\n\nLandlord rents to Tenant, and Tenant rents from Landlord, the residential dwelling located at **{{property_address}}** (the \"Premises\") for private residential occupancy only. If more than one adult signs as Tenant, all Tenants are jointly and severally liable for all obligations hereunder.\n\n## 2. Month-to-Month Tenancy Term & Automatic Renewal\nThis tenancy commences on **{{commencement_date}}** and continues on a periodic **month-to-month** basis until terminated by either party in accordance with Section 9 and applicable **{{governing_state}}** law. There is no fixed multi-month commitment; each monthly rental period automatically renews unless timely written notice of termination is served.\n\n## 3. Monthly Rent, Payment Method & Late Charges\nTenant shall pay monthly rent of **{{monthly_rent}}** in advance on the **{{rent_due_day}}** day of each calendar month via **{{payment_methods}}**. Rent for any partial initial month shall be prorated on a daily basis based on a 30-day month (or actual calendar days if required by local law).\n\n**Late Charges:** {{late_fee_terms}}. No late charge shall exceed the maximum permitted by {{governing_state}} law, nor shall any late fee be assessed until after expiration of any statutory grace period.\n\n## 4. Security Deposit & Statutory Return\nUpon signing this Agreement, Tenant shall pay a refundable security deposit of **{{security_deposit}}** (\"Security Deposit\"). Landlord shall hold, account for, and (where required) pay interest on the Security Deposit in strict compliance with {{governing_state}} statutes. Within **{{deposit_return_days}} days** after Tenant vacates and surrenders possession and keys (or any shorter period mandated by {{governing_state}} law), Landlord shall return the Security Deposit together with an itemized written statement of any lawful deductions for unpaid rent, cleaning to restore move-in condition (ordinary wear and tear excluded), or repair of tenant-caused damage.\n\n## 5. Utilities, Services & Occupancy Standards\n**Utilities Allocation:** {{utilities_allocation}}. Tenant shall establish accounts in Tenant's name for Tenant-paid utilities prior to {{commencement_date}} and shall not allow essential utilities to be disconnected due to nonpayment. Tenant shall maintain the Premises in a clean and sanitary manner, comply with reasonable community rules, and obtain Landlord's prior written consent before adding permanent occupants or keeping pets (assistance and service animals are accommodated as required by federal and state fair housing laws).\n\n## 6. Rent Adjustments & Modification of Terms\nLandlord may adjust the monthly rent or modify non-essential terms of this Agreement only by delivering advance written notice to Tenant at least **{{termination_notice_days}} days** prior to the effective date—or any longer statutory notice period required by **{{governing_state}}** law or local rent-stabilization ordinances. No rent increase shall exceed applicable statutory limits.\n\n## 7. Habitability, Maintenance & Alterations\nLandlord warrants that the Premises will be delivered and maintained in a safe, clean, and habitable condition complying with all applicable building and housing codes of {{governing_state}}. Tenant shall promptly notify Landlord in writing of any water leaks, safety hazards, malfunctioning smoke/carbon monoxide detectors, or needed repairs. Tenant shall not paint, rekey locks, or make structural alterations without Landlord's prior written consent.\n\n## 8. Right of Entry, Quiet Enjoyment & Subleasing\nLandlord shall respect Tenant's right to quiet enjoyment. Except in an emergency threatening life, health, or property, Landlord shall provide reasonable advance written notice (at least 24 hours, or any longer notice mandated by {{governing_state}} law) before entering during reasonable daytime hours to perform repairs, conduct inspections, or show the Premises to prospective tenants, buyers, or lenders. Tenant shall not assign this Agreement or sublease the Premises without Landlord's prior written consent.\n\n## 9. Termination Notice, Holdover & Default\nEither party may terminate this month-to-month tenancy by delivering written notice at least **{{termination_notice_days}} calendar days** prior to the intended termination date, subject to any longer notice period or statutory just-cause eviction requirement applicable to Landlord under **{{governing_state}}** or municipal law. Failure to pay rent when due or material breach of this Agreement constitutes a default, entitling the non-breaching party to pursue lawful remedies after delivering required statutory cure or quit notices. No self-help eviction or utility shutoff is permitted.\n\n## 10. Statutory Disclosures, Governing Law & Entire Agreement\nLandlord shall furnish all mandatory federal, state, and local disclosures (including Lead-Based Paint disclosures for pre-1978 housing) as attached addenda. This Agreement is governed by the laws of **{{governing_state}}**. If any provision conflicts with mandatory {{governing_state}} or local landlord-tenant law, the statutory rule controls and the remainder of this Agreement remains in effect. This Agreement and its signed addenda constitute the entire agreement between the parties.\n\n## 11. Signatures\nIN WITNESS WHEREOF, the parties have executed this Month-to-Month Residential Rental Agreement as of **{{effective_date}}**.\n\n**Landlord:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{landlord_name}}\n\n**Tenant(s):**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{tenant_name}}\n"
+  },
+  {
+    "id": "tpl-move-in-out-inspection-checklist",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Move-In / Move-Out Property Condition Inspection Checklist",
+    "category": "real_estate",
+    "aliases": [
+      "Rental Walkthrough Checklist",
+      "Apartment Move-In Inspection Form",
+      "Security Deposit Condition Report",
+      "Premises Condition Inventory"
+    ],
+    "summary": "Structured dual-stage move-in and move-out property condition inspection report designed to document pre-existing wear, appliance functionality, safety detectors, keys, and photographic evidence. Helps both landlords and tenants distinguish ordinary wear and tear from billable damage during security deposit reconciliation.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required; however, both Landlord and Tenant should sign and date the Move-In section within the statutory inspection window (typically 3 to 7 days of occupancy) and retain copies together with timestamped photos.",
+    "variables": [
+      {
+        "key": "lease_date",
+        "label": "Master Lease Date",
+        "placeholder": "May 1, 2026",
+        "required": true,
+        "helpText": "Date of the Residential Lease Agreement to which this checklist attaches."
+      },
+      {
+        "key": "landlord_name",
+        "label": "Landlord / Agent Name",
+        "placeholder": "Jordan Ellis",
+        "required": true,
+        "helpText": "Name of the landlord or authorized property manager conducting the walkthrough."
+      },
+      {
+        "key": "tenant_name",
+        "label": "Tenant Full Legal Name(s)",
+        "placeholder": "Taylor Morgan and Casey Rivera",
+        "required": true,
+        "helpText": "Names of the tenant(s) occupying the rental unit."
+      },
+      {
+        "key": "property_address",
+        "label": "Rental Property Address",
+        "placeholder": "1245 Maple Street, Unit 4B, Seattle, WA 98101",
+        "required": true,
+        "helpText": "Full street address and apartment/unit number."
+      },
+      {
+        "key": "inspection_type",
+        "label": "Current Inspection Stage",
+        "placeholder": "Move-In Inspection (Dual-Stage Form for Future Move-Out)",
+        "required": true,
+        "helpText": "Indicate whether completing the Move-In stage, Move-Out stage, or Pre-Move-Out walkthrough."
+      },
+      {
+        "key": "move_in_date",
+        "label": "Move-In Inspection Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date the move-in walkthrough is completed."
+      },
+      {
+        "key": "move_out_date",
+        "label": "Move-Out Inspection Date",
+        "placeholder": "TBD upon termination (or May 31, 2027)",
+        "required": true,
+        "helpText": "Date the move-out walkthrough is completed, or 'TBD upon termination' at move-in."
+      },
+      {
+        "key": "keys_and_access_devices",
+        "label": "Keys, Fobs & Access Devices Issued",
+        "placeholder": "2 entry keys, 1 mailbox key, 2 building key fobs, 1 garage remote",
+        "required": true,
+        "helpText": "Exact count of keys, access fobs, parking passes, and garage remotes delivered."
+      },
+      {
+        "key": "smoke_co_detector_status",
+        "label": "Smoke & Carbon Monoxide Detector Check",
+        "placeholder": "3 smoke alarms and 1 CO detector tested operational with fresh batteries",
+        "required": true,
+        "helpText": "Count and operational test status of smoke and carbon monoxide alarms."
+      },
+      {
+        "key": "preexisting_defects_summary",
+        "label": "Pre-Existing Defects Noted at Move-In",
+        "placeholder": "Minor scuff on hallway baseboard; hairline crack in bathroom tile near tub; small dent on refrigerator door",
+        "required": true,
+        "helpText": "Summary of any pre-existing wear, stains, or defects so Tenant is not charged at move-out."
+      },
+      {
+        "key": "move_out_findings_summary",
+        "label": "Move-Out Findings & Cleaning Notes",
+        "placeholder": "To be completed at move-out walkthrough",
+        "required": true,
+        "helpText": "Leave as placeholder at move-in; complete with specific damage or cleaning observations at move-out."
+      },
+      {
+        "key": "photo_video_inventory_note",
+        "label": "Photo / Video Archive Reference",
+        "placeholder": "42 timestamped photos saved in shared folder '1245-Maple-4B-MoveIn-2026-06-01'",
+        "required": true,
+        "helpText": "Reference to timestamped photos or video walkthroughs exchanged by the parties."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Washington",
+        "required": true,
+        "helpText": "State where the rental property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Several states (including Washington, Maryland, Virginia, Kentucky, and Massachusetts) legally require a written move-in condition checklist as a prerequisite for a landlord to collect or retain a security deposit.",
+      "Some jurisdictions (such as California) entitle tenants to request an initial pre-move-out inspection up to two weeks before vacating so the tenant has an opportunity to remedy identified cleaning or repair issues.",
+      "Landlords may never deduct for 'ordinary wear and tear' (such as minor nail holes, faded paint, or normal carpet traffic wear) and must provide itemized receipts or estimates within the statutory deadline."
+    ],
+    "templateMarkdown": "# MOVE-IN / MOVE-OUT PROPERTY CONDITION INSPECTION CHECKLIST\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This checklist is provided for educational and documentation purposes only and does not constitute legal advice. Many states impose strict statutory rules on move-in checklists, pre-move-out walkthroughs, and security deposit itemization. Consult applicable **{{governing_state}}** landlord-tenant statutes or a qualified attorney.\n\n## 1. Identification of Premises, Parties & Inspection Stage\nThis Property Condition Inspection Checklist (\"Checklist\") is incorporated into the Residential Lease Agreement dated **{{lease_date}}** for the premises located at **{{property_address}}** (the \"Premises\").\n\n- **Landlord / Authorized Agent:** {{landlord_name}}\n- **Tenant(s):** {{tenant_name}}\n- **Current Inspection Stage:** {{inspection_type}}\n- **Move-In Inspection Date:** {{move_in_date}}\n- **Move-Out Inspection Date:** {{move_out_date}}\n\n## 2. Purpose, Normal Wear and Tear & Evidentiary Effect\nThe purpose of this Checklist is to create an objective, mutually acknowledged record of the condition of the Premises at commencement and termination of occupancy. Any pre-existing defect, stain, or wear documented in Section 4 or Section 5 shall not be charged against Tenant's security deposit at move-out. Under **{{governing_state}}** law, Tenant is not responsible for **ordinary wear and tear** resulting from normal, careful residential use, and any lawful deduction must be itemized in accordance with Section 8.\n\n## 3. Keys, Access Devices & Safety Equipment Verification\n- **Keys, Fobs & Access Devices Issued:** {{keys_and_access_devices}}\n- **Smoke & Carbon Monoxide Detector Status:** {{smoke_co_detector_status}}\n\nTenant acknowledges receipt of the keys and access devices listed above and confirms that all smoke and carbon monoxide alarms were tested and operational at move-in. Tenant agrees not to disable safety alarms and to report any malfunction promptly in writing.\n\n## 4. Room-by-Room Condition Inspection Schedule\nUse condition codes: **E** = Excellent/New, **G** = Good/Clean, **F** = Fair/Minor Wear, **P** = Poor/Damaged, **N/A** = Not Applicable.\n\n| Area / Item | Move-In Code | Move-In Notes | Move-Out Code | Move-Out Notes |\n|---|---|---|---|---|\n| **Entry / Hallway** (door, locks, floors, walls, lighting) | | | | |\n| **Living / Dining Area** (floors, carpet, walls, windows, blinds) | | | | |\n| **Kitchen — Surfaces** (counters, cabinets, sink, faucet, flooring) | | | | |\n| **Kitchen — Appliances** (stove, oven, fridge, dishwasher, disposal, microwave) | | | | |\n| **Primary Bedroom** (walls, floors, closet, doors, windows, screens) | | | | |\n| **Additional Bedroom(s)** (walls, floors, closets, windows, lighting) | | | | |\n| **Bathroom(s)** (tub/shower, tile, toilet, vanity, mirror, exhaust fan) | | | | |\n| **Laundry / Utility** (washer, dryer, HVAC filter, water heater area) | | | | |\n| **Exterior / Balcony / Garage** (patio, yard, mailbox, parking stall) | | | | |\n\n## 5. Documented Move-In Pre-Existing Conditions\nThe parties specifically record the following pre-existing conditions, cosmetic blemishes, or pending landlord repair items observed at move-in on **{{move_in_date}}**:\n\n> {{preexisting_defects_summary}}\n\n## 6. Move-Out Findings, Cleaning & Repair Notes\nThe parties record the following move-out observations, key-return confirmation, and any claimed damage beyond ordinary wear and tear as of **{{move_out_date}}**:\n\n> {{move_out_findings_summary}}\n\n## 7. Photographic & Video Documentation Log\nBoth parties are encouraged to capture timestamped photographs or video of each room at move-in and move-out and share copies promptly.\n\n- **Photo / Video Archive Reference:** {{photo_video_inventory_note}}\n\n## 8. Security Deposit Reconciliation & Governing Law\nThis Checklist shall be used in conjunction with the security deposit provisions of the Lease dated {{lease_date}} and the statutes of **{{governing_state}}**. Signing this Checklist at move-out confirms attendance at the walkthrough and receipt of the noted observations, but does not waive Tenant's statutory right to dispute improper deductions or Landlord's statutory right to discover hidden damage within the statutory accounting period under {{governing_state}} law.\n\n## 9. Acknowledgment & Dual-Stage Signatures\n**STAGE A — MOVE-IN ACKNOWLEDGMENT (Date: {{move_in_date}})**\nLandlord / Agent Signature: __________________________  Date: _____________\nPrinted Name: {{landlord_name}}\nTenant(s) Signature: _________________________________  Date: _____________\nPrinted Name: {{tenant_name}}\n\n**STAGE B — MOVE-OUT ACKNOWLEDGMENT (Date: {{move_out_date}})**\nLandlord / Agent Signature: __________________________  Date: _____________\nPrinted Name: {{landlord_name}}\nTenant(s) Signature: _________________________________  Date: _____________\nPrinted Name: {{tenant_name}}\nTenant Forwarding Address for Deposit Return: ____________________________________\n"
+  },
+  {
+    "id": "tpl-residential-pet-addendum",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Residential Lease Pet Addendum & Assistance-Animal Notice",
+    "category": "real_estate",
+    "aliases": [
+      "Pet Policy Lease Addendum",
+      "Residential Pet Agreement",
+      "Animal Occupancy Addendum",
+      "Lease Pet Rider"
+    ],
+    "summary": "Clean-room residential lease addendum authorizing specific household pets while clearly setting forth refundable pet deposits, monthly pet rent, vaccination and licensing obligations, supervision and waste rules, damage liability, and an explicit Fair Housing Act exemption notice for service and assistance animals.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required. Both Landlord and all adult Tenants should sign this addendum and attach it to the Master Residential Lease Agreement.",
+    "variables": [
+      {
+        "key": "addendum_date",
+        "label": "Addendum Date",
+        "placeholder": "May 5, 2026",
+        "required": true,
+        "helpText": "Date this Pet Addendum is executed."
+      },
+      {
+        "key": "master_lease_date",
+        "label": "Master Lease Date",
+        "placeholder": "May 1, 2026",
+        "required": true,
+        "helpText": "Date of the underlying Residential Lease Agreement."
+      },
+      {
+        "key": "landlord_name",
+        "label": "Landlord Legal Name",
+        "placeholder": "Jordan Ellis",
+        "required": true,
+        "helpText": "Name of the property owner or authorized property manager."
+      },
+      {
+        "key": "tenant_name",
+        "label": "Tenant Full Legal Name(s)",
+        "placeholder": "Taylor Morgan",
+        "required": true,
+        "helpText": "Full legal names of all adult tenants under the Master Lease."
+      },
+      {
+        "key": "property_address",
+        "label": "Leased Premises Address",
+        "placeholder": "1245 Maple Street, Unit 4B, Denver, CO 80203",
+        "required": true,
+        "helpText": "Full street address and unit number of the leased dwelling."
+      },
+      {
+        "key": "authorized_pet_details",
+        "label": "Authorized Pet Description",
+        "placeholder": "1 Golden Retriever dog, name 'Biscuit', approx. 55 lbs, golden coat, spayed, age 3",
+        "required": true,
+        "helpText": "Species, breed/type, name, approximate weight, color, and age of each approved pet."
+      },
+      {
+        "key": "pet_count_and_weight_limit",
+        "label": "Pet Count & Weight Limit",
+        "placeholder": "Maximum 2 household pets, combined weight not to exceed 80 lbs",
+        "required": true,
+        "helpText": "Maximum number of pets and any weight limit applicable to household pets."
+      },
+      {
+        "key": "pet_deposit_amount",
+        "label": "Refundable Pet Deposit",
+        "placeholder": "$300.00 (refundable, subject to state security deposit cap)",
+        "required": true,
+        "helpText": "Refundable pet deposit amount (note: some states cap combined security + pet deposits)."
+      },
+      {
+        "key": "monthly_pet_rent",
+        "label": "Monthly Pet Rent",
+        "placeholder": "$35.00 per month (subject to state statutory cap)",
+        "required": true,
+        "helpText": "Additional monthly pet rent, or '$0.00' if none (verify state caps such as Colorado's limit)."
+      },
+      {
+        "key": "nonrefundable_pet_fee",
+        "label": "One-Time Pet Fee (If Permitted by State Law)",
+        "placeholder": "$0.00 (none — verify whether nonrefundable fees are banned in your state)",
+        "required": true,
+        "helpText": "One-time fee if permitted by state law; enter '$0.00' in states that prohibit nonrefundable pet fees."
+      },
+      {
+        "key": "vaccination_licensing_terms",
+        "label": "Vaccination & Licensing Requirements",
+        "placeholder": "Current rabies vaccination certificate and municipal pet license provided prior to move-in and upon annual renewal",
+        "required": true,
+        "helpText": "Required proof of vaccinations, flea/tick prevention, and local animal licensing."
+      },
+      {
+        "key": "waste_and_restraint_rules",
+        "label": "Leash, Restraint & Waste Removal Rules",
+        "placeholder": "Pets must be leashed in all common areas; waste must be picked up immediately and disposed of in sealed bags; litter boxes cleaned daily",
+        "required": true,
+        "helpText": "Rules governing common-area restraint, pet waste disposal, and indoor sanitation."
+      },
+      {
+        "key": "renters_insurance_requirement",
+        "label": "Renter's Insurance Requirement",
+        "placeholder": "Tenant shall maintain renter's liability insurance of at least $100,000 covering pet-related bodily injury and property damage",
+        "required": true,
+        "helpText": "Renter's liability coverage terms, or specify 'Not required' if waived."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Colorado",
+        "required": true,
+        "helpText": "State where the leased property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under the federal Fair Housing Act (FHA), service animals and emotional support / assistance animals are NOT 'pets'; landlords may not charge pet deposits, pet fees, or pet rent, nor enforce breed or weight restrictions against qualified assistance animals.",
+      "Several states cap pet deposits and monthly pet rent (for example, Colorado caps refundable pet deposits at $300 and pet rent at the greater of $35/month or 1.5% of monthly rent, while California includes pet deposits within the overall security deposit cap and bans nonrefundable deposits).",
+      "Local ordinances or homeowners association (HOA) bylaws may impose separate pet registration, leash, or nuisance regulations."
+    ],
+    "templateMarkdown": "# RESIDENTIAL LEASE PET ADDENDUM & ASSISTANCE-ANIMAL NOTICE\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This addendum is provided for educational and drafting purposes only and does not constitute legal advice. Pet deposits, pet rent, nonrefundable fees, and assistance-animal accommodations are regulated by the federal Fair Housing Act and **{{governing_state}}** statutes. Consult a qualified attorney licensed in **{{governing_state}}** before signing.\n\n## 1. Incorporation into Master Residential Lease\nThis Pet Addendum (\"Addendum\") is executed on **{{addendum_date}}** by and between **{{landlord_name}}** (\"Landlord\") and **{{tenant_name}}** (\"Tenant\") and amends the Residential Lease Agreement dated **{{master_lease_date}}** (the \"Master Lease\") for the dwelling located at **{{property_address}}** (the \"Premises\"). Except as expressly modified herein, all terms of the Master Lease remain in full force and effect.\n\n## 2. Authorized Pet(s) & Scope of Permission\nSubject to Tenant's strict compliance with this Addendum, Landlord grants Tenant revocable permission to keep only the following described household pet(s) at the Premises:\n\n- **Authorized Pet(s):** {{authorized_pet_details}}\n- **Pet Count & Weight Limit:** {{pet_count_and_weight_limit}}\n\nNo additional, substitute, or visiting pets (including pets of guests staying overnight) may be kept on the Premises without Landlord's prior written consent. Offspring of any authorized pet must be permanently removed within eight (8) weeks of birth unless separately approved in writing.\n\n## 3. Pet Deposit, Monthly Pet Rent & One-Time Fee\nIn consideration of Landlord's consent to keep the authorized household pet(s) listed in Section 2, Tenant agrees to pay:\n\n- **Refundable Pet Deposit:** {{pet_deposit_amount}} (held, accounted for, and returned in accordance with {{governing_state}} security deposit statutes and the Master Lease).\n- **Monthly Pet Rent:** {{monthly_pet_rent}}, payable on the same day and in the same manner as base rent under the Master Lease.\n- **One-Time Pet Fee:** {{nonrefundable_pet_fee}} (applicable only where lawful under {{governing_state}} statutes).\n\nNo deposit or fee under this Section 3 shall exceed statutory limits under {{governing_state}} law, and payment of a pet deposit or pet rent does not cap Tenant's liability for actual pet-caused damages under Section 7.\n\n## 4. Fair Housing Act Notice: Service & Assistance Animals Exempt\n**IMPORTANT STATUTORY NOTICE:** Under the federal Fair Housing Act (42 U.S.C. § 3601 et seq.) and applicable **{{governing_state}}** fair housing laws, trained service animals and verified assistance (emotional support) animals required for a person with a disability are **not pets**. Accordingly, **no pet deposit, pet fee, monthly pet rent, or pet breed/weight restriction in Section 2 or Section 3 applies to a qualified service or assistance animal**. Tenants requesting a reasonable accommodation for an assistance animal should submit a request to Landlord, who will process it in accordance with federal HUD guidance and {{governing_state}} law. Handlers remain responsible for animal behavior, waste cleanup, and actual physical damage caused by the animal.\n\n## 5. Vaccination, Licensing & Local Ordinance Compliance\n**Vaccination & Licensing Terms:** {{vaccination_licensing_terms}}. Tenant shall keep all authorized pets free of fleas, ticks, and communicable parasites, and shall comply with all municipal animal-control ordinances, HOA rules, and spay/neuter laws applicable in **{{governing_state}}**.\n\n## 6. Supervision, Waste Removal, Noise & Common-Area Rules\n**Waste & Restraint Rules:** {{waste_and_restraint_rules}}. Tenant shall not leave any pet unattended on balconies, patios, or unfenced yards, shall prevent excessive barking, howling, or odors that disturb neighbors' quiet enjoyment, and shall never permit a pet to act aggressively toward residents, guests, or maintenance personnel. Upon advance notice of Landlord entry for repairs or inspections, Tenant shall secure or crate the pet to ensure safe access.\n\n## 7. Liability for Damage, Indemnification & Insurance\nTenant is strictly responsible for the full cost of repairing or replacing any flooring, carpet, padding, subflooring, drywall, doors, blinds, landscaping, or common areas scratched, chewed, soiled, or otherwise damaged by the pet(s), including specialized odor neutralization and flea remediation beyond ordinary wear and tear. To the fullest extent permitted by {{governing_state}} law, Tenant agrees to indemnify and hold Landlord harmless from third-party claims, bodily injury, or property damage caused by Tenant's pet(s), except to the extent caused by Landlord's own negligence or willful misconduct.\n\n**Insurance Requirement:** {{renters_insurance_requirement}}.\n\n## 8. Revocation of Pet Permission & Lease Remedies\nLandlord may revoke permission to keep the authorized pet(s) upon written notice (following any cure period required by {{governing_state}} law) if the pet causes a safety threat, repeated noise or sanitation nuisance, material property damage, or if Tenant breaches Section 5 or Section 6. Failure to cure a material breach or remove a revoked pet after lawful notice constitutes a breach of the Master Lease.\n\n## 9. Governing Law & Signatures\nThis Addendum is governed by the laws of **{{governing_state}}** and federal fair housing law. Executed as of **{{addendum_date}}**.\n\n**Landlord:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{landlord_name}}\n\n**Tenant(s):**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{tenant_name}}\n"
+  },
+  {
+    "id": "tpl-purchase-counteroffer-repair-addendum",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Residential Purchase Counteroffer & Inspection / Repair Addendum",
+    "category": "real_estate",
+    "aliases": [
+      "Real Estate Counteroffer Addendum",
+      "Home Inspection Repair Request Addendum",
+      "Residential Purchase Price & Credit Amendment",
+      "Inspection Resolution Addendum"
+    ],
+    "summary": "Clean-room residential real estate counteroffer and inspection-resolution addendum used to modify purchase price, earnest money, closing date, seller closing-cost credits, or agreed pre-closing repairs. Includes workmanship standards, re-inspection rights, lender-approval conditions, contingency release status, and a firm acceptance deadline.",
+    "stateClauseHooks": [
+      "governing_law",
+      "real_estate_disclosure_closing"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for residential purchase counteroffers or inspection repair addenda; however, under the Statute of Frauds, the addendum must be signed by all Buyers and Sellers (and delivered before the expiration deadline) to modify a real estate purchase contract.",
+    "variables": [
+      {
+        "key": "addendum_date",
+        "label": "Addendum / Counteroffer Date",
+        "placeholder": "May 12, 2026",
+        "required": true,
+        "helpText": "Date this Counteroffer or Inspection/Repair Addendum is drafted."
+      },
+      {
+        "key": "original_contract_date",
+        "label": "Original Purchase Agreement Date",
+        "placeholder": "May 4, 2026",
+        "required": true,
+        "helpText": "Date of the underlying Residential Real Estate Purchase Agreement or Offer."
+      },
+      {
+        "key": "buyer_name",
+        "label": "Buyer Full Legal Name(s)",
+        "placeholder": "Alex Rivera and Samira Patel",
+        "required": true,
+        "helpText": "Full legal names of all Buyers on the purchase contract."
+      },
+      {
+        "key": "seller_name",
+        "label": "Seller Full Legal Name(s)",
+        "placeholder": "Morgan Bennett",
+        "required": true,
+        "helpText": "Full legal names of all Sellers on the purchase contract."
+      },
+      {
+        "key": "property_address",
+        "label": "Subject Property Address",
+        "placeholder": "734 Birchwood Drive, Raleigh, NC 27609",
+        "required": true,
+        "helpText": "Full street address of the residential property being purchased."
+      },
+      {
+        "key": "counteroffer_number",
+        "label": "Counteroffer / Addendum Reference Number",
+        "placeholder": "Counteroffer No. 1 / Inspection Repair Addendum",
+        "required": true,
+        "helpText": "Sequential identifier to track negotiation rounds cleanly."
+      },
+      {
+        "key": "revised_purchase_price",
+        "label": "Revised Purchase Price",
+        "placeholder": "$465,000.00 (or 'Unchanged from Original Contract')",
+        "required": true,
+        "helpText": "Updated purchase price, or state 'Unchanged from Original Contract'."
+      },
+      {
+        "key": "earnest_money_adjustment",
+        "label": "Earnest Money Deposit Adjustment",
+        "placeholder": "Unchanged at $5,000.00 held in escrow (or updated deposit amount/deadline)",
+        "required": true,
+        "helpText": "Any change to earnest money amount or delivery deadline."
+      },
+      {
+        "key": "closing_date_adjustment",
+        "label": "Revised Closing Date",
+        "placeholder": "June 26, 2026 (or 'Unchanged from Original Contract')",
+        "required": true,
+        "helpText": "Updated closing/settlement date, or state unchanged."
+      },
+      {
+        "key": "seller_closing_credit",
+        "label": "Seller Closing-Cost / Repair Credit",
+        "placeholder": "$4,500.00 credit from Seller to Buyer at closing toward allowable closing costs and prepaids",
+        "required": true,
+        "helpText": "Dollar credit in lieu of repairs (must be disclosed to Buyer's mortgage lender and comply with loan program caps)."
+      },
+      {
+        "key": "requested_repairs_list",
+        "label": "Agreed Pre-Closing Repairs",
+        "placeholder": "1) Replace leaking water heater relief valve; 2) Repair GFCI outlets in kitchen and primary bath; 3) Service HVAC unit and provide licensed technician receipt",
+        "required": true,
+        "helpText": "Itemized list of specific repairs Seller agrees to complete prior to closing, or 'None — credit only'."
+      },
+      {
+        "key": "repair_completion_deadline",
+        "label": "Repair Completion & Receipt Delivery Deadline",
+        "placeholder": "5 calendar days prior to Closing Date",
+        "required": true,
+        "helpText": "Deadline for Seller to finish agreed repairs and deliver paid contractor invoices."
+      },
+      {
+        "key": "inspection_contingency_status",
+        "label": "Inspection Contingency Status",
+        "placeholder": "Upon full execution of this Addendum, Buyer's general inspection contingency is satisfied, subject only to Seller's completion of Section 4 repairs and final walkthrough",
+        "required": true,
+        "helpText": "Clarify whether the inspection contingency is satisfied/waived upon signing or remains open."
+      },
+      {
+        "key": "offer_expiration_datetime",
+        "label": "Counteroffer Expiration Date & Time",
+        "placeholder": "May 14, 2026 at 5:00 PM local time",
+        "required": true,
+        "helpText": "Firm deadline for the receiving party to sign and deliver acceptance before the counteroffer expires."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "North Carolina",
+        "required": true,
+        "helpText": "State where the residential property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under contract law, a counteroffer generally operates as a rejection of the prior offer and terminates the original offer unless the counteroffer is accepted and delivered prior to the stated expiration deadline.",
+      "Mortgage lenders must receive a copy of every executed addendum; seller credits in lieu of repairs cannot exceed loan-program interested-party contribution (IPC) caps and may never be structured as undisclosed 'side agreements' outside closing.",
+      "In attorney-review states (such as New Jersey and New York) or due-diligence-fee states (such as North Carolina), confirm how repair addenda interact with statutory review or due-diligence deadlines."
+    ],
+    "templateMarkdown": "# RESIDENTIAL PURCHASE COUNTEROFFER & INSPECTION / REPAIR ADDENDUM\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal or brokerage advice. Real estate contract modifications must comply with the Statute of Frauds, state brokerage rules, and mortgage-lender disclosure laws. Consult a licensed real estate attorney in **{{governing_state}}** before signing.\n\n## 1. Reference to Original Purchase Contract & Parties\nThis **{{counteroffer_number}}** (\"Addendum\") dated **{{addendum_date}}** modifies the Residential Real Estate Purchase Agreement (or Offer) dated **{{original_contract_date}}** (the \"Original Contract\") by and between:\n\n- **Buyer(s):** {{buyer_name}} (\"Buyer\"); and\n- **Seller(s):** {{seller_name}} (\"Seller\");\n\nconcerning the residential real property located at **{{property_address}}** (the \"Property\"). To the extent any term in this Addendum conflicts with the Original Contract, this Addendum controls.\n\n## 2. Counteroffer Terms: Price, Earnest Money & Closing Date\nThe parties agree to the following economic and scheduling modifications:\n\n- **Revised Purchase Price:** {{revised_purchase_price}}\n- **Earnest Money Adjustment:** {{earnest_money_adjustment}}\n- **Revised Closing Date:** {{closing_date_adjustment}}\n\n## 3. Seller Closing Cost Credit & Lender Approval\n**Seller Credit:** {{seller_closing_credit}}. Any Seller credit shall be shown transparently on the Closing Disclosure / Settlement Statement and is subject to the underwriting limits and approval of Buyer's mortgage lender. If Buyer's lender caps total allowable seller concessions below the stated amount, the parties agree to cooperate in good faith (without increasing Seller's net financial obligation) to apply the unused portion toward permitted closing costs or a corresponding purchase price reduction if lender-approved.\n\n## 4. Agreed Inspection Repairs & Workmanship Standards\nPrior to closing, Seller shall complete the following itemized repairs at Seller's sole expense:\n\n> {{requested_repairs_list}}\n\nAll agreed repairs shall be performed in a good and workmanlike manner, in compliance with applicable **{{governing_state}}** building codes and permit requirements, using licensed and insured contractors wherever required by law or where involving electrical, plumbing, HVAC, roofing, or structural systems. All repair work shall be completed, and paid invoices, lien waivers (if applicable), and any transferable warranties shall be delivered to Buyer no later than **{{repair_completion_deadline}}**.\n\n## 5. Re-Inspection Right & Documentation of Completion\nBuyer and Buyer's licensed inspector shall have the right, upon reasonable advance notice prior to closing, to re-inspect the completed repairs listed in Section 4 and conduct a final pre-closing walkthrough to confirm that the Property remains in substantially the same condition as on the date of the Original Contract (ordinary wear and tear excepted). If Seller fails to complete agreed repairs by the deadline in Section 4, Buyer may elect any remedy available under the Original Contract or mutually agree in writing to an escrow holdback or closing credit.\n\n## 6. Status of Inspection Contingency\n**Contingency Resolution:** {{inspection_contingency_status}}. Nothing in this Section 6 waives Seller's statutory duty under **{{governing_state}}** law to disclose newly discovered material latent defects arising prior to closing.\n\n## 7. Expiration Deadline & Method of Acceptance\nThis Counteroffer / Addendum shall automatically expire and become null and void unless signed by all receiving parties and physically or electronically delivered to the offering party (or their authorized agent/attorney) on or before **{{offer_expiration_datetime}}**. Prior to delivery of acceptance, the offering party may withdraw this Counteroffer by written notice.\n\n## 8. Ratification of Unmodified Terms & Governing Law\nAll other terms, conditions, disclosures, financing contingencies, and deadlines of the Original Contract dated {{original_contract_date}} not expressly modified by this Addendum are hereby ratified and remain in full force and effect. This Addendum is governed by the laws of **{{governing_state}}**. Electronic signatures and counterparts shall have the same legal effect as originals.\n\n## 9. Execution & Acceptance Signatures\nIN WITNESS WHEREOF, the parties execute this {{counteroffer_number}} as of **{{addendum_date}}**.\n\n**Buyer(s):**\nSignature: ______________________________  Date & Time: _______________\nPrinted Name: {{buyer_name}}\n\n**Seller(s):**\nSignature: ______________________________  Date & Time: _______________\nPrinted Name: {{seller_name}}\n"
+  },
+  {
+    "id": "tpl-buyer-broker-representation-agreement",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Residential Buyer-Broker Representation & Commission Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Buyer Agency Agreement",
+      "Exclusive Buyer Representation Contract",
+      "Buyer Brokerage Commission Agreement",
+      "Residential Buyer Broker Agreement"
+    ],
+    "summary": "Clean-room residential buyer-broker representation agreement structured for modern post-2024 commission transparency standards. Clearly defines exclusive or non-exclusive agency scope, brokerage duties, fully negotiable and capped compensation, crediting of seller-offered concessions, dual-agency disclosures, and termination/protection-period rules.",
+    "stateClauseHooks": [
+      "governing_law",
+      "real_estate_disclosure_closing",
+      "consumer_udap"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required; however, most state real estate licensing statutes and MLS rules require a written, signed buyer representation agreement with conspicuous negotiable-compensation disclosures before touring homes or earning a commission.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "May 10, 2026",
+        "required": true,
+        "helpText": "Date this Buyer-Broker Representation Agreement is signed."
+      },
+      {
+        "key": "buyer_name",
+        "label": "Buyer Full Legal Name(s)",
+        "placeholder": "Devon Brooks and Riley Brooks",
+        "required": true,
+        "helpText": "Full legal names of all prospective homebuyers."
+      },
+      {
+        "key": "buyer_address",
+        "label": "Buyer Mailing Address",
+        "placeholder": "205 Oak Lawn Ave, Apt 6C, Dallas, TX 75219",
+        "required": true,
+        "helpText": "Current mailing address for official notices to Buyer."
+      },
+      {
+        "key": "brokerage_name",
+        "label": "Real Estate Brokerage Firm Name",
+        "placeholder": "Harborview Residential Realty, LLC",
+        "required": true,
+        "helpText": "Licensed brokerage firm name (agency agreements are legally with the brokerage, not solely the individual agent)."
+      },
+      {
+        "key": "designated_agent_name",
+        "label": "Designated Buyer's Agent Name & License #",
+        "placeholder": "Camila Soto (License #0748291)",
+        "required": true,
+        "helpText": "Individual licensed sales associate or broker designated to represent Buyer."
+      },
+      {
+        "key": "brokerage_license_and_address",
+        "label": "Brokerage License # & Office Address",
+        "placeholder": "Broker License #9004122; 1400 Main St, Suite 900, Dallas, TX 75202",
+        "required": true,
+        "helpText": "Brokerage firm license number and principal office address."
+      },
+      {
+        "key": "representation_type",
+        "label": "Exclusivity / Representation Type",
+        "placeholder": "Exclusive Buyer-Broker Representation (or Non-Exclusive Representation)",
+        "required": true,
+        "helpText": "Specify whether Buyer appoints Brokerage exclusively or non-exclusively."
+      },
+      {
+        "key": "target_market_area",
+        "label": "Target Geographic Market & Property Type",
+        "placeholder": "Single-family residential homes and townhomes in Dallas and Collin Counties, Texas",
+        "required": true,
+        "helpText": "Geographic area and residential property type covered by this agreement."
+      },
+      {
+        "key": "agreement_start_date",
+        "label": "Representation Start Date",
+        "placeholder": "May 10, 2026",
+        "required": true,
+        "helpText": "Commencement date of the representation term."
+      },
+      {
+        "key": "agreement_end_date",
+        "label": "Representation Expiration Date",
+        "placeholder": "November 10, 2026",
+        "required": true,
+        "helpText": "Definite calendar expiration date (most states prohibit indefinite brokerage terms)."
+      },
+      {
+        "key": "broker_compensation_rate",
+        "label": "Agreed Maximum Broker Compensation",
+        "placeholder": "2.5% of the gross purchase price (or flat fee of $8,500.00)",
+        "required": true,
+        "helpText": "Specific, objectively ascertainable compensation amount or percentage; must not be open-ended."
+      },
+      {
+        "key": "retainer_fee_terms",
+        "label": "Retainer Fee Terms",
+        "placeholder": "$0.00 upfront retainer (or $500.00 retainer, 100% credited against closing compensation)",
+        "required": true,
+        "helpText": "Any upfront retainer fee and whether it is credited toward closing compensation."
+      },
+      {
+        "key": "seller_concession_credit_rule",
+        "label": "Seller Concession / Compensation Request Rule",
+        "placeholder": "Buyer authorizes Broker to request seller-paid buyer-broker compensation in purchase offers; any seller payment is credited dollar-for-dollar against Section 5 compensation",
+        "required": true,
+        "helpText": "Explain how seller-paid buyer-broker compensation is requested and credited toward Buyer's obligation."
+      },
+      {
+        "key": "protection_period_days",
+        "label": "Post-Termination Protection Period (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Days after expiration during which Broker earns compensation if Buyer purchases a property introduced during the term (void if Buyer signs with a new broker)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Texas",
+        "required": true,
+        "helpText": "State whose real estate licensing and consumer-protection laws govern this agreement."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Following the 2024 national MLS practice changes and updated state statutes, buyer-broker compensation must be objectively ascertainable (not open-ended), conspicuously disclosed as fully negotiable and not set by law, and capped so the broker cannot receive more from any source than the amount agreed to with the buyer.",
+      "Every state regulates agency disclosure forms (including whether dual agency, designated agency, or transaction brokerage is permitted) and requires a definite calendar expiration date on exclusive brokerage agreements.",
+      "Federal and state consumer-protection / UDAP laws prohibit deceptive fee representations, undisclosed affiliate referral kickbacks (RESPA Section 8), and housing discrimination."
+    ],
+    "templateMarkdown": "# RESIDENTIAL BUYER-BROKER REPRESENTATION & COMMISSION AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Real estate brokerage agreements are strictly regulated by state licensing commissions, consumer-protection laws, and MLS rules. Consult a licensed real estate attorney in **{{governing_state}}** and attach all mandatory state agency disclosure forms before signing.\n\n## 1. Parties, Brokerage Licensing & Scope of Representation\nThis Residential Buyer-Broker Representation & Commission Agreement (\"Agreement\") is entered into on **{{effective_date}}** by and between:\n\n- **Buyer(s):** {{buyer_name}}, whose mailing address is {{buyer_address}} (\"Buyer\"); and\n- **Brokerage:** {{brokerage_name}}, {{brokerage_license_and_address}} (\"Broker\"), acting through its designated representative **{{designated_agent_name}}** (\"Agent\").\n\nBuyer hereby appoints Broker on a **{{representation_type}}** basis to assist Buyer in locating, evaluating, and negotiating the acquisition of residential real property within the target market described in Section 2.\n\n## 2. Term of Agreement & Target Market Area\n- **Target Market & Property Type:** {{target_market_area}}\n- **Term:** This Agreement begins on **{{agreement_start_date}}** and expires automatically at 11:59 PM local time on **{{agreement_end_date}}**, unless earlier terminated in writing pursuant to Section 8 or extended by a signed written amendment. If Buyer is under a binding purchase contract on the expiration date, this Agreement automatically extends solely with respect to that transaction through closing or contract termination.\n\n## 3. Broker & Designated Agent Duties\nBroker and Agent shall exercise reasonable professional skill and care, owe Buyer the fiduciary or statutory duties mandated by **{{governing_state}}** law (including loyalty, obedience to lawful instructions, confidentiality of Buyer's financial and negotiation information, and timely disclosure of material facts), and shall:\n\n1. Use diligent efforts to identify properties matching Buyer's criteria within {{target_market_area}} regardless of whether a seller offers buyer-broker compensation;\n2. Arrange property tours, prepare comparative market data, and assist in drafting and negotiating offers, counteroffers, and inspection addenda; and\n3. Coordinate timelines with Buyer's lender, title/escrow company, and inspectors without practicing law, accounting, or home inspection.\n\n## 4. Buyer Responsibilities & Cooperation\nBuyer agrees to work in good faith with Broker during the Term, provide reasonable proof of funds or mortgage pre-approval upon request, communicate directly with Broker before contacting listing agents or attending open houses or new-construction sales offices (if this Agreement is exclusive), and conduct independent professional inspections and legal/tax due diligence.\n\n## 5. Negotiable Broker Compensation & Fee Transparency Notice\n> **CONSPICUOUS COMPENSATION DISCLOSURE:** Broker fees and commissions are **NOT set by law** and are **fully negotiable** between Buyer and Broker prior to signing this Agreement.\n\nIf Buyer closes on the purchase of a residential property covered by this Agreement during the Term (or within the protection period in Section 8), Broker shall earn total compensation of **{{broker_compensation_rate}}** (\"Agreed Compensation\").\n\n- **Retainer Fee:** {{retainer_fee_terms}}.\n- **No Fee Without Closing:** Except for any expressly agreed retainer above, no brokerage commission is owed unless a covered purchase transaction actually closes (or fails to close solely due to Buyer's willful default after all contingencies are satisfied, if permitted by {{governing_state}} law).\n\n## 6. Seller Concessions, Cap on Compensation & Retainer Credit\n**Seller Compensation Request & Credit:** {{seller_concession_credit_rule}}.\n\n**Strict Compensation Cap:** Broker may **not** receive total compensation for brokerage services from any source (whether from Buyer, Seller, listing broker, or builder) that exceeds the Agreed Compensation stated in Section 5. If Seller or the listing broker pays an amount less than the Agreed Compensation, Buyer is responsible for paying the remaining difference at closing unless Broker agrees in writing to reduce the fee. Any retainer paid under Section 5 shall be credited in full against Buyer's obligation at closing.\n\n## 7. Agency Disclosure, Dual Agency & Conflicts of Interest\nBroker shall provide all statutory agency disclosure pamphlets required by **{{governing_state}}** law. Broker may represent other prospective buyers competing for the same property. Broker shall not act as a dual agent or intermediary representing both Buyer and Seller in the same transaction unless permitted by **{{governing_state}}** law and expressly consented to in a separate written disclosure signed by both Buyer and Seller. Broker shall disclose any affiliated business arrangement (title, mortgage, warranty, or escrow) in compliance with RESPA.\n\n## 8. Post-Termination Protection Period & Cancellation\nEither party may terminate this Agreement prior to **{{agreement_end_date}}** by delivering written notice to the other party; termination does not affect Broker's right to compensation on any purchase contract already executed prior to termination. If, within **{{protection_period_days}} calendar days** after expiration or Buyer-initiated termination of this Agreement, Buyer enters into a contract to purchase a property that Broker physically showed to Buyer or submitted an offer on during the Term (and identified on a written list delivered to Buyer within five (5) business days after expiration), Broker shall be entitled to the Agreed Compensation—**provided, however, that this protection clause is automatically void if Buyer enters into a valid written buyer representation agreement with another licensed real estate brokerage**.\n\n## 9. Fair Housing, Dispute Resolution & Governing Law\nBoth parties shall strictly comply with the federal Fair Housing Act and all **{{governing_state}}** anti-discrimination laws. Any dispute arising out of this Agreement shall first be submitted to good-faith mediation before litigation or arbitration, except where injunctive relief or small-claims filing is sought. This Agreement is governed by the laws of **{{governing_state}}** and represents the entire agreement between Buyer and Broker.\n\n## 10. Execution & Acknowledgment\nBuyer acknowledges receiving a signed copy of this Agreement and affirms that all compensation terms in Section 5 were openly negotiated prior to execution on **{{effective_date}}**.\n\n**Buyer(s):**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{buyer_name}}\n\n**Brokerage ({{brokerage_name}}):**\nAuthorized Agent / Managing Broker Signature: ______________________________  Date: _______________\nPrinted Name: {{designated_agent_name}}\n"
+  }
+]

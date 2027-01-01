@@ -1,0 +1,292 @@
+{
+  "AZ": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Community property state (A.R.S. § 25-214(C)): both spouses must join to convey, encumber, or bind community real property (with limited exceptions). Automatic homestead exemption up to $400,000 (A.R.S. § 33-1101) cannot be waived by one spouse alone.",
+      "transferTaxNote": "No real estate transfer tax (constitutionally prohibited under Ariz. Const. Art. IX, § 24). Flat county recording fee (~$30 per instrument under A.R.S. § 11-475) and mandatory Affidavit of Property Value (A.R.S. § 11-1133) unless statutorily exempt.",
+      "recordingOffice": "County Recorder",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "At least 2 days (48 hours) advance notice required for non-emergency entry at reasonable times (A.R.S. § 33-1343).",
+      "rentControlOrJustCause": "Local rent control is preempted statewide (A.R.S. § 33-1329). No statewide just-cause eviction mandate for non-renewal of fixed-term leases.",
+      "depositTrustOrInterestRule": "Security deposit capped at 1.5 months' rent (A.R.S. § 33-1321). No statutory interest or separate trust-account requirement for individual landlords (licensed property managers remain subject to ADRE trust-account rules); itemized statement and balance due within 14 business days of termination and demand.",
+      "shortTermRentalNote": "A.R.S. §§ 9-500.39 and 11-269.17 preempt outright local STR bans, but cities and counties may require local regulatory permits, neighbor notification, 24/7 emergency contact posting, $500,000 liability insurance, and Transaction Privilege Tax (TPT) licensing, with permit suspension for verified violations."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Common-law duty to disclose known material latent defects; residential sales customarily use the Arizona REALTORS® Seller's Property Disclosure Statement (SPDS). Statutory disclosures apply to HOA/condo resales (A.R.S. §§ 33-1806, 33-1260), pool barriers, airport proximity, and unincorporated land (Affidavit of Disclosure, A.R.S. § 33-422).",
+      "attorneyReviewPeriod": "No statutory attorney review period; residential contracts typically use a 10-day inspection period under the AAR Purchase Contract unless modified.",
+      "landContractProtectionNote": "Agreement for Sale forfeiture is regulated by A.R.S. § 33-741 et seq. with mandatory grace periods scaling by equity paid: 30 days (<20% paid), 60 days (20%–30%), 120 days (30%–50%), and 9 months (50%+ paid) before forfeiture; seller may alternatively foreclose as a mortgage."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Mandatory 20-day preliminary notice required for all claimants except direct wage laborers (A.R.S. § 33-992.01), served within 20 days of first furnishing labor or materials to preserve full lien rights (late notice only reaches back 20 days prior to service).",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "A.R.S. § 33-981 et seq. (mechanics' liens) and A.R.S. § 33-1008 (mandatory statutory conditional/unconditional progress and final lien waiver forms).",
+      "contractorLicenseAndDepositRule": "Arizona Registrar of Contractors (ROC) license required for projects over $1,000 (labor and materials) or requiring a building permit (A.R.S. § 32-1121); unlicensed contractors cannot sue to collect or enforce a lien (A.R.S. § 32-1153). No statewide statutory cap on residential deposits."
+    }
+  },
+  "CO": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Equitable distribution state (not community property); however, if a recorded Homestead Declaration exists under C.R.S. § 38-41-202(3), both spouses must execute any deed or encumbrance of the homestead. Automatic homestead exemption is $250,000 ($350,000 for elderly/disabled) under C.R.S. § 38-41-201.",
+      "transferTaxNote": "State documentary fee of $0.01 per $100 ($0.10 per $1,000) of consideration exceeding $500 (C.R.S. § 39-13-102). New real estate transfer taxes are constitutionally prohibited (Colo. Const. Art. X, § 20 / TABOR), though grandfathered home-rule resort municipalities (e.g., Aspen, Vail, Telluride, Breckenridge) levy 0.5%–4% local transfer taxes.",
+      "recordingOffice": "County Clerk and Recorder",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statewide general statutory notice-of-entry period for routine entry (governed by lease terms and quiet enjoyment, customarily 24 hours); 48 hours' notice is statutorily required for bed bug inspections (C.R.S. § 38-12-1004).",
+      "rentControlOrJustCause": "Local rent control is preempted statewide (C.R.S. § 38-12-301), and rent increases on non-written/month-to-month tenancies are limited to once per 12 months with 60 days' notice (C.R.S. § 38-12-701). Colorado's For-Cause Eviction Act (HB 24-1098, C.R.S. § 38-12-1301 et seq.) requires statutory cause (or enumerated no-fault grounds such as demolition, major renovation, owner move-in, or sale with 90 days' notice) to non-renew residential tenants who have resided at least 12 months.",
+      "depositTrustOrInterestRule": "Security deposit capped at 2 months' rent (C.R.S. § 38-12-102.5). No statewide interest or separate trust-account mandate for individual landlords (some municipalities like Boulder require interest); deposit and itemized statement must be returned within 30 days (up to 60 days if stated in lease) under C.R.S. § 38-12-103, with treble damages for wrongful retention.",
+      "shortTermRentalNote": "Regulated strictly at the municipal and county level without statewide preemption: Denver requires primary-residence status, and mountain resort jurisdictions (e.g., Summit, Pitkin, Routt counties) impose STR permit caps, zoning overlays, waitlists, and local lodging taxes."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Colorado Real Estate Commission (CREC) Seller's Property Disclosure (Residential) is standard, supplemented by mandatory statutory disclosures for potable water source (C.R.S. § 38-35.7-104), special taxing districts (C.R.S. § 38-35.7-101), methamphetamine lab history (C.R.S. § 38-35.7-103), transportation projects, and radon (C.R.S. § 38-35.7-112).",
+      "attorneyReviewPeriod": "No statutory attorney review period; standard CREC Contract to Buy and Sell Real Estate sets negotiated Title, Inspection, and Loan Objection Deadlines.",
+      "landContractProtectionNote": "Installment land contracts are regulated under C.R.S. § 38-35-126, requiring designation of the Public Trustee as escrow agent for property taxes unless exempt. Colorado courts routinely treat substantial-equity installment land contracts as equitable mortgages requiring judicial foreclosure rather than summary forfeiture."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "No initial 20-day preliminary notice at project start; however, a mandatory Notice of Intent to File a Lien Statement must be served on the owner and principal contractor at least 10 days before recording the lien statement (C.R.S. § 38-22-109(3)).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "C.R.S. § 38-22-101 et seq. (General Mechanics' Lien Law; no mandatory statutory waiver forms, though written waivers are recognized under C.R.S. § 38-22-119).",
+      "contractorLicenseAndDepositRule": "No statewide general contractor license (handled by cities and counties; electrical and plumbing contractors are licensed statewide by DORA). No statewide cap on residential deposits, but C.R.S. § 38-22-127 imposes strict Construction Trust Fund liability (civil theft and treble damages for diverting project funds)."
+    }
+  },
+  "ID": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Community property state (Idaho Code § 32-912): neither spouse may sell, convey, or encumber community real estate unless the other spouse joins in executing and acknowledging the deed or instrument. Automatic homestead exemption up to $175,000 (Idaho Code § 55-1003) also requires joint spousal execution (Idaho Code § 55-1007).",
+      "transferTaxNote": "Non-disclosure state (sale prices are confidential from public record) with $0 state real estate transfer tax; only modest county recording fees apply.",
+      "recordingOffice": "County Recorder",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statewide statutory notice-of-entry period; governed by lease terms and reasonable notice (customarily 24 hours).",
+      "rentControlOrJustCause": "Local rent control is preempted statewide (Idaho Code § 55-307(2)). No statewide just-cause eviction mandate; 30-day written notice is required for rent increases or month-to-month lease modifications (Idaho Code § 55-307(1)).",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits and no statutory interest or separate trust-account requirement for individual landlords. Deposit and itemized statement must be returned within 21 days (or up to 30 days if agreed in the lease) under Idaho Code § 6-321.",
+      "shortTermRentalNote": "Idaho Code § 67-6539 prohibits cities and counties from banning short-term rentals outright, while allowing reasonable health, safety, and welfare regulations (e.g., noise, parking, life-safety) and requiring state sales and travel/convention tax collection."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Idaho Property Condition Disclosure Act (Idaho Code § 55-2501 et seq.) requires sellers of 1–4 unit residential properties to deliver a statutory Property Condition Disclosure Form prior to transfer.",
+      "attorneyReviewPeriod": "No statutory attorney review period; governed by negotiated inspection and financing contingencies in Idaho REALTORS® contracts.",
+      "landContractProtectionNote": "No dedicated comprehensive installment land contract statute; forfeiture clauses are enforceable if clearly drafted and reasonable, though Idaho courts may disallow unconscionable forfeitures as unenforceable penalties and order equitable redemption or judicial foreclosure when buyer equity is substantial."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "No general 20-day preliminary notice for subcontractors; however, general contractors on residential projects over $2,000 must provide a written disclosure statement of homeowner rights (lien waivers, insurance, registration) before contracting (Idaho Code § 45-525).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Idaho Code § 45-501 et seq. (Mechanics' and Materialmen's Liens; lien claim must be recorded within 90 days of last furnishing under Idaho Code § 45-507).",
+      "contractorLicenseAndDepositRule": "Idaho Contractors Registration Act (Idaho Code § 54-5201 et seq.) requires registration with DOPL for projects of $2,000 or more, with $300,000 minimum liability insurance; unregistered contractors cannot file a mechanic's lien or sue to collect (Idaho Code § 54-5208). No statewide cap on residential deposits."
+    }
+  },
+  "MT": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Equitable distribution state (not community property); however, if a Homestead Declaration is recorded (up to $350,000, indexed under Mont. Code Ann. § 70-32-104), a married person cannot convey or encumber the homestead unless both spouses execute and acknowledge the instrument (Mont. Code Ann. § 70-32-301).",
+      "transferTaxNote": "Non-disclosure state (Realty Transfer Certificate is confidential under Mont. Code Ann. § 15-7-308) with $0 state real estate transfer tax (real estate transfer taxes are constitutionally prohibited under Mont. Const. Art. VIII, § 17). A Realty Transfer Certificate (RTC) must still accompany deeds at recording.",
+      "recordingOffice": "County Clerk and Recorder",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "At least 24 hours' advance notice required for non-emergency entry at reasonable times (Mont. Code Ann. § 70-24-312).",
+      "rentControlOrJustCause": "Local rent control and inclusionary zoning mandates are preempted statewide (Mont. Code Ann. § 7-1-111(21)). No statewide just-cause eviction mandate for lease non-renewal.",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits and no statutory interest or separate trust-account mandate for individual landlords. Deposit must be returned within 10 days if no deductions are taken, or within 30 days with an itemized list (Mont. Code Ann. § 70-25-202), and landlord must give 24-hour notice before deducting for cleaning.",
+      "shortTermRentalNote": "Regulated at the municipal and county level (e.g., Bozeman, Whitefish, and Missoula restrict non-owner-occupied STRs by zoning district and require registration/permits); statewide 8% Lodging Facility Use and Sales Tax applies to stays under 30 days."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Mandatory Seller's Property Disclosure Statement for residential real estate (Mont. Code Ann. § 70-20-115), plus statutory disclosures for mold (Mont. Code Ann. § 70-16-703), radon (Mont. Code Ann. § 75-3-606), methamphetamine contamination (Mont. Code Ann. § 75-10-1305), and water rights/noxious weeds.",
+      "attorneyReviewPeriod": "No statutory attorney review period; Montana Association of REALTORS® contracts use negotiated inspection and due-diligence deadlines.",
+      "landContractProtectionNote": "Contracts for Deed are widely used and forfeiture is enforceable per contract terms (typically 30–60 days' default notice), but Mont. Code Ann. § 28-1-104 (anti-forfeiture statute) permits a defaulting buyer to seek equitable relief from forfeiture upon making full compensation, absent gross negligence, willful breach, or fraud."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Notice of Right to Claim a Lien must be served on the contracting owner within 20 days of first furnishing labor/materials and filed with the county clerk within 5 business days of service (Mont. Code Ann. § 71-3-531), except for claimants contracting directly with the owner, wage laborers, or exempt commercial projects.",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "Mont. Code Ann. § 71-3-521 et seq. (Construction Liens; lien must be filed within 90 days of final furnishing under Mont. Code Ann. § 71-3-535).",
+      "contractorLicenseAndDepositRule": "Contractors with employees must register with the Montana Department of Labor & Industry (Mont. Code Ann. § 39-9-201 et seq.) and carry workers' compensation; solo contractors obtain an Independent Contractor Exemption Certificate (ICEC). No statewide cap on residential deposits."
+    }
+  },
+  "NM": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Community property state (N.M. Stat. Ann. § 40-3-13): both spouses MUST join in all transfers, conveyances, or mortgages of community real property; any unilateral conveyance or encumbrance of community real property is void, not merely voidable.",
+      "transferTaxNote": "Non-disclosure state with $0 state real estate transfer tax. A Residential Property Transfer Affidavit (N.M. Stat. Ann. § 7-38-12.1) must be filed with the County Assessor within 30 days of recording, though sale price information is confidential.",
+      "recordingOffice": "County Clerk",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "At least 24 hours' written notice required for non-emergency entry (N.M. Stat. Ann. § 47-8-24), unless the tenant requested the repair within the preceding 7 days.",
+      "rentControlOrJustCause": "Local rent control is preempted statewide (N.M. Stat. Ann. § 47-8A-1). No statewide just-cause eviction mandate for lease non-renewal.",
+      "depositTrustOrInterestRule": "For leases under 1 year, security deposit is capped at 1 month's rent; if a lease is 1 year or longer and the deposit exceeds 1 month's rent, landlord must pay annual passbook interest on the deposit (N.M. Stat. Ann. § 47-8-18). Itemized statement and balance due within 30 days.",
+      "shortTermRentalNote": "Regulated at the local level (e.g., Santa Fe enforces permit caps, 50-foot spacing rules in residential zones, and annual permits; Albuquerque and Taos require STR permits); statewide Gross Receipts Tax (GRT) and local lodgers' taxes apply."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "judicial",
+      "sellerDisclosureStatute": "Real Estate Disclosure Act (N.M. Stat. Ann. § 47-13-1 et seq.) mandates an estimated property tax levy disclosure prior to offer acceptance, alongside HOA resale disclosures (N.M. Stat. Ann. § 47-16-11), PID/TIDD disclosures, and broker duties to disclose adverse material facts (NMAC 16.61.19.8).",
+      "attorneyReviewPeriod": "No statutory attorney review period; New Mexico Association of REALTORS® (NMAR) contracts provide negotiated inspection and objection periods.",
+      "landContractProtectionNote": "Real Estate Contracts (RECs) are widespread and typically use a 30-day default/forfeiture notice with escrowed deeds; however, New Mexico courts refuse to enforce forfeiture when it would shock the conscience given substantial buyer equity, converting enforcement to judicial foreclosure."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Preliminary notice is required within 60 days of first furnishing labor or materials for residential projects of 4 or fewer units when the claim exceeds $5,000 and the claimant has no direct contract with the owner (N.M. Stat. Ann. § 48-2-2.1).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "N.M. Stat. Ann. § 48-2-1 et seq. (Mechanics' and Materialmen's Liens; original contractors must file within 120 days of completion and subcontractors within 90 days under N.M. Stat. Ann. § 48-2-6).",
+      "contractorLicenseAndDepositRule": "Construction Industries Licensing Act (N.M. Stat. Ann. § 60-13-1 et seq.) requires licensing by the Construction Industries Division (CID) for nearly all construction work; unlicensed contractors are strictly barred from filing a mechanic's lien or suing to collect (N.M. Stat. Ann. § 60-13-30). No statewide cap on residential deposits."
+    }
+  },
+  "NV": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Community property state (NRS 123.230): neither spouse may sell, convey, or encumber community real property unless both join in executing the instrument. A recorded Homestead Declaration protects up to $605,000 in equity (NRS 115.010) and requires both spouses' signatures to convey or encumber (NRS 115.040).",
+      "transferTaxNote": "Real Property Transfer Tax (RPTT, NRS Ch. 375) applies to transfers over $100: base state rate is $1.95 per $500 of value, plus county surtaxes totaling $2.55 per $500 ($5.10/$1,000) in Clark County and $2.05 per $500 ($4.10/$1,000) in Washoe and Churchill Counties. Declaration of Value (DOV) required at recording.",
+      "recordingOffice": "County Recorder",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "At least 24 hours' advance notice required for non-emergency entry during normal business hours (NRS 118A.330).",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction mandate; 60 days' written notice is required for rent increases on tenancies longer than week-to-week (NRS 118A.300).",
+      "depositTrustOrInterestRule": "Security deposit capped at 3 months' rent (NRS 118A.242; surety bond alternative permitted with tenant consent). No statutory interest or separate trust-account requirement for individual landlords; itemized accounting and balance due within 30 days.",
+      "shortTermRentalNote": "Heavily regulated by local governments and AB 363 in Clark County: Las Vegas, Henderson, and unincorporated Clark County enforce strict STR licensing, spacing minimums (660–2,500 ft depending on jurisdiction), license caps, and steep fines for unlicensed operation."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Mandatory Seller's Real Property Disclosure Form (SRPD) required at least 10 days before conveyance for residential property (NRS 113.130), plus mandatory CIC/HOA resale package (NRS 116.4109), water/sewer/impact fee, gaming enterprise district, and open-range disclosures.",
+      "attorneyReviewPeriod": "No statutory attorney review period; Nevada REALTORS® contracts use a negotiated due-diligence/inspection period (commonly 10–15 days).",
+      "landContractProtectionNote": "No standalone comprehensive installment land contract statute; forfeiture provisions are subject to equitable scrutiny for unconscionability, and NRS 113.130 seller disclosure obligations still apply to residential installment sales."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Mandatory Notice of Right to Lien must be served on the owner and prime contractor within 31 days of first furnishing labor/materials by all claimants except prime contractors and direct wage laborers (NRS 108.245). Residential projects also require a 15-day Notice of Intent to Lien before recording (NRS 108.226(6)).",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "NRS 108.221 et seq. (Mechanics' Liens) and NRS 108.2457 (mandatory statutory conditional/unconditional progress and final lien waiver and release forms).",
+      "contractorLicenseAndDepositRule": "Nevada State Contractors Board (NSCB) license required for projects over $1,000 or requiring a building permit (NRS Ch. 624); unlicensed contractors cannot sue to collect or enforce a lien (NRS 624.320). Residential pool/spa contracts carry a strict statutory down-payment cap of the lesser of $1,000 or 10% (NRS 624.940)."
+    }
+  },
+  "OK": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Equitable distribution state (not community property), but strict constitutional homestead joinder applies (Okla. Const. Art. XII, § 2; 16 O.S. § 4): no deed, mortgage, or contract relating to the homestead is valid unless subscribed by BOTH spouses. Non-homestead deeds by a married grantor customarily recite non-homestead status or include spousal joinder for marketable title.",
+      "transferTaxNote": "Documentary Stamp Tax of $0.75 per $500 ($1.50 per $1,000) of consideration exceeding $100 (68 O.S. § 3201). Additionally, a Real Estate Mortgage Tax applies to recorded mortgages at $0.02 to $0.10 per $100 depending on loan term (68 O.S. § 1904).",
+      "recordingOffice": "County Clerk",
+      "closingCustom": "hybrid"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "At least 1 day (24 hours) advance notice required for non-emergency entry at reasonable times (41 O.S. § 128).",
+      "rentControlOrJustCause": "Local rent control is preempted statewide (11 O.S. § 14-101.1). No statewide just-cause eviction mandate.",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits and no interest requirement; however, 41 O.S. § 115 strictly requires landlords to hold all security deposits in an Oklahoma escrow account at a federally insured financial institution (commingling is a misdemeanor). Itemized statement and balance due within 45 days of termination, surrender, and written demand.",
+      "shortTermRentalNote": "Regulated at the municipal level (e.g., Oklahoma City and Tulsa require STR licenses/permits and residential zoning compliance); statewide sales tax and local hotel/motel occupancy taxes apply."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "mortgage",
+      "foreclosureType": "both",
+      "sellerDisclosureStatute": "Oklahoma Residential Property Condition Disclosure Act (60 O.S. § 831 et seq.) mandates delivery of the OREC Residential Property Condition Disclosure Statement (or statutory Disclaimer Statement if never occupied and no knowledge of defects) prior to offer acceptance.",
+      "attorneyReviewPeriod": "No statutory attorney review period; however, Oklahoma's Abstract of Title custom uses a title-examination period in which a licensed Oklahoma attorney examines the updated abstract and issues a Title Opinion prior to closing.",
+      "landContractProtectionNote": "Under 16 O.S. § 11A, all contracts for deed made for the purpose of establishing an immediate and continuing right of possession are statutorily deemed to be mortgages and must be foreclosed judicially like a mortgage — summary forfeiture is prohibited."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Pre-lien notice is required within 75 days of last furnishing labor/materials for claimants without a direct owner contract on commercial projects ($10,000+ aggregate claim) or owner-occupied residential projects (42 O.S. § 142.6); original contractors on owner-occupied dwellings must also give statutory lien disclosure (42 O.S. § 142.1).",
+      "statutoryLienWaiverForms": false,
+      "statutoryLienCitation": "42 O.S. § 141 et seq. (Mechanics' and Materialmen's Liens; original contractors must file within 4 months and subcontractors within 90 days of last furnishing).",
+      "contractorLicenseAndDepositRule": "No statewide general residential contractor license (electrical, plumbing, mechanical, and roofing contractors are licensed/registered by the Oklahoma Construction Industries Board under 59 O.S. § 1151.1 et seq.). No statewide deposit cap, but 42 O.S. §§ 152–153 impose strict Construction Trust Fund duties (diversion constitutes embezzlement)."
+    }
+  },
+  "TX": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Community property state (Tex. Fam. Code Ch. 3) AND strict constitutional homestead joinder (Tex. Const. Art. XVI, § 50; Tex. Fam. Code § 5.001): neither spouse may sell, convey, or encumber the homestead without the other spouse's joinder, even if it is one spouse's separate property. Home equity loans face strict Art. XVI, § 50(a)(6) limits (80% LTV cap, 12-day cooling-off period, title/attorney/lender office closing).",
+      "transferTaxNote": "Non-disclosure state with $0 state real estate transfer tax and no local real estate transfer taxes; only modest county clerk recording fees apply.",
+      "recordingOffice": "County Clerk",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statewide statutory advance notice period for landlord entry; governed by lease terms (standard TAA leases permit reasonable entry with leave-behind notice if tenant is absent) and quiet enjoyment.",
+      "rentControlOrJustCause": "Local rent control is preempted statewide (Tex. Loc. Gov't Code § 214.902, absent gubernatorial disaster approval). No statewide just-cause eviction mandate, and HB 2127 (2023) further restricts local tenant-protection ordinances.",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits and no statutory interest or separate trust-account requirement for individual landlords. Itemized accounting and balance must be returned within 30 days of surrender (Tex. Prop. Code § 92.103) once tenant provides a forwarding address; bad-faith retention triggers $100 + 3x wrongfully withheld amount + attorney's fees.",
+      "shortTermRentalNote": "Regulated at the municipal level (e.g., Austin, Dallas, Fort Worth, San Antonio registration and zoning rules, though Texas courts have invalidated certain total bans on non-owner-occupied STRs as unconstitutional retroactive laws); 6% state Hotel Occupancy Tax (HOT) plus local HOT applies to stays under 30 days."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "Tex. Prop. Code § 5.008 requires sellers of single-unit residential real property to deliver a written Seller's Disclosure Notice (TREC form or statutory equivalent), including flood history/floodplain disclosures; separate statutory notices apply to MUDs (Tex. Water Code § 49.452) and PIDs (Tex. Prop. Code § 5.014).",
+      "attorneyReviewPeriod": "No statutory attorney review period; TREC residential contracts use a negotiated Option Period (typically 5–10 days for a paid Option Fee) giving the buyer an unrestricted right to terminate.",
+      "landContractProtectionNote": "Tex. Prop. Code Ch. 5, Subchapter D (§§ 5.061–5.086) imposes strict executory contract (contract for deed) protections: mandatory recording, strict lien/title rules, annual accounting statements ($100–$250/day statutory liquidated damages for omission), 30-day default notice (60 days plus mandatory trustee's sale instead of forfeiture if 40%+ paid or 48+ payments made), and a statutory right for the buyer to convert to a deed and note at any time."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Monthly fund-trapping notices required for subcontractors and suppliers (Tex. Prop. Code § 53.056): written notice must be sent to owner and original contractor by the 15th day of the 3rd month (commercial) or 2nd month (residential) after each month unpaid work was furnished. Homestead liens also require a written contract signed by both spouses and recorded before work begins (Tex. Prop. Code § 53.254).",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "Tex. Prop. Code Ch. 53 (§ 53.001 et seq.) and Tex. Prop. Code § 53.284 (mandatory statutory conditional/unconditional progress and final lien waiver and release forms; must be notarized under § 53.281).",
+      "contractorLicenseAndDepositRule": "No statewide general residential contractor license (electrical, plumbing, and HVAC trades are licensed statewide via TDLR/TSBPE). No statewide residential deposit cap, but Tex. Prop. Code Ch. 162 (Texas Construction Trust Fund Act) imposes fiduciary and criminal liability for misapplying construction trust funds."
+    }
+  },
+  "UT": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Equitable distribution state (not community property); however, under Utah Code § 78B-5-504, title companies customarily require spousal joinder on conveyances of a marital residence/homestead unless homestead rights are waived (automatic homestead exemption indexed under Utah Code § 78B-5-503).",
+      "transferTaxNote": "Non-disclosure state (sales price data is confidential) with $0 state real estate transfer tax; only county recorder fees apply.",
+      "recordingOffice": "County Recorder",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "At least 24 hours' advance notice required for non-emergency entry unless the rental agreement specifies otherwise (Utah Code § 57-22-4(2)).",
+      "rentControlOrJustCause": "Local rent control is preempted statewide (Utah Code § 57-20-1). No statewide just-cause eviction mandate.",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits and no statutory interest or separate trust-account requirement for individual landlords; any non-refundable fees must be disclosed in writing (Utah Code § 57-17-2). Itemized disposition and balance due within 30 days of vacating (Utah Code § 57-17-3).",
+      "shortTermRentalNote": "Utah Code §§ 10-8-85.4 and 17-50-338 bar municipalities from using STR listing websites alone as evidence to enforce STR bans, though cities may still enact and enforce zoning bans and permit rules (e.g., Park City, Salt Lake City, Moab, St. George); state transient room and sales taxes apply."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "deed_of_trust",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "No general statutory residential seller disclosure form, though common law requires disclosure of known material latent defects and the Utah REPC contractually mandates a Seller's Property Condition Disclosure (SPCD). Statutory disclosures apply to methamphetamine contamination (Utah Code § 57-27-201), HOA/condo fees, and water shares.",
+      "attorneyReviewPeriod": "No statutory attorney review period; Utah REPC provides a negotiated Due Diligence Deadline (typically 10–14 days) allowing buyer cancellation for any reason.",
+      "landContractProtectionNote": "Uniform Real Estate Contracts (installment land contracts) are recognized; forfeiture clauses are enforceable unless the forfeiture is unconscionably disproportionate to the seller's actual damages (the 'shock the conscience' standard), in which case courts require judicial foreclosure."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Mandatory electronic filing on the Utah State Construction Registry (SCR) within 20 days of first furnishing labor or materials (or within 20 days of the Notice of Commencement for pre-construction liens) under Utah Code § 38-1a-501; late filing only preserves lien rights starting 5 days after SCR filing.",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "Utah Code § 38-1a-101 et seq. (Preconstruction and Construction Liens) and Utah Code § 38-1a-802 (mandatory statutory conditional/unconditional waiver and release forms).",
+      "contractorLicenseAndDepositRule": "Utah Construction Trades Licensing Act (Utah Code § 58-55-101 et seq.) requires DOPL licensing for projects over $3,000; unlicensed contractors cannot sue to collect or enforce a lien (Utah Code § 58-55-604). No statewide residential deposit cap; Utah's Residence Lien Restriction and Lien Recovery Fund (Utah Code § 38-11-101 et seq.) protects homeowners who paid the original contractor in full."
+    }
+  },
+  "WY": {
+    "deedExecution": {
+      "witnessCount": 0,
+      "notaryRequired": true,
+      "spousalOrHomesteadRule": "Equitable distribution state (not community property); however, Wyo. Stat. § 34-2-121 requires a specific statutory homestead release clause AND spousal joinder (execution and acknowledgment by the spouse) to convey or encumber a homestead ($100,000 per owner / $200,000 joint under Wyo. Stat. § 1-20-101), or the conveyance is void as to the homestead right.",
+      "transferTaxNote": "Non-disclosure state (Statement of Consideration is confidential under Wyo. Stat. § 34-1-142) with $0 state real estate transfer tax. A Statement of Consideration must still be filed with the County Clerk at recording unless exempt.",
+      "recordingOffice": "County Clerk",
+      "closingCustom": "title_escrow_state"
+    },
+    "landlordTenantQuirks": {
+      "noticeOfEntryHours": "No statewide statutory advance notice period for landlord entry (Wyo. Stat. § 1-21-1205 requires tenants not to unreasonably withhold consent for necessary inspections/repairs; governed by lease terms and reasonableness).",
+      "rentControlOrJustCause": "No statewide rent control or just-cause eviction mandate, and no local rent control ordinances in effect.",
+      "depositTrustOrInterestRule": "No statutory cap on security deposits and no statutory interest or separate trust-account requirement for individual landlords. Itemized statement and balance due within 30 days of lease termination (or 15 days after receipt of forwarding address, whichever is later; up to 60 days if property damage exists) under Wyo. Stat. § 1-21-1208.",
+      "shortTermRentalNote": "Regulated at the local and county level (e.g., Teton County / Jackson Hole strictly limits STRs outside designated lodging overlays); statewide 5% Lodging Tax plus state and local sales tax applies to stays under 30 days."
+    },
+    "salesAndFinancingQuirks": {
+      "securityInstrument": "both",
+      "foreclosureType": "non_judicial",
+      "sellerDisclosureStatute": "No statewide statutory residential seller disclosure form, though Wyoming real estate licensees must disclose known adverse material facts (Wyo. Stat. § 33-28-303) and Wyoming REALTORS® contracts customarily require a Seller's Property Disclosure Statement; statutory disclosures apply to split estates (surface/mineral rights) and special improvement districts.",
+      "attorneyReviewPeriod": "No statutory attorney review period; governed by negotiated inspection and title review contingencies in the purchase contract.",
+      "landContractProtectionNote": "Installment land contracts (Contracts for Deed) are enforceable; forfeiture is generally permitted per contract terms if default notices are strictly followed, though Wyoming courts disfavor forfeitures and may grant equitable relief or treat the contract as a mortgage where equity is substantial or forfeiture is unconscionable."
+    },
+    "constructionAndLiens": {
+      "preliminaryNoticeRule": "Mandatory Preliminary Notice of Right to Lien required under Wyo. Stat. § 29-2-112: general contractors must send notice to the record owner PRIOR to receiving any payment (including advances), and subcontractors/materialmen must send notice to the owner and general contractor within 30 days of first furnishing services or materials.",
+      "statutoryLienWaiverForms": true,
+      "statutoryLienCitation": "Wyo. Stat. § 29-2-101 et seq. (Contractors' and Materialmen's Liens) and Wyo. Stat. § 29-10-101 (mandatory statutory lien waiver form).",
+      "contractorLicenseAndDepositRule": "No statewide general contractor licensing board (administered by cities and counties; electrical contractors are licensed statewide by the Department of Fire Prevention and Electrical Safety). No statewide cap on residential contractor deposits."
+    }
+  }
+}
