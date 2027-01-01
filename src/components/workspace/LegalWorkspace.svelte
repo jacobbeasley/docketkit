@@ -497,93 +497,79 @@
       <div class="topbar-left">
         <button
           type="button"
-          class={['btn btn-sm', appState.threadsDocked && 'btn-primary']}
+          class={['btn btn-sm topbar-threads-btn', appState.threadsDocked && 'btn-primary']}
           onclick={toggleThreadsSidebar}
           aria-pressed={appState.threadsDocked}
           title={appState.threadsDocked ? 'Collapse Threads sidebar' : 'Dock Threads sidebar on left'}
         >
-          ☰ Threads ({sessionsStore.sessions.length})
+          ☰ Threads
         </button>
         <button
           type="button"
-          class="btn btn-sm"
-          onclick={() => {
-            sessionsStore.createSession(projectsStore.activeProject.id, true);
-            workspaceMode = 'chat';
-          }}
-          title="Start a new conversation thread in this matter"
-        >
-          + New Thread
-        </button>
-        <button
-          type="button"
-          class="btn btn-sm mobile-wb-btn"
+          class="btn btn-sm topbar-icon-btn mobile-wb-btn"
+          aria-label="Toggle Matter Workbench"
+          title="Matter Workbench"
           onclick={() => {
             appState.mobileThreadsOpen = false;
             appState.mobileWorkbenchOpen = !appState.mobileWorkbenchOpen;
           }}
         >
-          ⚖️ Workbench
+          ⚖️
         </button>
       </div>
 
       <div class="topbar-right">
-        <label class="proj-picker-wrap">
-          <span class="proj-picker-label">Project:</span>
-          <select
-            class="field-select top-proj-sel"
-            aria-label="Select active legal project"
-            value={projectsStore.activeProjectId}
-            onchange={(e) => {
-              const nextId = (e.target as HTMLSelectElement).value;
-              projectsStore.selectProject(nextId);
-              sessionsStore.assignSessionProject(session.id, nextId);
-            }}
-          >
-            {#each projectsStore.projects as p}
-              <option value={p.id}>{p.name} ({p.jurisdictionStateCode || p.jurisdiction.slice(0, 14)})</option>
-            {/each}
-          </select>
-        </label>
-
-        <label
-          class="ctx-pill"
-          title="Toggle whether AI includes this project's Discovery Vault & matter facts (Ethical Wall)"
+        <select
+          class="field-select top-proj-sel"
+          aria-label="Select active legal project"
+          title="Active Legal Project"
+          value={projectsStore.activeProjectId}
+          onchange={(e) => {
+            const nextId = (e.target as HTMLSelectElement).value;
+            projectsStore.selectProject(nextId);
+            sessionsStore.assignSessionProject(session.id, nextId);
+          }}
         >
-          <input
-            type="checkbox"
-            checked={session.includeProjectContext}
-            onchange={() => sessionsStore.toggleIncludeProjectContext(session.id)}
-          />
-          <span>Context</span>
-        </label>
+          {#each projectsStore.projects as p}
+            <option value={p.id}>{p.name} ({p.jurisdictionStateCode || p.jurisdiction.slice(0, 14)})</option>
+          {/each}
+        </select>
 
         <button
           type="button"
-          class={['btn btn-sm', workspaceMode === 'files' && 'btn-primary']}
+          class={['btn btn-sm topbar-icon-btn', session.includeProjectContext && 'ctx-on']}
+          onclick={() => sessionsStore.toggleIncludeProjectContext(session.id)}
+          aria-pressed={session.includeProjectContext}
+          aria-label={session.includeProjectContext
+            ? 'Project context included in AI prompts (click to disable)'
+            : 'Project context excluded from AI prompts (click to enable)'}
+          title={session.includeProjectContext
+            ? 'Project Context & Vault: ON (click to turn off)'
+            : 'Project Context & Vault: OFF (click to turn on)'}
+        >
+          🔗
+        </button>
+
+        <button
+          type="button"
+          class={['btn btn-sm topbar-icon-btn', workspaceMode === 'files' && 'btn-primary']}
           onclick={() => (workspaceMode = workspaceMode === 'files' ? 'chat' : 'files')}
           aria-pressed={workspaceMode === 'files'}
-          title="Browse Matter Files, Discovery Vault exhibits, and Work Product drafts"
+          aria-label={`Matter Files & Drafts (${projectDocs.length + projectArtifacts.length})`}
+          title={`Matter Files & Drafts (${projectDocs.length + projectArtifacts.length})`}
         >
-          📁 Files ({projectDocs.length + projectArtifacts.length})
+          📁
         </button>
+
         <button
           type="button"
-          class="btn btn-sm"
-          onclick={() => appState.openTemplateOrClause()}
-          title="Browse 46 × 51-State Personal & Business Contract Templates"
-        >
-          📜 Contracts
-        </button>
-        <button
-          type="button"
-          class={['btn btn-sm', workspaceMode === 'settings' && 'btn-primary']}
+          class={['btn btn-sm topbar-icon-btn', workspaceMode === 'settings' && 'btn-primary']}
           onclick={() => (workspaceMode = workspaceMode === 'settings' ? 'chat' : 'settings')}
           aria-pressed={workspaceMode === 'settings'}
-          aria-label="Open Project Settings"
-          title="Edit active Project / Matter settings"
+          aria-label="Project Settings"
+          title="Project Settings"
         >
-          ⚙️ Project
+          ⚙️
         </button>
       </div>
     </div>
@@ -799,11 +785,11 @@
     top: 54px;
     z-index: 20;
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
     justify-content: space-between;
-    gap: 8px 12px;
-    padding: 7px 16px;
+    gap: 8px;
+    padding: 6px 12px;
     background: var(--bg-page);
     border-bottom: 1px solid var(--border-subtle);
   }
@@ -811,41 +797,41 @@
   .topbar-left,
   .topbar-right {
     display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 6px 8px;
-  }
-
-  .proj-picker-wrap {
-    display: inline-flex;
+    flex-wrap: nowrap;
     align-items: center;
     gap: 6px;
+    min-width: 0;
   }
 
-  .proj-picker-label {
-    font-size: 0.78rem;
-    font-weight: 700;
-    color: var(--text-muted);
+  .topbar-threads-btn {
+    white-space: nowrap;
+    flex-shrink: 0;
   }
 
   .top-proj-sel {
     font-size: 0.82rem;
     min-height: 32px;
-    max-width: 250px;
-    padding: 3px 10px;
+    width: auto;
+    min-width: 110px;
+    max-width: 240px;
+    padding: 3px 8px;
+    text-overflow: ellipsis;
   }
 
-  .ctx-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    font-size: 0.78rem;
-    color: var(--text-secondary);
-    padding: 4px 8px;
-    border-radius: var(--radius-sm);
-    border: 1px solid var(--border-subtle);
-    background: var(--bg-surface);
-    cursor: pointer;
+  .topbar-icon-btn {
+    min-width: 32px;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    flex-shrink: 0;
+    font-size: 0.92rem;
+    line-height: 1;
+  }
+
+  .topbar-icon-btn.ctx-on {
+    border-color: var(--brand);
+    background: var(--brand-soft);
+    color: var(--brand);
   }
 
   .mobile-wb-btn {
