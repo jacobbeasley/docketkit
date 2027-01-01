@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { runLegalCalculator } from '../src/lib/kb/calculators';
+import {
+  parseLegalSearchQuery,
+  searchAllLocalLegalSources,
+  searchCourtListenerOpinions
+} from '../src/lib/kb/unifiedSearch';
 import { verifyCitationsInText } from '../src/lib/safety/citationVerifier';
 import type { LegalProject, ProjectDocument } from '../src/lib/types/legal';
 import {
@@ -569,5 +574,45 @@ describe('PII Redactor, AES-256 Encrypted Backup, RECAP Docket Search, Depositio
     });
     expect(intakeHtml).toContain('docketkit_client_intake_v1');
     expect(intakeHtml).toContain('Acme v. Beta');
+  });
+
+  it('parses boolean legal search queries, searches local KB+Vault, and queries live CourtListener Case Law', async () => {
+    const parsed = parseLegalSearchQuery('"summary judgment" state:CA -criminal');
+    expect(parsed.exactPhrases).toContain('summary judgment');
+    expect(parsed.stateFilterFromQuery).toBe('CA');
+    expect(parsed.excludedTerms).toContain('criminal');
+
+    const localRes = await searchAllLocalLegalSources({
+      query: 'hearsay',
+      limitPerKind: 4
+    });
+    expect(localRes.totalLocalHits).toBeGreaterThan(0);
+    expect(localRes.officialLinks.length).toBeGreaterThanOrEqual(3);
+
+    const mockFetch = async () =>
+      new Response(
+        JSON.stringify({
+          results: [
+            {
+              cluster_id: 108713,
+              caseName: 'Celotex Corp. v. Catrett',
+              citation: ['477 U.S. 317'],
+              court: 'Supreme Court of the United States',
+              dateFiled: '1986-06-25',
+              snippet: 'Summary judgment under Rule 56...',
+              absolute_url: '/opinion/111722/celotex-corp-v-catrett/'
+            }
+          ]
+        }),
+        { status: 200, headers: { 'Content-Type': 'application/json' } }
+      );
+
+    const opinions = await searchCourtListenerOpinions({
+      query: 'Celotex summary judgment',
+      fetchImpl: mockFetch as typeof fetch
+    });
+    expect(opinions.length).toBe(1);
+    expect(opinions[0].caseName).toBe('Celotex Corp. v. Catrett');
+    expect(opinions[0].citation).toBe('477 U.S. 317');
   });
 });

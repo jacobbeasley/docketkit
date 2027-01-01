@@ -29,7 +29,16 @@
   let providerReady = $derived(settingsStore.isActiveProviderReady);
   let mcpToolCount = $derived(mcpStore.activeToolDefinitions.length);
   let mcpServerCount = $derived(mcpStore.connectedServerCount);
+
+  function handleGlobalKeydown(e: KeyboardEvent) {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      appState.openUnifiedResearch(appState.activeTab === 'workspace');
+    }
+  }
 </script>
+
+<svelte:window onkeydown={handleGlobalKeydown} />
 
 <header class="app-header no-print">
   <div class="header-inner">
@@ -82,6 +91,15 @@
     </nav>
 
     <div class="header-actions">
+      <button
+        type="button"
+        class="status-pill"
+        onclick={() => appState.openUnifiedResearch(appState.activeTab === 'workspace')}
+        aria-label="Unified Legal Research Search (Ctrl+K)"
+        title="Search all 5 KB Tiers, Discovery Vault & Live Case Law (Ctrl+K)"
+      >
+        🔎 <span class="hide-xs">Search</span>
+      </button>
       <button
         type="button"
         class={['status-pill mcp-pill', mcpToolCount > 0 && 'mcp-active']}

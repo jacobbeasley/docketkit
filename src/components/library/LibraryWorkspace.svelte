@@ -18,6 +18,7 @@
   import CalculatorsView from './CalculatorsView.svelte';
   import StateContractGeneratorView from './StateContractGeneratorView.svelte';
   import StateLawView from './StateLawView.svelte';
+  import UnifiedResearchHub from './UnifiedResearchHub.svelte';
 
   let pbSearch = $state('');
   let pbCat = $state<LegalCategory | 'all'>('all');
@@ -121,6 +122,7 @@
   );
 
   const subViews: Array<{ id: LibrarySubView; label: string }> = [
+    { id: 'research', label: '🔎 Unified Search' },
     { id: 'playbooks', label: `⚖️ Playbooks (${LEGAL_PLAYBOOKS.length})` },
     { id: 'states', label: '🏛️ 50 States + D.C.' },
     { id: 'rules', label: '📜 Federal Rules' },
@@ -175,7 +177,9 @@
   </div>
 
   <div class="lib-body">
-    {#if appState.librarySubView === 'playbooks'}
+    {#if appState.librarySubView === 'research'}
+      <UnifiedResearchHub />
+    {:else if appState.librarySubView === 'playbooks'}
       <div class="pb-grid">
         <div class="pb-sidebar">
           <input class="field-input" placeholder={`Search ${LEGAL_PLAYBOOKS.length} legal playbooks...`} bind:value={pbSearch} />

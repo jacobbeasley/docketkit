@@ -3,6 +3,7 @@ import type { AgentMessage, ProviderTurnResult, ToolDefinition } from '../../typ
 import type { RiskTier } from '../../types/legal';
 
 const COMPACT_ALLOWED_BUILTIN_TOOLS = new Set([
+  'search_all_legal_sources',
   'search_legal_kb',
   'get_legal_playbook',
   'lookup_state_law',

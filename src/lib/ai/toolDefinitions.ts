@@ -435,5 +435,28 @@ export const LEGAL_TOOLS: ToolDefinition[] = [
       },
       required: ['template_id', 'state_code']
     }
+  },
+  {
+    name: 'search_all_legal_sources',
+    description:
+      'Unified 1-call Legal Research Omnisearch across ALL 5 DocketKit KB tiers (44 Playbooks, 51 States + D.C., 64 Federal Rules/Statutes, 46 Personal & Business Templates + 12 Clause Playbooks, 54 Glossary entries, 11 Skills) AND the active Project Discovery Vault simultaneously. Supports exact phrases ("..."), exclusions (-term), and state filters (state_code).',
+    parameters: {
+      type: 'object',
+      properties: {
+        query: {
+          type: 'string',
+          description: 'Legal research query (e.g., "summary judgment FRCP 56(d)", "non-compete salary threshold", "double hearsay 805").'
+        },
+        state_code: {
+          type: 'string',
+          description: 'Optional 2-letter U.S. state code (e.g., "CA", "TX", "NY") to prioritize that state’s statutory profile.'
+        },
+        limit_per_source: {
+          type: 'number',
+          description: 'Max results per source tier (default 3, max 6).'
+        }
+      },
+      required: ['query']
+    }
   }
 ];

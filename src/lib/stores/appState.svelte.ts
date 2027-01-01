@@ -2,6 +2,7 @@ import { getLocalStorage, safeReadJSON, safeWriteJSON, STORAGE_KEYS } from './st
 
 export type AppTab = 'workspace' | 'projects' | 'library';
 export type LibrarySubView =
+  | 'research'
   | 'playbooks'
   | 'states'
   | 'rules'
@@ -212,6 +213,14 @@ class AppStateStore {
     this.scrollToTop();
   }
 
+  openUnifiedResearch(fromWorkspace = false): void {
+    this.cameFromWorkspace = fromWorkspace;
+    this.librarySubView = 'research';
+    this.activeTab = 'library';
+    this.pushHash('#/library/research');
+    this.scrollToTop();
+  }
+
   openPlaybook(playbookId: string, fromWorkspace = false): void {
     this.cameFromWorkspace = fromWorkspace;
     this.selectedPlaybookId = playbookId;
@@ -303,7 +312,9 @@ class AppStateStore {
       this.activeTab = 'library';
       const parts = hash.split('/').filter(Boolean);
       const sub = parts[1];
-      if (sub === 'states') {
+      if (sub === 'research') {
+        this.librarySubView = 'research';
+      } else if (sub === 'states') {
         this.librarySubView = 'states';
         if (parts[2]) this.selectedStateCode = parts[2].toUpperCase();
       } else if (sub === 'rules') {

@@ -12,6 +12,7 @@ import {
   loadTemplatesClausesDataset,
   searchTemplatesAndClauses
 } from '../kb/templatesAndClauses';
+import { searchAllLocalLegalSources } from '../kb/unifiedSearch';
 import { searchProjectVaultDocuments } from '../kb/vaultSearch';
 import {
   buildVaultExtractionMatrix,
@@ -665,6 +666,53 @@ export async function executeLegalTool(
         renderedMarkdown: ctx.compactMode
           ? assembled.renderedMarkdown.slice(0, 4200)
           : assembled.renderedMarkdown
+      };
+    }
+
+    case 'search_all_legal_sources': {
+      const query = String(args.query ?? '').trim();
+      if (!query) return { error: 'query is required for search_all_legal_sources.' };
+      const stateCode =
+        typeof args.state_code === 'string' && args.state_code.trim()
+          ? args.state_code.trim().toUpperCase()
+          : ctx.includeProjectContext
+            ? ctx.project?.jurisdictionStateCode
+            : undefined;
+      const vaultDocs = ctx.includeProjectContext && ctx.project ? await ctx.getProjectDocuments() : [];
+      const limitPerKind = Math.max(
+        1,
+        Math.min(6, Math.round(coerceOptionalNumber(args.limit_per_source) ?? (ctx.compactMode ? 2 : 3)))
+      );
+      const res = await searchAllLocalLegalSources({
+        query,
+        stateCode,
+        vaultDocuments: vaultDocs,
+        limitPerKind
+      });
+      for (const h of res.hits.slice(0, 6)) {
+        if (h.kind === 'playbook' && h.navTarget?.playbookId) ctx.onCitation?.('kb', h.navTarget.playbookId);
+        if (h.kind === 'state_law' && h.navTarget?.stateCode) ctx.onCitation?.('state', h.navTarget.stateCode);
+        if (h.kind === 'federal_rule' && h.navTarget?.ruleId) ctx.onCitation?.('rule', h.navTarget.ruleId);
+        if ((h.kind === 'template' || h.kind === 'clause') && h.navTarget?.templateId) {
+          ctx.onCitation?.(h.kind === 'template' ? 'tpl' : 'clause', h.navTarget.templateId);
+        }
+        if (h.kind === 'vault_doc' && h.navTarget?.docId) ctx.onCitation?.('doc', h.navTarget.docId);
+      }
+      return {
+        query: res.query,
+        durationMs: res.durationMs,
+        totalHits: res.totalLocalHits,
+        countsByKind: res.countsByKind,
+        hits: res.hits.slice(0, ctx.compactMode ? 8 : 16).map((h) => ({
+          kind: h.kind,
+          badge: h.badgeLabel,
+          title: h.title,
+          subtitle: h.subtitle,
+          citationToken: h.citationToken,
+          snippet: h.snippet.slice(0, ctx.compactMode ? 220 : 380),
+          externalUrl: h.externalUrl
+        })),
+        officialLinks: res.officialLinks
       };
     }
 
