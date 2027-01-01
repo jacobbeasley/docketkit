@@ -127,7 +127,7 @@
     { id: 'templates', label: '📄 Templates & Clauses' },
     { id: 'glossary', label: '📖 Glossary & Citations' },
     { id: 'skills', label: `📋 Legal Skills (${LEGAL_SKILLS.length})` },
-    { id: 'calculators', label: '🧮 Calculators (10)' }
+    { id: 'calculators', label: '🧮 Calculators (11)' }
   ];
 
   async function sendTemplateToDraftStudio(tpl: LegalTemplateEntry) {
@@ -178,7 +178,7 @@
     {#if appState.librarySubView === 'playbooks'}
       <div class="pb-grid">
         <div class="pb-sidebar">
-          <input class="field-input" placeholder="Search 39 legal playbooks..." bind:value={pbSearch} />
+          <input class="field-input" placeholder={`Search ${LEGAL_PLAYBOOKS.length} legal playbooks...`} bind:value={pbSearch} />
           <select class="field-select mt-6" bind:value={pbCat}>
             <option value="all">All 8 Practice Domains</option>
             {#each Object.entries(LEGAL_CATEGORY_LABELS) as [k, label]}

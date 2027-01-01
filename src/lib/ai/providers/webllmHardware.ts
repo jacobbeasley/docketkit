@@ -62,7 +62,7 @@ export const WEBLLM_MODEL_PRESETS: ProviderPreset[] = [
   {
     id: 'Qwen2.5-7B-Instruct-q4f16_1-MLC',
     label: 'Qwen 2.5 7B Instruct (High-VRAM GPU · F16)',
-    note: 'Higher clinical reasoning depth (~5.1 GB VRAM)',
+    note: 'Higher legal reasoning depth (~5.1 GB VRAM)',
     requiresF16: true,
     minBufferMB: 1024,
     sizeLabel: '~5.1 GB'
