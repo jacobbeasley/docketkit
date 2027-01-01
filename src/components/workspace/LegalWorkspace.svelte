@@ -414,8 +414,8 @@
   }}
 />
 
-<!-- Workspace Top Bar: Left Threads Dock Toggle + Right Project Picker, Files, Contracts & Settings -->
-<div class="workspace-topbar card no-print">
+<!-- Workspace Top Bar: Flush-Docked Left Threads Toggle + Right Project Picker, Files, Contracts & Settings -->
+<div class="workspace-topbar no-print">
   <div class="topbar-left">
     <button
       type="button"
@@ -525,7 +525,7 @@
   ondrop={async (e) => { e.preventDefault(); dragActive = false; if (e.dataTransfer?.files?.length) await addFiles(e.dataTransfer.files); }}
 >
   <!-- LEFT DOCKED SIDEBAR: Conversation Threads -->
-  <aside class={['pane conversations-pane card no-print', !appState.threadsDocked && 'desktop-undocked', appState.mobileThreadsOpen && 'mobile-open']}>
+  <aside class={['pane conversations-pane no-print', !appState.threadsDocked && 'desktop-undocked', appState.mobileThreadsOpen && 'mobile-open']}>
     <div class="pane-head">
       <strong>Threads ({sessionsStore.sessions.length})</strong>
       <div class="pane-head-actions">
@@ -582,7 +582,7 @@
   </aside>
 
   <!-- CENTER PANE: Legal AI Chat & Discovery Composer -->
-  <section class="pane chat-stream-pane card">
+  <section class="pane chat-stream-pane">
     <div class="chat-feed" bind:this={feedEl}>
       <RiskAlertBanner alerts={session.riskAlerts} />
 
@@ -729,7 +729,7 @@
   </section>
 
   <!-- RIGHT PANE: Live Matter Workbench -->
-  <aside class={['pane workbench-pane card', appState.mobileWorkbenchOpen && 'mobile-open']}>
+  <aside class={['pane workbench-pane', appState.mobileWorkbenchOpen && 'mobile-open']}>
     <MatterWorkbenchPanel
       {session}
       onMobileClose={() => (appState.mobileWorkbenchOpen = false)}
@@ -752,8 +752,9 @@
     align-items: center;
     justify-content: space-between;
     gap: 8px 12px;
-    padding: 8px 12px;
-    margin-bottom: 10px;
+    padding: 7px 16px;
+    background: var(--bg-page);
+    border-bottom: 1px solid var(--border-subtle);
   }
 
   .topbar-left,
@@ -778,9 +779,9 @@
 
   .top-proj-sel {
     font-size: 0.82rem;
-    min-height: 34px;
+    min-height: 32px;
     max-width: 260px;
-    padding: 4px 10px;
+    padding: 3px 10px;
   }
 
   .ctx-pill {
@@ -792,7 +793,7 @@
     padding: 4px 8px;
     border-radius: var(--radius-sm);
     border: 1px solid var(--border-subtle);
-    background: var(--bg-subtle);
+    background: var(--bg-surface);
     cursor: pointer;
   }
 
@@ -802,14 +803,20 @@
 
   .workspace-grid {
     display: grid;
-    grid-template-columns: 250px minmax(0, 1fr) 330px;
-    gap: 12px;
-    height: calc(100dvh - 190px);
+    grid-template-columns: 256px minmax(0, 1fr) 336px;
+    gap: 0;
+    flex: 1;
+    height: calc(100dvh - 144px);
     min-height: 520px;
   }
 
   .workspace-grid.threads-undocked {
-    grid-template-columns: minmax(0, 1fr) 330px;
+    grid-template-columns: minmax(0, 1fr) 336px;
+  }
+
+  .conversations-pane {
+    background: var(--bg-page);
+    border-right: 1px solid var(--border-subtle);
   }
 
   .conversations-pane.desktop-undocked {
@@ -818,19 +825,25 @@
 
   .workspace-grid.drag-active {
     outline: 3px dashed var(--brand);
-    outline-offset: 4px;
-    border-radius: var(--radius-lg);
+    outline-offset: -4px;
   }
 
   .pane {
-    padding: 12px;
+    padding: 12px 14px;
     display: flex;
     flex-direction: column;
     min-height: 0;
     overflow: hidden;
   }
 
+  .chat-stream-pane {
+    background: var(--bg-surface);
+    padding: 0;
+  }
+
   .workbench-pane {
+    background: var(--bg-page);
+    border-left: 1px solid var(--border-subtle);
     overflow-y: auto;
   }
 
@@ -1053,11 +1066,21 @@
       display: none;
     }
 
-    .conversations-pane.mobile-open,
+    .conversations-pane.mobile-open {
+      display: flex;
+      position: fixed;
+      inset: 0 auto 0 0;
+      width: min(320px, 88vw);
+      z-index: 60;
+      box-shadow: var(--shadow-lg);
+      overflow-y: auto;
+    }
+
     .workbench-pane.mobile-open {
       display: flex;
       position: fixed;
-      inset: 12px 10px 12px 10px;
+      inset: 0 0 0 auto;
+      width: min(360px, 92vw);
       z-index: 60;
       box-shadow: var(--shadow-lg);
       overflow-y: auto;

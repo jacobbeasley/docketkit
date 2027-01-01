@@ -372,30 +372,38 @@
   .lib-tabs {
     display: flex;
     flex-wrap: wrap;
-    gap: 5px;
-    background: var(--bg-subtle);
-    padding: 5px;
-    border-radius: var(--radius-md);
+    gap: 2px;
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 0;
     margin-bottom: 16px;
   }
 
   .lib-tab {
-    min-height: 36px;
-    padding: 6px 12px;
-    border-radius: 7px;
+    min-height: 38px;
+    padding: 8px 14px;
+    border-radius: 8px 8px 0 0;
     border: 1px solid transparent;
+    border-bottom: 2.5px solid transparent;
+    margin-bottom: -1px;
     background: transparent;
-    font-size: 0.82rem;
-    font-weight: 700;
+    font-size: 0.83rem;
+    font-weight: 600;
     color: var(--text-secondary);
     cursor: pointer;
+    transition: background-color 0.14s ease, color 0.14s ease;
+  }
+
+  .lib-tab:hover {
+    color: var(--text-primary);
+    background: var(--bg-subtle);
   }
 
   .lib-tab.active {
     background: var(--bg-surface);
     color: var(--brand);
+    font-weight: 700;
     border-color: var(--border-subtle);
-    box-shadow: var(--shadow-sm);
+    border-bottom: 2.5px solid var(--brand);
   }
 
   .pb-grid {

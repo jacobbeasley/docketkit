@@ -47,7 +47,11 @@
 <div class="app-frame">
   <Header />
 
-  <main id="main-content" class="app-main" tabindex="-1">
+  <main
+    id="main-content"
+    class={['app-main', appState.activeTab === 'workspace' && 'workspace-fullbleed']}
+    tabindex="-1"
+  >
     {#if appState.activeTab === 'workspace'}
       <LegalWorkspace />
     {:else if appState.activeTab === 'projects'}
@@ -101,10 +105,17 @@
   .app-main {
     flex: 1;
     width: 100%;
-    max-width: 1520px;
+    max-width: 1480px;
     margin: 0 auto;
-    padding: 14px 16px;
+    padding: 14px 20px;
     min-width: 0;
+  }
+
+  .app-main.workspace-fullbleed {
+    max-width: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
   }
 
   .app-footer {

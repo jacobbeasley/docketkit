@@ -1584,30 +1584,38 @@
   .subtabs {
     display: flex;
     flex-wrap: wrap;
-    gap: 4px;
-    background: var(--bg-subtle);
-    padding: 4px;
-    border-radius: var(--radius-md);
-    margin-bottom: 14px;
+    gap: 2px;
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 0;
+    margin-bottom: 16px;
   }
 
   .subtab-btn {
-    flex: 1;
-    min-width: 120px;
-    min-height: 36px;
-    border: none;
+    min-height: 38px;
+    padding: 8px 14px;
+    border: 1px solid transparent;
+    border-bottom: 2.5px solid transparent;
     background: transparent;
-    border-radius: 7px;
-    font-size: 0.82rem;
-    font-weight: 700;
+    border-radius: 8px 8px 0 0;
+    margin-bottom: -1px;
+    font-size: 0.83rem;
+    font-weight: 600;
     cursor: pointer;
     color: var(--text-secondary);
+    transition: background-color 0.14s ease, color 0.14s ease;
+  }
+
+  .subtab-btn:hover {
+    color: var(--text-primary);
+    background: var(--bg-subtle);
   }
 
   .subtab-btn.active {
     background: var(--bg-surface);
     color: var(--brand);
-    box-shadow: var(--shadow-sm);
+    font-weight: 700;
+    border-color: var(--border-subtle);
+    border-bottom: 2.5px solid var(--brand);
   }
 
   .grid-two {

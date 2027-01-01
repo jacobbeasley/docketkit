@@ -166,32 +166,37 @@
     z-index: 40;
     background: var(--bg-surface);
     border-bottom: 1px solid var(--border-subtle);
-    box-shadow: var(--shadow-sm);
   }
 
   .header-inner {
-    max-width: 1520px;
-    margin: 0 auto;
-    padding: 10px 16px;
+    width: 100%;
+    padding: 0 18px;
+    min-height: 54px;
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
+    align-items: stretch;
     justify-content: space-between;
-    gap: 10px 14px;
+    gap: 0 18px;
+  }
+
+  .brand-group {
+    display: flex;
+    align-items: center;
+    padding: 7px 0;
   }
 
   .brand-link {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
+    gap: 9px;
     text-decoration: none;
     color: var(--text-primary);
   }
 
   .brand-icon {
-    width: 38px;
-    height: 38px;
-    border-radius: 10px;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
     background: var(--brand);
     color: var(--brand-text);
     display: inline-flex;
@@ -207,63 +212,66 @@
   }
 
   .brand-title {
-    font-size: 1.08rem;
+    font-size: 1.02rem;
     font-weight: 800;
     letter-spacing: -0.02em;
     line-height: 1.15;
   }
 
   .brand-sub {
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     color: var(--text-muted);
-    line-height: 1.25;
+    line-height: 1.2;
   }
 
   .primary-tabs {
-    background: var(--bg-subtle);
-    padding: 4px;
-    border-radius: var(--radius-md);
-    border: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: flex-end;
     overflow-x: auto;
     max-width: 100%;
+    margin-bottom: -1px;
   }
 
   .tabs-inner {
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     gap: 4px;
-    width: 100%;
+    height: 100%;
   }
 
   .tab-btn {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    min-height: 34px;
-    padding: 5px 12px;
-    border-radius: 7px;
+    gap: 7px;
+    min-height: 44px;
+    padding: 10px 16px 9px;
+    border-radius: 8px 8px 0 0;
     border: 1px solid transparent;
+    border-bottom: 2.5px solid transparent;
     background: transparent;
     color: var(--text-secondary);
-    font-size: 0.84rem;
-    font-weight: 700;
+    font-size: 0.85rem;
+    font-weight: 600;
     cursor: pointer;
     white-space: nowrap;
+    transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
   }
 
   .tab-btn:hover {
     color: var(--text-primary);
+    background: var(--bg-subtle);
   }
 
   .tab-btn.active {
-    background: var(--bg-surface);
+    background: var(--bg-page);
     color: var(--brand);
+    font-weight: 700;
     border-color: var(--border-subtle);
-    box-shadow: var(--shadow-sm);
+    border-bottom: 2.5px solid var(--brand);
   }
 
   .tab-pill {
-    font-size: 0.7rem;
+    font-size: 0.69rem;
     font-weight: 700;
     padding: 1px 6px;
     border-radius: var(--radius-pill);
@@ -274,22 +282,23 @@
   .header-actions {
     display: flex;
     align-items: center;
-    gap: 7px;
+    gap: 6px;
     flex-wrap: wrap;
+    padding: 7px 0;
   }
 
   .status-pill {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    min-height: 36px;
-    max-width: 220px;
-    padding: 5px 10px;
-    border-radius: var(--radius-pill);
+    min-height: 32px;
+    max-width: 210px;
+    padding: 4px 10px;
+    border-radius: var(--radius-md);
     border: 1px solid var(--border-subtle);
-    background: var(--bg-subtle);
+    background: var(--bg-page);
     color: var(--text-primary);
-    font-size: 0.78rem;
+    font-size: 0.77rem;
     cursor: pointer;
   }
 
