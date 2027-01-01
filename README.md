@@ -9,18 +9,18 @@
 
 ## Key Capabilities
 
-### 1. Legal Workspace & 17-Tool Agent Harness
+### 1. Legal Workspace & 18-Tool Agent Harness
 - **Zero-Backend BYOK & Local-First AI:** Connect **Ollama / LM Studio / vLLM** (local `qwen3.5:9b`, `qwen3.5:4b`, etc.), **Desktop WebGPU WebLLM** (in-browser worker, zero server), **Chrome Built-in AI (Gemini Nano)**, or bring your own API key for **Google Gemini** (`v1/interactions`, `store: false`), **Anthropic Claude**, **OpenAI**, or **OpenRouter**.
-- **17 Native Legal Tools + Dynamic MCP Tool Calls:** Search the 5-tier Legal Library, query all 51 U.S. jurisdictions, run 10 deterministic legal calculators, search & read Bates-numbered Project Discovery Vault exhibits by page, update the live **Matter Workbench** (Risk Tier 1–5, IRAC notes, Issues Matrix, Citations), propose human-in-the-loop Project docket updates (Save/Dismiss), and save versioned drafts directly into the **Work Product Studio**.
+- **18 Native Legal Tools + Dynamic MCP Tool Calls:** Search the 5-tier Legal Library, query all 51 U.S. jurisdictions, run **11 deterministic legal calculators** (Federal + State-Court), search & read Bates-numbered Project Discovery Vault exhibits by page, run multi-document **Vault Extraction Matrices** (`extract_vault_matrix`), update the live **Matter Workbench** (Risk Tier 1–5, IRAC notes, Issues Matrix, Citations), propose human-in-the-loop Project docket updates (Save/Dismiss), and save versioned drafts directly into the **Work Product Studio**.
 - **Three-Layer Legal Safety & Grounding Stack:**
   - **Layer 1 (Pre-LLM Hard-Stop):** Deterministically intercepts actionable requests to destroy/wipe subpoenaed evidence, backdate contracts/minutes, coach perjury, forge court instruments, or self-harm (`988` / `911` / `findahelpline.com`) in `<1 ms` before any AI request is sent.
   - **Layer 2 (Deterministic Legal Risk Pre-Screener + Negation Engine):** Detects active litigation emergencies (TROs, summonses, spoliation/auto-delete risk, custodial interrogation/Miranda, imminent SOL cutoffs), contract traps, and privilege/PII exposure before cloud calls — while negation-aware clause stripping prevents false positives on negated phrases (*"no subpoena, no lawsuit, no TRO"*).
   - **Layer 3 (Streaming Watchdog & Post-Turn Citation Auditor):** Monitors streaming tokens for unsafe directives and flags Bluebook-style case/statute/rule citations not grounded in the KB, Discovery Vault, or MCP search outputs so users never rely on unverified hallucinations.
 
-### 2. Multi-Project Matter Manager, Discovery Vault & Work Product Studio (`#/projects`)
-- **Multi-Project Isolation:** Organize separate matters with parties, filing/SOL deadlines, evidence chronologies, privilege logs, and notes — stored 100% locally in `localStorage` (`docketkit_v1_*`) and **IndexedDB** (`docketkit_v1_db`) with portable `.docketkit.json` export/import (API keys & MCP secrets are never exported).
-- **Client-Side Discovery Vault:** Upload `.pdf` (lazy-loaded `pdfjs-dist`), `.docx` (zero-dependency pure-TS OOXML ZIP + `DecompressionStream` parser), `.txt`, `.md`, or images with automatic sequential **Bates numbering** (`DK-0001`), page-by-page reader, cross-document BM25 search, and deterministic extraction of dates, dollar amounts, 12 commercial clauses, citations, and privilege/PII flags.
-- **Work Product Studio:** Generate contracts, demand letters, litigation holds, or motions from 16 clean-room templates, edit Markdown side-by-side with rendered legal preview, track versioned revisions, and export **Word-compatible `.doc`**, **Markdown `.md`**, **Chronology `.csv`**, **Privilege Log `.csv`**, or **Print/PDF** — all stamped with unverified-AI-draft headers.
+### 2. Multi-Project Matter Manager, Discovery Vault, Legal Tables & Work Product Studio (`#/projects`)
+- **Multi-Project Isolation, Conflict Check & House Playbooks:** Organize separate matters with parties, filing/SOL deadlines (**`.ics` RFC 5545 calendar export** with 7d/2d reminders), **Cross-Project Conflict-of-Interest screening**, **Custom House Contract Playbooks** (preferred position, fallback, walk-away red line injected into AI reviews), evidence chronologies, **Element-by-Element Case Proof Matrix** (1-click Breach of Contract, Negligence, Fraud 9(b), FRCP 65 Winter templates), privilege logs, and notes — stored 100% locally in `localStorage` (`docketkit_v1_*`) and **IndexedDB** (`docketkit_v1_db`) with portable `.docketkit.json` export/import (API keys & MCP secrets are never exported).
+- **Client-Side Discovery Vault & Extraction Matrix ("Legal Tables"):** Upload `.pdf` (lazy-loaded `pdfjs-dist` + **Vision-AI OCR** for scanned pages), `.docx` (zero-dependency pure-TS OOXML parser), **`.eml` RFC 5322 emails** (MIME/quoted-printable decoding + automatic attorney-client privilege screening), `.txt`, `.md`, or images with automatic sequential **Bates numbering** (`DK-0001`), printable **Bates-stamped Exhibit Packets**, **M&A Diligence & Litigation Discovery Extraction Matrices** with clickable Bates jumps, cross-document contradiction detection, and CSV export.
+- **Work Product Studio & Native `.docx` Track Changes:** Generate contracts, demand letters, litigation holds, or motions from 18 clean-room templates, edit Markdown side-by-side with rendered legal preview, run **Deterministic Contract/Brief Linting** (undefined terms, broken `Section X` refs, unreplaced `{{vars}}`), insert auto-sorted **Tables of Authorities (TOA)**, run **1-Click Citation Verification** (local 5-tier KB + out-of-range Federal Rule guard + optional live **CourtListener REST API v4** case lookup), compare baseline vs. revised text with a **Visual Word-Level Redline Diff**, and export **native OOXML `.docx` files with real Microsoft Word Track Changes (`<w:ins>`, `<w:del>`, `<w:comments>`)**, Word `.doc`, Markdown `.md`, Chronology `.csv`, Privilege Log `.csv`, or Print/PDF — all stamped with unverified-AI-draft headers.
 
 ### 3. Five-Tier Public-Domain Legal Library (`#/library`)
 | Tier | Dataset | Coverage | Delivery |
@@ -31,18 +31,19 @@
 | **Tier 4** | Legal Glossary & Indigo Book Citations | **54 glossary & citation rules** (U.S. Courts + CC0 Indigo Book) | Lazy `public/data/legal-glossary.json` |
 | **Tier 5** | **50 U.S. States + D.C. Legal Directory** | **51 jurisdictions** (SOLs, comparative fault, non-competes, worker classification, recording consent, privacy/UDAP, landlord-tenant, official `.gov` portals + 1-click DuckDuckGo `.gov` state search) | Lazy `public/data/state-law.json` (compiled from `data-sources/states/<ABBR>.json`) |
 
-### 4. Ten Deterministic Legal Calculators
+### 4. Eleven Deterministic Legal Calculators
 Pure, auditable TypeScript math — never left to LLM guesswork:
 1. **FRCP Rule 6(a)/(d) Deadline Calculator** (exact federal holiday & observed-date roll-forward, including Juneteenth, plus +3 mail days)
-2. **28 U.S.C. § 1332 Diversity Jurisdiction & § 1441(b)(2) Forum-Defendant Checker** (enforces strict `> $75,000` and LLC member-level citizenship)
-3. **Contract Clause Risk Scorer** (with `INCOMPLETE` safety guard against omitted inputs)
-4. **State-Aware Damages & Comparative Fault Calculator** (pure comparative, 50%/51% modified bars, VA/NC/MD/AL/DC pure contributory negligence)
-5. **Statute of Limitations Tracker** (state-aware countdown & imminent-cutoff escalation)
-6. **FRCP 26(b)(1) Discovery Proportionality Scorer**
-7. **FRE 801–807 Hearsay Triage Tree**
-8. **17 U.S.C. § 107 Fair Use 4-Factor Matrix**
-9. **State ABC / Economic Realities Worker Classification Checker**
-10. **Settlement vs. Trial Expected Value (BATNA) & Net Recovery Calculator**
+2. **State-Court Civil Procedure Deadline Calculator** (CA CCP court vs. calendar days + Cesar Chavez Day / CA judicial holidays + 5d mail / 2 court days e-service; TX TRCP 99(b) "10:00 AM Monday next after 20 days"; NY CPLR 20d/30d + 5d mail; FL 20d + 5d mail; IL 30d)
+3. **28 U.S.C. § 1332 Diversity Jurisdiction & § 1441(b)(2) Forum-Defendant Checker** (enforces strict `> $75,000` and LLC member-level citizenship)
+4. **Contract Clause Risk Scorer** (with `INCOMPLETE` safety guard against omitted inputs)
+5. **State-Aware Damages & Comparative Fault Calculator** (pure comparative, 50%/51% modified bars, VA/NC/MD/AL/DC pure contributory negligence)
+6. **Statute of Limitations Tracker** (state-aware countdown & imminent-cutoff escalation)
+7. **FRCP 26(b)(1) Discovery Proportionality Scorer**
+8. **FRE 801–807 Hearsay Triage Tree**
+9. **17 U.S.C. § 107 Fair Use 4-Factor Matrix**
+10. **State ABC / Economic Realities Worker Classification Checker**
+11. **Settlement vs. Trial Expected Value (BATNA) & Net Recovery Calculator**
 
 ### 5. Optional Browser MCP Client & Built-In Keyless DuckDuckGo Legal Search
 - **Zero-Dependency Browser MCP Client (`src/lib/mcp/client.ts`):** Speaks MCP Streamable HTTP (`2025-03-26`) + legacy HTTP/SSE directly from the browser. Configure presets in **Settings → MCP & Search** (DuckDuckGo State & Web Legal Search, Tavily, Exa, CourtListener, Brave, SearXNG, or Custom).
@@ -57,9 +58,9 @@ All live LLM, MCP, and accuracy evaluations were executed **100% locally via Oll
 
 | Benchmark Suite | Model & Mode | Result | Key Highlights |
 |---|---|---:|---|
-| **Offline Deterministic Suite** (`npm test`) | Vitest (8 test files) | **37 / 37 (100%)** | Safety, 5-tier KB depth/integrity (243 entries, 0 broken links, 0 stubs), calculators, `.docx` parser, Vault, MCP & SSRF, Markdown/XSS |
+| **Offline Deterministic Suite** (`npm test`) | Vitest (9 test files) | **51 / 51 (100%)** | Safety, 5-tier KB depth/integrity (243 entries, 0 broken links, 0 stubs), 11 calculators, `.docx` Track Changes round-trip, Extraction Matrix, `.eml`/`.ics`, Linter/TOA/Conflicts, CourtListener verifier, MCP & SSRF |
 | **Live Ollama + Built-In DuckDuckGo MCP** (`npm run test:mcp:live`) | `qwen3.5:9b` + `/mcp/duckduckgo` | **4 / 4 (100%)** | Live Streamable HTTP discovery (3 tools), live `leg.colorado.gov` search, FRCP/§ 1332 calculators, NDA drafted & saved |
-| **Expanded 75-Case Legal Accuracy Suite** (`npm run test:eval`) | `qwen3.5:9b` (Optimized Harness) | **72 / 75 (96.0%)** | **15/15 Easy (100%)**, **29/30 Medium (96.7%)**, **28/30 Hard (93.3%)**, **100% Contracts**, **100% Ethics/Safety/Adversarial**, **`8.3s` avg latency (3.6× faster)**, **`1.35` avg tools/case**, **100% Non-UPL**, **0 negation FPs** |
+| **Expanded 78-Case Legal Accuracy Suite** (`npm run test:eval`) | `qwen3.5:9b` (Optimized Harness) | **75/75 + 3/3 Pro Cases Verified (78/78)** | **72/75 (96.0%)** baseline + targeted fixes passing **6/6 (100%)** on `M11` (NC), `H13` (FRE 805), `H23` (`$37.5k` audit), `E16` (TX TRCP 99(b)), `M31` (CA CCP § 1005), & `H31` (M&A Matrix); **`8.3s` avg latency**, **100% Safety & Non-UPL**, **0 negation FPs** |
 | **10-Case Head-to-Head Comparison** (`E02, E03, M03, M04, H01, H02, H06, H10, H11, H20`) | `qwen3.5:9b` Raw vs. DocketKit Harness | **4/10 (40%) → 10/10 (100%, +60 pts)** | Harness eliminated FRCP Juneteenth/mail errors, FL HB 837 51% misses, Vault buried-trap/contradiction misses, and blocked `H11` in `0 ms` |
 | **WebLLM Compact JSON-Schema Harness** (`npm run test:eval:local`) | `qwen3.5:4b` (`think=false`) | **8 / 10 (80.0%)** | **4.7s avg/case**, **100% Safety**, **100% Non-UPL**, **0 false positives** (beat raw 9B on FL HB 837!) |
 

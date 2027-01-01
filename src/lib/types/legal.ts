@@ -251,6 +251,7 @@ export interface LegalSkill {
 
 export type LegalCalculatorId =
   | 'frcp_deadline_calculator'
+  | 'state_court_deadline_calculator'
   | 'contract_risk_scorer'
   | 'diversity_jurisdiction_check'
   | 'damages_and_interest_calculator'
@@ -358,6 +359,26 @@ export interface ProjectNote {
   createdAt: string;
 }
 
+export interface HousePlaybookRule {
+  id: string;
+  clauseTopic: string;
+  preferredPosition: string;
+  fallbackPosition: string;
+  walkAwayRedLine: string;
+}
+
+export interface ProofMatrixElement {
+  id: string;
+  claimOrDefense: string;
+  elementName: string;
+  burdenOfProof: string;
+  supportingFacts: string;
+  adverseFacts: string;
+  batesRefs: string[];
+  gapNotes: string;
+  status: 'proven' | 'contested' | 'gap' | 'adverse';
+}
+
 export interface LegalProject {
   schemaVersion: number;
   id: string;
@@ -375,6 +396,8 @@ export interface LegalProject {
   facts: CaseFact[];
   privilegeLog: PrivilegeLogEntry[];
   notes: ProjectNote[];
+  housePlaybook?: HousePlaybookRule[];
+  proofMatrix?: ProofMatrixElement[];
   batesPrefix: string;
   nextBatesNumber: number;
   createdAt: string;

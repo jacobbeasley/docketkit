@@ -8,6 +8,11 @@ import { getSkillById } from '../kb/skills';
 import { getStateLawByCode, lookupStateLaw, STATE_LAW_ATTRIBUTION } from '../kb/stateLaw';
 import { getTemplateOrClauseById, searchTemplatesAndClauses } from '../kb/templatesAndClauses';
 import { searchProjectVaultDocuments } from '../kb/vaultSearch';
+import {
+  buildVaultExtractionMatrix,
+  detectVaultContradictions,
+  type MatrixPresetId
+} from '../utils/legalMatrix';
 import type { LegalCitationKind, WorkbenchPatch } from '../stores/sessions.svelte';
 import { createId } from '../stores/storage';
 import type {
@@ -419,10 +424,50 @@ export async function executeLegalTool(
       for (const h of hits.slice(0, 4)) {
         ctx.onCitation?.('doc', h.docId);
       }
+      // If the Vault holds <= 3 short exhibits (<= 2 pages each), include concise full-page snapshots
+      // so the AI immediately sees exact cross-document figures, caps, and dates without extra round-trips.
+      const isSmallVault = docs.length <= 3 && docs.every((d) => d.pageCount <= 2);
       return {
         projectDocumentCount: docs.length,
         matchCount: hits.length,
-        hits
+        hits,
+        ...(isSmallVault
+          ? {
+              allSmallVaultExhibits: docs.map((d) => ({
+                docId: d.id,
+                name: d.name,
+                batesRange: `${d.batesStart}..${d.batesEnd}`,
+                pages: d.pages.map((pg) => ({
+                  pageNumber: pg.pageNumber,
+                  batesNumber: pg.batesNumber,
+                  citationToken: `[[doc:${d.id}:p${pg.pageNumber}]]`,
+                  text: pg.text.slice(0, 1400)
+                }))
+              }))
+            }
+          : {})
+      };
+    }
+
+    case 'extract_vault_matrix': {
+      if (!ctx.includeProjectContext || !ctx.project) {
+        return { error: 'No active project attached or project context is toggled OFF.' };
+      }
+      const docs = await ctx.getProjectDocuments();
+      if (docs.length === 0) {
+        return { rowCount: 0, note: 'Active project Discovery Vault has 0 uploaded documents.' };
+      }
+      const preset: MatrixPresetId =
+        args.preset === 'litigation_discovery' ? 'litigation_discovery' : 'ma_diligence';
+      const matrix = buildVaultExtractionMatrix(docs, preset);
+      const contradictions = detectVaultContradictions(docs);
+      for (const d of docs.slice(0, 6)) ctx.onCitation?.('doc', d.id);
+      return {
+        preset,
+        rowCount: matrix.rows.length,
+        columns: matrix.columns.map((c) => c.label),
+        rows: matrix.rows,
+        potentialContradictions: contradictions
       };
     }
 

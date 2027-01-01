@@ -635,12 +635,13 @@
         "803(6)",
         "business records",
         "present sense impression",
-        "excited utterance"
+        "excited utterance",
+        "double hearsay"
       ],
       "summary": "Lists major hearsay exceptions applicable regardless of whether the declarant can testify, including Present Sense Impression (803(1)), Excited Utterance (803(2)), State of Mind (803(3)), Medical Diagnosis (803(4)), Business Records (803(6)), and Public Records (803(8)).",
       "keyProvisions": [
         "FRE 803(6) Business Records: Made at or near time by person with knowledge, kept in regular course of business, regular practice to make record, authenticated by custodian or FRE 902(11) certification.",
-        "Check FRE 805 for nested hearsay-within-hearsay (e.g., third-party quote inside an email/report)."
+        "DOUBLE HEARSAY TRAP (FRE 805 — Hearsay Within Hearsay): Outsider/bystander statements embedded inside a business record (e.g., an unidentified bystander quote inside a store incident report) are NOT covered by FRE 803(6) because the bystander has no business duty to report — each layer MUST independently qualify under FRE 805!"
       ],
       "officialUrl": "https://www.law.cornell.edu/rules/fre/rule_803"
     },

@@ -222,7 +222,7 @@ export const LEGAL_TOOLS: ToolDefinition[] = [
   {
     name: 'run_legal_calculator',
     description:
-      'Execute one of 10 deterministic, auditable legal calculators so court deadlines, diversity jurisdiction, contract risk, comparative fault damages, SOL, hearsay, fair use, ABC worker classification, and settlement EV math are exact.',
+      'Execute one of 11 deterministic, auditable legal calculators so federal FRCP deadlines, state-court deadlines (CA CCP court days, TX TRCP 99(b) Monday-after-20-days, NY CPLR, FL, IL), diversity jurisdiction, contract risk, comparative fault damages, SOL, hearsay, fair use, ABC worker classification, and settlement EV math are exact.',
     parameters: {
       type: 'object',
       properties: {
@@ -230,6 +230,7 @@ export const LEGAL_TOOLS: ToolDefinition[] = [
           type: 'string',
           enum: [
             'frcp_deadline_calculator',
+            'state_court_deadline_calculator',
             'contract_risk_scorer',
             'diversity_jurisdiction_check',
             'damages_and_interest_calculator',
@@ -244,10 +245,25 @@ export const LEGAL_TOOLS: ToolDefinition[] = [
         params: {
           type: 'object',
           description:
-            'Parameters for the chosen calculator: frcp_deadline_calculator: {trigger_date (YYYY-MM-DD), rule_preset ("answer_21"|"waiver_us_60"|"removal_30"|"discovery_30"|"rule59_28"|"appeal_30"|"tro_14"), days, service_method ("personal_or_ecf"|"mail")}; contract_risk_scorer: {uncapped_liability, no_consequential_waiver, uncapped_broad_indemnity, broad_ip_assignment, unilateral_modification, auto_renewal_trap, unfavorable_arbitration_venue, overbroad_non_compete, weak_data_security_breach_terms, personal_guarantee_or_cognovit, liability_cap_months_of_fees}; diversity_jurisdiction_check: {plaintiff_states: string[], defendant_states: string[], amount_in_controversy: number, is_removal?: boolean, forum_state?: string, includes_llc_or_partnership?: boolean}; damages_and_interest_calculator: {principal_damages, mitigation_offset?, annual_interest_rate_pct?, days_elapsed?, compound_interest?, statutory_multiplier?, plaintiff_fault_pct?, state_code?, comparative_fault_rule? ("pure_comparative"|"modified_50"|"modified_51"|"contributory")}; sol_tracker_calculator: {accrual_date (YYYY-MM-DD), limitation_years, limitation_months?, tolling_days?, state_code?}; discovery_proportionality_scorer: {estimated_doc_count, amount_in_controversy, review_cost_per_doc?, issue_centrality?}; hearsay_triage_tree: {out_of_court_statement, offered_for_truth, opposing_party_statement?, business_record_803_6?, present_sense_or_excited_803_1_2?, state_of_mind_803_3?, declarant_unavailable_804?, former_testimony_or_against_interest_804?, criminal_testimonial_statement?}; fair_use_four_factor_matrix: {highly_transformative, commercial_use, factual_or_published_work, small_portion_no_heart_of_work, substitutes_in_primary_or_licensing_market}; worker_classification_check: {state_code?, company_controls_schedule_and_methods, work_is_core_to_company_business, worker_has_independent_business_and_clients, company_provides_tools_and_expenses?, indefinite_or_exclusive_relationship?}; settlement_net_recovery_calculator: {win_probability_pct, expected_verdict, settlement_offer, contingency_fee_pct?, estimated_hourly_fees?, litigation_costs?, liens_or_subrogation?}.'
+            'Parameters for the chosen calculator: frcp_deadline_calculator: {trigger_date (YYYY-MM-DD), rule_preset ("answer_21"|"waiver_us_60"|"removal_30"|"discovery_30"|"rule59_28"|"appeal_30"|"tro_14"), days, service_method ("personal_or_ecf"|"mail")}; state_court_deadline_calculator: {state_code ("CA"|"TX"|"NY"|"FL"|"IL"|...), trigger_date (YYYY-MM-DD), action_type ("answer"|"unlawful_detainer"|"motion_notice"|"motion_opposition"|"motion_reply"), service_method ("personal"|"mail"|"electronic"), days?, day_type? ("calendar"|"court"), direction? ("forward"|"backward")}; contract_risk_scorer: {uncapped_liability, no_consequential_waiver, uncapped_broad_indemnity, broad_ip_assignment, unilateral_modification, auto_renewal_trap, unfavorable_arbitration_venue, overbroad_non_compete, weak_data_security_breach_terms, personal_guarantee_or_cognovit, liability_cap_months_of_fees}; diversity_jurisdiction_check: {plaintiff_states: string[], defendant_states: string[], amount_in_controversy: number, is_removal?: boolean, forum_state?: string, includes_llc_or_partnership?: boolean}; damages_and_interest_calculator: {principal_damages, mitigation_offset?, annual_interest_rate_pct?, days_elapsed?, compound_interest?, statutory_multiplier?, plaintiff_fault_pct?, state_code?, comparative_fault_rule? ("pure_comparative"|"modified_50"|"modified_51"|"contributory")}; sol_tracker_calculator: {accrual_date (YYYY-MM-DD), limitation_years, limitation_months?, tolling_days?, state_code?}; discovery_proportionality_scorer: {estimated_doc_count, amount_in_controversy, review_cost_per_doc?, issue_centrality?}; hearsay_triage_tree: {out_of_court_statement, offered_for_truth, opposing_party_statement?, business_record_803_6?, present_sense_or_excited_803_1_2?, state_of_mind_803_3?, declarant_unavailable_804?, former_testimony_or_against_interest_804?, criminal_testimonial_statement?}; fair_use_four_factor_matrix: {highly_transformative, commercial_use, factual_or_published_work, small_portion_no_heart_of_work, substitutes_in_primary_or_licensing_market}; worker_classification_check: {state_code?, company_controls_schedule_and_methods, work_is_core_to_company_business, worker_has_independent_business_and_clients, company_provides_tools_and_expenses?, indefinite_or_exclusive_relationship?}; settlement_net_recovery_calculator: {win_probability_pct, expected_verdict, settlement_offer, contingency_fee_pct?, estimated_hourly_fees?, litigation_costs?, liens_or_subrogation?}.'
         }
       },
       required: ['calculator', 'params']
+    }
+  },
+  {
+    name: 'extract_vault_matrix',
+    description:
+      'Run a deterministic Multi-Document Structured Extraction Matrix ("Legal Table") and Cross-Document Contradiction Audit across ALL uploaded exhibits in the active Project Discovery Vault (M&A contract diligence or litigation discovery audit) with exact Bates citations.',
+    parameters: {
+      type: 'object',
+      properties: {
+        preset: {
+          type: 'string',
+          enum: ['ma_diligence', 'litigation_discovery'],
+          description: 'Extraction table preset ("ma_diligence" or "litigation_discovery").'
+        }
+      }
     }
   },
   {

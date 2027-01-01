@@ -677,8 +677,187 @@ class ProjectsStore {
       pinnedNotes: p.notes
         .filter((n) => n.pinned || !compact)
         .slice(0, compact ? 4 : 12)
-        .map((n) => `[${n.category}] ${n.note}`)
+        .map((n) => `[${n.category}] ${n.note}`),
+      ...(p.housePlaybook?.length
+        ? {
+            houseContractPlaybook: p.housePlaybook.slice(0, compact ? 5 : 15).map((r) => ({
+              topic: r.clauseTopic,
+              preferred: r.preferredPosition,
+              fallback: r.fallbackPosition,
+              walkAway: r.walkAwayRedLine
+            }))
+          }
+        : {}),
+      ...(p.proofMatrix?.length
+        ? {
+            proofMatrixSummary: p.proofMatrix.slice(0, compact ? 5 : 15).map((el) => ({
+              claim: el.claimOrDefense,
+              element: el.elementName,
+              status: el.status,
+              batesRefs: el.batesRefs
+            }))
+          }
+        : {})
     };
+  }
+
+  // --- House Contract Playbook Rules ---
+
+  addHousePlaybookRule(
+    projectId: string,
+    rule: {
+      clauseTopic: string;
+      preferredPosition: string;
+      fallbackPosition: string;
+      walkAwayRedLine: string;
+    }
+  ): void {
+    const p = this.getProjectById(projectId);
+    if (!p || !rule.clauseTopic.trim()) return;
+    if (!p.housePlaybook) p.housePlaybook = [];
+    p.housePlaybook.push({
+      id: createId('hpr'),
+      clauseTopic: rule.clauseTopic.trim(),
+      preferredPosition: rule.preferredPosition.trim(),
+      fallbackPosition: rule.fallbackPosition.trim(),
+      walkAwayRedLine: rule.walkAwayRedLine.trim()
+    });
+    p.updatedAt = new Date().toISOString();
+    this.persist();
+  }
+
+  removeHousePlaybookRule(projectId: string, ruleId: string): void {
+    const p = this.getProjectById(projectId);
+    if (!p || !p.housePlaybook) return;
+    p.housePlaybook = p.housePlaybook.filter((r) => r.id !== ruleId);
+    p.updatedAt = new Date().toISOString();
+    this.persist();
+  }
+
+  // --- Element-by-Element Case Proof Matrix ---
+
+  addProofElement(
+    projectId: string,
+    el: {
+      claimOrDefense: string;
+      elementName: string;
+      burdenOfProof?: string;
+      supportingFacts?: string;
+      adverseFacts?: string;
+      batesRefs?: string[];
+      gapNotes?: string;
+      status?: 'proven' | 'contested' | 'gap' | 'adverse';
+    }
+  ): void {
+    const p = this.getProjectById(projectId);
+    if (!p || !el.elementName.trim()) return;
+    if (!p.proofMatrix) p.proofMatrix = [];
+    p.proofMatrix.push({
+      id: createId('pm'),
+      claimOrDefense: el.claimOrDefense.trim() || 'Primary Claim',
+      elementName: el.elementName.trim(),
+      burdenOfProof: el.burdenOfProof?.trim() || 'Preponderance of Evidence',
+      supportingFacts: el.supportingFacts?.trim() || '',
+      adverseFacts: el.adverseFacts?.trim() || '',
+      batesRefs: el.batesRefs ?? [],
+      gapNotes: el.gapNotes?.trim() || '',
+      status: el.status ?? 'gap'
+    });
+    p.updatedAt = new Date().toISOString();
+    this.persist();
+  }
+
+  updateProofElement(
+    projectId: string,
+    elementId: string,
+    patch: Partial<{
+      supportingFacts: string;
+      adverseFacts: string;
+      batesRefs: string[];
+      gapNotes: string;
+      status: 'proven' | 'contested' | 'gap' | 'adverse';
+    }>
+  ): void {
+    const p = this.getProjectById(projectId);
+    const target = p?.proofMatrix?.find((e) => e.id === elementId);
+    if (!p || !target) return;
+    Object.assign(target, patch);
+    p.updatedAt = new Date().toISOString();
+    this.persist();
+  }
+
+  removeProofElement(projectId: string, elementId: string): void {
+    const p = this.getProjectById(projectId);
+    if (!p || !p.proofMatrix) return;
+    p.proofMatrix = p.proofMatrix.filter((e) => e.id !== elementId);
+    p.updatedAt = new Date().toISOString();
+    this.persist();
+  }
+
+  seedProofMatrixTemplate(
+    projectId: string,
+    template: 'breach_of_contract' | 'negligence' | 'fraud_9b' | 'preliminary_injunction'
+  ): void {
+    const presets: Record<
+      typeof template,
+      Array<{ claimOrDefense: string; elementName: string; burdenOfProof: string }>
+    > = {
+      breach_of_contract: [
+        { claimOrDefense: 'Breach of Contract', elementName: '1. Valid, Enforceable Contract (Offer, Acceptance, Consideration)', burdenOfProof: 'Preponderance' },
+        { claimOrDefense: 'Breach of Contract', elementName: '2. Plaintiff’s Performance or Excused Non-Performance', burdenOfProof: 'Preponderance' },
+        { claimOrDefense: 'Breach of Contract', elementName: '3. Defendant’s Material Breach of Express/Implied Term', burdenOfProof: 'Preponderance' },
+        { claimOrDefense: 'Breach of Contract', elementName: '4. Causation & Resulting Calculable Damages', burdenOfProof: 'Preponderance' }
+      ],
+      negligence: [
+        { claimOrDefense: 'Negligence', elementName: '1. Legal Duty of Care Owed to Plaintiff', burdenOfProof: 'Preponderance' },
+        { claimOrDefense: 'Negligence', elementName: '2. Breach of Standard of Care', burdenOfProof: 'Preponderance' },
+        { claimOrDefense: 'Negligence', elementName: '3. Actual & Proximate Causation', burdenOfProof: 'Preponderance' },
+        { claimOrDefense: 'Negligence', elementName: '4. Cognizable Damages (Check State Comparative Fault Bar)', burdenOfProof: 'Preponderance' }
+      ],
+      fraud_9b: [
+        { claimOrDefense: 'Fraud (FRCP 9(b))', elementName: '1. Material Misrepresentation (Who, What, When, Where)', burdenOfProof: 'Clear & Convincing' },
+        { claimOrDefense: 'Fraud (FRCP 9(b))', elementName: '2. Knowledge of Falsity (Scienter)', burdenOfProof: 'Clear & Convincing' },
+        { claimOrDefense: 'Fraud (FRCP 9(b))', elementName: '3. Intent to Induce Reliance', burdenOfProof: 'Clear & Convincing' },
+        { claimOrDefense: 'Fraud (FRCP 9(b))', elementName: '4. Justifiable Reliance & Pecuniary Damages', burdenOfProof: 'Clear & Convincing' }
+      ],
+      preliminary_injunction: [
+        { claimOrDefense: 'FRCP 65 / Winter Factors', elementName: '1. Likelihood of Success on the Merits', burdenOfProof: 'Clear Showing' },
+        { claimOrDefense: 'FRCP 65 / Winter Factors', elementName: '2. Likely Irreparable Harm Absent Relief (Money Inadequate)', burdenOfProof: 'Clear Showing' },
+        { claimOrDefense: 'FRCP 65 / Winter Factors', elementName: '3. Balance of Equities Tips in Movant’s Favor', burdenOfProof: 'Clear Showing' },
+        { claimOrDefense: 'FRCP 65 / Winter Factors', elementName: '4. Injunction Serves the Public Interest (+ Rule 65(c) Bond)', burdenOfProof: 'Clear Showing' }
+      ]
+    };
+    for (const row of presets[template]) {
+      this.addProofElement(projectId, row);
+    }
+  }
+
+  /**
+   * Saves OCR / Vision-AI extracted text back onto a scanned Discovery Vault page
+   * so it immediately becomes full-text BM25 searchable across the project.
+   */
+  async updateDocumentPageText(
+    docId: string,
+    pageNumber: number,
+    extractedPageText: string
+  ): Promise<ProjectDocument | null> {
+    const doc = await this.getDocumentById(docId);
+    if (!doc) return null;
+    const pg = doc.pages.find((p) => p.pageNumber === pageNumber);
+    if (pg) {
+      pg.text = extractedPageText.trim();
+    } else {
+      doc.pages.push({
+        pageNumber,
+        batesNumber: `${doc.batesStart.replace(/\d+$/, '')}${String(pageNumber).padStart(4, '0')}`,
+        text: extractedPageText.trim()
+      });
+    }
+    doc.extractedText = doc.pages.map((p) => `--- Page ${p.pageNumber} (${p.batesNumber}) ---\n${p.text}`).join('\n\n');
+    doc.legalExtract = parseLegalDocumentText(doc.extractedText);
+    await putVaultDocument(doc);
+    await this.hydrateVault();
+    return doc;
   }
 
   // --- Portable Backup Export / Import ---

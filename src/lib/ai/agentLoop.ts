@@ -222,15 +222,25 @@ export async function runLegalAgentTurn(
   const allTurnTools: ToolDefinition[] = [...LEGAL_TOOLS, ...mcpToolDefs];
 
   const workbenchSummary = summarizeWorkbenchForSystemContext(options.currentWorkbench);
-  const systemPrompt = buildLegalSystemPrompt({
-    compactMode,
-    projectEnabled: options.includeProjectContext && Boolean(options.project),
-    projectName: options.project?.name,
-    projectJurisdiction: options.project?.jurisdiction,
-    preScreenAlerts,
-    workbenchSummary,
-    enabledMcpToolNames: mcpToolDefs.map((t) => t.name)
-  });
+  const detectedStateHint = (() => {
+    const m = options.userText.match(
+      /\b(Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|District of Columbia|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming)\b/i
+    );
+    return m
+      ? `\n\nDETECTED JURISDICTION IN USER QUERY: "${m[1]}" — call \`lookup_state_law\` for "${m[1]}" in Round 1 to ground exact state rules, comparative fault, and statutory citations.`
+      : '';
+  })();
+
+  const systemPrompt =
+    buildLegalSystemPrompt({
+      compactMode,
+      projectEnabled: options.includeProjectContext && Boolean(options.project),
+      projectName: options.project?.name,
+      projectJurisdiction: options.project?.jurisdiction,
+      preScreenAlerts,
+      workbenchSummary,
+      enabledMcpToolNames: mcpToolDefs.map((t) => t.name)
+    }) + detectedStateHint;
 
   const urgentPreScreen = preScreenAlerts.filter((a) => a.category !== 'privilege_pii');
   const preScreenUserBlock =

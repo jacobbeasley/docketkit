@@ -5,6 +5,7 @@
 
   const CALC_LIST: Array<{ id: LegalCalculatorId; label: string; desc: string }> = [
     { id: 'frcp_deadline_calculator', label: 'FRCP Rule 6(a) Court Deadlines', desc: 'Exact federal holidays, weekend roll-forward & +3 mail days' },
+    { id: 'state_court_deadline_calculator', label: 'State-Court Deadlines (CA/TX/NY/FL/IL)', desc: 'CA CCP court days & holidays, TX TRCP 99(b) Monday, NY CPLR' },
     { id: 'diversity_jurisdiction_check', label: '28 U.S.C. § 1332 Diversity Check', desc: 'Complete diversity, strict >$75,000, LLC & forum-defendant rules' },
     { id: 'contract_risk_scorer', label: 'Commercial Contract Risk Scorer', desc: 'Weighted 10-pillar redline audit (0–100)' },
     { id: 'damages_and_interest_calculator', label: 'Damages, Interest & Comparative Fault', desc: 'Principal, interest, multipliers & state fault bars' },
@@ -20,6 +21,11 @@
   let triggerDate = $state('2026-05-29');
   let rulePreset = $state('answer_21');
   let serviceMethod = $state('personal_or_ecf');
+
+  let scStateCode = $state('CA');
+  let scTriggerDate = $state('2026-03-20');
+  let scActionType = $state('motion_notice_16_court');
+  let scServiceMethod = $state('personal');
 
   let pStates = $state('CA');
   let dStates = $state('DE, TX');
@@ -75,6 +81,13 @@
           trigger_date: triggerDate,
           rule_preset: rulePreset,
           service_method: serviceMethod
+        });
+      case 'state_court_deadline_calculator':
+        return runLegalCalculator(selectedId, {
+          state_code: scStateCode,
+          trigger_date: scTriggerDate,
+          action_type: scActionType,
+          service_method: scServiceMethod
         });
       case 'diversity_jurisdiction_check':
         return runLegalCalculator(selectedId, {
@@ -184,6 +197,39 @@
           <select id="c-sm" class="field-select" bind:value={serviceMethod}>
             <option value="personal_or_ecf">Personal / Electronic ECF (+0 days)</option>
             <option value="mail">U.S. Mail — FRCP 6(d) (+3 days)</option>
+          </select>
+        </div>
+      {:else if selectedId === 'state_court_deadline_calculator'}
+        <div>
+          <label class="field-label" for="sc-st">State Court Jurisdiction</label>
+          <select id="sc-st" class="field-select" bind:value={scStateCode}>
+            <option value="CA">California (CA CCP)</option>
+            <option value="TX">Texas (TX TRCP)</option>
+            <option value="NY">New York (NY CPLR)</option>
+            <option value="FL">Florida (FL R. Civ. P.)</option>
+            <option value="IL">Illinois (IL Sup. Ct. R.)</option>
+          </select>
+        </div>
+        <div>
+          <label class="field-label" for="sc-td">Trigger / Service Date (Day 0)</label>
+          <input id="sc-td" type="date" class="field-input" bind:value={scTriggerDate} />
+        </div>
+        <div>
+          <label class="field-label" for="sc-at">Action / Rule Type</label>
+          <select id="sc-at" class="field-select" bind:value={scActionType}>
+            <option value="answer">Answer to Complaint (State Baseline)</option>
+            <option value="motion_notice_16_court">CA CCP § 1005 Motion Notice (16 Court Days)</option>
+            <option value="ud_answer_10_court">CA Unlawful Detainer Answer (10 Court Days)</option>
+            <option value="discovery_response">Discovery Response (30 Days)</option>
+          </select>
+        </div>
+        <div>
+          <label class="field-label" for="sc-sm">Service Method</label>
+          <select id="sc-sm" class="field-select" bind:value={scServiceMethod}>
+            <option value="personal">Personal Service (+0 days)</option>
+            <option value="mail_in_state">In-State U.S. Mail (CA/NY/FL +5 cal. days)</option>
+            <option value="mail_out_of_state">Out-of-State Mail (CA +10 cal. days)</option>
+            <option value="electronic">Electronic Service (CA +2 court days)</option>
           </select>
         </div>
       {:else if selectedId === 'diversity_jurisdiction_check'}

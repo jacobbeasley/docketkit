@@ -9,7 +9,7 @@ export type LibrarySubView =
   | 'glossary'
   | 'skills'
   | 'calculators';
-export type ProjectSubView = 'overview' | 'vault' | 'chronology' | 'drafts';
+export type ProjectSubView = 'overview' | 'vault' | 'matrix' | 'chronology' | 'drafts';
 export type SettingsModalTab = 'providers' | 'mcp';
 export type ThemeMode = 'light' | 'dark';
 
@@ -285,7 +285,13 @@ class AppStateStore {
       this.activeTab = 'projects';
       const parts = hash.split('/').filter(Boolean);
       const sub = parts[1];
-      if (sub === 'vault' || sub === 'chronology' || sub === 'drafts' || sub === 'overview') {
+      if (
+        sub === 'vault' ||
+        sub === 'matrix' ||
+        sub === 'chronology' ||
+        sub === 'drafts' ||
+        sub === 'overview'
+      ) {
         this.projectSubView = sub;
         if (sub === 'vault' && parts[2]) this.selectedVaultDocId = parts[2];
         if (sub === 'drafts' && parts[2]) this.selectedArtifactId = parts[2];

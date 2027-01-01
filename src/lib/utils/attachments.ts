@@ -1,6 +1,7 @@
 import { createId } from '../stores/storage';
 import type { AgentImagePart, ChatAttachment, ProviderId } from '../types/ai';
 import { extractTextFromDocxBytes } from './docxParser';
+import { parseEmlContent } from './emlParser';
 import { parseLegalDocumentText } from './legalDocumentParser';
 
 export const LARGE_PASTE_CHAR_THRESHOLD = 800;
@@ -430,10 +431,38 @@ export async function processUploadedFile(file: File): Promise<ChatAttachment> {
   ) {
     return processDocxFile(file);
   }
+  if (mime === 'message/rfc822' || /\.eml$/i.test(nameLow)) {
+    const rawText = await file.text();
+    const parsedEml = parseEmlContent(rawText);
+    const text = parsedEml.formattedText;
+    const legalExtract = parseLegalDocumentText(text);
+    if (parsedEml.likelyPrivileged && legalExtract.privilegeIndicators.length === 0) {
+      legalExtract.privilegeIndicators.push(
+        `Email Counsel/Privilege Screen (${parsedEml.suggestedPrivilegeClaim || 'attorney_client'})`
+      );
+      legalExtract.summaryLines.unshift(
+        `Potential Privilege Email: From "${parsedEml.from}" — ${parsedEml.suggestedPrivilegeBasis}`
+      );
+    }
+    const pages = splitTextIntoSyntheticPages(text);
+    return {
+      id: createId('att'),
+      kind: 'text_file',
+      name: file.name,
+      mimeType: file.type || 'message/rfc822',
+      sizeBytes: file.size,
+      extractedText: text,
+      pages,
+      pageCount: pages.length,
+      charCount: text.length,
+      lineCount: text.split('\n').length,
+      legalExtract
+    };
+  }
   if (
     mime.startsWith('text/') ||
     mime === 'application/json' ||
-    /\.(txt|md|csv|tsv|json|log|rtf|eml)$/i.test(nameLow)
+    /\.(txt|md|csv|tsv|json|log|rtf)$/i.test(nameLow)
   ) {
     return processTextFile(file);
   }

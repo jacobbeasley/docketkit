@@ -88,7 +88,9 @@ export function auditLegalCitations(
   const fullCaseRegex =
     /\b([A-Z][A-Za-z0-9.&'-]{1,28}(?:\s+[A-Z][A-Za-z0-9.&'-]{1,24}){0,3}\s+v\.\s+[A-Z][A-Za-z0-9.&'-]{1,28}(?:\s+[A-Z][A-Za-z0-9.&'-]{1,24}){0,3}(?:,\s*\d+\s+(?:U\.S\.|S\.\s*Ct\.|F\.(?:2d|3d|4th|Supp\.(?:\s*(?:2d|3d))?))\s+\d+)?(?:\s*\(\d{4}\))?)/g;
   for (const m of assistantText.matchAll(fullCaseRegex)) {
-    const candidate = m[1].trim();
+    const candidate = m[1]
+      .trim()
+      .replace(/^(?:See(?:\s+also|\s+generally)?|Accord|Contra|Under|In|Per|Compare|E\.g\.|Cf\.)\s+/i, '');
     if (candidate.length >= 9 && !/^(?:Plaintiff|Defendant)\s+v\./i.test(candidate)) {
       addFinding(candidate, 'case');
     }

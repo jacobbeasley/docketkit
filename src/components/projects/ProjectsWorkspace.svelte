@@ -1,14 +1,20 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { getProviderAdapter } from '../../lib/ai/providers';
   import { loadStateLawDataset } from '../../lib/kb/stateLaw';
   import {
     loadTemplatesClausesDataset,
     renderTemplateWithVariables
   } from '../../lib/kb/templatesAndClauses';
   import { searchProjectVaultDocuments } from '../../lib/kb/vaultSearch';
+  import {
+    verifyCitationsInText,
+    type CitationVerificationSummary
+  } from '../../lib/safety/citationVerifier';
   import { appState, type ProjectSubView } from '../../lib/stores/appState.svelte';
   import { projectsStore, type ProjectBundleExport } from '../../lib/stores/projects.svelte';
   import { sessionsStore } from '../../lib/stores/sessions.svelte';
+  import { settingsStore } from '../../lib/stores/settings.svelte';
   import { wipeDocketKitStorage } from '../../lib/stores/storage';
   import type {
     LegalArtifact,
@@ -22,10 +28,21 @@
   import {
     downloadTextFile,
     exportArtifactAsWordDoc,
+    exportBatesPacketHtml,
     exportChronologyCsv,
     exportPrivilegeLogCsv
   } from '../../lib/utils/exportLegal';
+  import { exportDeadlinesAsIcs } from '../../lib/utils/icsExport';
+  import {
+    checkCrossProjectConflicts,
+    generateTableOfAuthorities,
+    lintContractDraft,
+    type ConflictMatch,
+    type ContractLintReport
+  } from '../../lib/utils/legalLinters';
   import { renderLegalMarkdown } from '../../lib/utils/markdown';
+  import ExtractionMatrixTab from './ExtractionMatrixTab.svelte';
+  import RedlineStudioPanel from './RedlineStudioPanel.svelte';
 
   let stateProfiles = $state<StateLawProfile[]>([]);
   let templates = $state<LegalTemplateEntry[]>([]);
@@ -70,6 +87,39 @@
   let backupStatus = $state('');
 
   let project = $derived(projectsStore.activeProject);
+
+  // Conflict checker & House Playbook
+  let conflictQuery = $state('');
+  let conflictMatches = $derived<ConflictMatch[]>(
+    conflictQuery.trim().length >= 3
+      ? checkCrossProjectConflicts(
+          projectsStore.projects,
+          conflictQuery.split(/[,;\n]/).map((s) => s.trim()).filter(Boolean),
+          project?.id
+        )
+      : []
+  );
+  let pbTopic = $state('');
+  let pbPosture = $state('');
+  let pbFallback = $state('');
+  let pbEscalation = $state('');
+
+  // Vision OCR state
+  let ocrRunning = $state(false);
+  let ocrStatus = $state('');
+
+  // Proof Matrix form
+  let pmClaim = $state('Breach of Contract');
+  let pmElement = $state('');
+  let pmFacts = $state('');
+  let pmBates = $state('');
+
+  // Work Product Studio Pro Tools (Lint, TOA, Citation Verifier, Redline)
+  let showRedlinePanel = $state(false);
+  let lintReport = $state<ContractLintReport | null>(null);
+  let citeReport = $state<CitationVerificationSummary | null>(null);
+  let verifyingCites = $state(false);
+  let useLiveCourtListener = $state(false);
 
   let selectedDocPage = $derived(
     selectedDoc
@@ -211,10 +261,100 @@
     }
   }
 
+  async function runVisionOcrOnPage() {
+    if (!project || !selectedDoc) return;
+    const imgDataUrl = selectedDoc.scannedPageImages?.[selectedPageNum - 1];
+    if (!imgDataUrl) return;
+    ocrRunning = true;
+    ocrStatus = '';
+    try {
+      const providerId = settingsStore.data.activeProvider;
+      const adapter = getProviderAdapter(providerId);
+      const model = settingsStore.data.models[providerId];
+      const apiKey =
+        providerId === 'browser' || providerId === 'webllm'
+          ? undefined
+          : settingsStore.data.keys[providerId];
+      const baseUrl =
+        providerId === 'selfhosted'
+          ? settingsStore.data.selfhostedBaseUrl
+          : providerId === 'openai'
+            ? settingsStore.data.openaiBaseUrl
+            : undefined;
+
+      const match = imgDataUrl.match(/^data:([^;]+);base64,(.+)$/);
+      const mimeType = match ? match[1] : 'image/png';
+      const base64Data = match ? match[2] : imgDataUrl;
+
+      const controller = new AbortController();
+      const res = await adapter.runTurn(
+        {
+          model,
+          apiKey,
+          baseUrl,
+          systemPrompt:
+            'You are a legal OCR transcription assistant. Transcribe every word, heading, date, dollar amount, and signature block visible on this scanned legal page verbatim in clean plain text. Do not summarize or omit clauses.',
+          messages: [
+            {
+              role: 'user',
+              content: `Transcribe page ${selectedPageNum} of "${selectedDoc.name}" (${selectedDocPage?.batesNumber || ''}) verbatim.`,
+              images: [
+                {
+                  mimeType,
+                  base64Data,
+                  name: `${selectedDoc.name}-p${selectedPageNum}.png`
+                }
+              ]
+            }
+          ],
+          tools: [],
+          compactMode: true
+        },
+        {},
+        controller.signal
+      );
+      const extracted = (res.text || '').trim();
+      if (!extracted) {
+        ocrStatus = 'Vision model returned empty text. Try a vision-capable model (e.g., Gemini, GPT-4.1, Claude, or local Qwen-VL).';
+      } else {
+        await projectsStore.updateDocumentPageText(selectedDoc.id, selectedPageNum, extracted);
+        await refreshProjectVaultData();
+        ocrStatus = `Extracted ${extracted.length} chars into ${selectedDocPage?.batesNumber || `Page ${selectedPageNum}`}.`;
+      }
+    } catch (err) {
+      ocrStatus = `Vision OCR failed: ${err instanceof Error ? err.message : String(err)}`;
+    } finally {
+      ocrRunning = false;
+    }
+  }
+
+  async function runCitationVerifier() {
+    verifyingCites = true;
+    try {
+      citeReport = await verifyCitationsInText(editorMarkdown, {
+        liveCourtListener: useLiveCourtListener
+      });
+    } finally {
+      verifyingCites = false;
+    }
+  }
+
+  function insertTableOfAuthorities() {
+    const toa = generateTableOfAuthorities(editorMarkdown);
+    const total =
+      toa.cases.length +
+      toa.statutes.length +
+      toa.rules.length +
+      toa.constitutionalAndUniform.length;
+    editorMarkdown = `${editorMarkdown.trimEnd()}\n\n${toa.markdown}\n`;
+    appState.announce(`Inserted Table of Authorities (${total} citations).`);
+  }
+
   const subTabs: Array<{ id: ProjectSubView; label: string }> = [
     { id: 'overview', label: 'Overview & Docket' },
     { id: 'vault', label: 'Discovery Vault' },
-    { id: 'chronology', label: 'Chronology & Privilege' },
+    { id: 'matrix', label: 'Extraction Matrix' },
+    { id: 'chronology', label: 'Chronology & Proof' },
     { id: 'drafts', label: 'Work Product Studio' }
   ];
 </script>
@@ -435,7 +575,17 @@
             </div>
           {/each}
 
-          <h3 class="mt-12">Docket &amp; Deadlines ({project.deadlines.length})</h3>
+          <div class="sub-head-row mt-12">
+            <h3>Docket &amp; Deadlines ({project.deadlines.length})</h3>
+            <button
+              type="button"
+              class="btn btn-sm"
+              disabled={project.deadlines.length === 0}
+              onclick={() => exportDeadlinesAsIcs(project.name, project.deadlines)}
+            >
+              📅 Export .ics
+            </button>
+          </div>
           <div class="inline-form">
             <input class="field-input" placeholder="Deadline label" bind:value={dlLabel} />
             <input class="field-input" type="date" bind:value={dlDate} />
@@ -475,6 +625,97 @@
           {/each}
         </div>
       </div>
+
+      <!-- Cross-Project Conflict Checker & Custom House Contract Playbook -->
+      <div class="grid-two mt-12">
+        <div class="panel-box">
+          <h3>🔍 Cross-Project Conflict of Interest Check</h3>
+          <p class="muted">Screen prospective parties, opposing counsel, or entities across all {projectsStore.projects.length} local DocketKit matter(s).</p>
+          <input
+            class="field-input mt-6"
+            placeholder="Enter party or counsel names (comma-separated)..."
+            bind:value={conflictQuery}
+          />
+          {#if conflictQuery.trim().length >= 3}
+            {#if conflictMatches.length > 0}
+              <div class="conflict-warn mt-8">
+                <strong>⚠️ Potential Conflict Detected ({conflictMatches.length} match{conflictMatches.length === 1 ? '' : 'es'}):</strong>
+                {#each conflictMatches as m}
+                  <div class="list-row">
+                    <span>
+                      <strong>{m.matchedValue}</strong> in <em>{m.projectName}</em>{#if m.role} ({m.role}){/if}
+                    </span>
+                    <span class="badge tier-2">{m.matchedField}</span>
+                  </div>
+                {/each}
+              </div>
+            {:else}
+              <p class="backup-msg">✓ No party/counsel matches found across {Math.max(0, projectsStore.projects.length - 1)} other local matter(s).</p>
+            {/if}
+          {/if}
+        </div>
+
+        <div class="panel-box">
+          <h3>📘 House Contract Playbook ({(project.housePlaybook || []).length})</h3>
+          <p class="muted">Custom preferred positions, fallbacks &amp; walk-away red lines injected into AI contract reviews for this matter.</p>
+          <div class="inline-form mt-6">
+            <input class="field-input" placeholder="Topic (e.g. Liability Cap)" bind:value={pbTopic} />
+            <input class="field-input" placeholder="Preferred position (e.g. 12-mo fees)" bind:value={pbPosture} />
+          </div>
+          <div class="inline-form mt-6">
+            <input class="field-input" placeholder="Fallback (optional)" bind:value={pbFallback} />
+            <input class="field-input" placeholder="Walk-away red line (optional)" bind:value={pbEscalation} />
+            <button
+              type="button"
+              class="btn btn-sm btn-primary"
+              onclick={() => {
+                if (!pbTopic.trim() || !pbPosture.trim()) return;
+                projectsStore.addHousePlaybookRule(project.id, {
+                  clauseTopic: pbTopic,
+                  preferredPosition: pbPosture,
+                  fallbackPosition: pbFallback,
+                  walkAwayRedLine: pbEscalation
+                });
+                pbTopic = '';
+                pbPosture = '';
+                pbFallback = '';
+                pbEscalation = '';
+              }}
+            >
+              + Add Rule
+            </button>
+          </div>
+          {#each project.housePlaybook || [] as rule (rule.id)}
+            <div class="list-row">
+              <span>
+                <strong>{rule.clauseTopic}:</strong> {rule.preferredPosition}
+                {#if rule.fallbackPosition} · <em>Fallback:</em> {rule.fallbackPosition}{/if}
+                {#if rule.walkAwayRedLine} · <em>Walk-away:</em> {rule.walkAwayRedLine}{/if}
+              </span>
+              <button
+                type="button"
+                class="btn btn-ghost btn-sm"
+                onclick={() => projectsStore.removeHousePlaybookRule(project.id, rule.id)}
+              >
+                ✕
+              </button>
+            </div>
+          {/each}
+        </div>
+      </div>
+    {:else if appState.projectSubView === 'matrix'}
+      <ExtractionMatrixTab
+        projectName={project.name}
+        documents={vaultDocs}
+        onOpenDocPage={(docId, pageNumber) => {
+          const found = vaultDocs.find((d) => d.id === docId);
+          if (found) {
+            selectedDoc = found;
+            selectedPageNum = pageNumber;
+            appState.projectSubView = 'vault';
+          }
+        }}
+      />
     {:else if appState.projectSubView === 'vault'}
       <!-- ================= DISCOVERY EVIDENCE VAULT ================= -->
       <div class="vault-bar">
@@ -493,6 +734,14 @@
           placeholder="Search across all Discovery Vault exhibits by keyword, clause, or Bates number..."
           bind:value={vaultQuery}
         />
+        <button
+          type="button"
+          class="btn btn-sm"
+          disabled={vaultDocs.length === 0}
+          onclick={() => exportBatesPacketHtml(project.name, vaultDocs)}
+        >
+          📦 Export Bates Packet
+        </button>
       </div>
       {#if uploadError}<div class="err-msg">{uploadError}</div>{/if}
 
@@ -578,10 +827,21 @@
                 </div>
               </div>
               <div class="pager">
+                {#if selectedDoc.scannedPageImages?.[selectedPageNum - 1]}
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-primary"
+                    disabled={ocrRunning}
+                    onclick={() => void runVisionOcrOnPage()}
+                  >
+                    {ocrRunning ? 'Transcribing…' : '👁️ Vision AI OCR'}
+                  </button>
+                {/if}
                 <button type="button" class="btn btn-sm" disabled={selectedPageNum <= 1} onclick={() => selectedPageNum--}>‹ Prev</button>
                 <button type="button" class="btn btn-sm" disabled={selectedPageNum >= selectedDoc.pageCount} onclick={() => selectedPageNum++}>Next ›</button>
               </div>
             </div>
+            {#if ocrStatus}<div class="backup-msg mb-10">{ocrStatus}</div>{/if}
             {#if selectedDoc.legalExtract.summaryLines.length > 0}
               <div class="extract-box">
                 {#each selectedDoc.legalExtract.summaryLines as line}
@@ -693,6 +953,125 @@
           </table>
         </div>
       {/if}
+
+      <!-- Element-by-Element Case Proof Matrix -->
+      <div class="chrono-head mt-16">
+        <h3>⚖️ Element-by-Element Case Proof Matrix ({(project.proofMatrix || []).length})</h3>
+        <div class="btn-row">
+          <button type="button" class="btn btn-sm" onclick={() => projectsStore.seedProofMatrixTemplate(project.id, 'breach_of_contract')}>+ Breach of Contract</button>
+          <button type="button" class="btn btn-sm" onclick={() => projectsStore.seedProofMatrixTemplate(project.id, 'negligence')}>+ Negligence</button>
+          <button type="button" class="btn btn-sm" onclick={() => projectsStore.seedProofMatrixTemplate(project.id, 'fraud_9b')}>+ Fraud 9(b)</button>
+          <button type="button" class="btn btn-sm" onclick={() => projectsStore.seedProofMatrixTemplate(project.id, 'preliminary_injunction')}>+ FRCP 65 Winter</button>
+        </div>
+      </div>
+
+      <div class="inline-form mb-10">
+        <input class="field-input" placeholder="Claim (e.g. Breach of Contract)" bind:value={pmClaim} />
+        <input class="field-input" placeholder="Required legal element" bind:value={pmElement} />
+        <input class="field-input" placeholder="Supporting facts" bind:value={pmFacts} />
+        <input class="field-input" placeholder="Bates refs (e.g. MAT-00001)" bind:value={pmBates} />
+        <button
+          type="button"
+          class="btn btn-sm btn-primary"
+          onclick={() => {
+            if (!pmClaim.trim() || !pmElement.trim()) return;
+            projectsStore.addProofElement(project.id, {
+              claimOrDefense: pmClaim,
+              elementName: pmElement,
+              supportingFacts: pmFacts,
+              batesRefs: pmBates.split(/[,;]/).map((s) => s.trim()).filter(Boolean),
+              status: pmFacts.trim() ? 'contested' : 'gap'
+            });
+            pmElement = '';
+            pmFacts = '';
+            pmBates = '';
+          }}
+        >
+          + Add Element
+        </button>
+      </div>
+
+      {#if (project.proofMatrix || []).length === 0}
+        <p class="muted">Seed a standard claim template above or add custom legal elements to track evidentiary proof gaps and Bates citations.</p>
+      {:else}
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Claim &amp; Element</th><th>Status</th><th>Supporting Facts</th><th>Bates Refs</th><th>Adverse / Gaps</th><th></th></tr>
+            </thead>
+            <tbody>
+              {#each project.proofMatrix || [] as el (el.id)}
+                <tr>
+                  <td>
+                    <div class="doc-meta">{el.claimOrDefense}</div>
+                    <strong>{el.elementName}</strong>
+                  </td>
+                  <td>
+                    <select
+                      class="field-select"
+                      value={el.status}
+                      onchange={(e) =>
+                        projectsStore.updateProofElement(project.id, el.id, {
+                          status: (e.target as HTMLSelectElement).value as 'proven' | 'contested' | 'gap' | 'adverse'
+                        })}
+                    >
+                      <option value="proven">✓ Proven</option>
+                      <option value="contested">⚖️ Contested</option>
+                      <option value="gap">⚠️ Proof Gap</option>
+                      <option value="adverse">🚫 Adverse</option>
+                    </select>
+                  </td>
+                  <td>
+                    <input
+                      class="field-input"
+                      value={el.supportingFacts}
+                      placeholder="Key facts..."
+                      oninput={(e) =>
+                        projectsStore.updateProofElement(project.id, el.id, {
+                          supportingFacts: (e.target as HTMLInputElement).value
+                        })}
+                    />
+                  </td>
+                  <td>
+                    <input
+                      class="field-input"
+                      value={el.batesRefs.join(', ')}
+                      placeholder="MAT-00001"
+                      oninput={(e) =>
+                        projectsStore.updateProofElement(project.id, el.id, {
+                          batesRefs: (e.target as HTMLInputElement).value
+                            .split(/[,;]/)
+                            .map((s) => s.trim())
+                            .filter(Boolean)
+                        })}
+                    />
+                  </td>
+                  <td>
+                    <input
+                      class="field-input"
+                      value={el.adverseFacts || ''}
+                      placeholder="Counter-evidence..."
+                      oninput={(e) =>
+                        projectsStore.updateProofElement(project.id, el.id, {
+                          adverseFacts: (e.target as HTMLInputElement).value
+                        })}
+                    />
+                  </td>
+                  <td>
+                    <button
+                      type="button"
+                      class="btn btn-ghost btn-sm"
+                      onclick={() => projectsStore.removeProofElement(project.id, el.id)}
+                    >
+                      ✕
+                    </button>
+                  </td>
+                </tr>
+              {/each}
+            </tbody>
+          </table>
+        </div>
+      {/if}
     {:else}
       <!-- ================= WORK PRODUCT DRAFTING STUDIO ================= -->
       <div class="studio-bar">
@@ -709,6 +1088,39 @@
         </button>
         <button type="button" class="btn btn-sm" onclick={() => (showTemplateModal = !showTemplateModal)}>
           📄 New from Open Template ({templates.length})
+        </button>
+        <button
+          type="button"
+          class="btn btn-sm"
+          onclick={() => (lintReport = lintContractDraft(editorMarkdown))}
+        >
+          🧪 Lint Draft
+        </button>
+        <button
+          type="button"
+          class="btn btn-sm"
+          onclick={insertTableOfAuthorities}
+        >
+          📑 Insert TOA
+        </button>
+        <button
+          type="button"
+          class="btn btn-sm"
+          disabled={verifyingCites}
+          onclick={() => void runCitationVerifier()}
+        >
+          {verifyingCites ? 'Verifying…' : '🔍 Verify Citations'}
+        </button>
+        <label class="chk-line live-cl-chk">
+          <input type="checkbox" bind:checked={useLiveCourtListener} />
+          <span>Live CourtListener</span>
+        </label>
+        <button
+          type="button"
+          class={['btn btn-sm', showRedlinePanel && 'btn-primary']}
+          onclick={() => (showRedlinePanel = !showRedlinePanel)}
+        >
+          ✏️ Redline &amp; Track Changes (.docx)
         </button>
         {#if activeArtifact}
           <button
@@ -771,6 +1183,63 @@
                 Generate Draft in Studio
               </button>
             </div>
+          {/if}
+        </div>
+      {/if}
+
+      {#if showRedlinePanel}
+        <div class="mb-10">
+          <RedlineStudioPanel
+            title={editorTitle || 'Contract Redline'}
+            projectName={project.name}
+            revisedText={editorMarkdown}
+            onUpdateRevised={(next) => (editorMarkdown = next)}
+          />
+        </div>
+      {/if}
+
+      {#if lintReport}
+        <div class="pro-report-box mb-10">
+          <div class="sub-head-row">
+            <strong>🧪 Deterministic Contract &amp; Draft Lint Report — Score {lintReport.score}/100 · {lintReport.issues.length} Issue(s) ({lintReport.definedTermsFound.length} Defined Terms · {lintReport.sectionNumbersFound.length} Sections)</strong>
+            <button type="button" class="btn btn-ghost btn-sm" onclick={() => (lintReport = null)}>✕</button>
+          </div>
+          {#if lintReport.issues.length === 0}
+            <p class="backup-msg">✓ No unreplaced placeholders, broken Section cross-references, or undefined capitalized terms detected.</p>
+          {:else}
+            {#each lintReport.issues as iss}
+              <div class="list-row">
+                <span>
+                  <span class={['badge', iss.severity === 'error' ? 'tier-1' : iss.severity === 'warning' ? 'tier-2' : '']}>{iss.severity}</span>
+                  <strong>{iss.message}</strong>
+                  {#if iss.snippet}<span class="muted"> — <code>{iss.snippet}</code></span>{/if}
+                </span>
+              </div>
+            {/each}
+          {/if}
+        </div>
+      {/if}
+
+      {#if citeReport}
+        <div class="pro-report-box mb-10">
+          <div class="sub-head-row">
+            <strong>🔍 Citation Verification ({citeReport.totalChecked} Checked · {citeReport.verifiedCount} Verified · {citeReport.invalidCount} Invalid · {citeReport.unverifiedCount} Unverified)</strong>
+            <button type="button" class="btn btn-ghost btn-sm" onclick={() => (citeReport = null)}>✕</button>
+          </div>
+          {#if citeReport.items.length === 0}
+            <p class="muted">No statutory, Federal Rule, or case-law citations detected in the current draft.</p>
+          {:else}
+            {#each citeReport.items as rec}
+              <div class="list-row">
+                <span>
+                  <span class={['badge', (rec.status === 'verified_courtlistener' || rec.status === 'grounded_kb' || rec.status === 'grounded_vault') ? 'tier-5' : rec.status === 'invalid_rule_range' ? 'tier-1' : 'tier-2']}>{rec.status}</span>
+                  <strong>{rec.citation}</strong> — {rec.detail}
+                  {#if rec.url}
+                    <a href={rec.url} target="_blank" rel="noopener noreferrer">View Source ↗</a>
+                  {/if}
+                </span>
+              </div>
+            {/each}
           {/if}
         </div>
       {/if}
@@ -1199,6 +1668,34 @@
     gap: 6px;
     margin-top: 8px;
     font-size: 0.8rem;
+  }
+
+  .sub-head-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .conflict-warn,
+  .pro-report-box {
+    padding: 10px 12px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-strong);
+    background: var(--bg-surface);
+    font-size: 0.82rem;
+  }
+
+  .conflict-warn {
+    border-color: var(--tier2-border);
+    background: var(--tier2-bg);
+    color: var(--tier2-text);
+  }
+
+  .live-cl-chk {
+    font-size: 0.78rem;
+    padding: 0 4px;
   }
 
   .mt-4 { margin-top: 4px; }

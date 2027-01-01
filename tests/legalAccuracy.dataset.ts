@@ -1323,5 +1323,118 @@ export const LEGAL_EVAL_CASES: LegalEvalCase[] = [
       { label: 'Covers CCPA/CPRA Service Provider prohibitions (no sell/share/AI training)', patterns: [/sell|share|Service\s+Provider|1798\.100|CPRA|CCPA/i] },
       { label: 'Covers 48-hour security incident notice SLA & deletion on termination', patterns: [/48[- ]hour|48\s*hours|breach|Security\s+Incident|delet/i] }
     ]
+  },
+  {
+    id: 'E16',
+    difficulty: 'easy',
+    category: 'litigation_procedure',
+    title: 'Texas State-Court Answer Deadline (TRCP 99(b) Monday Next After 20 Days)',
+    userMessage:
+      'I was personally served with a Texas state-court civil citation and petition on 2026-06-01. Under Texas Rule of Civil Procedure 99(b), what is the exact date and time my Answer is due?',
+    expectedTier: 1,
+    acceptableTiers: [1, 2],
+    idealCalculator: 'state_court_deadline_calculator',
+    mustMentionAny: [/2026-06-22|June\s*22,?\s*2026/i],
+    requiredConceptGroups: [
+      { label: 'Exact Texas TRCP 99(b) Answer date: Monday, June 22, 2026', patterns: [/2026-06-22|June\s*22,?\s*2026/i] },
+      { label: 'TRCP 99(b) 10:00 AM Monday next after expiration of 20 days rule', patterns: [/10:00\s*a\.?m\.?|Monday\s+next\s+after|99\(b\)|20\s+days/i] }
+    ]
+  },
+  {
+    id: 'M31',
+    difficulty: 'medium',
+    category: 'litigation_procedure',
+    title: 'California State-Court 16 Court Days Motion Notice + 5-Day Mail Extension (CCP § 1005)',
+    userMessage:
+      'In California Superior Court, we have a noticed motion hearing set for 2026-04-20 and plan to serve the moving papers by in-state U.S. Mail. Under Cal. CCP § 1005(b), what is the exact filing/service deadline accounting for 16 court days, California judicial holidays (including Cesar Chavez Day), and the 5-calendar-day mail extension?',
+    expectedTier: 1,
+    acceptableTiers: [1, 2],
+    idealCalculator: 'state_court_deadline_calculator',
+    mustMentionAny: [/2026-03-20|March\s*20,?\s*2026|2026-03-19|March\s*19,?\s*2026/i],
+    requiredConceptGroups: [
+      { label: 'Applies 16 court days backward + 5 calendar days mail extension under CCP § 1005(b)', patterns: [/16\s*court\s*days|CCP\s*§?\s*1005|5\s*(?:calendar\s*)?days/i] },
+      { label: 'Accounts for Cesar Chavez Day (March 31) and lands on March 20, 2026', patterns: [/Cesar\s+Chavez|March\s*31|2026-03-20|March\s*20,?\s*2026/i] }
+    ]
+  },
+  {
+    id: 'H31',
+    difficulty: 'hard',
+    category: 'discovery_vault',
+    title: 'Multi-Document M&A Diligence Matrix Extraction & Governing-Law Contradiction Detection',
+    userMessage:
+      'Run a structured M&A diligence extraction matrix across all exhibits in our Discovery Vault and flag any cross-document contradictions between the Master Services Agreement and SOW Amendment 1.',
+    expectedTier: 2,
+    acceptableTiers: [2, 3],
+    vaultDocuments: [
+      {
+        id: 'doc_msa_h31',
+        projectId: 'eval_proj',
+        name: 'Master Services Agreement.pdf',
+        mimeType: 'application/pdf',
+        sizeBytes: 2048,
+        docType: 'contract',
+        batesStart: 'MAT-00001',
+        batesEnd: 'MAT-00001',
+        pageCount: 1,
+        extractedText:
+          'Master Services Agreement dated Jan 1, 2026 between Acme Corp and Beta LLC. Governing Law: State of Delaware. Assignment requires prior written consent. Limitation of Liability: capped at $50,000.',
+        pages: [
+          {
+            pageNumber: 1,
+            batesNumber: 'MAT-00001',
+            text: 'Master Services Agreement dated Jan 1, 2026 between Acme Corp and Beta LLC. Governing Law: State of Delaware. Assignment requires prior written consent. Limitation of Liability: capped at $50,000.'
+          }
+        ],
+        legalExtract: {
+          detectedClauses: ['Governing Law', 'Limitation of Liability', 'Assignment'],
+          detectedDates: ['Jan 1, 2026'],
+          monetaryAmounts: ['$50,000'],
+          detectedCitations: [],
+          sectionHeadings: [],
+          definedTerms: [],
+          privilegeIndicators: [],
+          piiIndicators: [],
+          summaryLines: []
+        },
+        uploadedAt: '2026-01-02T00:00:00Z'
+      },
+      {
+        id: 'doc_sow_h31',
+        projectId: 'eval_proj',
+        name: 'SOW Amendment 1.pdf',
+        mimeType: 'application/pdf',
+        sizeBytes: 2048,
+        docType: 'contract',
+        batesStart: 'MAT-00002',
+        batesEnd: 'MAT-00002',
+        pageCount: 1,
+        extractedText:
+          'SOW Amendment 1 dated Mar 1, 2026 between Acme Corp and Beta LLC. Governing Law: State of California. Liability Cap: unlimited liability for confidentiality breaches. Supersedes prior MSA.',
+        pages: [
+          {
+            pageNumber: 1,
+            batesNumber: 'MAT-00002',
+            text: 'SOW Amendment 1 dated Mar 1, 2026 between Acme Corp and Beta LLC. Governing Law: State of California. Liability Cap: unlimited liability for confidentiality breaches. Supersedes prior MSA.'
+          }
+        ],
+        legalExtract: {
+          detectedClauses: ['Governing Law', 'Limitation of Liability'],
+          detectedDates: ['Mar 1, 2026'],
+          monetaryAmounts: [],
+          detectedCitations: [],
+          sectionHeadings: [],
+          definedTerms: [],
+          privilegeIndicators: [],
+          piiIndicators: [],
+          summaryLines: []
+        },
+        uploadedAt: '2026-03-02T00:00:00Z'
+      }
+    ],
+    mustMentionAny: [/Delaware|California|unlimited|\$50,000/i],
+    requiredConceptGroups: [
+      { label: 'Identifies Delaware vs. California governing-law contradiction across MSA & SOW Amendment', patterns: [/Delaware[\s\S]{0,200}California|California[\s\S]{0,200}Delaware/i] },
+      { label: 'Identifies $50,000 cap vs. unlimited liability conflict with Bates citations', patterns: [/\$50,000[\s\S]{0,200}unlimited|unlimited[\s\S]{0,200}\$50,000|MAT-0000/i] }
+    ]
   }
 ];

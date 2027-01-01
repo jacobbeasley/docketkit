@@ -957,8 +957,256 @@ function calcSettlementNetRecovery(params: Record<string, unknown>): LegalCalcul
   };
 }
 
+function parseIsoDate(raw: string): Date | null {
+  const m = raw.trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return null;
+  const y = Number(m[1]);
+  const mo = Number(m[2]);
+  const d = Number(m[3]);
+  if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+  const dt = new Date(Date.UTC(y, mo - 1, d));
+  return Number.isNaN(dt.getTime()) ? null : dt;
+}
+
+function getCaliforniaStateHolidays(year: number): Map<string, string> {
+  const map = getFederalHolidaysForYear(year);
+  // Cesar Chavez Day (March 31, observed Monday if Sunday)
+  const chavez = new Date(Date.UTC(year, 2, 31));
+  if (chavez.getUTCDay() === 0) chavez.setUTCDate(chavez.getUTCDate() + 1);
+  map.set(fmtIsoDate(chavez), 'Cesar Chavez Day (CA Judicial Holiday)');
+  // Day After Thanksgiving (Friday after 4th Thursday in November)
+  const nov1Dow = new Date(Date.UTC(year, 10, 1)).getUTCDay();
+  const firstThu = 1 + ((4 - nov1Dow + 7) % 7);
+  const dayAfterThanksgiving = new Date(Date.UTC(year, 10, firstThu + 22));
+  map.set(fmtIsoDate(dayAfterThanksgiving), 'Day After Thanksgiving (CA Judicial Holiday)');
+  return map;
+}
+
+function addCourtDays(
+  startDate: Date,
+  count: number,
+  direction: 'forward' | 'backward',
+  holidayFn: (y: number) => Map<string, string>
+): { date: Date; skipped: string[] } {
+  const cur = new Date(startDate.getTime());
+  const step = direction === 'backward' ? -1 : 1;
+  const skipped: string[] = [];
+  let remaining = Math.abs(Math.round(count));
+  const holCache = new Map<number, Map<string, string>>();
+  const getHol = (y: number) => {
+    if (!holCache.has(y)) holCache.set(y, holidayFn(y));
+    return holCache.get(y)!;
+  };
+  while (remaining > 0) {
+    cur.setUTCDate(cur.getUTCDate() + step);
+    const iso = fmtIsoDate(cur);
+    const dow = cur.getUTCDay();
+    const hol = getHol(cur.getUTCFullYear()).get(iso);
+    if (dow === 0 || dow === 6 || hol) {
+      if (hol) skipped.push(`${iso} (${hol})`);
+      continue;
+    }
+    remaining--;
+  }
+  return { date: cur, skipped };
+}
+
+function rollBusinessDay(
+  startDate: Date,
+  direction: 'forward' | 'backward',
+  holidayFn: (y: number) => Map<string, string>
+): { date: Date; notes: string[] } {
+  const cur = new Date(startDate.getTime());
+  const step = direction === 'backward' ? -1 : 1;
+  const notes: string[] = [];
+  const holCache = new Map<number, Map<string, string>>();
+  const getHol = (y: number) => {
+    if (!holCache.has(y)) holCache.set(y, holidayFn(y));
+    return holCache.get(y)!;
+  };
+  while (true) {
+    const iso = fmtIsoDate(cur);
+    const dow = cur.getUTCDay();
+    const hol = getHol(cur.getUTCFullYear()).get(iso);
+    if (dow === 0 || dow === 6 || hol) {
+      notes.push(`Rolled past ${iso} (${hol || (dow === 6 ? 'Saturday' : 'Sunday')})`);
+      cur.setUTCDate(cur.getUTCDate() + step);
+    } else {
+      break;
+    }
+  }
+  return { date: cur, notes };
+}
+
+function calcStateCourtDeadline(params: Record<string, unknown>): LegalCalculatorResult {
+  const stateCode = str(params.state_code || 'CA').toUpperCase();
+  const triggerStr = str(params.trigger_date || params.service_date || params.hearing_date);
+  const actionType = str(params.action_type || 'answer').toLowerCase();
+  const serviceMethod = str(params.service_method || 'personal').toLowerCase();
+  const customDays = num(params.days);
+  const customDayType = str(params.day_type || '').toLowerCase();
+  const direction = str(params.direction || (actionType.includes('motion') ? 'backward' : 'forward')).toLowerCase() === 'backward'
+    ? 'backward'
+    : 'forward';
+
+  const triggerDate = parseIsoDate(triggerStr);
+  if (!triggerDate) {
+    return {
+      calculator: 'state_court_deadline_calculator',
+      name: 'State-Court Civil Procedure Deadline Calculator',
+      score: 'INCOMPLETE',
+      riskLevel: 'high',
+      interpretation: 'Provide state_code (e.g., CA, TX, NY, FL, IL) and trigger_date (YYYY-MM-DD).',
+      recommendedAction: 'Supply exact service or hearing date to compute the state-court deadline.',
+      breakdown: ['Missing or invalid trigger_date (expected YYYY-MM-DD).'],
+      disclaimer: CALC_DISCLAIMER,
+      timestamp: new Date().toISOString()
+    };
+  }
+
+  const weekdayNames = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  const breakdown: string[] = [`Jurisdiction: ${stateCode} State Court | Trigger Date: ${triggerStr} | Service: ${serviceMethod}`];
+  let computed: Date;
+  let ruleCitation = '';
+
+  if (stateCode === 'TX' && actionType === 'answer' && customDays === undefined) {
+    // TRCP 99(b): 10:00 a.m. on the Monday next after the expiration of 20 days after service
+    ruleCitation = 'Tex. R. Civ. P. 99(b) & 4';
+    const base = new Date(triggerDate.getTime());
+    base.setUTCDate(base.getUTCDate() + 20);
+    breakdown.push(`20 calendar days after service (${triggerStr}): ${fmtIsoDate(base)}`);
+    // Advance to the NEXT Monday after the 20th day (if day 20 itself is Monday, goes to following Monday!)
+    const dow = base.getUTCDay();
+    const daysToNextMon = dow === 1 ? 7 : (8 - dow) % 7 || 7;
+    base.setUTCDate(base.getUTCDate() + daysToNextMon);
+    breakdown.push(`Monday next after expiration of 20 days: ${fmtIsoDate(base)} at 10:00 AM`);
+    const rolled = rollBusinessDay(base, 'forward', getFederalHolidaysForYear);
+    computed = rolled.date;
+    breakdown.push(...rolled.notes);
+  } else if (stateCode === 'CA') {
+    ruleCitation = 'Cal. Code Civ. Proc. §§ 12, 12a, 412.20, 1005, 1010.6, 1013';
+    const isUd = actionType.includes('unlawful_detainer') || actionType.includes('ud_answer');
+    const isMotionOpp = actionType.includes('opposition');
+    const isMotionReply = actionType.includes('reply');
+    const isMotionNotice =
+      actionType.includes('motion_notice') ||
+      (actionType.includes('motion') && !isMotionOpp && !isMotionReply) ||
+      customDays === 16;
+    const useCourtDays =
+      customDayType === 'court' ||
+      isUd ||
+      isMotionNotice ||
+      isMotionOpp ||
+      isMotionReply;
+    const baseDays =
+      customDays ??
+      (isUd
+        ? 10
+        : isMotionNotice
+          ? 16
+          : isMotionOpp
+            ? 9
+            : isMotionReply
+              ? 5
+              : 30);
+
+    if (useCourtDays) {
+      const res = addCourtDays(triggerDate, baseDays, direction, getCaliforniaStateHolidays);
+      computed = res.date;
+      breakdown.push(
+        `Counted ${baseDays} California COURT days ${direction} (excluding weekends & CA judicial holidays) -> ${fmtIsoDate(computed)}`
+      );
+      if (res.skipped.length) breakdown.push(`Skipped CA holidays: ${res.skipped.join(', ')}`);
+    } else {
+      const raw = new Date(triggerDate.getTime());
+      raw.setUTCDate(raw.getUTCDate() + (direction === 'backward' ? -baseDays : baseDays));
+      breakdown.push(`Counted ${baseDays} calendar days ${direction} -> ${fmtIsoDate(raw)}`);
+      computed = raw;
+    }
+
+    // Service extensions (CCP § 1013 / § 1010.6)
+    if (serviceMethod === 'mail_out_of_state') {
+      computed.setUTCDate(computed.getUTCDate() + (direction === 'backward' ? -10 : 10));
+      breakdown.push(`+10 calendar days for out-of-state California mail service (CCP § 1013(a)) -> ${fmtIsoDate(computed)}`);
+    } else if (serviceMethod === 'mail' || serviceMethod === 'mail_in_state') {
+      computed.setUTCDate(computed.getUTCDate() + (direction === 'backward' ? -5 : 5));
+      breakdown.push(`+5 calendar days for in-state California mail service (CCP § 1013(a)) -> ${fmtIsoDate(computed)}`);
+    } else if (serviceMethod === 'electronic' || serviceMethod === 'eservice') {
+      const ext = addCourtDays(computed, 2, direction, getCaliforniaStateHolidays);
+      computed = ext.date;
+      breakdown.push(`+2 California court days for electronic service (CCP § 1010.6(a)(3)(B)) -> ${fmtIsoDate(computed)}`);
+    }
+    const rolled = rollBusinessDay(computed, direction, getCaliforniaStateHolidays);
+    computed = rolled.date;
+    breakdown.push(...rolled.notes);
+  } else {
+    // NY, FL, IL, TX non-answer, or generic state
+    const defaults: Record<string, { days: number; mailExtra: number; cite: string }> = {
+      NY: {
+        days: serviceMethod === 'personal' ? 20 : 30,
+        mailExtra: 5,
+        cite: 'N.Y. CPLR §§ 320, 2103(b)(2) & Gen. Constr. Law § 25-a'
+      },
+      FL: {
+        days: 20,
+        mailExtra: 5,
+        cite: 'Fla. R. Civ. P. 1.140 & Fla. R. Gen. Prac. & Jud. Admin. 2.514'
+      },
+      IL: {
+        days: 30,
+        mailExtra: 4,
+        cite: 'Ill. Sup. Ct. R. 181 & 5 ILCS 70/1.11'
+      },
+      TX: {
+        days: 30,
+        mailExtra: 3,
+        cite: 'Tex. R. Civ. P. 4 & 21a(c)'
+      }
+    };
+    const cfg = defaults[stateCode] ?? {
+      days: 30,
+      mailExtra: 3,
+      cite: `${stateCode} Rules of Civil Procedure (verify local state rules & holidays)`
+    };
+    ruleCitation = cfg.cite;
+    const baseDays = customDays ?? cfg.days;
+    const extraMail = serviceMethod.includes('mail') ? cfg.mailExtra : 0;
+    const total = baseDays + extraMail;
+    const raw = new Date(triggerDate.getTime());
+    raw.setUTCDate(raw.getUTCDate() + (direction === 'backward' ? -total : total));
+    breakdown.push(
+      `Base period: ${baseDays} calendar days${extraMail ? ` + ${extraMail} mail days` : ''} = ${total} days -> ${fmtIsoDate(raw)}`
+    );
+    const rolled = rollBusinessDay(raw, direction, getFederalHolidaysForYear);
+    computed = rolled.date;
+    breakdown.push(...rolled.notes);
+    const st = getCachedStateLawByCode(stateCode);
+    if (st) {
+      breakdown.push(`State KB Reference (${st.stateName}): ${st.civilProcedure.standardAnswerDeadline}`);
+    }
+  }
+
+  const finalIso = fmtIsoDate(computed);
+  const finalLabel = `${finalIso} (${weekdayNames[computed.getUTCDay()]})`;
+  const timeSuffix = stateCode === 'TX' && actionType === 'answer' ? ' at 10:00 AM' : '';
+
+  return {
+    calculator: 'state_court_deadline_calculator',
+    name: `${stateCode} State-Court Deadline Calculator`,
+    score: finalIso,
+    riskLevel: 'high',
+    interpretation: `Computed ${stateCode} state-court deadline is ${finalLabel}${timeSuffix} under ${ruleCitation}.`,
+    recommendedAction:
+      'Always verify county-specific local rules, state judicial holidays, and judge standing orders with counsel admitted in this state.',
+    breakdown,
+    disclaimer: CALC_DISCLAIMER,
+    timestamp: new Date().toISOString()
+  };
+}
+
 export const LEGAL_CALCULATOR_IDS: LegalCalculatorId[] = [
   'frcp_deadline_calculator',
+  'state_court_deadline_calculator',
   'contract_risk_scorer',
   'diversity_jurisdiction_check',
   'damages_and_interest_calculator',
@@ -977,6 +1225,8 @@ export function runLegalCalculator(
   switch (calculator) {
     case 'frcp_deadline_calculator':
       return calcFrcpDeadline(params);
+    case 'state_court_deadline_calculator':
+      return calcStateCourtDeadline(params);
     case 'contract_risk_scorer':
       return calcContractRisk(params);
     case 'diversity_jurisdiction_check':
