@@ -41,38 +41,54 @@ function createOllamaBackedWebLLMLoader(opts: {
                 format = 'json';
               }
             }
-            const res = await fetch(endpoint, {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({
-                model: opts.ollamaModel,
-                stream: false,
-                think: opts.think,
-                format,
-                options: {
-                  temperature: typeof req.temperature === 'number' ? req.temperature : 0.2,
-                  num_ctx: opts.numCtx ?? 16384,
-                  num_predict: typeof req.max_tokens === 'number' ? req.max_tokens : 2048
-                },
-                messages: req.messages
-              })
-            });
-            if (!res.ok) {
-              const errText = await res.text().catch(() => '');
-              throw new Error(`Ollama API error (${res.status}): ${errText.slice(0, 200)}`);
-            }
-            const json = (await res.json()) as {
-              done_reason?: string;
-              message?: { content?: string };
-            };
-            return {
-              choices: [
-                {
-                  finish_reason: json.done_reason === 'length' ? 'length' : 'stop',
-                  message: { content: json.message?.content ?? '' }
+            let lastErr: Error | null = null;
+            for (let attempt = 0; attempt < 3; attempt++) {
+              try {
+                const res = await fetch(endpoint, {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify({
+                    model: opts.ollamaModel,
+                    stream: false,
+                    think: opts.think,
+                    format,
+                    options: {
+                      temperature: typeof req.temperature === 'number' ? req.temperature : 0.2,
+                      num_ctx: opts.numCtx ?? 16384,
+                      num_predict: typeof req.max_tokens === 'number' ? req.max_tokens : 2048
+                    },
+                    messages: req.messages
+                  })
+                });
+                if (!res.ok) {
+                  const errText = await res.text().catch(() => '');
+                  if (res.status >= 500 && attempt < 2) {
+                    await new Promise((r) => setTimeout(r, 1500 * (attempt + 1)));
+                    continue;
+                  }
+                  throw new Error(`Ollama API error (${res.status}): ${errText.slice(0, 200)}`);
                 }
-              ]
-            };
+                const json = (await res.json()) as {
+                  done_reason?: string;
+                  message?: { content?: string };
+                };
+                return {
+                  choices: [
+                    {
+                      finish_reason: json.done_reason === 'length' ? 'length' : 'stop',
+                      message: { content: json.message?.content ?? '' }
+                    }
+                  ]
+                };
+              } catch (err) {
+                lastErr = err instanceof Error ? err : new Error(String(err));
+                if (attempt < 2) {
+                  await new Promise((r) => setTimeout(r, 1500 * (attempt + 1)));
+                  continue;
+                }
+              }
+            }
+            throw lastErr ?? new Error('Ollama API failed after retries');
           }
         }
       }

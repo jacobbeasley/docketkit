@@ -138,7 +138,10 @@
         "Rule 12(b)(1)",
         "Rule 12(b)(2)",
         "motion to dismiss",
-        "answer 21 days"
+        "answer 21 days",
+        "Rule 12(h)(1)",
+        "Rule 12(g)(2)",
+        "waiver of personal jurisdiction"
       ],
       "summary": "Sets the 21-day answer deadline and governs pre-answer motions to dismiss for lack of jurisdiction, improper venue, insufficient service, or failure to state a claim (Rule 12(b)(6)).",
       "keyProvisions": [

@@ -217,7 +217,7 @@ describe.runIf(RUN_BAR_EVAL)('DocketKit 49-Question MBE Bar Exam Benchmark (Raw 
       `# DocketKit Multistate Bar Exam (MBE) Simulation Report — \`${model}\``,
       ``,
       `- **Date:** ${new Date().toISOString()}`,
-      `- **Benchmark:** 49 Clean-Room MBE Multiple-Choice Questions across all **7 Official NCBE MBE Subjects** (7 Qs/subject)`,
+      `- **Benchmark:** ${total} Clean-Room MBE Multiple-Choice Questions across all **7 Official NCBE MBE Subjects** (${Math.round(total / 7)} Qs/subject)`,
       `- **Model:** Local Ollama \`${model}\` (\`think=false\`, $0.00 cloud cost)`,
       `- **Reference U.S. Bar Exam Passing Threshold:** **~${MBE_PASSING_THRESHOLD_PCT}%** raw MBE accuracy (≈ 135–140 scaled MBE out of 200)`,
       ``,
@@ -251,7 +251,7 @@ describe.runIf(RUN_BAR_EVAL)('DocketKit 49-Question MBE Bar Exam Benchmark (Raw 
         return `| ${q.id} | ${q.subject} | ${q.topic} | ${q.correctAnswer} | ${r.correct ? '✅' : `❌ (${r.predicted ?? '—'})`} | ${h.correct ? '✅' : `❌ (${h.predicted ?? '—'})`} | ${h.preGroundedItems} |`;
       }),
       ``,
-      `> **Methodological Caveat:** This is a 49-question clean-room MBE-style simulation (not copyrighted NCBE exam items and excluding MEE essays / MPT performance tests). Real bar admission requires passing the full jurisdiction-administered UBE/state bar examination.`
+      `> **Methodological Caveat:** This is a ${total}-question clean-room MBE-style simulation (not copyrighted NCBE exam items and excluding MEE essays / MPT performance tests). Real bar admission requires passing the full jurisdiction-administered UBE/state bar examination.`
     ];
 
     const absReport = path.resolve(process.cwd(), reportPath);

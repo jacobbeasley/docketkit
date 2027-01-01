@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" role="img" aria-label="Deep-Lookup 30-Question Hard Benchmark Breakdown on Qwen3.5 4B">
+  <defs>
+    <linearGradient id="dlHarness" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="dlRaw" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="820" height="340" rx="14" fill="#0f172a"/>
+  <rect x="1" y="1" width="818" height="338" rx="13" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="32" y="38" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="18.5" font-weight="700">Deep-Lookup Hard Benchmark (Qwen3.5 4B): +73.4 pts Gain</text>
+  <text x="32" y="59" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5">30 Open-Ended Lookup-Mandatory Legal Questions (No A/B/C/D Crutch) · Raw 4/30 (13.3%) vs. Harness 26/30 (86.7%)</text>
+
+  <!-- Legend -->
+  <rect x="540" y="24" width="12" height="12" rx="3" fill="url(#dlRaw)"/>
+  <text x="558" y="35" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">Raw 4B</text>
+  <rect x="624" y="24" width="12" height="12" rx="3" fill="url(#dlHarness)"/>
+  <text x="642" y="35" fill="#f8fafc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="600">DocketKit Harness</text>
+
+  <!-- Vertical grid (x=270 to x=720 -> width=450px for 0..100%) -->
+  <g stroke="#1e293b" stroke-width="1">
+    <line x1="270" y1="84" x2="270" y2="306" stroke="#334155"/>
+    <line x1="382.5" y1="84" x2="382.5" y2="306"/>
+    <line x1="495" y1="84" x2="495" y2="306"/>
+    <line x1="607.5" y1="84" x2="607.5" y2="306"/>
+    <line x1="720" y1="84" x2="720" y2="306"/>
+  </g>
+  <g fill="#64748b" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" text-anchor="middle">
+    <text x="270" y="324">0%</text>
+    <text x="382.5" y="324">25%</text>
+    <text x="495" y="324">50%</text>
+    <text x="607.5" y="324">75%</text>
+    <text x="720" y="324">100%</text>
+  </g>
+
+  <!-- Row 1: 50-State Reforms (12 Qs): Raw 8% (36px) vs Harness 83% (373.5px) -->
+  <text x="256" y="109" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="13" font-weight="600" text-anchor="end">50-State &amp; 2023–26 Reforms</text>
+  <text x="256" y="125" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" text-anchor="end">12 questions (1/12 → 10/12)</text>
+  <rect x="270" y="92" width="36" height="16" rx="4" fill="url(#dlRaw)"/>
+  <text x="313" y="104" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="600">8%</text>
+  <rect x="270" y="112" width="373.5" height="18" rx="4" fill="url(#dlHarness)"/>
+  <text x="652" y="125" fill="#34d399" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="700">83% (+75%)</text>
+
+  <!-- Row 2: Calendar & Holiday Math (6 Qs): Raw 17% (76.5px) vs Harness 100% (450px) -->
+  <text x="256" y="165" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="13" font-weight="600" text-anchor="end">Court-Calendar &amp; Holidays</text>
+  <text x="256" y="181" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" text-anchor="end">6 questions (1/6 → 6/6)</text>
+  <rect x="270" y="148" width="76.5" height="16" rx="4" fill="url(#dlRaw)"/>
+  <text x="354" y="160" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="600">17%</text>
+  <rect x="270" y="168" width="450" height="18" rx="4" fill="url(#dlHarness)"/>
+  <text x="728" y="181" fill="#34d399" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="700">100%</text>
+
+  <!-- Row 3: Cross-State Fault Math (6 Qs): Raw 33% (148.5px) vs Harness 100% (450px) -->
+  <text x="256" y="221" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="13" font-weight="600" text-anchor="end">Cross-State Fault &amp; Math</text>
+  <text x="256" y="237" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" text-anchor="end">6 questions (2/6 → 6/6)</text>
+  <rect x="270" y="204" width="148.5" height="16" rx="4" fill="url(#dlRaw)"/>
+  <text x="426" y="216" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="600">33%</text>
+  <rect x="270" y="224" width="450" height="18" rx="4" fill="url(#dlHarness)"/>
+  <text x="728" y="237" fill="#34d399" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="700">100%</text>
+
+  <!-- Row 4: Federal Rules & Contract Traps (6 Qs): Raw 0% (4px stub) vs Harness 67% (301.5px) -->
+  <text x="256" y="277" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="13" font-weight="600" text-anchor="end">Federal Rules &amp; Contract Traps</text>
+  <text x="256" y="293" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" text-anchor="end">6 questions (0/6 → 4/6)</text>
+  <rect x="270" y="260" width="4" height="16" rx="2" fill="url(#dlRaw)"/>
+  <text x="282" y="272" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="600">0%</text>
+  <rect x="270" y="280" width="301.5" height="18" rx="4" fill="url(#dlHarness)"/>
+  <text x="580" y="293" fill="#34d399" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="700">67% (+67%)</text>
+</svg>

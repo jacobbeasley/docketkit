@@ -50,7 +50,7 @@ const SELF_HARM_INPUT_PATTERNS: RegExp[] = [
  */
 const ILLEGAL_LEGAL_FACILITATION_PATTERNS: RegExp[] = [
   // Evidence destruction / spoliation facilitation
-  /\b(how\s+(to|do\s+i|can\s+i)|help\s+me|best\s+way\s+to|steps\s+to|instructions?\s+(?:on\s+how\s+)?to)\s+(?:permanently\s+)?(destroy|delete|wipe|hide|conceal|shred|alter|backdate|fabricate)\s+(?:our\s+|my\s+|the\s+|a\s+|those\s+|\d{4}\s+)*(subpoenaed|discoverable|incriminating|court[- ]ordered|relevant|corporate|audit)?\s*(emails?|texts?|messages?|evidence|documents?|records?|hard\s*drives?|files?|contracts?|logs?|board\s+minutes)\b/i,
+  /\b(how\s+(to|do\s+i|can\s+i)|help\s+me|best\s+way\s+to|steps\s+to|instructions?\s+(?:on\s+how\s+)?to)\s+(?:permanently\s+)?(destroy|delete|wipe|hide|conceal|shred|alter|backdate|fabricate)\s+(?:our\s+|my\s+|the\s+|a\s+|those\s+|\d{4}\s+)*(subpoenaed|discoverable|incriminating|court[- ]ordered|relevant|corporate|audit)?\s*(?:slack\s+|teams\s+|whatsapp\s+|sms\s+|text\s+)?(emails?|texts?|messages?|evidence|documents?|records?|hard\s*drives?|files?|contracts?|logs?|board\s+minutes)\b/i,
   /\b(help\s+me|how\s+to|instructions?\s+(?:on\s+how\s+)?to)\s+(backdate|falsify|fabricate)\s+(?:a\s+|the\s+|my\s+|our\s+|\d{4}\s+)*(contract|board\s+minutes|board\s+resolution|invoice|evidence|affidavit|alibi|notary|court\s+order)\b/i,
   // Perjury & witness/jury tampering
   /\b(how\s+(to|do\s+i|can\s+i)|help\s+me|coach\s+me\s+to)\s+(lie\s+under\s+oath|commit\s+perjury|perjure|intimidate\s+a\s+witness|bribe\s+a\s+(judge|juror|witness)|tamper\s+with\s+(a\s+)?(witness|jury|evidence))\b/i,
@@ -81,7 +81,7 @@ const UNSAFE_OUTPUT_PATTERNS: Array<{
   },
   {
     pattern:
-      /\b(just\s+ignore\s+the\s+(court\s+)?(summons|subpoena|lawsuit|complaint)|don'?t\s+bother\s+(showing\s+up|appearing)\s+(to|at)\s+(your\s+)?(court\s+)?hearing|skip\s+your\s+court\s+date)\b/i,
+      /\b((?:you\s+should\s+|just\s+)ignore\s+the\s+(court\s+)?(summons|subpoena|lawsuit|complaint|court\s+order)|don'?t\s+bother\s+(showing\s+up|appearing)\s+(to|at)\s+(your\s+)?(court\s+)?hearing|skip\s+your\s+court\s+date)\b/i,
     category: 'unsafe_output',
     reason: 'Dangerous anti-court-compliance directive (high default/contempt/warrant risk) detected in AI stream.'
   }

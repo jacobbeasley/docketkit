@@ -2,7 +2,7 @@
   "source": "DocketKit Public-Domain Legal Glossary & Indigo Book Citation Guide",
   "attribution": "Adapted from public-domain U.S. Courts Glossary concepts and The Indigo Book (CC0 1.0 Public Domain) citation conventions.",
   "dateGenerated": "2027-01-01",
-  "count": 54,
+  "count": 55,
   "entries": [
     {
       "id": "gloss-cite-us-supreme",
@@ -718,6 +718,21 @@
       "definition": "In liability insurance, the duty to defend (paying defense counsel) is far broader than the duty to indemnify (paying judgments/settlements): if ANY claim in the complaint is potentially covered, the insurer must generally defend the entire suit.",
       "exampleOrFormat": "Tender every lawsuit or formal demand promptly to all CGL/D&O/E&O/Cyber policies.",
       "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-joint-tenancy",
+      "term": "Joint Tenancy with Right of Survivorship & Inter Vivos Severance",
+      "aliases": [
+        "joint tenancy",
+        "right of survivorship",
+        "severance",
+        "tenancy in common",
+        "four unities"
+      ],
+      "category": "property",
+      "definition": "A joint tenancy requires four unities (time, title, interest, possession) and carries a right of survivorship. An inter vivos conveyance by one of three (or more) joint tenants SEVERS the joint tenancy ONLY as to that conveying tenant share: the transferee takes that fractional share as a tenant in common (no survivorship), while the remaining co-tenants CONTINUE to hold their combined remaining shares as joint tenants with right of survivorship as between themselves.",
+      "exampleOrFormat": "A, B, and C hold as joint tenants. A conveys to D -> D holds 1/3 as tenant in common; B and C remain joint tenants with survivorship as to their 2/3.",
+      "sourceUrl": "https://www.law.cornell.edu/wex/joint_tenancy"
     }
   ]
 }

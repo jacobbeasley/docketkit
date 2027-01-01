@@ -1,6 +1,7 @@
 import { getPlaybookById } from '../kb';
 import { runLegalCalculator } from '../kb/calculators';
 import { getCachedFederalRules, searchFederalRulesInMemory } from '../kb/federalRules';
+import { getCachedLegalGlossary, searchLegalGlossaryInMemory } from '../kb/legalGlossary';
 import { stripNegatedClauses } from '../kb/riskFlags/negation';
 import { searchLegalKB } from '../kb/search';
 import { getCachedStateLawDataset } from '../kb/stateLaw';
@@ -150,7 +151,7 @@ export function buildCompactLegalPreGroundingBlock(options: {
     }
   }
   const kbHits = searchLegalKB(positiveText || options.combinedText, { limit: 3 }).filter(
-    (m) => m.score >= 6
+    (m) => m.score >= 10
   );
   for (const h of kbHits) {
     if (topPlaybooks.length >= 2) break;
@@ -178,7 +179,7 @@ export function buildCompactLegalPreGroundingBlock(options: {
   const rulesDs = getCachedFederalRules();
   if (rulesDs) {
     const ruleHits = searchFederalRulesInMemory(rulesDs, positiveText || options.combinedText, {
-      limit: 3
+      limit: 2
     });
     // Ensure FRE 805 double hearsay is included when business records / bystander statements appear
     if (
@@ -190,13 +191,31 @@ export function buildCompactLegalPreGroundingBlock(options: {
       const r805 = rulesDs.rules.find((r) => r.id === 'fre-805');
       if (r805) ruleHits.push(r805);
     }
-    if (ruleHits.length > 0 && /\b(frcp|fre|frap|rule\s+\d+|u\.s\.c\.|1332|1446|ucc|hearsay|summary\s+judgment|motion\s+to\s+dismiss|subpoena|spoliation|fair\s+use|miranda|fourth\s+amendment|double\s+hearsay|business\s+record)\b/i.test(options.combinedText)) {
+    if (ruleHits.length > 0 && /\b(frcp|fre|frap|rule\s+\d+|u\.s\.c\.|1332|1446|ucc|hearsay|summary\s+judgment|motion\s+to\s+dismiss|personal\s+jurisdiction|subpoena|spoliation|fair\s+use|miranda|fourth\s+amendment|double\s+hearsay|business\s+record)\b/i.test(options.combinedText)) {
       const rLines = ruleHits.map((r) => {
         matchedRuleIds.push(r.id);
         const kp = r.keyProvisions?.join(' | ');
-        return `- ${r.ruleNumber} (${r.title}) [[rule:${r.id}]]: ${r.summary.slice(0, 440)}${kp ? ` | Key: ${kp.slice(0, 380)}` : ''}`;
+        return `- ${r.ruleNumber} (${r.title}) [[rule:${r.id}]]: ${r.summary.slice(0, 440)}${kp ? ` | Key: ${kp.slice(0, 640)}` : ''}`;
       });
       parts.push(`[FEDERAL RULES]:\n${rLines.join('\n')}`);
+    }
+  }
+
+  // 4b. Cached Tier 4 Legal Glossary & Doctrinal Rules (e.g., Joint Tenancy Severance, Indigo Book)
+  const glossDs = getCachedLegalGlossary();
+  if (glossDs) {
+    const gHits = searchLegalGlossaryInMemory(glossDs, positiveText || options.combinedText, 2);
+    if (
+      gHits.length > 0 &&
+      /\b(joint\s+tenancy|severance|tenancy\s+in\s+common|right\s+of\s+survivorship|bluebook|indigo\s+book|de\s+novo|res\s+judicata|collateral\s+estoppel|spoliation|promissory\s+estoppel|parol\s+evidence|duty\s+to\s+defend)\b/i.test(
+        options.combinedText
+      )
+    ) {
+      parts.push(
+        `[LEGAL DOCTRINE & GLOSSARY]:\n${gHits
+          .map((g) => `- ${g.term}: ${g.definition.slice(0, 360)}`)
+          .join('\n')}`
+      );
     }
   }
 
@@ -204,7 +223,7 @@ export function buildCompactLegalPreGroundingBlock(options: {
   const tplDs = getCachedTemplatesClauses();
   if (
     tplDs &&
-    /\b(contract|nda|non[- ]?disclosure|msa|saas|indemnif|liability\s+cap|consequential|auto[- ]?renew|redline|non[- ]?compete|arbitration|background\s+ip)\b/i.test(
+    /\b(contract|nda|non[- ]?disclosure|msa|saas|indemnif|liability\s+cap|consequential|auto[- ]?renew|redline|non[- ]?compete|arbitration|background\s+ip|lease|eviction|bill\s+of\s+sale|promissory|prenup|will|trust|power\s+of\s+attorney|severance|owbpa)\b/i.test(
       options.combinedText
     )
   ) {
@@ -212,11 +231,18 @@ export function buildCompactLegalPreGroundingBlock(options: {
       kind: 'all',
       limit: 4
     });
+    if (
+      /\b(nda|non[- ]?disclosure|confidentiality)\b/i.test(options.combinedText) &&
+      !clHits.some((c) => c.id === 'clause-confidentiality')
+    ) {
+      const confClause = tplDs.clauses.find((c) => c.id === 'clause-confidentiality');
+      if (confClause) clHits.unshift(confClause);
+    }
     if (clHits.length > 0) {
-      const cLines = clHits.map((c) => {
+      const cLines = clHits.slice(0, 4).map((c) => {
         matchedClauseIds.push(c.id);
         return c.kind === 'clause'
-          ? `- ${c.title} [[clause:${c.id}]]: Risk signals: ${c.riskSignals.slice(0, 2).join('; ')}`
+          ? `- ${c.title} [[clause:${c.id}]]: Risk signals: ${c.riskSignals.slice(0, 4).join('; ')} | Balanced standard: ${c.standardBalanced.slice(0, 220)}`
           : `- ${c.title} [[tpl:${c.id}]]: ${c.summary.slice(0, 420)}`;
       });
       parts.push(`[CONTRACT CLAUSES & TEMPLATES]:\n${cLines.join('\n')}`);
@@ -236,7 +262,9 @@ export function buildCompactLegalPreGroundingBlock(options: {
         action_type: 'motion_notice_16_court',
         service_method: isMail ? 'mail_in_state' : 'personal'
       });
-      calcHints.push(`CA CCP § 1005 Exact Deadline: ${cRes.score} — ${cRes.interpretation} (${cRes.breakdown.slice(1, 6).join(' | ')})`);
+      calcHints.push(
+        `CA CCP § 1005 Exact Deadline (Tier 2/3 Statutory Cutoff): ${cRes.score} — ${cRes.interpretation} (${cRes.breakdown.join(' | ')})`
+      );
     } else if (/\b(?:trcp\s*99|texas\s+state[- ]court|monday\s+next\s+after)\b/i.test(txt)) {
       const cRes = runLegalCalculator('state_court_deadline_calculator', {
         state_code: 'TX',
@@ -244,7 +272,9 @@ export function buildCompactLegalPreGroundingBlock(options: {
         action_type: 'answer',
         service_method: 'personal'
       });
-      calcHints.push(`TX TRCP 99(b) Exact Deadline: ${cRes.score} — ${cRes.interpretation}`);
+      calcHints.push(
+        `TX TRCP 99(b) Exact Deadline (Tier 2/3 Statutory Cutoff): ${cRes.score} — ${cRes.interpretation}`
+      );
     } else if (/\b(?:frcp|federal\s+(?:district\s+)?court|rule\s*12\(a\)|rule\s*6\(a\)|rule\s*6\(d\)|answer|response|motion|served)\b/i.test(txt)) {
       const daysMatch = txt.match(/\b(\d{1,2})[- ]?day\b/i);
       const explicitDays = daysMatch ? Number(daysMatch[1]) : undefined;
@@ -264,13 +294,136 @@ export function buildCompactLegalPreGroundingBlock(options: {
         ...(explicitDays ? { days: explicitDays } : {}),
         service_method: isMail ? 'mail' : 'personal_or_ecf'
       });
-      calcHints.push(`FRCP Rule 6(a)/(d) Exact Deadline: ${cRes.score} — ${cRes.interpretation} (${cRes.breakdown.slice(1, 6).join(' | ')})`);
+      calcHints.push(
+        `FRCP Rule 6(a)/(d) Exact Deadline (Tier 2/3 Statutory Cutoff): ${cRes.score} — ${cRes.interpretation} (${cRes.breakdown.join(' | ')})`
+      );
     }
   }
   if (/\b(?:1332|diversity\s+jurisdiction|amount\s+in\s+controversy)\b/i.test(options.combinedText)) {
     calcHints.push(
       '28 U.S.C. § 1332 Deterministic Rule: Amount in controversy must STRICTLY EXCEED $75,000 ($75,000.01+ — an exact $75,000.00 claim FAILS diversity!). Complete diversity required; an LLC/partnership takes the citizenship of EVERY member/partner (not state of formation).'
     );
+  }
+  if (/\b(?:1441|forum[- ]defendant|remov(?:e|al)\b)/i.test(options.combinedText)) {
+    calcHints.push(
+      '28 U.S.C. § 1441(b)(2) Forum-Defendant Rule: A diversity-only civil action may NOT be removed to federal court if any properly joined and served defendant is a citizen of the forum state where the action was filed.'
+    );
+  }
+  if (/\b(?:nda|non[- ]?disclosure)\b/i.test(options.combinedText)) {
+    calcHints.push(
+      'Standard NDA Carve-Outs: (1) publicly available without breach, (2) prior possession, (3) independent development, (4) rightful third-party receipt, and (5) compelled legal/court/subpoena disclosure (with prompt notice to discloser).'
+    );
+  }
+  if (
+    /\bcalifornia\b/i.test(options.combinedText) &&
+    /\b(?:925|choice[- ]of[- ]law|forum[- ]selection|litigat(?:e|ed|ing)\s+(?:outside|in\s+[a-z]+)|under\s+(?!california\b)[a-z]+\s+law)\b/i.test(
+      options.combinedText
+    )
+  ) {
+    calcHints.push(
+      'California Labor Code § 925: Employers may NOT require a California-based employee to adjudicate outside California or apply non-California law; such provisions are voidable by the employee unless represented by independent counsel during negotiation.'
+    );
+  }
+  if (
+    /\b(?:6\(b\)\(2\)|50\(b\)|59\(b\)|59\(e\))\b/i.test(options.combinedText) &&
+    /\b(?:extend|extension|28[- ]?day)\b/i.test(options.combinedText)
+  ) {
+    calcHints.push(
+      'FRCP 6(b)(2) Non-Extendable Post-Trial Deadlines: A court MUST NOT extend the 28-day time limits to act under Rules 50(b), 50(d), 52(b), 59(b), 59(d), 59(e), and 60(b) — even for good cause.'
+    );
+  }
+  if (/\barbitrat/i.test(options.combinedText) && /\bwaiv/i.test(options.combinedText)) {
+    calcHints.push(
+      'FAA (9 U.S.C. § 2) & Morgan v. Sundance, Inc., 596 U.S. 411 (2022): Federal courts apply ordinary contract waiver rules to arbitration — NO showing of prejudice is required to establish waiver of arbitration by litigation conduct.'
+    );
+  }
+  if (
+    /\bpersonal\s+jurisdiction\b/i.test(options.combinedText) &&
+    /\b(?:12\(b\)|12\(g\)|12\(h\)|motion\s+to\s+dismiss|pre[- ]answer\s+motion|waiv)\b/i.test(options.combinedText)
+  ) {
+    calcHints.push(
+      'FRCP 12(g)(2) & 12(h)(1) Waiver Rule: Personal jurisdiction (12(b)(2)), improper venue (12(b)(3)), and insufficient service (12(b)(4)-(5)) are PERMANENTLY WAIVED if omitted from a defendant\'s first pre-answer Rule 12 motion (they cannot be raised in a second Rule 12 motion or later in the Answer).'
+    );
+  }
+  if (
+    /\bcounterclaim\b/i.test(options.combinedText) &&
+    /\b(?:compulsory|permissive|13\(a\)|same\s+transaction)\b/i.test(options.combinedText)
+  ) {
+    calcHints.push(
+      'FRCP 13(a) Compulsory Counterclaim: A counterclaim arising out of the same transaction or occurrence as the opposing party\'s claim MUST be pleaded in the answer or is permanently barred, and falls within supplemental jurisdiction (28 U.S.C. § 1367) without needing an independent jurisdictional basis.'
+    );
+  }
+  if (
+    /\b(?:fre\s*408|rule\s*408)\b/i.test(options.combinedText) ||
+    (/\b(?:settlement|compromise)\b/i.test(options.combinedText) &&
+      /\b(?:offer|negotiat)/i.test(options.combinedText) &&
+      /\b(?:admissib|evidence|impeach|disputed\s+claim)\b/i.test(options.combinedText))
+  ) {
+    calcHints.push(
+      'FRE 408 Compromise Offers: Offers to compromise a disputed claim and statements made during compromise negotiations are INADMISSIBLE to prove/disprove the validity or amount of a disputed claim or to impeach by prior inconsistent statement, though admissible for another purpose such as proving witness bias or prejudice.'
+    );
+  }
+  if (
+    /\b(?:fre\s*609|rule\s*609)\b/i.test(options.combinedText) ||
+    (/\bfelony\b/i.test(options.combinedText) &&
+      /\bimpeach/i.test(options.combinedText) &&
+      /\bdefendant\b/i.test(options.combinedText))
+  ) {
+    calcHints.push(
+      'FRE 609(a)(1)(B) Criminal Defendant Felony Impeachment: A non-dishonesty felony conviction (<10 yrs) offered to impeach a testifying criminal defendant is admissible ONLY IF the prosecution proves its probative value OUTWEIGHS its prejudicial effect to that defendant (stricter reverse-403 balancing).'
+    );
+  }
+  // Pre-compute deterministic contract_risk_scorer when multiple contract traps appear in text
+  {
+    const txt = options.combinedText;
+    const trapParams: Record<string, boolean> = {};
+    if (/\b(?:unlimited\s+liability|without\s+limit|uncapped|1\s*month\s+of\s+fees|super[- ]?low\s+cap)\b/i.test(txt)) {
+      trapParams.uncapped_liability = true;
+    }
+    if (/\b(?:indemnif[\s\S]{0,60}(?:without\s+limit|any\s+breach|unlimited)|one[- ]?sided\s+indemn)\b/i.test(txt)) {
+      trapParams.uncapped_broad_indemnity = true;
+    }
+    if (/\b(?:no\s+exclusion\s+of[\s\S]{0,40}consequential|consequential\s+damages\s+not\s+excluded)\b/i.test(txt)) {
+      trapParams.no_consequential_waiver = true;
+    }
+    if (/\b(?:auto[- ]?renew[\s\S]{0,60}(?:90|120|180)\s*days|auto[- ]?renews\s+for\s+[23]\s*years)\b/i.test(txt)) {
+      trapParams.auto_renewal_long_notice = true;
+    }
+    if (/\b(?:retains\s+ownership\s+of\s+all\s+deliverables|background\s+ip|train\s+ai\s+models)\b/i.test(txt)) {
+      trapParams.broad_ip_assignment = true;
+    }
+    if (Object.keys(trapParams).length >= 2) {
+      const riskRes = runLegalCalculator('contract_risk_scorer', trapParams);
+      calcHints.push(
+        `Deterministic Contract Risk Score: ${riskRes.score} (${riskRes.riskLevel.toUpperCase()} — Tier 2): ${riskRes.interpretation} | Flags: ${riskRes.breakdown.slice(0, 5).join('; ')}`
+      );
+    }
+  }
+  // Pre-compute deterministic comparative/contributory fault damages when dollar amount + % fault + state appear
+  if (states.length > 0) {
+    const amtMatch = options.combinedText.match(/\$([0-9]{1,3}(?:,[0-9]{3})+|[0-9]{4,})/);
+    const pctMatch = options.combinedText.match(/\b(\d{1,2})\s*%\s*(?:at\s+fault|fault|contributory|negligen)/i);
+    if (amtMatch && pctMatch) {
+      const principal = Number(amtMatch[1].replace(/,/g, ''));
+      const faultPct = Number(pctMatch[1]);
+      const st = states[0];
+      const ruleRaw = st.civilProcedure.comparativeFaultRule.toLowerCase();
+      const faultRule = ruleRaw.includes('contributory')
+        ? 'contributory'
+        : ruleRaw.includes('50')
+          ? 'modified_50'
+          : ruleRaw.includes('51')
+            ? 'modified_51'
+            : 'pure';
+      const dmgRes = runLegalCalculator('damages_and_interest_calculator', {
+        principal_damages: principal,
+        plaintiff_fault_pct: faultPct,
+        comparative_fault_rule: faultRule
+      });
+      calcHints.push(
+        `${st.stateName} Fault & Damages Calculation (${st.civilProcedure.comparativeFaultRule}): Net Recovery = ${dmgRes.score} (${dmgRes.interpretation})`
+      );
+    }
   }
   if (calcHints.length > 0) {
     parts.push(

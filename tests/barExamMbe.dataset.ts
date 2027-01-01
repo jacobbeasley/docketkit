@@ -9,6 +9,10 @@
  * deterministic pre-grounding & 5-tier Legal Knowledge Base harness.
  */
 
+import { MBE_EXPANDED_CIVIL_CONST_CONTRACTS } from './mbeExpandedCivilConstContracts';
+import { MBE_EXPANDED_CRIM_EVID } from './mbeExpandedCrimEvid';
+import { MBE_EXPANDED_PROP_TORTS } from './mbeExpandedPropTorts';
+
 export type MbeSubject =
   | 'Civil Procedure'
   | 'Constitutional Law'
@@ -780,5 +784,8 @@ export const MBE_QUESTIONS: MbeQuestion[] = [
     },
     correctAnswer: 'B',
     ruleBasis: 'Res Ipsa Loquitur (Byrne v. Boadle): permits jury inference of breach when event ordinarily implies negligence and instrumentality was in defendant’s control.'
-  }
+  },
+  ...MBE_EXPANDED_CIVIL_CONST_CONTRACTS,
+  ...MBE_EXPANDED_CRIM_EVID,
+  ...MBE_EXPANDED_PROP_TORTS
 ];
