@@ -14,6 +14,7 @@
  * (Published Case Law Opinions + Federal RECAP Dockets) and official .gov deep-links.
  */
 
+import type { ChatSession } from '../types/ai';
 import type { ProjectDocument, StateLawProfile } from '../types/legal';
 import { searchCourtListenerRecapDockets, type RecapDocketHit } from '../utils/recapSearch';
 import { loadFederalRulesDataset, searchFederalRulesInMemory } from './federalRules';
@@ -40,6 +41,7 @@ export type UnifiedSourceKind =
   | 'glossary'
   | 'skill'
   | 'vault_doc'
+  | 'chat_message'
   | 'case_law'
   | 'recap_docket';
 
@@ -62,6 +64,8 @@ export interface UnifiedSearchHit {
     glossaryId?: string;
     docId?: string;
     pageNumber?: number;
+    sessionId?: string;
+    messageId?: string;
   };
 }
 
@@ -182,6 +186,7 @@ export async function searchAllLocalLegalSources(params: {
   stateCode?: string;
   kinds?: UnifiedSourceKind[];
   vaultDocuments?: ProjectDocument[];
+  chatSessions?: ChatSession[];
   limitPerKind?: number;
 }): Promise<UnifiedLegalSearchResult> {
   const started = performance.now();
@@ -359,6 +364,57 @@ export async function searchAllLocalLegalSources(params: {
         navTarget: { docId: v.docId, pageNumber: v.pageNumber }
       });
     }
+  }
+
+  // 8. Active Project Chat Threads & Messages
+  if ((!allowed || allowed.has('chat_message')) && params.chatSessions && params.chatSessions.length > 0) {
+    const qLow = q.toLowerCase();
+    const terms = qLow.split(/\s+/).filter((t) => t.length >= 2);
+    const chatMatches: UnifiedSearchHit[] = [];
+
+    for (const sess of params.chatSessions) {
+      const titleLow = sess.title.toLowerCase();
+      for (const msg of sess.messages) {
+        if (msg.role !== 'user' && msg.role !== 'assistant') continue;
+        const body = msg.content || '';
+        const bodyLow = body.toLowerCase();
+        const combined = `${titleLow} ${bodyLow}`;
+
+        const exactMatch = bodyLow.includes(qLow) || titleLow.includes(qLow);
+        const matchedTerms = terms.filter((t) => combined.includes(t));
+        if (!exactMatch && matchedTerms.length === 0) continue;
+
+        let score = matchedTerms.length * 6;
+        if (exactMatch) score += 22;
+        if (titleLow.includes(qLow)) score += 10;
+
+        // Build centered snippet around first matching term or exact query
+        const needle = exactMatch && bodyLow.includes(qLow) ? qLow : (matchedTerms[0] ?? qLow);
+        const pos = bodyLow.indexOf(needle);
+        let snippet = body.replace(/\s+/g, ' ').trim();
+        if (pos >= 0 && snippet.length > 260) {
+          const start = Math.max(0, pos - 90);
+          const end = Math.min(body.length, pos + 190);
+          snippet = `${start > 0 ? '…' : ''}${body.slice(start, end).replace(/\s+/g, ' ').trim()}${end < body.length ? '…' : ''}`;
+        }
+
+        const roleLabel = msg.role === 'user' ? 'You' : 'AI';
+        const dateLabel = msg.createdAt ? msg.createdAt.slice(0, 10) : '';
+        chatMatches.push({
+          id: `chat:${sess.id}:${msg.id}`,
+          kind: 'chat_message',
+          badgeLabel: `Project Chat · ${roleLabel}`,
+          title: sess.title,
+          subtitle: `${roleLabel} message${dateLabel ? ` · ${dateLabel}` : ''}`,
+          snippet,
+          score: 20 + score,
+          navTarget: { sessionId: sess.id, messageId: msg.id }
+        });
+      }
+    }
+
+    chatMatches.sort((a, b) => b.score - a.score);
+    hits.push(...chatMatches.slice(0, perKind * 2));
   }
 
   // Apply boolean exclusions & exact phrase boosts

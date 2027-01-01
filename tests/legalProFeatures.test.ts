@@ -642,4 +642,46 @@ describe('PII Redactor, AES-256 Encrypted Backup, RECAP Docket Search, Depositio
     });
     expect(seenAuth).toBe('Token recap-token-456');
   });
+
+  it('searches current project chat threads when chatSessions are passed and supports chat-only scope', async () => {
+    const res = await searchAllLocalLegalSources({
+      query: 'arbitration carveout',
+      kinds: ['chat_message'],
+      chatSessions: [
+        {
+          id: 'sess_1',
+          title: 'MSA Redline Strategy',
+          autoTitled: true,
+          projectId: 'proj_1',
+          includeProjectContext: true,
+          createdAt: '2026-01-01T00:00:00Z',
+          updatedAt: '2026-01-01T00:00:00Z',
+          messages: [
+            {
+              id: 'm1',
+              role: 'user',
+              content: 'Can we add an IP injunctive relief arbitration carveout to Section 12?',
+              createdAt: '2026-01-01T00:01:00Z'
+            }
+          ],
+          riskAlerts: [],
+          workbench: {
+            workflowPhase: 'analyze',
+            citedKbIds: [],
+            citedRuleIds: [],
+            citedStateCodes: [],
+            citedTemplateIds: [],
+            citedDocIds: [],
+            citedWebRefs: [],
+            linkedArtifactIds: [],
+            nextActions: []
+          } as any
+        }
+      ]
+    });
+    expect(res.totalLocalHits).toBe(1);
+    expect(res.hits[0].kind).toBe('chat_message');
+    expect(res.hits[0].navTarget?.sessionId).toBe('sess_1');
+    expect(res.hits[0].snippet).toContain('arbitration carveout');
+  });
 });

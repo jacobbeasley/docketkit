@@ -13,14 +13,35 @@
   } from '../../lib/kb/unifiedSearch';
   import { appState } from '../../lib/stores/appState.svelte';
   import { projectsStore } from '../../lib/stores/projects.svelte';
+  import { sessionsStore } from '../../lib/stores/sessions.svelte';
   import { settingsStore } from '../../lib/stores/settings.svelte';
   import type { ProjectDocument, StateLawProfile } from '../../lib/types/legal';
 
+  type SearchScope = 'all' | 'library' | 'chats' | 'vault';
+
+  const LIBRARY_KINDS: UnifiedSourceKind[] = [
+    'playbook',
+    'state_law',
+    'federal_rule',
+    'template',
+    'clause',
+    'glossary',
+    'skill'
+  ];
+
   let query = $state('');
+  let searchScope = $state<SearchScope>('all');
   let selectedState = $state('');
   let activeFilter = $state<'all' | UnifiedSourceKind>('all');
   let states = $state<StateLawProfile[]>([]);
   let vaultDocs = $state<ProjectDocument[]>([]);
+
+  let activeProject = $derived(projectsStore.activeProject);
+  let projectSessions = $derived(
+    sessionsStore.sessions.filter(
+      (s) => !activeProject || s.projectId === activeProject.id || !s.projectId
+    )
+  );
 
   let localResult = $state<UnifiedLegalSearchResult | null>(null);
   let searchingLocal = $state(false);
@@ -65,12 +86,23 @@
     }
     searchingLocal = true;
     try {
+      const kinds: UnifiedSourceKind[] | undefined =
+        searchScope === 'library'
+          ? LIBRARY_KINDS
+          : searchScope === 'chats'
+            ? ['chat_message']
+            : searchScope === 'vault'
+              ? ['vault_doc']
+              : undefined;
       localResult = await searchAllLocalLegalSources({
         query: q,
         stateCode: selectedState || undefined,
+        kinds,
         vaultDocuments: vaultDocs,
+        chatSessions: projectSessions,
         limitPerKind: 6
       });
+      activeFilter = 'all';
     } finally {
       searchingLocal = false;
     }
@@ -127,6 +159,9 @@
       appState.openLibrarySkills();
     } else if (hit.kind === 'vault_doc' && nav?.docId) {
       appState.openProjectVaultDoc(nav.docId, nav.pageNumber || 1);
+    } else if (hit.kind === 'chat_message' && nav?.sessionId) {
+      sessionsStore.selectSession(nav.sessionId);
+      appState.setTab('workspace');
     }
   }
 
@@ -164,18 +199,71 @@
 <div class="hub-root">
   <div class="hub-hero">
     <div>
-      <h3>🔎 Unified Legal Research Hub (KB + Vault + Live Primary Authority)</h3>
+      <h3>🔎 Unified Legal Research &amp; Project Chat Search</h3>
       <p class="muted">
-        Search all <strong>5 Legal KB Tiers</strong> (44 Playbooks, 51 States + D.C., 64 Federal Rules, 46×51 Contract Templates, 54 Glossary Rules, 11 Skills) + your <strong>Project Discovery Vault ({vaultDocs.length} docs)</strong> in &lt;10 ms, plus live <strong>CourtListener Case Law &amp; RECAP Dockets</strong>. Supports <code>"exact phrase"</code>, <code>-exclude</code>, and <code>state:CA</code>.
+        Search the <strong>5-Tier Legal Library</strong>, your <strong>Project Chats ({projectSessions.length} threads)</strong> for <strong>{activeProject?.name || 'Active Project'}</strong>, or <strong>Discovery Vault ({vaultDocs.length} docs)</strong> in &lt;10 ms — plus optional live CourtListener Case Law &amp; RECAP Dockets.
       </p>
     </div>
+  </div>
+
+  <div class="scope-bar" role="tablist" aria-label="Search scope">
+    <button
+      type="button"
+      role="tab"
+      aria-selected={searchScope === 'all'}
+      class={['scope-btn', searchScope === 'all' && 'active']}
+      onclick={() => {
+        searchScope = 'all';
+        void runLocalOmnisearch();
+      }}
+    >
+      🔎 All Sources
+    </button>
+    <button
+      type="button"
+      role="tab"
+      aria-selected={searchScope === 'library'}
+      class={['scope-btn', searchScope === 'library' && 'active']}
+      onclick={() => {
+        searchScope = 'library';
+        void runLocalOmnisearch();
+      }}
+    >
+      📚 Legal Library
+    </button>
+    <button
+      type="button"
+      role="tab"
+      aria-selected={searchScope === 'chats'}
+      class={['scope-btn', searchScope === 'chats' && 'active']}
+      onclick={() => {
+        searchScope = 'chats';
+        void runLocalOmnisearch();
+      }}
+    >
+      💬 Project Chats ({projectSessions.length})
+    </button>
+    <button
+      type="button"
+      role="tab"
+      aria-selected={searchScope === 'vault'}
+      class={['scope-btn', searchScope === 'vault' && 'active']}
+      onclick={() => {
+        searchScope = 'vault';
+        void runLocalOmnisearch();
+      }}
+    >
+      📂 Project Vault ({vaultDocs.length})
+    </button>
   </div>
 
   <div class="omnibox-row">
     <input
       bind:this={searchInputEl}
       class="field-input omni-input"
-      placeholder='Search cases, rules, statutes, 51 states, templates, or Vault exhibits (e.g., "summary judgment", state:TX non-compete, FRE 805)...'
+      placeholder={searchScope === 'chats'
+        ? `Search your chat threads in "${activeProject?.name || 'current project'}"...`
+        : 'Search Legal Library, Project Chats, or Vault exhibits (e.g., "summary judgment", state:TX non-compete, FRE 805)...'}
       bind:value={query}
       oninput={handleQueryInput}
       onkeydown={(e) => e.key === 'Enter' && void runLocalOmnisearch()}
@@ -236,6 +324,11 @@
         <button type="button" class={['chip', activeFilter === 'all' && 'active']} onclick={() => (activeFilter = 'all')}>
           All Local ({localResult.totalLocalHits})
         </button>
+        {#if localResult.countsByKind.chat_message}
+          <button type="button" class={['chip', activeFilter === 'chat_message' && 'active']} onclick={() => (activeFilter = 'chat_message')}>
+            💬 Chats ({localResult.countsByKind.chat_message})
+          </button>
+        {/if}
         {#if localResult.countsByKind.vault_doc}
           <button type="button" class={['chip', activeFilter === 'vault_doc' && 'active']} onclick={() => (activeFilter = 'vault_doc')}>
             📂 Vault ({localResult.countsByKind.vault_doc})
@@ -293,7 +386,7 @@
       {#each visibleHits as hit (hit.id)}
         <div class="res-card">
           <div class="res-top">
-            <span class={['badge', hit.kind === 'vault_doc' ? 'badge-gold' : 'badge-brand']}>
+            <span class={['badge', hit.kind === 'vault_doc' ? 'badge-gold' : hit.kind === 'chat_message' ? 'tier-5' : 'badge-brand']}>
               {hit.badgeLabel}
             </span>
             <div class="res-btns">
@@ -381,6 +474,41 @@
     flex-wrap: wrap;
     gap: 8px;
     align-items: center;
+  }
+
+  .scope-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    border-bottom: 1px solid var(--border-subtle);
+    margin-bottom: 4px;
+  }
+
+  .scope-btn {
+    min-height: 34px;
+    padding: 6px 12px;
+    border: 1px solid transparent;
+    border-bottom: 2.5px solid transparent;
+    border-radius: 7px 7px 0 0;
+    margin-bottom: -1px;
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .scope-btn:hover {
+    color: var(--text-primary);
+    background: var(--bg-subtle);
+  }
+
+  .scope-btn.active {
+    background: var(--bg-surface);
+    color: var(--brand);
+    font-weight: 700;
+    border-color: var(--border-subtle);
+    border-bottom: 2.5px solid var(--brand);
   }
 
   .omni-input { flex: 1; min-width: 240px; font-size: 0.92rem; }
