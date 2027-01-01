@@ -207,16 +207,19 @@ export function buildStateContractOverlay(
   }
 
   if (hooks.includes('estate_witness_notary')) {
+    const isWillOrTrust = /\b(?:will|trust|testament)\b/i.test(`${template.id} ${template.title}`);
     const extra =
       stCode === 'LA'
-        ? 'Louisiana follows Civil Law notarial testament and forced-heirship rules (La. Civ. Code art. 1577) — consult a Louisiana notary/attorney before execution.'
+        ? isWillOrTrust
+          ? 'Louisiana follows Civil Law notarial testament and forced-heirship rules (La. Civ. Code art. 1577) — consult a Louisiana notary/attorney before execution.'
+          : 'Execute in Louisiana authentic-act form before a Louisiana Notary Public and two (2) disinterested adult witnesses (La. Civ. Code art. 1833).'
         : stCode === 'VT'
           ? 'Verify Vermont witness execution requirements (14 V.S.A. § 5 — 2+ credible witnesses).'
           : `Execute before at least two (2) disinterested adult witnesses and a commissioned ${state.stateName} Notary Public (self-proving affidavit / acknowledgment) where required by ${state.stateName} statute.`;
     alerts.push(`${state.stateName} Execution / Formalities: ${extra}`);
     clauses.push(
       `### ${state.stateName} Execution, Witness & Notarization Formalities\n` +
-        `${extra} Deeds affecting real property must be notarized and recorded in the County Recorder / Land Records office where the real property is located.`
+        `${extra}${isWillOrTrust ? '' : ' Where recording in public land records is required, ensure county/parish margin and notary acknowledgment compliance.'}`
     );
   }
 
@@ -358,7 +361,19 @@ export function assembleStateSpecificContract(
   const { alerts, addendumMarkdown } = buildStateContractOverlay(template, state);
 
   const renderedMarkdown = `${baseRendered.trimEnd()}\n\n---\n\n${addendumMarkdown}\n`;
-  const lintReport = lintContractDraft(renderedMarkdown);
+  const isNonContractDoc =
+    ['litigation_brief', 'discovery', 'correspondence', 'compliance'].includes(template.category) ||
+    /(?:notice|checklist|application|itemization|deed|will|poa|consent|note|bylaws|severance-checklist)/i.test(
+      template.id
+    );
+  const lintReport = lintContractDraft(renderedMarkdown, {
+    isNonContractDoc,
+    ignoredTerms: [
+      ...Object.values(mergedValues),
+      template.title,
+      state.stateName
+    ]
+  });
 
   return {
     templateId: template.id,

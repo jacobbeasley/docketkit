@@ -707,6 +707,7 @@
     "summary": "Comprehensive residential real estate purchase and sale agreement for buyer-seller transactions (including For Sale By Owner deals). Covers property and legal description, purchase price, earnest money escrow, financing/inspection/appraisal contingencies, marketable title, closing costs, prorations, and default remedies.",
     "stateClauseHooks": [
       "governing_law",
+      "real_estate_disclosure_closing",
       "consumer_udap"
     ],
     "notarizationOrWitnessNote": "Purchase agreements generally do not require notarization to be binding, though the resulting deed at closing must be notarized and recorded. Many states require specific attorney-review periods or state-promulgated disclosure addenda.",
@@ -852,7 +853,7 @@
     "summary": "Conveyance instrument transferring whatever ownership interest the Grantor currently holds in a parcel of real property to the Grantee, without any warranties or covenants of title. Includes parcel APN, legal description, consideration recital, no-warranty disclaimer, preparer/tax-billing block, and a Notary Acknowledgment for county recording.",
     "stateClauseHooks": [
       "governing_law",
-      "estate_witness_notary"
+      "real_estate_deed_recording"
     ],
     "notarizationOrWitnessNote": "REQUIRED FOR RECORDING: A Quitclaim Deed must be signed by the Grantor before a licensed Notary Public (and in states such as Florida, Georgia, Connecticut, Louisiana, and South Carolina, also before two subscribing witnesses) and recorded with the County Recorder / Register of Deeds. Verify county margin, font-size, and transfer-tax declaration rules before recording.",
     "variables": [

@@ -82,7 +82,18 @@ const COMMON_CAPITALIZED_EXCLUSIONS = new Set([
   'Parties'
 ]);
 
-export function lintContractDraft(markdown: string): ContractLintReport {
+const NON_LEGAL_TERM_PATTERN =
+  /\b(?:Code|Stat|Act|Law|Rev|Art|Title|Rule|Chapter|Regulation|Amendment|Constitution|Circuit|Court|Department|Agency|Bureau|Board|Commission|Office|Council|District|County|Parish|City|Town|State|Commonwealth|Public|Notary|Uniform|Commercial|Internal|Revenue|Federal|National|American|United|North|South|East|West|New|Rhode|District|Santa|San|Los|Las|Fort|Mount|Saint|St|Inc|Corp|LLC|LLP|LP|Ltd|Holdings|Properties|Management|Realty|Group|Partners|Trust|Systems|Analytics|Solutions|Enterprises|Rentals|Lane|Street|Ave|Road|Blvd|Drive|Suite|Floor|Survey)\b/;
+
+export interface ContractLintOptions {
+  isNonContractDoc?: boolean;
+  ignoredTerms?: string[];
+}
+
+export function lintContractDraft(
+  markdown: string,
+  options?: ContractLintOptions
+): ContractLintReport {
   const issues: ContractLintIssue[] = [];
   const text = markdown || '';
 
@@ -146,7 +157,7 @@ export function lintContractDraft(markdown: string): ContractLintReport {
   const definedTerms = new Set<string>();
   const defPatterns = [
     /[“"](?:\*\*)?([A-Z][A-Za-z0-9\s-]{2,36}?)(?:\*\*)?[”"]\s*(?:means|shall\s+mean|refers\s+to|has\s+the\s+meaning)/g,
-    /\(\s*(?:the\s+|each\s+a\s+|collectively,?\s+the\s+)?[“"](?:\*\*)?([A-Z][A-Za-z0-9\s-]{2,36}?)(?:\*\*)?[”"]\s*\)/g
+    /\(\s*(?:the\s+|this\s+|my\s+|a\s+|an\s+|each\s+a\s+|collectively,?\s+the\s+|hereinafter\s+(?:referred\s+to\s+as\s+)?)?[“"](?:\*\*)?([A-Z][A-Za-z0-9\s-]{2,36}?)(?:\*\*)?[”"]\s*\)/g
   ];
   for (const rx of defPatterns) {
     for (const m of text.matchAll(rx)) {
@@ -158,6 +169,9 @@ export function lintContractDraft(markdown: string): ContractLintReport {
   }
 
   // Detect capitalized multi-word legal terms used >= 2 times mid-sentence but never defined
+  const ignoredLower = (options?.ignoredTerms ?? [])
+    .map((s) => s.trim().toLowerCase())
+    .filter((s) => s.length >= 2);
   const candidateCounts = new Map<string, number>();
   const bodyLines = text
     .split('\n')
@@ -167,6 +181,9 @@ export function lintContractDraft(markdown: string): ContractLintReport {
       const phrase = m[1].trim();
       if (COMMON_CAPITALIZED_EXCLUSIONS.has(phrase)) continue;
       if (definedTerms.has(phrase)) continue;
+      if (NON_LEGAL_TERM_PATTERN.test(phrase)) continue;
+      const pLow = phrase.toLowerCase();
+      if (ignoredLower.some((ig) => ig.includes(pLow))) continue;
       candidateCounts.set(phrase, (candidateCounts.get(phrase) ?? 0) + 1);
     }
   }
@@ -182,7 +199,11 @@ export function lintContractDraft(markdown: string): ContractLintReport {
   }
 
   // 4. Standard commercial guardrail presence check (for contract-length drafts > 400 chars)
-  if (text.length > 400 && /\b(agreement|contract|party|parties|vendor|customer)\b/i.test(text)) {
+  if (
+    !options?.isNonContractDoc &&
+    text.length > 400 &&
+    /\b(agreement|contract|party|parties|vendor|customer)\b/i.test(text)
+  ) {
     const checks: Array<{ label: string; rx: RegExp }> = [
       { label: 'Governing Law clause', rx: /\bgoverning\s+law|governed\s+by\s+the\s+laws\b/i },
       { label: 'Amendment / Entire Agreement clause', rx: /\bamend(?:ed|ment)|entire\s+agreement|integration\b/i },

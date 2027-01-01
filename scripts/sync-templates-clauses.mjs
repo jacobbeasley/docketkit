@@ -25,8 +25,10 @@ const TEMPLATES = [
       { key: 'party_b_name', label: 'Party B Legal Name', placeholder: 'Beta LLC, a California LLC', required: true },
       { key: 'purpose', label: 'Permitted Business Purpose', placeholder: 'evaluating a potential software integration partnership', required: true },
       { key: 'term_years', label: 'Confidentiality Survival (Years)', placeholder: '3', required: true },
-      { key: 'governing_state', label: 'Governing Law State', placeholder: 'Delaware', required: true }
+      { key: 'governing_state', label: 'Governing Law State', placeholder: 'Delaware', required: true },
+      { key: 'venue_county', label: 'Venue County / Judicial District', placeholder: 'New Castle County', required: true }
     ],
+    stateClauseHooks: ['governing_law', 'privacy_recording'],
     jurisdictionNotes: [
       'Trade secrets should survive for as long as the information remains a trade secret under applicable law (rather than expiring after a fixed 2–5 year term).',
       'If signing with an individual employee or independent contractor, include the 18 U.S.C. § 1833(b) Defend Trade Secrets Act (DTSA) whistleblower immunity notice to preserve exemplary damages/attorney fees.'
@@ -58,8 +60,8 @@ This Agreement applies to disclosures made during the **1-year** period followin
 ## 7. No License, No Warranty, Equitable Relief
 All Confidential Information remains the sole property of Disclosing Party and is provided "AS IS" without warranty. Unauthorized disclosure may cause irreparable harm for which money damages are inadequate, entitling Disclosing Party to seek injunctive or equitable relief without waiving other remedies.
 
-## 8. Governing Law & Venue
-This Agreement is governed by the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws principles. Exclusive venue lies in the state or federal courts located in **[INSERT COUNTY/DISTRICT, {{governing_state}}]**.
+## 8. Governing Law, Venue & Entire Agreement
+This Agreement is governed by the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws principles. Exclusive venue lies in the state or federal courts located in **{{venue_county}}, {{governing_state}}**. This Agreement constitutes the entire agreement of the Parties regarding Confidential Information and may be amended only in writing signed by both Parties.
 
 ---
 **IN WITNESS WHEREOF**, the Parties have executed this Agreement as of the Effective Date.
@@ -209,6 +211,7 @@ Any scope, schedule, or fee change requires a mutually signed written Change Ord
       { key: 'compensation', label: 'Fee / Rate', placeholder: '$150/hour capped at $15,000', required: true },
       { key: 'governing_state', label: 'Governing State', placeholder: 'Texas', required: true }
     ],
+    stateClauseHooks: ['governing_law', 'worker_classification'],
     jurisdictionNotes: [
       'CRITICAL: In ABC-test states (California AB 5, Massachusetts, New Jersey), contract language alone CANNOT convert an employee performing core business work into a 1099 contractor. Run worker_classification_check and lookup_state_law!',
       'In California, overly broad "work made for hire" phrasing without statutory carve-outs can trigger statutory employee status under Cal. Lab. Code § 3351.5(c) — consult CA counsel!'
@@ -217,16 +220,34 @@ Any scope, schedule, or fee change requires a mutually signed written Change Ord
 
 > **DRAFTING NOTICE (NOT LEGAL ADVICE):** Verify {{governing_state}} worker classification rules (ABC Test vs. Economic Realities) before engaging a 1099 contractor.
 
-Effective **{{effective_date}}**, between **{{company_name}}** ("**Company**") and **{{contractor_name}}** ("**Contractor**").
+This Independent Contractor Agreement ("**Agreement**") is entered into effective **{{effective_date}}**, between **{{company_name}}** ("**Company**") and **{{contractor_name}}** ("**Contractor**").
 
-1. **Services & Autonomy:** Contractor will provide **{{services}}**. Contractor controls the manner, means, hours, and location of performing Services, furnishes Contractor's own tools/equipment, and is free to perform services for other clients provided no conflict or breach of confidentiality arises.
-2. **Compensation & Taxes:** Company will pay **{{compensation}}** within 30 days of invoice. Contractor is solely responsible for all federal, state, and self-employment taxes (Form 1099-NEC) and is not eligible for employee benefits.
-3. **Intellectual Property Assignment:** Upon full payment, Contractor hereby assigns to Company all right, title, and interest in Deliverables created specifically under this Agreement (excluding Contractor's listed Background IP). *[COUNSEL REVIEW: Confirm state-specific statutory invention assignment carve-outs (e.g., Cal. Lab. Code § 2870) and CA work-made-for-hire cautions.]*
-4. **Confidentiality & DTSA Notice (18 U.S.C. § 1833(b)):** Contractor will safeguard Company Confidential Information. Pursuant to the Defend Trade Secrets Act, Contractor shall not be held liable for confidential disclosure of a trade secret to a government official or attorney solely for reporting a suspected violation of law, or in a sealed court filing.
-5. **Termination:** Either party may terminate on 14 days' written notice; Company pays for accepted work completed through termination.
-6. **Governing Law:** **{{governing_state}}**.
+## 1. Services & Independent Contractor Autonomy
+Contractor will provide **{{services}}** (the "**Services**"). Contractor controls the manner, means, hours, and location of performing Services, furnishes Contractor's own tools and equipment, and is free to perform services for other clients provided no conflict or breach of confidentiality arises.
 
-**Signatures:** Company: ___________________  |  Contractor: ___________________`
+## 2. Compensation & Tax Responsibility
+Company will pay **{{compensation}}** within 30 days of approved invoice. Contractor is solely responsible for all federal, state, and self-employment taxes (Form 1099-NEC) and is not eligible for employee benefits.
+
+## 3. Intellectual Property Assignment
+Upon full payment, Contractor hereby assigns to Company all right, title, and interest in Deliverables created specifically under this Agreement (excluding Contractor's pre-existing Background IP). *[COUNSEL REVIEW: Confirm state-specific statutory invention assignment carve-outs (e.g., Cal. Lab. Code § 2870) and CA work-made-for-hire cautions.]*
+
+## 4. Confidentiality & DTSA Notice (18 U.S.C. § 1833(b))
+Contractor will safeguard Company Confidential Information. Pursuant to the Defend Trade Secrets Act, Contractor shall not be held liable for confidential disclosure of a trade secret to a government official or attorney solely for reporting a suspected violation of law, or in a sealed court filing.
+
+## 5. Termination
+Either Party may terminate on 14 days' written notice; Company pays for accepted work completed through termination.
+
+## 6. Governing Law & Entire Agreement
+This Agreement is governed by the laws of **{{governing_state}}**, constitutes the entire agreement between the Parties, and may be amended only in writing signed by both Parties.
+
+---
+**IN WITNESS WHEREOF**, the Parties have executed this Agreement as of the Effective Date.
+
+| {{company_name}} | {{contractor_name}} |
+|---|---|
+| Signature: _______________________ | Signature: _______________________ |
+| Name / Title: ____________________ | Name / Title: ____________________ |
+| Date: ____________________________ | Date: ____________________________ |`
   },
   {
     id: 'tpl-saas-terms',
@@ -668,17 +689,19 @@ Sincerely,
       { key: 'effective_date', label: 'Effective Date', placeholder: 'June 1, 2026', required: true },
       { key: 'customer_name', label: 'Customer (Business / Controller)', placeholder: 'Acme Retail Inc.', required: true },
       { key: 'vendor_name', label: 'Vendor (Service Provider / Processor)', placeholder: 'CloudWidget SaaS Corp.', required: true },
-      { key: 'breach_hours', label: 'Security Breach Notice Window (Hours)', placeholder: '48', required: true }
+      { key: 'breach_hours', label: 'Security Breach Notice Window (Hours)', placeholder: '48', required: true },
+      { key: 'governing_state', label: 'Governing Law State', placeholder: 'California', required: true }
     ],
+    stateClauseHooks: ['governing_law', 'privacy_recording'],
     jurisdictionNotes: ['To qualify as a "Service Provider" under CCPA/CPRA (Cal. Civ. Code § 1798.100(d)), the contract MUST expressly prohibit selling or sharing personal information, retaining/using it outside the direct business relationship, or combining it with other sources except as permitted by regulation. Add EU SCCs if EEA personal data is transferred.'],
     templateMarkdown: `# DATA PROCESSING & PRIVACY ADDENDUM (DPA)
 
-> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Educational B2B SaaS DPA template prepared in DocketKit. Have privacy counsel verify CCPA/CPRA, state privacy statutes, HIPAA (if PHI applies), and cross-border transfer clauses before execution.
+> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Educational B2B SaaS DPA template prepared in DocketKit. Have privacy counsel verify CCPA/CPRA, {{governing_state}} privacy statutes, HIPAA (if PHI applies), and cross-border transfer clauses before execution.
 
-This Data Processing Addendum ("**DPA**") is effective **{{effective_date}}** and forms part of the Master Services Agreement between **{{customer_name}}** ("**Customer**") and **{{vendor_name}}** ("**Vendor**").
+This Data Processing Addendum ("**DPA**") is effective **{{effective_date}}** and forms part of the Master Services Agreement ("**Agreement**") between **{{customer_name}}** ("**Customer**") and **{{vendor_name}}** ("**Vendor**").
 
 ## 1. Roles & CCPA/CPRA Service Provider Restrictions
-Customer is the Business/Controller and Vendor acts solely as a **Service Provider/Processor** with respect to Customer Personal Data. Vendor SHALL NOT: (a) "sell" or "share" (as defined by CCPA/CPRA) Customer Personal Data; (b) retain, use, or disclose Customer Personal Data for any purpose other than performing the contracted Services (including **NO training of generalized AI/ML models**); or (c) combine Customer Personal Data with data from other sources except as expressly permitted by applicable privacy law.
+Customer is the Business/Controller and Vendor acts solely as a **Service Provider/Processor** with respect to any personal information processed on Customer's behalf ("**Customer Personal Data**"). Vendor SHALL NOT: (a) "sell" or "share" (as defined by CCPA/CPRA) Customer Personal Data; (b) retain, use, or disclose Customer Personal Data for any purpose other than performing the contracted Services (including **NO training of generalized AI/ML models**); or (c) combine Customer Personal Data with data from other sources except as expressly permitted by applicable privacy law.
 
 ## 2. Security Measures & Subprocessors
 Vendor shall maintain documented administrative, technical, and physical safeguards appropriate to data sensitivity (including encryption in transit and at rest, MFA, and least-privilege access). Vendor shall provide at least **30 days' prior written notice** before onboarding any new Subprocessor handling Customer Personal Data and remains fully liable for Subprocessor compliance.
@@ -687,7 +710,19 @@ Vendor shall maintain documented administrative, technical, and physical safegua
 Upon discovering any actual or reasonably suspected unauthorized access, acquisition, or disclosure of Customer Personal Data ("**Security Incident**"), Vendor shall notify Customer in writing without undue delay and no later than **{{breach_hours}} hours**, providing known scope, affected data categories, and remediation updates, and shall reasonably cooperate with Customer's statutory breach notifications.
 
 ## 4. Data Subject Rights & Deletion on Termination
-Vendor shall promptly assist Customer in fulfilling verified consumer access, correction, and deletion requests. Within **30 days** following Agreement termination, Vendor shall securely return or certify permanent deletion of all Customer Personal Data.`
+Vendor shall promptly assist Customer in fulfilling verified consumer access, correction, and deletion requests. Within **30 days** following Agreement termination, Vendor shall securely return or certify permanent deletion of all Customer Personal Data.
+
+## 5. Governing Law & Amendment
+This DPA is governed by the laws of **{{governing_state}}**, supersedes conflicting privacy terms in the Agreement, and may be amended only in writing signed by both Parties.
+
+---
+**IN WITNESS WHEREOF**, the Parties have executed this DPA as of the Effective Date.
+
+| {{customer_name}} | {{vendor_name}} |
+|---|---|
+| Signature: _______________________ | Signature: _______________________ |
+| Name / Title: ____________________ | Name / Title: ____________________ |
+| Date: ____________________________ | Date: ____________________________ |`
   }
 ];
 
@@ -878,8 +913,26 @@ const CLAUSES = [
 
 // Load modular personal & business contract template batches from data-sources/templates/*.json
 const MODULAR_DIR = path.resolve(__dirname, '..', 'data-sources', 'templates');
+const DEFAULT_LEGACY_HOOKS = {
+  'tpl-oneway-nda': ['governing_law', 'privacy_recording'],
+  'tpl-msa': ['governing_law', 'auto_renewal', 'jury_waiver'],
+  'tpl-sow': ['governing_law'],
+  'tpl-saas-terms': ['governing_law', 'auto_renewal', 'privacy_recording', 'jury_waiver'],
+  'tpl-employment-offer': ['governing_law', 'worker_classification'],
+  'tpl-severance-checklist': ['governing_law', 'non_compete', 'settlement_1542'],
+  'tpl-demand-letter': ['governing_law'],
+  'tpl-cease-desist': ['governing_law'],
+  'tpl-litigation-hold': ['governing_law'],
+  'tpl-motion-brief': ['governing_law'],
+  'tpl-research-memo': ['governing_law'],
+  'tpl-discovery-requests': ['governing_law'],
+  'tpl-deposition-outline': ['governing_law'],
+  'tpl-privilege-log': ['governing_law'],
+  'tpl-subpoena-objection': ['governing_law']
+};
 const allTemplates = TEMPLATES.map((t) => ({
   audience: t.category === 'litigation_brief' || t.category === 'discovery' ? 'both' : 'business',
+  ...(t.stateClauseHooks ? {} : { stateClauseHooks: DEFAULT_LEGACY_HOOKS[t.id] || ['governing_law'] }),
   ...t
 }));
 const existingIds = new Set(allTemplates.map((t) => t.id));
