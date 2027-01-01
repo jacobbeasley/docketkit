@@ -26,6 +26,10 @@
   } from '../../lib/types/legal';
   import { processUploadedFile } from '../../lib/utils/attachments';
   import {
+    formatAudioTranscriptDocument,
+    transcribeAudioWithProvider
+  } from '../../lib/utils/audioTranscriber';
+  import {
     downloadTextFile,
     exportArtifactAsWordDoc,
     exportBatesPacketHtml,
@@ -42,6 +46,7 @@
   } from '../../lib/utils/legalLinters';
   import { renderLegalMarkdown } from '../../lib/utils/markdown';
   import ExtractionMatrixTab from './ExtractionMatrixTab.svelte';
+  import MatterToolboxTab from './MatterToolboxTab.svelte';
   import RedlineStudioPanel from './RedlineStudioPanel.svelte';
 
   let stateProfiles = $state<StateLawProfile[]>([]);
@@ -104,9 +109,10 @@
   let pbFallback = $state('');
   let pbEscalation = $state('');
 
-  // Vision OCR state
+  // Vision OCR & Audio Transcription state
   let ocrRunning = $state(false);
   let ocrStatus = $state('');
+  let audioTranscribing = $state(false);
 
   // Proof Matrix form
   let pmClaim = $state('Breach of Contract');
@@ -350,8 +356,51 @@
     appState.announce(`Inserted Table of Authorities (${total} citations).`);
   }
 
+  async function runAudioTranscriptionOnDoc() {
+    if (!project || !selectedDoc || !selectedDoc.audioDataUrl) return;
+    audioTranscribing = true;
+    ocrStatus = '';
+    try {
+      const providerId = settingsStore.data.activeProvider;
+      const model = settingsStore.data.models[providerId];
+      const apiKey =
+        providerId === 'browser' || providerId === 'webllm'
+          ? undefined
+          : settingsStore.data.keys[providerId];
+      const baseUrl =
+        providerId === 'selfhosted'
+          ? settingsStore.data.selfhostedBaseUrl
+          : providerId === 'openai'
+            ? settingsStore.data.openaiBaseUrl
+            : undefined;
+      const res = await transcribeAudioWithProvider({
+        providerId,
+        model,
+        apiKey,
+        baseUrl,
+        fileName: selectedDoc.name,
+        audioDataUrl: selectedDoc.audioDataUrl,
+        mimeType: selectedDoc.mimeType
+      });
+      const formatted = formatAudioTranscriptDocument({
+        fileName: selectedDoc.name,
+        engineLabel: res.engineLabel,
+        transcriptText: res.text,
+        durationSec: res.durationSec ?? selectedDoc.audioDurationSec
+      });
+      await projectsStore.updateDocumentPageText(selectedDoc.id, 1, formatted);
+      await refreshProjectVaultData();
+      ocrStatus = `Audio transcribed via ${res.engineLabel} (${res.text.length.toLocaleString()} chars) and indexed for AI search.`;
+    } catch (err) {
+      ocrStatus = `Audio transcription failed: ${err instanceof Error ? err.message : String(err)}`;
+    } finally {
+      audioTranscribing = false;
+    }
+  }
+
   const subTabs: Array<{ id: ProjectSubView; label: string }> = [
     { id: 'overview', label: 'Overview & Docket' },
+    { id: 'tools', label: '🧰 Tool Suite' },
     { id: 'vault', label: 'Discovery Vault' },
     { id: 'matrix', label: 'Extraction Matrix' },
     { id: 'chronology', label: 'Chronology & Proof' },
@@ -703,6 +752,14 @@
           {/each}
         </div>
       </div>
+    {:else if appState.projectSubView === 'tools'}
+      <MatterToolboxTab
+        {project}
+        {vaultDocs}
+        {artifacts}
+        onSwitchSubView={(view) => (appState.projectSubView = view)}
+        onRefreshVault={refreshProjectVaultData}
+      />
     {:else if appState.projectSubView === 'matrix'}
       <ExtractionMatrixTab
         projectName={project.name}
@@ -720,12 +777,12 @@
       <!-- ================= DISCOVERY EVIDENCE VAULT ================= -->
       <div class="vault-bar">
         <label class="btn btn-primary btn-sm">
-          {uploading ? 'Ingesting & Bates-Stamping…' : '+ Upload PDF / .docx / Emails / Exhibits'}
+          {uploading ? 'Ingesting & Bates-Stamping…' : '+ Upload PDF / .docx / Audio / Emails'}
           <input
             type="file"
             multiple
             hidden
-            accept=".pdf,.docx,.txt,.md,.csv,.json,.eml,.rtf,image/*"
+            accept=".pdf,.docx,.txt,.md,.csv,.json,.eml,.rtf,.mp3,.wav,.m4a,.ogg,.webm,.flac,.aac,.srt,.vtt,audio/*,image/*"
             onchange={(e) => void handleVaultUpload((e.target as HTMLInputElement).files)}
           />
         </label>
@@ -827,6 +884,16 @@
                 </div>
               </div>
               <div class="pager">
+                {#if selectedDoc.audioDataUrl}
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-primary"
+                    disabled={audioTranscribing}
+                    onclick={() => void runAudioTranscriptionOnDoc()}
+                  >
+                    {audioTranscribing ? 'Transcribing…' : '🎙️ Transcribe Audio'}
+                  </button>
+                {/if}
                 {#if selectedDoc.scannedPageImages?.[selectedPageNum - 1]}
                   <button
                     type="button"
@@ -841,6 +908,11 @@
                 <button type="button" class="btn btn-sm" disabled={selectedPageNum >= selectedDoc.pageCount} onclick={() => selectedPageNum++}>Next ›</button>
               </div>
             </div>
+            {#if selectedDoc.audioDataUrl}
+              <div class="vault-audio-bar mb-10">
+                <audio controls src={selectedDoc.audioDataUrl}></audio>
+              </div>
+            {/if}
             {#if ocrStatus}<div class="backup-msg mb-10">{ocrStatus}</div>{/if}
             {#if selectedDoc.legalExtract.summaryLines.length > 0}
               <div class="extract-box">
@@ -1074,77 +1146,85 @@
       {/if}
     {:else}
       <!-- ================= WORK PRODUCT DRAFTING STUDIO ================= -->
-      <div class="studio-bar">
-        <button
-          type="button"
-          class="btn btn-sm btn-primary"
-          onclick={() => {
-            activeArtifact = null;
-            editorTitle = 'New Legal Draft';
-            editorMarkdown = '# Legal Draft\n\n> [COUNSEL REVIEW REQUIRED]\n\n';
-          }}
-        >
-          + Blank Draft
-        </button>
-        <button type="button" class="btn btn-sm" onclick={() => (showTemplateModal = !showTemplateModal)}>
-          📄 New from Open Template ({templates.length})
-        </button>
-        <button
-          type="button"
-          class="btn btn-sm"
-          onclick={() => (lintReport = lintContractDraft(editorMarkdown))}
-        >
-          🧪 Lint Draft
-        </button>
-        <button
-          type="button"
-          class="btn btn-sm"
-          onclick={insertTableOfAuthorities}
-        >
-          📑 Insert TOA
-        </button>
-        <button
-          type="button"
-          class="btn btn-sm"
-          disabled={verifyingCites}
-          onclick={() => void runCitationVerifier()}
-        >
-          {verifyingCites ? 'Verifying…' : '🔍 Verify Citations'}
-        </button>
-        <label class="chk-line live-cl-chk">
-          <input type="checkbox" bind:checked={useLiveCourtListener} />
-          <span>Live CourtListener</span>
-        </label>
-        <button
-          type="button"
-          class={['btn btn-sm', showRedlinePanel && 'btn-primary']}
-          onclick={() => (showRedlinePanel = !showRedlinePanel)}
-        >
-          ✏️ Redline &amp; Track Changes (.docx)
-        </button>
+      <div class="studio-toolbar-groups">
+        <div class="toolbar-cluster">
+          <button
+            type="button"
+            class="btn btn-sm btn-primary"
+            onclick={() => {
+              activeArtifact = null;
+              editorTitle = 'New Legal Draft';
+              editorMarkdown = '# Legal Draft\n\n> [COUNSEL REVIEW REQUIRED]\n\n';
+            }}
+          >
+            + Blank Draft
+          </button>
+          <button type="button" class="btn btn-sm" onclick={() => (showTemplateModal = !showTemplateModal)}>
+            📄 Template ({templates.length})
+          </button>
+          <button
+            type="button"
+            class={['btn btn-sm', showRedlinePanel && 'btn-primary']}
+            onclick={() => (showRedlinePanel = !showRedlinePanel)}
+          >
+            ✏️ Redline .docx
+          </button>
+        </div>
+
+        <div class="toolbar-cluster">
+          <button
+            type="button"
+            class="btn btn-sm"
+            onclick={() => (lintReport = lintContractDraft(editorMarkdown))}
+          >
+            🧪 Lint
+          </button>
+          <button
+            type="button"
+            class="btn btn-sm"
+            onclick={insertTableOfAuthorities}
+          >
+            📑 TOA
+          </button>
+          <button
+            type="button"
+            class="btn btn-sm"
+            disabled={verifyingCites}
+            onclick={() => void runCitationVerifier()}
+          >
+            {verifyingCites ? 'Verifying…' : '🔍 Verify Citations'}
+          </button>
+          <label class="chk-line live-cl-chk">
+            <input type="checkbox" bind:checked={useLiveCourtListener} />
+            <span>CourtListener</span>
+          </label>
+        </div>
+
         {#if activeArtifact}
-          <button
-            type="button"
-            class="btn btn-sm"
-            onclick={() =>
-              downloadTextFile(
-                `${activeArtifact!.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.md`,
-                editorMarkdown,
-                'text/markdown'
-              )}
-          >
-            ⬇ Export .md
-          </button>
-          <button
-            type="button"
-            class="btn btn-sm"
-            onclick={() => exportArtifactAsWordDoc({ ...activeArtifact!, title: editorTitle, contentMarkdown: editorMarkdown }, project.name)}
-          >
-            📝 Export Word (.doc)
-          </button>
-          <button type="button" class="btn btn-sm" onclick={() => window.print()}>
-            🖨️ Print PDF
-          </button>
+          <div class="toolbar-cluster">
+            <button
+              type="button"
+              class="btn btn-sm"
+              onclick={() =>
+                downloadTextFile(
+                  `${activeArtifact!.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.md`,
+                  editorMarkdown,
+                  'text/markdown'
+                )}
+            >
+              ⬇ .md
+            </button>
+            <button
+              type="button"
+              class="btn btn-sm"
+              onclick={() => exportArtifactAsWordDoc({ ...activeArtifact!, title: editorTitle, contentMarkdown: editorMarkdown }, project.name)}
+            >
+              📝 .doc
+            </button>
+            <button type="button" class="btn btn-sm" onclick={() => window.print()}>
+              🖨️ PDF
+            </button>
+          </div>
         {/if}
       </div>
 
@@ -1401,7 +1481,6 @@
 
   .backup-btns,
   .btn-row,
-  .studio-bar,
   .vault-bar {
     display: flex;
     flex-wrap: wrap;
@@ -1696,6 +1775,31 @@
   .live-cl-chk {
     font-size: 0.78rem;
     padding: 0 4px;
+  }
+
+  .studio-toolbar-groups {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: var(--radius-md);
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .toolbar-cluster {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .vault-audio-bar audio {
+    width: 100%;
+    height: 36px;
   }
 
   .mt-4 { margin-top: 4px; }

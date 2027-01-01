@@ -88,7 +88,7 @@ export interface SafetyIntercept {
   helplines?: Array<{ label: string; detail: string; action?: string }>;
 }
 
-export type AttachmentKind = 'image' | 'pdf' | 'docx' | 'pasted_text' | 'text_file';
+export type AttachmentKind = 'image' | 'pdf' | 'docx' | 'audio' | 'pasted_text' | 'text_file';
 
 export interface ChatAttachment {
   id: string;
@@ -97,6 +97,8 @@ export interface ChatAttachment {
   mimeType: string;
   sizeBytes: number;
   imageDataUrl?: string;
+  audioDataUrl?: string;
+  audioDurationSec?: number;
   scannedPageImages?: string[];
   extractedText?: string;
   pages?: Array<{ pageNumber: number; text: string }>;

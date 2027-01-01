@@ -2,6 +2,12 @@ import { describe, expect, it } from 'vitest';
 import { runLegalCalculator } from '../src/lib/kb/calculators';
 import { verifyCitationsInText } from '../src/lib/safety/citationVerifier';
 import type { LegalProject, ProjectDocument } from '../src/lib/types/legal';
+import {
+  formatAudioTranscriptDocument,
+  isAudioFile,
+  parseSubtitleTranscript,
+  transcribeAudioWithProvider
+} from '../src/lib/utils/audioTranscriber';
 import { extractTextFromDocxBytes } from '../src/lib/utils/docxParser';
 import { parseEmlContent } from '../src/lib/utils/emlParser';
 import { buildBatesPacketHtml } from '../src/lib/utils/exportLegal';
@@ -335,5 +341,92 @@ describe('Deterministic Contract Linter, TOA Generator, Conflict Checker & Citat
     expect(summary.invalidCount).toBeGreaterThanOrEqual(1);
     expect(summary.items.some((i) => i.status === 'invalid_rule_range')).toBe(true);
     expect(summary.items.some((i) => i.status === 'verified_courtlistener')).toBe(true);
+  });
+});
+
+describe('Audio-to-Text Legal Evidence Transcriber', () => {
+  it('detects supported audio files and parses SRT/VTT subtitle transcripts with timestamps', () => {
+    expect(isAudioFile({ name: 'deposition-clip.mp3', type: 'audio/mpeg' })).toBe(true);
+    expect(isAudioFile({ name: 'intake-call.m4a', type: '' })).toBe(true);
+    expect(isAudioFile({ name: 'contract.pdf', type: 'application/pdf' })).toBe(false);
+
+    const sampleVtt = [
+      'WEBVTT',
+      '',
+      '00:00:05.000 --> 00:00:12.000',
+      'Q: Did you sign the Master Services Agreement on March 1?',
+      '',
+      '00:00:13.000 --> 00:00:19.000',
+      'A: Yes, I signed it for $50,000.'
+    ].join('\n');
+
+    const parsed = parseSubtitleTranscript(sampleVtt);
+    expect(parsed.segments.length).toBe(2);
+    expect(parsed.text).toContain('[00:05]');
+    expect(parsed.text).toContain('Master Services Agreement');
+
+    const doc = formatAudioTranscriptDocument({
+      fileName: 'depo.vtt',
+      engineLabel: parsed.engineLabel,
+      transcriptText: parsed.text,
+      stateConsentNote: 'California (CA) Recording Consent: All-party consent'
+    });
+    expect(doc).toContain('AUDIO EVIDENCE TRANSCRIPT');
+    expect(doc).toContain('All-party consent');
+  });
+
+  it('transcribes uploaded audio via Whisper-compatible endpoint (verbose_json) and Google Gemini multimodal', async () => {
+    const fakeDataUrl = 'data:audio/mpeg;base64,SUQzAwAAAAAA';
+
+    const whisperFetch = async () =>
+      new Response(
+        JSON.stringify({
+          duration: 18.4,
+          segments: [
+            { start: 0, end: 8, text: 'We agreed to cap liability at twelve months of fees.' },
+            { start: 8, end: 18, text: 'Confirmed by email on June 2.' }
+          ]
+        }),
+        { status: 200, headers: { 'Content-Type': 'application/json' } }
+      );
+
+    const wRes = await transcribeAudioWithProvider({
+      providerId: 'openai',
+      model: 'gpt-4.1',
+      apiKey: 'sk-test',
+      fileName: 'call.mp3',
+      audioDataUrl: fakeDataUrl,
+      mimeType: 'audio/mpeg',
+      fetchImpl: whisperFetch as typeof fetch
+    });
+    expect(wRes.segments.length).toBe(2);
+    expect(wRes.text).toContain('[00:00]');
+    expect(wRes.text).toContain('cap liability at twelve months');
+
+    const geminiFetch = async () =>
+      new Response(
+        JSON.stringify({
+          candidates: [
+            {
+              content: {
+                parts: [{ text: '[00:00] Speaker 1: I acknowledge receipt of the demand letter.' }]
+              }
+            }
+          ]
+        }),
+        { status: 200, headers: { 'Content-Type': 'application/json' } }
+      );
+
+    const gRes = await transcribeAudioWithProvider({
+      providerId: 'gemini',
+      model: 'gemini-2.5-flash',
+      apiKey: 'AIza-test',
+      fileName: 'voicemail.wav',
+      audioDataUrl: fakeDataUrl,
+      mimeType: 'audio/wav',
+      fetchImpl: geminiFetch as typeof fetch
+    });
+    expect(gRes.text).toContain('acknowledge receipt of the demand letter');
+    expect(gRes.engineLabel).toContain('Gemini');
   });
 });

@@ -1,5 +1,6 @@
 import { createId } from '../stores/storage';
 import type { AgentImagePart, ChatAttachment, ProviderId } from '../types/ai';
+import { isAudioFile, parseSubtitleTranscript } from './audioTranscriber';
 import { extractTextFromDocxBytes } from './docxParser';
 import { parseEmlContent } from './emlParser';
 import { parseLegalDocumentText } from './legalDocumentParser';
@@ -422,6 +423,45 @@ export async function processUploadedFile(file: File): Promise<ChatAttachment> {
   if (mime.startsWith('image/') || /\.(png|jpe?g|webp|gif)$/i.test(nameLow)) {
     return processImageFile(file);
   }
+  if (isAudioFile(file)) {
+    if (file.size > MAX_FILE_SIZE_MB * 1024 * 1024) {
+      throw new Error(`"${file.name}" exceeds ${MAX_FILE_SIZE_MB} MB limit.`);
+    }
+    const audioDataUrl = await readFileAsDataUrl(file);
+    const placeholder = `[Audio Recording Uploaded: ${file.name} (${formatBytes(file.size)}) — Click "Transcribe Audio" in the Discovery Vault or Matter Tool Suite to extract searchable text.]`;
+    return {
+      id: createId('att'),
+      kind: 'audio',
+      name: file.name || 'Audio Recording',
+      mimeType: file.type || 'audio/mpeg',
+      sizeBytes: file.size,
+      audioDataUrl,
+      extractedText: placeholder,
+      pages: [{ pageNumber: 1, text: placeholder }],
+      pageCount: 1,
+      charCount: placeholder.length,
+      lineCount: 1,
+      legalExtract: parseLegalDocumentText(placeholder)
+    };
+  }
+  if (/\.(srt|vtt)$/i.test(nameLow)) {
+    const rawSub = await readFileAsText(file);
+    const parsedSub = parseSubtitleTranscript(rawSub);
+    const pages = splitTextIntoSyntheticPages(parsedSub.text);
+    return {
+      id: createId('att'),
+      kind: 'text_file',
+      name: file.name,
+      mimeType: file.type || 'text/vtt',
+      sizeBytes: file.size,
+      extractedText: parsedSub.text,
+      pages,
+      pageCount: pages.length,
+      charCount: parsedSub.text.length,
+      lineCount: parsedSub.text.split('\n').length,
+      legalExtract: parseLegalDocumentText(parsedSub.text)
+    };
+  }
   if (mime === 'application/pdf' || nameLow.endsWith('.pdf')) {
     return processPdfFile(file);
   }
@@ -468,7 +508,7 @@ export async function processUploadedFile(file: File): Promise<ChatAttachment> {
   }
 
   throw new Error(
-    `Unsupported file "${file.name}". Supported formats: PDF, Word (.docx), Text/Markdown/CSV/Email (.txt, .md, .csv, .eml), and Exhibit Images (PNG, JPG, WebP).`
+    `Unsupported file "${file.name}". Supported formats: PDF, Word (.docx), Audio (.mp3, .wav, .m4a, .ogg, .webm, .flac), Subtitles (.srt, .vtt), Text/Markdown/CSV/Email (.txt, .md, .csv, .eml), and Exhibit Images (PNG, JPG, WebP).`
   );
 }
 

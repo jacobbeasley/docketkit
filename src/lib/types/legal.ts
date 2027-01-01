@@ -410,6 +410,7 @@ export type ProjectDocumentType =
   | 'correspondence'
   | 'evidence_exhibit'
   | 'deposition'
+  | 'audio_transcript'
   | 'statute_case'
   | 'other';
 
@@ -432,6 +433,8 @@ export interface ProjectDocument {
   extractedText: string;
   pages: ProjectDocumentPage[];
   scannedPageImages?: string[];
+  audioDataUrl?: string;
+  audioDurationSec?: number;
   legalExtract: ParsedLegalExtract;
   uploadedAt: string;
 }

@@ -9,7 +9,7 @@ export type LibrarySubView =
   | 'glossary'
   | 'skills'
   | 'calculators';
-export type ProjectSubView = 'overview' | 'vault' | 'matrix' | 'chronology' | 'drafts';
+export type ProjectSubView = 'overview' | 'tools' | 'vault' | 'matrix' | 'chronology' | 'drafts';
 export type SettingsModalTab = 'providers' | 'mcp';
 export type ThemeMode = 'light' | 'dark';
 
@@ -286,6 +286,7 @@ class AppStateStore {
       const parts = hash.split('/').filter(Boolean);
       const sub = parts[1];
       if (
+        sub === 'tools' ||
         sub === 'vault' ||
         sub === 'matrix' ||
         sub === 'chronology' ||

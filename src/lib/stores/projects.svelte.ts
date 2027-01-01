@@ -490,15 +490,17 @@ class ProjectsStore {
     const inferredType: ProjectDocumentType =
       docType !== 'other'
         ? docType
-        : att.legalExtract && att.legalExtract.detectedClauses.length >= 2
-          ? 'contract'
-          : /complaint|motion|brief|order|summons/i.test(att.name)
-            ? 'pleading'
-            : /email|letter|memo|correspondence|\.eml$/i.test(att.name)
-              ? 'correspondence'
-              : /deposition|transcript/i.test(att.name)
-                ? 'deposition'
-                : 'evidence_exhibit';
+        : att.kind === 'audio'
+          ? 'audio_transcript'
+          : att.legalExtract && att.legalExtract.detectedClauses.length >= 2
+            ? 'contract'
+            : /complaint|motion|brief|order|summons/i.test(att.name)
+              ? 'pleading'
+              : /email|letter|memo|correspondence|\.eml$/i.test(att.name)
+                ? 'correspondence'
+                : /deposition|transcript|\.srt$|\.vtt$/i.test(att.name)
+                  ? 'deposition'
+                  : 'evidence_exhibit';
 
     const doc: ProjectDocument = {
       id: createId('doc'),
@@ -513,6 +515,8 @@ class ProjectsStore {
       extractedText: rawText || pages.map((pg) => pg.text).join('\n\n'),
       pages,
       scannedPageImages: att.scannedPageImages,
+      audioDataUrl: att.audioDataUrl,
+      audioDurationSec: att.audioDurationSec,
       legalExtract: att.legalExtract ?? parseLegalDocumentText(rawText),
       uploadedAt: new Date().toISOString()
     };
