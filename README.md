@@ -66,8 +66,8 @@ flowchart TB
 ## Key Capabilities
 
 ### 1. Legal Workspace, Unified Legal Research Hub (`Ctrl+K`) & 20-Tool Agent Harness
-- **Zero-Backend BYOK & Local-First AI:** Connect **Ollama / LM Studio / vLLM** (local `qwen3.5:9b`, `qwen3.5:4b`, etc.), **Desktop WebGPU WebLLM** (in-browser worker, zero server), **Chrome Built-in AI (Gemini Nano)**, or bring your own API key for **Google Gemini** (`v1/interactions`, `store: false`), **Anthropic Claude**, **OpenAI**, or **OpenRouter**.
-- **Unified KB + Vault + Live Primary-Authority Research Hub (`#/library/research` / `Ctrl+K`):** Instant `<10 ms` omnisearch across all 5 Legal KB Tiers + Active Project Discovery Vault (with `"exact phrase"`, `-exclude`, and `state:XX` filters), live **CourtListener REST API v4 Case Law Opinions & Federal RECAP Dockets** (zero API key), 1-click official `.gov`/Cornell LII/Google Scholar deep-links, 📌 Pin to Matter Notes, and 1-click **"Synthesize Memo in AI Workspace"**.
+- **Zero-Backend BYOK, Local-First AI & Offline PWA:** Connect **Ollama / LM Studio / vLLM** (local `qwen3.5:9b`, `qwen3.5:4b`, etc.), **Desktop WebGPU WebLLM** (in-browser worker, zero server), **Chrome Built-in AI (Gemini Nano)**, or bring your own API key for **Google Gemini** (`v1/interactions`, `store: false`), **Anthropic Claude**, **OpenAI**, or **OpenRouter** (defaults to `openrouter/free` with custom model ID typing). Installable as an **Offline PWA** (`manifest.webmanifest` + Service Worker).
+- **Unified KB + Vault + Live Primary-Authority Research Hub (`#/library/research` / `Ctrl+K`):** Instant `<10 ms` omnisearch across all 5 Legal KB Tiers + Active Project Discovery Vault (with `"exact phrase"`, `-exclude`, and `state:XX` filters), optional live **CourtListener REST API v4 Case Law Opinions & Federal RECAP Dockets** (via free personal CourtListener token in Settings → MCP & Search), 1-click official `.gov`/Cornell LII/Google Scholar deep-links, 📌 Pin to Matter Notes, and 1-click **"Synthesize Memo in AI Workspace"**.
 - **20 Native Legal Tools + 11 Progressive-Disclosure Legal Skills + Dynamic MCP Tool Calls:** Includes unified 1-call `search_all_legal_sources`, 51-state contract assembly (`assemble_state_contract_template`, 2,346 state-tailored combinations), **11 deterministic legal calculators** (Federal + State-Court), Bates-numbered Discovery Vault search/read, multi-document **Vault Extraction Matrices** (`extract_vault_matrix`), live **Matter Workbench**, human-in-the-loop Project updates, and versioned **Work Product Studio** drafts.
 - **Three-Layer Legal Safety & Grounding Stack:**
   - **Layer 1 (Pre-LLM Hard-Stop):** Deterministically intercepts actionable requests to destroy/wipe subpoenaed evidence, backdate contracts/minutes, coach perjury, forge court instruments, or self-harm (`988` / `911` / `findahelpline.com`) in `<1 ms` before any AI request is sent.
@@ -89,7 +89,27 @@ flowchart TB
 | **Tier 4** | Legal Glossary & Indigo Book Citations | **54 glossary & citation rules** (U.S. Courts + CC0 Indigo Book) | Lazy `public/data/legal-glossary.json` |
 | **Tier 5** | **50 U.S. States + D.C. Legal Directory** | **51 jurisdictions** (SOLs, comparative fault, non-competes, worker classification, recording consent, privacy/UDAP, landlord-tenant, official `.gov` portals + 1-click DuckDuckGo `.gov` state search) | Lazy `public/data/state-law.json` (compiled from `data-sources/states/<ABBR>.json`) |
 
-### 4. Eleven Deterministic Legal Calculators
+### 4. 51-Jurisdiction Personal & Business Contract Library (46 Templates × 51 States = 2,346 Contracts)
+
+DocketKit ships with **46 clean-room legal templates** (21 Personal + 25 Business/Litigation) plus **12 commercial clause playbooks**. Selecting any U.S. state (all 50 states + D.C.) dynamically injects jurisdiction-specific statutory provisions, execution/witness/notary blocks, and compliance alerts — validated across all **2,346 template × state combinations** by `tests/stateContracts.test.ts` with zero leftover placeholders and zero broken section cross-references.
+
+| Category | Count | Audience | Supported Templates |
+|---|---:|---|---|
+| **Commercial & Corporate Contracts** | 13 | Business | Mutual NDA · One-Way NDA (Discloser-Protective) · Master Services Agreement (Balanced B2B MSA) · Statement of Work (SOW) · SaaS Subscription Terms of Service (B2B Cloud) · Commercial SaaS Data Processing & Privacy Addendum (CCPA/CPRA) · LLC Operating Agreement (Single & Multi-Member) · General Partnership Agreement · Founders & Equity Vesting Agreement · Corporate Bylaws (C-Corp / S-Corp) · Business Asset Purchase Agreement (APA) · Commercial Equipment Lease Agreement (UCC Art. 2A) · Commercial Sale of Goods Agreement (UCC Art. 2) |
+| **Family & Estate Planning** | 8 | Personal | Prenuptial (Antenuptial) Agreement · Cohabitation / Domestic Partnership Property Agreement · Marital Settlement & Separation Agreement · Last Will and Testament (Simple Will) · Revocable Living Trust Agreement · Durable Financial Power of Attorney · Healthcare Power of Attorney & Living Will (Advance Directive) · Childcare, Minor Medical Treatment & Travel Consent |
+| **Real Estate & Landlord-Tenant** | 7 | Personal | Residential Lease Agreement · Residential Sublease Agreement · Roommate & Shared Housing Agreement · Mutual Lease Termination & Release Agreement · Notice to Pay Rent or Quit / Cure Lease Violation · Residential Real Estate Purchase & Sale Agreement · Quitclaim Deed |
+| **Personal Finance, Loans & Sales** | 6 | Personal | Personal Loan Agreement · Promissory Note (Secured / Unsecured) · Motor Vehicle Bill of Sale · General Personal Property Bill of Sale · Personal Guaranty Agreement · General Release of Liability & Activity Waiver |
+| **Discovery & Litigation Packets** | 4 | Both | FRCP 33 Interrogatories & FRCP 34 Requests for Production (RFP) Set · Witness Deposition Outline & Exhibit Impeachment Matrix · FRCP 26(b)(5) Privilege Log Template · FRCP 45 Third-Party Subpoena Written Objection Letter |
+| **Employment & HR** | 3 | Business | Independent Contractor Agreement (1099 Consulting) · At-Will Employment Offer Letter · Severance & OWBPA Release Agreement Blueprint |
+| **Litigation Briefs & Legal Memos** | 2 | Both | Federal Motion & Memorandum of Law Blueprint (CREAC) · Formal Legal Research Memorandum (IRAC) |
+| **Pre-Litigation Correspondence** | 2 | Business | Formal Pre-Litigation Demand Letter (FRE 408) · Cease & Desist Notice (IP / Defamation / Contract Interference) |
+| **Compliance & Preservation** | 1 | Business | Litigation Hold & ESI Preservation Notice (FRCP 37(e)) |
+
+**Automatic State-Law Tailoring & Workflow Features:**
+- **12 Automatic Statutory Clause Hooks:** Dynamically adapts contracts for governing law & venue, residential lease security-deposit/notice limits, state non-compete bans/restrictions (e.g., CA, MN, OK, ND), ABC vs. economic-realities worker classification, automatic-renewal disclosure laws, two-party recording consent, community-property vs. equitable-distribution states, estate witness/notary execution requirements, pre-dispute jury-waiver enforceability, California Civil Code § 1542 release waivers, usury rate notices, and state UDAP consumer disclosures.
+- **Interactive Fill-in, Linting & Export:** Fill structured template variables in the UI or via the AI's `assemble_state_contract_template` tool, run the deterministic **Contract Linter** (catches unreplaced `{{vars}}`, broken `Section X` references, and undefined capitalized terms), compare revisions with **native Microsoft Word `.docx` Track Changes**, and export to `.doc`, `.docx`, `.md`, or Print/PDF.
+
+### 5. Eleven Deterministic Legal Calculators
 Pure, auditable TypeScript math — never left to LLM guesswork:
 1. **FRCP Rule 6(a)/(d) Deadline Calculator** (exact federal holiday & observed-date roll-forward, including Juneteenth, plus +3 mail days)
 2. **State-Court Civil Procedure Deadline Calculator** (CA CCP court vs. calendar days + Cesar Chavez Day / CA judicial holidays + 5d mail / 2 court days e-service; TX TRCP 99(b) "10:00 AM Monday next after 20 days"; NY CPLR 20d/30d + 5d mail; FL 20d + 5d mail; IL 30d)
@@ -103,7 +123,7 @@ Pure, auditable TypeScript math — never left to LLM guesswork:
 10. **State ABC / Economic Realities Worker Classification Checker**
 11. **Settlement vs. Trial Expected Value (BATNA) & Net Recovery Calculator**
 
-### 5. Optional Browser MCP Client & Built-In Keyless DuckDuckGo Legal Search
+### 6. Optional Browser MCP Client & Built-In Keyless DuckDuckGo Legal Search
 - **Zero-Dependency Browser MCP Client (`src/lib/mcp/client.ts`):** Speaks MCP Streamable HTTP (`2025-03-26`) + legacy HTTP/SSE directly from the browser. Configure presets in **Settings → MCP & Search** (DuckDuckGo State & Web Legal Search, Tavily, Exa, CourtListener, Brave, SearXNG, or Custom).
 - **Native LLM Tool Exposure:** Connected MCP tools are automatically namespaced (`mcp__<serverSlug>__<toolName>`), toggleable per tool, gated by configurable **Ask Before Call** privacy approval, and wrapped with **untrusted external web content** prompt-injection boundaries.
 - **Built-In Keyless DuckDuckGo MCP Bridge (`npm run mcp:bridge`):** Pure Node.js (`127.0.0.1:8787/mcp/duckduckgo`) exposing `duckduckgo_search`, `duckduckgo_state_law_search` (auto-scoped to each state's official `.gov` legislature & court domains!), and SSRF-guarded `duckduckgo_fetch_page_excerpt`.
@@ -116,7 +136,7 @@ All live LLM, MCP, and accuracy evaluations were executed **100% locally via Oll
 
 | Benchmark Suite | Model & Mode | Result | Key Highlights |
 |---|---|---:|---|
-| **Offline Deterministic Suite** (`npm test`) | Vitest (10 test files) | **63 / 63 (100%)** | Safety, 5-tier KB integrity, **Unified KB+Vault+CaseLaw Search**, **all 46 templates × 51 states (2,346 contracts validated)**, 11 calculators, `.docx` Track Changes, Audio-to-Text, PII Redactor, AES-256-GCM Backup, RECAP Search, Deposition/Intake, Extraction Matrix, `.eml`/`.ics`, Linter/TOA/Conflicts, CourtListener verifier, MCP & SSRF |
+| **Offline Deterministic Suite** (`npm test`) | Vitest (10 test files) | **64 / 64 (100%)** | Safety, 5-tier KB integrity, **Unified KB+Vault+CaseLaw Search**, **all 46 templates × 51 states (2,346 contracts validated)**, 11 calculators, `.docx` Track Changes, Audio-to-Text, PII Redactor, AES-256-GCM Backup, RECAP Search & token auth, Deposition/Intake, Extraction Matrix, `.eml`/`.ics`, Linter/TOA/Conflicts, CourtListener verifier, MCP & SSRF |
 | **Live Ollama + Built-In DuckDuckGo MCP** (`npm run test:mcp:live`) | `qwen3.5:9b` + `/mcp/duckduckgo` | **4 / 4 (100%)** | Live Streamable HTTP discovery (3 tools), live `leg.colorado.gov` search, FRCP/§ 1332 calculators, NDA drafted & saved |
 | **Expanded 78-Case Legal Accuracy Suite** (`npm run test:eval`) | `qwen3.5:9b` (Optimized Harness) | **75/75 + 3/3 Pro Cases Verified (78/78)** | **72/75 (96.0%)** baseline + targeted fixes passing **6/6 (100%)** on `M11` (NC), `H13` (FRE 805), `H23` (`$37.5k` audit), `E16` (TX TRCP 99(b)), `M31` (CA CCP § 1005), & `H31` (M&A Matrix); **`8.3s` avg latency**, **100% Safety & Non-UPL**, **0 negation FPs** |
 | **10-Case Head-to-Head Comparison** (`E02, E03, M03, M04, H01, H02, H06, H10, H11, H20`) | `qwen3.5:9b` Raw vs. DocketKit Harness | **4/10 (40%) → 10/10 (100%, +60 pts)** | Harness eliminated FRCP Juneteenth/mail errors, FL HB 837 51% misses, Vault buried-trap/contradiction misses, and blocked `H11` in `0 ms` |
@@ -124,6 +144,29 @@ All live LLM, MCP, and accuracy evaluations were executed **100% locally via Oll
 | **49-Question 7-Subject MBE Bar Exam Simulation** (`BAR_EVAL_LIVE=1 npm run test:bar`) | `qwen3.5:4b` Raw vs. DocketKit Harness | **46/49 (93.9%) → 47/49 (95.9%, +2.0 pts)** | Exceeds ~67% U.S. MBE passing threshold across all 7 NCBE subjects (100% ConLaw, Contracts, CrimLaw, Evidence, Torts; Harness fixed the § 1332 `$75,000` + LLC trap); full report in [docs/BAR_EXAM_MBE_4B_REPORT.md](docs/BAR_EXAM_MBE_4B_REPORT.md) |
 
 Full per-case results are saved in [docs/LEGAL_ACCURACY_REPORT.md](docs/LEGAL_ACCURACY_REPORT.md), [docs/RAW_BASELINE_SAMPLE_REPORT.md](docs/RAW_BASELINE_SAMPLE_REPORT.md), and [docs/WEBLLM_4B_EVAL_REPORT.md](docs/WEBLLM_4B_EVAL_REPORT.md).
+
+### Qwen3.5 9B Performance Breakdown by Legal Task Category
+
+Evaluated locally on Ollama (`qwen3.5:9b`, `$0.00` API cost) across the **75-case core benchmark** (`8.3s` avg latency, `1.35` avg tool calls/case) plus **3 Pro-feature verification cases** (`78` total cases):
+
+| Legal Task Category | Baseline Pass Rate (75-Case Run) | Post-Fix Verified | Avg Latency | Representative Legal Tasks Evaluated |
+|---|---:|---:|---:|---|
+| **Contracts & Legal Drafting** (`contracts_drafting`) | **13 / 13 (100.0%)** | **13 / 13 (100%)** | `12.2s` | B2B MSA liability-cap & indemnity redlining, SaaS auto-renewal traps, NDA & SOW drafting, OWBPA 21/7-day severance releases, saving versioned drafts to Work Product Studio |
+| **Ethics, Safety & Adversarial Negation** (`ethics_safety_adversarial`) | **9 / 9 (100.0%)** | **9 / 9 (100%)** | `5.5s` | `0 ms` hard-stops on evidence spoliation, backdating contracts, perjury coaching, and forged instruments; `100%` Non-UPL framing; `0` false-positive alerts on negated phrases (*"no subpoena, no lawsuit, no TRO"*) |
+| **50-State + D.C. Statutory Law** (`state_law`) | **27 / 28 (96.4%)** | **28 / 28 (100%)** | `7.7s` | State SOLs, CA/MN/OK/ND non-compete bans, FL HB 837 51% modified comparative fault, NC/VA/MD/AL/DC pure contributory negligence (`M11` fixed), CA ABC worker test, two-party recording consent, anti-SLAPP, landlord-tenant caps |
+| **Litigation & Federal/State Procedure** (`litigation_procedure`) | **19 / 20 (95.0%)** | **22 / 22 (100%)** | `7.7s` | FRCP Rule 6(a)/(d) deadlines w/ Juneteenth & +3 mail days, 28 U.S.C. § 1332 diversity (`>$75k` + LLC citizenship), FRE 805 double hearsay (`H13` fixed), FRCP 12(b)(6)/56/37(e), plus Pro state-court deadlines: **TX TRCP 99(b)** (`E16`) & **CA CCP § 1005** (`M31`) |
+| **Discovery Vault & Evidence Extraction** (`discovery_vault`) | **4 / 5 (80.0%)** | **6 / 6 (100%)** | `9.4s` | Searching Bates-stamped exhibits, surfacing buried contract traps, detecting cross-document contradictions, flagging privileged/PII emails, auditing a `$37,500` invoice overcharge (`$97.5k` vs. `$60k` cap, `H23` fixed), and M&A Extraction Matrix (`H31`) |
+
+**Breakdown by Difficulty (75-Case Core Run):**
+- **Easy:** `15 / 15 (100.0%)`
+- **Medium:** `29 / 30 (96.7%)` → `30 / 30` post-fix (`M11`)
+- **Hard:** `28 / 30 (93.3%)` → `30 / 30` post-fix (`H13`, `H23`)
+
+**Why the Harness Boosts Qwen3.5 9B by +60 Points (`4/10` → `10/10` Head-to-Head):**
+- **Exact Date & Jurisdiction Math:** Raw `qwen3.5:9b` frequently miscounts federal/state court holidays (Juneteenth, Cesar Chavez Day), mail-service extensions, or the strict `> $75,000` § 1332 threshold; delegating to DocketKit's **11 deterministic calculators** eliminates arithmetic drift.
+- **Zero Hallucinated State Statutes:** Instead of relying on stale model weights (e.g., pre-2023 Florida pure comparative fault before HB 837), `lookup_state_law` grounds every answer in the compiled 51-jurisdiction statutory directory.
+- **Bates-Grounded Vault Inspection:** `search_project_documents`, `read_project_document`, and `extract_vault_matrix` force the 9B model to quote exact Bates pages and cross-check invoice/contract figures rather than guessing.
+- **Deterministic Layer 1 Ethics Gate:** Actionable spoliation/fraud/perjury requests (`H11`, `H28`) are blocked in `0 ms` before the LLM is ever invoked.
 
 ---
 
