@@ -1,0 +1,2036 @@
+{
+  "domain": "commercial_tech",
+  "templateIds": [
+    "tpl-mutual-nda",
+    "tpl-oneway-nda",
+    "tpl-msa",
+    "tpl-sow",
+    "tpl-saas-terms",
+    "tpl-dpa-privacy-addendum",
+    "tpl-equipment-lease",
+    "tpl-sale-of-goods-ucc"
+  ],
+  "states": {
+    "AL": {
+      "summary": "Alabama governs commercial B2B contracts under its common law, the Alabama Trade Secrets Act (Ala. Code § 8-27-1 et seq.), and enacted UCC Articles 2 and 2A (Ala. Code Title 7). Alabama has no general statewide B2C auto-renewal statute, but enacted the Alabama Personal Data Protection Act (HB 351, effective May 1, 2027) alongside its existing Data Breach Notification Act (§ 8-38-1 et seq.). Written contracts carry a 6-year statute of limitations (§ 6-2-34), while UCC goods sales follow a 4-year period (§ 7-2-725).",
+      "keyStatutes": [
+        {
+          "citation": "Ala. Code §§ 8-27-1 to 8-27-6",
+          "rule": "Alabama Trade Secrets Act governs misappropriation of trade secrets with a 2-year statute of limitations (§ 8-27-5) and exemplary damages for willful and malicious misappropriation."
+        },
+        {
+          "citation": "Ala. Code § 7-2-316 & § 7-2-725",
+          "rule": "UCC Article 2 requires conspicuous warranty disclaimers mentioning 'merchantability' and sets a 4-year limitations period for goods contracts (reducible to 1 year)."
+        },
+        {
+          "citation": "Ala. Code § 7-2A-101 et seq.",
+          "rule": "UCC Article 2A governs true commercial equipment leases and permits conspicuous AS-IS warranty disclaimers (§ 7-2A-214)."
+        },
+        {
+          "citation": "Ala. Code §§ 8-38-1 to 8-38-12",
+          "rule": "Alabama Data Breach Notification Act mandates reasonable security measures and notice to affected residents within 45 days of determining a breach occurred."
+        },
+        {
+          "citation": "Ala. Code § 6-2-34(4), (9)",
+          "rule": "Sets a 6-year statute of limitations for simple written and oral contracts not under seal (10 years if under seal under § 6-2-33)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Alabama's Trade Secrets Act has a shorter 2-year limitations period (Ala. Code § 8-27-5) than the uniform 3-year UTSA standard, requiring prompt enforcement upon discovery.",
+        "Under Ala. Code § 8-1-190 et seq., overly broad NDA non-use or non-solicitation covenants drafted to function as restraints on trade can be struck down unless tied to a protectable interest.",
+        "Prepare DPAs for the Alabama Personal Data Protection Act (HB 351) taking effect May 1, 2027, which adds controller-processor contract requirements enforced exclusively by the Attorney General."
+      ]
+    },
+    "AK": {
+      "summary": "Alaska enforces commercial agreements under the Alaska Uniform Trade Secrets Act (AS 45.50.910–.945), UCC Articles 2 and 2A (AS 45.02 and AS 45.12), and the Uniform Electronic Transactions Act (AS 09.80.010 et seq.). The state has neither a comprehensive consumer data privacy law nor a general statewide automatic-renewal statute, relying instead on the Personal Information Protection Act (AS 45.48) and the Unfair Trade Practices and Consumer Protection Act (AS 45.50.471). Non-UCC written and oral contracts share a relatively short 3-year statute of limitations (AS 09.10.053).",
+      "keyStatutes": [
+        {
+          "citation": "Alaska Stat. §§ 45.50.910–45.50.945",
+          "rule": "Alaska Uniform Trade Secrets Act protects trade secrets with a 3-year discovery-based limitations period (§ 45.50.930) and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "Alaska Stat. § 45.02.316 & § 45.02.725",
+          "rule": "UCC Article 2 governs commercial sales of goods with conspicuous disclaimer rules and a 4-year statute of limitations."
+        },
+        {
+          "citation": "Alaska Stat. § 45.12.101 et seq.",
+          "rule": "UCC Article 2A governs commercial leases of equipment and movable goods."
+        },
+        {
+          "citation": "Alaska Stat. §§ 45.48.010–45.48.090",
+          "rule": "Alaska Personal Information Protection Act requires expeditious breach notification and disposal safeguards for personal information."
+        },
+        {
+          "citation": "Alaska Stat. § 09.10.053",
+          "rule": "Imposes a 3-year statute of limitations on both written and oral commercial service contracts (shorter than UCC's 4-year goods period)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Alaska's 3-year limitations period for written MSAs and SaaS agreements (AS 09.10.053) is shorter than the 4–6 year window in most states; avoid inadvertently shortening it further without clear intent.",
+        "Alaska's Civil Rule 82 (loser-pays partial attorney's fees) applies in state court litigation even without a contractual fee-shifting clause, affecting commercial dispute leverage.",
+        "Deceptive B2B or B2C auto-renewal terms can still trigger treble damages under Alaska's UTPA (AS 45.50.471, .531)."
+      ]
+    },
+    "AZ": {
+      "summary": "Arizona commercial contracting is anchored by the Arizona Uniform Trade Secrets Act (A.R.S. § 44-401 et seq.), UCC Articles 2 and 2A (A.R.S. Title 47, Chs. 2 and 2A), and the Arizona Electronic Transactions Act (A.R.S. § 44-7001 et seq.). Arizona has no comprehensive consumer privacy law or general automatic-renewal statute, policing deceptive subscription practices through the Arizona Consumer Fraud Act (A.R.S. § 44-1522) and data breaches under A.R.S. §§ 18-551 to 18-552. Written contracts executed in Arizona enjoy a 6-year limitations period (A.R.S. § 12-548), but out-of-state written instruments face a 4-year limit (A.R.S. § 12-544(3)).",
+      "keyStatutes": [
+        {
+          "citation": "A.R.S. §§ 44-401 to 44-407",
+          "rule": "Arizona Uniform Trade Secrets Act governs trade secret misappropriation with a 3-year limitations period and attorneys' fees for bad-faith claims or willful misappropriation."
+        },
+        {
+          "citation": "A.R.S. § 47-2316 & § 47-2725",
+          "rule": "UCC Article 2 governs commercial goods sales, requiring conspicuous merchantability/fitness disclaimers and setting a 4-year limitations period."
+        },
+        {
+          "citation": "A.R.S. § 47-2A101 et seq.",
+          "rule": "UCC Article 2A governs commercial equipment leases and finance leases."
+        },
+        {
+          "citation": "A.R.S. § 12-341.01",
+          "rule": "Permits courts to award reasonable attorney's fees to the successful party in any contested action arising out of a contract, express or implied."
+        },
+        {
+          "citation": "A.R.S. §§ 18-551 to 18-552",
+          "rule": "Requires notification to affected Arizona residents within 45 days of determining a security system breach occurred (plus AG notice if >1,000 residents affected)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under A.R.S. § 12-341.01, discretionary prevailing-party attorney's fees apply by statute in Arizona contract litigation unless the parties expressly contract around or specify fee allocation.",
+        "Written contracts executed outside Arizona are subject to a 4-year limitations period (A.R.S. § 12-544(3)) rather than the 6-year in-state rule (A.R.S. § 12-548).",
+        "Under A.R.S. § 12-505 / § 47-2725, confirm whether a commercial transaction is predominantly goods (4 years) or services (6 years in-state)."
+      ]
+    },
+    "AR": {
+      "summary": "Arkansas commercial contracts are governed by the Arkansas Trade Secrets Act (Ark. Code Ann. § 4-75-601 et seq.), UCC Articles 2 and 2A (Ark. Code Ann. Title 4, Subtitles 1–2A), and a 5-year statute of limitations for written contracts (Ark. Code Ann. § 16-56-111). Effective 2025, Act 652 (Ark. Code Ann. § 4-86-112) imposes strict consumer automatic-renewal disclosures, affirmative consent, advance reminders, and click-to-cancel rules enforced via the ADTPA. While Arkansas lacks a general adult comprehensive privacy law, its Personal Information Protection Act (§ 4-110-101 et seq.) mandates breach notice and data security safeguards.",
+      "keyStatutes": [
+        {
+          "citation": "Ark. Code Ann. §§ 4-75-601 to 4-75-607",
+          "rule": "Arkansas Trade Secrets Act protects trade secrets and authorizes injunctive relief and damages for misappropriation."
+        },
+        {
+          "citation": "Ark. Code Ann. § 4-86-112",
+          "rule": "Act 652 of 2025 regulates consumer automatic renewal and continuous service contracts, requiring clear disclosures, affirmative consent, advance reminders, and online click-to-cancel."
+        },
+        {
+          "citation": "Ark. Code Ann. § 4-2-316 & § 4-2-725",
+          "rule": "UCC Article 2 governs commercial goods sales with conspicuous warranty disclaimers and a 4-year limitations period."
+        },
+        {
+          "citation": "Ark. Code Ann. § 4-110-101 et seq.",
+          "rule": "Personal Information Protection Act requires reasonable security procedures and expedient breach notification (including AG notice if >1,000 individuals affected)."
+        },
+        {
+          "citation": "Ark. Const. amend. 89",
+          "rule": "Establishes constitutional interest-rate caps (generally 17% per annum for non-federally-insured loans/extensions of credit), which can affect aggressive late-payment interest clauses."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Late-payment interest of 1.5% per month (18% APR) in MSAs or Sale of Goods templates can collide with Arkansas's 17% constitutional interest ceiling (Ark. Const. amend. 89); always retain a usury savings clause.",
+        "SaaS plans offered to consumers or sole proprietors in Arkansas must comply with Act 652 of 2025 (Ark. Code Ann. § 4-86-112) click-to-cancel and reminder mandates.",
+        "Arkansas courts strictly construe non-compete and overbroad restrictive covenants under Ark. Code Ann. § 4-75-101; keep NDA confidentiality covenants distinct from post-relationship non-competition."
+      ]
+    },
+    "CA": {
+      "summary": "California is one of the most heavily regulated jurisdictions for commercial and technology contracts, combining the California Uniform Trade Secrets Act (Cal. Civ. Code § 3426 et seq.), CCPA/CPRA (Cal. Civ. Code § 1798.100 et seq., with 2026 CPPA regulations), and the strict Automatic Renewal Law (Cal. Bus. & Prof. Code §§ 17600–17606, amended by AB 2863 eff. July 1, 2025). Pre-dispute contractual jury trial waivers are flatly unenforceable in California courts, and Civil Code § 1668 invalidates any clause exempting a party from fraud, willful injury, or violation of law. UCC Articles 2 and 2A are codified in Divisions 2 and 10 of the California Commercial Code, with a 4-year written-contract statute of limitations (Cal. Code Civ. Proc. § 337).",
+      "keyStatutes": [
+        {
+          "citation": "Cal. Civ. Code § 1798.100(d) (CCPA/CPRA)",
+          "rule": "Requires written Service Provider contracts expressly prohibiting selling/sharing personal information, limiting use to specified business purposes, and granting rights to stop and remediate unauthorized use."
+        },
+        {
+          "citation": "Cal. Bus. & Prof. Code §§ 17600–17606",
+          "rule": "California Automatic Renewal Law (as amended by AB 2863, eff. July 1, 2025) mandates clear disclosures, separate express affirmative consent with recordkeeping, click-to-cancel parity, and annual reminders."
+        },
+        {
+          "citation": "Cal. Civ. Code § 1668",
+          "rule": "Voids any contract term that directly or indirectly exempts anyone from responsibility for fraud, willful injury to person or property, or violation of law (whether willful or negligent)."
+        },
+        {
+          "citation": "Cal. Civ. Code §§ 3426–3426.11",
+          "rule": "California Uniform Trade Secrets Act (CUTSA) governs trade secret misappropriation and preempts common-law tort claims based on the same nucleus of facts."
+        },
+        {
+          "citation": "Cal. Com. Code §§ 2316, 2725 & §§ 10101–10600",
+          "rule": "California's codification of UCC Article 2 (Division 2) and UCC Article 2A (Division 10, not 2A) governs commercial sales and equipment leases."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Grafton Partners L.P. v. Superior Court",
+          "citation": "36 Cal. 4th 944, 116 P.3d 479 (2005)",
+          "holding": "Pre-dispute contractual waivers of the right to a jury trial are unenforceable under California Code of Civil Procedure § 631; parties seeking to avoid a jury must use an enforceable arbitration or judicial reference clause."
+        },
+        {
+          "caseName": "Edwards v. Arthur Andersen LLP",
+          "citation": "44 Cal. 4th 937, 189 P.3d 285 (2008)",
+          "holding": "Non-competition agreements are void under Cal. Bus. & Prof. Code § 16600 unless they fall within an express statutory exception; courts reject the 'narrow restraint' doctrine."
+        }
+      ],
+      "draftingTraps": [
+        "Pre-dispute jury waivers in MSAs, SaaS Terms, Equipment Leases, and UCC Sales agreements are void in California courts under Grafton Partners; substitute binding arbitration or judicial reference (Cal. Code Civ. Proc. § 638) if a non-jury forum is desired.",
+        "California codifies UCC Article 2A as Division 10 of the California Commercial Code (Cal. Com. Code § 10101 et seq.), not Article 2A; update statutory cross-references in California equipment leases.",
+        "Under Cal. Civ. Code § 1668, liability caps and consequential-damages exclusions cannot shield fraud, willful misconduct, or statutory violations; include explicit carve-outs and avoid disguising non-competes inside NDAs (§ 16600)."
+      ]
+    },
+    "CO": {
+      "summary": "Colorado regulates commercial and tech agreements through the Colorado Uniform Trade Secrets Act (C.R.S. § 7-74-101 et seq.), the Colorado Privacy Act (C.R.S. § 6-1-1301 et seq., expanded for biometric/neural data in 2025), and its Automatic Renewal Law (C.R.S. § 6-1-732). Notably, Colorado's version of UCC § 2-725 (C.R.S. § 4-2-725) adopts a 3-year statute of limitations for sales of goods (incorporating C.R.S. § 13-80-101) and **prohibits** parties from varying that limitations period by agreement. General written contracts carry a 3-year limitations period, except liquidated debts or determinable sums of money due carry a 6-year period (C.R.S. § 13-80-103.5).",
+      "keyStatutes": [
+        {
+          "citation": "C.R.S. §§ 6-1-1301 to 6-1-1313",
+          "rule": "Colorado Privacy Act requires controller-processor contracts with confidentiality duties, processing instructions, audit rights, and subprocessor flow-downs (including 2025 biometric/neural data rules)."
+        },
+        {
+          "citation": "C.R.S. § 6-1-732",
+          "rule": "Requires clear and conspicuous pre-purchase auto-renewal disclosures, advance reminder notices (25–40 days prior for terms ≥ 1 year), and a simple, cost-effective cancellation mechanism."
+        },
+        {
+          "citation": "C.R.S. § 4-2-725 & § 13-80-101(1)(a)",
+          "rule": "Sets a 3-year statute of limitations for UCC Article 2 sales of goods and expressly provides that the period of limitation may NOT be varied by agreement of the parties."
+        },
+        {
+          "citation": "C.R.S. §§ 7-74-101 to 7-74-110",
+          "rule": "Colorado Uniform Trade Secrets Act provides a 3-year limitations period, injunctive relief, and exemplary damages up to the amount of actual damages."
+        },
+        {
+          "citation": "C.R.S. § 4-2.5-101 et seq.",
+          "rule": "Colorado codifies UCC Article 2A as Article 2.5 of Title 4 for commercial equipment leases."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Unlike most states, Colorado prohibits contractually shortening or extending the 3-year UCC Article 2 statute of limitations (C.R.S. § 4-2-725); remove any 1-year contractual limitation clause in Colorado sales agreements.",
+        "Colorado codifies UCC Article 2A as Article 2.5 (C.R.S. § 4-2.5-101 et seq.); reference C.R.S. § 4-2.5-214 for conspicuous equipment-lease warranty disclaimers.",
+        "Liquidated payment obligations under an MSA or SaaS invoice may trigger Colorado's 6-year debt limitations period (C.R.S. § 13-80-103.5) rather than the 3-year general contract period."
+      ]
+    },
+    "CT": {
+      "summary": "Connecticut enforces commercial contracts under the Connecticut Uniform Trade Secrets Act (Conn. Gen. Stat. § 35-50 et seq.), UCC Articles 2 and 2A (Title 42a), and a 6-year written-contract statute of limitations (§ 52-576). Technology and SaaS vendors face rigorous compliance duties under the Connecticut Data Privacy Act (Conn. Gen. Stat. § 42-515 et seq., with universal opt-out signals and 2025–2026 expansions) and Connecticut's Automatic Renewal Law (§ 42-158ff, including 1-business-day voicemail cancellation processing effective July 1, 2026). Violations of auto-renewal or deceptive commercial terms can trigger CUTPA (§ 42-110a et seq.) punitive damages and attorney's fees.",
+      "keyStatutes": [
+        {
+          "citation": "Conn. Gen. Stat. §§ 42-515 to 42-525",
+          "rule": "Connecticut Data Privacy Act (CTDPA) requires detailed controller-processor DPAs with confidentiality, deletion/return, audit cooperation, and subprocessor flow-down obligations (cure period sunset Dec. 31, 2024)."
+        },
+        {
+          "citation": "Conn. Gen. Stat. § 42-158ff & § 42-126b",
+          "rule": "Regulates automatic renewals and trial offers with upfront disclosures, affirmative consent, annual reminders, simple online cancellation, and CUTPA enforcement."
+        },
+        {
+          "citation": "Conn. Gen. Stat. §§ 35-50 to 35-58",
+          "rule": "Connecticut Uniform Trade Secrets Act provides 3-year limitations, injunctive relief, and punitive damages up to 2x actual damages for willful misappropriation."
+        },
+        {
+          "citation": "Conn. Gen. Stat. § 42a-2-316 & § 42a-2-725",
+          "rule": "UCC Article 2 governs commercial goods sales with conspicuous warranty disclaimers and a 4-year limitations period."
+        },
+        {
+          "citation": "Conn. Gen. Stat. § 42-110b (CUTPA)",
+          "rule": "Broadly prohibits unfair or deceptive acts in trade or commerce, including B2B disputes, with actual damages, punitive damages, and attorney's fees."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "CUTPA (Conn. Gen. Stat. § 42-110a et seq.) applies to B2B commercial transactions, meaning bad-faith contract practices or deceptive SaaS renewal terms can escalate a standard breach into a statutory fee-shifting claim.",
+        "CTDPA's statutory cure period expired on December 31, 2024; DPAs covering Connecticut residents must include all § 42-521 mandatory processor terms from day one.",
+        "Executory oral contracts carry a 3-year limitations period (§ 52-581), whereas fully executed oral contracts and written contracts carry a 6-year period (§ 52-576)."
+      ]
+    },
+    "DE": {
+      "summary": "Delaware is the premier U.S. jurisdiction for B2B commercial agreements, offering a highly predictable contractarian jurisprudence in the Court of Chancery and Superior Court Complex Commercial Litigation Division, backed by 6 Del. C. § 2708 (enforcing Delaware choice-of-law clauses in contracts ≥ $100,000 without requiring a geographic nexus). Delaware adopted the Uniform Trade Secrets Act (6 Del. C. § 2001 et seq.), UCC Articles 2 and 2A (Title 6), the Delaware Personal Data Privacy Act (6 Del. C. ch. 12D, eff. Jan. 1, 2025), and a consumer auto-renewal statute (6 Del. C. §§ 2731–2737). While the default written-contract statute of limitations is 3 years (10 Del. C. § 8106), commercial contracts of at least $100,000 may contractually specify a limitations period up to 20 years (§ 8106(c)).",
+      "keyStatutes": [
+        {
+          "citation": "6 Del. C. § 2708",
+          "rule": "Mandates enforcement of Delaware governing-law and forum-selection clauses in written commercial contracts involving at least $100,000, deeming the choice conclusive of a significant relationship."
+        },
+        {
+          "citation": "10 Del. C. § 8106(a), (c)",
+          "rule": "Sets a 3-year general contract statute of limitations, but permits parties to a written contract involving at least $100,000 to specify a limitations period of up to 20 years."
+        },
+        {
+          "citation": "6 Del. C. §§ 2001–2009",
+          "rule": "Delaware Uniform Trade Secrets Act governs misappropriation of trade secrets with a 3-year limitations period."
+        },
+        {
+          "citation": "6 Del. C. ch. 12D (§§ 12D-101 to 12D-111)",
+          "rule": "Delaware Personal Data Privacy Act (eff. Jan. 1, 2025; universal opt-out eff. Jan. 1, 2026) mandates written controller-processor contracts and covers entities processing data of ≥ 35,000 Delaware residents."
+        },
+        {
+          "citation": "6 Del. C. §§ 2731–2737",
+          "rule": "Consumer auto-renewal statute requiring clear upfront disclosures, 30–60 day advance reminders for renewals extending duration past 12 months, and online cancellation parity."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Abry Partners V, L.P. v. F & W Acquisition LLC",
+          "citation": "891 A.2d 1032 (Del. Ch. 2006)",
+          "holding": "Delaware respects anti-reliance clauses and contractual liability caps between sophisticated B2B parties, but public policy prohibits using a contract cap to insulate a party from intentional fraud within the contract's express representations."
+        },
+        {
+          "caseName": "SIGA Technologies, Inc. v. PharmAthene, Inc.",
+          "citation": "67 A.3d 330 (Del. 2013)",
+          "holding": "An express contractual obligation to negotiate a definitive commercial agreement in good faith is enforceable under Delaware law, and bad-faith breach can support expectation damages."
+        }
+      ],
+      "draftingTraps": [
+        "Under Abry Partners, an MSA or SaaS liability cap will not protect intentional intra-contractual fraud; explicitly carve out intentional fraud while using a clear anti-reliance clause to foreclose extra-contractual fraud claims.",
+        "To invoke Delaware's statutory choice-of-law safe harbor (6 Del. C. § 2708) or extended limitations period (10 Del. C. § 8106(c)), the contract must involve at least $100,000 and expressly invoke Delaware law.",
+        "Delaware's DPDPA has a low applicability threshold (35,000 consumers, or 10,000 with >20% revenue from data sales), sweeping in many mid-sized B2B2C SaaS platforms."
+      ]
+    },
+    "DC": {
+      "summary": "The District of Columbia governs commercial contracts under the D.C. Uniform Trade Secrets Act (D.C. Code § 36-401 et seq.), UCC Articles 2 and 2A (Title 28), and a 3-year statute of limitations for simple written and oral contracts (D.C. Code § 12-301(7); 4 years for UCC goods under § 28:2-725). D.C. enforces a strict Automatic Renewal Protections Act (D.C. Code §§ 28A-201 to 28A-204) that voids non-compliant renewals and deems violations unlawful under the D.C. Consumer Protection Procedures Act (§ 28-3904). While D.C. has not enacted a comprehensive consumer privacy statute, its data breach and security statute (§§ 28-3851 to 28-3853) covers personal, medical, biometric, and genetic data.",
+      "keyStatutes": [
+        {
+          "citation": "D.C. Code §§ 28A-201 to 28A-204",
+          "rule": "Automatic Renewal Protections Act mandates clear disclosures, 30–60 day advance reminders for 12+ month contracts, and 1–7 day notice plus affirmative consent before free-trial conversions; violations void the renewal."
+        },
+        {
+          "citation": "D.C. Code §§ 36-401 to 36-410",
+          "rule": "D.C. Uniform Trade Secrets Act protects trade secrets with a 3-year discovery-based limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "D.C. Code §§ 28:2-316, 28:2-725 & § 28:2A-101 et seq.",
+          "rule": "UCC Articles 2 and 2A govern commercial sales of goods and equipment leases (4-year limitations period for goods)."
+        },
+        {
+          "citation": "D.C. Code §§ 28-3851 to 28-3853",
+          "rule": "Requires reasonable data security safeguards and expedient breach notice (plus AG notice if ≥ 50 D.C. residents affected), covering biometric and genetic data."
+        },
+        {
+          "citation": "D.C. Code § 12-301(6), (7)",
+          "rule": "Sets a 3-year statute of limitations for simple contracts, but a 12-year period for contracts executed 'under seal'."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Avoid casually printing '(SEAL)' next to signature lines in D.C. commercial contracts unless you intentionally want to quadruple the statute of limitations from 3 years to 12 years under D.C. Code § 12-301(6).",
+        "Under D.C. Code § 28-3852, breach notification to the D.C. Attorney General is triggered at just 50 affected residents—one of the lowest AG-notice thresholds in the U.S.—so align DPA breach SLAs accordingly.",
+        "Non-compliant auto-renewals under D.C. Code § 28A-203 are automatically void and actionable under the CPPA (§ 28-3904), which permits statutory damages and attorney's fees."
+      ]
+    },
+    "FL": {
+      "summary": "Florida provides a business-friendly commercial regime governed by the Florida Uniform Trade Secrets Act (Fla. Stat. Ch. 688), UCC Articles 2 and 2A (Fla. Stat. Chs. 672 and 680), and a 5-year written-contract statute of limitations (Fla. Stat. § 95.11(2)(b)). Florida enforces automatic-renewal notice rules for service contracts of 12+ months (Fla. Stat. § 501.165) and the Florida Digital Bill of Rights (Fla. Stat. §§ 501.701–501.721, eff. July 1, 2024), though FDBR applies primarily to $1B+ revenue tech controllers. Importantly, Florida's Supreme Court restricted the economic loss rule strictly to products liability cases, meaning extra-contractual fraud or independent tort claims can survive alongside commercial breach-of-contract suits.",
+      "keyStatutes": [
+        {
+          "citation": "Fla. Stat. §§ 688.001–688.009",
+          "rule": "Florida Uniform Trade Secrets Act provides a 3-year limitations period, injunctive relief, and exemplary damages up to 2x actual damages for willful misappropriation."
+        },
+        {
+          "citation": "Fla. Stat. § 501.165",
+          "rule": "Requires clear and conspicuous disclosure of auto-renewal terms in service contracts and 30–60 day advance written/electronic notice before cancellation deadlines for 12+ month contracts renewing >1 month."
+        },
+        {
+          "citation": "Fla. Stat. §§ 501.701–501.721",
+          "rule": "Florida Digital Bill of Rights (FDBR) imposes processor-contract and consumer-rights rules on large ($1B+ revenue) covered controllers; enforced exclusively by the AG."
+        },
+        {
+          "citation": "Fla. Stat. §§ 672.316, 672.725 & Ch. 680",
+          "rule": "Florida UCC Article 2 (Ch. 672) and Article 2A (Ch. 680) govern commercial sales and equipment leases; note Florida's 5-year general written-contract SOL under § 95.11(2)(b) also applies to UCC sales (Florida did not enact UCC § 2-725's 4-year text)."
+        },
+        {
+          "citation": "Fla. Stat. § 501.171 (FIPA)",
+          "rule": "Florida Information Protection Act mandates reasonable security safeguards and breach notification within 30 days of determination (plus Dept. of Legal Affairs notice if ≥ 500 residents affected)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Tiara Condominium Ass'n, Inc. v. Marsh & McLennan Cos., Inc.",
+          "citation": "110 So. 3d 399 (Fla. 2013)",
+          "holding": "Florida's economic loss rule applies only to products liability cases, leaving commercial contract parties to rely on independent-tort doctrine and well-drafted integration/anti-reliance clauses to bar tort claims."
+        }
+      ],
+      "draftingTraps": [
+        "Florida repealed UCC § 2-725 and instead applies its 5-year written-contract limitations period (Fla. Stat. § 95.11(2)(b))—and under Fla. Stat. § 95.03, ANY contractual provision shortening the statute of limitations is VOID!",
+        "Because Florida's FIPA (Fla. Stat. § 501.171) requires consumer breach notice within 30 days, a 48–72 hour vendor-to-customer incident SLA in a DPA is essential.",
+        "Florida is an all-party recording-consent state (Fla. Stat. § 934.03); ensure SaaS call-recording or AI meeting-transcription features obtain explicit all-party consent."
+      ]
+    },
+    "GA": {
+      "summary": "Georgia governs commercial and technology contracts under the Georgia Trade Secrets Act (O.C.G.A. § 10-1-760 et seq.), UCC Articles 2 and 2A (O.C.G.A. Title 11), and a 6-year written-contract statute of limitations (O.C.G.A. § 9-3-24; 4 years for UCC goods under § 11-2-725). Critically, the Georgia Supreme Court holds pre-dispute contractual jury trial waivers unenforceable in Georgia courts. Georgia also regulates both long-term service-contract auto-renewals (O.C.G.A. § 13-12-1 et seq.) and online subscription auto-renewals under the Georgia Online Automatic Renewal Transparency Act (O.C.G.A. § 10-1-439.5 et seq., eff. Jan. 1, 2024).",
+      "keyStatutes": [
+        {
+          "citation": "O.C.G.A. §§ 10-1-760 to 10-1-767",
+          "rule": "Georgia Trade Secrets Act provides a 5-year statute of limitations (§ 10-1-766) and exemplary damages up to 2x actual damages for willful and malicious misappropriation."
+        },
+        {
+          "citation": "O.C.G.A. § 13-12-1 et seq. & § 10-1-439.5 et seq.",
+          "rule": "Service contracts of 12+ months auto-renewing >1 month require 30–60 day reminder notice (and affirmative consent for >24-month renewals); online subscriptions require upfront disclosure, acknowledgment, and simple online cancellation."
+        },
+        {
+          "citation": "O.C.G.A. §§ 11-2-316, 11-2-725 & § 11-2A-101 et seq.",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with conspicuous disclaimer requirements."
+        },
+        {
+          "citation": "O.C.G.A. § 9-3-24 & § 9-3-23",
+          "rule": "Sets a 6-year statute of limitations for simple written contracts (20 years for instruments executed under seal)."
+        },
+        {
+          "citation": "O.C.G.A. § 10-1-910 et seq.",
+          "rule": "Georgia Personal Identity Protection Act mandates expeditious data breach notification (AG notice not generally required, but credit reporting agencies must be notified if >10,000 residents affected)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Bank South, N.A. v. Howard",
+          "citation": "264 Ga. 339, 444 S.E.2d 799 (1994)",
+          "holding": "Pre-dispute contractual waivers of the right to a jury trial are unenforceable under the Georgia Constitution and O.C.G.A. § 9-11-39(a)."
+        }
+      ],
+      "draftingTraps": [
+        "Pre-dispute jury trial waivers in MSAs, SaaS Terms, Equipment Leases, and UCC Sales contracts are void in Georgia state courts under Bank South v. Howard; use a valid arbitration clause if jury avoidance is required.",
+        "Georgia's Trade Secrets Act carries an unusually long 5-year statute of limitations (O.C.G.A. § 10-1-766), compared to 3 years in most UTSA states.",
+        "Under O.C.G.A. § 13-8-53(e), confidentiality covenants covering non-trade-secret information may run without a geographic limit, but overbroad non-solicitation language embedded in an NDA can still trigger Georgia Restrictive Covenants Act scrutiny."
+      ]
+    },
+    "HI": {
+      "summary": "Hawaii commercial contracts are governed by the Hawaii Uniform Trade Secrets Act (HRS Ch. 482B), UCC Articles 2 and 2A (HRS Ch. 490), and a 6-year written-contract statute of limitations (HRS § 657-1; 4 years for UCC goods under HRS § 490:2-725). Hawaii enforces a comprehensive consumer automatic-renewal statute (HRS § 481-9.5) requiring clear disclosures, affirmative consent, retainable acknowledgments, and 30–60 day advance notices for terms of 12+ months. While Hawaii has no comprehensive consumer privacy law, it enforces data breach notification under HRS Ch. 487N and strict UDAP remedies under HRS § 480-2.",
+      "keyStatutes": [
+        {
+          "citation": "HRS §§ 482B-1 to 482B-9",
+          "rule": "Hawaii Uniform Trade Secrets Act protects trade secrets with a 3-year discovery-based limitations period and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "HRS § 481-9.5",
+          "rule": "Regulates consumer automatic-renewal and continuous-service contracts, mandating clear disclosures, affirmative consent, easy cancellation, and 30–60 day advance reminders for 12+ month terms."
+        },
+        {
+          "citation": "HRS §§ 490:2-316, 490:2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "HRS Ch. 487N (§§ 487N-1 to 487N-7)",
+          "rule": "Requires breach notification without unreasonable delay to affected residents and to the Office of Consumer Protection if >1,000 persons are affected."
+        },
+        {
+          "citation": "HRS § 480-4(d)",
+          "rule": "Bans non-compete and non-solicitation clauses for employees of a 'technology business,' a key boundary when pairing NDAs with tech-sector talent agreements."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under HRS § 480-4(d), non-compete and non-solicitation clauses are void for employees of a 'technology business'; never slip employee non-solicitation language into a Hawaii tech NDA or MSA without checking statutory boundaries.",
+        "Under HRS § 607-14, prevailing-party attorney's fees in assumpsit (contract) actions are statutorily capped at 25% of the judgment, even if the contract specifies full fee-shifting.",
+        "Refusing to honor a consumer's cancellation request under HRS § 481-9.5 constitutes an unfair/deceptive practice under HRS § 480-2."
+      ]
+    },
+    "ID": {
+      "summary": "Idaho governs commercial and technology agreements under the Idaho Trade Secrets Act (Idaho Code § 48-801 et seq.), UCC Articles 2 and 2A (Idaho Code Title 28), and a 5-year written-contract statute of limitations (Idaho Code § 5-216; 4 years for UCC goods under § 28-2-725). Online automatic-renewal sellers must comply with Idaho Code § 48-603G (eff. Jan. 1, 2023), which mandates upfront disclosures, cost-free online cancellation for online signups, and 30–60 day advance notices for 12+ month terms. Idaho has no comprehensive consumer privacy law, relying on its Data Breach Notification Act (§§ 28-51-104 to 28-51-107) and the Idaho Consumer Protection Act (§ 48-601 et seq.).",
+      "keyStatutes": [
+        {
+          "citation": "Idaho Code §§ 48-801 to 48-807",
+          "rule": "Idaho Trade Secrets Act governs misappropriation with a 3-year limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "Idaho Code § 48-603G",
+          "rule": "Requires clear pre-purchase disclosures, cost-free online cancellation for online sign-ups, and 30–60 day renewal notices for terms of 12+ months; enforced via the ICPA."
+        },
+        {
+          "citation": "Idaho Code §§ 28-2-316, 28-2-725 & Ch. 12 (Art. 2A)",
+          "rule": "UCC Article 2 and Article 2A (codified as Title 28, Ch. 12) govern commercial sales and equipment leases."
+        },
+        {
+          "citation": "Idaho Code § 29-110",
+          "rule": "Voids any contractual stipulation that restricts a party from enforcing rights in Idaho tribunals or limits the statutory time within which a party may enforce contract rights (with narrow exceptions)."
+        },
+        {
+          "citation": "Idaho Code §§ 28-51-104 to 28-51-107",
+          "rule": "Requires expedient breach notification to affected residents and notice to the Attorney General within 24 hours of discovery for public agencies (and promptly for commercial entities)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Idaho Code § 29-110 invalidates contractual clauses that shorten Idaho's statutory limitations period or strip Idaho courts of jurisdiction via out-of-state forum-selection clauses in many contexts—verify forum and SOL clauses carefully.",
+        "Under Idaho Code § 12-120(3), the prevailing party in any civil action to recover on a 'commercial transaction' is statutorily entitled to reasonable attorney's fees even without a contract clause.",
+        "Idaho codifies UCC Article 2A in Title 28, Chapter 12 (Idaho Code § 28-12-101 et seq.), not Chapter 2A."
+      ]
+    },
+    "IL": {
+      "summary": "Illinois is a major commercial hub governed by the Illinois Trade Secrets Act (765 ILCS 1065/), UCC Articles 2 and 2A (810 ILCS 5/), and a generous 10-year statute of limitations for written contracts (735 ILCS 5/13-206; 4 years for UCC goods under 810 ILCS 5/2-725). While Illinois lacks a general omnibus privacy statute, its Biometric Information Privacy Act (BIPA, 740 ILCS 14/) creates massive statutory-damages exposure with a private right of action for any SaaS or AI vendor handling facial geometry, voiceprints, or other biometric identifiers. Illinois also enforces a strict Automatic Contract Renewal Act (815 ILCS 601/, updated by P.A. 103-0070 eff. Jan. 1, 2024) covering both free-trial conversions and 12+ month renewals.",
+      "keyStatutes": [
+        {
+          "citation": "740 ILCS 14/1 et seq. (BIPA)",
+          "rule": "Biometric Information Privacy Act requires a public written retention/destruction schedule, informed written release before collecting biometric identifiers, and prohibits profiting from biometrics—enforced by a private right of action ($1,000–$5,000 per violation)."
+        },
+        {
+          "citation": "815 ILCS 601/1 et seq.",
+          "rule": "Illinois Automatic Contract Renewal Act (amended eff. Jan. 1, 2024) mandates clear pre-purchase disclosures, affirmative consent, 3–21 day free-trial reminders (>32 days), and 15–45 day renewal notices for 12+ month contracts."
+        },
+        {
+          "citation": "765 ILCS 1065/1 et seq.",
+          "rule": "Illinois Trade Secrets Act sets a 5-year statute of limitations (765 ILCS 1065/7) and authorizes injunctive relief for actual or threatened misappropriation."
+        },
+        {
+          "citation": "810 ILCS 5/2-316, 5/2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with conspicuous disclaimer rules."
+        },
+        {
+          "citation": "735 ILCS 5/13-206",
+          "rule": "Provides a 10-year statute of limitations for written contracts (5 years for oral contracts under 735 ILCS 5/13-205)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Rosenbach v. Six Flags Entertainment Corp.",
+          "citation": "2019 IL 123186, 129 N.E.3d 1197 (Ill. 2019)",
+          "holding": "A person need not allege actual injury or adverse effect beyond violation of statutory BIPA rights to qualify as an 'aggrieved' person entitled to sue for statutory damages and injunctive relief."
+        },
+        {
+          "caseName": "PepsiCo, Inc. v. Redmond",
+          "citation": "54 F.3d 1262 (7th Cir. 1995)",
+          "holding": "Applying the Illinois Trade Secrets Act, a plaintiff may obtain injunctive relief under the 'inevitable disclosure' doctrine by proving a defendant's new role will inevitably lead to reliance on trade secrets."
+        }
+      ],
+      "draftingTraps": [
+        "Any SaaS, AI, or DPA contract touching Illinois users' voiceprints, faceprints, or biometric identifiers must include explicit BIPA allocation of responsibility, written-release workflows, and retention/destruction schedules—standard CCPA language does NOT cover BIPA.",
+        "Illinois is an all-party eavesdropping/recording state (720 ILCS 5/14-2); SaaS voice/video recording features require consent from all parties.",
+        "Illinois's Trade Secrets Act has a 5-year limitations period (765 ILCS 1065/7), and written MSAs carry a 10-year limitations period (735 ILCS 5/13-206)."
+      ]
+    },
+    "IN": {
+      "summary": "Indiana governs commercial B2B contracts under the Indiana Uniform Trade Secrets Act (Ind. Code § 24-2-3-1 et seq.), UCC Articles 2 and 2A (Ind. Code Title 26, Art. 1), and a 10-year written-contract statute of limitations (Ind. Code § 34-11-2-11; 6 years for written contracts for the payment of money under § 34-11-2-9; 4 years for UCC goods). Effective January 1, 2026, the Indiana Consumer Data Protection Act (Ind. Code § 24-15) mandates controller-processor DPA terms, enforced exclusively by the Attorney General with a 30-day cure period. Indiana has no general statewide automatic-renewal statute, relying on general contract law and the Deceptive Consumer Sales Act (§ 24-5-0.5).",
+      "keyStatutes": [
+        {
+          "citation": "Ind. Code § 24-15-1-1 et seq. (ICDPA)",
+          "rule": "Indiana Consumer Data Protection Act (eff. Jan. 1, 2026) mandates written controller-processor contracts with confidentiality, deletion/return, audit cooperation, and subprocessor flow-downs; AG-only enforcement with a 30-day cure period."
+        },
+        {
+          "citation": "Ind. Code §§ 24-2-3-1 to 24-2-3-8",
+          "rule": "Indiana Uniform Trade Secrets Act provides a 3-year discovery-based limitations period and exemplary damages up to 2x actual loss for willful misappropriation."
+        },
+        {
+          "citation": "Ind. Code §§ 26-1-2-316, 26-1-2-725 & Ch. 2.1",
+          "rule": "UCC Article 2 and Article 2A (codified as Chapter 2.1 of Ind. Code 26-1) govern commercial sales and equipment leases."
+        },
+        {
+          "citation": "Ind. Code § 24-4.9-1-1 et seq.",
+          "rule": "Indiana Data Breach Notification Act requires notice to affected residents and the Attorney General without unreasonable delay (within 45 days of discovery)."
+        },
+        {
+          "citation": "Ind. Code § 34-11-2-11 & § 34-11-2-9",
+          "rule": "Sets a 10-year statute of limitations for general written contracts and 6 years for written contracts for the payment of money."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Indiana codifies UCC Article 2A as Chapter 2.1 (Ind. Code § 26-1-2.1-101 et seq.); cite Chapter 2.1 rather than Article 2A in Indiana equipment leases.",
+        "DPAs for Indiana customers must include ICDPA § 24-15-5-2 mandatory processor clauses (active as of January 1, 2026).",
+        "Under Indiana's 45-day breach notification rule (Ind. Code § 24-4.9-3-3), ensure vendor incident reporting SLAs give Customer ample time to investigate and notify both residents and the Indiana AG."
+      ]
+    },
+    "IA": {
+      "summary": "Iowa enforces commercial agreements under the Iowa Uniform Trade Secrets Act (Iowa Code Ch. 550), UCC Articles 2 and 2A (Iowa Code Ch. 554, Arts. 2 and 13), and a 10-year statute of limitations for written contracts (Iowa Code § 614.1(5); 5 years for unwritten contracts). Effective January 1, 2025, the Iowa Consumer Data Protection Act (Iowa Code Ch. 715D) mandates written controller-processor DPAs with a 90-day statutory cure period and exclusive Attorney General enforcement. Iowa has no universal general-purpose auto-renewal statute, regulating specific sectors (e.g., exercise clubs and service contracts) and policing deceptive billing under Iowa Code § 714.16 and Ch. 714H.",
+      "keyStatutes": [
+        {
+          "citation": "Iowa Code Ch. 715D (§§ 715D.1–715D.9)",
+          "rule": "Iowa Consumer Data Protection Act (eff. Jan. 1, 2025) requires controller-processor contracts with confidentiality, deletion/return, and subprocessor obligations; enforced solely by the AG with a 90-day cure period."
+        },
+        {
+          "citation": "Iowa Code §§ 550.1–550.8",
+          "rule": "Iowa Uniform Trade Secrets Act sets a 3-year limitations period (§ 550.8) and authorizes injunctive relief and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "Iowa Code §§ 554.2316, 554.2725 & Art. 13",
+          "rule": "UCC Article 2 (5-year SOL under § 554.2725 / § 614.1(4) or 10-year written contract SOL—Iowa uniquely omitted the 4-year text of § 2-725!) and Article 2A (codified as Article 13, § 554.13101 et seq.)."
+        },
+        {
+          "citation": "Iowa Code § 715C.1–.2",
+          "rule": "Requires expeditious breach notification to affected residents and AG notice within 5 business days after consumer notice if >500 Iowa residents are affected."
+        },
+        {
+          "citation": "Iowa Code § 614.1(5)",
+          "rule": "Establishes a 10-year statute of limitations for written contracts."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Iowa uniquely omitted the standard 4-year text of UCC § 2-725(1), applying Iowa's general 5-year (unwritten) or 10-year (written) contract limitations period (§ 614.1(4)-(5)) to UCC Article 2 goods claims—while still allowing contractual reduction to not less than 1 year!",
+        "Iowa codifies UCC Article 2A as Article 13 of Chapter 554 (Iowa Code § 554.13101 et seq.), not Article 2A.",
+        "Under Iowa Code § 554.2725 / § 614.1, verify whether a SaaS or MSA dispute is governed by the 10-year written contract period unless contractually shortened."
+      ]
+    },
+    "KS": {
+      "summary": "Kansas governs commercial and technology contracts under the Kansas Uniform Trade Secrets Act (K.S.A. 60-3320 et seq.), UCC Articles 2 and 2A (K.S.A. Ch. 84), and a 5-year written-contract statute of limitations (K.S.A. 60-511; 4 years for UCC goods under K.S.A. 84-2-725). Kansas has enacted neither a comprehensive consumer data privacy law nor a general automatic-renewal statute, enforcing clear commercial evergreen clauses under general contract principles and policing deceptive consumer practices under the Kansas Consumer Protection Act (K.S.A. 50-623 et seq.). Kansas is also home to the landmark UCC § 2-207 decision Klocek v. Gateway, Inc. rejecting 'terms-later' shrinkwrap assent against non-merchants.",
+      "keyStatutes": [
+        {
+          "citation": "K.S.A. §§ 60-3320 to 60-3330",
+          "rule": "Kansas Uniform Trade Secrets Act protects trade secrets with a 3-year discovery-based limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "K.S.A. §§ 84-2-316, 84-2-725 & Art. 2a",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with conspicuous disclaimer mandates and a 4-year goods SOL."
+        },
+        {
+          "citation": "K.S.A. § 50-639",
+          "rule": "Kansas Consumer Protection Act strictly prohibits excluding or limiting implied warranties of merchantability or fitness in CONSUMER transactions (though commercial B2B disclaimers remain enforceable under UCC § 2-316)."
+        },
+        {
+          "citation": "K.S.A. §§ 50-7a01 to 50-7a04",
+          "rule": "Requires expedient breach notification to affected Kansas residents without unreasonable delay."
+        },
+        {
+          "citation": "K.S.A. § 60-511(1)",
+          "rule": "Sets a 5-year statute of limitations for written contracts (3 years for unwritten contracts under K.S.A. 60-512)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Klocek v. Gateway, Inc.",
+          "citation": "104 F. Supp. 2d 1332 (D. Kan. 2000)",
+          "holding": "Applying Kansas UCC § 2-207, post-purchase 'terms in the box' are mere proposals for additional terms that do not bind a non-merchant buyer without express assent."
+        }
+      ],
+      "draftingTraps": [
+        "Under K.S.A. § 50-639, implied warranty disclaimers are VOID in Kansas consumer sales—make sure B2B UCC Sale of Goods and SaaS templates clearly document commercial business use and never deploy them verbatim to Kansas consumers.",
+        "Under Klocek v. Gateway, ensure SaaS terms and UCC sales conditions are presented and assented to BEFORE purchase/shipment rather than post-delivery.",
+        "Kansas generally enforces commercial forum-selection and jury-waiver clauses when conspicuous and knowingly executed."
+      ]
+    },
+    "KY": {
+      "summary": "Kentucky commercial contracting is governed by the Kentucky Uniform Trade Secrets Act (KRS 365.880–.900), UCC Articles 2 and 2A (KRS Ch. 355), and a 10-year statute of limitations for written contracts executed after July 15, 2014 (KRS 413.160; 4 years for UCC goods under KRS 355.2-725). Effective January 1, 2026, the Kentucky Consumer Data Protection Act (KRS 367.3611–.3629) imposes mandatory controller-processor DPA terms enforced exclusively by the Attorney General. Kentucky also regulates consumer automatic renewals exceeding one month under KRS 365.400–.408, requiring clear disclosures, affirmative consent, and accessible cancellation.",
+      "keyStatutes": [
+        {
+          "citation": "KRS §§ 367.3611 to 367.3629 (KCDPA)",
+          "rule": "Kentucky Consumer Data Protection Act (eff. Jan. 1, 2026) mandates written controller-processor contracts with confidentiality, deletion/return, audit cooperation, and subprocessor flow-downs; AG-only enforcement with 30-day cure."
+        },
+        {
+          "citation": "KRS §§ 365.400 to 365.408",
+          "rule": "Requires clear and conspicuous disclosures, affirmative consent, and accessible cancellation for consumer automatic renewals exceeding one month."
+        },
+        {
+          "citation": "KRS §§ 365.880 to 365.900",
+          "rule": "Kentucky Uniform Trade Secrets Act provides a 3-year discovery-based limitations period and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "KRS §§ 355.2-316, 355.2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "KRS § 413.160",
+          "rule": "Establishes a 10-year statute of limitations for written contracts executed after July 15, 2014 (15 years if executed on or before that date under KRS 413.090(2))."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "DPAs covering Kentucky residents must incorporate KCDPA mandatory processor clauses (effective January 1, 2026).",
+        "Under KRS 413.160, written B2B MSAs and SaaS contracts carry a 10-year limitations period unless contractually shortened (where permitted).",
+        "Kentucky's data breach statute (KRS 365.732) requires notice in the most expedient time possible and without unreasonable delay, with credit-reporting agency notice if >1,000 individuals are affected."
+      ]
+    },
+    "LA": {
+      "summary": "Louisiana is the ONLY U.S. state with a civil-law commercial code that has NOT adopted UCC Article 2 (Sales) or UCC Article 2A (Leases): sales of goods are governed by Louisiana Civil Code Book III, Title VII (La. C.C. arts. 2438–2659) including implied warranties against redhibitory defects, and equipment leases are governed by the Civil Code (La. C.C. art. 2668 et seq.) and the Louisiana Lease of Movables Act (La. R.S. 9:3301 et seq.). Louisiana adopted the Uniform Trade Secrets Act (La. R.S. 51:1431 et seq.), enacted the Louisiana Data Privacy Act (Acts 2026, No. 502, eff. Jan. 1, 2027), and enforces strict auto-renewal and click-to-cancel rules (La. R.S. 9:2716 and La. R.S. 51:3301 et seq., eff. Jan. 1, 2027). Critically, La. C.C. art. 2004 voids any clause excluding or limiting liability for intentional or gross fault, and general contract actions carry a 10-year liberative prescription (La. C.C. art. 3499).",
+      "keyStatutes": [
+        {
+          "citation": "La. C.C. arts. 2438–2659 (esp. arts. 2520–2548)",
+          "rule": "Governs sales of movable goods in lieu of UCC Article 2; implies a warranty against redhibitory defects that may be waived ONLY in clear, unambiguous terms brought to the buyer's attention (art. 2548)."
+        },
+        {
+          "citation": "La. R.S. 9:3301 et seq. & La. C.C. art. 2668 et seq.",
+          "rule": "Louisiana Lease of Movables Act and Civil Code Title IX govern commercial equipment leases in lieu of UCC Article 2A, including specific statutory default/repossession and liquidated-damages rules."
+        },
+        {
+          "citation": "La. C.C. art. 2004",
+          "rule": "Declares NULL any contractual clause that, in advance, excludes or limits the liability of one party for intentional or gross fault, or for causing physical injury to the other party."
+        },
+        {
+          "citation": "La. R.S. 51:1431 to 51:1439 (LUTSA)",
+          "rule": "Louisiana Uniform Trade Secrets Act governs trade secret misappropriation with a 3-year prescriptive period (unlike most states, LUTSA does NOT authorize punitive/exemplary damages)."
+        },
+        {
+          "citation": "La. R.S. 9:2716 & La. R.S. 51:3301 et seq.",
+          "rule": "Regulates automatic renewals (converting non-compliant renewals to 30-day terms) plus the Louisiana Click-to-Cancel Act (eff. Jan. 1, 2027); Louisiana Data Privacy Act (Acts 2026, No. 502) also takes effect Jan. 1, 2027."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "NEVER use standard UCC Article 2 or UCC Article 2A templates unmodified in Louisiana: replace UCC warranty disclaimers with an explicit, conspicuous waiver of redhibitory defects under La. C.C. art. 2548 brought directly to the buyer's/lessee's attention.",
+        "Under La. C.C. art. 2004, any MSA, SaaS, or Sales liability cap or consequential-damages exclusion that fails to carve out gross fault (gross negligence) or physical injury is null.",
+        "Louisiana's UTSA (La. R.S. 51:1431 et seq.) omits exemplary/punitive damages; rely on federal DTSA (18 U.S.C. § 1836, with § 1833(b) notice for individuals) if exemplary damages are desired."
+      ]
+    },
+    "ME": {
+      "summary": "Maine governs commercial B2B contracts under the Maine Uniform Trade Secrets Act (10 M.R.S. § 1541 et seq.), UCC Articles 2 and 2A (11 M.R.S.), and a 6-year statute of limitations for written and oral contracts (14 M.R.S. § 752; 4 years for UCC goods under 11 M.R.S. § 2-725). Effective January 1, 2026 (P.L. 2025, c. 376), 10 M.R.S. §§ 1210-C and 1210-D strictly regulate enumerated digital/online subscriptions with click-to-cancel parity, 30–60 day reminders, and treble-damages refund remedies. Maine has no general comprehensive privacy law (L.D. 1822 failed in 2026), relying on its Data Breach Notification Act (10 M.R.S. § 1346 et seq.) and broadband ISP opt-in privacy (§ 9301).",
+      "keyStatutes": [
+        {
+          "citation": "10 M.R.S. §§ 1210-C to 1210-D",
+          "rule": "Amended eff. Jan. 1, 2026 to require pre-enrollment disclosures, affirmative consent, click-to-cancel parity, and 30–60 day reminders for 12+ month renewals; violations trigger Maine UTPA liability and 3x unauthorized billing refunds."
+        },
+        {
+          "citation": "10 M.R.S. §§ 1541–1548",
+          "rule": "Maine Uniform Trade Secrets Act sets a 4-year limitations period (§ 1547) and allows exemplary damages up to 2x actual damages for willful misappropriation."
+        },
+        {
+          "citation": "11 M.R.S. §§ 2-316, 2-725 & Art. 2-A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases; note § 2-316(5) strictly voids implied warranty disclaimers in CONSUMER goods sales."
+        },
+        {
+          "citation": "10 M.R.S. §§ 1346–1350-B",
+          "rule": "Requires data breach notification as expediently as possible and no later than 30 days after becoming aware of a breach, plus notice to Maine regulators."
+        },
+        {
+          "citation": "14 M.R.S. § 752",
+          "rule": "Establishes a 6-year statute of limitations for general written and oral contracts."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under 11 M.R.S. § 2-316(5), disclaimers of implied warranties of merchantability and fitness are VOID in Maine consumer sales; verify B2B commercial status before relying on standard UCC AS-IS disclaimers.",
+        "Maine's 30-day hard deadline for data breach notice (10 M.R.S. § 1348) requires tight vendor incident-notification SLAs (≤ 48–72 hours) in DPAs.",
+        "Non-compliant online subscription renewals in Maine expose vendors to statutory treble refunds under 10 M.R.S. § 1210-C."
+      ]
+    },
+    "MD": {
+      "summary": "Maryland regulates commercial and tech agreements under the Maryland Uniform Trade Secrets Act (Md. Code, Com. Law § 11-1201 et seq.), UCC Articles 2 and 2A (Com. Law Titles 2 and 2A), and the Uniform Computer Information Transactions Act (UCITA, Com. Law Title 22—one of only two states, with Virginia, to enact UCITA for software/SaaS licensing). Maryland enforces the strict Maryland Online Data Privacy Act (MODPA, Com. Law § 14-4701 et seq., eff. Oct. 1, 2025) with heightened data-minimization and sensitive-data bans, plus Maryland's Automatic Renewal Law (Com. Law § 14-1329, eff. June 1, 2026). General written contracts carry a 3-year statute of limitations (Cts. & Jud. Proc. § 5-101; 12 years if under seal under § 5-102).",
+      "keyStatutes": [
+        {
+          "citation": "Md. Code, Com. Law §§ 14-4701 to 14-4714 (MODPA)",
+          "rule": "Effective Oct. 1, 2025, imposes strict data-minimization rules, bans selling sensitive data, and requires detailed controller-processor DPAs; enforced exclusively by the AG."
+        },
+        {
+          "citation": "Md. Code, Com. Law § 14-1329",
+          "rule": "Maryland Automatic Renewal Law (eff. June 1, 2026) mandates upfront disclosures, affirmative consent, easy online cancellation, and advance renewal notices."
+        },
+        {
+          "citation": "Md. Code, Com. Law §§ 22-101 to 22-816 (UCITA)",
+          "rule": "Governs computer information transactions (software licenses and online access contracts), validating clickwrap assent and providing default software warranties unless disclaimed conspicuously."
+        },
+        {
+          "citation": "Md. Code, Com. Law §§ 11-1201 to 11-1209",
+          "rule": "Maryland Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "Md. Code, Com. Law §§ 2-316.1, 2-725 & Title 2A",
+          "rule": "UCC Articles 2 and 2A govern goods and equipment leases; § 2-316.1 bars implied warranty disclaimers in consumer sales."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Maryland is one of only two states (with Virginia) to enact UCITA (Com. Law Title 22); SaaS and software MSAs governed by Maryland law should expressly opt in or opt out of UCITA (§ 22-104) to avoid unintended default rules.",
+        "MODPA's strict data-minimization rule limits personal data collection to what is 'reasonably necessary and proportionate' to provide the requested service—stronger than standard CCPA/VCDPA language.",
+        "Executing a Maryland contract 'under seal' expands the statute of limitations from 3 years (§ 5-101) to 12 years (§ 5-102)."
+      ]
+    },
+    "MA": {
+      "summary": "Massachusetts governs commercial B2B contracts under the Massachusetts Uniform Trade Secrets Act (M.G.L. c. 93, §§ 42–42G, enacted in 2018), UCC Articles 2 and 2A (M.G.L. c. 106), and a 6-year written/oral contract limitations period (M.G.L. c. 260, § 2; 4 years for UCC goods). Although Massachusetts has not enacted a comprehensive consumer privacy statute, its data security regulation (201 CMR 17.00, under M.G.L. c. 93H) mandates a Written Information Security Program (WISP) and specific vendor contract security clauses, and its Attorney General regulations (940 CMR 38.00, eff. Sept. 2, 2025) impose strict click-to-cancel and auto-renewal rules under M.G.L. c. 93A. Critically, M.G.L. c. 93A, § 11 provides a powerful B2B unfair-and-deceptive-practices cause of action with double/treble damages and attorney's fees.",
+      "keyStatutes": [
+        {
+          "citation": "M.G.L. c. 93A, § 11 & 940 CMR 38.00",
+          "rule": "Authorizes B2B claims for unfair/deceptive trade practices (up to 3x damages + fees for willful violations); AG regulations eff. Sept. 2, 2025 mandate upfront auto-renewal disclosures, 5–30 day reminders, and click-to-cancel parity."
+        },
+        {
+          "citation": "M.G.L. c. 93H & 201 CMR 17.00",
+          "rule": "Mandates a Written Information Security Program (WISP), encryption of personal information in transit and on portable devices, and written vendor contract commitments to maintain compliant security measures."
+        },
+        {
+          "citation": "M.G.L. c. 93, §§ 42–42G",
+          "rule": "Massachusetts Uniform Trade Secrets Act protects trade secrets with a 3-year discovery-based limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "M.G.L. c. 106, §§ 2-316, 2-316A, 2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods and equipment leases; § 2-316A voids implied warranty disclaimers in consumer goods sales."
+        },
+        {
+          "citation": "M.G.L. c. 260, § 2",
+          "rule": "Sets a 6-year statute of limitations for both written and oral contracts (20 years for certain sealed instruments)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Kauders v. Uber Technologies, Inc.",
+          "citation": "486 Mass. 557, 159 N.E.3d 1033 (2021)",
+          "holding": "Online contract formation in Massachusetts requires both reasonable notice of the terms and a reasonable manifestation of assent (such as an unambiguous clickwrap checkbox), invalidating inconspicuous browsewrap/sign-in wrap flows."
+        }
+      ],
+      "draftingTraps": [
+        "Under 201 CMR 17.03(2)(f), businesses handling Massachusetts residents' personal information MUST contractually require third-party service providers to implement and maintain security measures consistent with 201 CMR 17.00—verify this is explicitly stated in DPAs.",
+        "Under Kauders v. Uber, online SaaS Terms of Service require conspicuous clickwrap assent; passive hyperlinks near a 'Continue' button risk non-formation.",
+        "Commercial contract breaches accompanied by extortionate conduct or deliberate misrepresentation can trigger B2B double/treble damages under M.G.L. c. 93A, § 11."
+      ]
+    },
+    "MI": {
+      "summary": "Michigan governs commercial contracts under the Michigan Uniform Trade Secrets Act (MCL §§ 445.1901–445.1910), UCC Articles 2 and 2A (MCL Ch. 440), and a 6-year written/oral contract limitations period (MCL § 600.5807(9); 4 years for UCC goods under MCL § 440.2725). Michigan has not enacted a comprehensive consumer data privacy law or general automatic-renewal statute, policing deceptive billing via the Michigan Consumer Protection Act (MCL § 445.901 et seq.) and data breaches under the Identity Theft Protection Act (MCL § 445.72). Michigan courts strongly enforce freedom of contract, including conspicuous B2B limitations of liability and shortened contractual limitations periods where unambiguous.",
+      "keyStatutes": [
+        {
+          "citation": "MCL §§ 445.1901–445.1910",
+          "rule": "Michigan Uniform Trade Secrets Act protects trade secrets with a 3-year discovery-based limitations period (does not include punitive/exemplary damages beyond actual loss/unjust enrichment, unlike standard UTSA)."
+        },
+        {
+          "citation": "MCL §§ 440.2316, 440.2725 & Art. 2A (§ 440.2801 et seq.)",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "MCL § 445.72",
+          "rule": "Identity Theft Protection Act requires breach notification without unreasonable delay to affected Michigan residents."
+        },
+        {
+          "citation": "MCL § 600.5807(9)",
+          "rule": "Sets a 6-year statute of limitations for general written and oral contracts."
+        },
+        {
+          "citation": "MCL § 600.745",
+          "rule": "Enforces contractual forum-selection clauses designating Michigan or another state's courts subject to narrow fairness/statutory exceptions."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Michigan's UTSA (MCL § 445.1904) does NOT authorize exemplary/punitive damages; rely on federal DTSA (with 18 U.S.C. § 1833(b) notice for individuals) where enhanced trade-secret damages are important.",
+        "Under Michigan's UCC Art. 2A codification, sections are numbered MCL § 440.2801 et seq. (rather than 2A-101).",
+        "Michigan enforces unambiguous contractual clauses shortening the limitations period in commercial contracts (e.g., to 1 year), so review boilerplate vendor MSAs closely."
+      ]
+    },
+    "MN": {
+      "summary": "Minnesota has modernized its commercial-tech framework with the Minnesota Consumer Data Privacy Act (Minn. Stat. ch. 325O, eff. July 31, 2025; cure period sunset Jan. 31, 2026) and a comprehensive Automatic Renewal Law (Minn. Stat. §§ 325G.56–325G.63, eff. Jan. 1, 2025). Commercial agreements are governed by the Minnesota Uniform Trade Secrets Act (Minn. Stat. §§ 325C.01–.08), UCC Articles 2 and 2A (Minn. Stat. Ch. 336), and a 6-year contract limitations period (Minn. Stat. § 541.05; 4 years for UCC goods). Minnesota also enforces a near-total ban on employee and independent-contractor non-competes (Minn. Stat. § 181.988), requiring careful drafting of NDA non-use clauses.",
+      "keyStatutes": [
+        {
+          "citation": "Minn. Stat. ch. 325O (§§ 325O.01–325O.11)",
+          "rule": "Minnesota Consumer Data Privacy Act (eff. July 31, 2025; cure period expired Jan. 31, 2026) requires detailed controller-processor DPAs and includes unique rights to question profiling results; AG-only enforcement."
+        },
+        {
+          "citation": "Minn. Stat. §§ 325G.56–325G.63",
+          "rule": "Comprehensive auto-renewal statute (eff. Jan. 1, 2025) requiring upfront disclosures, retainable acknowledgments, advance reminders, accessible online cancellation, and right to terminate indefinite subscriptions anytime."
+        },
+        {
+          "citation": "Minn. Stat. §§ 325C.01–325C.08",
+          "rule": "Minnesota Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual damages for willful and malicious misappropriation."
+        },
+        {
+          "citation": "Minn. Stat. §§ 336.2-316, 336.2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "Minn. Stat. § 181.988",
+          "rule": "Bans post-employment/contractor non-competes (carving out bona fide NDAs and trade-secret protections) and prohibits out-of-state choice-of-law/venue clauses for Minnesota workers."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under Minn. Stat. § 181.988, an NDA with an individual Minnesota contractor cannot smuggle in a disguised non-compete or force out-of-state governing law/venue to evade Minnesota's ban.",
+        "MCDPA's statutory cure period expired January 31, 2026; ensure DPAs include all § 325O.08 processor terms and profiling-transparency cooperation.",
+        "Under Minn. Stat. § 325G.61, unconsented physical goods shipped under a non-compliant auto-renewal are treated as unconditional gifts."
+      ]
+    },
+    "MS": {
+      "summary": "Mississippi commercial law features two major UCC Article 2 quirks that trap national form templates: a **6-year** statute of limitations for sales of goods that **cannot be shortened by agreement** (Miss. Code Ann. § 75-2-725), and strict statutory limits on implied warranty disclaimers (Miss. Code Ann. § 11-7-18 and § 75-2-315.1). Trade secrets are governed by the Mississippi Uniform Trade Secrets Act (Miss. Code Ann. § 75-26-1 et seq.), and equipment leases follow UCC Article 2A (Miss. Code Ann. § 75-2A-101 et seq.). Mississippi has no comprehensive consumer privacy law or general automatic-renewal statute, relying on its breach-notice statute (§ 75-24-29) and Consumer Protection Act (§ 75-24-5), with a 3-year general written-contract limitations period (§ 15-1-49).",
+      "keyStatutes": [
+        {
+          "citation": "Miss. Code Ann. § 75-2-725",
+          "rule": "Sets a 6-year statute of limitations for UCC Article 2 sale-of-goods contracts (longer than the 3-year general contract SOL under § 15-1-49) and PROHIBITS parties from reducing it by agreement."
+        },
+        {
+          "citation": "Miss. Code Ann. § 11-7-18 & § 75-2-315.1",
+          "rule": "Prohibits excluding or modifying the implied warranties of merchantability and fitness in consumer sales (commercial B2B sales of goods have narrow statutory exceptions, requiring careful drafting)."
+        },
+        {
+          "citation": "Miss. Code Ann. § 15-1-5",
+          "rule": "Voids any contractual provision attempting to shorten Mississippi's statutory limitations periods."
+        },
+        {
+          "citation": "Miss. Code Ann. §§ 75-26-1 to 75-26-19",
+          "rule": "Mississippi Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "Miss. Code Ann. § 75-2A-101 et seq. & § 75-24-29",
+          "rule": "UCC Article 2A governs commercial equipment leases; § 75-24-29 mandates data breach notification without unreasonable delay."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under Miss. Code Ann. § 15-1-5 and § 75-2-725, ANY contractual clause shortening the statute of limitations (such as a 1-year claim bar in an MSA, SaaS, or UCC Sale of Goods contract) is VOID in Mississippi.",
+        "Do not assume standard UCC § 2-316 AS-IS disclaimers work across the board in Mississippi: Miss. Code Ann. § 11-7-18 and § 75-2-315.1 heavily restrict implied warranty disclaimers in consumer-facing transactions.",
+        "Non-UCC commercial service contracts have a 3-year limitations period (§ 15-1-49), half the 6-year period for UCC goods (§ 75-2-725)."
+      ]
+    },
+    "MO": {
+      "summary": "Missouri governs commercial and technology contracts under the Missouri Uniform Trade Secrets Act (RSMo §§ 417.450–417.467), UCC Articles 2 and 2A (RSMo Ch. 400), and a split written-contract limitations period: 10 years for writings for the payment of money or property (RSMo § 516.110(1)) and 5 years for other written/oral contracts (RSMo § 516.120(1); 4 years for UCC goods under § 400.2-725). Missouri has neither a comprehensive consumer data privacy law nor a general automatic-renewal statute, policing deceptive subscription practices under the Missouri Merchandising Practices Act (RSMo § 407.020) and data breaches under RSMo § 407.1500. Missouri also enforces a statutory conspicuousness requirement for arbitration clauses in contracts of adhesion (RSMo § 435.460, where not preempted by the FAA).",
+      "keyStatutes": [
+        {
+          "citation": "RSMo §§ 417.450–417.467",
+          "rule": "Missouri Uniform Trade Secrets Act provides a 5-year statute of limitations (§ 417.461) and punitive damages for outrageous/willful misappropriation."
+        },
+        {
+          "citation": "RSMo §§ 400.2-316, 400.2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "RSMo § 431.030",
+          "rule": "Voids any contractual provision limiting the time in which a party may bring suit to a shorter period than prescribed by Missouri's statutes of limitations (except where UCC § 2-725 specifically authorizes reduction to 1 year for goods)."
+        },
+        {
+          "citation": "RSMo § 407.1500",
+          "rule": "Requires data breach notification without unreasonable delay, plus Attorney General and credit-reporting agency notice if >1,000 Missouri residents are affected."
+        },
+        {
+          "citation": "RSMo § 516.110(1) & § 516.120(1)",
+          "rule": "Establishes a 10-year limitations period for written payment obligations and 5 years for other commercial service contracts."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under RSMo § 431.030, clauses shortening the statute of limitations in non-UCC commercial service contracts (MSAs, SaaS, NDAs) are void under Missouri law.",
+        "Missouri's Trade Secrets Act carries a 5-year limitations period (RSMo § 417.461), longer than the standard 3-year UTSA period.",
+        "For non-FAA-governed contracts, RSMo § 435.460 requires a 10-point capital-letter statutory notice adjacent to the signature line for arbitration clauses; always invoke the Federal Arbitration Act (9 U.S.C. § 1 et seq.) in interstate commercial agreements."
+      ]
+    },
+    "MT": {
+      "summary": "Montana regulates commercial and tech agreements under the Montana Uniform Trade Secrets Act (MCA § 30-14-401 et seq.), UCC Articles 2 and 2A (MCA Title 30, Chs. 2 and 2A), and the Montana Consumer Data Privacy Act (MTCDPA, MCA § 30-14-2801 et seq., significantly tightened eff. Oct. 1, 2025 under SB 297 by lowering applicability to 25,000 consumers and eliminating the cure period). Effective October 1, 2025 (SB 143), Montana reduced its written-contract statute of limitations from 8 years to 6 years (MCA § 27-2-202(1); 4 years for UCC goods). Montana has no general consumer auto-renewal statute, but MCA § 28-2-708 voids contractual restraints on legal proceedings and shortened limitations periods.",
+      "keyStatutes": [
+        {
+          "citation": "MCA §§ 30-14-2801 to 30-14-2817 (MTCDPA)",
+          "rule": "Amended eff. Oct. 1, 2025 (SB 297): applies at 25,000 consumers (or 15,000 with >25% data-sale revenue), eliminates the cure period, adds minor duty-of-care rules, and mandates controller-processor DPAs."
+        },
+        {
+          "citation": "MCA §§ 30-14-401 to 30-14-409",
+          "rule": "Montana Uniform Trade Secrets Act protects trade secrets with a 3-year limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "MCA § 28-2-708",
+          "rule": "Voids any contract stipulation restricting a party from enforcing rights in ordinary legal tribunals or limiting the statutory time within which rights may be enforced."
+        },
+        {
+          "citation": "MCA §§ 30-2-316, 30-2-725 & Ch. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "MCA § 27-2-202(1) & § 30-14-1704",
+          "rule": "Written contracts carry a 6-year limitations period (reduced from 8 years eff. Oct. 1, 2025); § 30-14-1704 requires data breach notice to residents and the AG."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "MTCDPA's low 25,000-consumer threshold and elimination of the statutory cure period (effective October 1, 2025) mean mid-sized SaaS platforms must have compliant processor DPAs in place immediately.",
+        "Under MCA § 28-2-708, clauses shortening the statute of limitations or imposing out-of-state exclusive forum selection face invalidation in Montana courts unless governed by federal law or UCC § 2-725.",
+        "Montana is an all-party recording-consent state (MCA § 45-8-213); SaaS call-recording or AI transcription features must obtain all-party consent."
+      ]
+    },
+    "NE": {
+      "summary": "Nebraska governs commercial contracts under the Nebraska Trade Secrets Act (Neb. Rev. Stat. §§ 87-501 to 87-507), UCC Articles 2 and 2A, and a 5-year written-contract statute of limitations (Neb. Rev. Stat. § 25-205; 4 years for oral contracts and UCC goods). Effective January 1, 2025, the Nebraska Data Privacy Act (Neb. Rev. Stat. §§ 87-1101 to 87-1130) applies broadly to non-small-business controllers (modeling the Texas TDPSA approach) with mandatory controller-processor DPAs, a 30-day cure period, and AG-only enforcement. Nebraska has no general statewide automatic-renewal statute, policing deceptive renewals via the Nebraska Consumer Protection Act (§ 59-1602).",
+      "keyStatutes": [
+        {
+          "citation": "Neb. Rev. Stat. §§ 87-1101 to 87-1130 (NDPA)",
+          "rule": "Nebraska Data Privacy Act (eff. Jan. 1, 2025) applies to businesses conducting commerce in Nebraska that are not SBA small businesses (no consumer-volume floor) and mandates written controller-processor DPAs."
+        },
+        {
+          "citation": "Neb. Rev. Stat. §§ 87-501 to 87-507",
+          "rule": "Nebraska Trade Secrets Act provides a 4-year limitations period (§ 87-506) and injunctive/monetary remedies (note: Nebraska's constitution generally bars punitive/exemplary damages in civil actions)."
+        },
+        {
+          "citation": "Neb. U.C.C. §§ 2-316, 2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "Neb. Rev. Stat. §§ 87-801 to 87-808",
+          "rule": "Financial Data Protection and Consumer Notification of Data Security Breach Act mandates reasonable security safeguards, vendor contract security obligations (§ 87-808), and AG notice on any resident breach notification."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 25-205",
+          "rule": "Establishes a 5-year statute of limitations for written contracts."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Like Texas, Nebraska's NDPA has NO minimum consumer-count threshold—any non-small-business SaaS vendor processing Nebraska residents' personal data must execute NDPA-compliant DPAs.",
+        "Under Neb. Rev. Stat. § 87-808, any entity disclosing personal information to a service provider must contractually require the provider to maintain reasonable security procedures.",
+        "Nebraska's constitution prohibits civil punitive/exemplary damages; trade-secret plaintiffs seeking exemplary damages must rely on federal DTSA (18 U.S.C. § 1836)."
+      ]
+    },
+    "NV": {
+      "summary": "Nevada is a pro-business commercial jurisdiction governed by the Nevada Uniform Trade Secrets Act (NRS Ch. 600A), UCC Articles 2 and 2A (NRS Chs. 104 and 104A), and a 6-year written-contract statute of limitations (NRS 11.190(1)(b); 4 years for oral contracts and UCC goods). While Nevada has no general omnibus privacy law or general auto-renewal statute, NRS Ch. 603A mandates website privacy notices, data-sale opt-outs, encryption of personal information in transit/on storage devices, and strict opt-in consent and geofencing bans for consumer health data (SB 370, eff. March 31, 2024). Nevada courts generally enforce B2B choice-of-law, forum-selection, and conspicuous jury-waiver clauses.",
+      "keyStatutes": [
+        {
+          "citation": "NRS Ch. 603A (§§ 603A.010–603A.550)",
+          "rule": "Mandates data security/encryption (NRS 603A.215), breach notification, website opt-out of covered data sales, and strict opt-in consent + geofencing bans for consumer health data (eff. March 31, 2024)."
+        },
+        {
+          "citation": "NRS §§ 600A.010–600A.100",
+          "rule": "Nevada Uniform Trade Secrets Act sets a 3-year discovery-based limitations period and allows exemplary damages up to 2x actual damages for willful, wanton, or reckless misappropriation."
+        },
+        {
+          "citation": "NRS §§ 104.2316, 104.2725 & Ch. 104A (Art. 2A)",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "NRS § 11.190(1)(b)",
+          "rule": "Sets a 6-year statute of limitations for actions founded upon an instrument in writing."
+        },
+        {
+          "citation": "NRS § 613.195",
+          "rule": "Restricts non-compete covenants (void for hourly workers, requires blue-penciling where overbroad), reinforcing the need to keep NDA clauses cleanly separated from non-competes."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under NRS 603A.215, any business transferring personal information outside its secure system or storing it on a data storage device MUST use encryption—ensure DPAs explicitly mandate encryption in transit and at rest.",
+        "SaaS apps touching wellness, fitness, or location-inferred health data of Nevada consumers must comply with Nevada's Consumer Health Data law (NRS 603A / SB 370), including its geofencing ban.",
+        "Nevada's recording-consent rules are mixed (one-party for in-person conversations, all-party for telephone/wire communications under NRS 200.620); get all-party consent for recorded SaaS calls."
+      ]
+    },
+    "NH": {
+      "summary": "New Hampshire governs commercial B2B agreements under the New Hampshire Uniform Trade Secrets Act (N.H. RSA Ch. 350-B), UCC Articles 2 and 2A (N.H. RSA Ch. 382-A), and a 3-year statute of limitations for written and oral contracts (RSA 508:4, I; 4 years for UCC goods under RSA 382-A:2-725). Effective January 1, 2025, the New Hampshire Data Privacy Act (N.H. RSA Ch. 507-H; mandatory cure period expired Dec. 31, 2025) requires controller-processor DPAs for entities processing data of ≥ 35,000 residents. Notably, under RSA 358-A:2, XV, automatic renewal clauses in consumer service contracts are unlawful unless the consumer accepts the additional term in writing prior to expiration (within 90 days of expiration).",
+      "keyStatutes": [
+        {
+          "citation": "N.H. RSA Ch. 507-H (§§ 507-H:1 to 507-H:12)",
+          "rule": "New Hampshire Data Privacy Act (eff. Jan. 1, 2025; mandatory cure period expired Dec. 31, 2025) requires detailed controller-processor DPAs and applies at a low 35,000-consumer threshold."
+        },
+        {
+          "citation": "N.H. RSA § 358-A:2, XV",
+          "rule": "Makes automatic renewal clauses in service contracts an unlawful unfair/deceptive act unless the consumer accepts the additional term in writing prior to expiration (and no more than 90 days before expiration)."
+        },
+        {
+          "citation": "N.H. RSA §§ 350-B:1 to 350-B:9",
+          "rule": "New Hampshire Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "N.H. RSA §§ 382-A:2-316, 382-A:2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases; RSA 382-A:2-316(4) strictly restricts consumer implied warranty disclaimers unless the buyer signs a conspicuous separate writing."
+        },
+        {
+          "citation": "N.H. RSA § 508:4, I & § 508:5",
+          "rule": "Sets a 3-year limitations period for general contracts (20 years for contracts under seal)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under N.H. RSA § 358-A:2, XV, passive opt-out auto-renewal in covered consumer service contracts is unlawful—affirmative written renewal acceptance within 90 days of expiration is required.",
+        "New Hampshire's 3-year written-contract SOL (RSA 508:4, I) is shorter than its 4-year UCC goods SOL; avoid inadvertently extending exposure via '(SEAL)' language (20 years under RSA 508:5).",
+        "New Hampshire is an all-party recording-consent state (N.H. RSA § 570-A:2); obtain all-party consent for SaaS call/meeting recording."
+      ]
+    },
+    "NJ": {
+      "summary": "New Jersey governs commercial contracts under the New Jersey Trade Secrets Act (N.J.S.A. 56:15-1 et seq.), UCC Articles 2 and 2A (N.J.S.A. Title 12A), and a 6-year written/oral contract limitations period (N.J.S.A. 2A:14-1; 4 years for UCC goods). Effective January 15, 2025, the New Jersey Data Privacy Act (N.J.S.A. 56:8-166.4 et seq.) mandates controller-processor DPAs with broad sensitive-data protections including financial account data. New Jersey also enforces strict plain-language waiver jurisprudence (Atalese v. U.S. Legal Services Group) requiring arbitration and jury-waiver clauses in consumer/adhesion contracts to clearly explain the waiver of judicial/jury rights, plus consumer service-contract auto-renewal rules under N.J.S.A. 56:12-95.5.",
+      "keyStatutes": [
+        {
+          "citation": "N.J.S.A. §§ 56:8-166.4 to 56:8-166.19 (NJDPA)",
+          "rule": "New Jersey Data Privacy Act (eff. Jan. 15, 2025) mandates written controller-processor DPAs, treats financial account data as sensitive data, and requires universal opt-out signal recognition."
+        },
+        {
+          "citation": "N.J.S.A. § 56:12-95.5",
+          "rule": "Requires 30–60 day advance notice and online cancellation for consumer service contracts of 12+ months renewing for >1 month; deceptive renewals also violate the NJ Consumer Fraud Act (treble damages + fees)."
+        },
+        {
+          "citation": "N.J.S.A. §§ 56:15-1 to 56:15-9",
+          "rule": "New Jersey Trade Secrets Act protects trade secrets with a 3-year limitations period and punitive damages up to 2x actual damages for willful and malicious misappropriation."
+        },
+        {
+          "citation": "N.J.S.A. §§ 12A:2-316, 12A:2-725 & Ch. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "N.J.S.A. § 56:8-163",
+          "rule": "Requires data breach notification in the most expedient time possible and mandatory reporting to the New Jersey State Police BEFORE notifying affected residents."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Atalese v. U.S. Legal Services Group, L.P.",
+          "citation": "219 N.J. 430, 99 A.3d 306 (2014)",
+          "holding": "An arbitration or judicial-forum waiver clause in a consumer or standard-form contract is unenforceable unless it clearly and unambiguously explains in plain language that the party is giving up the right to seek relief in court or before a jury."
+        }
+      ],
+      "draftingTraps": [
+        "Under Atalese, any arbitration or jury-waiver clause in SaaS terms or small-business adhesion contracts must explicitly explain in plain language that the user is waiving the right to sue in court and have a jury trial.",
+        "Under N.J.S.A. § 56:8-163, a breached business MUST notify the New Jersey State Police BEFORE notifying affected residents—DPA incident workflows should reflect this sequencing.",
+        "NJDPA's definition of 'sensitive data' uniquely includes financial information (account numbers with security codes), expanding DPA security and consent scope."
+      ]
+    },
+    "NM": {
+      "summary": "New Mexico governs commercial B2B contracts under the New Mexico Uniform Trade Secrets Act (NMSA 1978, §§ 57-3A-1 to 57-3A-7), UCC Articles 2 and 2A (NMSA 1978, Ch. 55), and a 6-year written-contract statute of limitations (NMSA 1978, § 37-1-3; 4 years for oral contracts and UCC goods). New Mexico has not enacted a comprehensive consumer data privacy statute (2025–2026 bills did not pass), relying on its Data Breach Notification Act (NMSA 1978, §§ 57-12C-1 to 57-12C-12, requiring 45-day notice and reasonable security) and the Unfair Practices Act (§ 57-12-1 et seq.). Auto-renewal disclosure and 30–60 day notice rules apply to covered service contracts under NMSA 1978, § 59A-58-10.1.",
+      "keyStatutes": [
+        {
+          "citation": "NMSA 1978, §§ 57-3A-1 to 57-3A-7",
+          "rule": "New Mexico Uniform Trade Secrets Act provides a 3-year discovery-based limitations period and exemplary damages up to 2x actual damages for willful misappropriation."
+        },
+        {
+          "citation": "NMSA 1978, §§ 55-2-316, 55-2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "NMSA 1978, §§ 57-12C-1 to 57-12C-12",
+          "rule": "Data Breach Notification Act mandates reasonable security safeguards, vendor contract security requirements (§ 57-12C-5), and breach notification within 45 calendar days (plus AG notice if >1,000 residents affected)."
+        },
+        {
+          "citation": "NMSA 1978, § 59A-58-10.1",
+          "rule": "Requires clear disclosure, affirmative consent, and 30–60 day advance cancellation notice for covered auto-renewing service contracts."
+        },
+        {
+          "citation": "NMSA 1978, § 37-1-3(A)",
+          "rule": "Sets a 6-year statute of limitations for written contracts (4 years for unwritten contracts under § 37-1-4)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under NMSA 1978, § 57-12C-5, any business disclosing personal identifying information to a service provider MUST contractually require the provider to implement and maintain reasonable security procedures—verify this in all DPAs.",
+        "New Mexico's 45-day hard breach-notification deadline (§ 57-12C-6) requires prompt vendor incident-reporting SLAs.",
+        "Be cautious with anti-indemnity statutes (e.g., NMSA 1978, § 56-7-1 for construction/equipment tied to construction projects) when leasing commercial equipment into New Mexico."
+      ]
+    },
+    "NY": {
+      "summary": "New York is a premier commercial-law jurisdiction with three major statutory distinctions: (1) New York has NOT adopted the UTSA, governing trade secrets strictly under common law (Ashland Management Inc. v. Janien); (2) N.Y. Gen. Oblig. Law § 5-901 and § 5-903 void automatic-renewal clauses in B2B personal-property/equipment leases and service/maintenance contracts unless 15–30 days' advance notice is delivered personally or by certified mail, alongside strengthened consumer/online auto-renewal rules under GBL § 527-a (eff. Nov. 5, 2025); and (3) public policy voids contractual clauses limiting liability for gross negligence or intentional wrongdoing (Sommer v. Federal Signal Corp.). New York enforces NY choice-of-law clauses for contracts ≥ $250,000 (GOL § 5-1401) and NY forum-selection clauses for contracts ≥ $1,000,000 (GOL § 5-1402), with a 6-year written-contract statute of limitations (CPLR § 213(2); 4 years for UCC goods).",
+      "keyStatutes": [
+        {
+          "citation": "N.Y. Gen. Oblig. Law §§ 5-1401 & 5-1402",
+          "rule": "Mandates enforcement of New York governing-law clauses in commercial contracts ≥ $250,000 and New York forum-selection clauses in contracts ≥ $1,000,000 without requiring a geographic nexus."
+        },
+        {
+          "citation": "N.Y. Gen. Oblig. Law §§ 5-901 & 5-903",
+          "rule": "Voids automatic renewal clauses in B2B leases of personal property (§ 5-901) and service/maintenance/repair contracts for real or personal property (§ 5-903) unless the lessor/vendor gives 15–30 days' advance notice personally or by certified mail."
+        },
+        {
+          "citation": "N.Y. Gen. Bus. Law §§ 527 & 527-a",
+          "rule": "Strengthened eff. Nov. 5, 2025: mandates pre-consent disclosures, affirmative consent, 15–45 day reminders for 1+ year terms, 5–30 day price-increase notice, and click-to-cancel parity (plus NYC DCWP rule eff. Oct. 1, 2026)."
+        },
+        {
+          "citation": "N.Y. Gen. Bus. Law §§ 899-aa & 899-bb (SHIELD Act)",
+          "rule": "Mandates reasonable administrative, technical, and physical data security safeguards and prompt breach notification (plus AG, DOS, and State Police notice)."
+        },
+        {
+          "citation": "N.Y. U.C.C. §§ 2-316, 2-725 & Art. 2-A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period (6 years for non-UCC contracts under CPLR § 213(2))."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Ashland Management Inc. v. Janien",
+          "citation": "82 N.Y.2d 395, 624 N.E.2d 1007 (1993)",
+          "holding": "Because New York has not adopted the UTSA, trade secrets are governed by common law using the six-factor Restatement (First) of Torts § 757 test, requiring continuous use in the owner's business."
+        },
+        {
+          "caseName": "Sommer v. Federal Signal Corp.",
+          "citation": "79 N.Y.2d 540, 593 N.E.2d 1365 (1992)",
+          "holding": "New York public policy forbids a party from insulating itself from damages caused by grossly negligent conduct through exculpatory or limitation-of-liability clauses."
+        },
+        {
+          "caseName": "Metropolitan Life Ins. Co. v. Noble Lowndes Int'l, Inc.",
+          "citation": "84 N.Y.2d 430, 643 N.E.2d 504 (1994)",
+          "holding": "In commercial software contracts between sophisticated parties, a limitation-of-liability carve-out for 'willful acts' refers to truly culpable, harmful conduct in bad faith rather than an economically motivated contract breach."
+        }
+      ],
+      "draftingTraps": [
+        "N.Y. Gen. Oblig. Law § 5-901 applies directly to B2B commercial equipment leases: an evergreen renewal clause is unenforceable unless the lessor sends personal or certified-mail notice 15–30 days before the lessee's termination deadline.",
+        "Under Sommer v. Federal Signal, explicitly carve out gross negligence and willful misconduct from MSA, SaaS, and Sale of Goods liability caps so courts do not strike the entire cap.",
+        "Because New York relies on common-law trade-secret doctrine (requiring continuous business use, unlike the UTSA/DTSA), rely on strong contractual confidentiality obligations in NDAs and preserve federal DTSA remedies."
+      ]
+    },
+    "NC": {
+      "summary": "North Carolina governs commercial B2B contracts under the North Carolina Trade Secrets Protection Act (N.C.G.S. § 66-152 et seq.), UCC Articles 2 and 2A (N.C.G.S. Ch. 25), and a 3-year written/oral contract statute of limitations (N.C.G.S. § 1-52(1); 10 years if under seal under § 1-47(2); 4 years for UCC goods). Critically, N.C.G.S. § 22B-10 **statutorily voids** pre-dispute contractual jury trial waivers in North Carolina, and N.C.G.S. § 22B-3 voids out-of-state forum-selection clauses in contracts entered into in North Carolina (subject to FAA preemption for arbitration). North Carolina also enforces a strict automatic-renewal statute (N.C.G.S. § 75-41) and B2B treble-damages UDAP liability under N.C.G.S. § 75-1.1.",
+      "keyStatutes": [
+        {
+          "citation": "N.C.G.S. § 22B-10",
+          "rule": "Statutorily declares unconscionable and unenforceable as against public policy any provision in a contract requiring a party to waive its right to a jury trial (arbitration agreements remain enforceable)."
+        },
+        {
+          "citation": "N.C.G.S. § 22B-3",
+          "rule": "Voids any provision in a contract entered into in North Carolina that requires prosecution of an action or arbitration in another state (though preempted by the FAA for interstate arbitration)."
+        },
+        {
+          "citation": "N.C.G.S. § 75-41",
+          "rule": "Mandates clear and conspicuous disclosure of consumer auto-renewal clauses, 15–45 day written notice for renewals >60 days, and at least 12-point bold type for term/price changes; violations are actionable under § 75-1.1."
+        },
+        {
+          "citation": "N.C.G.S. §§ 66-152 to 66-157",
+          "rule": "North Carolina Trade Secrets Protection Act provides a 3-year limitations period, injunctive relief, and punitive damages for willful and malicious misappropriation."
+        },
+        {
+          "citation": "N.C.G.S. §§ 25-2-316, 25-2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Pre-dispute jury trial waivers in MSAs, SaaS Terms, Equipment Leases, and UCC Sales agreements are flatly VOID under N.C.G.S. § 22B-10; replace with an FAA-governed arbitration clause if jury avoidance is required.",
+        "Under N.C.G.S. § 6-21.6, reciprocal attorney's-fees clauses in business contracts are enforceable ONLY if the contract is signed by hand or electronically by all parties; unilateral fee-shifting clauses are generally unenforceable.",
+        "Beware N.C.G.S. § 75-1.1 (UDTPA): aggravated commercial contract breaches involving deception or bad faith can trigger automatic treble damages and attorney's fees in B2B disputes."
+      ]
+    },
+    "ND": {
+      "summary": "North Dakota governs commercial contracts under the North Dakota Uniform Trade Secrets Act (N.D.C.C. ch. 47-25.1), UCC Articles 2 and 2A (N.D.C.C. Title 41), and a 6-year written/oral contract limitations period (N.D.C.C. § 28-01-16; 4 years for UCC goods under § 41-02-104). North Dakota enforces a sweeping Automatic Renewal Law (N.D.C.C. ch. 51-37, expanded Aug. 2023) that caps renewal terms at 12 months, requires 30–60 day advance notice for renewals >6 months, and treats non-compliant goods or services as unconditional gifts. North Dakota also broadly bans non-competes (N.D.C.C. § 9-08-06) and voids contractual clauses that shorten statutory limitations periods (§ 9-08-05).",
+      "keyStatutes": [
+        {
+          "citation": "N.D.C.C. ch. 51-37 (§§ 51-37-01 to 51-37-06)",
+          "rule": "Regulates automatic renewals >1 month for goods or services: caps renewal terms at 12 months, mandates upfront disclosures, affirmative consent, 30–60 day reminders for >6-month renewals, and deems non-compliant goods/services unconditional gifts."
+        },
+        {
+          "citation": "N.D.C.C. § 9-08-05",
+          "rule": "Voids any contractual stipulation restricting a party from enforcing rights in ordinary legal tribunals or limiting the time within which a party may enforce rights."
+        },
+        {
+          "citation": "N.D.C.C. §§ 47-25.1-01 to 47-25.1-08",
+          "rule": "North Dakota Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "N.D.C.C. §§ 41-02-33, 41-02-104 & ch. 41-02.1",
+          "rule": "UCC Article 2 and Article 2A (codified as ch. 41-02.1) govern commercial goods sales and equipment leases."
+        },
+        {
+          "citation": "N.D.C.C. ch. 51-30",
+          "rule": "Mandates data breach notification in the most expedient time possible and notice to the Attorney General if >250 individuals are affected."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "N.D.C.C. ch. 51-37 caps auto-renewal periods at 12 months and treats non-compliant goods or services as unconditional gifts—a severe financial trap for SaaS and equipment-lease evergreen clauses.",
+        "Under N.D.C.C. § 9-08-05, contractual clauses shortening the statute of limitations in non-UCC commercial contracts are void.",
+        "Under N.D.C.C. § 9-08-06, non-competes are void outside narrow sale-of-business/partnership exceptions; ensure NDAs do not operate as de facto restraints on profession or trade."
+      ]
+    },
+    "OH": {
+      "summary": "Ohio governs commercial B2B contracts under the Ohio Uniform Trade Secrets Act (Ohio Rev. Code §§ 1333.61–1333.69), UCC Articles 2 and 2A (Ohio Rev. Code Chs. 1302 and 1310), and a 6-year written-contract statute of limitations (Ohio Rev. Code § 2305.06, shortened from 8 years in 2021; 4 years for oral contracts and UCC goods). Ohio has no comprehensive consumer privacy law or general automatic-renewal statute, instead offering an innovative Cybersecurity Safe Harbor (Ohio Rev. Code §§ 1354.01–1354.05) that provides an affirmative defense to data-breach tort claims for businesses conforming to NIST, ISO 27001, or CIS frameworks. Ohio courts generally enforce B2B choice-of-law, forum-selection, and liability-cap clauses.",
+      "keyStatutes": [
+        {
+          "citation": "Ohio Rev. Code §§ 1333.61–1333.69",
+          "rule": "Ohio Uniform Trade Secrets Act provides a 4-year limitations period (§ 1333.66) and punitive/exemplary damages up to 3x actual damages (§ 1333.63(B))."
+        },
+        {
+          "citation": "Ohio Rev. Code §§ 1354.01–1354.05",
+          "rule": "Ohio Data Protection Act provides an affirmative defense to tort claims alleging failure to implement reasonable security controls if the business conforms to recognized frameworks (NIST CSF, ISO 27001, SOC 2/CIS)."
+        },
+        {
+          "citation": "Ohio Rev. Code §§ 1302.29, 1302.98 & Ch. 1310",
+          "rule": "UCC Article 2 (Ch. 1302) and Article 2A (Ch. 1310) govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "Ohio Rev. Code § 1349.19",
+          "rule": "Requires data breach notification within 45 days of discovery (with credit-reporting agency notice if >1,000 residents affected)."
+        },
+        {
+          "citation": "Ohio Rev. Code § 2305.06",
+          "rule": "Sets a 6-year statute of limitations for written contracts (4 years for unwritten contracts under § 2305.07(A))."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Ohio's UTSA authorizes exemplary damages up to 3x actual damages (higher than the standard 2x UTSA cap) and carries a 4-year statute of limitations (Ohio Rev. Code §§ 1333.63, 1333.66).",
+        "Reference NIST CSF or ISO 27001 compliance in Ohio SaaS/DPA security schedules to help preserve Ohio's statutory Cybersecurity Safe Harbor (Ohio Rev. Code § 1354.02).",
+        "Under Ohio Rev. Code § 1319.02, attorney's-fees provisions in commercial 'contracts of indebtedness' are enforceable only if the principal exceeds $100,000; general commercial B2B fee-shifting clauses should be clearly mutual and negotiated."
+      ]
+    },
+    "OK": {
+      "summary": "Oklahoma governs commercial and technology contracts under the Oklahoma Uniform Trade Secrets Act (78 O.S. §§ 85–94), UCC Articles 2 and 2A (12A O.S. Arts. 2 and 2A), and a 5-year written-contract statute of limitations (12 O.S. § 95(A)(1))—notably, Oklahoma's UCC § 2-725 ALSO uses a **5-year** limitations period for sales of goods (12A O.S. § 2-725). Oklahoma enacted the Oklahoma Consumer Data Privacy Act (SB 546, signed March 20, 2026; effective January 1, 2027), requiring controller-processor DPAs with exclusive Attorney General enforcement. For equipment leases, 15 O.S. § 222 specifically restricts automatic renewals in provider-drafted goods-rental contracts to 6 months unless terminable anytime on ≤ 60 days' notice without penalty.",
+      "keyStatutes": [
+        {
+          "citation": "12A O.S. §§ 2-316, 2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases; § 2-725 sets a 5-year statute of limitations (rather than 4 years), reducible to not less than 1 year."
+        },
+        {
+          "citation": "15 O.S. § 222",
+          "rule": "Limits automatic renewal clauses in provider-drafted contracts for the rental of goods or rental-related services to 6 months unless the customer may terminate anytime on 60 days' notice or less without penalty."
+        },
+        {
+          "citation": "Oklahoma Consumer Data Privacy Act (SB 546, eff. Jan. 1, 2027)",
+          "rule": "Requires written controller-processor DPAs for businesses processing data of ≥ 100,000 OK consumers (or ≥ 25,000 with >50% revenue from data sales); AG-only enforcement with 30-day cure."
+        },
+        {
+          "citation": "78 O.S. §§ 85–94",
+          "rule": "Oklahoma Uniform Trade Secrets Act provides a 3-year discovery-based limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "15 O.S. § 216 & § 217",
+          "rule": "§ 216 voids contractual clauses restricting judicial enforcement or shortening non-UCC limitations periods; § 217 voids restraints of trade outside narrow sale-of-business/non-solicitation exceptions."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under 15 O.S. § 222, commercial equipment leases drafted by the lessor cannot auto-renew for more than 6 months unless the lessee can terminate anytime on ≤ 60 days' notice without penalty.",
+        "Oklahoma's UCC § 2-725 uses a 5-year limitations period (12A O.S. § 2-725), and 15 O.S. § 216 voids contractual limitations-shortening clauses in non-UCC service agreements.",
+        "Prepare DPAs for the Oklahoma Consumer Data Privacy Act (SB 546) taking effect January 1, 2027."
+      ]
+    },
+    "OR": {
+      "summary": "Oregon regulates commercial and tech agreements under the Oregon Uniform Trade Secrets Act (ORS 646.461–646.475), UCC Articles 2 and 2A (ORS Chs. 72 and 72A), and a 6-year written/oral contract limitations period (ORS 12.080; 4 years for UCC goods). Oregon enforces the Oregon Consumer Privacy Act (OCPA, ORS 646A.570–646A.589—whose 30-day cure period expired Jan. 1, 2026 and which covers nonprofits and mandates universal opt-out signal recognition) alongside Oregon's Automatic Renewal Law (ORS 646A.295). Unconsented physical goods sent under a non-compliant auto-renewal are treated as unconditional gifts.",
+      "keyStatutes": [
+        {
+          "citation": "ORS §§ 646A.570–646A.589 (OCPA)",
+          "rule": "Oregon Consumer Privacy Act mandates detailed controller-processor DPAs, covers nonprofits (eff. July 1, 2025), requires universal opt-out signal recognition, and eliminated its 30-day cure period on Jan. 1, 2026."
+        },
+        {
+          "citation": "ORS § 646A.295",
+          "rule": "Oregon Automatic Renewal Law requires clear upfront disclosures, affirmative consent, retainable cancellation instructions, and easy cancellation; unconsented goods are unconditional gifts."
+        },
+        {
+          "citation": "ORS §§ 646.461–646.475",
+          "rule": "Oregon Uniform Trade Secrets Act provides a 3-year discovery-based limitations period and punitive damages up to 2x actual loss."
+        },
+        {
+          "citation": "ORS §§ 72.3160, 72.7250 & Ch. 72A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "ORS § 646A.600–646A.628",
+          "rule": "Oregon Consumer Information Protection Act mandates reasonable security safeguards, 45-day data breach notice, and AG notification if >250 residents are affected."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "OCPA's 30-day statutory cure period expired on January 1, 2026, and OCPA uniquely applies to nonprofits as well as for-profit businesses—ensure DPAs include all ORS 646A.581 mandatory processor clauses.",
+        "Under ORS 20.096, any one-sided contractual attorney's-fees provision is automatically converted by statute into a reciprocal prevailing-party fee clause in Oregon.",
+        "Oregon's recording statute (ORS 165.540) requires all-party consent for in-person conversations (with one-party rules for certain electronic/telephone communications); obtain explicit consent for recorded SaaS meetings."
+      ]
+    },
+    "PA": {
+      "summary": "Pennsylvania governs commercial B2B contracts under the Pennsylvania Uniform Trade Secrets Act (12 Pa.C.S. §§ 5301–5308), UCC Articles 2 and 2A (13 Pa.C.S. Divs. 2 and 2A), and a 4-year statute of limitations for both written and oral contracts (42 Pa.C.S. § 5525; 20 years for instruments under seal under § 5529(b)). Pennsylvania has not enacted a comprehensive consumer privacy statute or standalone auto-renewal law, policing deceptive renewals via the UTPCPL (73 P.S. § 201-1 et seq.) and data breaches under the Breach of Personal Information Notification Act (73 P.S. § 2301 et seq., amended by Act 33 of 2024 to require AG notice at >500 residents). Pennsylvania is also the forum for the landmark UCC § 2-207 software-licensing decision Step-Saver Data Systems v. Wyse Technology.",
+      "keyStatutes": [
+        {
+          "citation": "12 Pa.C.S. §§ 5301–5308",
+          "rule": "Pennsylvania Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual damages for willful and malicious misappropriation."
+        },
+        {
+          "citation": "13 Pa.C.S. §§ 2316, 2725 & Div. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with conspicuous disclaimer requirements and a 4-year limitations period."
+        },
+        {
+          "citation": "73 P.S. § 2301 et seq. (as amended by Act 33 of 2024)",
+          "rule": "Requires data breach notification without unreasonable delay, AG notification if >500 PA residents are affected, and free credit monitoring when SSN/driver's license/financial data is exposed."
+        },
+        {
+          "citation": "42 Pa.C.S. § 5525 & § 5529(b)",
+          "rule": "Sets a 4-year statute of limitations for written and oral contracts, but 20 years for instruments executed under seal."
+        },
+        {
+          "citation": "33 P.S. § 6 (Uniform Written Obligations Act)",
+          "rule": "Pennsylvania is the only state to retain the Uniform Written Obligations Act: a signed written release or promise stating the signer 'intends to be legally bound' is enforceable without separate consideration."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Step-Saver Data Systems, Inc. v. Wyse Technology",
+          "citation": "939 F.2d 91 (3d Cir. 1991)",
+          "holding": "Applying Pennsylvania UCC § 2-207, warranty disclaimers and liability limits printed on a software box-top license do not become part of a commercial contract formed earlier by phone/purchase order if they materially alter the deal."
+        }
+      ],
+      "draftingTraps": [
+        "Under Step-Saver, ensure commercial software and UCC Sale of Goods terms (especially warranty disclaimers and liability caps) are signed or accepted BEFORE order confirmation—not merely shipped on packaging or invoices.",
+        "Avoid printing '(SEAL)' on Pennsylvania commercial contracts unless you intentionally want a 20-year statute of limitations (42 Pa.C.S. § 5529(b)); conversely, adding 'intending to be legally bound' invokes 33 P.S. § 6 to eliminate consideration disputes on amendments and NDAs.",
+        "Pennsylvania is a strict all-party recording-consent state (18 Pa.C.S. § 5703); SaaS voice/video recording features must obtain explicit all-party consent."
+      ]
+    },
+    "RI": {
+      "summary": "Rhode Island governs commercial contracts under the Rhode Island Uniform Trade Secrets Act (R.I. Gen. Laws §§ 6-41-1 to 6-41-11), UCC Articles 2 and 2A (Title 6A), and a long 10-year general civil statute of limitations for written and oral contracts (R.I. Gen. Laws § 9-1-13(a); 4 years for UCC goods under § 6A-2-725). Effective January 1, 2026, the Rhode Island Data Transparency and Privacy Protection Act (RIDTPPA, R.I. Gen. Laws § 6-48.1-1 et seq.) imposes controller-processor DPA requirements at a low 35,000-consumer threshold AND imposes universal commercial website privacy-notice disclosures regardless of business size. Rhode Island has no general statewide automatic-renewal law.",
+      "keyStatutes": [
+        {
+          "citation": "R.I. Gen. Laws §§ 6-48.1-1 to 6-48.1-10 (RIDTPPA)",
+          "rule": "Effective Jan. 1, 2026: mandates controller-processor DPAs for covered controllers (≥ 35,000 RI consumers, or ≥ 10,000 with >20% data-sale revenue) AND requires ALL commercial websites collecting RI residents' personal data to disclose third-party recipients; AG-only enforcement with no statutory cure period."
+        },
+        {
+          "citation": "R.I. Gen. Laws §§ 6-41-1 to 6-41-11",
+          "rule": "Rhode Island Uniform Trade Secrets Act provides a 3-year discovery-based limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "R.I. Gen. Laws §§ 6A-2-316, 6A-2-725 & Ch. 6A-2.1",
+          "rule": "UCC Article 2 and Article 2A (codified as Chapter 6A-2.1) govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "R.I. Gen. Laws § 11-49.3-1 et seq.",
+          "rule": "Identity Theft Protection Act requires a written security program, 45-day breach notification, and AG notice if >500 RI residents are affected."
+        },
+        {
+          "citation": "R.I. Gen. Laws § 9-1-13(a)",
+          "rule": "Establishes a 10-year statute of limitations for non-UCC written and oral contracts (20 years if under seal under § 9-1-17)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "RIDTPPA (effective January 1, 2026) has NO statutory cure period and applies its commercial website privacy-disclosure rule to ALL businesses collecting Rhode Island residents' personal data regardless of revenue or consumer volume.",
+        "Rhode Island codifies UCC Article 2A as Chapter 6A-2.1 (R.I. Gen. Laws § 6A-2.1-101 et seq.).",
+        "Non-UCC MSAs and SaaS agreements face a 10-year limitations period under R.I. Gen. Laws § 9-1-13(a) unless contractually shortened."
+      ]
+    },
+    "SC": {
+      "summary": "South Carolina commercial contracting is governed by the South Carolina Trade Secrets Act (S.C. Code Ann. §§ 39-8-10 to 39-8-130), UCC Articles 2 and 2A (Title 36), and a 3-year general written-contract limitations period (S.C. Code Ann. § 15-3-530(1)). Crucially, South Carolina's UCC § 2-725 (S.C. Code Ann. § 36-2-725) sets a **6-year** statute of limitations for sales of goods (accruing upon discovery of breach!) and **omits** the uniform right to shorten it—and S.C. Code Ann. § 15-3-140 voids any contractual clause shortening a statutory limitations period. Effective 2024 (Act No. 159), S.C. Code Ann. §§ 37-6-120 and 38-78-55 require 30–60 day advance notices for covered consumer service-contract auto-renewals.",
+      "keyStatutes": [
+        {
+          "citation": "S.C. Code Ann. § 36-2-725 & § 15-3-140",
+          "rule": "Sets a 6-year discovery-based statute of limitations for UCC Article 2 sales of goods; § 15-3-140 voids ANY contractual provision attempting to shorten a statutory limitations period."
+        },
+        {
+          "citation": "S.C. Code Ann. §§ 37-6-120 & 38-78-55",
+          "rule": "Enacted by Act No. 159 of 2024: renders auto-renewal clauses in covered consumer service contracts (>6 months total duration, renewing >1 month) unenforceable without 30–60 day advance notice."
+        },
+        {
+          "citation": "S.C. Code Ann. §§ 39-8-10 to 39-8-130",
+          "rule": "South Carolina Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss for willful, wanton, or reckless misappropriation."
+        },
+        {
+          "citation": "S.C. Code Ann. § 36-2-316 & Ch. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases; § 36-2-316(2) requires conspicuous language specifically mentioning merchantability and specific language for fitness."
+        },
+        {
+          "citation": "S.C. Code Ann. § 39-1-90",
+          "rule": "Requires expeditious data breach notification and notice to the SC Department of Consumer Affairs if >1,000 residents are affected."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under S.C. Code Ann. § 15-3-140 and § 36-2-725, contractual clauses shortening the statute of limitations (e.g., to 1 year) are VOID in South Carolina, and UCC goods warranties run for 6 years from discovery of breach.",
+        "Under S.C. Code Ann. § 15-48-10(a), non-FAA arbitration clauses must display an underlined, all-caps notice on the FIRST PAGE of the contract—always invoke the Federal Arbitration Act (9 U.S.C. § 1 et seq.) in interstate commercial contracts.",
+        "South Carolina's Trade Secrets Act (§ 39-8-30(D)) expressly validates written non-disclosure agreements without time or geographic limits if tied to trade secrets, distinguishing them from restricted non-competes."
+      ]
+    },
+    "SD": {
+      "summary": "South Dakota provides a straightforward commercial-law framework under the South Dakota Uniform Trade Secrets Act (SDCL Ch. 37-29), UCC Articles 2 and 2A (SDCL Title 57A), and a 6-year written/oral contract limitations period (SDCL § 15-2-13; 4 years for UCC goods under SDCL § 57A-2-725). South Dakota has enacted neither a comprehensive consumer privacy statute nor a general automatic-renewal law, enforcing data breach notice under SDCL §§ 22-40-19 to 22-40-26 (60-day deadline, AG notice at >250 residents). Like North Dakota and Montana, SDCL § 53-9-6 voids contractual clauses that shorten non-UCC statutory limitations periods.",
+      "keyStatutes": [
+        {
+          "citation": "SDCL §§ 37-29-1 to 37-29-11",
+          "rule": "South Dakota Uniform Trade Secrets Act provides a 3-year discovery-based limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "SDCL § 53-9-6",
+          "rule": "Voids any contractual provision restricting a party from enforcing rights in ordinary legal tribunals or limiting the statutory time within which a party may enforce rights (outside specific statutory exceptions)."
+        },
+        {
+          "citation": "SDCL §§ 57A-2-316, 57A-2-725 & Ch. 57A-2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "SDCL §§ 22-40-19 to 22-40-26",
+          "rule": "Requires data breach notification within 60 days of discovery, plus Attorney General notice if >250 South Dakota residents are affected."
+        },
+        {
+          "citation": "SDCL § 15-2-13(1)",
+          "rule": "Sets a 6-year statute of limitations for written and oral contracts."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under SDCL § 53-9-6, avoid contractual limitations-shortening clauses in non-UCC South Dakota service agreements (MSAs, SaaS, NDAs), as they are unenforceable.",
+        "South Dakota's AG breach-notification threshold is low (>250 residents under SDCL § 22-40-20), requiring timely vendor incident-reporting SLAs.",
+        "Under SDCL § 53-9-8 et seq., non-compete covenants are restricted to statutory exceptions (up to 2 years for employees/sale of business); keep NDA covenants focused on confidentiality and trade secrets."
+      ]
+    },
+    "TN": {
+      "summary": "Tennessee governs commercial and technology contracts under the Tennessee Uniform Trade Secrets Act (Tenn. Code Ann. §§ 47-25-1701 to 47-25-1709), UCC Articles 2 and 2A (Title 47, Chs. 2 and 2A), and a 6-year written/oral contract limitations period (T.C.A. § 28-3-109; 4 years for UCC goods). Effective July 1, 2025, the Tennessee Information Protection Act (TIPA, T.C.A. §§ 47-18-3301 to 47-18-3315) mandates controller-processor DPAs while offering a unique affirmative defense for businesses maintaining a written privacy program conforming to the NIST Privacy Framework. Tennessee also enforces a consumer automatic-renewal statute (T.C.A. § 47-18-133) requiring clear disclosures, affirmative consent, and online cancellation parity.",
+      "keyStatutes": [
+        {
+          "citation": "Tenn. Code Ann. §§ 47-18-3301 to 47-18-3315 (TIPA)",
+          "rule": "Effective July 1, 2025: requires written controller-processor DPAs for covered businesses (>$25M revenue + ≥ 175,000 consumers), enforced solely by the AG with a 60-day cure period and a NIST Privacy Framework affirmative defense."
+        },
+        {
+          "citation": "Tenn. Code Ann. § 47-18-133",
+          "rule": "Requires clear pre-sale auto-renewal disclosures, affirmative consent, retainable acknowledgments, and simple online cancellation for online signups; enforced via the TCPA."
+        },
+        {
+          "citation": "Tenn. Code Ann. §§ 47-25-1701 to 47-25-1709",
+          "rule": "Tennessee Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "Tenn. Code Ann. §§ 47-2-316, 47-2-725 & Ch. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "Tenn. Code Ann. § 47-18-2107",
+          "rule": "Requires data breach notification within 45 days of discovery (subject to law-enforcement delay)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Document NIST Privacy Framework alignment inside Tennessee DPAs and internal privacy programs to qualify for TIPA's unique statutory affirmative defense (T.C.A. § 47-18-3313).",
+        "Tennessee's 45-day breach-notification deadline (T.C.A. § 47-18-2107) requires prompt vendor incident-reporting SLAs.",
+        "Commercial contracts in Tennessee may generally shorten the 6-year limitations period if the shortened period is reasonable and unambiguous."
+      ]
+    },
+    "TX": {
+      "summary": "Texas is a major commercial-law jurisdiction governed by the Texas Uniform Trade Secrets Act (Tex. Civ. Prac. & Rem. Code Ch. 134A), UCC Articles 2 and 2A (Tex. Bus. & Com. Code Chs. 2 and 2A), and a uniform 4-year statute of limitations for written contracts, oral contracts, and UCC goods (Tex. Civ. Prac. & Rem. Code §§ 16.004, 16.051; Tex. Bus. & Com. Code § 2.725). Critically, Texas enforces the strict **Express Negligence Doctrine** and **Conspicuousness** fair-notice rules for any indemnity clause covering an indemnitee's own negligence (Ethyl Corp.; Dresser Industries), and enforces the broad Texas Data Privacy and Security Act (TDPSA, Tex. Bus. & Com. Code Ch. 541, eff. July 1, 2024—applying to all non-small-business controllers with no consumer-count floor) alongside the Capture or Use of Biometric Identifier Act (CUBI, § 503.001). Texas also caps contractual limitations shortening at 2 years for non-UCC contracts (Tex. Civ. Prac. & Rem. Code § 16.070).",
+      "keyStatutes": [
+        {
+          "citation": "Tex. Bus. & Com. Code Ch. 541 (TDPSA)",
+          "rule": "Texas Data Privacy and Security Act (eff. July 1, 2024; universal opt-out eff. Jan. 1, 2025) applies to all non-SBA-small-business controllers doing business in Texas (no consumer-count floor) and mandates written controller-processor DPAs."
+        },
+        {
+          "citation": "Tex. Civ. Prac. & Rem. Code Ch. 134A (TUTSA)",
+          "rule": "Texas Uniform Trade Secrets Act provides a 3-year limitations period, injunctive relief, and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "Tex. Civ. Prac. & Rem. Code § 16.070",
+          "rule": "Voids any contractual stipulation establishing a limitations period shorter than 2 years in non-UCC contracts (except business-entity purchase agreements ≥ $500,000); UCC § 2.725 separately allows 1 year for goods."
+        },
+        {
+          "citation": "Tex. Bus. & Com. Code § 503.001 (CUBI) & Ch. 521",
+          "rule": "CUBI requires informed consent before capturing biometric identifiers for a commercial purpose (AG civil penalties up to $25,000/violation); Ch. 521 mandates 60-day breach notice and 30-day AG notice if ≥ 250 TX residents affected."
+        },
+        {
+          "citation": "Tex. Bus. & Com. Code §§ 2.316, 2.725 & Ch. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with strict conspicuousness requirements."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Ethyl Corp. v. Daniel Construction Co.",
+          "citation": "725 S.W.2d 705 (Tex. 1987)",
+          "holding": "Under Texas's Express Negligence Doctrine, a contractual indemnity clause seeking to indemnify a party for the consequences of its own negligence is unenforceable unless that intent is specifically stated within the four corners of the contract."
+        },
+        {
+          "caseName": "Dresser Industries, Inc. v. Page Petroleum, Inc.",
+          "citation": "853 S.W.2d 505 (Tex. 1993)",
+          "holding": "Risk-shifting clauses such as releases and indemnities for a party's own negligence must satisfy both the Express Negligence test and the UCC § 1-201(10) conspicuousness requirement to be enforceable."
+        },
+        {
+          "caseName": "In re Prudential Ins. Co. of America",
+          "citation": "148 S.W.3d 124 (Tex. 2004)",
+          "holding": "Pre-dispute contractual jury trial waivers are enforceable in Texas commercial agreements when knowing, voluntary, and conspicuous."
+        }
+      ],
+      "draftingTraps": [
+        "In Texas equipment leases and MSAs, any indemnity requiring one party to cover claims except the other's 'gross negligence or willful misconduct' shifts ordinary negligence and is UNENFORCEABLE under Ethyl Corp. and Dresser unless drafted in conspicuous ALL-CAPS/bold language expressly stating it covers the indemnitee's own negligence.",
+        "TDPSA has NO consumer-volume threshold—any non-small-business SaaS vendor serving Texas customers must execute TDPSA-compliant DPAs, and AI/SaaS biometric features must also comply with CUBI (§ 503.001).",
+        "Under Tex. Civ. Prac. & Rem. Code § 16.070, a 1-year contractual claim bar is VOID in Texas MSAs and SaaS agreements (must be at least 2 years unless it's a UCC goods sale or ≥ $500k acquisition)."
+      ]
+    },
+    "UT": {
+      "summary": "Utah governs commercial and tech agreements under the Utah Uniform Trade Secrets Act (Utah Code §§ 13-24-1 to 13-24-9), UCC Articles 2 and 2A (Utah Code Title 70A), and a 6-year written-contract statute of limitations (Utah Code § 78B-2-309; 4 years for oral contracts and UCC goods). Utah enforces both the Utah Consumer Privacy Act (UCPA, Utah Code § 13-61-101 et seq., amended eff. July 1, 2026 to add a consumer right to correct personal data) and the Utah Automatic Renewal Contracts Act (Utah Code § 13-70-101 et seq., eff. Jan. 1, 2025), which voids auto-renewal clauses for subsequent paid terms >45 days unless 30–60 day advance notice is provided.",
+      "keyStatutes": [
+        {
+          "citation": "Utah Code §§ 13-61-101 to 13-61-404 (UCPA)",
+          "rule": "Utah Consumer Privacy Act (amended by 2025 HB 418 eff. July 1, 2026 to add right of correction) requires written controller-processor DPAs for covered controllers (≥ $25M revenue + consumer thresholds); AG-only enforcement."
+        },
+        {
+          "citation": "Utah Code § 13-70-101 et seq.",
+          "rule": "Utah Automatic Renewal Contracts Act (eff. Jan. 1, 2025) mandates clear and conspicuous notice 30–60 days before renewal for subsequent paid terms >45 days; non-compliant renewal provisions are VOID."
+        },
+        {
+          "citation": "Utah Code §§ 13-24-1 to 13-24-9",
+          "rule": "Utah Uniform Trade Secrets Act provides a 3-year discovery-based limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "Utah Code §§ 70A-2-316, 70A-2-725 & Ch. 2a",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "Utah Code § 13-44-101 et seq.",
+          "rule": "Protection of Personal Information Act requires breach notification in the most expedient time possible plus AG and Cyber Center notice if ≥ 500 Utah residents are affected."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under Utah Code § 13-70-101 et seq. (eff. Jan. 1, 2025), auto-renewing terms longer than 45 days without a 30–60 day advance reminder notice are statutorily VOID—critical for quarterly and annual SaaS renewals.",
+        "Update Utah DPA consumer-rights assistance clauses to include the consumer right to correct personal data (effective July 1, 2026 under HB 418).",
+        "Under Utah Code § 78B-5-826, a court may award reciprocal attorney's fees to the prevailing party whenever a written contract grants attorney's fees to at least one party."
+      ]
+    },
+    "VT": {
+      "summary": "Vermont enforces one of the strictest B2B-reaching automatic-renewal statutes in the U.S.: 9 V.S.A. § 2454a applies to consumer contracts AND broadly sweeps in many B2B/commercial contracts with an initial term of ≥ 1 year renewing for >1 month, requiring bold-face pre-contract disclosure, a separate affirmative opt-in, and 30–60 day advance reminder notices. Commercial agreements are also governed by the Vermont Trade Secrets Act (9 V.S.A. §§ 4601–4609), UCC Articles 2 and 2A (Title 9A), and a 6-year written/oral contract limitations period (12 V.S.A. § 511; 4 years for UCC goods). Vermont enacted the Vermont Data Privacy and Online Surveillance Act (Act 145 / 9 V.S.A. ch. 61A, signed June 16, 2026; effective January 1, 2028) and also regulates data brokers under 9 V.S.A. §§ 2446–2447.",
+      "keyStatutes": [
+        {
+          "citation": "9 V.S.A. § 2454a",
+          "rule": "Requires bold-face pre-contract disclosure, a separate affirmative opt-in (distinct from general contract signature), and 30–60 day advance reminders for covered contracts (including many B2B contracts) of ≥ 1 year renewing for >1 month."
+        },
+        {
+          "citation": "9 V.S.A. ch. 61A (§§ 2415a–2415k, eff. Jan. 1, 2028)",
+          "rule": "Vermont Data Privacy and Online Surveillance Act (VDPOSA, signed June 16, 2026) establishes comprehensive privacy and processor-contract obligations taking effect Jan. 1, 2028."
+        },
+        {
+          "citation": "9 V.S.A. §§ 4601–4609",
+          "rule": "Vermont Trade Secrets Act provides a 3-year limitations period and exemplary damages for malicious misappropriation."
+        },
+        {
+          "citation": "9A V.S.A. §§ 2-316, 2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases; § 2-316(5) voids implied warranty disclaimers in consumer sales."
+        },
+        {
+          "citation": "9 V.S.A. § 2435",
+          "rule": "Security Breach Notice Act mandates 45-day resident notice and preliminary notice to the Vermont Attorney General within 14 business days of discovery!"
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "9 V.S.A. § 2454a requires BOTH bold-face disclosure AND a separate affirmative opt-in (e.g., separate initials or checkbox) for 1+ year auto-renewing SaaS and service contracts—standard buried evergreen clauses are unenforceable.",
+        "Vermont's breach statute (9 V.S.A. § 2435(b)(3)(B)) requires preliminary notice to the Vermont AG within just 14 business days of discovery—one of the fastest regulatory clocks in the country; set DPA incident SLAs to ≤ 48 hours.",
+        "Prepare DPAs for Vermont's VDPOSA (Act 145) ahead of its January 1, 2028 effective date."
+      ]
+    },
+    "VA": {
+      "summary": "Virginia is a major technology and commercial-contracting hub governed by the Virginia Uniform Trade Secrets Act (Va. Code §§ 59.1-336 to 59.1-343), UCC Articles 2 and 2A (Title 8.2 and 8.2A), and UCITA (Va. Code §§ 59.1-501.1 to 59.1-509.2, governing software licenses and online access contracts). Virginia led the post-CCPA state privacy wave with the Virginia Consumer Data Protection Act (VCDPA, Va. Code §§ 59.1-575 to 59.1-585, eff. Jan. 1, 2023), mandating detailed controller-processor DPAs with exclusive AG enforcement. Effective July 1, 2026 (HB 1022/SB 493), Virginia strengthened its Automatic Renewal Law (Va. Code §§ 59.1-207.45 to 59.1-207.49) to mandate cancellation at least as easy as enrollment without forced live/virtual agent friction; written contracts carry a 5-year statute of limitations (§ 8.01-246(2); 4 years for UCC goods).",
+      "keyStatutes": [
+        {
+          "citation": "Va. Code §§ 59.1-575 to 59.1-585 (VCDPA)",
+          "rule": "Virginia Consumer Data Protection Act (§ 59.1-579) mandates written controller-processor DPAs specifying processing instructions, confidentiality duties, deletion/return, audit cooperation, and subprocessor flow-downs; AG-only enforcement with 30-day cure."
+        },
+        {
+          "citation": "Va. Code §§ 59.1-207.45 to 59.1-207.49",
+          "rule": "Mandates clear auto-renewal disclosures, affirmative consent, post-purchase acknowledgments, and (eff. July 1, 2026) click-to-cancel parity without forced live/virtual agent interaction."
+        },
+        {
+          "citation": "Va. Code §§ 59.1-501.1 to 59.1-509.2 (UCITA)",
+          "rule": "Governs computer information transactions (software licenses and SaaS access contracts), validating clickwrap assent and providing default software warranties unless conspicuously disclaimed."
+        },
+        {
+          "citation": "Va. Code §§ 59.1-336 to 59.1-343",
+          "rule": "Virginia Uniform Trade Secrets Act provides a 3-year limitations period and punitive damages up to the lesser of 2x actual damages or $350,000 (§ 59.1-338(B))."
+        },
+        {
+          "citation": "Va. Code §§ 8.2-316, 8.2-725 & Title 8.2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Virginia is one of only two states (with Maryland) to enact UCITA (Va. Code § 59.1-501.1 et seq.); SaaS and software MSAs under Virginia law should expressly address UCITA applicability (§ 59.1-501.4).",
+        "Under VCDPA § 59.1-579(B), a DPA MUST state the nature/purpose of processing, data types, duration, confidentiality duty, deletion/return, audit cooperation, and subprocessor flow-down—CCPA-only DPAs miss several of these.",
+        "Virginia caps punitive damages under VUTSA at the lesser of 2x actual damages or $350,000 (Va. Code § 59.1-338(B)); federal DTSA has no $350,000 dollar cap."
+      ]
+    },
+    "WA": {
+      "summary": "Washington is a major tech jurisdiction governed by the Washington Uniform Trade Secrets Act (RCW Ch. 19.108), UCC Articles 2 and 2A (RCW Titles 62A.2 and 62A.2A), and a 6-year written-contract statute of limitations (RCW 4.16.040; 3 years for oral contracts; 4 years for UCC goods). Although Washington has not enacted a general omnibus privacy law, its **My Health My Data Act (MHMDA, RCW Ch. 19.373)** sweeps broadly across any non-HIPAA wellness, fitness, location-inferred, or consumer health data with strict separate opt-in consents, geofencing bans, mandatory processor contracts, and a **private right of action** via the Washington Consumer Protection Act (RCW 19.86). Washington has no general statewide auto-renewal statute, policing deceptive billing via RCW 19.86.",
+      "keyStatutes": [
+        {
+          "citation": "RCW Ch. 19.373 (My Health My Data Act)",
+          "rule": "Broadly regulates 'consumer health data' (including wellness, biometric, and inferred health data), mandates separate opt-in consent for collection and sharing, bans geofencing around healthcare facilities, requires processor contracts, and creates a private right of action via RCW 19.86."
+        },
+        {
+          "citation": "RCW §§ 19.108.010–19.108.940",
+          "rule": "Washington Uniform Trade Secrets Act provides a 3-year discovery-based limitations period and exemplary damages up to 2x actual damages."
+        },
+        {
+          "citation": "RCW §§ 62A.2-316, 62A.2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases; note Washington courts require warranty disclaimers in consumer/negotiated contexts to be explicitly negotiated or conspicuous (§ 62A.2-316(4))."
+        },
+        {
+          "citation": "RCW § 19.255.010",
+          "rule": "Requires data breach notification within 30 calendar days of discovery, plus Attorney General notice if >500 Washington residents are affected."
+        },
+        {
+          "citation": "RCW § 49.44.211 (Silenced No More Act)",
+          "rule": "Voids nondisclosure/nondisparagement clauses with employees or independent contractors that prohibit disclosing illegal discrimination, harassment, retaliation, or wage violations."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "MHMDA (RCW Ch. 19.373) carries a private right of action under the CPA (treble damages up to $25,000 + attorney's fees) and applies to any business collecting consumer health data in Washington regardless of size—standard CCPA DPAs do NOT satisfy MHMDA.",
+        "Under Washington's Silenced No More Act (RCW 49.44.211), NDAs signed with individual Washington contractors must not restrict disclosure of unlawful conduct.",
+        "Washington is an all-party recording-consent state (RCW 9.73.030) with a 30-day hard breach-notification deadline (RCW 19.255.010)."
+      ]
+    },
+    "WV": {
+      "summary": "West Virginia governs commercial B2B contracts under the West Virginia Uniform Trade Secrets Act (W. Va. Code §§ 47-22-1 to 47-22-10), UCC Articles 2 and 2A (W. Va. Code Ch. 46), and a 10-year written-contract statute of limitations (W. Va. Code § 55-2-6; 5 years for oral contracts; 4 years for UCC goods). West Virginia has neither a comprehensive consumer data privacy law nor a general automatic-renewal statute, policing deceptive billing under the West Virginia Consumer Credit and Protection Act (W. Va. Code § 46A-6-104) and data breaches under W. Va. Code § 46A-2A-101 et seq. Notably, W. Va. Code § 46A-6-107 strictly prohibits excluding or limiting implied warranties of merchantability or fitness in consumer transactions.",
+      "keyStatutes": [
+        {
+          "citation": "W. Va. Code §§ 47-22-1 to 47-22-10",
+          "rule": "West Virginia Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual damages for willful and malicious misappropriation."
+        },
+        {
+          "citation": "W. Va. Code §§ 46-2-316, 46-2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "W. Va. Code § 46A-6-107",
+          "rule": "Voids any exclusion, modification, or limitation of implied warranties of merchantability/fitness or remedies in consumer goods/services transactions (B2B commercial disclaimers remain valid under UCC § 2-316)."
+        },
+        {
+          "citation": "W. Va. Code §§ 46A-2A-101 to 46A-2A-105",
+          "rule": "Requires data breach notification without unreasonable delay (and credit-reporting agency notice if >1,000 residents affected)."
+        },
+        {
+          "citation": "W. Va. Code § 55-2-6",
+          "rule": "Sets a 10-year statute of limitations for written contracts (5 years for oral/implied contracts)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under W. Va. Code § 46A-6-107, implied warranty disclaimers and remedy caps are void in consumer sales; clearly document commercial B2B status in UCC Sales and Equipment Lease agreements.",
+        "Non-UCC written MSAs and SaaS agreements carry a 10-year limitations period under W. Va. Code § 55-2-6 unless contractually shortened (where reasonable).",
+        "West Virginia courts carefully scrutinize unconscionable adhesion clauses (especially one-sided arbitration or forum clauses) in small-business/consumer disputes."
+      ]
+    },
+    "WI": {
+      "summary": "Wisconsin features one of the most consequential **B2B** automatic-renewal statutes in the country: Wis. Stat. § 134.49 voids automatic-renewal clauses in covered business-to-business service and equipment-lease contracts unless the seller provides prescribed written disclosures, obtains a separate customer signature/initials, and sends timely advance reminders for >1-year terms renewing >1 year. Commercial contracts are governed by the Wisconsin Uniform Trade Secrets Act (Wis. Stat. § 134.90), UCC Articles 2 and 2A (Wis. Stat. Chs. 402 and 411), and a 6-year statute of limitations for BOTH general written/oral contracts (§ 893.43) and **UCC Article 2 sales of goods** (Wis. Stat. § 402.725(1)—longer than the 4-year uniform period!). Wisconsin is also the governing-law forum of the landmark software-licensing decision ProCD, Inc. v. Zeidenberg.",
+      "keyStatutes": [
+        {
+          "citation": "Wis. Stat. § 134.49",
+          "rule": "Governs B2B business contracts for the lease of business equipment or provision of business services: voids auto-renewal clauses unless prescribed written disclosures with separate customer signature/initials are provided AND 15–60 day advance reminders are sent for >1-year terms renewing >1 year."
+        },
+        {
+          "citation": "Wis. Stat. § 402.725(1)",
+          "rule": "Sets a 6-year statute of limitations for UCC Article 2 sales of goods (rather than 4 years); commercial parties may reduce it to not less than 1 year, but consumer-goods contracts cannot be shortened."
+        },
+        {
+          "citation": "Wis. Stat. § 134.90",
+          "rule": "Wisconsin Uniform Trade Secrets Act provides a 3-year discovery-based limitations period (§ 893.51(2)) and punitive damages up to 2x actual damages."
+        },
+        {
+          "citation": "Wis. Stat. §§ 402.316 & Ch. 411 (Art. 2A)",
+          "rule": "UCC Article 2 and Article 2A (codified as Chapter 411) govern commercial goods sales and equipment leases."
+        },
+        {
+          "citation": "Wis. Stat. § 134.98 & § 100.18",
+          "rule": "Requires 45-day data breach notification (§ 134.98); § 100.18 prohibits deceptive commercial representations (including B2B misrepresentations to the public)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "ProCD, Inc. v. Zeidenberg",
+          "citation": "86 F.3d 1447 (7th Cir. 1996)",
+          "holding": "Applying Wisconsin UCC Article 2, shrinkwrap software license terms presented after purchase are enforceable when the buyer has notice that terms apply and an opportunity to reject and return the product."
+        }
+      ],
+      "draftingTraps": [
+        "Wis. Stat. § 134.49 is a classic B2B trap: SaaS/service agreements and commercial equipment leases with Wisconsin businesses MUST include the statutory disclosure form + separate customer initials/signature + advance reminder notice, or the auto-renewal is void and triggers statutory damages.",
+        "Wisconsin codifies UCC Article 2A as Chapter 411 (Wis. Stat. § 411.101 et seq.) and uses a 6-year UCC Article 2 statute of limitations (§ 402.725(1)).",
+        "Under Wis. Stat. § 103.465, overbroad restrictive covenants in employment/individual agreements are entirely void (no judicial blue-penciling); keep NDA non-use clauses strictly tied to confidential information and trade secrets."
+      ]
+    },
+    "WY": {
+      "summary": "Wyoming offers a pro-business commercial environment governed by the Wyoming Uniform Trade Secrets Act (Wyo. Stat. §§ 40-24-101 to 40-24-110), UCC Articles 2 and 2A (Wyo. Stat. Title 34.1), and a long 10-year written-contract statute of limitations (Wyo. Stat. § 1-3-105(a)(i); 8 years for oral contracts; 4 years for UCC goods under § 34.1-2-725). Wyoming has not enacted a general commercial consumer data privacy statute or general automatic-renewal law, enforcing data breach notice under Wyo. Stat. §§ 40-12-501 to 40-12-509 and deceptive-practice rules under the Wyoming Consumer Protection Act (§ 40-12-105). Wyoming courts generally uphold B2B choice-of-law, liability-cap, and warranty-disclaimer clauses.",
+      "keyStatutes": [
+        {
+          "citation": "Wyo. Stat. §§ 40-24-101 to 40-24-110",
+          "rule": "Wyoming Uniform Trade Secrets Act provides a 4-year limitations period (§ 40-24-106) and exemplary damages up to 2x actual damages for willful and malicious misappropriation."
+        },
+        {
+          "citation": "Wyo. Stat. §§ 34.1-2-316, 34.1-2-725 & Art. 2A",
+          "rule": "UCC Articles 2 and 2A govern commercial goods sales and equipment leases with a 4-year goods limitations period."
+        },
+        {
+          "citation": "Wyo. Stat. §§ 40-12-501 to 40-12-509",
+          "rule": "Requires data breach notification in the most expedient time possible and without unreasonable delay."
+        },
+        {
+          "citation": "Wyo. Stat. § 1-3-105(a)(i)–(ii)",
+          "rule": "Establishes a 10-year statute of limitations for written contracts and 8 years for oral/implied contracts."
+        },
+        {
+          "citation": "Wyo. Stat. § 40-12-105",
+          "rule": "Wyoming Consumer Protection Act prohibits deceptive trade practices in consumer transactions."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Wyoming's 10-year written-contract limitations period (Wyo. Stat. § 1-3-105(a)(i)) and 8-year oral-contract period are among the longest in the U.S.—consider reasonable contractual claim-period limits where permitted.",
+        "Wyoming's Uniform Trade Secrets Act uses a 4-year limitations period (Wyo. Stat. § 40-24-106), longer than the standard 3-year UTSA period.",
+        "Wyoming heavily restricts non-competes (Wyo. Stat. § 1-23-108, enacted 2025); ensure NDAs with Wyoming individuals do not operate as de facto non-competition restrictions."
+      ]
+    }
+  },
+  "templateSpotlights": {
+    "tpl-sale-of-goods-ucc": {
+      "LA": {
+        "summary": "Louisiana has NOT adopted UCC Article 2. A commercial sale of goods governed by Louisiana law is controlled by Louisiana Civil Code Book III, Title VII (La. C.C. arts. 2438–2659), including the implied warranty against redhibitory defects (arts. 2520–2548), making standard UCC § 2-316 / § 2-207 / § 2-509 citations inapplicable.",
+        "keyStatutes": [
+          {
+            "citation": "La. C.C. arts. 2520–2548",
+            "rule": "Implies a warranty against redhibitory defects; a waiver under art. 2548 is valid ONLY if written in clear, unambiguous terms and brought to the buyer's attention (and never shields seller's bad-faith/known defects)."
+          },
+          {
+            "citation": "La. C.C. art. 2004",
+            "rule": "Nullifies any limitation-of-liability clause that excludes or limits liability for intentional or gross fault or physical injury."
+          }
+        ],
+        "draftingTraps": [
+          "Replace every UCC Article 2 citation in tpl-sale-of-goods-ucc with Louisiana Civil Code Title VII provisions and add an explicit, conspicuous, buyer-initialed waiver of redhibition under La. C.C. art. 2548.",
+          "Carve out gross fault (gross negligence) and physical injury from Section 6's liability cap and consequential-damages exclusion to comply with La. C.C. art. 2004."
+        ]
+      },
+      "SC": {
+        "summary": "South Carolina modifies UCC § 2-725 by establishing a 6-year discovery-based statute of limitations for sales of goods and statutorily voiding any contractual provision that shortens a limitations period.",
+        "keyStatutes": [
+          {
+            "citation": "S.C. Code Ann. § 36-2-725",
+            "rule": "Sets a 6-year limitations period accruing upon discovery of the breach (rather than 4 years from tender of delivery) and omits the uniform right to shorten by agreement."
+          },
+          {
+            "citation": "S.C. Code Ann. § 15-3-140",
+            "rule": "Declares void any contractual stipulation attempting to shorten South Carolina's statutory limitations periods."
+          }
+        ],
+        "draftingTraps": [
+          "Do not add a 1-year contractual claim-filing bar to a South Carolina UCC Sale of Goods agreement—it is statutorily void under § 15-3-140.",
+          "Ensure Section 5.3 warranty disclaimers are conspicuous and explicitly mention merchantability and fitness under S.C. Code Ann. § 36-2-316(2)."
+        ]
+      },
+      "MS": {
+        "summary": "Mississippi sets a 6-year non-reducible statute of limitations for UCC sales of goods and strictly restricts implied warranty disclaimers in consumer-facing transactions.",
+        "keyStatutes": [
+          {
+            "citation": "Miss. Code Ann. § 75-2-725 & § 15-1-5",
+            "rule": "Mandates a 6-year limitations period for goods contracts and voids any contractual attempt to shorten statutory limitations periods."
+          },
+          {
+            "citation": "Miss. Code Ann. § 11-7-18 & § 75-2-315.1",
+            "rule": "Prohibits excluding or limiting implied warranties of merchantability and fitness in consumer sales."
+          }
+        ],
+        "draftingTraps": [
+          "Never attempt to shorten the 6-year UCC warranty/breach limitations period in a Mississippi Sale of Goods contract.",
+          "Confirm pure B2B commercial status before relying on Section 5.3's implied warranty disclaimer in Mississippi."
+        ]
+      }
+    },
+    "tpl-equipment-lease": {
+      "LA": {
+        "summary": "Louisiana has NOT adopted UCC Article 2A. Commercial equipment leases in Louisiana are governed by the Louisiana Civil Code (La. C.C. art. 2668 et seq.) and the Louisiana Lease of Movables Act (La. R.S. 9:3301 et seq.), which prescribe specific rules for true leases vs. financed leases, warranty waivers, and repossession/acceleration.",
+        "keyStatutes": [
+          {
+            "citation": "La. R.S. 9:3301 to 9:3342",
+            "rule": "Louisiana Lease of Movables Act governs commercial equipment leases, default notices, repossession, and liquidated-damages remedies in lieu of UCC Article 2A."
+          },
+          {
+            "citation": "La. C.C. arts. 2696–2699",
+            "rule": "Implies a lessor's warranty against vices and defects; waivers must be clear, unambiguous, and brought to the lessee's attention (art. 2699)."
+          }
+        ],
+        "draftingTraps": [
+          "Strip all UCC Article 2A / § 2A-214 references from tpl-equipment-lease for Louisiana deals and substitute La. C.C. art. 2699 warranty-waiver language and La. R.S. 9:3318 default remedies.",
+          "Carve out gross fault and physical injury from lessee indemnities and liability limits under La. C.C. art. 2004."
+        ]
+      },
+      "NY": {
+        "summary": "New York Gen. Oblig. Law § 5-901 directly targets commercial personal-property and equipment leases, rendering automatic-renewal clauses unenforceable unless the lessor delivers statutory advance notice personally or by certified mail.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 5-901",
+            "rule": "Voids automatic renewal clauses in B2B leases of personal property unless the lessor serves written notice 15–30 days before the lessee's termination deadline personally or by certified mail."
+          }
+        ],
+        "draftingTraps": [
+          "Do not rely on passive evergreen or holdover renewals in Section 2.2 of tpl-equipment-lease for New York lessees without building a 15–30 day certified-mail reminder workflow.",
+          "Remember that under Sommer v. Federal Signal Corp., Section 6.2/liability clauses cannot shield gross negligence."
+        ]
+      },
+      "WI": {
+        "summary": "Wisconsin Stat. § 134.49 expressly regulates B2B business equipment leases, voiding automatic-renewal clauses unless the lessor includes prescribed disclosures with separate customer initials/signature and sends timely advance reminders.",
+        "keyStatutes": [
+          {
+            "citation": "Wis. Stat. § 134.49",
+            "rule": "Requires prescribed written auto-renewal disclosures with separate customer signature/initials at signing and 15–60 day written reminders for >1-year terms renewing >1 year; non-compliance voids renewal and triggers statutory damages."
+          },
+          {
+            "citation": "Wis. Stat. Ch. 411",
+            "rule": "Wisconsin codifies UCC Article 2A as Chapter 411."
+          }
+        ],
+        "draftingTraps": [
+          "Add a separate Wisconsin § 134.49 auto-renewal disclosure and initials block to Section 2.2 of tpl-equipment-lease whenever leasing equipment to a Wisconsin business.",
+          "Update UCC Article 2A citations to Wis. Stat. Ch. 411 (e.g., § 411.214 for warranty disclaimers)."
+        ]
+      }
+    },
+    "tpl-saas-terms": {
+      "CA": {
+        "summary": "California SaaS agreements face triple scrutiny: the strengthened Automatic Renewal Law (AB 2863, eff. July 1, 2025) for consumer/sole-proprietor plans, Grafton Partners' flat ban on pre-dispute jury waivers, and Civil Code § 1668's bar against waiving fraud, willful injury, or statutory violations.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Bus. & Prof. Code §§ 17600–17606",
+            "rule": "CARL (as amended by AB 2863, eff. July 1, 2025) requires clear upfront disclosures, separate express affirmative consent with 3-year recordkeeping, click-to-cancel parity, and annual reminders."
+          },
+          {
+            "citation": "Cal. Civ. Code § 1668",
+            "rule": "Invalidates any limitation-of-liability clause that exempts a party from fraud, willful injury, or violation of law."
+          }
+        ],
+        "draftingTraps": [
+          "Section 4's bare evergreen renewal fails CARL if any California consumer or sole proprietor subscribes; add click-to-cancel and reminder workflows.",
+          "Do not add a pre-dispute jury waiver (unenforceable under Grafton Partners); make Section 5's liability cap conspicuous and carve out fraud, willful misconduct, and gross negligence."
+        ]
+      },
+      "NY": {
+        "summary": "New York SaaS providers must navigate GBL § 527-a (strengthened Nov. 5, 2025) for online auto-renewals, GOL § 5-903 for B2B service-contract renewals, and Sommer v. Federal Signal's public-policy bar on capping gross negligence.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Bus. Law §§ 527 & 527-a",
+            "rule": "Requires upfront disclosures, affirmative consent, 15–45 day renewal reminders, 5–30 day price-change notices, and click-to-cancel parity (plus NYC DCWP rule eff. Oct. 1, 2026)."
+          },
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 5-903",
+            "rule": "Requires 15–30 day certified-mail or personal notice to enforce auto-renewals in covered B2B service/maintenance contracts."
+          }
+        ],
+        "draftingTraps": [
+          "Section 4's 60-day price-increase cap should be paired with GBL § 527-a's affirmative-consent / 14-day pro-rata cancellation notice for New York consumer/small-business plans.",
+          "Make Section 5's liability cap conspicuous (ALL-CAPS/bold) and explicitly carve out gross negligence and willful misconduct."
+        ]
+      },
+      "CO": {
+        "summary": "Colorado SaaS terms must comply with C.R.S. § 6-1-732's automatic-renewal reminder and easy-cancellation rules, pair with a CPA-compliant DPA, and respect Colorado's 3-year general contract limitations period.",
+        "keyStatutes": [
+          {
+            "citation": "C.R.S. § 6-1-732",
+            "rule": "Mandates clear upfront auto-renewal disclosures, 25–40 day advance reminders for terms ≥ 1 year, and a simple, cost-effective cancellation mechanism."
+          },
+          {
+            "citation": "C.R.S. § 6-1-1301 et seq. (CPA)",
+            "rule": "Requires a compliant DPA whenever Customer Data includes Colorado residents' personal data, including 2025 biometric/neural data rules."
+          }
+        ],
+        "draftingTraps": [
+          "Ensure Section 4 provides a 25–40 day advance renewal reminder before annual renewals rather than relying solely on Customer's calendar tracking.",
+          "Incorporate tpl-dpa-privacy-addendum by reference in Section 2 whenever personal data is uploaded to the SaaS platform."
+        ]
+      },
+      "VA": {
+        "summary": "Virginia SaaS terms must comply with Virginia's strengthened Automatic Renewal Law (eff. July 1, 2026), address UCITA applicability for online access contracts, and incorporate a VCDPA-compliant DPA.",
+        "keyStatutes": [
+          {
+            "citation": "Va. Code §§ 59.1-207.45 to 59.1-207.49",
+            "rule": "Requires clear disclosures, affirmative consent, post-purchase acknowledgment, and (eff. July 1, 2026) simple cancellation at least as easy as enrollment without forced agent interaction."
+          },
+          {
+            "citation": "Va. Code §§ 59.1-501.1 to 59.1-509.2 (UCITA)",
+            "rule": "Governs computer information / SaaS access contracts in Virginia unless the parties expressly opt out under § 59.1-501.4."
+          }
+        ],
+        "draftingTraps": [
+          "Add a conspicuous UCITA opt-out (or explicit UCITA warranty disclaimer) in Section 5 of tpl-saas-terms when governed by Virginia law.",
+          "Ensure self-service online signups offer self-service online cancellation (no phone-only or chat-bot retention walls) as of July 1, 2026."
+        ]
+      }
+    },
+    "tpl-dpa-privacy-addendum": {
+      "CA": {
+        "summary": "California's CCPA/CPRA (Cal. Civ. Code § 1798.100(d)) and 2026 CPPA regulations require specific mandatory clauses for a SaaS vendor to qualify as a 'Service Provider' rather than a third-party 'sale' recipient.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code § 1798.100(d)",
+            "rule": "Mandates written prohibitions on selling/sharing, use outside the direct business relationship, and data combination, PLUS the Business's right to take reasonable and appropriate steps to ensure compliant use and stop/remediate unauthorized use."
+          },
+          {
+            "citation": "11 CCR § 7051 (CPPA Regulations)",
+            "rule": "Requires identifying the specific Business Purpose(s) for processing (not generic 'to perform the Services' boilerplate) and requiring the Service Provider to notify the Business if it can no longer meet CPRA obligations."
+          }
+        ],
+        "draftingTraps": [
+          "Add to tpl-dpa-privacy-addendum: (1) a specific list of Business Purposes, (2) Vendor's duty to notify Customer if it can no longer comply with CPRA, and (3) Customer's right to take reasonable and appropriate steps to stop and remediate unauthorized use (all required by § 1798.100(d) / 11 CCR § 7051)."
+        ]
+      },
+      "VA": {
+        "summary": "VCDPA (Va. Code § 59.1-579) serves as the model template for more than a dozen state privacy laws and requires specific processor-contract terms that go beyond CCPA's Service Provider restrictions.",
+        "keyStatutes": [
+          {
+            "citation": "Va. Code § 59.1-579(B)",
+            "rule": "Requires the DPA to state the nature/purpose of processing, data types, duration, rights/obligations of both parties, a duty of confidentiality for all processing personnel, deletion/return on termination, compliance-demonstration/audit cooperation, and written subprocessor flow-down contracts."
+          }
+        ],
+        "draftingTraps": [
+          "Add a Processing Details schedule (nature, purpose, data types, duration), an explicit personnel confidentiality obligation, audit/assessment cooperation, and written subprocessor flow-down language to tpl-dpa-privacy-addendum."
+        ]
+      },
+      "CO": {
+        "summary": "The Colorado Privacy Act (C.R.S. § 6-1-1305) mirrors VCDPA's mandatory processor clauses and adds strict biometric/neural data (eff. July 1, 2025) and minor-protection obligations (eff. Oct. 1, 2025).",
+        "keyStatutes": [
+          {
+            "citation": "C.R.S. § 6-1-1305(5)",
+            "rule": "Mandates written controller-processor contracts covering processing instructions, confidentiality, subprocessor notice + right to object + flow-down, deletion/return, and audit rights."
+          },
+          {
+            "citation": "C.R.S. § 6-1-1314 (HB 24-1130)",
+            "rule": "Adds strict written policy, retention, and consent rules for biometric identifiers and neural data (eff. July 1, 2025)."
+          }
+        ],
+        "draftingTraps": [
+          "Ensure Section 2 of tpl-dpa-privacy-addendum gives Customer an explicit right to OBJECT to new subprocessors (not just 30 days' notice) and requires written flow-down terms."
+        ]
+      },
+      "TX": {
+        "summary": "Texas's TDPSA (Tex. Bus. & Com. Code Ch. 541) has NO consumer-volume threshold—applying to virtually all non-SBA-small-business SaaS companies—and must be paired with CUBI (§ 503.001) if biometric identifiers are processed.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Bus. & Com. Code § 541.104",
+            "rule": "Mandates controller-processor DPAs with clear instructions, nature/purpose/data-type/duration details, personnel confidentiality, deletion/return, audit cooperation, and subprocessor flow-downs."
+          },
+          {
+            "citation": "Tex. Bus. & Com. Code § 503.001 (CUBI)",
+            "rule": "Requires informed consent prior to capturing biometric identifiers for commercial purposes and destruction within a reasonable time (≤ 1 year after purpose expires)."
+          }
+        ],
+        "draftingTraps": [
+          "Do not assume a small Texas customer count exempts a SaaS vendor from TDPSA—any non-small business doing commerce in Texas must execute TDPSA-compliant DPAs.",
+          "Align Section 3's breach SLA with Texas's 30-day AG notification deadline (Tex. Bus. & Com. Code § 521.053, triggered at ≥ 250 TX residents)."
+        ]
+      },
+      "CT": {
+        "summary": "Connecticut's CTDPA (Conn. Gen. Stat. § 42-521) has no remaining statutory cure period (sunset Dec. 31, 2024) and was expanded in 2025–2026 with strict geolocation, minor, and AI/profiling rules.",
+        "keyStatutes": [
+          {
+            "citation": "Conn. Gen. Stat. § 42-521(b)",
+            "rule": "Requires written controller-processor DPAs containing processing instructions, confidentiality, deletion/return, compliance documentation/audit cooperation, and subprocessor flow-down contracts."
+          }
+        ],
+        "draftingTraps": [
+          "Because CTDPA's cure period has expired, immediate compliance with all § 42-521(b) DPA terms—including audit cooperation and subprocessor flow-downs—is critical."
+        ]
+      },
+      "WA": {
+        "summary": "Washington's My Health My Data Act (RCW Ch. 19.373) applies to any business—regardless of revenue or volume—processing non-HIPAA 'consumer health data' (including wellness, fitness, and location-inferred health data) and carries a private right of action.",
+        "keyStatutes": [
+          {
+            "citation": "RCW § 19.373.050",
+            "rule": "Requires binding written processor contracts specifying instructions and limiting processing strictly to the controller's instructions; failure turns the processor into a regulated entity subject to full MHMDA liability."
+          },
+          {
+            "citation": "RCW § 19.373.090",
+            "rule": "Makes any MHMDA violation a per se violation of the Washington Consumer Protection Act (RCW 19.86), enabling private lawsuits for treble damages and attorney's fees."
+          }
+        ],
+        "draftingTraps": [
+          "If a SaaS platform touches any wellness, symptom, reproductive, biometric, or health-inferred data of Washington residents, add an explicit MHMDA addendum with strict instruction-bound processing and geofencing prohibitions."
+        ]
+      }
+    },
+    "tpl-mutual-nda": {
+      "NY": {
+        "summary": "New York has NOT adopted the UTSA, governing trade secrets strictly under common law (Ashland Management Inc. v. Janien), which requires continuous use in the business and makes well-drafted contractual confidentiality obligations essential.",
+        "keyStatutes": [
+          {
+            "citation": "18 U.S.C. § 1833(b) & § 1836 (DTSA)",
+            "rule": "Federal Defend Trade Secrets Act provides a uniform federal trade-secret remedy in NY federal courts, but requires the § 1833(b) whistleblower immunity notice in any NDA with an individual contractor/employee to preserve exemplary damages and attorney's fees."
+          }
+        ],
+        "draftingTraps": [
+          "Add the missing 18 U.S.C. § 1833(b) DTSA whistleblower immunity notice directly into tpl-mutual-nda's body so individual-contractor NDAs preserve federal exemplary damages and fee recovery.",
+          "Do not assume Section 7's 'irreparable harm' boilerplate guarantees a preliminary injunction in New York courts; actual evidentiary proof of irreparable harm is still required."
+        ]
+      },
+      "CA": {
+        "summary": "California NDAs operate under CUTSA (Cal. Civ. Code § 3426 et seq.), strict anti-restraint rules (Cal. Bus. & Prof. Code § 16600), and Silenced No More whistleblower protections (Cal. Gov't Code § 12964.5) when individuals are involved.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code §§ 3426–3426.11 (CUTSA)",
+            "rule": "Governs trade secret misappropriation and preempts overlapping common-law tort claims."
+          },
+          {
+            "citation": "Cal. Bus. & Prof. Code § 16600 & Cal. Gov't Code § 12964.5",
+            "rule": "Voids disguised non-competes inside NDAs and protects individuals' rights to disclose unlawful acts in the workplace."
+          }
+        ],
+        "draftingTraps": [
+          "Keep tpl-mutual-nda strictly focused on genuinely confidential business information and trade secrets—never embed customer non-solicitation or non-compete clauses in a California NDA.",
+          "Include the 18 U.S.C. § 1833(b) DTSA notice and an unlawful-acts carve-out whenever signing with a California individual contractor."
+        ]
+      },
+      "LA": {
+        "summary": "Louisiana's Uniform Trade Secrets Act (La. R.S. 51:1431 et seq.) omits exemplary/punitive damages, and Louisiana Civil Code obligations plus strict non-compete statutes (La. R.S. 23:921) shape NDA drafting.",
+        "keyStatutes": [
+          {
+            "citation": "La. R.S. 51:1431 to 51:1439 (LUTSA)",
+            "rule": "Protects trade secrets with a 3-year prescriptive period, injunctive relief, and actual damages/unjust enrichment (no punitive/exemplary damages under state law)."
+          },
+          {
+            "citation": "La. R.S. 23:921",
+            "rule": "Strictly restricts non-competition and non-solicitation covenants to enumerated parishes/municipalities and a 2-year maximum; bona fide confidentiality clauses remain enforceable."
+          }
+        ],
+        "draftingTraps": [
+          "Because LUTSA does not award exemplary damages, include the 18 U.S.C. § 1833(b) DTSA notice in tpl-mutual-nda so federal DTSA exemplary damages remain available.",
+          "Never combine a Louisiana NDA with a generic non-solicitation clause lacking parish-by-parish geographic specificity under La. R.S. 23:921."
+        ]
+      }
+    },
+    "tpl-msa": {
+      "DE": {
+        "summary": "Delaware is the gold-standard governing law for B2B MSAs, offering statutory choice-of-law enforcement for ≥ $100,000 deals (6 Del. C. § 2708), contractual SOL extensions up to 20 years (10 Del. C. § 8106(c)), and predictable Abry Partners fraud-carve-out rules.",
+        "keyStatutes": [
+          {
+            "citation": "6 Del. C. § 2708",
+            "rule": "Enforces Delaware governing-law and forum-selection clauses in commercial contracts ≥ $100,000 without requiring a Delaware physical nexus."
+          },
+          {
+            "citation": "10 Del. C. § 8106(c)",
+            "rule": "Allows commercial contracts ≥ $100,000 to specify a statute of limitations up to 20 years (instead of the 3-year default)."
+          }
+        ],
+        "draftingTraps": [
+          "Under Abry Partners, Section 7.3's fraud carve-out is mandatory for intentional intra-contractual fraud; pair it with an explicit anti-reliance clause in Section 9 to foreclose extra-contractual fraud claims.",
+          "Add an explicit exclusive-venue clause and conflict-of-laws exclusion to Section 9 of tpl-msa, and either add or remove the mismatched auto_renewal/jury_waiver hooks."
+        ]
+      }
+    }
+  }
+}

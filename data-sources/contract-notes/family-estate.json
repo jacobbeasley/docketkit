@@ -1,0 +1,2604 @@
+{
+  "domain": "family_estate",
+  "templateIds": [
+    "tpl-prenuptial-agreement",
+    "tpl-cohabitation-agreement",
+    "tpl-divorce-marital-settlement",
+    "tpl-last-will-testament",
+    "tpl-revocable-living-trust",
+    "tpl-durable-financial-poa",
+    "tpl-healthcare-poa-living-will",
+    "tpl-child-medical-travel-consent"
+  ],
+  "states": {
+    "AK": {
+      "summary": "Alaska is an equitable distribution state with a unique statutory opt-in community property regime (Alaska Community Property Act, AS 34.77.010 et seq.) that couples can elect via a community property agreement or trust. Prenuptial agreements are governed by common-law fairness and disclosure standards rather than the UPAA/UPMAA, and Alaska follows the Uniform Probate Code (UPC) for wills, augmented-estate elective share, and holographic wills. Alaska has its own statutory Durable Power of Attorney (AS 13.26.600) and Uniform Health-Care Decisions Act.",
+      "keyStatutes": [
+        {
+          "citation": "Alaska Stat. § 34.77.010 et seq.",
+          "rule": "Alaska Community Property Act allows married couples (and non-residents via Alaska Community Property Trusts) to opt into community property."
+        },
+        {
+          "citation": "Alaska Stat. § 13.12.502",
+          "rule": "UPC will execution: signed by testator and two witnesses within a reasonable time, or valid holographic will in testator's handwriting."
+        },
+        {
+          "citation": "Alaska Stat. § 13.12.202",
+          "rule": "Surviving spouse elective share equals one-third of the augmented estate."
+        },
+        {
+          "citation": "Alaska Stat. § 13.26.600 et seq.",
+          "rule": "Statutory Durable Power of Attorney requires notarization; durability must be expressly stated or checked on the statutory form."
+        },
+        {
+          "citation": "Alaska Stat. § 13.52.010",
+          "rule": "Advance Health Care Directive requires either two qualified witnesses or notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Brooks v. Brooks",
+          "citation": "733 P.2d 1044 (Alaska 1987)",
+          "holding": "Prenuptial agreements contemplating divorce are valid if not obtained through fraud, duress, mistake, or nondisclosure of material facts, and not unconscionable when executed or enforced."
+        },
+        {
+          "caseName": "Compton v. Compton",
+          "citation": "902 P.2d 805 (Alaska 1995)",
+          "holding": "Enforced a prenuptial agreement under the Brooks standard where both parties had full knowledge of assets and voluntarily executed the contract."
+        }
+      ],
+      "draftingTraps": [
+        "Do not assume Alaska is pure equitable distribution—if spouses sign an opt-in Community Property Agreement or Trust under AS 34.77, community property rules override equitable division.",
+        "Alaska Stat. § 13.26.066 caps informal parental power-of-attorney delegations for minor children at one year (with limited military deployment exceptions).",
+        "Unlike UPOAA states where durability is automatic, an Alaska financial POA must expressly include durability language to survive incapacity."
+      ]
+    },
+    "AL": {
+      "summary": "Alabama is an equitable distribution state that evaluates prenuptial agreements under common-law fairness and disclosure standards rather than the UPAA or UPMAA. Wills require two subscribing witnesses under Ala. Code § 43-8-131 (no holographic wills), and surviving spouses hold an elective share of one-third of the estate (reduced by the spouse's separate estate). Alabama has adopted both the Uniform Power of Attorney Act (UPOAA) and a statutory Advance Directive for Health Care.",
+      "keyStatutes": [
+        {
+          "citation": "Ala. Code § 30-2-51",
+          "rule": "Equitable division of marital property; separate premarital and inherited property excluded unless used regularly for common benefit."
+        },
+        {
+          "citation": "Ala. Code § 43-8-131",
+          "rule": "Will must be in writing, signed by testator, and signed by at least two witnesses; holographic wills are not recognized."
+        },
+        {
+          "citation": "Ala. Code § 43-8-70",
+          "rule": "Surviving spouse elective share equals the lesser of all estate or one-third of estate, reduced by value of spouse's separate estate."
+        },
+        {
+          "citation": "Ala. Code § 26-1A-101 et seq.",
+          "rule": "Alabama Uniform Power of Attorney Act (UPOAA); notarized POA is durable by default and hot powers require express grant."
+        },
+        {
+          "citation": "Ala. Code § 22-8A-4",
+          "rule": "Advance Directive for Health Care requires two adult witnesses (not proxy, relatives, heirs, or financially responsible persons); pregnancy suspends withdrawal of life support."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Barnhill v. Barnhill",
+          "citation": "386 So. 2d 749 (Ala. Civ. App. 1980)",
+          "holding": "An antenuptial agreement is valid if the consideration is adequate and the entire transaction is fair, just, and equitable, OR if freely entered into with full knowledge and competent independent advice."
+        },
+        {
+          "caseName": "Tibbs v. Anderson",
+          "citation": "580 So. 2d 1337 (Ala. 1991)",
+          "holding": "Prenuptial waivers of elective share and estate rights are enforceable under the two-prong Barnhill fairness or full-disclosure test."
+        }
+      ],
+      "draftingTraps": [
+        "Alabama abolished common-law marriage prospectively on January 1, 2017 (Ala. Code § 30-1-20), but pre-2017 common-law marriages remain valid—cohabitation agreements for long-term couples should explicitly address pre-2017 status.",
+        "Alabama's Advance Directive statute (Ala. Code § 22-8A-4(e)) automatically suspends living will withdrawal-of-treatment directives during pregnancy.",
+        "Under Ala. Code § 26-2A-7, informal parental delegation of care and medical authority for a minor child is strictly capped at one year."
+      ]
+    },
+    "AR": {
+      "summary": "Arkansas is an equitable distribution state with a statutory presumption of 50/50 marital property division (Ark. Code Ann. § 9-12-315) and has adopted the UPAA (Ark. Code Ann. § 9-11-401 et seq.). Wills require two witnesses (or a holographic will proved by three disinterested witnesses) and surviving spouses retain dower/curtesy and statutory elective share rights after one year of marriage. Arkansas has enacted the UPOAA, the Uniform Trust Code, and the Arkansas Healthcare Decisions Act.",
+      "keyStatutes": [
+        {
+          "citation": "Ark. Code Ann. § 9-11-401 et seq.",
+          "rule": "Arkansas Premarital Agreement Act (UPAA) governs prenups; spousal support waivers unenforceable if they cause eligibility for public assistance."
+        },
+        {
+          "citation": "Ark. Code Ann. § 28-25-103",
+          "rule": "Attested will requires two disinterested witnesses; holographic wills require entire body and signature in testator's handwriting proved by three disinterested witnesses."
+        },
+        {
+          "citation": "Ark. Code Ann. § 28-39-401",
+          "rule": "Surviving spouse married for more than one year may elect against the will to take statutory dower/curtesy share."
+        },
+        {
+          "citation": "Ark. Code Ann. § 28-68-101 et seq.",
+          "rule": "Arkansas UPOAA: notarization creates presumption of genuineness; hot powers require express specific authorization."
+        },
+        {
+          "citation": "Ark. Code Ann. § 20-6-103",
+          "rule": "Advance directive requires signature plus either two adult witnesses or notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Banks v. Evans",
+          "citation": "347 Ark. 383, 64 S.W.3d 746 (2002)",
+          "holding": "Upheld a prenuptial agreement signed shortly before marriage under the Arkansas UPAA where the challenging spouse voluntarily signed and waived further financial disclosure in writing."
+        },
+        {
+          "caseName": "In re Estate of Epperson",
+          "citation": "284 Ark. 35, 679 S.W.2d 792 (1984)",
+          "holding": "Interpreted Arkansas probate revocation and pretermitted-spouse protections for wills executed prior to marriage."
+        }
+      ],
+      "draftingTraps": [
+        "Arkansas still retains statutory dower and curtesy (Ark. Code Ann. § 28-11-301)—spousal joinder or explicit release is required to convey real property free of dower/curtesy claims.",
+        "An Arkansas holographic will is uniquely difficult to probate because Ark. Code Ann. § 28-25-104 requires testimony of three credible disinterested witnesses to prove the testator's handwriting.",
+        "Arkansas's UPOAA requires express language for gifting, trust creation, and beneficiary changes; generic financial POA templates omit these hot powers."
+      ]
+    },
+    "AZ": {
+      "summary": "Arizona is a community property state (A.R.S. § 25-211) that has adopted the Uniform Premarital Agreement Act (UPAA, A.R.S. § 25-201 et seq.), allowing prospective spouses to opt out of community property and waive spousal maintenance unless it leaves a spouse eligible for public assistance. Wills follow the UPC (two witnesses or holographic under A.R.S. § 14-2502/2503) with no statutory elective share due to community property protections. Arizona uses its own non-UPOAA financial POA statute requiring both one witness and notarization, plus statutory Healthcare POA and Living Will forms.",
+      "keyStatutes": [
+        {
+          "citation": "A.R.S. § 25-201 to § 25-205",
+          "rule": "Arizona UPAA: premarital agreements must be in writing and signed by both parties; enforceable unless involuntary or unconscionable plus lacking fair disclosure."
+        },
+        {
+          "citation": "A.R.S. § 25-211",
+          "rule": "All property acquired during marriage is presumed community property except gifts, devises, and descent."
+        },
+        {
+          "citation": "A.R.S. § 14-2502 & § 14-2503",
+          "rule": "Witnessed will requires two witnesses; holographic wills are valid if signature and material provisions are in testator's handwriting."
+        },
+        {
+          "citation": "A.R.S. § 14-5501",
+          "rule": "Financial POA requires principal signature, notarization, AND one qualified witness who is neither the agent, agent's spouse/child, nor the notary."
+        },
+        {
+          "citation": "A.R.S. § 36-3221",
+          "rule": "Health Care Power of Attorney requires either one qualified adult witness or a notary public."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "In re Marriage of Pownall",
+          "citation": "197 Ariz. 577, 5 P.3d 911 (Ct. App. 2000)",
+          "holding": "Under Arizona's UPAA, a premarital agreement is enforceable even when one party lacked independent counsel where execution was voluntary and financial disclosure was adequate."
+        },
+        {
+          "caseName": "Cook v. Cook",
+          "citation": "142 Ariz. 573, 691 P.2d 664 (1984)",
+          "holding": "Express or implied agreements between unmarried cohabitants to pool income and share property are enforceable if supported by independent consideration beyond meretricious services."
+        }
+      ],
+      "draftingTraps": [
+        "Arizona financial POAs require BOTH notarization AND one disinterested witness (who cannot be the notary, agent, or agent's spouse/child) under A.R.S. § 14-5501(D)—notarization alone is invalid.",
+        "Under A.R.S. § 14-5104, an informal parental delegation of authority over a minor child is strictly limited to six months (except for active-duty military).",
+        "Single-settlor revocable trusts used by married Arizona residents risk losing community property character and the IRC § 1014(b)(6) double step-up in tax basis."
+      ]
+    },
+    "CA": {
+      "summary": "California is a strict community property state (Cal. Fam. Code § 760) with the nation's most demanding UPAA amendments (Cal. Fam. Code §§ 1612, 1615), including a mandatory 7-calendar-day waiting period and independent counsel requirements for any spousal support waiver. Wills require two witnesses (or holographic under Prob. Code § 6111) with no elective share (protected via community/quasi-community property), and California enforces Marvin cohabitation contracts. Financial POAs (Prob. Code § 4128) require a 10-point boldface statutory warning on preprinted forms, and Advance Health Care Directives follow Prob. Code § 4670 et seq.",
+      "keyStatutes": [
+        {
+          "citation": "Cal. Fam. Code §§ 1612(c) & 1615(c)",
+          "rule": "Spousal support waivers are void unless the waiving party had independent counsel at signing; final agreement must be presented at least 7 calendar days before signing (even if represented, post-2020 AB 1380)."
+        },
+        {
+          "citation": "Cal. Fam. Code §§ 2104–2105",
+          "rule": "Mandatory Preliminary Declarations of Disclosure cannot be waived in divorce; Final Declarations require a strict statutory waiver."
+        },
+        {
+          "citation": "Cal. Prob. Code §§ 6110–6111",
+          "rule": "Two witnesses required for attested wills (with harmless-error clear-and-convincing doctrine under § 6110(c)(2)); holographic wills valid."
+        },
+        {
+          "citation": "Cal. Prob. Code §§ 4121 & 4128",
+          "rule": "Financial POA requires either notarization OR two witnesses; preprinted non-statutory forms must include verbatim 10-point boldface statutory Notice."
+        },
+        {
+          "citation": "Cal. Fam. Code § 6550",
+          "rule": "Statutory Caregiver's Authorization Affidavit allows non-parent relatives to consent to school enrollment and medical care without court guardianship."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "In re Marriage of Bonds",
+          "citation": "24 Cal. 4th 1, 99 Cal. Rptr. 2d 252, 6 P.3d 739 (2000)",
+          "holding": "Analyzed voluntariness of unrepresented prenups under the UPAA, prompting California's legislature to enact the strict 7-day waiting period and counsel rules in Cal. Fam. Code § 1615(c)."
+        },
+        {
+          "caseName": "Marvin v. Marvin",
+          "citation": "18 Cal. 3d 660, 134 Cal. Rptr. 815, 557 P.2d 106 (1976)",
+          "holding": "Express or implied contracts between unmarried cohabitants regarding property and support are enforceable unless explicitly founded on meretricious sexual services."
+        }
+      ],
+      "draftingTraps": [
+        "After AB 1380 (effective Jan. 1, 2020), Cal. Fam. Code § 1615(c)(2)(B) imposes the 7-calendar-day waiting period between final draft presentation and signing even when BOTH parties have independent counsel.",
+        "Under Cal. Fam. Code § 4336, courts retain indefinite jurisdiction over spousal support in marriages of 10+ years unless expressly and unambiguously waived.",
+        "Preprinted California financial POAs without the verbatim Prob. Code § 4128 10-point boldface warning notice are legally defective unless drafted by counsel for a specific client."
+      ]
+    },
+    "CO": {
+      "summary": "Colorado is an equitable distribution state and one of only two states to enact the 2012 Uniform Premarital and Marital Agreements Act (UPMAA, C.R.S. § 14-2-301 et seq.), which requires access to independent legal counsel and explicit notice of waived rights for unrepresented parties. Colorado recognizes common-law marriage, follows the UPC (two witnesses, notarized will option under § 15-11-502(1)(c)(II), holographic wills, and sliding-scale augmented-estate elective share), and has adopted both the UPOAA and the Colorado Medical Treatment Decision Act.",
+      "keyStatutes": [
+        {
+          "citation": "C.R.S. § 14-2-309",
+          "rule": "UPMAA enforcement: unenforceable if involuntary, lacking access to independent counsel, lacking written notice of waived rights (if unrepresented), or lacking adequate financial disclosure."
+        },
+        {
+          "citation": "C.R.S. § 15-11-502",
+          "rule": "Will valid if signed by testator and EITHER two witnesses OR acknowledged before a notary public (rare UPC notarized-will option); holographic wills also valid."
+        },
+        {
+          "citation": "C.R.S. § 15-11-202",
+          "rule": "UPC sliding-scale elective share up to 50% of the marital-property portion of the augmented estate based on length of marriage."
+        },
+        {
+          "citation": "C.R.S. § 15-14-701 et seq.",
+          "rule": "Colorado UPOAA: durable by default, notarization recommended for bank acceptance, express grant required for hot powers."
+        },
+        {
+          "citation": "C.R.S. § 15-14-105",
+          "rule": "Parental delegation of powers regarding a minor child via POA is capped at 12 months."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Newman v. Newman",
+          "citation": "653 P.2d 728 (Colo. 1982)",
+          "holding": "Foundational Colorado ruling upholding prenuptial property waivers while subjecting spousal maintenance waivers to unconscionability review at the time of divorce."
+        },
+        {
+          "caseName": "In re Marriage of Hogsett & Neale",
+          "citation": "2021 CO 1, 478 P.3d 713",
+          "holding": "Updated Colorado's common-law marriage test to focus on mutual agreement to enter a marital relationship demonstrated by conduct, making written cohabitation disclaimers critical."
+        }
+      ],
+      "draftingTraps": [
+        "Under Colorado's UPMAA (C.R.S. § 14-2-309(3)), if a party is unrepresented, the agreement MUST include plain-language statutory notice of rights being waived—otherwise the prenup is unenforceable.",
+        "Because Colorado actively recognizes common-law marriage (refined in Hogsett), unmarried cohabitants should sign an explicit written disclaimer of marital intent.",
+        "C.R.S. § 14-2-309(5) allows courts to void spousal maintenance waivers that are unconscionable at the time of enforcement, even if fair when signed."
+      ]
+    },
+    "CT": {
+      "summary": "Connecticut is an all-property equitable distribution state (C.G.S. § 46b-81, allowing courts to divide even premarital and inherited assets absent a valid prenup) and adopted the UPAA in 1995 (C.G.S. § 46b-36a et seq.). Wills strictly require two witnesses signing in the testator's presence (no holographic wills under C.G.S. § 45a-251) and surviving spouses hold a life-estate elective share of one-third of the estate. Connecticut enacted the UPOAA (C.G.S. § 1-350 et seq.) requiring both two witnesses and notarization.",
+      "keyStatutes": [
+        {
+          "citation": "C.G.S. § 46b-36g",
+          "rule": "Connecticut UPAA: prenup unenforceable if involuntary, unconscionable when executed OR enforced, lacking fair disclosure, or lacking reasonable opportunity to consult independent counsel."
+        },
+        {
+          "citation": "C.G.S. § 45a-251",
+          "rule": "Will must be in writing, signed by testator, and attested by two witnesses in the testator's presence; holographic wills executed in CT are invalid."
+        },
+        {
+          "citation": "C.G.S. § 45a-436",
+          "rule": "Surviving spouse elective share is a life estate in one-third of the value of all property passing under the will."
+        },
+        {
+          "citation": "C.G.S. § 1-350d",
+          "rule": "Connecticut UPOAA requires BOTH notarization AND two witnesses (unlike the standard model UPOAA)."
+        },
+        {
+          "citation": "C.G.S. § 19a-575a",
+          "rule": "Combined Advance Directive (Health Care Representative + Living Will) requires two adult witnesses."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "McHugh v. McHugh",
+          "citation": "181 Conn. 482, 436 A.2d 8 (1980)",
+          "holding": "Established Connecticut's three-prong fairness test for prenups (valid contract, fair disclosure, and no dramatic change of circumstances rendering enforcement unconscionable)."
+        },
+        {
+          "caseName": "Bedrick v. Bedrick",
+          "citation": "300 Conn. 691, 17 A.3d 17 (2011)",
+          "holding": "Postnuptial agreements are valid in Connecticut but are subject to heightened scrutiny for fairness and equity at both execution and dissolution."
+        }
+      ],
+      "draftingTraps": [
+        "Unlike most UPOAA states that require only notarization, C.G.S. § 1-350d requires BOTH two witnesses AND notarization for a valid Connecticut Durable Financial POA.",
+        "Connecticut's UPAA (§ 46b-36g(a)(2)) uniquely evaluates unconscionability at BOTH execution AND enforcement—dramatic unforeseen changes can void an otherwise valid prenup.",
+        "Because Connecticut is an 'all-property' equitable distribution state, separate premarital assets and inheritances are fully exposed in divorce unless protected by a prenup."
+      ]
+    },
+    "DC": {
+      "summary": "The District of Columbia is an equitable distribution jurisdiction that recognizes common-law marriage and adopted the UPAA (D.C. Code § 46-501 et seq.). Wills require two credible witnesses under D.C. Code § 18-103 (no holographic wills), and surviving spouses hold an elective share equal to their intestate share up to one-half of the net estate. D.C. enacted the Uniform Power of Attorney Act (effective 2023, D.C. Code § 21-2601.01 et seq.) and recognizes both Health Care Powers of Attorney and Living Wills.",
+      "keyStatutes": [
+        {
+          "citation": "D.C. Code § 46-501 et seq.",
+          "rule": "D.C. UPAA governs premarital agreements; requires writing and signatures of both parties."
+        },
+        {
+          "citation": "D.C. Code § 18-103",
+          "rule": "Will must be in writing, signed by testator, and attested and subscribed in testator's presence by at least two credible witnesses; no holographic wills."
+        },
+        {
+          "citation": "D.C. Code § 19-113",
+          "rule": "Surviving spouse may renounce will and take statutory share (up to one-half of net estate)."
+        },
+        {
+          "citation": "D.C. Code § 21-2601.01 et seq.",
+          "rule": "D.C. Uniform Power of Attorney Act (enacted 2022/2023): notarized POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "D.C. Code § 21-2205",
+          "rule": "Durable Power of Attorney for Health Care requires two adult witnesses (at least one unrelated by blood/marriage and not an heir)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Burtoff v. Burtoff",
+          "citation": "390 A.2d 989 (D.C. 1978)",
+          "holding": "Foundational D.C. decision upholding antenuptial agreements where fair and reasonable or supported by full and frank disclosure of assets."
+        },
+        {
+          "caseName": "Mesa v. United States",
+          "citation": "875 A.2d 79 (D.C. 2005)",
+          "holding": "Reaffirmed D.C.'s recognition of common-law marriage upon clear and convincing proof of express mutual agreement in words of the present tense plus cohabitation."
+        }
+      ],
+      "draftingTraps": [
+        "Because D.C. recognizes both common-law marriage and registered domestic partnerships (D.C. Code § 32-701), unmarried cohabitants must explicitly disclaim marital intent in writing.",
+        "D.C. does not recognize holographic wills or self-proving affidavits that replace statutory witness attestation under D.C. Code § 18-103.",
+        "D.C.'s Health Care POA statute requires two witnesses, at least one of whom cannot be related by blood, marriage, or adoption or entitled to any portion of the estate."
+      ]
+    },
+    "DE": {
+      "summary": "Delaware is an equitable distribution state that adopted the UPAA (13 Del. C. § 321 et seq.) and is a premier trust jurisdiction with strong directed-trust and asset-protection trust statutes (12 Del. C. § 3301 et seq.). Wills require two credible witnesses under 12 Del. C. § 202 (no holographic wills), and surviving spouses have an elective share of one-third of the elective estate. Delaware uses its own Durable Personal Power of Attorney Act (12 Del. C. § 49A-101 et seq., requiring a witness, notary, and statutory Principal Notice + Agent Certification).",
+      "keyStatutes": [
+        {
+          "citation": "13 Del. C. § 321–328",
+          "rule": "Delaware UPAA governs premarital agreements; enforceable unless involuntary or unconscionable coupled with inadequate financial disclosure."
+        },
+        {
+          "citation": "12 Del. C. § 202",
+          "rule": "Will must be in writing, signed by testator, and signed by two or more credible witnesses; holographic wills not recognized."
+        },
+        {
+          "citation": "12 Del. C. § 901",
+          "rule": "Surviving spouse elective share equals one-third of the elective estate (calculated under federal gross estate concepts)."
+        },
+        {
+          "citation": "12 Del. C. § 49A-105",
+          "rule": "Durable Personal POA requires principal signature, one disinterested adult witness, notarization, a verbatim statutory Notice to Principal, AND a signed Agent Certification."
+        },
+        {
+          "citation": "16 Del. C. § 2503",
+          "rule": "Delaware Advance Health-Care Directive requires two qualified adult witnesses."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Melson v. Allman",
+          "citation": "244 A.2d 85 (Del. 1968)",
+          "holding": "Established Delaware's foundational rules on will execution formalities, testamentary capacity, and the evidentiary burden to prove undue influence."
+        },
+        {
+          "caseName": "Husband, J. v. Wife, J.",
+          "citation": "413 A.2d 1267 (Del. Fam. 1979)",
+          "holding": "Evaluated fairness, financial disclosure, and voluntary execution requirements for prenuptial agreements in Delaware Family Court."
+        }
+      ],
+      "draftingTraps": [
+        "A generic Durable Financial POA will fail in Delaware unless it includes the mandatory verbatim Principal Notice AND the signed Agent Certification required by 12 Del. C. § 49A-105(b)–(c), plus both one witness and a notary.",
+        "Delaware does not recognize holographic wills executed in Delaware—strict two-witness execution is mandatory.",
+        "Delaware's trust code allows silent trusts and directed trustees, making governing-law clauses in revocable trusts strategically important."
+      ]
+    },
+    "FL": {
+      "summary": "Florida is an equitable distribution state with UPAA (Fla. Stat. § 61.079) and powerful constitutional Homestead descent/devise restrictions (Fla. Const. art. X, § 4(c)) that cannot be overridden by will or trust without a valid spousal waiver. Wills and testamentary revocable trusts strictly require two witnesses signing in the presence of the testator/settlor and each other (Fla. Stat. §§ 732.502, 736.0403; NO holographic wills), and surviving spouses receive a 30% elective estate share. Florida has a strict non-UPOAA POA Act (Fla. Stat. ch. 709) that abolished springing POAs after Oct. 1, 2011 and requires separate initials for each 'superpower.'",
+      "keyStatutes": [
+        {
+          "citation": "Fla. Stat. § 61.079",
+          "rule": "Florida UPAA governs prenuptial agreements; temporary alimony and attorney's fees during divorce generally cannot be waived in advance."
+        },
+        {
+          "citation": "Fla. Const. art. X, § 4(c) & Fla. Stat. § 732.4015",
+          "rule": "Homestead cannot be devised if owner is survived by a spouse or minor child (except to the spouse if no minor child), unless spouse executes a valid written waiver."
+        },
+        {
+          "citation": "Fla. Stat. § 732.502 & § 736.0403(2)(b)",
+          "rule": "Both wills and testamentary provisions of revocable living trusts require two subscribing witnesses signing in the joint presence of testator/settlor and each other; holographic wills are NEVER valid."
+        },
+        {
+          "citation": "Fla. Stat. §§ 709.2105, 709.2108, 709.2202",
+          "rule": "Financial POA must be signed before two witnesses AND a notary; springing POAs executed on/after Oct. 1, 2011 are INVALID; superpowers (gifting, trusts, beneficiaries) require separate initials/signatures."
+        },
+        {
+          "citation": "Fla. Stat. § 765.202",
+          "rule": "Designation of Health Care Surrogate requires two adult witnesses (at least one neither a spouse nor blood relative)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Casto v. Casto",
+          "citation": "508 So. 2d 330 (Fla. 1987)",
+          "holding": "Established Florida's two-ground framework for setting aside marital/postnuptial agreements: fraud/duress/overreaching, OR unfair/unreasonable provision coupled with lack of full financial disclosure."
+        },
+        {
+          "caseName": "Del Vecchio v. Del Vecchio",
+          "citation": "143 So. 2d 17 (Fla. 1962)",
+          "holding": "Landmark ruling requiring either fair provision or full and frank financial disclosure for valid antenuptial waivers of estate rights."
+        }
+      ],
+      "draftingTraps": [
+        "Springing financial POAs are strictly INVALID in Florida if executed on or after October 1, 2011 (Fla. Stat. § 709.2108)—any template offering a springing trigger must be set to immediate effectiveness in FL.",
+        "Under Fla. Stat. § 709.2202, blanket financial powers cannot authorize gifting, trust creation/amendment, or beneficiary changes unless the Principal separately initials or signs next to EACH enumerated superpower.",
+        "A Revocable Living Trust executed by a Florida domiciliary without two witnesses signing in the settlor's and each other's presence is INVALID as to its post-death testamentary dispositions (Fla. Stat. § 736.0403(2)(b))."
+      ]
+    },
+    "GA": {
+      "summary": "Georgia is an equitable distribution state that evaluates prenups under common law (Scherer) plus a strict statutory requirement of two witnesses (O.C.G.A. § 19-3-63), and does NOT provide a traditional spousal elective share (instead offering 'Year's Support' under O.C.G.A. § 53-3-1). Wills require two competent witnesses (no holographic wills under O.C.G.A. § 53-4-20). Georgia adopted the UPOAA in 2017 (O.C.G.A. § 10-6B-1 et seq., requiring one witness plus notarization) and a combined statutory Georgia Advance Directive for Health Care.",
+      "keyStatutes": [
+        {
+          "citation": "O.C.G.A. § 19-3-63",
+          "rule": "Every marriage contract (prenuptial agreement) in writing must be attested by at least TWO witnesses (one an official witness/notary if recorded)."
+        },
+        {
+          "citation": "O.C.G.A. § 53-4-20",
+          "rule": "Will requires writing, testator signature, and attestation by two competent witnesses (age 14+); holographic wills are invalid."
+        },
+        {
+          "citation": "O.C.G.A. § 53-3-1",
+          "rule": "Georgia has no traditional elective share; instead, a surviving spouse and minor children may petition for 'Year's Support' from the estate."
+        },
+        {
+          "citation": "O.C.G.A. § 10-6B-5",
+          "rule": "Georgia UPOAA requires Principal signature, at least ONE adult witness (not the agent), AND notarization."
+        },
+        {
+          "citation": "O.C.G.A. § 31-32-5",
+          "rule": "Georgia Advance Directive for Health Care combines healthcare agent and treatment preferences; requires two qualified adult witnesses."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Scherer v. Scherer",
+          "citation": "249 Ga. 635, 292 S.E.2d 662 (1982)",
+          "holding": "Adopted Georgia's three-part test for antenuptial agreements: no fraud/duress/mistake/nondisclosure, not unconscionable, and no changed facts/circumstances making enforcement unfair."
+        },
+        {
+          "caseName": "Blige v. Blige",
+          "citation": "283 Ga. 65, 656 S.E.2d 822 (2008)",
+          "holding": "Invalidated a prenup under Scherer where the wealthier spouse failed to make a full and fair financial disclosure prior to signing."
+        }
+      ],
+      "draftingTraps": [
+        "A prenuptial agreement signed only before a notary WITHOUT two attesting witnesses violates O.C.G.A. § 19-3-63 and is unenforceable in Georgia.",
+        "Georgia's UPOAA (O.C.G.A. § 10-6B-5) requires BOTH one disinterested witness AND notarization—notarization alone is insufficient.",
+        "Georgia courts generally refuse to enforce cohabitation agreements whose consideration is tied to a meretricious relationship (Rehak v. Mathis); separate business/property consideration must be explicit."
+      ]
+    },
+    "HI": {
+      "summary": "Hawaii is an equitable distribution state with a unique 'marital partnership' property model and has adopted the UPAA (Haw. Rev. Stat. ch. 572D). Wills follow the UPC (two witnesses or holographic wills under HRS § 560:2-502/2-503), and surviving spouses receive a UPC sliding-scale augmented-estate elective share up to 50%. Hawaii enacted the UPOAA (HRS ch. 551E) and the Uniform Health-Care Decisions Act (HRS ch. 327E), and also recognizes Reciprocal Beneficiaries.",
+      "keyStatutes": [
+        {
+          "citation": "Haw. Rev. Stat. § 572D-6",
+          "rule": "Hawaii UPAA: premarital agreement unenforceable if involuntary or unconscionable when executed coupled with inadequate financial disclosure."
+        },
+        {
+          "citation": "Haw. Rev. Stat. § 560:2-502",
+          "rule": "UPC will execution: two witnesses within a reasonable time; holographic wills valid if signature and material portions are in testator's handwriting."
+        },
+        {
+          "citation": "Haw. Rev. Stat. § 560:2-202",
+          "rule": "UPC sliding-scale elective share (3% to 50% of augmented estate based on length of marriage)."
+        },
+        {
+          "citation": "Haw. Rev. Stat. § 551E-3",
+          "rule": "Hawaii UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "Haw. Rev. Stat. § 327E-3",
+          "rule": "Advance Health-Care Directive requires either two qualified witnesses OR notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Balogh v. Balogh",
+          "citation": "134 Hawaiʻi 29, 332 P.3d 631 (2014)",
+          "holding": "Clarified Hawaii's unconscionability standard for marital agreements, requiring both procedural unfairness ('unfair surprise') and substantive one-sidedness unless the terms are so extreme as to be unenforceable."
+        }
+      ],
+      "draftingTraps": [
+        "Hawaii's Reciprocal Beneficiary statute (HRS ch. 572C) grants inheritance and healthcare rights to registered non-married partners who are legally prohibited from marrying each other; check registration status before drafting.",
+        "Under HRS § 560:5-105, an informal parental delegation of authority over a minor child is strictly capped at one year.",
+        "Hawaii imposes a state estate tax with a lower exemption than the federal threshold, making residuary tax-apportionment clauses in wills high-risk."
+      ]
+    },
+    "IA": {
+      "summary": "Iowa is an equitable distribution state that recognizes common-law marriage and adopted the UPAA (Iowa Code ch. 596)—with a famous, unique statutory prohibition banning ANY prenuptial waiver of spousal support (Iowa Code § 596.5(2))! Wills require two competent witnesses (Iowa Code § 633.279; no holographic wills), and surviving spouses receive an elective share of one-third of real property and personalty. Iowa enacted the UPOAA (Iowa Code ch. 633B) and recognizes both Durable POA for Health Care and Living Wills.",
+      "keyStatutes": [
+        {
+          "citation": "Iowa Code § 596.5(2)",
+          "rule": "UNIQUE STATUTORY BAN: 'The right of a spouse or child to support shall not be adversely affected by a premarital agreement'—alimony waivers in Iowa prenups are VOID."
+        },
+        {
+          "citation": "Iowa Code § 633.279",
+          "rule": "Will requires writing, testator signature, and two competent witnesses (age 16+) signing in presence of testator and each other; no holographic wills."
+        },
+        {
+          "citation": "Iowa Code § 633.238",
+          "rule": "Surviving spouse elective share equals one-third in value of all legal or equitable estates in real property plus one-third of personal property and revocable trust assets."
+        },
+        {
+          "citation": "Iowa Code § 633B.105",
+          "rule": "Iowa UPOAA: financial POA must be acknowledged before a notary public; durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "Iowa Code § 144B.3",
+          "rule": "Durable Power of Attorney for Health Care requires either two qualified witnesses or notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "In re Marriage of Shanks",
+          "citation": "758 N.W.2d 506 (Iowa 2008)",
+          "holding": "Interpreted Iowa's UPAA (ch. 596), holding that procedural and substantive unconscionability are evaluated as of execution and reinforcing that fair financial disclosure and voluntariness sustain property waivers."
+        },
+        {
+          "caseName": "In re Marriage of Spiegel",
+          "citation": "553 N.W.2d 309 (Iowa 1996)",
+          "holding": "Upheld a premarital agreement signed shortly before marriage where the challenging spouse had independent counsel and understood the waiver."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL IOWA TRAP: Any spousal support / alimony waiver inserted into tpl-prenuptial-agreement is VOID per se under Iowa Code § 596.5(2) (though severable if a severability clause is present).",
+        "Iowa recognizes common-law marriage (present intent and agreement to be married, continuous cohabitation, and public declaration), so cohabitation agreements must include a stark disclaimer.",
+        "Iowa's elective share reaches revocable living trust assets (Iowa Code § 633.238(1)(d))—a revocable trust alone cannot disinherit a surviving spouse."
+      ]
+    },
+    "ID": {
+      "summary": "Idaho is a community property state (Idaho Code § 32-906) that adopted the UPAA (Idaho Code § 32-921 et seq.) and requires prenups affecting real property to be acknowledged like deeds. Wills follow the UPC (two witnesses or holographic under Idaho Code § 15-2-502/503) with a quasi-community property elective share for out-of-state migrants rather than a standard elective share. Idaho enacted the UPOAA (Idaho Code § 15-12-101 et seq.) and the Medical Consent and Natural Death Act.",
+      "keyStatutes": [
+        {
+          "citation": "Idaho Code § 32-921 to § 32-929",
+          "rule": "Idaho UPAA governs premarital agreements; must be in writing and signed, and acknowledged/recorded if affecting real property."
+        },
+        {
+          "citation": "Idaho Code § 32-906",
+          "rule": "Property acquired during marriage—including income from separate property unless agreed otherwise—is community property!"
+        },
+        {
+          "citation": "Idaho Code § 15-2-502 & § 15-2-503",
+          "rule": "Attested will requires two witnesses; holographic wills are valid in testator's handwriting."
+        },
+        {
+          "citation": "Idaho Code § 15-12-101 et seq.",
+          "rule": "Idaho UPOAA: notarized financial POA is durable by default; hot powers require express authorization."
+        },
+        {
+          "citation": "Idaho Code § 39-4510",
+          "rule": "Living Will and Durable Power of Attorney for Health Care (neither witnesses nor notary strictly required by statute, though notarization/witnessing is strongly advised)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Liebelt v. Liebelt",
+          "citation": "125 Idaho 302, 870 P.2d 9 (Ct. App. 1994)",
+          "holding": "Evaluated premarital agreement execution, disclosure, and characterization of separate versus community property under Idaho law."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL ID COMMUNITY PROPERTY RULE: Under Idaho Code § 32-906, rents, profits, and income generated by SEPARATE property during marriage are COMMUNITY property unless the prenup expressly provides otherwise!",
+        "Under Idaho Code § 15-5-104, informal parental delegation of powers for a minor child is capped at six months (or up to three years for active-duty military).",
+        "Idaho abolished common-law marriage prospectively on January 1, 1996 (Idaho Code § 32-201), but pre-1996 common-law marriages remain valid."
+      ]
+    },
+    "IL": {
+      "summary": "Illinois is an equitable distribution state that adopted the UPAA (750 ILCS 10/1 et seq.) and is the nation's strictest jurisdiction AGAINST unmarried cohabitation property claims (Hewitt / Blumenthal v. Brewer). Wills require two credible witnesses (755 ILCS 5/4-3; NO holographic wills), and surviving spouses hold an elective share of one-third (with descendants) or one-half (without descendants). Illinois uses its own Illinois Power of Attorney Act (755 ILCS 45/1 et seq.) requiring one witness AND notarization plus mandatory statutory Notice to Principal for short-form POAs.",
+      "keyStatutes": [
+        {
+          "citation": "750 ILCS 10/1 et seq.",
+          "rule": "Illinois UPAA governs prenuptial agreements; spousal support waiver may be overridden if it causes 'undue hardship' due to unforeseen circumstances."
+        },
+        {
+          "citation": "755 ILCS 5/4-3",
+          "rule": "Will must be signed by testator and attested in testator's presence by two or more credible witnesses; holographic wills are invalid."
+        },
+        {
+          "citation": "755 ILCS 5/2-8",
+          "rule": "Surviving spouse elective share is one-third of net probate estate if testator leaves descendants, or one-half if no descendants."
+        },
+        {
+          "citation": "755 ILCS 45/3-3 & 45/3-3.6",
+          "rule": "Illinois Statutory Short Form Power of Attorney for Property requires Principal signature, ONE qualified witness, AND notarization, plus statutory Notice."
+        },
+        {
+          "citation": "755 ILCS 45/4-5.1",
+          "rule": "Illinois Power of Attorney for Health Care requires ONE qualified adult witness (not relative, heir, or healthcare provider)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Blumenthal v. Brewer",
+          "citation": "2016 IL 118781, 69 N.E.3d 834",
+          "holding": "Reaffirmed Hewitt v. Hewitt (77 Ill. 2d 49 (1979)), holding that Illinois public policy bars unmarried cohabitants from asserting marriage-like equitable property claims unless grounded in an independent economic basis wholly separate from the romantic relationship."
+        },
+        {
+          "caseName": "In re Estate of Feinberg",
+          "citation": "235 Ill. 2d 256, 919 N.E.2d 888 (2009)",
+          "holding": "Upheld a trust's beneficiary-restriction clause under Illinois's strong freedom-of-testation policy."
+        }
+      ],
+      "draftingTraps": [
+        "Under Blumenthal v. Brewer, a generic cohabitation agreement reciting 'in consideration of living together' risks total invalidation in Illinois—every shared asset must be titled jointly or backed by an independent commercial/co-ownership agreement.",
+        "Illinois financial POAs require BOTH one qualified witness AND notarization under 755 ILCS 45/3-3(b); notarization alone fails statutory short-form requirements.",
+        "Illinois imposes a state estate tax ($4 million cliff exemption), making residuary tax-apportionment clauses in wills dangerous for mid-sized estates."
+      ]
+    },
+    "IN": {
+      "summary": "Indiana is an all-property equitable distribution ('one-pot') state (Ind. Code § 31-15-7-4) that adopted the UPAA (Ind. Code § 31-11-3-1 et seq.), making prenups essential to ring-fence premarital or inherited property. Wills require two witnesses signing in the presence of the testator and each other (Ind. Code § 29-1-5-3; no holographic wills), and surviving spouses receive an elective share of one-half of net personal and real estate (reduced for subsequent childless spouses). Indiana uses its own Power of Attorney Act (Ind. Code § 30-5-4-1) and updated Health Care Advance Directive statute (Ind. Code § 16-36-7).",
+      "keyStatutes": [
+        {
+          "citation": "Ind. Code § 31-11-3-1 et seq.",
+          "rule": "Indiana UPAA governs premarital agreements; court may override spousal maintenance waiver only if it causes 'extreme hardship' due to unforeseen circumstances."
+        },
+        {
+          "citation": "Ind. Code § 29-1-5-3",
+          "rule": "Will requires two witnesses signing in the presence of testator AND each other; holographic wills not recognized."
+        },
+        {
+          "citation": "Ind. Code § 29-1-3-1",
+          "rule": "Surviving spouse elective share is one-half of net estate (or reduced life-estate/fractional share for a subsequent childless spouse when testator leaves issue from a prior marriage)."
+        },
+        {
+          "citation": "Ind. Code § 30-5-4-1",
+          "rule": "Financial POA must be signed by principal and EITHER notarized OR signed in the presence of an adult witness."
+        },
+        {
+          "citation": "Ind. Code § 16-36-7-28",
+          "rule": "Modernized Indiana Advance Directive (2021) requires signature plus either two adult witnesses or a notary; includes statutory pregnancy restrictions."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Rider v. Rider",
+          "citation": "669 N.E.2d 160 (Ind. 1996)",
+          "holding": "Held that antenuptial agreements are favored and will be enforced as written unless unconscionable—including at enforcement only where unforeseen circumstances cause extreme hardship."
+        }
+      ],
+      "draftingTraps": [
+        "Indiana is a 'one-pot' marital property state (Ind. Code § 31-15-7-4): even premarital and inherited assets go into the divisible marital pot unless excluded by a valid prenup.",
+        "Under Ind. Code § 29-3-9-1, informal parental delegation of care/medical authority over a minor child via POA is capped at 12 months.",
+        "Indiana's second-spouse elective share reduction (Ind. Code § 29-1-3-1(a)) is a major trap for blended families drafting wills or prenups."
+      ]
+    },
+    "KS": {
+      "summary": "Kansas is an equitable distribution state that recognizes common-law marriage and adopted the UPAA (K.S.A. § 23-2401 et seq.). Wills require two competent witnesses (K.S.A. § 59-606; no holographic wills), and surviving spouses receive a UPC-style sliding-scale augmented-estate elective share up to 50% (K.S.A. § 59-6a202). Kansas uses its own non-UPOAA Kansas Power of Attorney Act (K.S.A. § 58-652, requiring notarization and express durability language) and separate Durable POA for Health Care and Natural Death Act declaration statutes.",
+      "keyStatutes": [
+        {
+          "citation": "K.S.A. § 23-2401 et seq.",
+          "rule": "Kansas UPAA governs premarital agreements; enforceable unless involuntary or unconscionable coupled with inadequate financial disclosure."
+        },
+        {
+          "citation": "K.S.A. § 59-606",
+          "rule": "Will must be signed at the end by testator and attested and subscribed in testator's presence by two or more competent witnesses; no holographic wills."
+        },
+        {
+          "citation": "K.S.A. § 59-6a202",
+          "rule": "Surviving spouse sliding-scale elective share ranging from 3% (1 year) to 50% (15+ years) of the augmented estate."
+        },
+        {
+          "citation": "K.S.A. § 58-652",
+          "rule": "Kansas POA Act: requires acknowledgment before a notary AND explicit language stating the POA is durable (not durable by default)."
+        },
+        {
+          "citation": "K.S.A. § 58-629",
+          "rule": "Durable Power of Attorney for Health Care Decisions requires either two adult witnesses or notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Davis v. Miller",
+          "citation": "269 Kan. 732, 7 P.3d 1223 (2000)",
+          "holding": "Held that Kansas's UPAA applies to premarital agreements while postnuptial agreements are governed by general contract and fiduciary standards, and clarified burden of proof on unconscionability."
+        }
+      ],
+      "draftingTraps": [
+        "Kansas is NOT a UPOAA state: under K.S.A. § 58-652(a), a financial POA is NOT durable unless it expressly contains durability language surviving disability.",
+        "Kansas recognizes common-law marriage (capacity, present marriage agreement, and holding out to the public)—unmarried cohabitants must document non-marital intent clearly.",
+        "K.S.A. § 58-654(f) prohibits an agent from making gifts, creating/amending trusts, or changing beneficiary designations unless expressly authorized in the POA."
+      ]
+    },
+    "KY": {
+      "summary": "Kentucky is an equitable distribution state that evaluates prenuptial agreements under common-law fairness and unconscionability standards (Gentry / Edwardson) rather than the UPAA/UPMAA. Wills require two credible witnesses (or holographic wills wholly in the testator's handwriting under KRS § 394.040), and surviving spouses receive dower/curtesy (one-half of surplus personalty and one-half of real estate in fee simple if intestate, or one-third life estate if testate). Kentucky adopted the UPOAA in 2018 (KRS ch. 457) and a statutory Living Will Directive.",
+      "keyStatutes": [
+        {
+          "citation": "KRS § 403.190",
+          "rule": "Equitable division of marital property; property excluded by valid written agreement is nonmarital."
+        },
+        {
+          "citation": "KRS § 394.040",
+          "rule": "Attested will requires two credible witnesses signing in presence of testator and each other; wholly holographic wills are also valid."
+        },
+        {
+          "citation": "KRS § 392.020 & § 392.080",
+          "rule": "Surviving spouse may renounce will within 6 months and claim statutory dower/curtesy share (one-third of real estate in fee/life estate and one-half of surplus personalty)."
+        },
+        {
+          "citation": "KRS § 457.050",
+          "rule": "Kentucky UPOAA (2018/2020): notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "KRS § 311.625",
+          "rule": "Living Will Directive (combining healthcare surrogate and end-of-life instructions) requires two adult witnesses OR notarization; pregnancy suspends withdrawal of life support."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Gentry v. Gentry",
+          "citation": "798 S.W.2d 928 (Ky. 1990)",
+          "holding": "Held that antenuptial agreements contemplating divorce are valid if there was full financial disclosure, no fraud/duress, and the agreement is not unconscionable at the time of enforcement."
+        },
+        {
+          "caseName": "Edwardson v. Edwardson",
+          "citation": "798 S.W.2d 941 (Ky. 1990)",
+          "holding": "Companion landmark ruling confirming that prenuptial maintenance and property waivers are enforceable unless unconscionable at divorce."
+        }
+      ],
+      "draftingTraps": [
+        "Under Gentry/Edwardson, Kentucky courts review unconscionability at the time of DIVORCE—a prenup fair at signing can still be invalidated if circumstances shift dramatically.",
+        "Kentucky retains statutory dower/curtesy (KRS § 392.020) and requires spousal signature on real estate deeds unless waived.",
+        "Kentucky's Living Will statute (KRS § 311.629(4)) prohibits withholding or withdrawing life-prolonging treatment if the patient is pregnant."
+      ]
+    },
+    "LA": {
+      "summary": "Louisiana is a Civil Code jurisdiction with a community property ('community of acquets and gains') regime, unique authentic-act formalities for matrimonial agreements (La. Civ. Code art. 2331), and America's ONLY forced heirship system (La. Civ. Code art. 1493, protecting children age 23 or younger or permanently disabled). Standard U.S. two-witness wills are VOID in Louisiana—a valid Notarial Testament requires the testator to sign on EVERY page and at the end before a notary AND two witnesses with a strict statutory attestation clause (La. Civ. Code art. 1577). Financial authority uses a Civil Code 'Mandate/Procuration' (art. 2989), and healthcare directives follow La. R.S. § 40:1151.2.",
+      "keyStatutes": [
+        {
+          "citation": "La. Civ. Code art. 2331",
+          "rule": "Matrimonial agreement (prenup) opting out of community property MUST be executed by authentic act (notary + two witnesses) or duly acknowledged act under private signature."
+        },
+        {
+          "citation": "La. Civ. Code art. 1577",
+          "rule": "Notarial Testament MUST be signed by testator at the end AND on each other separate page in the presence of a notary AND two competent witnesses, with a mandatory statutory attestation clause."
+        },
+        {
+          "citation": "La. Civ. Code art. 1493–1495",
+          "rule": "Forced heirship: children age 23 or younger (or any age if permanently incapable of self-care) cannot be disinherited and are entitled to a statutory 'forced portion' (25% for one, 50% for two+)."
+        },
+        {
+          "citation": "La. R.S. § 9:1752",
+          "rule": "Louisiana inter vivos trust must be executed by authentic act (notary + two witnesses) or act under private signature with two witnesses and acknowledgment."
+        },
+        {
+          "citation": "La. Civ. Code art. 2996–2997",
+          "rule": "Civil Code Mandate (POA) requires EXPRESS authority to alienate, encumber, donate, or borrow; authentic act required for immovable (real) property."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Succession of Liner",
+          "citation": "320 So. 3d 1133 (La. 2021)",
+          "holding": "Clarified that while slight deviations in an attestation clause do not void a Louisiana notarial testament if 'substantially similar,' missing mandatory attestation elements (such as signing every page) still render a will absolutely null."
+        },
+        {
+          "caseName": "Succession of Roussel",
+          "citation": "373 So. 2d 155 (La. 1979)",
+          "holding": "Strictly enforced Louisiana's mandatory statutory formalities for testaments, invalidating a will that failed statutory witnessing requirements."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL LOUISIANA WILL TRAP: A standard two-witness will with a separate self-proving affidavit (like tpl-last-will-testament) is ABSOLUTELY NULL in Louisiana—the testator must sign every page before a notary AND two witnesses with the art. 1577 attestation clause.",
+        "Louisiana's forced heirship (La. Civ. Code art. 1493) overrides any will or revocable trust attempting to leave 100% to a spouse when forced heirs (children ≤ 23 or disabled) exist.",
+        "Prenuptial agreements, inter vivos trusts, and real-estate mandates in Louisiana require an authentic act (notary + two witnesses)—a notary block without two witness lines is defective."
+      ]
+    },
+    "MA": {
+      "summary": "Massachusetts is an all-property equitable distribution state (M.G.L. c. 208, § 34) that rejects the UPAA and enforces prenuptial agreements under the stringent two-look 'fair and reasonable at execution' AND 'conscionable at enforcement' standard of DeMatteo v. DeMatteo. Wills follow the Massachusetts Uniform Probate Code (MUPC, M.G.L. c. 190B, § 2-502, two witnesses, no holographic wills), and surviving spouses retain an archaic forced-share statute (c. 191, § 15) that generally reaches probate and revocable trust assets (Sullivan v. Burkin). Massachusetts has NOT adopted the UPOAA, uses Health Care Proxies (c. 201D, no binding statutory living will), and has a statutory Caregiver Authorization Affidavit (c. 201F).",
+      "keyStatutes": [
+        {
+          "citation": "M.G.L. c. 209, § 25",
+          "rule": "Authorizes antenuptial contracts governing property rights; enforced under common-law DeMatteo 'second-look' standard."
+        },
+        {
+          "citation": "M.G.L. c. 190B, § 2-502",
+          "rule": "MUPC will requires testator signature and two witnesses within a reasonable time; holographic wills are NOT valid."
+        },
+        {
+          "citation": "M.G.L. c. 191, § 15",
+          "rule": "Surviving spouse elective share (one-third or $25,000 + life estate in remainder depending on issue/kindred), extended to inter vivos revocable trusts under Sullivan v. Burkin."
+        },
+        {
+          "citation": "M.G.L. c. 190B, § 5-501",
+          "rule": "Durable Financial POA requires express durability language; notarization required for real estate recording."
+        },
+        {
+          "citation": "M.G.L. c. 201D, § 2",
+          "rule": "Massachusetts Health Care Proxy requires two adult witnesses (agent cannot witness); Massachusetts has NO statutory Living Will statute (living will instructions are non-binding guidance to the agent)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "DeMatteo v. DeMatteo",
+          "citation": "436 Mass. 18, 762 N.E.2d 797 (2002)",
+          "holding": "Established Massachusetts's iconic two-stage prenup test: (1) fair and reasonable with full financial disclosure at execution, AND (2) 'second look' at divorce ensuring enforcement is not unconscionable (does not leave a spouse without sufficient property/support)."
+        },
+        {
+          "caseName": "Sullivan v. Burkin",
+          "citation": "390 Mass. 864, 460 N.E.2d 572 (1984)",
+          "holding": "Held that assets placed by a spouse into a revocable inter vivos trust are subject to the surviving spouse's statutory elective share."
+        }
+      ],
+      "draftingTraps": [
+        "Massachusetts has NO statutory Living Will—a combined Advance Directive must clearly designate a Health Care Agent under M.G.L. c. 201D with two witnesses, because doctors are legally bound to follow the Agent rather than standalone living will text.",
+        "Under DeMatteo, even a 100% voluntary, counsel-reviewed prenup faces a mandatory 'second look' at divorce to ensure it does not leave a spouse destitute.",
+        "Massachusetts has a $2 million state estate tax exemption (M.G.L. c. 65C) and a Caregiver Authorization Affidavit (M.G.L. c. 201F) valid for up to two years for minor medical/educational consent."
+      ]
+    },
+    "MD": {
+      "summary": "Maryland is an equitable distribution state that governs prenuptial agreements under common-law contract and confidential-relationship principles (Frey / Cannon) rather than the UPAA. Wills require two credible witnesses (Md. Code, Est. & Trusts § 4-102; no holographic wills except limited armed-forces exception), and since 2020 surviving spouses hold a modernized augmented-estate elective share (one-third with descendants, one-half without). Maryland adopted the General and Limited Power of Attorney Act (Est. & Trusts § 17-101 et seq., requiring BOTH two witnesses AND notarization) and a statutory Advance Directive.",
+      "keyStatutes": [
+        {
+          "citation": "Md. Code, Fam. Law § 8-101",
+          "rule": "Spouses and prospective spouses may make valid and enforceable deeds, agreements, and settlements respecting alimony, support, and property."
+        },
+        {
+          "citation": "Md. Code, Est. & Trusts § 4-102",
+          "rule": "Will must be in writing, signed by testator, and attested and signed by two or more credible witnesses in testator's presence; no general holographic wills."
+        },
+        {
+          "citation": "Md. Code, Est. & Trusts § 3-403",
+          "rule": "Modernized augmented-estate elective share (effective Oct. 1, 2020): one-third of estate subject to election if surviving issue, one-half if no surviving issue."
+        },
+        {
+          "citation": "Md. Code, Est. & Trusts § 17-110",
+          "rule": "Financial POA requires Principal signature, notarization, AND two adult witnesses (notary may serve as one of the two witnesses)."
+        },
+        {
+          "citation": "Md. Code, Health-Gen. § 5-602",
+          "rule": "Advance Directive requires two adult witnesses (agent cannot witness; at least one witness cannot knowingly stand to benefit financially from death)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Cannon v. Cannon",
+          "citation": "384 Md. 537, 865 A.2d 563 (2005)",
+          "holding": "Held that while engaged couples stand in a confidential relationship, a prenuptial agreement is enforceable if there was frank, full, and truthful disclosure or actual knowledge, and it was not unconscionable."
+        },
+        {
+          "caseName": "Frey v. Frey",
+          "citation": "298 Md. 552, 471 A.2d 705 (1984)",
+          "holding": "Modernized Maryland law to hold that antenuptial agreements contemplating divorce are valid and not contrary to public policy."
+        }
+      ],
+      "draftingTraps": [
+        "Maryland financial POAs strictly require BOTH notarization AND two witnesses under Est. & Trusts § 17-110 (though the notary may count as one witness)—notarization alone is invalid.",
+        "Maryland's 2020 augmented-estate elective share now reaches revocable trusts, POD/TOD accounts, and joint property—a living trust no longer bypasses a spouse's elective share.",
+        "Maryland is the ONLY state imposing BOTH a state estate tax AND a state inheritance tax (10% on collateral heirs/unmarried partners), making residuary tax-apportionment clauses critical."
+      ]
+    },
+    "ME": {
+      "summary": "Maine is an equitable distribution state that adopted the UPAA (19-A M.R.S. § 601 et seq.) and modernized its Uniform Probate Code in 2019 (18-C M.R.S.), permitting two-witness wills, holographic wills, and a UPC sliding-scale augmented-estate elective share up to 50%. Maine enacted the UPOAA (18-C M.R.S. § 5-901 et seq., with a mandatory statutory Notice to Principal and Agent Acknowledgment) and the Uniform Health-Care Decisions Act.",
+      "keyStatutes": [
+        {
+          "citation": "19-A M.R.S. § 601–611",
+          "rule": "Maine UPAA governs premarital agreements; enforceable unless involuntary or unconscionable coupled with inadequate financial disclosure."
+        },
+        {
+          "citation": "18-C M.R.S. § 2-502",
+          "rule": "Maine UPC will execution: two witnesses (or holographic will); includes UPC harmless-error rule."
+        },
+        {
+          "citation": "18-C M.R.S. § 2-202",
+          "rule": "Surviving spouse elective share equals 50% of the marital-property portion of the augmented estate (sliding scale by marriage duration)."
+        },
+        {
+          "citation": "18-C M.R.S. § 5-905",
+          "rule": "Maine UPOAA requires notarization PLUS mandatory statutory Notice to Principal AND Notice to Agent."
+        },
+        {
+          "citation": "18-C M.R.S. § 5-803",
+          "rule": "Advance Health-Care Directive requires two adult witnesses (notarization alone does not substitute)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Blanchard v. Blanchard",
+          "citation": "2016 ME 140, 148 A.3d 275",
+          "holding": "Enforced a decades-old premarital agreement under Maine's UPAA, confirming that unconscionability is evaluated strictly at the time of execution."
+        },
+        {
+          "caseName": "Millay v. McKay",
+          "citation": "2017 ME 39, 156 A.3d 1045",
+          "holding": "Upheld a prenuptial agreement executed without independent counsel where the spouse voluntarily signed with fair disclosure."
+        }
+      ],
+      "draftingTraps": [
+        "Maine's UPOAA (18-C M.R.S. § 5-905(2)) requires verbatim statutory Principal and Agent notices in the POA—omitting them undermines statutory validity and bank acceptance.",
+        "Under 18-C M.R.S. § 5-127, an informal parental delegation of powers for a minor child is strictly capped at 12 months.",
+        "Maine imposes a state estate tax ($6.8M+ indexed threshold), so wills leaving large non-probate assets should use equitable tax apportionment rather than residuary-only payment."
+      ]
+    },
+    "MI": {
+      "summary": "Michigan is an equitable distribution state that evaluates prenuptial agreements under common-law fairness and change-of-circumstances standards (Rinvelt / Allard) rather than the UPAA/UPMAA, and explicitly prohibits courts from being stripped of statutory authority to invade separate property when needed (MCL § 552.23). Wills follow EPIC (two witnesses or holographic under MCL § 700.2502), and surviving spouses have an elective share of half of the intestate share (reduced by non-probate transfers). Michigan enacted the Uniform Power of Attorney Act effective July 1, 2024 (MCL § 556.201 et seq.) and uses Patient Advocate Designations (MCL § 700.5506).",
+      "keyStatutes": [
+        {
+          "citation": "MCL § 557.28 & § 552.23",
+          "rule": "Contracts relating to property made in contemplation of marriage remain in force after marriage, but courts retain statutory equitable authority to invade separate property if needed for suitable support."
+        },
+        {
+          "citation": "MCL § 700.2502",
+          "rule": "EPIC will execution: two witnesses within a reasonable time, or valid dated holographic will in testator's handwriting."
+        },
+        {
+          "citation": "MCL § 700.2202",
+          "rule": "Surviving spouse elective share equals one-half of the spouse's intestate share, reduced by half of property derived from decedent outside the will."
+        },
+        {
+          "citation": "MCL § 556.201 et seq.",
+          "rule": "Michigan UPOAA (effective July 1, 2024): POA must be notarized OR signed by two witnesses to be durable; hot powers require express grant."
+        },
+        {
+          "citation": "MCL § 700.5506–5507",
+          "rule": "Patient Advocate Designation requires two disinterested witnesses AND a mandatory signed Acceptance by the Patient Advocate (no binding statutory Living Will)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Rinvelt v. Rinvelt",
+          "citation": "190 Mich. App. 372, 475 N.W.2d 478 (1991)",
+          "holding": "Held that prenups contemplating divorce are enforceable unless obtained by fraud/duress/nondisclosure, unconscionable when executed, or rendered unfair/unreasonable by unforeseen changed circumstances."
+        },
+        {
+          "caseName": "Allard v. Allard",
+          "citation": "318 Mich. App. 583, 899 N.W.2d 420 (2017)",
+          "holding": "Held that parties cannot via a prenuptial agreement divest Michigan courts of statutory equitable authority under MCL §§ 552.23 and 552.401 to invade separate property when necessary."
+        }
+      ],
+      "draftingTraps": [
+        "Michigan's Patient Advocate Designation (MCL § 700.5507(4)) is INVALID unless the Patient Advocate signs a statutory Acceptance—our Healthcare POA template omits an Agent Acceptance signature block!",
+        "Under Allard v. Allard, absolute prenuptial waivers of separate property invasion cannot override MCL §§ 552.23 and 552.401 if a spouse is left with insufficient support.",
+        "Under MCL § 700.5103, informal parental delegation of care/medical powers over a minor child is strictly capped at 180 days (6 months)."
+      ]
+    },
+    "MN": {
+      "summary": "Minnesota is an equitable distribution state with its own strict statutory antenuptial agreement statute (Minn. Stat. § 519.11, requiring TWO witnesses AND notarization, full financial disclosure, and opportunity for counsel) and a unique anti-palimony Statute of Frauds (Minn. Stat. § 513.075) barring oral cohabitation property claims. Wills follow the UPC (two witnesses, NO holographic wills under § 524.2-502) with a sliding-scale augmented-estate elective share up to 50%. Minnesota uses its own Statutory Short Form Power of Attorney (Minn. Stat. ch. 523) and Health Care Directive (ch. 145C).",
+      "keyStatutes": [
+        {
+          "citation": "Minn. Stat. § 519.11",
+          "rule": "Antenuptial agreements MUST be in writing, executed in the presence of TWO witnesses, AND acknowledged before a notary public prior to marriage; requires full financial disclosure and opportunity for counsel."
+        },
+        {
+          "citation": "Minn. Stat. § 513.075",
+          "rule": "Cohabitation property agreements between unmarried partners are unenforceable unless in writing and signed by both parties."
+        },
+        {
+          "citation": "Minn. Stat. § 524.2-502",
+          "rule": "Two witnesses required for wills; holographic wills are NOT recognized in Minnesota."
+        },
+        {
+          "citation": "Minn. Stat. § 523.23",
+          "rule": "Statutory Short Form Financial POA requires notarization and express durability language; gifting powers require separate check-box election."
+        },
+        {
+          "citation": "Minn. Stat. § 145C.03",
+          "rule": "Minnesota Health Care Directive requires Principal signature plus EITHER two qualified adult witnesses OR notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Kremer v. Kremer",
+          "citation": "912 N.W.2d 617 (Minn. 2018)",
+          "holding": "Held that Minn. Stat. § 519.11 governs procedural fairness for nonmarital property, while common-law McKee-Johnson procedural/substantive fairness governs marital property waivers in prenups."
+        },
+        {
+          "caseName": "McKee-Johnson v. Johnson",
+          "citation": "444 N.W.2d 259 (Minn. 1989)",
+          "holding": "Established Minnesota's dual procedural and substantive fairness review at both execution and enforcement for antenuptial agreements covering marital property."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL MINNESOTA PRENUP TRAP: Under Minn. Stat. § 519.11, a prenup signed before a notary WITHOUT two attesting witnesses is statutorily defective!",
+        "Oral promises between unmarried cohabitants are strictly barred by Minn. Stat. § 513.075—written execution of tpl-cohabitation-agreement is mandatory for any property claim.",
+        "Minnesota imposes a state estate tax ($3M exemption), so residuary-only tax-apportionment clauses in wills can unintentionally wipe out residuary heirs."
+      ]
+    },
+    "MO": {
+      "summary": "Missouri is an equitable distribution state that evaluates prenups under common-law full disclosure and conscionability standards (King / Miles v. Werle) plus a statutory acknowledgment requirement for marital contracts affecting real estate (Mo. Rev. Stat. § 451.220). Wills require two witnesses (Mo. Rev. Stat. § 474.320; NO holographic wills), and surviving spouses receive an elective share of one-third (with lineal descendants) or one-half (without). Missouri has its own Durable Power of Attorney Law (Mo. Rev. Stat. § 404.700 et seq.) requiring explicit durability wording and separate express enumeration of hot powers, plus Healthcare POA and Living Will statutes.",
+      "keyStatutes": [
+        {
+          "citation": "Mo. Rev. Stat. § 451.220",
+          "rule": "Marriage contracts must be in writing, sealed, and acknowledged or proved like real estate conveyances to bind third parties."
+        },
+        {
+          "citation": "Mo. Rev. Stat. § 474.320",
+          "rule": "Will must be in writing, signed by testator, and attested by two or more competent witnesses subscribing in testator's presence; no holographic wills."
+        },
+        {
+          "citation": "Mo. Rev. Stat. § 474.160",
+          "rule": "Surviving spouse elective share is one-half of estate if no lineal descendants, or one-third if lineal descendants survive."
+        },
+        {
+          "citation": "Mo. Rev. Stat. § 404.705 & § 404.710(6)",
+          "rule": "Financial POA MUST explicitly state it is durable AND be notarized; gifting, trust creation/amendment, and beneficiary changes require express separate enumeration."
+        },
+        {
+          "citation": "Mo. Rev. Stat. § 459.015 & § 404.810",
+          "rule": "Living Will requires two adult witnesses (and suspends withdrawal during pregnancy); Durable POA for Health Care requires notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "King v. King",
+          "citation": "66 S.W.3d 28 (Mo. Ct. App. 2001)",
+          "holding": "Held that an antenuptial agreement is enforceable only if entered into freely, fairly, knowingly, and in good faith with full disclosure of assets, and not unconscionable."
+        },
+        {
+          "caseName": "In re Marriage of Thomas",
+          "citation": "199 S.W.3d 847 (Mo. Ct. App. 2006)",
+          "holding": "Invalidated a prenuptial agreement where the proponent failed to provide meaningful, fair financial disclosure and the terms were substantively unconscionable."
+        }
+      ],
+      "draftingTraps": [
+        "Missouri's Durable POA Law (§ 404.710(6)) strictly prohibits an agent from making gifts, creating/amending trusts, or changing beneficiary designations unless EACH power is expressly enumerated.",
+        "Missouri requires a Living Will to have two witnesses while a Durable POA for Health Care requires notarization—completing BOTH witnesses and notarization is essential for a combined Advance Directive.",
+        "Under Mo. Rev. Stat. § 459.025, a Living Will declaration has no force or effect during pregnancy."
+      ]
+    },
+    "MS": {
+      "summary": "Mississippi is an equitable distribution state (following Ferguson v. Ferguson) that evaluates prenups under common-law fairness, full disclosure, and conscionability (Mabus) rather than the UPAA. Wills require two credible witnesses (or wholly holographic wills under Miss. Code Ann. § 91-5-1), and surviving spouses hold an elective share equal to their intestate share (capped at one-half, reduced by the spouse's separate estate under § 91-5-29). Mississippi has NOT adopted the UPOAA (uses Miss. Code Ann. § 87-3-101 et seq.) and adopted the Uniform Health-Care Decisions Act.",
+      "keyStatutes": [
+        {
+          "citation": "Miss. Code Ann. § 91-5-1",
+          "rule": "Attested will requires two credible witnesses; wholly handwritten and signed holographic wills are also valid."
+        },
+        {
+          "citation": "Miss. Code Ann. § 91-5-25 & § 91-5-29",
+          "rule": "Surviving spouse may renounce will to take intestate share (up to one-half), reduced if spouse's separate estate equals or exceeds that share."
+        },
+        {
+          "citation": "Miss. Code Ann. § 87-3-105",
+          "rule": "Durable Financial POA must contain explicit statutory durability language; notarization required for real estate."
+        },
+        {
+          "citation": "Miss. Code Ann. § 41-41-205",
+          "rule": "Advance Health-Care Directive requires EITHER two qualified adult witnesses OR notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Mabus v. Mabus",
+          "citation": "890 So. 2d 806 (Miss. 2003)",
+          "holding": "Upheld a prenuptial agreement under Mississippi common law, emphasizing fundamental fairness, voluntary execution, and full financial disclosure."
+        },
+        {
+          "caseName": "Ferguson v. Ferguson",
+          "citation": "639 So. 2d 921 (Miss. 1994)",
+          "holding": "Transitioned Mississippi from a title theory state to equitable distribution of marital property based on eight multi-factor guidelines."
+        }
+      ],
+      "draftingTraps": [
+        "Mississippi is NOT a UPOAA state—financial POAs must explicitly contain durability language under Miss. Code Ann. § 87-3-105 to survive incapacity.",
+        "Mississippi strictly rejects common-law marriage and generally denies equitable 'palimony' claims between unmarried cohabitants absent an express written property/business contract.",
+        "Under Miss. Code Ann. § 91-5-29, a spouse's separate assets directly reduce or eliminate their elective share, affecting estate-planning parity."
+      ]
+    },
+    "MT": {
+      "summary": "Montana is an equitable distribution state that recognizes common-law marriage and adopted the UPAA (Mont. Code Ann. § 40-2-601 et seq.). Wills follow the UPC (two witnesses or holographic wills under MCA § 72-2-522) with a sliding-scale augmented-estate elective share up to 50%. Montana enacted the UPOAA (MCA § 72-31-301 et seq.) and the Montana Rights of the Terminally Ill Act.",
+      "keyStatutes": [
+        {
+          "citation": "Mont. Code Ann. § 40-2-601 et seq.",
+          "rule": "Montana UPAA governs premarital agreements; enforceable unless involuntary or unconscionable plus inadequate financial disclosure."
+        },
+        {
+          "citation": "Mont. Code Ann. § 72-2-522",
+          "rule": "UPC will execution: two witnesses within a reasonable time, or valid holographic will in testator's handwriting."
+        },
+        {
+          "citation": "Mont. Code Ann. § 72-2-232",
+          "rule": "UPC sliding-scale elective share up to 50% of the marital-property portion of the augmented estate."
+        },
+        {
+          "citation": "Mont. Code Ann. § 72-31-305",
+          "rule": "Montana UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "Mont. Code Ann. § 50-9-103",
+          "rule": "Living Will / Advance Directive requires two adult witnesses."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "In re Marriage of Shirilla",
+          "citation": "2004 MT 28, 319 Mont. 385, 89 P.3d 1",
+          "holding": "Invalidated a prenuptial agreement under Montana's UPAA as involuntary where the bride faced language barriers, lacked independent counsel, and faced immigration/timing pressure."
+        }
+      ],
+      "draftingTraps": [
+        "Montana recognizes common-law marriage (MCA § 40-1-403), making explicit non-marital intent clauses critical in cohabitation agreements.",
+        "Under Shirilla, executing a prenup with a non-native English speaker without independent counsel and certified translation creates severe involuntariness risk.",
+        "Under MCA § 72-5-103, informal parental delegation of powers over a minor child is strictly capped at six months (except for military deployments)."
+      ]
+    },
+    "NC": {
+      "summary": "North Carolina is an equitable distribution state that adopted the UPAA (N.C.G.S. § 52B-1 et seq.) and imposes a strict one-year physical separation prerequisite for absolute divorce. Wills require two competent witnesses (or holographic wills found among valuable papers under N.C.G.S. § 31-3.4), and surviving spouses receive a sliding-scale total-net-assets elective share (15% to 50% based on marriage length). North Carolina enacted the UPOAA (N.C.G.S. ch. 32C) and requires BOTH two qualified witnesses AND notarization for Health Care Powers of Attorney and Living Wills.",
+      "keyStatutes": [
+        {
+          "citation": "N.C.G.S. § 52B-1 et seq.",
+          "rule": "North Carolina UPAA governs premarital agreements; enforceable unless involuntary or unconscionable coupled with inadequate financial disclosure."
+        },
+        {
+          "citation": "N.C.G.S. § 31-3.3 & § 31-3.4",
+          "rule": "Attested will requires two competent witnesses; holographic wills valid if wholly in testator's handwriting and found among valuable papers or with a custodian."
+        },
+        {
+          "citation": "N.C.G.S. § 30-3.1",
+          "rule": "Sliding-scale surviving spouse elective share of Total Net Assets: 15% (<5 yrs), 25% (5–10 yrs), 33% (10–15 yrs), 50% (15+ yrs)."
+        },
+        {
+          "citation": "N.C.G.S. § 32C-1-105",
+          "rule": "North Carolina UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "N.C.G.S. § 32A-16(3) & § 90-321",
+          "rule": "BOTH Health Care POA and Living Will strictly require TWO qualified adult witnesses AND notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Howell v. Landry",
+          "citation": "96 N.C. App. 516, 386 S.E.2d 610 (1989)",
+          "holding": "Key North Carolina appellate ruling interpreting premarital agreement disclosure, voluntariness, and spousal support waivers."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL NC HEALTHCARE TRAP: Unlike most states that allow witnesses OR notarization, North Carolina strictly requires BOTH two qualified witnesses AND a notary public for Health Care POAs and Living Wills.",
+        "Separation agreements (Marital Settlement Agreements) in North Carolina MUST be acknowledged before a certifying officer/notary under N.C.G.S. § 52-10.1 to be valid.",
+        "North Carolina's sliding-scale elective share (up to 50% of Total Net Assets, including revocable trusts and non-probate transfers) requires an express written waiver in a prenup or postnup to bypass."
+      ]
+    },
+    "ND": {
+      "summary": "North Dakota is an all-property equitable distribution state and the second of only two states to adopt the 2012 Uniform Premarital and Marital Agreements Act (UPMAA, N.D.C.C. ch. 14-03.2), requiring access to independent counsel, plain-language waiver notice for unrepresented parties, and adequate financial disclosure. Wills follow the UPC (two witnesses, notarized-will option under § 30.1-08-02(1)(c)(2), or holographic wills) with a 50% augmented-estate elective share. North Dakota uses its own Uniform Durable POA statute and a statutory Health Care Directive.",
+      "keyStatutes": [
+        {
+          "citation": "N.D.C.C. § 14-03.2-08",
+          "rule": "North Dakota UPMAA: premarital or marital agreement is unenforceable if involuntary, lacking access to independent counsel, lacking statutory waiver notice (if unrepresented), or lacking adequate financial disclosure."
+        },
+        {
+          "citation": "N.D.C.C. § 30.1-08-02",
+          "rule": "UPC will execution: valid with two witnesses OR acknowledged before a notary public; holographic wills also recognized."
+        },
+        {
+          "citation": "N.D.C.C. § 30.1-05-01",
+          "rule": "Surviving spouse elective share equals 50% of the augmented estate."
+        },
+        {
+          "citation": "N.D.C.C. § 30.1-30-01",
+          "rule": "Durable Financial POA requires express durability language; notarization required for real estate transactions."
+        },
+        {
+          "citation": "N.D.C.C. § 23-06.5-05",
+          "rule": "Health Care Directive requires Principal signature plus EITHER two qualified adult witnesses OR notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Sailer v. Sailer",
+          "citation": "2009 ND 73, 764 N.W.2d 445",
+          "holding": "Evaluated substantive unconscionability of a premarital agreement at the time of enforcement, reinforcing North Dakota's strong scrutiny of one-sided asset/support waivers."
+        }
+      ],
+      "draftingTraps": [
+        "Under North Dakota's UPMAA (N.D.C.C. § 14-03.2-08(3)), an unrepresented spouse MUST receive a specific plain-language notice of rights being waived or the prenup is unenforceable.",
+        "North Dakota's elective share is a flat 50% of the augmented estate (not a short-marriage sliding scale)—making prenuptial estate waivers essential for second marriages.",
+        "Under N.D.C.C. § 30.1-26-04, informal parental delegation of powers over a minor child via POA is capped at six months."
+      ]
+    },
+    "NE": {
+      "summary": "Nebraska is an equitable distribution state that adopted the UPAA (Neb. Rev. Stat. § 42-1001 et seq.). Wills follow the UPC (two witnesses or holographic wills under Neb. Rev. Stat. § 30-2327/2328), and surviving spouses receive an elective share of up to one-half of the augmented estate. Nebraska enacted the UPOAA (Neb. Rev. Stat. § 30-4001 et seq.) and recognizes both Health Care Powers of Attorney and Rights of the Terminally Ill Living Wills.",
+      "keyStatutes": [
+        {
+          "citation": "Neb. Rev. Stat. § 42-1001 et seq.",
+          "rule": "Nebraska UPAA governs premarital agreements; spousal support waivers enforceable unless causing eligibility for public assistance."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 30-2327 & § 30-2328",
+          "rule": "Attested will requires two witnesses; holographic wills valid if signature, material provisions, and date (or proof of date) are in testator's handwriting."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 30-2313",
+          "rule": "Surviving spouse elective share equals up to one-half of the augmented estate."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 30-4005",
+          "rule": "Nebraska UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 30-3404",
+          "rule": "Power of Attorney for Health Care requires EITHER two qualified adult witnesses OR notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Mamot v. Mamot",
+          "citation": "283 Neb. 659, 813 N.W.2d 440 (2012)",
+          "holding": "Invalidated a premarital agreement under Nebraska's UPAA as involuntary where the bride was presented with the draft days before the wedding without adequate time or counsel."
+        },
+        {
+          "caseName": "In re Estate of Peterson",
+          "citation": "221 Neb. 792, 381 N.W.2d 109 (1986)",
+          "holding": "Interpreted Nebraska's augmented-estate elective share and antenuptial waiver requirements."
+        }
+      ],
+      "draftingTraps": [
+        "Nebraska is one of the few states with a COUNTY inheritance tax (1%–15% depending on relationship, including 15% on unmarried partners!)—residuary tax-apportionment clauses in wills require careful planning.",
+        "Under Mamot, presenting a prenup shortly before the wedding without independent counsel is a prime ground for involuntariness invalidation in Nebraska.",
+        "Under Neb. Rev. Stat. § 30-2604, informal parental delegation of powers over a minor child is capped at six months."
+      ]
+    },
+    "NH": {
+      "summary": "New Hampshire is an equitable distribution state with its own prenuptial statute (N.H. RSA § 460:2-a) evaluated under common-law fairness and duress scrutiny (MacFarlane / Hollett), and recognizes limited posthumous common-law marriage after 3 years of cohabitation for inheritance purposes only (RSA § 457:39). Wills require two credible witnesses (RSA § 551:2; no holographic wills), and surviving spouses hold a statutory elective share of one-third (with issue) or $10,000 + one-half (without). New Hampshire enacted the UPOAA (RSA ch. 564-E, requiring Principal Notice and Agent Acknowledgment) and a statutory Advance Directive.",
+      "keyStatutes": [
+        {
+          "citation": "N.H. RSA § 460:2-a",
+          "rule": "Antenuptial agreements are valid unless obtained through fraud, duress, mistake, or nondisclosure of material facts, or rendered unconscionable by changed circumstances."
+        },
+        {
+          "citation": "N.H. RSA § 457:39",
+          "rule": "UNIQUE RULE: Unmarried persons cohabiting and acknowledging each other as spouses for 3 years prior to one's death are deemed legally married for inheritance/estate purposes."
+        },
+        {
+          "citation": "N.H. RSA § 551:2",
+          "rule": "Will must be signed by testator and attested by two or more credible witnesses; holographic wills are invalid."
+        },
+        {
+          "citation": "N.H. RSA § 564-E:105 & § 564-E:113",
+          "rule": "New Hampshire UPOAA requires notarization, a statutory Principal Disclosure Statement, AND an Agent's Acknowledgment before acting."
+        },
+        {
+          "citation": "N.H. RSA § 137-J:14",
+          "rule": "Advance Directive (Durable POA for Health Care + Living Will) requires EITHER two adult witnesses OR notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "In re Estate of Hollett",
+          "citation": "150 N.H. 39, 834 A.2d 348 (2003)",
+          "holding": "Invalidated a prenuptial agreement presented two days before the wedding to a much younger bride without independent counsel as a product of duress and procedural unfairness."
+        },
+        {
+          "caseName": "MacFarlane v. Rich",
+          "citation": "132 N.H. 608, 567 A.2d 585 (1989)",
+          "holding": "Established New Hampshire's presumption of prenup validity unless procured by fraud/duress/nondisclosure or rendered unconscionable by unforeseen changed circumstances."
+        }
+      ],
+      "draftingTraps": [
+        "UNIQUE NH COHABITATION TRAP (RSA § 457:39): After 3 years of cohabitation holding out as a couple, a surviving partner can claim statutory spousal inheritance rights upon death—cohabitation agreements must expressly disclaim holding out as spouses.",
+        "New Hampshire's UPOAA requires a Principal Disclosure Statement and a signed Agent Acknowledgment (RSA § 564-E:113) before the agent exercises authority.",
+        "Under Hollett, signing a prenup within days of the wedding without independent counsel creates a strong presumption of duress in New Hampshire."
+      ]
+    },
+    "NJ": {
+      "summary": "New Jersey is an equitable distribution state that adopted the UPAA (N.J.S.A. § 37:2-31 et seq., amended in 2013 to evaluate unconscionability solely at execution) and enforces a strict 2010 Statute of Frauds requiring BOTH writing AND independent counsel for any cohabitation 'palimony' support agreement (N.J.S.A. § 25:1-5(h)). Wills follow the UPC (two witnesses or holographic wills under N.J.S.A. § 3B:3-2, with harmless-error doctrine), and surviving spouses receive an elective share of one-third of the augmented estate. New Jersey has NOT adopted the UPOAA (uses N.J.S.A. § 46:2B-8.1 et seq., requiring express banking/gifting provisions) and recognizes Advance Directives for Health Care.",
+      "keyStatutes": [
+        {
+          "citation": "N.J.S.A. § 37:2-38",
+          "rule": "New Jersey UPAA (2013 amendment): unconscionability is determined strictly at EXECUTION (removing the prior 'time of enforcement' standard for post-2013 prenups); requires full disclosure and independent counsel or written waiver."
+        },
+        {
+          "citation": "N.J.S.A. § 25:1-5(h)",
+          "rule": "Palimony Statute of Frauds: any promise by one unmarried cohabitant to support another is VOID unless in writing AND executed with the independent advice of counsel for BOTH parties."
+        },
+        {
+          "citation": "N.J.S.A. § 3B:3-2 & § 3B:3-3",
+          "rule": "Two witnesses (or holographic will); New Jersey applies a liberal 'writing intended as a will' harmless-error statute."
+        },
+        {
+          "citation": "N.J.S.A. § 46:2B-8.9 & § 46:2B-8.13a",
+          "rule": "Financial POA requires notarization (and express statutory reference to N.J.S.A. § 46:2B-11 for banking powers and express grant for gifting)."
+        },
+        {
+          "citation": "N.J.S.A. § 26:2H-56",
+          "rule": "Advance Directive for Health Care requires EITHER two adult witnesses OR notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Maeker v. Ross",
+          "citation": "219 N.J. 565, 99 A.3d 795 (2014)",
+          "holding": "Held that N.J.S.A. § 25:1-5(h)'s strict writing and independent-counsel requirement for palimony agreements applies prospectively to agreements made on or after January 18, 2010."
+        },
+        {
+          "caseName": "Rogers v. Gordon",
+          "citation": "404 N.J. Super. 213, 961 A.2d 11 (App. Div. 2008)",
+          "holding": "Analyzed full financial disclosure and independent counsel standards under New Jersey's UPAA."
+        }
+      ],
+      "draftingTraps": [
+        "Under N.J.S.A. § 25:1-5(h), any support/palimony provision in tpl-cohabitation-agreement is completely unenforceable in New Jersey unless BOTH partners have independent legal counsel.",
+        "New Jersey's banking POA statute (N.J.S.A. § 46:2B-11) requires an express reference to the New Jersey Revised Durable Power of Attorney Act / banking provisions for smooth bank acceptance, and gifting is barred unless expressly stated (§ 46:2B-8.13a).",
+        "New Jersey imposes a state inheritance tax (11%–16%) on transfers to siblings, nieces/nephews, and unmarried partners (Class D), making residuary tax clauses in wills hazardous."
+      ]
+    },
+    "NM": {
+      "summary": "New Mexico is a community property state (NMSA § 40-3-8) that adopted the UPAA (NMSA § 40-3A-1 et seq.)—but like Iowa, New Mexico STATUTORILY PROHIBITS prenuptial agreements from adversely affecting spousal support (NMSA § 40-3A-4(B))! Wills follow the UPC (two witnesses under NMSA § 45-2-502; NO holographic wills) with no traditional elective share due to community property. New Mexico enacted the UPOAA (NMSA § 45-5B-101 et seq.) and the Uniform Health-Care Decisions Act.",
+      "keyStatutes": [
+        {
+          "citation": "NMSA § 40-3A-4(B)",
+          "rule": "UNIQUE STATUTORY BAN: 'A premarital agreement may not adversely affect the right of a child or spouse to support'—alimony waivers in New Mexico prenups are VOID per se."
+        },
+        {
+          "citation": "NMSA § 40-3-8",
+          "rule": "Property acquired during marriage is presumed community property; separate property and its rents/profits remain separate."
+        },
+        {
+          "citation": "NMSA § 45-2-502",
+          "rule": "Will must be signed by testator in the presence of two witnesses who sign in the presence of testator and each other; holographic wills are NOT valid."
+        },
+        {
+          "citation": "NMSA § 45-5B-105",
+          "rule": "New Mexico UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "NMSA § 24-7A-2",
+          "rule": "Uniform Health-Care Decisions Act Advance Directive requires Principal signature (witnesses/notary optional by statute, though strongly recommended)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Rivera v. Rivera",
+          "citation": "2010-NMCA-106, 149 N.M. 66, 243 P.3d 1148",
+          "holding": "Held that prenuptial provisions purporting to waive or limit spousal support violate NMSA § 40-3A-4(B) and are void per se."
+        },
+        {
+          "caseName": "Matter of Estate of McKim",
+          "citation": "1991-NMSC-020, 111 N.M. 517, 807 P.2d 215",
+          "holding": "Foundational New Mexico Supreme Court decision governing estate administration and fiduciary claims."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL NEW MEXICO TRAP: Under NMSA § 40-3A-4(B) and Rivera v. Rivera, any spousal support waiver in tpl-prenuptial-agreement is VOID per se in New Mexico.",
+        "Under NMSA § 45-5-104, informal parental delegation of powers over a minor child via POA is strictly capped at six months.",
+        "Unlike most UPC states, New Mexico does NOT recognize holographic wills—strict two-witness joint-presence execution is mandatory."
+      ]
+    },
+    "NV": {
+      "summary": "Nevada is a community property state (NRS § 123.220) that adopted the UPAA (NRS § 123A.010 et seq.) and is a leading domestic asset-protection trust (DAPT) jurisdiction. Wills require two witnesses (or holographic wills under NRS § 133.090; electronic wills also authorized under NRS § 133.085) with no traditional elective share due to community property. Nevada enacted the UPOAA (NRS ch. 162A) and recognizes statutory Durable POA for Health Care and Living Wills, as well as registered Domestic Partnerships with community property rights.",
+      "keyStatutes": [
+        {
+          "citation": "NRS § 123A.010 et seq.",
+          "rule": "Nevada UPAA governs premarital agreements; enforceable unless involuntary or unconscionable coupled with inadequate financial disclosure."
+        },
+        {
+          "citation": "NRS § 133.040 & § 133.085",
+          "rule": "Attested will requires two witnesses; Nevada also recognizes holographic wills and statutory electronic wills."
+        },
+        {
+          "citation": "NRS § 122A.200",
+          "rule": "Registered Domestic Partners in Nevada have the same community property, support, and inheritance rights as married spouses."
+        },
+        {
+          "citation": "NRS § 162A.220",
+          "rule": "Nevada UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "NRS § 162A.790",
+          "rule": "Durable Power of Attorney for Health Care requires EITHER two qualified adult witnesses OR notarization (with special residential care facility rules)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Sogg v. Nevada State Bank",
+          "citation": "108 Nev. 308, 832 P.2d 781 (1992)",
+          "holding": "Invalidated a prenuptial agreement as involuntary and unfair where the wealthier spouse canceled the wife's attorney meeting and pressured her to sign shortly before the ceremony."
+        },
+        {
+          "caseName": "Fick v. Fick",
+          "citation": "109 Nev. 458, 851 P.2d 445 (1993)",
+          "holding": "Voided a prenuptial agreement where the husband omitted a schedule of assets and the wife did not waive financial disclosure."
+        }
+      ],
+      "draftingTraps": [
+        "Nevada's registered Domestic Partnership statute (NRS ch. 122A) automatically confers community property and spousal support rights—unmarried partners who register need a pre-registration agreement akin to a prenup.",
+        "Under Sogg and Fick, omitting attached financial disclosure schedules (even if casually discussed) is fatal to a Nevada prenup.",
+        "Nevada recognizes unmarried cohabitant implied-in-fact property pooling agreements (Western States Construction v. Michoff), making written cohabitation agreements vital to prevent community-property-by-analogy claims."
+      ]
+    },
+    "NY": {
+      "summary": "New York is an equitable distribution state with some of the nation's strictest statutory execution formalities across family and estate documents. Prenuptial and marital settlement agreements MUST be acknowledged in the exact statutory form required to record a real estate deed (N.Y. Dom. Rel. Law § 236(B)(3); Matisoff v. Dobi). Wills require strict EPTL § 3-2.1 ceremony (two witnesses signing within 30 days with residence addresses; no holographic wills except narrow military/mariner), surviving spouses hold a one-third/$50,000 net-estate elective share (EPTL § 5-1.1-A), Financial POAs MUST use New York's Statutory Short Form with mandatory warnings, two witnesses, notarization, AND Agent signature (N.Y. GOL § 5-1501B), and Health Care Proxies require two witnesses (Pub. Health Law § 2981; no statutory Living Will).",
+      "keyStatutes": [
+        {
+          "citation": "N.Y. Dom. Rel. Law § 236(B)(3)",
+          "rule": "Prenuptial, postnuptial, and marital settlement agreements are UNENFORCEABLE unless in writing, subscribed by the parties, AND acknowledged or proven in the exact statutory form required to entitle a deed to be recorded (RPL § 309-a)."
+        },
+        {
+          "citation": "N.Y. EPTL § 3-2.1 & § 5-1.1-A",
+          "rule": "Strict will ceremony (signed at the end, publication, two witnesses within 30 days with residence addresses); surviving spouse elective share equals greater of $50,000 or one-third of net estate including testamentary substitutes."
+        },
+        {
+          "citation": "N.Y. EPTL § 7-1.17",
+          "rule": "Lifetime (revocable) trust must be executed and acknowledged like a deed OR executed in the presence of two subscribing witnesses."
+        },
+        {
+          "citation": "N.Y. Gen. Oblig. Law § 5-1501B",
+          "rule": "Financial POA (amended June 2021) MUST substantially conform to statutory 'CAUTION TO THE PRINCIPAL' and 'IMPORTANT INFORMATION FOR THE AGENT' text, be signed and acknowledged by BOTH Principal AND Agent, AND be witnessed by TWO disinterested witnesses."
+        },
+        {
+          "citation": "N.Y. Pub. Health Law § 2981",
+          "rule": "New York Health Care Proxy requires TWO adult witnesses (notarization CANNOT replace witnesses); Living Wills are non-statutory and governed by common-law 'clear and convincing evidence' (O'Connor)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Matisoff v. Dobi",
+          "citation": "90 N.Y.2d 127, 681 N.E.2d 376 (1997)",
+          "holding": "Enforced a bright-line rule invalidating an unacknowledged marital agreement under DRL § 236(B)(3) even though both spouses admitted signing it voluntarily."
+        },
+        {
+          "caseName": "Morone v. Morone",
+          "citation": "50 N.Y.2d 481, 413 N.E.2d 1154 (1980)",
+          "holding": "Held that New York enforces EXPRESS contracts between unmarried cohabitants for property/earnings, but refuses to recognize IMPLIED-in-fact 'Marvin' agreements."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL NY POA TRAP: Our generic tpl-durable-financial-poa is INVALID in New York because N.Y. GOL § 5-1501B mandates statutory Caution/Important Information notices, TWO disinterested witnesses plus notarization, AND the Agent's notarized signature.",
+        "CRITICAL NY PRENUP/MSA TRAP: Generic notary blocks fail DRL § 236(B)(3) and Matisoff v. Dobi—the acknowledgment MUST use exact N.Y. Real Property Law § 309-a wording.",
+        "New York enforces EXPRESS written cohabitation contracts (Morone) but rejects implied-in-fact claims, making a written agreement indispensable; also note NY's $6.94M+ estate tax 'cliff' (N.Y. Tax Law § 952)."
+      ]
+    },
+    "OH": {
+      "summary": "Ohio is an equitable distribution state that evaluates prenups under common-law Gross/Fletcher full-disclosure and unconscionability standards rather than the UPAA, and notably legalized postnuptial agreements only in March 2023 (Ohio Rev. Code § 3103.061). Wills require two competent witnesses (ORC § 2107.03; no holographic wills), and surviving spouses receive an elective share of one-third (with 2+ children) or one-half (with 0–1 child) of the net probate estate. Ohio enacted the UPOAA (ORC § 1337.21 et seq.) and requires mandatory statutory warning notices on Healthcare POAs and Living Wills (ORC § 1337.17).",
+      "keyStatutes": [
+        {
+          "citation": "Ohio Rev. Code § 3103.06 & § 3103.061",
+          "rule": "Effective March 23, 2023, Ohio allows postnuptial agreements and modification/revocation of prenuptial agreements in writing with full disclosure and no fraud/duress/overreaching."
+        },
+        {
+          "citation": "Ohio Rev. Code § 2107.03",
+          "rule": "Will must be in writing, signed at the end by testator, and attested and subscribed in testator's conscious presence by two or more competent witnesses; no holographic wills."
+        },
+        {
+          "citation": "Ohio Rev. Code § 2106.01",
+          "rule": "Surviving spouse elective share equals one-half of net probate estate (or one-third if two or more descendants survive); Ohio also retains statutory dower (ORC § 2103.02)."
+        },
+        {
+          "citation": "Ohio Rev. Code § 1337.25",
+          "rule": "Ohio UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "Ohio Rev. Code § 1337.12 & § 1337.17",
+          "rule": "Health Care POA requires EITHER two qualified witnesses OR notarization, PLUS a mandatory statutory printed Notice to Principal and express authorization to withhold nutrition/hydration."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Gross v. Gross",
+          "citation": "11 Ohio St. 3d 99, 464 N.E.2d 500 (1984)",
+          "holding": "Landmark Ohio Supreme Court ruling holding prenuptial agreements valid if freely entered without fraud/duress/coercion, with full financial disclosure, and not promoting divorce—while allowing 'second-look' review of spousal support terms for unconscionability at divorce."
+        },
+        {
+          "caseName": "Fletcher v. Fletcher",
+          "citation": "68 Ohio St. 3d 464, 628 N.E.2d 1343 (1994)",
+          "holding": "Clarified that lack of independent counsel alone does not void an Ohio prenup where the spouse had a meaningful opportunity to consult counsel and received full disclosure."
+        }
+      ],
+      "draftingTraps": [
+        "Ohio STILL retains statutory dower (ORC § 2103.02)—spousal release of dower is required on deeds transferring real property during marriage.",
+        "Under ORC § 1337.17, printed Ohio Health Care POA forms MUST contain the statutory disclosure notice, and an agent cannot withhold artificial nutrition/hydration in a permanently unconscious state unless expressly authorized.",
+        "Under Gross v. Gross, spousal support waivers in Ohio prenups are always subject to an unconscionability review based on changed circumstances at the time of divorce."
+      ]
+    },
+    "OK": {
+      "summary": "Oklahoma is an equitable distribution state that recognizes common-law marriage and evaluates prenuptial agreements under common-law fairness and disclosure standards (In re Estate of Burgess) rather than the UPAA. Wills require two subscribing witnesses (or wholly holographic wills under 84 O.S. § 54–55), and surviving spouses hold a 50% elective share of joint-industry/marital property (84 O.S. § 44). Oklahoma adopted the UPOAA effective November 1, 2021 (58 O.S. § 3001 et seq.) and a statutory Advance Directive for Health Care.",
+      "keyStatutes": [
+        {
+          "citation": "43 O.S. § 121",
+          "rule": "Equitable division of property acquired by joint industry during coverture; premarital and inherited separate property excluded."
+        },
+        {
+          "citation": "84 O.S. § 55 & § 54",
+          "rule": "Attested will requires two witnesses signing at testator's request and in testator's presence; wholly handwritten, dated, and signed holographic wills are valid."
+        },
+        {
+          "citation": "84 O.S. § 44(B)",
+          "rule": "Surviving spouse elective share equals an undivided one-half interest in property acquired by joint industry during marriage (cannot be defeated by will)."
+        },
+        {
+          "citation": "58 O.S. § 3001 et seq.",
+          "rule": "Oklahoma UPOAA (effective Nov. 1, 2021): notarized financial POA is durable by default; hot powers require express specific authorization."
+        },
+        {
+          "citation": "63 O.S. § 3101.4",
+          "rule": "Oklahoma Advance Directive for Health Care requires two disinterested adult witnesses (not beneficiaries or heirs)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "In re Estate of Burgess",
+          "citation": "1982 OK CIV APP 22, 646 P.2d 623",
+          "holding": "Established Oklahoma's foundational fairness and full-disclosure framework ('Burgess test') for evaluating the enforceability of antenuptial agreements."
+        },
+        {
+          "caseName": "Griffin v. Griffin",
+          "citation": "2004 OK CIV APP 58, 94 P.3d 96",
+          "holding": "Reaffirmed that antenuptial agreements in Oklahoma require fair and reasonable provisions or full, frank financial disclosure to be enforced."
+        }
+      ],
+      "draftingTraps": [
+        "Oklahoma continues to recognize common-law marriage (mutual agreement, permanent relationship, cohabitation, and holding out as spouses)—cohabitation agreements must expressly disclaim marital intent.",
+        "Oklahoma's Advance Directive statute (63 O.S. § 3101.4) requires TWO adult witnesses who are not beneficiaries or heirs (notarization alone does NOT substitute for witnesses).",
+        "Under 10 O.S. § 700, informal parental delegation of care and medical authority over a minor child via POA is strictly capped at one year."
+      ]
+    },
+    "OR": {
+      "summary": "Oregon is an equitable distribution state (with a rebuttable presumption of equal contribution to marital assets under ORS § 107.105) that adopted the UPAA (ORS § 108.700 et seq.) and enforces unmarried cohabitant intent-based property sharing under Beal v. Beal. Wills require two witnesses (ORS § 112.235; NO holographic wills), and surviving spouses receive a sliding-scale elective share (5% to 33% based on marriage length under ORS § 114.605). Oregon has NOT adopted the UPOAA (uses ORS ch. 127) and mandates a strict statutory Advance Directive form (ORS § 127.531).",
+      "keyStatutes": [
+        {
+          "citation": "ORS § 108.700 to § 108.740",
+          "rule": "Oregon UPAA governs premarital agreements; enforceable unless involuntary or unconscionable coupled with inadequate financial disclosure."
+        },
+        {
+          "citation": "ORS § 112.235",
+          "rule": "Will must be signed by testator and attested by at least two witnesses within a reasonable time; holographic wills executed in Oregon are invalid."
+        },
+        {
+          "citation": "ORS § 114.605",
+          "rule": "Surviving spouse elective share scales from 5% (<2 years) up to 33% (15+ years) of the estate."
+        },
+        {
+          "citation": "ORS § 127.005",
+          "rule": "Oregon financial POAs are durable by default unless the instrument expressly provides otherwise; notarization required for real estate recording."
+        },
+        {
+          "citation": "ORS § 127.531",
+          "rule": "Oregon Advance Directive requires statutory form/mandatory disclosures, signed before EITHER two qualified adult witnesses OR a notary public."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Beal v. Beal",
+          "citation": "282 Or. 115, 577 P.2d 507 (1978)",
+          "holding": "Landmark Oregon Supreme Court decision holding that property accumulated by unmarried cohabitants is divided according to their express or implied-in-fact intent as shown by conduct."
+        }
+      ],
+      "draftingTraps": [
+        "Under Beal v. Beal, unmarried couples in Oregon who pool finances without a written cohabitation agreement risk equitable division based on implied intent.",
+        "Oregon's statutory Advance Directive (ORS § 127.531) requires specific statutory disclosures—generic out-of-state templates risk hospital rejection.",
+        "Oregon has one of the lowest state estate tax exemptions in the U.S. ($1 million, ORS § 118.010)—residuary tax-apportionment clauses in wills must be drafted with extreme care."
+      ]
+    },
+    "PA": {
+      "summary": "Pennsylvania is an equitable distribution state that rejects the UPAA and enforces one of the nation's most contract-friendly prenuptial standards under Simeone v. Simeone (refusing to evaluate substantive fairness so long as there was full financial disclosure and no fraud, duress, or misrepresentation). Wills require testator signature at the end (no witnesses required at execution under 20 Pa. C.S. § 2502, though two witnesses are needed to prove a will or make it self-proving), and surviving spouses receive a one-third elective share. Pennsylvania adopted a modified UPOAA (20 Pa. C.S. ch. 56) requiring a verbatim Principal Notice, signed Agent Acknowledgment, two witnesses, AND notarization.",
+      "keyStatutes": [
+        {
+          "citation": "23 Pa. C.S. § 3106",
+          "rule": "Codifies Simeone: prenuptial agreement is enforceable unless involuntary OR lacking full and fair disclosure without written waiver; substantive fairness is NOT reviewed."
+        },
+        {
+          "citation": "20 Pa. C.S. § 2502 & § 3132",
+          "rule": "Will must be in writing and signed at the end by testator; two subscribing witnesses are not strictly required for validity if proved by two witnesses to signature at probate, but are required for self-proving affidavits."
+        },
+        {
+          "citation": "20 Pa. C.S. § 2203",
+          "rule": "Surviving spouse elective share equals one-third of probate estate plus specified non-probate transfers (including revocable trusts)."
+        },
+        {
+          "citation": "20 Pa. C.S. § 5601(b)–(d)",
+          "rule": "Pennsylvania financial POA MUST be notarized AND witnessed by TWO adult witnesses, include a verbatim statutory Principal Notice, AND include a signed statutory Agent's Acknowledgment."
+        },
+        {
+          "citation": "20 Pa. C.S. § 5452 & § 5442",
+          "rule": "Health Care POA and Living Will each require TWO adult witnesses; pregnancy restriction suspends withdrawal of life-sustaining treatment (20 Pa. C.S. § 5429)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Simeone v. Simeone",
+          "citation": "525 Pa. 392, 581 A.2d 162 (1990)",
+          "holding": "Landmark Pennsylvania Supreme Court decision holding that prenuptial agreements are governed by ordinary contract law—courts will NOT inquire into substantive reasonableness provided there was full and fair financial disclosure and no fraud, duress, or misrepresentation."
+        },
+        {
+          "caseName": "Stoner v. Stoner",
+          "citation": "572 Pa. 665, 819 A.2d 529 (2003)",
+          "holding": "Extended Simeone's strict contract-enforcement principles to postnuptial and marital settlement agreements."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL PA POA TRAP: Under 20 Pa. C.S. § 5601, a generic Durable Financial POA without (1) the verbatim statutory Notice signed by the Principal, (2) a signed statutory Agent's Acknowledgment, (3) two witnesses, AND (4) notarization is defective in Pennsylvania.",
+        "Under Simeone and 23 Pa. C.S. § 3106, omitting full and fair financial disclosure (or an explicit written waiver of further disclosure) is the primary way a Pennsylvania prenup gets invalidated.",
+        "Pennsylvania imposes a state inheritance tax on nearly all beneficiaries except spouses and charities (4.5% lineal, 12% siblings, 15% unmarried partners/others)—residuary tax-apportionment clauses in wills are a major trap."
+      ]
+    },
+    "RI": {
+      "summary": "Rhode Island is an equitable distribution state that recognizes common-law marriage and adopted the UPAA (R.I. Gen. Laws § 15-17-1 et seq.). Wills require two witnesses signing in the testator's presence (R.I. Gen. Laws § 33-5-5; no holographic wills), and surviving spouses receive a statutory life estate in real property (plus allowances). Rhode Island has NOT adopted the UPOAA (uses R.I. Gen. Laws § 18-16-1 et seq. Statutory Short Form POA) and uses a statutory Durable Power of Attorney for Health Care.",
+      "keyStatutes": [
+        {
+          "citation": "R.I. Gen. Laws § 15-17-6",
+          "rule": "Rhode Island UPAA: premarital agreement unenforceable if involuntary OR unconscionable when executed coupled with inadequate financial disclosure (burden is clear and convincing evidence!)."
+        },
+        {
+          "citation": "R.I. Gen. Laws § 33-5-5",
+          "rule": "Will must be signed by testator in the presence of two or more witnesses present at the same time who subscribe in testator's presence; no holographic wills."
+        },
+        {
+          "citation": "R.I. Gen. Laws § 33-25-2",
+          "rule": "Surviving spouse statutory life estate in all real estate owned by decedent at death (replaces common-law dower/curtesy)."
+        },
+        {
+          "citation": "R.I. Gen. Laws § 18-16-2",
+          "rule": "Statutory Short Form Financial POA requires notarization and express durability language."
+        },
+        {
+          "citation": "R.I. Gen. Laws § 23-4.10-2",
+          "rule": "Durable Power of Attorney for Health Care requires EITHER two qualified adult witnesses OR notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Marsocci v. Marsocci",
+          "citation": "911 A.2d 690 (R.I. 2006)",
+          "holding": "Held that under R.I. Gen. Laws § 15-17-6, a party challenging a prenuptial agreement must prove involuntariness OR unconscionability plus lack of disclosure by clear and convincing evidence."
+        }
+      ],
+      "draftingTraps": [
+        "Rhode Island recognizes common-law marriage (clear and convincing proof of serious intent and reputation as spouses), making explicit non-marital recitals essential in cohabitation agreements.",
+        "Rhode Island imposes a state estate tax (~$1.77M+ indexed exemption), so residuary tax clauses in wills should be reviewed carefully.",
+        "R.I. Gen. Laws § 15-17-6 requires clear and convincing evidence to void a prenup—making Rhode Island one of the toughest states in which to overturn a signed premarital agreement."
+      ]
+    },
+    "SC": {
+      "summary": "South Carolina is an equitable distribution state that evaluates prenups under common-law fairness and change-of-circumstances scrutiny (Hardee v. Hardee) rather than the UPAA, and prospectively abolished common-law marriage in 2019 (Stone v. Thompson). Wills follow South Carolina's Probate Code (two witnesses under S.C. Code § 62-2-502; no holographic wills), and surviving spouses receive a one-third elective share of the probate estate. South Carolina enacted the UPOAA (S.C. Code § 62-8-101 et seq.) with a unique requirement that financial POAs be executed with the formalities of a will (two witnesses + notary) and recorded to remain effective upon incapacity.",
+      "keyStatutes": [
+        {
+          "citation": "S.C. Code § 20-3-630(A)(4)",
+          "rule": "Property excluded by a valid written antenuptial agreement is nonmarital property exempt from equitable apportionment."
+        },
+        {
+          "citation": "S.C. Code § 62-2-502",
+          "rule": "Will requires writing, testator signature, and two witnesses; holographic wills are NOT recognized."
+        },
+        {
+          "citation": "S.C. Code § 62-2-201",
+          "rule": "Surviving spouse elective share equals one-third of the decedent's probate estate."
+        },
+        {
+          "citation": "S.C. Code § 62-8-105 & § 62-8-109",
+          "rule": "South Carolina UPOAA requires execution with WILL formalities (two witnesses + notarization); POA MUST be recorded in the county Register of Deeds to be effective upon incapacity or for real estate."
+        },
+        {
+          "citation": "S.C. Code § 62-5-504 & § 44-77-40",
+          "rule": "Health Care POA requires two qualified witnesses; Declaration of a Desire for a Natural Death (Living Will) requires TWO witnesses AND notarization (with pregnancy suspension)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Hardee v. Hardee",
+          "citation": "355 S.C. 382, 585 S.E.2d 501 (2003)",
+          "holding": "Established South Carolina's three-prong prenup test: (1) free from fraud, duress, mistake, or nondisclosure; (2) not unconscionable; and (3) no changed facts/circumstances making enforcement unfair."
+        },
+        {
+          "caseName": "Stone v. Thompson",
+          "citation": "428 S.C. 79, 833 S.E.2d 266 (2019)",
+          "holding": "Prospectively abolished common-law marriage in South Carolina effective July 24, 2019 (pre-existing common-law marriages remain valid if proved by clear and convincing evidence)."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL SC POA TRAP: Under S.C. Code § 62-8-105 and § 62-8-109(c), a South Carolina Durable Financial POA requires BOTH two witnesses AND notarization AND must be RECORDED in the county clerk/register of deeds to remain valid during incapacity!",
+        "South Carolina's Living Will (S.C. Code § 44-77-40) strictly requires BOTH two qualified witnesses AND notarization, and is suspended during pregnancy.",
+        "Pre-July 24, 2019 common-law marriages remain valid under Stone v. Thompson—cohabitation agreements for long-term couples must address pre-2019 status."
+      ]
+    },
+    "SD": {
+      "summary": "South Dakota is an all-property equitable distribution state and a premier U.S. trust jurisdiction (perpetual dynasty trusts, no state income tax, DAPT protection) that adopted the UPAA (S.D.C.L. § 25-2-16 et seq.)—but uniquely PROHIBITS prenuptial waivers of spousal support/alimony (Sanford v. Sanford; S.D.C.L. § 25-2-18). Wills follow the UPC (two witnesses or holographic wills under § 29A-2-502/503) with a sliding-scale augmented-estate elective share up to 50%. South Dakota enacted the UPOAA in 2020 (S.D.C.L. ch. 59-12) and recognizes statutory Health Care POAs and Living Wills.",
+      "keyStatutes": [
+        {
+          "citation": "S.D.C.L. § 25-2-18",
+          "rule": "South Dakota UPAA deliberately OMITS spousal support from the permissible subjects of a premarital agreement—alimony waivers are VOID."
+        },
+        {
+          "citation": "S.D.C.L. § 29A-2-502 & § 29A-2-503",
+          "rule": "UPC will execution: two witnesses (or holographic will in testator's handwriting)."
+        },
+        {
+          "citation": "S.D.C.L. § 29A-2-202",
+          "rule": "UPC sliding-scale elective share up to 50% of the augmented estate based on length of marriage."
+        },
+        {
+          "citation": "S.D.C.L. § 59-12-4",
+          "rule": "South Dakota UPOAA (2020): notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "S.D.C.L. § 59-7-2.1 & § 34-12D-2",
+          "rule": "Health Care POA requires EITHER two adult witnesses OR notarization; Living Will requires two witnesses (notarization optional)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Sanford v. Sanford",
+          "citation": "2005 SD 34, 694 N.W.2d 283",
+          "holding": "Held that because South Dakota's legislature omitted spousal support from S.D.C.L. § 25-2-18, prenuptial agreements CANNOT waive or limit alimony in South Dakota (though severable property provisions remain valid)."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL SD PRENUP TRAP: Under S.D.C.L. § 25-2-18 and Sanford v. Sanford, any alimony/spousal support waiver in tpl-prenuptial-agreement is VOID in South Dakota (making a severability clause essential to save property terms).",
+        "South Dakota's trust statutes allow directed trusts, silent trusts, and no rule against perpetuities—verify governing-law and situs provisions carefully when drafting revocable trusts.",
+        "Under S.D.C.L. § 34-12D-10, a South Dakota Living Will cannot be given effect during pregnancy if the fetus is viable or could develop to live birth."
+      ]
+    },
+    "TN": {
+      "summary": "Tennessee is an equitable distribution state (with an optional Community Property Trust Act, T.C.A. § 35-17-101) that evaluates prenups under its own statutory standard (T.C.A. § 36-3-501: freely, knowledgeably, and in good faith without duress or undue influence) rather than the UPAA. Wills require two subscribing witnesses (or holographic wills proved by two handwriting witnesses under T.C.A. § 32-1-104/105), and surviving spouses receive a sliding-scale elective share (10% to 40% of net estate). Tennessee has NOT adopted the UPOAA (uses Uniform Durable POA Act, T.C.A. § 34-6-101) and uses a statutory Advance Directive for Health Care.",
+      "keyStatutes": [
+        {
+          "citation": "T.C.A. § 36-3-501",
+          "rule": "Antenuptial agreements are binding if entered into freely, knowledgeably, and in good faith without duress or undue influence (full financial disclosure required under Randolph)."
+        },
+        {
+          "citation": "T.C.A. § 32-1-104 & § 32-1-105",
+          "rule": "Attested will requires two witnesses signing in presence of testator AND each other; holographic wills valid if material provisions and signature are in testator's handwriting proved by two witnesses."
+        },
+        {
+          "citation": "T.C.A. § 31-4-101",
+          "rule": "Sliding-scale elective share of net probate estate: 10% (<3 yrs), 20% (3–6 yrs), 30% (6–9 yrs), 40% (9+ yrs)."
+        },
+        {
+          "citation": "T.C.A. § 34-6-102",
+          "rule": "Tennessee Durable POA requires express statutory durability language; notarization required for real estate and bank acceptance."
+        },
+        {
+          "citation": "T.C.A. § 68-11-1803",
+          "rule": "Advance Directive for Health Care requires EITHER two qualified adult witnesses OR notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Randolph v. Randolph",
+          "citation": "937 S.W.2d 815 (Tenn. 1996)",
+          "holding": "Held that 'knowledgeably' under T.C.A. § 36-3-501 requires the proponent of a prenup to prove full and fair disclosure of the nature, extent, and value of assets, or independent knowledge."
+        }
+      ],
+      "draftingTraps": [
+        "Under Randolph v. Randolph, a Tennessee prenup lacking full, fair asset valuation disclosures (or proof of independent knowledge) will be invalidated as not entered 'knowledgeably.'",
+        "Tennessee is NOT a UPOAA state: financial POAs must expressly state durability language under T.C.A. § 34-6-102 and enumerate gifting/trust powers.",
+        "Under T.C.A. § 34-6-302, Tennessee's Power of Attorney for Care of a Minor Child allows temporary delegation of medical and school authority to a caregiver via a specific statutory form."
+      ]
+    },
+    "TX": {
+      "summary": "Texas is a community property state (Tex. Const. art. XVI, § 15; Tex. Fam. Code § 3.002) that recognizes informal ('common-law') marriage and adopted the UPAA (Tex. Fam. Code ch. 4), making prenups exceptionally enforceable (Texas even allows waiving income from separate property that would otherwise become community property!). Wills require two credible witnesses (or wholly holographic wills under Tex. Est. Code § 251.051/052) with no elective share (protected by community property and constitutional homestead). Texas uses its own Statutory Durable POA (Tex. Est. Code ch. 752), separate Medical POA and Directive to Physicians (Tex. Health & Safety Code ch. 166), and a strict statutory Authorization Agreement for Nonparent Adult Caregiver (Tex. Fam. Code ch. 34).",
+      "keyStatutes": [
+        {
+          "citation": "Tex. Fam. Code § 4.001–4.006",
+          "rule": "Texas UPAA: premarital agreement unenforceable ONLY if involuntary OR unconscionable coupled with lack of fair disclosure and no written waiver (Texas does not require independent counsel)."
+        },
+        {
+          "citation": "Tex. Fam. Code § 3.002 & § 2.401",
+          "rule": "All property acquired during marriage—INCLUDING income/interest/dividends from separate property—is community property unless partitioned; Texas recognizes informal (common-law) marriage."
+        },
+        {
+          "citation": "Tex. Est. Code § 251.051 & § 251.052",
+          "rule": "Attested will requires two credible witnesses age 14+; wholly handwritten and signed holographic wills are valid; independent administration avoids supervised probate."
+        },
+        {
+          "citation": "Tex. Est. Code § 751.0021 & § 752.051",
+          "rule": "Texas Statutory Durable Financial POA requires notarization (no witnesses required); hot powers (gifting, trusts, beneficiary changes) require separate initialing/express grant."
+        },
+        {
+          "citation": "Tex. Health & Safety Code §§ 166.033, 166.164 & Tex. Fam. Code ch. 34",
+          "rule": "Separate statutory Directive to Physicians and Medical POA (notarization OR two witnesses; pregnancy bars withdrawal of life support); Tex. Fam. Code ch. 34 governs nonparent caregiver medical/travel consent with 10-day notice to non-signing parent."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Beck v. Beck",
+          "citation": "814 S.W.2d 745 (Tex. 1991)",
+          "holding": "Upheld the constitutionality of premarital agreements partitioning future income from separate property under the 1980 amendment to Tex. Const. art. XVI, § 15."
+        },
+        {
+          "caseName": "Sheshunoff v. Sheshunoff",
+          "citation": "172 S.W.3d 686 (Tex. App.—Austin 2005)",
+          "holding": "Strictly construed 'involuntariness' under Tex. Fam. Code § 4.006, emphasizing Texas's strong public policy favoring enforcement of marital property agreements."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL TEXAS COMMUNITY PROPERTY TRAP: In Texas, income, dividends, and interest generated by SEPARATE property during marriage automatically become COMMUNITY property unless expressly excluded in a prenup or partition agreement!",
+        "Texas recognizes informal (common-law) marriage (Tex. Fam. Code § 2.401), so unmarried cohabitants MUST include a written disclaimer of agreement to be married and never represent themselves as spouses.",
+        "For nonparent child care/medical consent, Tex. Fam. Code ch. 34 prescribes a specific statutory Authorization Agreement (and requires certified-mail notice within 10 days to a non-signing parent)."
+      ]
+    },
+    "UT": {
+      "summary": "Utah is an equitable distribution state that recognizes judicially validated unsolemnized ('common-law') marriage (Utah Code § 81-2-408, formerly § 30-1-4.5) and adopted the UPAA (Utah Code § 81-3-201 et seq., recodified from § 30-8-1 in 2024). Wills follow the UPC (two witnesses or holographic wills under Utah Code § 75-2-502) with a one-third augmented-estate elective share. Utah enacted the UPOAA (Utah Code § 75-9-101 et seq.) and the Advance Health Care Directive Act.",
+      "keyStatutes": [
+        {
+          "citation": "Utah Code § 81-3-201 et seq.",
+          "rule": "Utah Uniform Premarital Agreement Act (recodified Sept. 2024 from § 30-8-1): enforceable unless involuntary or fraudulent/unconscionable with inadequate financial disclosure."
+        },
+        {
+          "citation": "Utah Code § 75-2-502",
+          "rule": "UPC will execution: two witnesses within a reasonable time, or valid holographic will in testator's handwriting."
+        },
+        {
+          "citation": "Utah Code § 75-2-202",
+          "rule": "Surviving spouse elective share equals one-third of the augmented estate."
+        },
+        {
+          "citation": "Utah Code § 75-9-105",
+          "rule": "Utah UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "Utah Code § 75-2a-107",
+          "rule": "Utah Advance Health Care Directive requires Principal signature and ONE qualified adult witness (not agent, relative, heir, or provider)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Reese v. Reese",
+          "citation": "1999 UT 75, 984 P.2d 987",
+          "holding": "Held that prospective spouses owe a duty of good faith and honesty in negotiating premarital agreements, and addressed severability of invalid provisions."
+        }
+      ],
+      "draftingTraps": [
+        "Utah allows a partner to petition a court within one year after separation to establish a retroactive unsolemnized marriage (Utah Code § 81-2-408)—cohabitation agreements must expressly negate mutual consent to marry.",
+        "Under Utah Code § 75-5-103, informal parental delegation of care/medical powers over a minor child via POA is strictly capped at six months.",
+        "Utah's Advance Health Care Directive statute disqualifies relatives, heirs, and healthcare providers from serving as the required witness."
+      ]
+    },
+    "VA": {
+      "summary": "Virginia is an equitable distribution state that adopted the UPAA (Va. Code § 20-147 et seq.)—notably enforcing prenups strictly unless involuntary OR unconscionable coupled with lack of fair disclosure AND no written waiver (Sims v. Sims). Wills require two competent witnesses (or wholly holographic wills proved by two disinterested witnesses under Va. Code § 64.2-403), and since 2017 surviving spouses receive a UPC-style sliding-scale augmented-estate elective share up to 50% (Va. Code § 64.2-308.3). Virginia enacted the UPOAA (Va. Code § 64.2-1600 et seq.) and the Health Care Decisions Act.",
+      "keyStatutes": [
+        {
+          "citation": "Va. Code § 20-151",
+          "rule": "Virginia Premarital Agreement Act (UPAA): unenforceable ONLY if involuntary OR unconscionable when executed AND lacking fair disclosure without written waiver."
+        },
+        {
+          "citation": "Va. Code § 64.2-403",
+          "rule": "Attested will requires two competent witnesses present together; wholly holographic wills valid if proved by two disinterested witnesses."
+        },
+        {
+          "citation": "Va. Code § 64.2-308.3",
+          "rule": "Modernized UPC sliding-scale elective share (effective 2017): up to 50% of the marital-property portion of the augmented estate."
+        },
+        {
+          "citation": "Va. Code § 64.2-1603",
+          "rule": "Virginia UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "Va. Code § 54.1-2983",
+          "rule": "Virginia Advance Medical Directive requires TWO adult witnesses (notarization alone does not substitute for two witnesses)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Sims v. Sims",
+          "citation": "55 Va. App. 340, 687 S.E.2d 340 (2009)",
+          "holding": "Strictly applied Va. Code § 20-151's high clear-and-convincing burden to set aside a marital agreement, confirming that both unconscionability and lack of disclosure/waiver must be proved."
+        },
+        {
+          "caseName": "Galloway v. Galloway",
+          "citation": "47 Va. App. 83, 622 S.E.2d 267 (2005)",
+          "holding": "Clarified unconscionability and disclosure standards under Virginia's Premarital Agreement Act."
+        }
+      ],
+      "draftingTraps": [
+        "Under Va. Code § 20-109(C), once a Marital Settlement Agreement is incorporated into a Virginia divorce decree, courts CANNOT modify spousal support or property terms contrary to the agreement—making precision in tpl-divorce-marital-settlement irreversible.",
+        "Virginia Advance Medical Directives strictly require TWO adult witnesses under Va. Code § 54.1-2983—notarization does NOT replace witnesses.",
+        "Virginia does not recognize common-law marriage or implied palimony claims, so unmarried cohabitants must rely on explicit written contracts and joint titles."
+      ]
+    },
+    "VT": {
+      "summary": "Vermont is an all-property equitable distribution state (15 V.S.A. § 751) that evaluates prenups under common-law fairness and unconscionability at BOTH execution and divorce (Bassler v. Bassler) rather than the UPAA. Wills require two credible witnesses (reduced from three in 2006 under 14 V.S.A. § 5; NO holographic wills), and surviving spouses receive an elective share of one-half of the net estate (if no issue) or one-third (if issue). Vermont uses its own Power of Attorney statute (14 V.S.A. § 3501 et seq., requiring ONE witness AND notarization) and a statutory Advance Directive.",
+      "keyStatutes": [
+        {
+          "citation": "15 V.S.A. § 751",
+          "rule": "All-property equitable distribution: all property owned by either or both spouses (including premarital/inherited) is subject to equitable division absent a valid prenup."
+        },
+        {
+          "citation": "14 V.S.A. § 5",
+          "rule": "Will must be in writing, signed by testator, and attested and subscribed by TWO or more credible witnesses in the presence of testator and each other (reduced from 3 in 2006); no holographic wills."
+        },
+        {
+          "citation": "14 V.S.A. § 319",
+          "rule": "Surviving spouse may waive will and take statutory share (one-third or one-half of personal/real estate depending on surviving issue)."
+        },
+        {
+          "citation": "14 V.S.A. § 3503",
+          "rule": "Vermont financial POA MUST be signed by Principal in the presence of ONE adult witness AND acknowledged before a notary public (plus Agent must sign before acting)."
+        },
+        {
+          "citation": "18 V.S.A. § 9703",
+          "rule": "Vermont Advance Directive requires TWO adult witnesses (not agent, spouse, heir, or provider)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Bassler v. Bassler",
+          "citation": "156 Vt. 353, 593 A.2d 82 (1991)",
+          "holding": "Held that Vermont courts may refuse to enforce a prenuptial agreement that would leave a spouse a public charge or close to it at the time of divorce, applying a 'second-look' unconscionability review."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL VT POA TRAP: Under 14 V.S.A. § 3503, a Vermont financial POA requires BOTH one witness AND notarization (notarization alone is invalid), AND under § 3505 the Agent must sign the POA affirming fiduciary duties before exercising authority.",
+        "Under Bassler v. Bassler, Vermont courts scrutinize prenups at divorce and will override harsh waivers that leave a spouse unable to support themselves.",
+        "Vermont imposes a state estate tax ($5 million exemption), requiring careful tax-apportionment drafting in wills."
+      ]
+    },
+    "WA": {
+      "summary": "Washington is a community property state (RCW § 26.16.030) that rejects the UPAA and enforces prenuptial agreements under a strict two-prong substantive-fairness OR procedural-fairness test (In re Marriage of Bernard), AND applies a unique 'Committed Intimate Relationship' (CIR) doctrine granting unmarried cohabitants community-property-like equitable distribution upon separation (Connell v. Francisco). Wills require two competent witnesses (RCW § 11.12.020; NO holographic wills; electronic wills allowed under RCW § 11.12.400) with no traditional elective share due to community property. Washington enacted the UPOAA (RCW ch. 11.125, requiring express durability language and notarization OR two witnesses) and recognizes Healthcare POAs and Health Care Directives.",
+      "keyStatutes": [
+        {
+          "citation": "RCW § 26.16.030 & § 26.16.120",
+          "rule": "All property acquired during marriage is community property; spouses may execute a statutory Community Property Agreement converting all assets to community property with automatic survivorship."
+        },
+        {
+          "citation": "RCW § 11.12.020 & § 11.12.400",
+          "rule": "Will requires two competent witnesses (or statutory electronic will); holographic wills executed in Washington are INVALID."
+        },
+        {
+          "citation": "RCW § 11.125.050 & § 11.125.040",
+          "rule": "Washington UPOAA: requires Principal signature plus EITHER notarization OR two disinterested witnesses; UNLIKE standard UPOAA, a WA POA is NOT durable unless it expressly states durability!"
+        },
+        {
+          "citation": "RCW § 70.122.030",
+          "rule": "Health Care Directive (Living Will) requires TWO disinterested adult witnesses (not relatives, heirs, or providers); Health Care POA allows witnesses OR notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "In re Marriage of Bernard",
+          "citation": "165 Wn.2d 895, 204 P.3d 907 (2009)",
+          "holding": "Invalidated a prenuptial agreement under Washington's two-prong Matson/Bernard test where the agreement was substantively unfair AND procedurally unfair (presented days before the wedding with inadequate time for independent counsel review)."
+        },
+        {
+          "caseName": "Connell v. Francisco",
+          "citation": "127 Wn.2d 339, 898 P.2d 831 (1995)",
+          "holding": "Established Washington's Committed Intimate Relationship (CIR) doctrine: upon dissolution of a stable, marriage-like unmarried relationship, property that would have been community property is subject to just and equitable distribution."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL WA COHABITATION TRAP: Under Connell v. Francisco, unmarried couples in a Committed Intimate Relationship accumulate community-like property automatically unless they execute a fair, voluntary written cohabitation agreement with full financial disclosure.",
+        "CRITICAL WA UPOAA VARIATION: Unlike the model UPOAA, RCW § 11.125.040 makes a Washington financial POA NON-DURABLE by default unless it explicitly contains durability language!",
+        "Washington imposes a state estate tax ($2.193M+ exemption, highest top rate in the U.S. at 20%), making residuary tax-apportionment clauses in wills high-risk."
+      ]
+    },
+    "WI": {
+      "summary": "Wisconsin is the ONLY state to adopt the Uniform Marital Property Act (UMPA, Wis. Stat. ch. 766), creating a statutory community-property-equivalent ('marital property') regime with unique Marital Property Agreements (which can even include 'Washington Will' non-probate transfer provisions under § 766.58(3)(f)). Prenuptial agreements are strictly scrutinized for procedural AND substantive fairness at BOTH execution and divorce (Button v. Button; Wis. Stat. § 767.61(3)(L)). Wills require two witnesses (Wis. Stat. § 853.03; no holographic wills), Wisconsin enacted the UPOAA (Wis. Stat. ch. 244), and Wisconsin mandates strict statutory Power of Attorney for Health Care forms (Wis. Stat. ch. 155).",
+      "keyStatutes": [
+        {
+          "citation": "Wis. Stat. § 766.58 & § 767.61(3)(L)",
+          "rule": "Marital Property Agreements (prenups/postnups) are enforceable unless inequitable—courts evaluate procedural and substantive fairness at execution AND divorce under Button v. Button."
+        },
+        {
+          "citation": "Wis. Stat. § 766.31",
+          "rule": "Wisconsin Marital Property Act (UMPA): all property of spouses is presumed marital property (including income from individual property unless excluded by a Marital Property Agreement!)."
+        },
+        {
+          "citation": "Wis. Stat. § 853.03",
+          "rule": "Will requires writing, testator signature, and two witnesses signing within a reasonable time; holographic wills are NOT valid."
+        },
+        {
+          "citation": "Wis. Stat. § 244.05",
+          "rule": "Wisconsin UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "Wis. Stat. § 155.05 & § 155.30",
+          "rule": "Power of Attorney for Health Care requires TWO disinterested adult witnesses (not relatives, heirs, or providers), mandatory statutory Notice, and express check-box authority for nursing home admission or feeding tubes."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Button v. Button",
+          "citation": "131 Wis. 2d 84, 388 N.W.2d 546 (1986)",
+          "holding": "Landmark Wisconsin Supreme Court decision requiring a marital property agreement to satisfy three fairness prongs: (1) fair and reasonable financial disclosure, (2) voluntary and free execution, AND (3) substantive fairness at both execution and divorce."
+        },
+        {
+          "caseName": "Watts v. Watts",
+          "citation": "137 Wis. 2d 506, 405 N.W.2d 303 (1987)",
+          "holding": "Held that unmarried cohabitants may bring express/implied contract, unjust enrichment, and partition claims for property accumulated during the relationship."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL WI MARITAL PROPERTY TRAP: Like Texas/Idaho, under Wis. Stat. § 766.31(4), income earned from INDIVIDUAL (separate) property during marriage is MARITAL property unless excluded by a Marital Property Agreement or unilateral statement!",
+        "Under Wis. Stat. § 155.20(2), a Wisconsin Healthcare Agent CANNOT admit the principal to a nursing home or withdraw a feeding tube unless the Principal expressly authorizes those specific powers in the statutory Healthcare POA.",
+        "Under Button v. Button, a Wisconsin prenup that becomes substantively unfair due to unforeseen circumstances at divorce can be set aside even if fair when signed."
+      ]
+    },
+    "WV": {
+      "summary": "West Virginia is an equitable distribution state that evaluates prenups under common-law fairness, full disclosure, and independent-counsel opportunity standards (Gant v. Gant) rather than the UPAA. Wills require two competent witnesses (or wholly holographic wills under W. Va. Code § 41-1-3), and surviving spouses receive a UPC-style sliding-scale augmented-estate elective share up to 50% (W. Va. Code § 42-3-1). West Virginia enacted the UPOAA (W. Va. Code ch. 39B) and requires BOTH two witnesses AND notarization for Medical Powers of Attorney and Living Wills.",
+      "keyStatutes": [
+        {
+          "citation": "W. Va. Code § 48-1-203",
+          "rule": "Defines antenuptial agreements; enforced under Gant v. Gant's presumption of validity absent fraud, duress, nondisclosure, or unconscionability."
+        },
+        {
+          "citation": "W. Va. Code § 41-1-3",
+          "rule": "Attested will requires two competent witnesses present at the same time; wholly handwritten and signed holographic wills are also valid."
+        },
+        {
+          "citation": "W. Va. Code § 42-3-1",
+          "rule": "Surviving spouse sliding-scale elective share ranging from 3% (<1 yr) to 50% (15+ yrs) of the augmented estate."
+        },
+        {
+          "citation": "W. Va. Code § 39B-1-105",
+          "rule": "West Virginia UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "W. Va. Code § 16-30-4",
+          "rule": "BOTH West Virginia Medical Power of Attorney and Living Will strictly require TWO qualified adult witnesses AND notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Gant v. Gant",
+          "citation": "174 W. Va. 740, 329 S.E.2d 106 (1985)",
+          "holding": "Landmark West Virginia ruling holding that prenuptial agreements are presumptively valid if entered into without fraud, duress, or coercion, with full disclosure and meaningful opportunity to consult independent counsel."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL WV HEALTHCARE TRAP: Under W. Va. Code § 16-30-4, BOTH a Medical POA and a Living Will require TWO qualified witnesses AND a notary public—witnesses alone or notarization alone is invalid.",
+        "Under Gant v. Gant, failure to give the less-wealthy spouse meaningful time and opportunity to consult independent counsel is the leading cause of prenup invalidation in West Virginia.",
+        "West Virginia's augmented-estate elective share reaches revocable trusts and non-probate transfers—requiring a valid spousal waiver to disinherit."
+      ]
+    },
+    "WY": {
+      "summary": "Wyoming is an equitable distribution state (and a leading low-tax trust jurisdiction with DAPTs and private family trust companies) that evaluates prenups under common-law fairness and disclosure standards (Laird v. Laird) rather than the UPAA. Wills require two competent witnesses (or wholly holographic wills under Wyo. Stat. § 2-6-112/113), and surviving spouses receive an elective share of one-half (if no issue of decedent) or one-fourth (if issue of decedent who are not issue of the surviving spouse). Wyoming enacted the UPOAA (Wyo. Stat. § 3-9-101 et seq.) and the Wyoming Health Care Decisions Act.",
+      "keyStatutes": [
+        {
+          "citation": "Wyo. Stat. § 20-2-114",
+          "rule": "Equitable disposition of property in divorce; courts enforce valid antenuptial agreements absent fraud, duress, or nondisclosure."
+        },
+        {
+          "citation": "Wyo. Stat. § 2-6-112 & § 2-6-113",
+          "rule": "Attested will requires two competent witnesses; holographic wills entirely in testator's handwriting and signed are valid."
+        },
+        {
+          "citation": "Wyo. Stat. § 2-5-101",
+          "rule": "Surviving spouse elective share equals one-half of estate subject to disposition (or one-fourth if decedent leaves surviving issue who are not issue of the surviving spouse)."
+        },
+        {
+          "citation": "Wyo. Stat. § 3-9-105",
+          "rule": "Wyoming UPOAA: notarized financial POA is durable by default; hot powers require express grant."
+        },
+        {
+          "citation": "Wyo. Stat. § 35-22-403",
+          "rule": "Wyoming Advance Health Care Directive requires EITHER two qualified adult witnesses OR notarization."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Laird v. Laird",
+          "citation": "597 P.2d 463 (Wyo. 1979)",
+          "holding": "Established that antenuptial agreements are favored in Wyoming and will be enforced as written if freely entered into without fraud, duress, or concealment of assets."
+        }
+      ],
+      "draftingTraps": [
+        "Wyoming's blended-family elective share drops from one-half to one-fourth when the decedent leaves children from a prior relationship (Wyo. Stat. § 2-5-101)—requiring careful coordination in wills and prenups.",
+        "Under Wyo. Stat. § 3-2-104, informal parental delegation of powers over a minor child via POA is capped at one year.",
+        "Wyoming's Uniform Trust Code and DAPT statutes (Wyo. Stat. § 4-10-510) provide strong creditor protection for qualified spendthrift trusts, making governing-law selection important."
+      ]
+    }
+  },
+  "templateSpotlights": {
+    "tpl-prenuptial-agreement": {
+      "CA": {
+        "summary": "California imposes the strictest statutory procedural gauntlet in the U.S. for prenuptial agreements under Cal. Fam. Code §§ 1612(c) and 1615(c). Both parties must receive the final agreement at least 7 calendar days before signing (even if represented by counsel, post-2020 AB 1380), and any waiver of spousal support is void per se unless the waiving party had independent legal counsel at execution.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Fam. Code § 1615(c)(2)(B)",
+            "rule": "Mandatory 7-calendar-day waiting period between presentation of final agreement and signing applies to all post-Jan. 1, 2020 prenups, even when represented by counsel."
+          },
+          {
+            "citation": "Cal. Fam. Code § 1612(c)",
+            "rule": "Any spousal support limitation or waiver is unenforceable if the party against whom enforcement is sought was not represented by independent counsel at signing, or if unconscionable at enforcement."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "In re Marriage of Bonds",
+            "citation": "24 Cal. 4th 1, 99 Cal. Rptr. 2d 252, 6 P.3d 739 (2000)",
+            "holding": "Prompted the California Legislature to enact Cal. Fam. Code § 1615(c)'s bright-line 7-day waiting period and independent-counsel safeguards."
+          },
+          {
+            "caseName": "In re Marriage of Pendleton",
+            "citation": "24 Cal. 4th 39, 99 Cal. Rptr. 2d 278, 5 P.3d 839 (2000)",
+            "holding": "Held that spousal support waivers in premarital agreements are not per se against public policy when executed voluntarily with independent counsel."
+          }
+        ],
+        "draftingTraps": [
+          "Presenting a revised final draft within 7 calendar days of signing—even a minor edit—resets the 7-day clock under Cal. Fam. Code § 1615(c)(2)(B) and can void the entire prenup.",
+          "Unrepresented parties MUST sign a separate express written Waiver of Independent Counsel AND receive a written explanation of waived rights in their proficient language (§ 1615(c)(3)).",
+          "Prenuptial waivers cannot waive ERISA retirement plan survivor benefits—include a post-marriage covenant to execute plan-specific spousal waivers."
+        ]
+      },
+      "NY": {
+        "summary": "New York enforces prenuptial agreements broadly under N.Y. Dom. Rel. Law § 236(B)(3) without requiring independent counsel, but enforces a ruthless bright-line execution formality: the agreement MUST be acknowledged in the exact statutory form required to entitle a real estate deed to be recorded (N.Y. Real Prop. Law § 309-a).",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Dom. Rel. Law § 236(B)(3)",
+            "rule": "Prenuptial agreement is unenforceable unless in writing, subscribed by the parties, and acknowledged or proven in the exact manner required to record a deed."
+          },
+          {
+            "citation": "N.Y. Real Prop. Law § 309-a",
+            "rule": "Prescribes the mandatory statutory uniform certificate of acknowledgment wording required on NY deeds and prenups."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Matisoff v. Dobi",
+            "citation": "90 N.Y.2d 127, 681 N.E.2d 376 (1997)",
+            "holding": "Invalidated an unacknowledged marital agreement despite undisputed voluntary execution, establishing New York's bright-line acknowledgment rule."
+          }
+        ],
+        "draftingTraps": [
+          "Using a generic multi-state notary jurat instead of New York's verbatim RPL § 309-a acknowledgment block renders the prenup void under Matisoff v. Dobi.",
+          "Maintenance (spousal support) waivers must be 'fair and reasonable at the time of the making of the agreement and not unconscionable at the time of entry of final judgment' (DRL § 236(B)(3)(3)).",
+          "Any subsequent amendment or revocation of a New York prenup must ALSO be acknowledged in RPL § 309-a deed form."
+        ]
+      },
+      "PA": {
+        "summary": "Pennsylvania is one of the most strictly contract-enforcing prenup jurisdictions in the country under Simeone v. Simeone and 23 Pa. C.S. § 3106: courts refuse to evaluate whether a prenup is substantively 'fair' or 'reasonable,' focusing exclusively on voluntariness and full and fair financial disclosure (or an explicit written waiver of disclosure).",
+        "keyStatutes": [
+          {
+            "citation": "23 Pa. C.S. § 3106",
+            "rule": "Prenuptial agreement is enforceable unless the challenger proves by clear and convincing evidence either involuntariness OR lack of full and fair financial disclosure without written waiver."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Simeone v. Simeone",
+            "citation": "525 Pa. 392, 581 A.2d 162 (1990)",
+            "holding": "Abandoned paternalistic fairness review and held that prenuptial agreements are binding contracts enforceable regardless of substantive reasonableness if full financial disclosure was made."
+          }
+        ],
+        "draftingTraps": [
+          "Attaching comprehensive asset/liability valuation schedules (or obtaining a clear, explicit written waiver of further disclosure) is the single make-or-break element under 23 Pa. C.S. § 3106.",
+          "A vague recital stating 'each party knows the other's general wealth' without itemized values invites challenge if the challenger did not sign an express disclosure waiver."
+        ]
+      },
+      "MA": {
+        "summary": "Massachusetts rejects the UPAA and applies the demanding two-stage DeMatteo test to every prenuptial agreement: (1) fair and reasonable with full financial disclosure at execution, AND (2) a mandatory 'second look' at the time of divorce to ensure enforcement is not unconscionable.",
+        "keyStatutes": [
+          {
+            "citation": "M.G.L. c. 209, § 25",
+            "rule": "Authorizes antenuptial contracts, subject to judicial two-stage fairness and conscionability scrutiny."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "DeMatteo v. DeMatteo",
+            "citation": "436 Mass. 18, 762 N.E.2d 797 (2002)",
+            "holding": "Confirmed that Massachusetts courts must take a 'second look' at divorce and refuse enforcement if a prenup leaves a contesting spouse without sufficient property, maintenance, or employment to support themselves."
+          }
+        ],
+        "draftingTraps": [
+          "Drafting an absolute 'walk away with zero property and zero alimony' clause risks partial or total invalidation on Massachusetts's 'second look' if a long marriage leaves a severe economic disparity.",
+          "Independent legal counsel and detailed itemized asset schedules are virtually mandatory in Massachusetts practice to satisfy DeMatteo's first-look procedural fairness."
+        ]
+      },
+      "TX": {
+        "summary": "Texas strongly favors prenuptial agreements under the Texas UPAA (Tex. Fam. Code ch. 4) and Tex. Const. art. XVI, § 15, allowing couples to opt out of community property AND—critically—prevent income, interest, and dividends earned from separate property during marriage from automatically becoming community property.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Fam. Code § 4.006",
+            "rule": "Prenup is unenforceable ONLY if involuntary OR unconscionable coupled with lack of fair disclosure and no written waiver of disclosure."
+          },
+          {
+            "citation": "Tex. Const. art. XVI, § 15",
+            "rule": "Expressly authorizes prospective spouses to partition or exchange community property and future income from separate property."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Beck v. Beck",
+            "citation": "814 S.W.2d 745 (Tex. 1991)",
+            "holding": "Upheld premarital agreements declaring that future income generated by separate property remains separate property."
+          },
+          {
+            "caseName": "Sheshunoff v. Sheshunoff",
+            "citation": "172 S.W.3d 686 (Tex. App.—Austin 2005)",
+            "holding": "Enforced Texas's high threshold for proving involuntariness under Tex. Fam. Code § 4.006."
+          }
+        ],
+        "draftingTraps": [
+          "Failing to expressly classify 'income, rents, dividends, and interest from separate property' as separate property leaves all investment yields falling into Texas community property by default.",
+          "Include an express written Waiver of Further Disclosure under Tex. Fam. Code § 4.006(a)(2)(B) alongside Schedule A/B disclosures to insulate the agreement from unconscionability challenges."
+        ]
+      }
+    },
+    "tpl-cohabitation-agreement": {
+      "CA": {
+        "summary": "California is the birthplace of the modern cohabitation contract doctrine (Marvin v. Marvin), enforcing both express written and implied-in-fact property/support agreements between unmarried partners so long as sexual services are not an inseparable part of the consideration.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Fam. Code § 297",
+            "rule": "California Registered Domestic Partners receive full community property and spousal support rights—distinct from unregistered cohabitants governed by Marvin."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Marvin v. Marvin",
+            "citation": "18 Cal. 3d 660, 134 Cal. Rptr. 815, 557 P.2d 106 (1976)",
+            "holding": "Established that unmarried cohabitants may enter enforceable express or implied contracts governing property and support, excluding contracts explicitly resting on meretricious sexual services."
+          }
+        ],
+        "draftingTraps": [
+          "Without a written Marvin opt-out agreement, a departing California partner can sue for implied-in-fact property pooling or lifetime support based on oral statements.",
+          "Once a cohabiting partner has lived in a California home for 30+ days, self-help eviction is illegal—Section 7's vacate-notice clause must be enforced through formal unlawful detainer if contested."
+        ]
+      },
+      "IL": {
+        "summary": "Illinois is the nation's most hostile jurisdiction to unmarried cohabitation property claims under Hewitt v. Hewitt and Blumenthal v. Brewer, refusing to enforce marriage-like property or support claims unless grounded in an independent economic basis wholly distinct from the romantic/cohabiting relationship.",
+        "keyStatutes": [
+          {
+            "citation": "750 ILCS 5/214",
+            "rule": "Illinois strictly abolished common-law marriage; statutory marriage is the exclusive gateway to marital property rights."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Blumenthal v. Brewer",
+            "citation": "2016 IL 118781, 69 N.E.3d 834",
+            "holding": "Reaffirmed Hewitt v. Hewitt (77 Ill. 2d 49 (1979)), barring unmarried cohabitants from asserting equitable property claims arising out of a marriage-like relationship absent independent economic consideration."
+          }
+        ],
+        "draftingTraps": [
+          "Drafting a cohabitation agreement in Illinois that frames property sharing 'in consideration of cohabitation' invites total invalidation under Blumenthal—frame shared assets strictly as independent joint-venture/co-ownership contracts backed by cash/equity contributions.",
+          "Always record both partners' exact ownership percentages directly on deeds and bank titles rather than relying on an unrecorded cohabitation contract."
+        ]
+      },
+      "WA": {
+        "summary": "Washington applies the Committed Intimate Relationship (CIR) doctrine (Connell v. Francisco), which automatically subjects property acquired during a stable, marriage-like unmarried relationship to community-property-like equitable distribution unless the partners execute a valid written opt-out agreement.",
+        "keyStatutes": [
+          {
+            "citation": "RCW § 26.60.010",
+            "rule": "Washington state-registered domestic partnerships (available where at least one partner is age 62+) confer statutory community property rights."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Connell v. Francisco",
+            "citation": "127 Wn.2d 339, 898 P.2d 831 (1995)",
+            "holding": "Held that property acquired during a Committed Intimate Relationship that would have been community property if married is presumed jointly owned and subject to equitable division upon separation."
+          }
+        ],
+        "draftingTraps": [
+          "To reliably opt out of Washington's CIR presumption, a cohabitation agreement should mirror prenup procedural safeguards: full financial disclosure schedules, fair terms, and independent legal counsel.",
+          "Generic Section 8 boilerplate disclaiming common-law marriage does NOT automatically defeat a CIR claim unless the partners expressly waive equitable CIR property rights with informed consent."
+        ]
+      },
+      "NJ": {
+        "summary": "New Jersey enforces a strict 2010 Statute of Frauds amendment (N.J.S.A. § 25:1-5(h)) that renders ANY promise of support ('palimony') between unmarried cohabitants completely void unless it is in writing AND executed with the independent advice of legal counsel for both parties.",
+        "keyStatutes": [
+          {
+            "citation": "N.J.S.A. § 25:1-5(h)",
+            "rule": "A promise by one party to a non-marital personal relationship to provide support or other consideration for the other party is unenforceable unless in writing AND made with the independent advice of counsel for both parties."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Maeker v. Ross",
+            "citation": "219 N.J. 565, 99 A.3d 795 (2014)",
+            "holding": "Confirmed that N.J.S.A. § 25:1-5(h)'s dual writing and independent-counsel mandate strictly bars all post-January 18, 2010 oral or unrepresented palimony claims."
+          }
+        ],
+        "draftingTraps": [
+          "If unmarried partners in New Jersey intend to include ANY post-separation financial support or buyout support obligation, both partners MUST retain independent New Jersey attorneys and attach attorney certifications.",
+          "Even for pure property-sharing agreements, clearly distinguish co-owned asset equity from 'support' to avoid N.J.S.A. § 25:1-5(h) challenges."
+        ]
+      }
+    },
+    "tpl-divorce-marital-settlement": {
+      "CA": {
+        "summary": "California requires mandatory statutory Preliminary Declarations of Disclosure (non-waivable) and Final Declarations of Disclosure (waivable only via strict statutory stipulation) before any family court will enter a divorce judgment incorporating a Marital Settlement Agreement.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Fam. Code §§ 2104–2105",
+            "rule": "Preliminary Declarations of Disclosure (FL-140/FL-142/FL-150) CANNOT be waived; Final Declarations may be waived only by an explicit statutory stipulation confirming full disclosure."
+          },
+          {
+            "citation": "Cal. Fam. Code § 4336",
+            "rule": "In marriages of long duration (presumed 10+ years), the court retains indefinite jurisdiction over spousal support unless the MSA contains an express, unambiguous written termination/waiver."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "In re Marriage of Brewer & Federici",
+            "citation": "93 Cal. App. 4th 1334, 113 Cal. Rptr. 2d 849 (2001)",
+            "holding": "Set aside a Marital Settlement Agreement where a spouse failed to satisfy California's strict fiduciary duty of full and accurate financial disclosure under Cal. Fam. Code §§ 2100–2105."
+          }
+        ],
+        "draftingTraps": [
+          "Generic Section 2 disclosure recitals are insufficient in California—the MSA must reference service of Judicial Council forms FL-140, FL-142, and FL-150 and include a compliant § 2105(d) FDD waiver if waiving final disclosures.",
+          "For 10+ year marriages, explicitly invoke Cal. Fam. Code § 4336 and state that the court's jurisdiction to award spousal support is permanently terminated."
+        ]
+      },
+      "NY": {
+        "summary": "Under N.Y. Dom. Rel. Law § 236(B)(3), a New York Marital Settlement (Stipulation of Settlement) Agreement is unenforceable unless acknowledged in the exact statutory form required to record a deed, and drafters must explicitly specify whether the agreement 'incorporates but does not merge' (survives) into the Judgment of Divorce.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Dom. Rel. Law § 236(B)(3)",
+            "rule": "Marital settlement agreements must be subscribed and acknowledged in exact N.Y. Real Property Law § 309-a deed form."
+          },
+          {
+            "citation": "N.Y. Dom. Rel. Law § 236(B)(9)(b)",
+            "rule": "Where a settlement agreement is incorporated without merger (survives), maintenance terms cannot be modified absent 'extreme hardship' unless the agreement provides otherwise."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Matisoff v. Dobi",
+            "citation": "90 N.Y.2d 127, 681 N.E.2d 376 (1997)",
+            "holding": "Strict deed-form acknowledgment under DRL § 236(B)(3) is an absolute prerequisite to enforceability of marital agreements."
+          }
+        ],
+        "draftingTraps": [
+          "Section 9 of tpl-divorce-marital-settlement omits explicit 'incorporated but NOT merged (survival)' language—in New York, merger destroys independent contract enforcement remedies.",
+          "Must include New York's statutory Child Support Standards Act (CSSA, DRL § 240(1-b)(h)) opt-out recitals whenever minor children exist, or the child support section is void."
+        ]
+      }
+    },
+    "tpl-last-will-testament": {
+      "LA": {
+        "summary": "Louisiana is the ONLY Civil Code state in the U.S.: standard two-witness wills with a separate self-proving affidavit (like tpl-last-will-testament) are ABSOLUTELY NULL under La. Civ. Code art. 1577, and Louisiana's forced heirship statute (art. 1493) prevents disinheriting children age 23 or younger or permanently disabled.",
+        "keyStatutes": [
+          {
+            "citation": "La. Civ. Code art. 1577",
+            "rule": "Notarial Testament requires the testator to sign at the end AND on every separate page in the presence of a notary AND two witnesses, accompanied by a specific statutory attestation clause."
+          },
+          {
+            "citation": "La. Civ. Code art. 1493",
+            "rule": "Forced heirs (children ≤ 23 or permanently incapable of self-care) are guaranteed a statutory forced portion (25% for one, 50% for two or more)."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Succession of Liner",
+            "citation": "320 So. 3d 1133 (La. 2021)",
+            "holding": "Clarified substantial-similarity review for attestation clauses while reaffirming that omitting mandatory art. 1577 execution steps (such as signing each page) renders a will absolutely null."
+          }
+        ],
+        "draftingTraps": [
+          "NEVER use a generic two-witness common-law will template for a Louisiana domiciliary—it will be rejected by Louisiana probate courts as absolutely null.",
+          "Include a Louisiana Usufruct to Surviving Spouse (La. Civ. Code art. 890 / art. 1499) if leaving assets to a spouse while forced heirs exist."
+        ]
+      },
+      "FL": {
+        "summary": "Florida strictly requires two subscribing witnesses signing in the presence of the testator AND each other (Fla. Stat. § 732.502), never recognizes holographic wills, and enforces constitutional Homestead devise restrictions (Fla. Const. art. X, § 4(c)) that invalidate wills leaving a primary residence to someone other than a surviving spouse or minor child.",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. § 732.502",
+            "rule": "Will must be signed at the end by testator in the presence of two witnesses who sign in the presence of testator AND each other; holographic wills are invalid even if valid where signed if not witnessed."
+          },
+          {
+            "citation": "Fla. Const. art. X, § 4(c)",
+            "rule": "Homestead may NOT be devised if survived by a spouse or minor child (except outright to spouse if no minor child) unless spouse signed a valid homestead waiver."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "In re Estate of Olson",
+            "citation": "181 So. 2d 642 (Fla. 1966)",
+            "holding": "Enforced strict compliance with Florida's statutory execution and witnessing requirements for wills."
+          }
+        ],
+        "draftingTraps": [
+          "Florida restricts who may serve as Personal Representative (Executor): under Fla. Stat. § 733.304, a non-resident of Florida CANNOT serve as Executor unless they are a close blood/adoptive/marital relative!",
+          "Attempting to devise a Florida Homestead into a trust or to children when a surviving spouse exists (without a written spousal homestead waiver) triggers an invalid devise and statutory life estate / 50% TIC election."
+        ]
+      },
+      "NY": {
+        "summary": "New York enforces strict compliance with EPTL § 3-2.1 (no harmless-error doctrine!): the testator must sign at the end, publish (declare) the document as their will to two attesting witnesses who sign within 30 days and write their residence addresses, and any omitted spouse may claim a one-third/$50,000 net-estate elective share.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. EPTL § 3-2.1",
+            "rule": "Strict statutory execution ceremony: signature at end, publication to two witnesses, witness signatures within 30 days with residence addresses."
+          },
+          {
+            "citation": "N.Y. EPTL § 5-1.1-A",
+            "rule": "Surviving spouse elective share equals greater of $50,000 or one-third of net estate including testamentary substitutes."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Matter of Snide",
+            "citation": "52 N.Y.2d 193, 418 N.E.2d 656 (1981)",
+            "holding": "Reaffirmed New York's strict adherence to EPTL § 3-2.1 formalities while permitting rare equitable reformation when spouses accidentally signed each other's identical reciprocal wills."
+          }
+        ],
+        "draftingTraps": [
+          "New York has NO harmless-error statute for wills—failing to sign at the very end or failing to formally 'publish' the will to the witnesses invalidates the entire instrument.",
+          "Under N.Y. EPTL § 3-3.2, an attesting witness who is also a beneficiary forfeits their bequest (unless at least two other disinterested witnesses also signed)."
+        ]
+      },
+      "CA": {
+        "summary": "California allows both attested two-witness wills (with a statutory harmless-error cure under Prob. Code § 6110(c)(2)) and holographic wills (§ 6111), and protects spouses and children through community property and strict omitted-spouse/omitted-child statutory share rules (§§ 21610, 21620).",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Prob. Code § 6110",
+            "rule": "Two witnesses required; court may excuse execution defects if clear and convincing evidence proves testator intended the document as a will."
+          },
+          {
+            "citation": "Cal. Prob. Code §§ 21610 & 21620",
+            "rule": "Spouse married or child born/adopted AFTER will execution receives an intestate share unless the will expressly evidences intentional omission."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Estate of Duke",
+            "citation": "61 Cal. 4th 871, 352 P.3d 863 (2015)",
+            "holding": "Held that an unambiguous will may be reformed if clear and convincing evidence establishes a mistake in expression of the testator's intent."
+          }
+        ],
+        "draftingTraps": [
+          "California wills must explicitly name all children (and state intentional omission if disinheriting) to defeat pretermitted-heir claims under Prob. Code § 21620.",
+          "Because California probate statutory attorney/executor fees are calculated on GROSS estate value (Prob. Code § 10810), homeowners with real estate over $184,500 usually pair a Pour-Over Will with a Revocable Living Trust."
+        ]
+      }
+    },
+    "tpl-revocable-living-trust": {
+      "FL": {
+        "summary": "Under Fla. Stat. § 736.0403(2)(b), any testamentary (post-death) distribution provisions in a Revocable Living Trust executed by a Florida domiciliary are COMPLETELY INVALID unless the trust is executed with the exact formalities of a Florida will—signed by the settlor in the presence of TWO subscribing witnesses who sign in the presence of the settlor and each other.",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. § 736.0403(2)(b)",
+            "rule": "Testamentary aspects of a revocable trust executed by a Florida domiciliary are invalid unless executed with the formalities required for a will under Fla. Stat. § 732.502."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Zuckerman v. Alter",
+            "citation": "615 So. 2d 661 (Fla. 1993)",
+            "holding": "Confirmed Florida's strict requirement that testamentary provisions in inter vivos revocable trusts must comply with statutory will-execution formalities."
+          }
+        ],
+        "draftingTraps": [
+          "Never treat the witness lines in tpl-revocable-living-trust as 'optional' in Florida—both witnesses must sign in the simultaneous presence of the Grantor and each other, and an attestation recital should be added.",
+          "Deeding a Florida Homestead into a revocable trust requires careful preservation of Homestead tax exemption and creditor/devise protections under Fla. Stat. § 732.4015."
+        ]
+      }
+    },
+    "tpl-durable-financial-poa": {
+      "NY": {
+        "summary": "New York's General Obligations Law § 5-1501B enforces the nation's strictest statutory financial POA regime: a generic template is INVALID unless it substantially conforms to NY's mandatory 'CAUTION TO THE PRINCIPAL' and 'IMPORTANT INFORMATION FOR THE AGENT' disclosures, is notarized AND witnessed by two disinterested adults, AND is signed and acknowledged by BOTH the Principal and the Agent.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 5-1501B",
+            "rule": "Amended June 13, 2021: requires substantial conformity to statutory Principal/Agent warnings, TWO disinterested witnesses plus notarization for Principal, AND notarized signature of Agent."
+          },
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 5-1514",
+            "rule": "Gifting authority over $5,000/year requires express authorization in the Modifications section (replaced the old separate Statutory Gifts Rider in 2021)."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Matter of Ferrara",
+            "citation": "7 N.Y.3d 244, 852 N.E.2d 138 (2006)",
+            "holding": "Held that an attorney-in-fact must exercise gifting authority strictly in the principal's best interests and within express statutory/document limits."
+          }
+        ],
+        "draftingTraps": [
+          "Our generic tpl-durable-financial-poa WILL BE REJECTED by New York banks because it lacks the verbatim GOL § 5-1501B warnings AND lacks an Agent signature/notarial acknowledgment block.",
+          "Any gifting above $5,000/year or trust-creation power must be expressly written into the Modifications section of the NY Statutory Short Form."
+        ]
+      },
+      "CA": {
+        "summary": "California requires a financial POA to be either notarized OR signed by two adult witnesses (Prob. Code § 4121), mandates a verbatim 10-point boldface 'NOTICE TO PERSON EXECUTING DURABLE POWER OF ATTORNEY' on all preprinted non-statutory forms (§ 4128), and requires express authorization for hot powers (§ 4264).",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Prob. Code § 4128",
+            "rule": "Preprinted non-statutory durable POA forms sold or distributed in CA MUST contain the verbatim statutory warning notice in not less than 10-point boldface type."
+          },
+          {
+            "citation": "Cal. Prob. Code § 4264",
+            "rule": "Agent cannot create/modify/revoke a trust, make gifts, or change beneficiary designations unless expressly authorized in the POA."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Schubert v. Reynolds",
+            "citation": "95 Cal. App. 4th 100, 115 Cal. Rptr. 2d 285 (2002)",
+            "holding": "Strictly enforced Prob. Code § 4264, invalidating an agent's creation of a trust that altered the principal's estate plan without express authority."
+          }
+        ],
+        "draftingTraps": [
+          "Distributing tpl-durable-financial-poa to California users without inserting the verbatim Prob. Code § 4128 10-point boldface Notice violates California statutory form rules.",
+          "Notarization (rather than two witnesses alone) is mandatory if the agent will ever execute real estate deeds for recording in California."
+        ]
+      },
+      "FL": {
+        "summary": "Florida's Power of Attorney Act (Fla. Stat. ch. 709) strictly ABOLISHED springing financial POAs executed on or after October 1, 2011 (§ 709.2108), requires BOTH two witnesses AND notarization (§ 709.2105), and requires the Principal to separately sign or initial next to EVERY 'superpower' (§ 709.2202).",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. § 709.2108(3)",
+            "rule": "Springing financial POAs executed on or after October 1, 2011 are INEFFECTIVE in Florida—POAs must be effective immediately upon execution."
+          },
+          {
+            "citation": "Fla. Stat. § 709.2202",
+            "rule": "Superpowers (creating/amending trusts, gifting, changing rights of survivorship or beneficiary designations) are VOID unless separately signed or initialed by the Principal next to each specific grant."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Kotsch v. Kotsch",
+            "citation": "608 So. 2d 879 (Fla. 2d DCA 1992)",
+            "holding": "Strictly construed fiduciary limits on an attorney-in-fact, barring self-dealing or unauthorized trust transfers not expressly granted."
+          }
+        ],
+        "draftingTraps": [
+          "Selecting a 'springing upon incapacity' trigger in Section 3 of tpl-durable-financial-poa makes the POA legally ineffective in Florida!",
+          "Blanket grants of authority in Section 4 cannot authorize gifting, trust amendments, or beneficiary changes in Florida without separate Principal initials next to each § 709.2202 superpower."
+        ]
+      },
+      "TX": {
+        "summary": "Texas provides a widely accepted Statutory Durable Power of Attorney (Tex. Est. Code ch. 752) requiring notarization (no witnesses required) and separate express initialing for 'hot powers' (gifting, trusts, beneficiary designations under § 751.031), with statutory penalties against third parties who unreasonably refuse acceptance (§ 751.212).",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Est. Code § 751.031",
+            "rule": "Hot powers (creating/amending trusts, making gifts, creating/changing survivorship or beneficiary designations) require express specific grant in the POA."
+          },
+          {
+            "citation": "Tex. Est. Code § 751.201 & § 751.212",
+            "rule": "Banks and third parties must accept a valid notarized Texas POA within 10 business days (unless a statutory refusal ground applies) or face court-ordered acceptance and attorney's fees."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Plummer v. Estate of Plummer",
+            "citation": "51 S.W.3d 840 (Tex. App.—Texarkana 2001)",
+            "holding": "Strictly construed fiduciary duties of an attorney-in-fact under a Texas durable POA, disallowing unauthorized self-dealing transfers."
+          }
+        ],
+        "draftingTraps": [
+          "If the agent will execute real estate transactions in Texas, the Durable POA MUST be recorded in the county deed records within 30 days after the real estate instrument is recorded (Tex. Est. Code § 751.151).",
+          "Using Texas's official statutory form (Tex. Est. Code § 752.051) dramatically reduces bank pushback and unlocks statutory acceptance-enforcement remedies."
+        ]
+      }
+    },
+    "tpl-healthcare-poa-living-will": {
+      "NY": {
+        "summary": "New York does NOT have a combined statutory Living Will and Health Care Proxy form: N.Y. Pub. Health Law § 2981 requires a Health Care Proxy signed before TWO adult witnesses (notarization CANNOT substitute for witnesses), while Living Will end-of-life instructions are non-statutory and enforced only as 'clear and convincing evidence' of the patient's wishes.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Pub. Health Law § 2981",
+            "rule": "Health Care Proxy MUST be signed by Principal in the presence of TWO adult witnesses (neither the agent nor alternate agent); notarization is not a valid substitute."
+          },
+          {
+            "citation": "N.Y. Pub. Health Law § 2982(2)",
+            "rule": "Agent cannot make decisions regarding artificial nutrition and hydration unless the Principal's wishes on that subject are reasonably known to the agent."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Matter of Westchester County Medical Center (O'Connor)",
+            "citation": "72 N.Y.2d 517, 531 N.E.2d 607 (1988)",
+            "holding": "Held that in New York, life-sustaining treatment may be withdrawn without an agent's direction only upon 'clear and convincing evidence' that the patient held a firm, settled commitment to reject such treatment."
+          }
+        ],
+        "draftingTraps": [
+          "In New York, NEVER rely on notarization alone for a Healthcare Proxy—two adult witnesses are mandatory under Pub. Health Law § 2981.",
+          "Explicitly state artificial nutrition and hydration wishes in Section 5 so the Healthcare Agent satisfies Pub. Health Law § 2982(2)'s 'reasonably known' requirement."
+        ]
+      }
+    },
+    "tpl-child-medical-travel-consent": {
+      "TX": {
+        "summary": "For temporary nonparent childcare and medical consent in Texas, Tex. Fam. Code ch. 34 establishes a strict statutory 'Authorization Agreement for Nonparent Adult Caregiver' requiring specific statutory disclosures, notarization, and certified-mail notice within 10 days to any parent who did not sign the agreement.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Fam. Code § 34.002 & § 34.003",
+            "rule": "Authorizes a parent to grant a nonparent adult caregiver authority over medical, dental, psychological, and school decisions using a statutory Authorization Agreement."
+          },
+          {
+            "citation": "Tex. Fam. Code § 34.005",
+            "rule": "If only one parent signs the Authorization Agreement, a copy MUST be mailed to the other parent via certified mail within 10 days (unless parental rights were terminated or parent is deceased)."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "In re C.J.C.",
+            "citation": "603 S.W.3d 804 (Tex. 2020)",
+            "holding": "Reaffirmed the fit-parent constitutional presumption in Texas custody/caregiver disputes, underscoring that temporary caregiver authorizations do not permanently divest parental rights."
+          }
+        ],
+        "draftingTraps": [
+          "If only one parent signs tpl-child-medical-travel-consent in Texas, failing to send certified-mail notice to the non-signing parent within 10 days can render a ch. 34 caregiver authorization voidable under Tex. Fam. Code § 34.005.",
+          "For international travel across the Texas–Mexico border, both parents' notarized signatures and the child's passport/birth certificate metadata are critical to avoid CBP or Mexican immigration denial."
+        ]
+      }
+    }
+  }
+}

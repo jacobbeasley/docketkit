@@ -1,0 +1,1991 @@
+{
+  "domain": "commercial_real_estate",
+  "templateIds": [
+    "tpl-commercial-lease-agreement",
+    "tpl-commercial-sublease-agreement",
+    "tpl-lease-amendment-extension",
+    "tpl-property-management-agreement"
+  ],
+  "states": {
+    "AL": {
+      "summary": "Alabama follows traditional common-law rules for commercial leases, imposing no affirmative duty on a commercial landlord to mitigate damages after tenant abandonment unless the landlord accepts a surrender or the lease requires mitigation. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords may exercise peaceable self-help re-entry only if expressly authorized by the lease without breach of the peace. Third-party property managers leasing real estate or collecting rent for others must hold an active Alabama real estate broker license and maintain segregated trust accounts.",
+      "keyStatutes": [
+        {
+          "citation": "Ala. Code § 8-9-2(5)",
+          "rule": "Statute of Frauds requires any lease of real property for a term longer than one year to be in writing and signed by the party to be charged."
+        },
+        {
+          "citation": "Ala. Code § 35-9-60",
+          "rule": "Grants commercial landlords a statutory lien on tenant goods, furniture, and effects on the premises for unpaid rent."
+        },
+        {
+          "citation": "Ala. Code §§ 34-27-30, 34-27-36(a)(8)",
+          "rule": "Requires a real estate broker license to lease or collect rent on behalf of another for compensation and mandates deposit of client funds into segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Ryals v. Laney",
+          "citation": "338 So. 2d 413 (Ala. Civ. App. 1976)",
+          "holding": "Upon a tenant's abandonment, an Alabama landlord may leave the premises vacant and recover rent as it becomes due with no common-law duty to mitigate damages."
+        },
+        {
+          "caseName": "Homa-Goff Interiors, Inc. v. Cowden",
+          "citation": "350 So. 2d 1035 (Ala. 1977)",
+          "holding": "A commercial landlord may not arbitrarily or capriciously withhold consent to a sublease or assignment even when the lease clause is silent on reasonableness."
+        }
+      ],
+      "draftingTraps": [
+        "Because Alabama imposes no default commercial mitigation duty, tenants should negotiate an express mitigation clause while landlords should clarify that re-entry to re-let does not constitute acceptance of surrender.",
+        "Alabama's commercial landlord's lien under Ala. Code § 35-9-60 attaches automatically to tenant personal property; tenants with equipment lenders must negotiate a landlord lien waiver or subordination.",
+        "Commercial leases are excluded from the Alabama Uniform Residential Landlord and Tenant Act (Ala. Code § 35-9A-122), so default notice and cure timelines are governed strictly by the written lease."
+      ]
+    },
+    "AK": {
+      "summary": "Alaska's Uniform Residential Landlord and Tenant Act does not govern commercial tenancies, leaving commercial leases primarily to contract law and common-law property principles where courts strictly enforce negotiated terms and scrutinize forfeitures. Leases exceeding one year must be in writing under Alaska's Statute of Frauds, and judicial forcible entry and detainer (FED) actions are the required remedy for regaining possession because forcible self-help is prohibited. Third-party property managers performing leasing or rent collection for others must hold an active Alaska real estate broker license and follow statutory trust accounting rules.",
+      "keyStatutes": [
+        {
+          "citation": "Alaska Stat. § 09.25.010(a)(6)",
+          "rule": "Statute of Frauds mandates a signed writing for any lease of real property for a period longer than one year."
+        },
+        {
+          "citation": "Alaska Stat. §§ 09.45.060 to 09.45.160",
+          "rule": "Prohibits forcible entry and establishes the statutory forcible entry and detainer (FED) procedure for commercial evictions."
+        },
+        {
+          "citation": "Alaska Stat. §§ 08.88.161, 08.88.351",
+          "rule": "Requires a real estate broker license for third-party leasing and property management and requires segregated trust accounts for owner and tenant funds."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Hendrickson v. Freericks",
+          "citation": "620 P.2d 205 (Alaska 1980)",
+          "holding": "Alaska courts disfavor lease forfeitures and will find waiver of a no-assignment clause where the landlord's conduct leads the tenant to believe strict compliance is not required."
+        }
+      ],
+      "draftingTraps": [
+        "Because Alaska lacks a comprehensive commercial leasing statute, remedies upon default, mitigation obligations, and assignment consent standards must be drafted explicitly in the lease.",
+        "Landlords must include clear anti-waiver language so accepting rent after a known technical breach does not waive default rights under Hendrickson v. Freericks.",
+        "Commercial property management agreements must specify trust account handling and comply with Alaska Real Estate Commission written-agreement rules."
+      ]
+    },
+    "AZ": {
+      "summary": "Arizona treats commercial leases under modern contract principles, imposing an affirmative duty on commercial landlords to make reasonable efforts to mitigate damages upon tenant abandonment and prohibiting unreasonable withholding of consent to assignment or subletting when the lease requires consent. Unlike many states, Arizona expressly authorizes commercial landlord lockouts and statutory landlord liens under A.R.S. § 33-361 after a five-day rent default without first obtaining a court order. Third-party property managers must be licensed real estate brokers and adhere to Arizona Department of Real Estate trust account and written management-agreement rules.",
+      "keyStatutes": [
+        {
+          "citation": "Ariz. Rev. Stat. § 33-361",
+          "rule": "Authorizes commercial landlords to re-enter, lock out a defaulting tenant after rent is five days past due, and assert a statutory landlord's lien on tenant personal property."
+        },
+        {
+          "citation": "Ariz. Rev. Stat. § 44-101(6)",
+          "rule": "Statute of Frauds requires leases of real property for a period longer than one year to be in writing."
+        },
+        {
+          "citation": "Ariz. Rev. Stat. §§ 32-2173, 32-2174",
+          "rule": "Requires written property management agreements with specific statutory disclosures, definite termination/cancellation terms, and segregated trust accounts under a licensed broker."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Dushoff v. Phoenix Co.",
+          "citation": "22 Ariz. App. 445, 528 P.2d 637 (1974)",
+          "holding": "A commercial landlord has an affirmative duty to make reasonable efforts to mitigate damages by re-letting abandoned premises."
+        },
+        {
+          "caseName": "Campbell v. Westdahl",
+          "citation": "148 Ariz. 432, 715 P.2d 288 (Ct. App. 1985)",
+          "holding": "A commercial landlord may not unreasonably withhold consent to a lease assignment or sublease when the lease requires landlord consent."
+        }
+      ],
+      "draftingTraps": [
+        "Ariz. Rev. Stat. § 33-361 permits commercial lockouts after a 5-day rent delinquency; tenants should negotiate written notice-and-cure periods and a waiver of self-help lockouts.",
+        "Property management agreements in Arizona must strictly satisfy A.R.S. § 32-2173 (including clear cancellation terms, fee schedules, and trust account disclosures) to avoid ADRE discipline.",
+        "Arizona municipalities (e.g., Phoenix, Scottsdale) historically levied transaction privilege taxes (TPT) on commercial rent; verify current municipal TPT repeal/exemption rules before allocating tax pass-throughs."
+      ]
+    },
+    "AR": {
+      "summary": "Arkansas generally follows contract principles requiring reasonable mitigation of damages upon breach, while adhering to the traditional view on transfer restrictions that a landlord need not act reasonably in withholding consent to a sublease unless the lease expressly imposes a reasonableness standard. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords should rely on statutory unlawful detainer proceedings rather than forcible self-help. Third-party property managers leasing property or collecting rent for others require an Arkansas real estate broker license and compliant trust accounts.",
+      "keyStatutes": [
+        {
+          "citation": "Ark. Code Ann. § 4-59-101(a)(4)",
+          "rule": "Statute of Frauds requires any lease of real property for a term exceeding one year to be in writing and signed by the party to be charged."
+        },
+        {
+          "citation": "Ark. Code Ann. §§ 18-60-304 to 18-60-307",
+          "rule": "Establishes the unlawful detainer action and three-day notice to quit procedure for recovering possession from a defaulting commercial tenant."
+        },
+        {
+          "citation": "Ark. Code Ann. §§ 17-42-301, 17-42-311",
+          "rule": "Requires a real estate broker license for third-party leasing and rent collection and governs broker trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Warmack v. Merchants National Bank of Fort Smith",
+          "citation": "272 Ark. 166, 612 S.W.2d 733 (1981)",
+          "holding": "Where a commercial lease prohibits subletting without landlord consent and is silent as to reasonableness, Arkansas does not imply a duty that consent be reasonably withheld."
+        }
+      ],
+      "draftingTraps": [
+        "Under Warmack v. Merchants National Bank, commercial tenants in Arkansas must include explicit 'not to be unreasonably withheld, conditioned, or delayed' language in assignment/sublease clauses.",
+        "Arkansas retains strict caveat emptor rules for commercial premises; tenants should negotiate express landlord representations regarding structural integrity and MEP systems.",
+        "Commercial leases over one year must be fully executed in writing to avoid reduction to a tenancy at will under Ark. Code Ann. § 4-59-102."
+      ]
+    },
+    "CA": {
+      "summary": "California heavily regulates commercial leasing through statutory remedies, mandatory disclosures, and judicial rules: landlords must mitigate damages under Cal. Civ. Code § 1951.2 unless the lease expressly grants the § 1951.4 continuation remedy (which itself requires reasonable transfer rights), and pre-dispute jury waivers are categorically unenforceable. Every commercial lease or sublease must include a Cal. Civ. Code § 1938 Certified Access Specialist (CASp) disclosure, and SB 1103 (effective Jan. 1, 2025) adds translation, notice, and CAM-documentation rules for Qualified Commercial Tenants. Self-help eviction is strictly illegal, and third-party property managers must hold a California DRE broker license with strict trust-account and definite-termination-date rules.",
+      "keyStatutes": [
+        {
+          "citation": "Cal. Civ. Code § 1938",
+          "rule": "Mandates that every commercial lease or sublease disclose whether the premises have undergone a Certified Access Specialist (CASp) accessibility inspection and include statutory notice language."
+        },
+        {
+          "citation": "Cal. Civ. Code §§ 1951.2, 1951.4",
+          "rule": "Requires mitigation of damages upon lease termination (§ 1951.2); landlord may keep the lease in effect and collect rent as due ONLY if the lease expressly incorporates § 1951.4 and allows reasonable assignment/subletting."
+        },
+        {
+          "citation": "Cal. Civ. Code §§ 827, 1632, 1946.1, 1950.9 (SB 1103)",
+          "rule": "Effective Jan. 1, 2025, grants Qualified Commercial Tenants (microenterprises <=5, restaurants <10, 501(c)(3) nonprofits <20 with self-attestation) 30/90-day rent-increase notices, foreign-language lease translations, and proportionate CAM documentation within 30 days."
+        },
+        {
+          "citation": "Cal. Bus. & Prof. Code §§ 10131(b), 10145, 10176(f)",
+          "rule": "Requires a DRE broker license for third-party leasing/rent collection, mandates trust-account segregation, and prohibits exclusive agreements lacking a definite termination date."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Kendall v. Ernest Pestana, Inc.",
+          "citation": "40 Cal. 3d 488, 709 P.2d 837 (1985)",
+          "holding": "A commercial landlord may not unreasonably withhold consent to an assignment or sublease (subsequently codified with modifications in Cal. Civ. Code §§ 1995.210–1995.270)."
+        },
+        {
+          "caseName": "Grafton Partners L.P. v. Superior Court",
+          "citation": "36 Cal. 4th 944, 116 P.3d 479 (2005)",
+          "holding": "Pre-dispute contractual jury trial waivers are unenforceable in California state courts; parties seeking non-jury resolution must use arbitration or judicial reference."
+        },
+        {
+          "caseName": "Jordan v. Talbot",
+          "citation": "55 Cal. 2d 597, 361 P.2d 20 (1961)",
+          "holding": "Self-help lockouts and forcible entry are unlawful in California even where the lease purports to authorize re-entry; landlords must use unlawful detainer proceedings."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting the Cal. Civ. Code § 1938 CASp disclosure in a commercial lease or sublease exposes the landlord to statutory presumption of responsibility for accessibility repairs and tenant rescission rights.",
+        "Pre-dispute jury waivers are void under Grafton Partners; replace or supplement Section 10's jury waiver with a binding arbitration or Cal. Code Civ. Proc. § 638 judicial reference clause.",
+        "A California landlord cannot invoke the Cal. Civ. Code § 1951.4 continuation remedy unless the lease expressly recites that remedy; generic 'remedies at law' language is insufficient.",
+        "Property management agreements with automatic renewal clauses violate Cal. Bus. & Prof. Code § 10176(f) if they create an exclusive listing/leasing agency without a definite termination date."
+      ]
+    },
+    "CO": {
+      "summary": "Colorado treats commercial leases as contracts and imposes an affirmative duty on commercial landlords to make reasonable efforts to mitigate damages upon tenant abandonment. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords must use statutory forcible entry and detainer (FED) actions rather than forcible self-help. Third-party property managers must hold a Colorado real estate broker license, execute written brokerage relationship disclosures, and maintain segregated trust accounts.",
+      "keyStatutes": [
+        {
+          "citation": "Colo. Rev. Stat. § 38-10-108",
+          "rule": "Statute of Frauds requires every lease of land for a period longer than one year to be in writing and subscribed by the lessor or an authorized agent."
+        },
+        {
+          "citation": "Colo. Rev. Stat. §§ 13-40-104 to 13-40-115",
+          "rule": "Governs commercial forcible entry and detainer (FED) evictions and statutory three-day demand/notice procedures unless modified by commercial lease terms."
+        },
+        {
+          "citation": "Colo. Rev. Stat. §§ 12-10-202, 12-10-401 to 12-10-408",
+          "rule": "Requires a real estate broker license for third-party property management and mandates written brokerage relationship disclosures and trust-account compliance."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Schneiker v. Gordon",
+          "citation": "732 P.2d 603 (Colo. 1987)",
+          "holding": "A commercial lease is both a conveyance and a contract, imposing an affirmative duty on the landlord to make reasonable efforts to mitigate damages when a tenant abandons."
+        }
+      ],
+      "draftingTraps": [
+        "Under Schneiker v. Gordon, unmitigated rent acceleration clauses that ignore re-letting proceeds are unenforceable as penalties; draft default damages as present-value net rent loss.",
+        "Colorado requires licensed property managers to provide statutory brokerage relationship disclosures (agency vs. transaction-broker) under C.R.S. § 12-10-408.",
+        "Commercial tenants should clarify whether statutory 3-day notice periods in C.R.S. § 13-40-104 run concurrently with or consecutively to contractual cure periods."
+      ]
+    },
+    "CT": {
+      "summary": "Connecticut requires commercial landlords who terminate a lease upon tenant abandonment to make reasonable efforts to mitigate damages, though a landlord may alternatively elect to treat the lease as continuing and sue for rent as it accrues. Leases exceeding one year must be in writing and, to bind third parties without actual notice, must be witnessed, acknowledged, and recorded (or summarized in a Notice of Lease under Conn. Gen. Stat. § 47-19). Third-party property managers performing leasing or rent collection require a Connecticut real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "Conn. Gen. Stat. § 47-19",
+          "rule": "A lease for more than one year is not effectual against third parties (other than the lessor and lessee) unless in writing, executed, attested, acknowledged, and recorded (or a Notice of Lease is recorded)."
+        },
+        {
+          "citation": "Conn. Gen. Stat. § 47a-23",
+          "rule": "Requires a statutory three-day Notice to Quit Possession as a jurisdictional prerequisite to commercial summary process eviction."
+        },
+        {
+          "citation": "Conn. Gen. Stat. §§ 20-311, 20-312, 20-324k",
+          "rule": "Requires a real estate broker license for third-party leasing/management and mandates segregated escrow/trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Danpar Associates v. Somersville Mills Sales Room, Inc.",
+          "citation": "182 Conn. 444, 438 A.2d 708 (1980)",
+          "holding": "When a commercial landlord terminates a lease after tenant default, the landlord has a duty to make reasonable efforts to mitigate damages, whereas refusing to accept surrender allows suit for accrued rent."
+        }
+      ],
+      "draftingTraps": [
+        "Under Conn. Gen. Stat. § 47-19, commercial tenants with long-term leases (>1 year) should record a statutory Notice of Lease with two witnesses and notarization to protect their leasehold against subsequent purchasers or lenders.",
+        "Conn. Gen. Stat. § 47a-23 allows commercial tenants to waive the statutory Notice to Quit only if the lease contains an express, unambiguous waiver.",
+        "Commercial landlords must carefully distinguish termination from continuation after abandonment to preserve damages under Danpar Associates."
+      ]
+    },
+    "DE": {
+      "summary": "Delaware's Commercial Landlord-Tenant Code (25 Del. C. ch. 55–57) governs commercial tenancies alongside contract principles, imposing a statutory duty to mitigate damages when a tenant wrongfully quits and barring self-help lockouts in favor of summary possession proceedings in Justice of the Peace Court. Leases exceeding one year must be in writing under the Statute of Frauds. Third-party property managers leasing real estate for others must hold an active Delaware real estate broker license and follow Delaware Real Estate Commission escrow rules.",
+      "keyStatutes": [
+        {
+          "citation": "25 Del. C. § 5507(d)",
+          "rule": "Requires a landlord to make reasonable efforts to re-rent premises abandoned by a tenant and apply net proceeds to mitigate damages."
+        },
+        {
+          "citation": "25 Del. C. §§ 5701 to 5719",
+          "rule": "Establishes exclusive judicial summary possession proceedings for recovering commercial premises, prohibiting unlawful self-help lockouts."
+        },
+        {
+          "citation": "24 Del. C. §§ 2901, 2923",
+          "rule": "Requires a real estate broker license for third-party leasing/management and mandates segregated escrow accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Manley v. Kellar",
+          "citation": "94 A.2d 219 (Del. Super. Ct. 1952)",
+          "holding": "Addressed landlord remedies upon tenant vacatur, lease covenants restricting assignment/subletting, and damages accounting upon re-entry."
+        }
+      ],
+      "draftingTraps": [
+        "Under 25 Del. C. § 5101(b), while many provisions of Delaware's Landlord-Tenant Code apply to commercial leases unless modified, parties should explicitly override default statutory notice and holdover provisions in commercial leases.",
+        "Delaware Justice of the Peace Court has exclusive original jurisdiction over summary possession; forum-selection clauses naming Chancery or Superior Court cannot displace JP Court for eviction.",
+        "Self-help lockouts expose commercial landlords to wrongful eviction and treble/statutory damages claims."
+      ]
+    },
+    "DC": {
+      "summary": "The District of Columbia strictly prohibits self-help eviction in both residential and commercial leases, requiring landlords to obtain possession exclusively through Landlord and Tenant Branch judicial proceedings. D.C. commercial landlords generally have three common-law options upon abandonment (accept surrender, re-let for tenant's account with mitigation, or leave vacant and sue for rent), though re-entry triggers a duty to mitigate. Third-party property managers must hold a D.C. Property Manager license or Real Estate Broker license and maintain segregated escrow accounts.",
+      "keyStatutes": [
+        {
+          "citation": "D.C. Code § 28-3502",
+          "rule": "Statute of Frauds requires leases of real estate for a term exceeding one year to be in writing and signed."
+        },
+        {
+          "citation": "D.C. Code § 42-3201 et seq.",
+          "rule": "Governs commercial tenancies, holdover notices, and landlord-tenant remedies in the District of Columbia."
+        },
+        {
+          "citation": "D.C. Code §§ 47-2853.141 to 47-2853.143",
+          "rule": "Establishes a dedicated D.C. Property Manager license (separate from or alongside a Real Estate Broker license) with mandatory trust accounting."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Mendes v. Johnson",
+          "citation": "389 A.2d 781 (D.C. 1978)",
+          "holding": "Abolished the landlord's common-law right of self-help eviction in the District of Columbia, holding that statutory judicial process is the exclusive remedy."
+        },
+        {
+          "caseName": "Lennon v. United States Theatre Corp.",
+          "citation": "920 F.2d 996 (D.C. Cir. 1990)",
+          "holding": "Under D.C. law, once a commercial landlord terminates a lease and re-enters following tenant default, the landlord has a duty to make reasonable efforts to mitigate damages."
+        }
+      ],
+      "draftingTraps": [
+        "Any lease clause authorizing commercial self-help lockouts is unenforceable in D.C. under Mendes v. Johnson and exposes the landlord to tort liability.",
+        "D.C. imposes a dedicated Property Manager license under D.C. Code § 47-2853.141; confirm the manager holds an active D.C. license and local resident agent registration.",
+        "Commercial leases in D.C. may waive the statutory 30-day notice to quit (D.C. Code § 42-3208) only via an express written waiver in the lease."
+      ]
+    },
+    "FL": {
+      "summary": "Florida commercial landlords have three classic remedies upon tenant default—retake for landlord's own account, retake for tenant's account (triggering a duty to mitigate), or stand by and sue for rent as it becomes due—and self-help eviction is strictly barred under Fla. Stat. § 83.05. Major recent statutory updates transformed Florida commercial leasing: HB 469 (2020) eliminated the historic two-subscribing-witness requirement for leases exceeding one year under Fla. Stat. § 689.01, and HB 7031 fully repealed Florida's commercial rent sales tax (Fla. Stat. § 212.031) effective October 1, 2025. Third-party property managers must hold a Florida real estate broker license and follow strict escrow and definite-expiration-date rules.",
+      "keyStatutes": [
+        {
+          "citation": "Fla. Stat. § 689.01(1)",
+          "rule": "Requires leases exceeding one year to be in writing, but as amended by HB 469 (effective July 1, 2020), no subscribing witnesses are required for real property leases of any length."
+        },
+        {
+          "citation": "Fla. Stat. § 212.031 (Repealed eff. Oct. 1, 2025)",
+          "rule": "HB 7031 repealed Florida's state and local sales tax on commercial real property rentals for occupancy periods beginning on or after October 1, 2025 (parking, marinas, hangars, and <=6-month transient stays remain taxable)."
+        },
+        {
+          "citation": "Fla. Stat. §§ 83.05, 83.08, 83.20",
+          "rule": "Bars commercial self-help lockouts (requiring judicial eviction after 3-day rent notice or 15-day cure notice unless lease specifies longer), and grants landlords a statutory lien on tenant property."
+        },
+        {
+          "citation": "Fla. Stat. §§ 475.01, 475.25(1)(r)",
+          "rule": "Requires a real estate broker license for third-party leasing/management and requires a definite expiration date in exclusive listing/leasing agreements."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Coast Federal Savings & Loan Ass'n v. DeLoach",
+          "citation": "362 So. 2d 982 (Fla. 2d DCA 1978)",
+          "holding": "Sets forth the three mutually exclusive remedies available to a Florida commercial landlord upon tenant abandonment, including standing by and suing for rent as it accrues."
+        },
+        {
+          "caseName": "Gould v. Vitiello",
+          "citation": "526 So. 2d 1018 (Fla. 2d DCA 1988)",
+          "holding": "When a Florida commercial landlord retakes possession for the tenant's account, the landlord must credit net re-letting proceeds against the defaulting tenant's liability."
+        }
+      ],
+      "draftingTraps": [
+        "Update older Florida commercial lease forms to remove sales-tax pass-through billing for occupancy periods on or after October 1, 2025 (repeal of Fla. Stat. § 212.031), while preserving tax collection for pre-Oct. 2025 arrears or taxable parking/marina licenses.",
+        "Commercial leases must include the Fla. Stat. § 713.10 mechanic's lien prohibition language (and record a Notice of Non-Liability or Memorandum of Lease) to prevent tenant build-out liens from attaching to the landlord's fee interest.",
+        "Under Fla. Stat. § 83.05, self-help lockouts are illegal; landlords must use summary eviction under § 83.21 and § 51.011.",
+        "Exclusive property management/leasing agreements must contain a definite expiration date under Fla. Stat. § 475.25(1)(r), conflicting with open-ended auto-renewal clauses."
+      ]
+    },
+    "GA": {
+      "summary": "Georgia commercial leasing features three major doctrinal traps: pre-dispute jury trial waivers are categorically unenforceable, commercial landlords have no common-law duty to mitigate damages unless the lease requires it, and any lease for fewer than five years is presumed to create a non-transferable 'usufruct' rather than an 'estate for years' under O.C.G.A. § 44-7-1 unless the lease states otherwise. Peaceable commercial self-help re-entry is permitted if expressly authorized by the lease without breach of the peace. Third-party property managers must hold a Georgia real estate broker license and execute written management agreements with a definite termination date.",
+      "keyStatutes": [
+        {
+          "citation": "O.C.G.A. § 44-7-1",
+          "rule": "Presumes that any lease for less than five years conveys only a usufruct (a right of use, not a property estate, and non-assignable without consent) unless the lease expressly manifests intent to convey an estate for years."
+        },
+        {
+          "citation": "O.C.G.A. § 13-5-30(5)",
+          "rule": "Statute of Frauds requires leases exceeding one year to be in writing."
+        },
+        {
+          "citation": "O.C.G.A. §§ 43-40-25(b)(27), 43-40-29",
+          "rule": "Requires a real estate broker license for third-party property management, segregated trust accounts, and a definite expiration date in exclusive brokerage/management agreements."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Bank South, N.A. v. Howard",
+          "citation": "264 Ga. 339, 444 S.E.2d 799 (1994)",
+          "holding": "Pre-litigation contractual waivers of the right to a jury trial are unenforceable under Georgia law."
+        },
+        {
+          "caseName": "Rucker v. Wynn",
+          "citation": "212 Ga. App. 69, 441 S.E.2d 417 (1994)",
+          "holding": "Commercial landlords in Georgia may exercise peaceable self-help re-entry and lockout if expressly authorized by the lease and accomplished without a breach of the peace."
+        }
+      ],
+      "draftingTraps": [
+        "Pre-dispute jury waivers in commercial leases, subleases, and property management agreements are void in Georgia under Bank South v. Howard; use arbitration if a non-jury forum is desired.",
+        "Always specify whether a lease under 5 years creates a usufruct or an estate for years (O.C.G.A. § 44-7-1), because a usufruct affects ad valorem taxability, repair duties, and transferability.",
+        "Property management agreements with automatic renewals violate O.C.G.A. § 43-40-25(b)(27)'s requirement of a definite termination date for brokerage agreements."
+      ]
+    },
+    "HI": {
+      "summary": "Hawaii applies modern contract principles to commercial leases, requiring landlords to make reasonable efforts to mitigate damages upon tenant abandonment and crediting re-letting proceeds against the defaulting tenant's liability. Leases exceeding one year must be in writing under the Statute of Frauds, and Hawaii's General Excise Tax (GET) of 4%–4.5% applies to commercial gross rent receipts and is routinely passed through to tenants. Third-party property managers must hold a Hawaii real estate broker license and maintain a physical office/trust account compliance in the state.",
+      "keyStatutes": [
+        {
+          "citation": "Haw. Rev. Stat. § 656-1(4)",
+          "rule": "Statute of Frauds requires any lease of real property for a term longer than one year to be in writing."
+        },
+        {
+          "citation": "Haw. Rev. Stat. § 237-13(10)",
+          "rule": "Imposes the Hawaii General Excise Tax (GET) on gross commercial rental income (4% statewide plus 0.5% county surcharges where applicable)."
+        },
+        {
+          "citation": "Haw. Rev. Stat. §§ 467-7, 467-14",
+          "rule": "Requires a Hawaii real estate broker license for third-party leasing/property management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Marco Kona Warehouse v. Sharmilo, Inc.",
+          "citation": "7 Haw. App. 383, 768 P.2d 796 (1989)",
+          "holding": "A commercial landlord must make reasonable efforts to mitigate damages after tenant abandonment and credit net re-letting rents against the defaulting tenant's obligations."
+        }
+      ],
+      "draftingTraps": [
+        "Commercial leases in Hawaii must explicitly address General Excise Tax (GET) pass-throughs (typically 4.712% on Oahu due to tax-on-tax calculation) or the landlord absorbs the tax out of base rent.",
+        "Because Hawaii's Residential Landlord-Tenant Code (HRS ch. 521) excludes commercial leases, default notices, holdover rates, and repair obligations must be spelled out in full.",
+        "Out-of-state property owners hiring a manager must verify the manager holds an active Hawaii broker license and maintains in-state trust accounts."
+      ]
+    },
+    "ID": {
+      "summary": "Idaho applies contract principles to commercial leases, imposing a duty on commercial landlords to mitigate damages upon tenant abandonment while enforcing negotiated commercial lease provisions as written. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords must use judicial unlawful detainer actions rather than forcible self-help. Notably, Idaho does not require a real estate broker license solely to manage property (though a license is required to negotiate leases or sell real estate for a commission unless exempt).",
+      "keyStatutes": [
+        {
+          "citation": "Idaho Code § 9-505(4)",
+          "rule": "Statute of Frauds mandates a signed writing for any lease of real property for a period longer than one year."
+        },
+        {
+          "citation": "Idaho Code §§ 6-303, 6-310",
+          "rule": "Governs commercial unlawful detainer proceedings and statutory three-day notice for nonpayment of rent."
+        },
+        {
+          "citation": "Idaho Code § 54-2002",
+          "rule": "Defines regulated real estate brokerage activities; pure property management without lease negotiation/sales commission is largely unregulated at the state level, though licensed brokers remain bound by IREC trust-account rules."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Industrial Leasing Corp. v. Thomason",
+          "citation": "96 Idaho 574, 532 P.2d 916 (1974)",
+          "holding": "A lessor has a duty to mitigate damages upon a lessee's breach and abandonment by making reasonable efforts to re-lease the property."
+        }
+      ],
+      "draftingTraps": [
+        "Even though Idaho does not license pure property managers, anyone negotiating commercial leases for a leasing commission must hold an Idaho real estate broker license under Idaho Code § 54-2002.",
+        "Under Industrial Leasing Corp. v. Thomason, pure rent-acceleration clauses without mitigation credit are vulnerable to challenge as unenforceable penalties.",
+        "Confirm that commercial leases clearly separate contractual cure periods from the statutory 3-day unlawful detainer notice under Idaho Code § 6-303."
+      ]
+    },
+    "IL": {
+      "summary": "Illinois statutorily mandates that commercial landlords take reasonable measures to mitigate damages after tenant default (735 ILCS 5/9-213.1), voids lease clauses exempting landlords from their own ordinary negligence (765 ILCS 705/1), and prohibits self-help evictions under the Forcible Entry and Detainer Act. Leases exceeding one year must be in writing under the Statute of Frauds. Third-party property managers must hold an Illinois real estate managing broker/broker license, and exclusive brokerage/management agreements must specify a definite termination date with no automatic renewal.",
+      "keyStatutes": [
+        {
+          "citation": "735 ILCS 5/9-213.1",
+          "rule": "Requires landlords in both residential and commercial leases to take reasonable measures to mitigate damages recoverable against a defaulting lessee."
+        },
+        {
+          "citation": "765 ILCS 705/1",
+          "rule": "Landlord and Tenant Act voids as against public policy any lease provision exempting a lessor from liability for damages caused by the lessor's own negligence."
+        },
+        {
+          "citation": "225 ILCS 454/15-45",
+          "rule": "Requires exclusive real estate brokerage/management agreements to contain a definite termination date and prohibits automatic renewal clauses."
+        },
+        {
+          "citation": "740 ILCS 80/2",
+          "rule": "Statute of Frauds requires leases for a term longer than one year to be in writing."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "St. George Chicago, Inc. v. George J. Murges & Associates, Ltd.",
+          "citation": "296 Ill. App. 3d 285, 695 N.E.2d 503 (1998)",
+          "holding": "Confirmed that 735 ILCS 5/9-213.1 imposes an affirmative statutory duty on commercial landlords to mitigate damages, with the burden on the landlord to prove reasonable mitigation efforts."
+        }
+      ],
+      "draftingTraps": [
+        "Section 7 of commercial leases and subleases must NOT exempt the landlord from its own ordinary negligence (only gross negligence/willful misconduct carve-outs violate 765 ILCS 705/1 unless paired with valid mutual insurance/subrogation clauses).",
+        "Under 225 ILCS 454/15-45, an automatic renewal clause in an exclusive Illinois property management/leasing agreement is void and subjects the broker to IDFPR discipline.",
+        "Cook County / City of Chicago commercial leases require careful property tax pass-through drafting because real estate taxes are billed in arrears."
+      ]
+    },
+    "IN": {
+      "summary": "Indiana requires commercial landlords to make reasonable efforts to mitigate damages upon tenant abandonment and enforces negotiated commercial lease terms under contract law. Notably, Indiana's Statute of Frauds requires leases exceeding three years to be in writing (Ind. Code § 32-21-1-13), and leases exceeding three years must be recorded to bind subsequent bona fide purchasers without notice. Third-party property managers leasing or collecting rent for others must hold an Indiana real estate broker license and maintain segregated escrow accounts.",
+      "keyStatutes": [
+        {
+          "citation": "Ind. Code §§ 32-21-1-13, 32-21-4-1",
+          "rule": "Requires leases exceeding three years to be in writing and recorded in the county recorder's office to protect against subsequent purchasers or mortgagees without notice."
+        },
+        {
+          "citation": "Ind. Code § 32-31-1-8",
+          "rule": "Permits waiver of advance notice to quit in commercial leases where rent is payable in advance or the lease expressly specifies termination upon default."
+        },
+        {
+          "citation": "Ind. Code §§ 25-34.1-3-2, 25-34.1-4-5",
+          "rule": "Requires a real estate broker license for third-party leasing/management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Sandor Development Co. v. Reitmeyer",
+          "citation": "498 N.E.2d 1020 (Ind. Ct. App. 1986)",
+          "holding": "A commercial landlord has a duty to use reasonable diligence to re-let abandoned premises to mitigate damages, and unreasonable refusal of a subtenant breaches that duty."
+        }
+      ],
+      "draftingTraps": [
+        "Commercial leases with terms (including renewal options) exceeding three years should be accompanied by a recorded Memorandum of Lease under Ind. Code § 32-21-4-1.",
+        "Under Sandor Development Co. v. Reitmeyer, unreasonably refusing a proposed subtenant or assignee can defeat a landlord's claim for future rent.",
+        "Commercial landlords in Indiana should avoid forcible self-help and use statutory ejectment proceedings (Ind. Code ch. 32-30-2)."
+      ]
+    },
+    "IA": {
+      "summary": "Iowa imposes a strict affirmative duty on commercial landlords to mitigate damages upon tenant abandonment, placing the burden of pleading and proving reasonable diligence to re-let on the landlord. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords must use judicial forcible entry and detainer (FED) actions rather than self-help. Third-party property managers must hold an Iowa real estate broker license and follow Iowa Real Estate Commission trust-account rules.",
+      "keyStatutes": [
+        {
+          "citation": "Iowa Code § 622.32(3)",
+          "rule": "Statute of Frauds requires leases of real estate for a term longer than one year to be in writing."
+        },
+        {
+          "citation": "Iowa Code §§ 648.1, 648.3",
+          "rule": "Governs forcible entry and detainer (FED) actions and requires a three-day notice to quit before filing eviction."
+        },
+        {
+          "citation": "Iowa Code §§ 543B.3, 543B.46",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Vawter v. McKissick",
+          "citation": "159 N.W.2d 538 (Iowa 1968)",
+          "holding": "An Iowa landlord has an affirmative duty to mitigate damages upon tenant abandonment and bears the burden of pleading and proving reasonable diligence in attempting to re-let."
+        }
+      ],
+      "draftingTraps": [
+        "Because Vawter v. McKissick places the burden of proving mitigation on the landlord, Iowa commercial landlords must contemporaneously document all marketing, brokerage listings, and showings after default.",
+        "Iowa Code § 570.1 grants a statutory landlord's lien on tenant personal property used on the premises; commercial tenants with lenders should negotiate a subordination or waiver.",
+        "Commercial leases over one year must be in writing and signed to be enforceable."
+      ]
+    },
+    "KS": {
+      "summary": "Kansas applies modern contract principles to commercial leases, imposing a duty on commercial landlords to make reasonable efforts to mitigate damages after tenant abandonment. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords should rely on statutory forcible detainer proceedings rather than self-help. Third-party property managers leasing real property for others must hold a Kansas real estate broker license and maintain segregated trust accounts.",
+      "keyStatutes": [
+        {
+          "citation": "Kan. Stat. Ann. § 33-106",
+          "rule": "Statute of Frauds requires leases exceeding one year to be in writing and signed by the party to be charged."
+        },
+        {
+          "citation": "Kan. Stat. Ann. §§ 58-2507, 58-2508",
+          "rule": "Establishes statutory 3-day or 10-day notices to quit for nonpayment of rent depending on lease duration unless modified by commercial lease terms."
+        },
+        {
+          "citation": "Kan. Stat. Ann. §§ 58-3036, 58-3061",
+          "rule": "Requires a real estate broker license for third-party leasing/management and governs broker trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Lindsley v. Forum Restaurants, Inc.",
+          "citation": "3 Kan. App. 2d 489, 596 P.2d 1250 (1979)",
+          "holding": "A commercial landlord has a duty to make reasonable efforts to mitigate damages when a tenant wrongfully abandons leased premises."
+        }
+      ],
+      "draftingTraps": [
+        "Commercial leases should explicitly define reasonable re-letting criteria and allow landlords to recover brokerage commissions and tenant-improvement costs incurred in mitigating damages.",
+        "Verify whether statutory 10-day rent-default notice for leases >=3 months (K.S.A. § 58-2508) is expressly harmonized with contractual cure periods.",
+        "Property managers collecting rent and negotiating leases must hold an active Kansas broker license and avoid commingling funds."
+      ]
+    },
+    "KY": {
+      "summary": "Kentucky treats commercial leases under contract law principles, generally expecting commercial landlords to make reasonable efforts to mitigate damages upon tenant abandonment rather than passively accumulating unmitigated rent. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords must use judicial forcible detainer actions rather than forcible self-help. Third-party property managers leasing or collecting rent for others must hold a Kentucky real estate broker license and follow KREC escrow rules.",
+      "keyStatutes": [
+        {
+          "citation": "Ky. Rev. Stat. § 371.010(6)",
+          "rule": "Statute of Frauds requires any lease of real estate for longer than one year to be in writing."
+        },
+        {
+          "citation": "Ky. Rev. Stat. §§ 383.200 to 383.285",
+          "rule": "Governs forcible entry and detainer proceedings for recovering possession of commercial property."
+        },
+        {
+          "citation": "Ky. Rev. Stat. §§ 324.020, 324.111",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated escrow accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Superior Woolen Co. Tailors, Inc. v. M. Samuels & Co.",
+          "citation": "219 Ky. 539, 293 S.W. 1078 (1927)",
+          "holding": "Recognized that commercial lease remedies and surrender rules turn on whether the landlord's re-entry is for the landlord's own benefit or pursuant to a lease clause permitting re-letting for the tenant's account."
+        }
+      ],
+      "draftingTraps": [
+        "Commercial leases in Kentucky should explicitly authorize re-letting for the tenant's account without constituting an acceptance of surrender.",
+        "Ky. Rev. Stat. § 383.070 grants landlords a statutory lien on tenant personal property for up to one year's rent; equipment lenders typically require a written landlord lien waiver.",
+        "Exclusive property management agreements must specify a definite termination date under KREC regulations (201 KAR 11:121)."
+      ]
+    },
+    "LA": {
+      "summary": "Louisiana is a civil-law jurisdiction governed by Title IX of the Louisiana Civil Code (Articles 2668–2744), which implies a warranty of peaceful possession and fitness for intended use in commercial leases unless expressly waived in writing. Louisiana strictly prohibits self-help evictions (requiring judicial eviction under La. Code Civ. Proc. art. 4701 et seq.), and while a lessor may accelerate rent if the lease so provides, the lessor cannot simultaneously take possession for its own use and collect future rent. Third-party property managers must hold a Louisiana real estate broker license and follow LREC escrow rules.",
+      "keyStatutes": [
+        {
+          "citation": "La. Civ. Code arts. 2696–2699",
+          "rule": "Imposes a warranty against vices and defects rendering commercial premises unfit for their intended use, which may be waived ONLY by clear, unambiguous written language brought to the lessee's attention."
+        },
+        {
+          "citation": "La. Civ. Code art. 2707",
+          "rule": "Grants commercial lessors a statutory lessor's privilege (lien) on the lessee's movables found on the leased premises."
+        },
+        {
+          "citation": "La. Code Civ. Proc. arts. 4701–4735",
+          "rule": "Requires judicial summary eviction (with a 5-day notice to vacate unless expressly waived in the lease) and prohibits self-help lockouts."
+        },
+        {
+          "citation": "La. Rev. Stat. §§ 37:1431, 37:1455",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated escrow accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Richard v. Broussard",
+          "citation": "495 So. 2d 1291 (La. 1986)",
+          "holding": "When a commercial lessee abandons leased premises, the lessor cannot both re-enter and occupy the premises for the lessor's own business and continue collecting contractual rent for the remaining term."
+        }
+      ],
+      "draftingTraps": [
+        "Under La. Civ. Code art. 2699, a generic 'AS-IS' clause does not waive Louisiana's implied warranty against vices/defects unless the waiver is clear, unambiguous, and expressly brought to the lessee's attention (typically bold/initialed).",
+        "Commercial leases in Louisiana should expressly waive the 5-day notice to vacate under La. Code Civ. Proc. art. 4701 if the landlord wants expedited judicial eviction.",
+        "To bind third parties (such as a building purchaser), an extract of lease must be recorded in the parish conveyance records under La. Rev. Stat. § 9:2721."
+      ]
+    },
+    "ME": {
+      "summary": "Maine distinguishes sharply between residential and commercial leases: while residential landlords have a statutory duty to mitigate under 14 M.R.S. § 6010-A, commercial landlords remain governed by traditional common law imposing no affirmative duty to mitigate unless the lease requires it or the landlord accepts surrender. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords must use judicial forcible entry and detainer (FED) proceedings rather than self-help. Notably, Maine does not require a real estate broker license solely to manage property, though brokerage/leasing commissions require licensure.",
+      "keyStatutes": [
+        {
+          "citation": "Me. Rev. Stat. tit. 33, § 51(4)",
+          "rule": "Statute of Frauds requires leases for more than one year to be in writing."
+        },
+        {
+          "citation": "Me. Rev. Stat. tit. 14, §§ 6001, 6017",
+          "rule": "Governs commercial forcible entry and detainer (FED) actions and commercial lease termination notices (7 days' notice for nonpayment/material breach if not otherwise specified)."
+        },
+        {
+          "citation": "Me. Rev. Stat. tit. 32, § 13001",
+          "rule": "Regulates real estate brokerage; pure property management without real estate sales/brokerage is exempt from licensure, though licensed brokers must follow MREC trust rules."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Enoch C. Richards Co. v. Libby",
+          "citation": "136 Me. 376, 10 A.2d 609 (1940)",
+          "holding": "Under Maine common law, a commercial landlord has no duty to mitigate damages by re-letting premises abandoned by a tenant."
+        }
+      ],
+      "draftingTraps": [
+        "Because 14 M.R.S. § 6010-A's mitigation duty applies only to residential tenancies, commercial tenants in Maine should explicitly negotiate a contractual duty to mitigate.",
+        "Commercial leases over two years must be recorded (or a memorandum recorded) under 33 M.R.S. § 201 to protect against third parties without actual notice.",
+        "Landlords must use judicial FED process under 14 M.R.S. § 6017 rather than self-help lockouts."
+      ]
+    },
+    "MD": {
+      "summary": "Maryland retains the traditional common-law rule that commercial landlords have no affirmative duty to mitigate damages (unlike residential landlords under Md. Code, Real Prop. § 8-207), while statutorily voiding lease clauses that indemnify landlords for their own negligence (Md. Code, Real Prop. § 8-105). Commercial leases exceeding seven years must be executed, acknowledged, and recorded to pass a legal estate (Md. Code, Real Prop. § 3-101), and peaceable self-help re-entry is permitted in commercial leases if expressly reserved without breach of the peace. Third-party property managers leasing real estate for others require a Maryland real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "Md. Code, Real Prop. § 8-105",
+          "rule": "Voids as against public policy any lease provision indemnifying or exonerating a landlord from liability for injuries caused by the landlord's own negligence in areas not within the tenant's exclusive control."
+        },
+        {
+          "citation": "Md. Code, Real Prop. §§ 3-101, 5-102",
+          "rule": "Requires leases exceeding one year to be in writing, and leases exceeding seven years to be executed, acknowledged, and recorded to be effective as a legal estate."
+        },
+        {
+          "citation": "Md. Code, Bus. Occ. & Prof. §§ 17-301, 17-502",
+          "rule": "Requires a real estate broker license for third-party leasing/brokerage and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Millison v. Clarke",
+          "citation": "287 Md. 420, 413 A.2d 198 (1980)",
+          "holding": "Confirmed that Maryland common law imposes no duty on a commercial landlord to mitigate damages upon tenant abandonment unless the landlord accepts surrender or the lease requires mitigation."
+        }
+      ],
+      "draftingTraps": [
+        "Indemnity clauses in commercial leases and subleases must carve out the landlord's own ordinary negligence in common areas to avoid invalidity under Md. Code, Real Prop. § 8-105.",
+        "Commercial leases with initial + renewal terms exceeding 7 years must be recorded (or a memorandum recorded) under Real Prop. § 3-101.",
+        "Tenants should negotiate an express mitigation duty and bar on self-help lockouts, as Maryland permits peaceable commercial self-help when expressly reserved."
+      ]
+    },
+    "MA": {
+      "summary": "Massachusetts modernized commercial leasing in Wesson v. Leone Enterprises by adopting the rule of mutually dependent covenants—allowing a commercial tenant to terminate a lease if the landlord breaches a significant repair covenant—and statutorily voids lease clauses indemnifying a landlord for its own negligence (Mass. Gen. Laws ch. 186, § 15). Commercial landlords have no strict automatic duty to mitigate unless terminating/liquidating damages, though courts scrutinize liquidated damages for reasonableness. Leases exceeding seven years require recording (or a Notice of Lease under G.L. c. 183, § 4) to bind third parties, and third-party leasing requires a Massachusetts real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "Mass. Gen. Laws ch. 186, § 15",
+          "rule": "Voids as against public policy any lease provision indemnifying a landlord or exonerating a landlord from liability for the landlord's own negligence."
+        },
+        {
+          "citation": "Mass. Gen. Laws ch. 183, § 4",
+          "rule": "A lease for more than seven years is not valid against third parties without actual notice unless the lease or a statutory Notice of Lease is recorded in the Registry of Deeds."
+        },
+        {
+          "citation": "Mass. Gen. Laws ch. 112, § 87PP et seq.",
+          "rule": "Requires a real estate broker license for third-party leasing for a fee and mandates segregated escrow accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Wesson v. Leone Enterprises, Inc.",
+          "citation": "437 Mass. 708, 774 N.E.2d 611 (2002)",
+          "holding": "Abandoned the independent-covenants rule in Massachusetts commercial leases, holding that a tenant may terminate a lease if the landlord breaches a covenant significant to the tenant's purpose."
+        },
+        {
+          "caseName": "Krasne v. Tedeschi & Grasso",
+          "citation": "436 Mass. 103, 762 N.E.2d 841 (2002)",
+          "holding": "Upheld a commercial lease liquidated damages clause only where it represents a reasonable forecast of damages and does not operate as an unconscionable penalty."
+        }
+      ],
+      "draftingTraps": [
+        "Under Wesson v. Leone Enterprises, Massachusetts commercial landlords should include an express 'independent covenants' clause if they wish to prevent rent withholding or termination over repair disputes.",
+        "Section 7's indemnity carve-out limited to 'gross negligence or willful misconduct' violates Mass. Gen. Laws ch. 186, § 15; carve out Landlord's own ordinary negligence and rely on mutual insurance/subrogation waivers.",
+        "Record a statutory Notice of Lease under G.L. c. 183, § 4 for any commercial lease whose initial term plus renewal options exceeds seven years."
+      ]
+    },
+    "MI": {
+      "summary": "Michigan imposes a duty on commercial landlords to make reasonable efforts to mitigate damages upon tenant abandonment and strictly prohibits self-help evictions under Michigan's Anti-Lockout Statute (MCL § 600.2918), which applies to commercial as well as residential properties. Leases exceeding one year must be in writing under the Statute of Frauds. Third-party property managers must hold a Michigan real estate broker license, execute written property management contracts with statutory disclosures, and maintain segregated trust accounts.",
+      "keyStatutes": [
+        {
+          "citation": "Mich. Comp. Laws § 600.2918",
+          "rule": "Anti-Lockout Statute prohibits self-help eviction, lockouts, and utility shutoffs in both commercial and residential tenancies, imposing treble damages for violations."
+        },
+        {
+          "citation": "Mich. Comp. Laws § 566.108",
+          "rule": "Statute of Frauds requires leases exceeding one year to be in writing and signed by the lessor."
+        },
+        {
+          "citation": "Mich. Comp. Laws §§ 339.2512c, 339.2512",
+          "rule": "Requires a real estate broker license for third-party property management, written management contracts with mandatory accounting terms, and segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Froling v. Bischoff",
+          "citation": "73 Mich. App. 496, 252 N.W.2d 832 (1977)",
+          "holding": "A commercial landlord has a duty to make reasonable efforts to mitigate damages when a tenant breaches and abandons the lease."
+        }
+      ],
+      "draftingTraps": [
+        "Commercial self-help lockouts in Michigan trigger statutory treble damages under MCL § 600.2918; landlords must use summary proceedings in District Court.",
+        "Michigan's property management statute (MCL § 339.2512c) requires management contracts to specify accounting frequency, trust-account handling, and termination procedures.",
+        "Michigan commercial leases often include explicit mitigation-cost recovery (brokerage fees, TI allowances) to protect landlords under Froling v. Bischoff."
+      ]
+    },
+    "MN": {
+      "summary": "Minnesota adheres to the traditional common-law rule that a commercial landlord has no affirmative duty to mitigate damages after tenant abandonment unless the lease requires mitigation or the landlord accepts surrender. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords must use judicial eviction proceedings under Minn. Stat. ch. 504B rather than self-help lockouts. Third-party property managers leasing real estate for others must hold a Minnesota real estate broker license and follow strict trust-account rules.",
+      "keyStatutes": [
+        {
+          "citation": "Minn. Stat. § 513.05",
+          "rule": "Statute of Frauds requires leases of real property for a term longer than one year to be in writing."
+        },
+        {
+          "citation": "Minn. Stat. §§ 504B.285, 504B.291",
+          "rule": "Governs commercial eviction actions and provides a statutory right of redemption upon payment of arrears and costs unless the lease exceeds 20 years or falls within statutory exceptions."
+        },
+        {
+          "citation": "Minn. Stat. §§ 82.55, 82.75",
+          "rule": "Requires a real estate broker license for third-party leasing/management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Gruman v. Investors Diversified Services, Inc.",
+          "citation": "247 Minn. 502, 78 N.W.2d 377 (1956)",
+          "holding": "A commercial landlord has no duty to mitigate damages by accepting a replacement tenant or re-letting premises after a tenant abandons the lease."
+        }
+      ],
+      "draftingTraps": [
+        "Under Gruman v. Investors Diversified Services, commercial tenants in Minnesota should insist on an express contractual duty to mitigate and reasonable assignment/sublease consent language.",
+        "Minn. Stat. § 504B.291 gives commercial tenants a statutory right to redeem a lease terminated solely for nonpayment of rent before possession is delivered; landlords should draft clear non-monetary default triggers as well.",
+        "Self-help lockouts risk treble damages under Minn. Stat. § 557.08; always use judicial eviction."
+      ]
+    },
+    "MS": {
+      "summary": "Mississippi remains one of the few states strictly adhering to the traditional common-law rule that a commercial landlord has no duty to mitigate damages upon tenant abandonment unless the lease expressly requires it. Leases exceeding one year must be in writing under the Statute of Frauds, and peaceable self-help re-entry is permitted only if expressly authorized by the lease without breach of the peace (otherwise judicial eviction under Miss. Code Ann. § 89-7-27 applies). Third-party property managers must hold a Mississippi real estate broker license and maintain segregated trust accounts.",
+      "keyStatutes": [
+        {
+          "citation": "Miss. Code Ann. § 15-3-1(c)",
+          "rule": "Statute of Frauds requires any lease of land for a longer term than one year to be in writing."
+        },
+        {
+          "citation": "Miss. Code Ann. §§ 89-7-27, 89-7-51",
+          "rule": "Governs commercial eviction proceedings and grants commercial landlords a statutory lien on tenant property on the premises."
+        },
+        {
+          "citation": "Miss. Code Ann. §§ 73-35-1, 73-35-21",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and governs broker escrow accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Alsup v. Banks",
+          "citation": "68 Miss. 664, 9 So. 895 (1891)",
+          "holding": "A landlord has no common-law duty to mitigate damages upon tenant abandonment and may leave the premises vacant while suing for rent as it becomes due."
+        }
+      ],
+      "draftingTraps": [
+        "Under Alsup v. Banks, commercial tenants must negotiate an express mitigation clause to avoid liability for unmitigated future rent.",
+        "Commercial leases in Mississippi should clearly state whether re-entry to re-let preserves the lease for the tenant's account rather than operating as a surrender.",
+        "Third-party property managers must hold a Mississippi broker license and avoid commingling owner trust funds."
+      ]
+    },
+    "MO": {
+      "summary": "Missouri gives commercial landlords three traditional options upon tenant abandonment—leave premises vacant and sue for rent as due (with no duty to mitigate), re-let for the tenant's account upon notice (triggering a duty to mitigate), or accept surrender—and enforces negotiated commercial lease terms strictly. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords must use judicial unlawful detainer or rent-and-possession actions rather than forcible self-help. Third-party property managers must hold a Missouri real estate broker license and maintain segregated escrow accounts.",
+      "keyStatutes": [
+        {
+          "citation": "Mo. Rev. Stat. § 432.010",
+          "rule": "Statute of Frauds requires leases exceeding one year to be in writing."
+        },
+        {
+          "citation": "Mo. Rev. Stat. §§ 534.030, 535.020",
+          "rule": "Establishes unlawful detainer and rent-and-possession judicial remedies for commercial evictions."
+        },
+        {
+          "citation": "Mo. Rev. Stat. §§ 339.010, 339.105",
+          "rule": "Requires a real estate broker license for third-party leasing/management and mandates segregated escrow accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "MRI Northwest Rentals Investments I, Inc. v. Schnucks-Twenty-Five, Inc.",
+          "citation": "807 S.W.2d 531 (Mo. Ct. App. 1991)",
+          "holding": "A Missouri commercial landlord has no duty to mitigate damages if it chooses to leave abandoned premises vacant and collect rent as it becomes due, but must mitigate if it elects to re-let for the tenant's account."
+        }
+      ],
+      "draftingTraps": [
+        "Under MRI Northwest Rentals, landlords who re-enter and re-let without giving notice that they are doing so for the tenant's account risk an implied acceptance of surrender terminating future rent.",
+        "Missouri Mo. Rev. Stat. § 441.030 prohibits a tenant with a term under two years from assigning or subletting without landlord's written consent.",
+        "Commercial leases should specify whether double-rent holdover damages under Mo. Rev. Stat. § 441.080 apply or are superseded by a contractual holdover rate."
+      ]
+    },
+    "MT": {
+      "summary": "Montana applies general contract principles to commercial leases, requiring landlords to take reasonable steps to mitigate damages upon tenant abandonment under Mont. Code Ann. § 27-1-311 and disfavoring unmitigated penalty clauses. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords must use judicial unlawful detainer actions rather than self-help. Third-party property managers must hold either a dedicated Montana Property Manager license or a Real Estate Broker license and follow strict Board of Realty Regulation trust-account rules.",
+      "keyStatutes": [
+        {
+          "citation": "Mont. Code Ann. § 28-2-903(1)(d)",
+          "rule": "Statute of Frauds requires leases of real property for a period longer than one year to be in writing."
+        },
+        {
+          "citation": "Mont. Code Ann. § 27-1-311",
+          "rule": "Establishes general contract damages and avoidable-consequences (mitigation) principles applied to commercial leases."
+        },
+        {
+          "citation": "Mont. Code Ann. §§ 37-51-601 to 37-51-608",
+          "rule": "Requires a dedicated Montana Property Manager license (or broker license) for third-party property management and mandates trust accounting."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Bronken's Good Time Co. v. J.W. Brown & Associates",
+          "citation": "203 Mont. 427, 661 P.2d 861 (1983)",
+          "holding": "Confirmed that Montana applies general contract mitigation principles to commercial agreements, barring recovery of avoidable damages."
+        }
+      ],
+      "draftingTraps": [
+        "Montana requires a dedicated Property Manager license under MCA § 37-51-601 if the manager is not a licensed broker; verify license status in Section 1 of the Property Management Agreement.",
+        "Unmitigated rent-acceleration clauses are vulnerable as unenforceable penalties under Mont. Code Ann. § 28-2-721; draft present-value net-loss formulas.",
+        "Commercial leases over one year must be in writing and should be recorded via memorandum if long-term."
+      ]
+    },
+    "NE": {
+      "summary": "Nebraska imposes an affirmative duty on commercial landlords to make reasonable efforts to mitigate damages upon tenant abandonment, shifting from the old property-law view to contract principles. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords must use judicial forcible entry and detainer (FED) proceedings rather than self-help. Third-party property managers leasing or collecting rent for others must hold a Nebraska real estate broker license and follow Nebraska Real Estate Commission trust-account rules.",
+      "keyStatutes": [
+        {
+          "citation": "Neb. Rev. Stat. § 36-105",
+          "rule": "Statute of Frauds requires every lease for a longer period than one year to be in writing and signed by the lessor."
+        },
+        {
+          "citation": "Neb. Rev. Stat. §§ 25-21,219 to 25-21,235",
+          "rule": "Governs commercial forcible entry and detainer (FED) actions and statutory three-day notice to leave premises."
+        },
+        {
+          "citation": "Neb. Rev. Stat. §§ 81-885.02, 81-885.21",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Properties Investment Group of Mid-America v. JBA, Inc.",
+          "citation": "242 Neb. 439, 495 N.W.2d 624 (1993)",
+          "holding": "A commercial landlord has a duty to take all reasonable steps to reduce damages upon a tenant's abandonment, though the tenant bears the burden of proving failure to mitigate."
+        }
+      ],
+      "draftingTraps": [
+        "Commercial leases in Nebraska should expressly allow recovery of reasonable re-letting expenses (brokerage commissions, build-out) as part of mitigated damages.",
+        "Neb. Rev. Stat. § 25-21,221 requires a 3-day notice to quit before filing FED; ensure contractual notices are structured to satisfy the statutory notice simultaneously where possible.",
+        "Exclusive property management agreements must specify a definite termination date under NREC rules."
+      ]
+    },
+    "NV": {
+      "summary": "Nevada imposes a duty on commercial landlords to mitigate damages upon tenant abandonment while expressly permitting commercial lockouts under Nev. Rev. Stat. § 118C.200 after rent is five days past due if the landlord posts a mandatory statutory notice on the premises. Leases exceeding one year must be in writing under the Statute of Frauds. Third-party property managers must hold both a Nevada real estate license and a separate Nevada Property Management Permit (NRS § 645.6052) under a licensed broker.",
+      "keyStatutes": [
+        {
+          "citation": "Nev. Rev. Stat. § 118C.200",
+          "rule": "Authorizes commercial landlords to change locks after rent is 5 days delinquent provided a written notice is posted on the front door stating the name and address/phone of the person from whom a new key may be obtained upon payment."
+        },
+        {
+          "citation": "Nev. Rev. Stat. § 111.210",
+          "rule": "Statute of Frauds requires leases exceeding one year to be in writing."
+        },
+        {
+          "citation": "Nev. Rev. Stat. §§ 645.6052, 645.6056",
+          "rule": "Requires a separate Nevada Property Management Permit in addition to a real estate license, plus a written management agreement with mandatory statutory terms and trust accounting."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Connor v. Southern Nevada Paving, Inc.",
+          "citation": "103 Nev. 353, 741 P.2d 800 (1987)",
+          "holding": "Confirmed that Nevada applies the contract duty to mitigate damages, requiring non-breaching commercial parties to take reasonable steps to minimize losses."
+        }
+      ],
+      "draftingTraps": [
+        "Commercial landlords exercising NRS § 118C.200 lockouts must strictly post the statutory key-retrieval notice and follow NRS § 118C.230 for abandoned tenant personal property, or face wrongful-lockout liability.",
+        "Property managers in Nevada must hold BOTH a real estate license AND a Property Management Permit under NRS § 645.6052, and the management agreement must include all mandatory terms under NRS § 645.6056.",
+        "Commercial tenants should negotiate written notice-and-cure periods before any NRS § 118C.200 lockout."
+      ]
+    },
+    "NH": {
+      "summary": "New Hampshire treats commercial leases under modern contract principles, expecting commercial landlords to exercise reasonable diligence to mitigate damages upon tenant abandonment and holding landlords to an ordinary-care tort standard rather than traditional landlord immunity. Leases exceeding one year must be in writing, and commercial leases exceeding seven years must be recorded (or a Notice of Lease under RSA § 477:7-a recorded) to bind third parties. Third-party property managers leasing real estate for others must hold a New Hampshire real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "N.H. Rev. Stat. Ann. § 477:7-a",
+          "rule": "Requires leases exceeding seven years (or a statutory Notice of Lease) to be recorded in the county Registry of Deeds to be effective against third parties without notice."
+        },
+        {
+          "citation": "N.H. Rev. Stat. Ann. §§ 540:2, 540:3",
+          "rule": "Governs commercial eviction notices (7 days' notice to quit for nonpayment of rent) and judicial possessory actions."
+        },
+        {
+          "citation": "N.H. Rev. Stat. Ann. §§ 331-A:3, 331-A:13",
+          "rule": "Requires a real estate broker license for third-party leasing/management and mandates segregated escrow accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Sargent v. Ross",
+          "citation": "113 N.H. 388, 308 A.2d 528 (1973)",
+          "holding": "Abolished traditional common-law landlord tort immunity in New Hampshire, holding landlords to a standard of reasonable care under all the circumstances."
+        }
+      ],
+      "draftingTraps": [
+        "Because Sargent v. Ross exposes New Hampshire landlords to ordinary-negligence premises liability, commercial leases must carefully allocate maintenance duties, CGL additional-insured status, and mutual waivers of subrogation.",
+        "Record a statutory Notice of Lease under RSA § 477:7-a for any commercial lease exceeding seven years (including renewal options).",
+        "Avoid self-help eviction; use statutory judicial eviction under RSA ch. 540."
+      ]
+    },
+    "NJ": {
+      "summary": "New Jersey pioneered the modern landlord duty to mitigate damages in Sommer v. Kridel and expressly extended that duty to commercial leases in McGuire v. City of Jersey City; it also recognizes robust constructive eviction rights when structural defects render commercial premises unusable. Leases exceeding three years must be in writing under New Jersey's Statute of Frauds (N.J.S.A. § 25:1-12), and landlords must use judicial summary dispossess actions in Special Civil Part rather than forcible self-help. Third-party property managers leasing real property for others must hold a New Jersey real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "N.J. Stat. Ann. § 25:1-12",
+          "rule": "Statute of Frauds requires leases of real estate for more than three years to be in writing."
+        },
+        {
+          "citation": "N.J. Stat. Ann. § 2A:18-53",
+          "rule": "Governs commercial summary dispossess actions in Superior Court, Law Division, Special Civil Part."
+        },
+        {
+          "citation": "N.J. Stat. Ann. §§ 45:15-1, 45:15-12.5",
+          "rule": "Requires a real estate broker license for third-party leasing/management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Sommer v. Kridel",
+          "citation": "74 N.J. 446, 378 A.2d 767 (1977)",
+          "holding": "Established that landlords have an affirmative duty to make reasonable efforts to mitigate damages upon tenant abandonment, placing the burden of proof on the landlord."
+        },
+        {
+          "caseName": "McGuire v. City of Jersey City",
+          "citation": "125 N.J. 310, 593 A.2d 309 (1991)",
+          "holding": "Expressly extended the Sommer v. Kridel duty to mitigate damages to commercial leases."
+        },
+        {
+          "caseName": "Reste Realty Corp. v. Cooper",
+          "citation": "53 N.J. 444, 251 A.2d 268 (1969)",
+          "holding": "Recognized constructive eviction in commercial leases where persistent structural defects (flooding) substantially interfere with the tenant's use and enjoyment."
+        }
+      ],
+      "draftingTraps": [
+        "Because New Jersey places the burden of proving mitigation on the commercial landlord (Sommer / McGuire), landlords must keep detailed records of re-letting efforts and expressly allow recovery of mitigation costs.",
+        "Commercial leases in New Jersey are subject to strict environmental cleanup statutes (ISRA, N.J.S.A. § 13:1K-6 et seq.) for industrial establishments; include explicit ISRA compliance clauses for warehouse/industrial leases.",
+        "Do not use self-help lockouts; use Special Civil Part summary dispossess proceedings under N.J.S.A. § 2A:18-53."
+      ]
+    },
+    "NM": {
+      "summary": "New Mexico imposes a duty on commercial landlords to make reasonable efforts to mitigate damages upon tenant abandonment, while enforcing clear commercial lease default and transfer clauses. Leases exceeding one year must be in writing under the Statute of Frauds, and commercial rent receipts are subject to New Mexico's Gross Receipts Tax (GRT) unless exempt (note that leasing real property is generally deductible under NMSA § 7-9-53, though property management fees are subject to GRT!). Third-party property managers must hold a New Mexico real estate broker license and follow NMREC trust-account rules.",
+      "keyStatutes": [
+        {
+          "citation": "N.M. Stat. Ann. § 48-3-5",
+          "rule": "Grants commercial landlords a statutory landlord's lien on tenant personal property on the premises for unpaid rent."
+        },
+        {
+          "citation": "N.M. Stat. Ann. § 7-9-53",
+          "rule": "Exempts receipts from leasing real property from New Mexico Gross Receipts Tax (GRT), though management fees and certain licenses remain taxable."
+        },
+        {
+          "citation": "N.M. Stat. Ann. §§ 61-29-1, 61-29-12",
+          "rule": "Requires a real estate broker license for third-party property management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Mesilla Valley Mall Co. v. Crown Industries",
+          "citation": "111 N.M. 663, 808 P.2d 633 (1991)",
+          "holding": "A commercial landlord has a duty to make reasonable efforts to mitigate damages upon tenant abandonment, and re-entry for the landlord's own use may constitute acceptance of surrender."
+        }
+      ],
+      "draftingTraps": [
+        "Property Management Agreements in New Mexico must address Gross Receipts Tax (GRT) on management fees, which is taxable even though base commercial real estate rent is generally deductible under NMSA § 7-9-53.",
+        "Tenants with equipment financing should negotiate a waiver or subordination of the statutory landlord's lien under NMSA § 48-3-5.",
+        "Commercial landlords must carefully document that any re-entry after abandonment is to mitigate for the tenant's account to avoid an implied surrender under Mesilla Valley Mall."
+      ]
+    },
+    "NY": {
+      "summary": "New York is the premier traditional commercial-lease jurisdiction: commercial landlords have NO duty to mitigate damages upon tenant abandonment (*Holy Properties*), tenants rely on pre-expiration *Yellowstone* injunctions to toll cure periods while litigating lease defaults, and strict statutory guardrails govern automatic renewals (GOL § 5-905), landlord negligence indemnities (GOL § 5-321), and security deposit anti-commingling (GOL § 7-103). Leases exceeding one year must be in writing under GOL § 5-703, and third-party leasing/property management requires a New York real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "N.Y. Gen. Oblig. Law § 5-905",
+          "rule": "An automatic renewal clause in a lease of real property is unenforceable unless the landlord serves written notice calling attention to the clause personally or by certified mail 15–30 days before the tenant's opt-out deadline."
+        },
+        {
+          "citation": "N.Y. Gen. Oblig. Law § 5-321",
+          "rule": "Voids lease clauses exempting a landlord from liability for the landlord's own negligence, except where sophisticated commercial parties allocate risk through mutual insurance and waivers of subrogation."
+        },
+        {
+          "citation": "N.Y. Gen. Oblig. Law § 7-103",
+          "rule": "Requires commercial and residential security deposits to be held in trust and NEVER commingled with landlord's personal or operating funds; commingling triggers immediate forfeiture of the right to retain the deposit."
+        },
+        {
+          "citation": "N.Y. Gen. Oblig. Law § 5-903",
+          "rule": "Renders automatic renewal clauses in B2B service/maintenance contracts (including certain property management contracts) unenforceable unless 15–30 days' advance notice is served personally or by certified mail."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Holy Properties Ltd., L.P. v. Kenneth Cole Productions, Inc.",
+          "citation": "87 N.Y.2d 130, 661 N.E.2d 694 (1995)",
+          "holding": "Commercial landlords in New York have no duty to mitigate damages when a tenant abandons the premises and may leave the space vacant while recovering all rent as due."
+        },
+        {
+          "caseName": "First National Stores, Inc. v. Yellowstone Shopping Center, Inc.",
+          "citation": "21 N.Y.2d 630, 237 N.E.2d 868 (1968)",
+          "holding": "Established the 'Yellowstone injunction,' allowing a commercial tenant to toll the running of a lease cure period before expiration so the tenant can litigate an alleged default without forfeiting the lease."
+        },
+        {
+          "caseName": "Great Northern Ins. Co. v. Interior Construction Corp.",
+          "citation": "7 N.Y.3d 412, 857 N.E.2d 60 (2006)",
+          "holding": "Held that GOL § 5-321 does not invalidate a commercial lease indemnity where sophisticated parties negotiate mutual insurance procurement and waivers of subrogation."
+        }
+      ],
+      "draftingTraps": [
+        "Under NY GOL § 7-103, commingling a commercial tenant's or subtenant's security deposit is a statutory conversion that entitles the tenant to immediate return; explicitly require segregated trust-account holding.",
+        "NY GOL § 5-905 (leases) and § 5-903 (service contracts) render automatic renewals unenforceable unless timely certified-mail/personal reminder notices are served 15–30 days before the opt-out window.",
+        "Section 7's indemnity carve-out limited to gross negligence risks invalidation under GOL § 5-321 unless paired with the mutual insurance/waiver-of-subrogation framework approved in Great Northern.",
+        "In NYC, commercial leases with annual rent >= $250,000 in Manhattan south of 96th Street may trigger NYC Commercial Rent Tax (CRT); clarify tax allocation."
+      ]
+    },
+    "NC": {
+      "summary": "North Carolina imposes a duty on commercial landlords to mitigate damages upon tenant abandonment, statutorily voids all pre-dispute contractual jury trial waivers (N.C. Gen. Stat. § 22B-10), and requires leases exceeding three years to be in writing and recorded (or a memorandum recorded under N.C. Gen. Stat. § 47-18) to bind third parties. Commercial self-help eviction is strictly prohibited (requiring summary ejectment under N.C. Gen. Stat. § 42-25.6 / ch. 42), and third-party property managers must hold a North Carolina real estate broker license with definite-termination-date management agreements.",
+      "keyStatutes": [
+        {
+          "citation": "N.C. Gen. Stat. § 22B-10",
+          "rule": "Renders any pre-dispute contractual provision waiving the right to trial by jury unconscionable and unenforceable as a matter of public policy."
+        },
+        {
+          "citation": "N.C. Gen. Stat. §§ 22-2, 47-18",
+          "rule": "Requires leases exceeding three years to be in writing and recorded (or a Memorandum of Lease recorded) to be valid against lien creditors or purchasers for value."
+        },
+        {
+          "citation": "N.C. Gen. Stat. §§ 93A-2, 93A-6; 21 NCAC 58A .0104",
+          "rule": "Requires a real estate broker license for third-party property management, segregated trust accounts, and written management agreements with a definite termination date (no unnotified auto-renewal)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Isbey v. Crews",
+          "citation": "55 N.C. App. 47, 284 S.E.2d 534 (1981)",
+          "holding": "A commercial landlord has a duty to use reasonable efforts to mitigate damages upon a tenant's abandonment of leased premises."
+        }
+      ],
+      "draftingTraps": [
+        "Pre-dispute jury waivers in commercial leases, subleases, and property management agreements are VOID in North Carolina under N.C. Gen. Stat. § 22B-10; use arbitration if a non-jury forum is desired.",
+        "Record a Memorandum of Lease under N.C. Gen. Stat. § 47-18 for any commercial lease exceeding three years to protect against subsequent purchasers and lenders.",
+        "Under 21 NCAC 58A .0104, North Carolina property management agreements must contain a definite termination date and cannot automatically renew without complying with NCREC notice/opt-out rules."
+      ]
+    },
+    "ND": {
+      "summary": "North Dakota broke from traditional common law in Mar-Son, Inc. v. Terwaho Enterprises to impose a clear affirmative duty on commercial landlords to make diligent, good-faith efforts to mitigate damages upon tenant default. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords must use judicial eviction proceedings under N.D.C.C. ch. 47-32 rather than forcible self-help. Third-party property managers leasing real property for others must hold a North Dakota real estate broker license and maintain segregated trust accounts.",
+      "keyStatutes": [
+        {
+          "citation": "N.D. Cent. Code § 9-06-04(3)",
+          "rule": "Statute of Frauds requires leases of real property for a longer period than one year to be in writing."
+        },
+        {
+          "citation": "N.D. Cent. Code §§ 47-32-01, 47-32-02",
+          "rule": "Governs commercial eviction actions and requires a statutory three-day notice of intention to evict."
+        },
+        {
+          "citation": "N.D. Cent. Code §§ 43-23-05, 43-23-11.1",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Mar-Son, Inc. v. Terwaho Enterprises, Inc.",
+          "citation": "259 N.W.2d 289 (N.D. 1977)",
+          "holding": "Adopted the modern contract rule requiring commercial landlords to make reasonable, good-faith efforts to mitigate damages upon tenant abandonment."
+        },
+        {
+          "caseName": "Ruud v. Larson",
+          "citation": "392 N.W.2d 62 (N.D. 1986)",
+          "holding": "Reaffirmed that a commercial landlord must demonstrate diligent, good-faith re-letting efforts to recover full damages after default."
+        }
+      ],
+      "draftingTraps": [
+        "Commercial landlords in North Dakota must actively market abandoned space and document mitigation efforts to recover remaining rent under Mar-Son and Ruud.",
+        "N.D.C.C. § 47-16-02 limits leases of town or city lots to 99 years and agricultural land to 10 years.",
+        "Ensure contractual default notices are coordinated with the statutory 3-day eviction notice under N.D.C.C. § 47-32-02."
+      ]
+    },
+    "OH": {
+      "summary": "Ohio imposes an affirmative duty on commercial landlords to mitigate damages upon tenant abandonment (*Frenchtown Square*) and enforces a notorious execution trap: under Ohio Rev. Code § 5301.01, any lease exceeding three years MUST be signed by the lessor and notarized/acknowledged, or the lease is defectively executed and converts into a mere periodic tenancy! Peaceable commercial self-help re-entry is permitted if expressly authorized by the lease without breach of the peace. Third-party property managers leasing or collecting rent for others must hold an Ohio real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "Ohio Rev. Code §§ 5301.01, 5301.08",
+          "rule": "Requires any lease for a term exceeding three years (including amendments extending the term beyond three years) to be signed by the lessor and acknowledged before a notary public; defectively executed leases convert to periodic tenancies."
+        },
+        {
+          "citation": "Ohio Rev. Code § 5301.251",
+          "rule": "Authorizes recording a notarized Memorandum of Lease to give constructive notice to third parties."
+        },
+        {
+          "citation": "Ohio Rev. Code §§ 4735.01, 4735.02, 4735.18",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Frenchtown Square Partnership v. Lemstone, Inc.",
+          "citation": "99 Ohio St. 3d 254, 791 N.E.2d 417 (2003)",
+          "holding": "A commercial landlord has an affirmative duty to make reasonable efforts to mitigate damages caused by a tenant's breach and abandonment."
+        },
+        {
+          "caseName": "Delfino v. Paul Davies Chevrolet, Inc.",
+          "citation": "2 Ohio St. 2d 282, 209 N.E.2d 194 (1965)",
+          "holding": "A lease exceeding three years that fails to comply with Ohio's statutory acknowledgment formalities under R.C. § 5301.01 is invalid as a multi-year lease and creates only a periodic tenancy."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL OHIO TRAP: Any commercial lease, sublease, or lease amendment exceeding 3 years MUST have the landlord's signature notarized under Ohio Rev. Code § 5301.01, or either party may walk away at the end of a rent period under Delfino.",
+        "Under Frenchtown Square, commercial landlords cannot leave space vacant and sue for full rent, though the parties may agree on reasonable, objective re-letting standards (e.g., tenant mix in a shopping center).",
+        "Commercial tenants should negotiate a contractual waiver of peaceable self-help lockouts."
+      ]
+    },
+    "OK": {
+      "summary": "Oklahoma excludes commercial leases from its Residential Landlord and Tenant Act, leaving commercial tenancies to common-law caveat emptor and contract principles where landlords traditionally have three options upon abandonment—leave vacant and sue for rent (no implied mitigation duty), re-let for tenant's account upon notice, or accept surrender. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords should use judicial forcible entry and detainer (FED) proceedings rather than self-help. Third-party property managers must hold an Oklahoma real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "Okla. Stat. tit. 15, § 136(4)",
+          "rule": "Statute of Frauds requires leases of real property for a period longer than one year to be in writing."
+        },
+        {
+          "citation": "Okla. Stat. tit. 41, §§ 6, 7",
+          "rule": "Requires a statutory five-day notice to quit for nonpayment of rent (10 days if tenancy >=3 months) unless waived in a commercial lease."
+        },
+        {
+          "citation": "Okla. Stat. tit. 59, §§ 858-102, 858-301",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Carpenter v. Riddle",
+          "citation": "527 P.2d 592 (Okla. 1974)",
+          "holding": "Outlined an Oklahoma commercial landlord's common-law remedies upon tenant abandonment, including leaving premises vacant to sue for rent or re-letting for the tenant's account."
+        }
+      ],
+      "draftingTraps": [
+        "Because Oklahoma imposes no implied commercial mitigation duty under Carpenter v. Riddle, tenants should negotiate an express mitigation clause.",
+        "Oklahoma's Residential Landlord and Tenant Act (41 O.S. § 101 et seq.) does not apply to commercial leases, so all repair, notice, and deposit-return rules must be drafted explicitly.",
+        "Under 41 O.S. § 10, a tenant with a lease of two years or less cannot assign or transfer without landlord's written consent."
+      ]
+    },
+    "OR": {
+      "summary": "Oregon imposes an affirmative duty on commercial landlords to mitigate damages upon tenant abandonment (*Wright v. Baumann*) and prohibits forcible self-help eviction in favor of judicial FED proceedings. Leases exceeding one year must be in writing under the Statute of Frauds. Oregon heavily regulates property management: third-party managers must hold either an Oregon Property Manager license or Principal Broker license and execute written property management agreements containing mandatory statutory clauses (identifying code, specific trust-account terms, and record-retention duties) under OAR 863-025-0020.",
+      "keyStatutes": [
+        {
+          "citation": "Or. Rev. Stat. § 41.580(1)(e)",
+          "rule": "Statute of Frauds requires leases of real property for a period longer than one year to be in writing."
+        },
+        {
+          "citation": "Or. Rev. Stat. §§ 91.090, 105.110",
+          "rule": "Provides a statutory 10-day grace period for commercial rent default unless modified by the lease, and governs judicial FED eviction."
+        },
+        {
+          "citation": "Or. Rev. Stat. § 696.890; Or. Admin. R. 863-025-0020",
+          "rule": "Requires a licensed Property Manager or Principal Broker and mandates specific statutory disclosures, unique identifying codes, and segregated clients' trust accounts in every Property Management Agreement."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Wright v. Baumann",
+          "citation": "239 Or. 410, 398 P.2d 119 (1965)",
+          "holding": "Held that a commercial lease is governed by contract principles, imposing an affirmative duty on the landlord to make reasonable efforts to mitigate damages upon tenant abandonment."
+        }
+      ],
+      "draftingTraps": [
+        "Generic Property Management Agreements fail Oregon Real Estate Agency audits unless they include the mandatory elements of OAR 863-025-0020 (identifying code, exact trust-account authority, disbursement schedule, and termination accounting).",
+        "Under ORS § 91.090, unless the commercial lease expressly specifies a different rent-default grace period, Oregon supplies a default 10-day grace period.",
+        "Commercial landlords must document reasonable re-letting efforts under Wright v. Baumann to recover future rent."
+      ]
+    },
+    "PA": {
+      "summary": "Pennsylvania adheres firmly to the traditional rule that a commercial landlord has NO duty to mitigate damages upon tenant abandonment (*Stonehedge Square*) and is one of the very few states permitting commercial confessions of judgment for both possession and money damages when executed with strict conspicuousness formalities. Leases exceeding three years must be in writing under Pennsylvania's Landlord and Tenant Act (68 P.S. § 250.202). Third-party property managers leasing or collecting rent for others must hold a Pennsylvania real estate broker license and follow escrow rules.",
+      "keyStatutes": [
+        {
+          "citation": "68 Pa. Stat. §§ 250.202, 250.203",
+          "rule": "Statute of Frauds requires leases exceeding three years to be in writing; oral leases exceeding three years operate only as tenancies at will."
+        },
+        {
+          "citation": "Pa. R. Civ. P. 2950–2986",
+          "rule": "Permits commercial confession-of-judgment (cognovit) clauses for money and ejectment ONLY if clear, conspicuous, explicitly restated in amendments, and knowingly executed."
+        },
+        {
+          "citation": "63 Pa. Stat. §§ 455.301, 455.604",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated escrow accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Stonehedge Square Ltd. Partnership v. Movie Merchants, Inc.",
+          "citation": "552 Pa. 412, 715 A.2d 1082 (1998)",
+          "holding": "Held squarely that a Pennsylvania commercial landlord has no duty to mitigate damages when a tenant breaches and abandons a commercial lease."
+        }
+      ],
+      "draftingTraps": [
+        "Under Stonehedge Square, commercial tenants in Pennsylvania face full unmitigated rent exposure unless they negotiate an express contractual duty to mitigate.",
+        "If a Pennsylvania commercial lease includes a confession of judgment, ANY subsequent Lease Amendment or Extension must conspicuously restate the confession-of-judgment clause (mere ratification is insufficient under PA case law).",
+        "Commercial leases in Pennsylvania should expressly waive the statutory 15-day/30-day notice to quit under 68 P.S. § 250.501 if the landlord desires shorter contractual notice."
+      ]
+    },
+    "RI": {
+      "summary": "Rhode Island excludes commercial leases from its Residential Landlord and Tenant Act, governing commercial tenancies by contract terms and common-law property principles (where landlords have substantial latitude unless the lease requires mitigation). Leases exceeding one year must be in writing and, to bind third parties without actual notice, must be acknowledged and recorded under R.I. Gen. Laws § 34-11-1. Third-party property managers leasing real property for others must hold a Rhode Island real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "R.I. Gen. Laws § 34-11-1",
+          "rule": "Requires leases for a term longer than one year to be in writing, and to be acknowledged and recorded to be valid against third parties without notice."
+        },
+        {
+          "citation": "R.I. Gen. Laws § 34-18.1-9",
+          "rule": "Governs commercial evictions and statutory five-day written demand for rent past due by 15 days unless modified by lease terms."
+        },
+        {
+          "citation": "R.I. Gen. Laws §§ 5-20.5-6, 5-20.5-26",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated escrow accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Bove v. Transcom Electronics, Inc.",
+          "citation": "116 R.I. 210, 353 A.2d 613 (1976)",
+          "holding": "Addressed commercial lease surrender, trade-fixture removal rights, and tenant waste/restoration liabilities at lease expiration."
+        }
+      ],
+      "draftingTraps": [
+        "Under R.I. Gen. Laws § 34-18.1-9, commercial landlords have a statutory remedy for eviction after 15 days' rent delinquency and 5 days' demand; harmonize contractual cure periods carefully.",
+        "Record a Memorandum of Lease under R.I. Gen. Laws § 34-11-1 for any commercial lease exceeding one year to protect the tenant's interest against third parties.",
+        "Clearly define trade-fixture ownership and end-of-term restoration obligations to prevent disputes like Bove v. Transcom Electronics."
+      ]
+    },
+    "SC": {
+      "summary": "South Carolina imposes a duty on commercial landlords to mitigate damages upon tenant abandonment and authorizes statutory distraint for rent alongside judicial ejectment proceedings under S.C. Code Ann. Title 27. Leases exceeding one year must be in writing, and leases exceeding one year must be recorded (or a memorandum recorded) to protect against subsequent purchasers or creditors. Third-party property managers must hold either a dedicated South Carolina Property Manager license or Real Estate Broker license and execute written management agreements with mandatory statutory provisions under S.C. Code § 40-57-135.",
+      "keyStatutes": [
+        {
+          "citation": "S.C. Code Ann. §§ 27-35-20, 30-7-10",
+          "rule": "Requires leases exceeding one year to be in writing and recorded (or a memorandum recorded) to bind subsequent purchasers or creditors without notice."
+        },
+        {
+          "citation": "S.C. Code Ann. §§ 27-37-10, 27-39-210",
+          "rule": "Governs commercial ejectment proceedings and statutory distraint of tenant personal property for unpaid rent."
+        },
+        {
+          "citation": "S.C. Code Ann. §§ 40-57-30, 40-57-135",
+          "rule": "Requires a Property Manager or Broker license for third-party management, segregated trust accounts, and written management agreements with definite termination terms."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "United States Rubber Co. v. White Tire Co.",
+          "citation": "231 S.C. 84, 97 S.E.2d 403 (1956)",
+          "holding": "A commercial landlord has a duty to make reasonable efforts to mitigate damages by re-letting premises abandoned by a tenant."
+        }
+      ],
+      "draftingTraps": [
+        "South Carolina Property Management Agreements must comply with S.C. Code § 40-57-135 (explicit compensation, trust account handling, definite termination date/notice) and be executed by a licensed Property Manager-in-Charge or Broker-in-Charge.",
+        "Record a Memorandum of Lease under S.C. Code § 30-7-10 for commercial leases exceeding one year.",
+        "Under S.C. Code § 27-35-60, a commercial tenant cannot sublet without landlord's written consent unless the lease expressly permits it."
+      ]
+    },
+    "SD": {
+      "summary": "South Dakota applies general contract principles to commercial leases, requiring landlords to make reasonable efforts to mitigate damages upon tenant abandonment and disfavoring unmitigated liquidated-damages penalties. Leases exceeding one year must be in writing under the Statute of Frauds, and landlords must use judicial forcible entry and detainer (FED) actions rather than forcible self-help. Third-party property managers must hold a South Dakota Property Manager license or Real Estate Broker license and maintain segregated trust accounts.",
+      "keyStatutes": [
+        {
+          "citation": "S.D. Codified Laws § 53-8-2(3)",
+          "rule": "Statute of Frauds requires any lease of real property for a period longer than one year to be in writing."
+        },
+        {
+          "citation": "S.D. Codified Laws §§ 21-16-1, 21-16-2",
+          "rule": "Governs commercial forcible entry and detainer (FED) actions and requires a statutory three-day notice to quit."
+        },
+        {
+          "citation": "S.D. Codified Laws §§ 36-21A-27, 36-21A-80",
+          "rule": "Requires a Property Manager or Broker license for third-party management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Safari, Inc. v. Verdoorn",
+          "citation": "446 N.W.2d 44 (S.D. 1989)",
+          "holding": "Confirmed that South Dakota applies contract principles to commercial lease defaults and scrutinizes penalty clauses that fail to reflect actual mitigated loss."
+        }
+      ],
+      "draftingTraps": [
+        "Under S.D.C.L. § 53-9-5, liquidated-damages clauses in commercial leases are void unless actual damages would be impracticable or extremely difficult to fix.",
+        "Third-party managers must hold an active South Dakota Property Manager or Broker license under S.D.C.L. § 36-21A-27.",
+        "Ensure commercial leases harmonize contractual cure periods with the statutory 3-day notice to quit under S.D.C.L. § 21-16-2."
+      ]
+    },
+    "TN": {
+      "summary": "Tennessee imposes a clear affirmative duty on commercial landlords to make reasonable efforts to mitigate damages upon tenant abandonment (*Hailey v. Cunningham*). Leases exceeding one year must be in writing under the Statute of Frauds, and leases exceeding three years must be registered (recorded) to bind third parties without actual notice (Tenn. Code Ann. § 66-7-101). Third-party property managers leasing or collecting rent for others must hold a Tennessee real estate broker license and follow TREC escrow rules.",
+      "keyStatutes": [
+        {
+          "citation": "Tenn. Code Ann. §§ 29-2-101(a)(4), 66-7-101",
+          "rule": "Requires leases exceeding one year to be in writing, and leases exceeding three years to be registered (recorded) to bind third parties without notice."
+        },
+        {
+          "citation": "Tenn. Code Ann. §§ 29-18-101 to 29-18-134",
+          "rule": "Governs forcible entry and detainer (FED) judicial actions for recovering commercial possession."
+        },
+        {
+          "citation": "Tenn. Code Ann. §§ 62-13-102, 62-13-321",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated escrow accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Hailey v. Cunningham",
+          "citation": "654 S.W.2d 392 (Tenn. 1983)",
+          "holding": "A commercial landlord has an affirmative duty to mitigate damages upon tenant abandonment by making reasonable efforts to re-let the premises."
+        }
+      ],
+      "draftingTraps": [
+        "Commercial leases exceeding three years should be accompanied by a recorded Memorandum of Lease under Tenn. Code Ann. § 66-7-101.",
+        "Under Hailey v. Cunningham, unmitigated rent acceleration clauses are unenforceable; draft default damages as present-value net rent loss plus re-letting expenses.",
+        "Tennessee commercial leases should expressly waive statutory common-law demand formalities if the landlord seeks streamlined FED proceedings."
+      ]
+    },
+    "TX": {
+      "summary": "Texas commercial leasing is uniquely shaped by two landmark Supreme Court doctrines and a dedicated Commercial Tenancies statute (Tex. Prop. Code ch. 93): landlords have an affirmative duty to mitigate damages (*Austin Hill Country Realty*) and owe an implied warranty of suitability (*Davidow*) unless expressly waived via a clear 'AS-IS' clause (*Gym-N-I Playgrounds*). Texas expressly permits commercial lockouts under Tex. Prop. Code § 93.002 with mandatory posted key-retrieval notice, prohibits subletting without landlord consent by statute (§ 91.005), and sets a 60-day commercial security deposit return period (§ 93.005). Third-party property managers must hold a Texas real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "Tex. Prop. Code § 93.002",
+          "rule": "Permits commercial landlords to change locks for delinquent rent ONLY if the landlord posts a written notice on the front door stating the name and address/phone of the person from whom a new key may be obtained 24/7 (or during normal business hours) upon payment."
+        },
+        {
+          "citation": "Tex. Prop. Code §§ 93.005, 93.006",
+          "rule": "Requires commercial landlords to refund security deposits (with itemized deductions) within 60 days after surrender and receipt of the tenant's forwarding address."
+        },
+        {
+          "citation": "Tex. Prop. Code § 91.005",
+          "rule": "Prohibits a tenant from subletting or assigning without the landlord's prior consent; unless the lease requires reasonableness, the landlord may withhold consent arbitrarily."
+        },
+        {
+          "citation": "Tex. Prop. Code § 91.006",
+          "rule": "Codifies a landlord's non-waivable duty to mitigate damages if a tenant abandons leased premises; any lease provision purporting to waive mitigation is VOID."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Austin Hill Country Realty, Inc. v. Palisades Plaza, Inc.",
+          "citation": "948 S.W.2d 293 (Tex. 1997)",
+          "holding": "Established that Texas commercial landlords have a duty to make objectively reasonable efforts to mitigate damages when a tenant breaches and abandons the premises (later codified in Tex. Prop. Code § 91.006)."
+        },
+        {
+          "caseName": "Davidow v. Inwood North Professional Group—Phase I",
+          "citation": "747 S.W.2d 373 (Tex. 1988)",
+          "holding": "Recognized an implied warranty of suitability in Texas commercial leases that the premises are free of latent defects in facilities vital to the tenant's commercial purpose."
+        },
+        {
+          "caseName": "Gym-N-I Playgrounds, Inc. v. Snider",
+          "citation": "220 S.W.3d 905 (Tex. 2007)",
+          "holding": "Held that a clear, unambiguous 'AS-IS' clause in a commercial lease effectively waives the Davidow implied warranty of suitability."
+        }
+      ],
+      "draftingTraps": [
+        "Texas landlords MUST include an express, conspicuous 'AS-IS' waiver of the Davidow implied warranty of suitability (per Gym-N-I Playgrounds), or face rent-excuse defenses for latent MEP/structural defects.",
+        "Any clause purporting to waive the landlord's duty to mitigate is VOID under Tex. Prop. Code § 91.006.",
+        "Because Tex. Prop. Code § 93.002 permits commercial lockouts, landlords must comply strictly with the door-posting rule (or explicitly override § 93.002 in the lease, which § 93.002(h) allows!), and tenants should negotiate written notice-and-cure protections.",
+        "Third-party property managers leasing or collecting rent for others must hold an active TREC broker license under Tex. Occ. Code § 1101.002."
+      ]
+    },
+    "UT": {
+      "summary": "Utah imposes an affirmative duty on commercial landlords to make reasonable efforts to mitigate damages upon tenant abandonment (*Reid v. Mutual of Omaha*) and strictly enforces judicial unlawful detainer procedures over forcible self-help. Leases exceeding one year must be in writing under the Statute of Frauds. Third-party property managers must hold a Utah Principal Broker license (or operate under one) and maintain segregated trust accounts under Utah Division of Real Estate rules.",
+      "keyStatutes": [
+        {
+          "citation": "Utah Code Ann. § 25-5-3",
+          "rule": "Statute of Frauds requires leases of real property for a period longer than one year to be in writing."
+        },
+        {
+          "citation": "Utah Code Ann. §§ 78B-6-802, 78B-6-811",
+          "rule": "Governs commercial unlawful detainer actions (3-business-day notice to pay or quit) and authorizes treble damages for unlawful detainer/holdover."
+        },
+        {
+          "citation": "Utah Code Ann. §§ 61-2f-201, 61-2f-401",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Reid v. Mutual of Omaha Ins. Co.",
+          "citation": "776 P.2d 896 (Utah 1989)",
+          "holding": "Adopted the modern rule requiring commercial landlords to take commercially reasonable steps to mitigate damages upon tenant abandonment."
+        }
+      ],
+      "draftingTraps": [
+        "Utah Code Ann. § 78B-6-811 allows treble damages for unlawful detainer; tenants should negotiate clear cure windows and reasonable holdover rates.",
+        "Utah Code Ann. § 38-3-1 grants landlords a statutory lessor's lien on tenant personal property for unpaid rent; equipment lenders typically require a landlord lien waiver.",
+        "Commercial landlords must document reasonable re-letting efforts to recover remaining rent under Reid v. Mutual of Omaha."
+      ]
+    },
+    "VT": {
+      "summary": "Vermont imposes an affirmative duty on commercial landlords to mitigate damages as soon as the landlord has notice of tenant abandonment (*O'Brien v. Black*), even before formal lease termination. Leases exceeding one year must be in writing and, to bind third parties, must be witnessed/acknowledged and recorded in town land records (27 V.S.A. § 341). Notably, Vermont does not require a real estate broker license solely to manage property (though a license is required to broker real estate sales or leases for a commission).",
+      "keyStatutes": [
+        {
+          "citation": "Vt. Stat. Ann. tit. 27, §§ 302, 341",
+          "rule": "Requires leases exceeding one year to be in writing, and to be acknowledged and recorded in town land records to protect against third parties without notice."
+        },
+        {
+          "citation": "Vt. Stat. Ann. tit. 12, § 4851",
+          "rule": "Governs judicial ejectment proceedings for recovering possession of commercial property."
+        },
+        {
+          "citation": "Vt. Stat. Ann. tit. 26, § 2211",
+          "rule": "Regulates real estate brokerage; pure property management without brokering sales/leases is exempt, while licensed brokers must maintain segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "O'Brien v. Black",
+          "citation": "162 Vt. 448, 648 A.2d 1373 (1994)",
+          "holding": "Held that a commercial landlord has an affirmative duty to make reasonable efforts to mitigate damages as soon as the landlord has notice of tenant abandonment."
+        }
+      ],
+      "draftingTraps": [
+        "Under O'Brien v. Black, the landlord's mitigation duty starts immediately upon notice of abandonment; waiting to formally terminate the lease will reduce recoverable damages.",
+        "Record a Memorandum of Lease in Vermont town land records under 27 V.S.A. § 341 for commercial leases exceeding one year.",
+        "Avoid self-help lockouts; use judicial ejectment under 12 V.S.A. § 4851."
+      ]
+    },
+    "VA": {
+      "summary": "Virginia follows traditional common-law commercial leasing principles, imposing no affirmative duty on a commercial landlord to mitigate damages upon tenant abandonment unless the lease requires it, and requiring leases exceeding five years to be executed as a deed (signed, sealed/acknowledged, and recorded to bind third parties under Va. Code §§ 55.1-101, 55.1-407). Peaceable commercial self-help re-entry is permitted if expressly authorized by the lease without breach of the peace (Va. Code § 55.1-1400 et seq.). Third-party property managers must hold a Virginia real estate broker license and provide statutory brokerage disclosures.",
+      "keyStatutes": [
+        {
+          "citation": "Va. Code Ann. §§ 11-2(6), 55.1-101, 55.1-407",
+          "rule": "Requires leases exceeding one year to be in writing, and leases exceeding five years to be in the form of a deed and recorded (or a Memorandum of Lease recorded) to bind third parties."
+        },
+        {
+          "citation": "Va. Code Ann. § 55.1-1400 et seq.",
+          "rule": "Governs commercial landlord-tenant remedies, statutory 5-day pay-or-quit notices, and commercial distress/re-entry rights."
+        },
+        {
+          "citation": "Va. Code Ann. §§ 54.1-2100, 54.1-2132",
+          "rule": "Requires a real estate broker license for third-party leasing/property management, segregated escrow accounts, and written brokerage relationship disclosures."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "tenBraak v. Waffle Shops, Inc.",
+          "citation": "542 F.2d 919 (4th Cir. 1976)",
+          "holding": "Applying Virginia law, held that a commercial landlord has no common-law duty to mitigate damages upon tenant abandonment and may leave premises vacant while suing for rent."
+        }
+      ],
+      "draftingTraps": [
+        "Under Va. Code § 55.1-101 (Statute of Conveyances), any commercial lease exceeding five years (including renewal options!) must satisfy deed formalities—use a seal or statutory substitute (Va. Code § 11-3) and record a Memorandum of Lease.",
+        "Because Virginia imposes no default commercial mitigation duty (tenBraak), commercial tenants should negotiate an express mitigation clause.",
+        "Virginia property management agreements must include statutory brokerage relationship disclosures under Va. Code § 54.1-2132."
+      ]
+    },
+    "WA": {
+      "summary": "Washington imposes a duty on commercial landlords to mitigate damages upon tenant abandonment (*Hargis v. Mel-Mad Corp.*), strictly prohibits self-help evictions, and enforces a strict execution formality: any lease exceeding one year MUST be notarized/acknowledged by the landlord (RCW § 59.04.010, § 64.04.010) and include a full legal description of the real property, or it risks invalidation as a multi-year lease! Third-party property managers must hold a Washington Managing Broker/Broker license and comply with strict WAC trust-account rules.",
+      "keyStatutes": [
+        {
+          "citation": "Wash. Rev. Code §§ 59.04.010, 64.04.010",
+          "rule": "Requires any lease exceeding one year to be in writing, contain a legal description of the real property, and be acknowledged (notarized) by the landlord to be enforceable beyond a periodic tenancy."
+        },
+        {
+          "citation": "Wash. Rev. Code §§ 59.12.030, 59.12.040",
+          "rule": "Governs commercial unlawful detainer proceedings (3-day pay-or-quit notice, 10-day cure notice) and bars self-help eviction."
+        },
+        {
+          "citation": "Wash. Rev. Code §§ 18.85.101, 18.85.275; WAC 308-124C-125",
+          "rule": "Requires a real estate broker license for third-party property management and mandates written management agreements specifying firm name, compensation, and trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Hargis v. Mel-Mad Corp.",
+          "citation": "46 Wash. App. 146, 730 P.2d 76 (1986)",
+          "holding": "A commercial landlord has a duty to make reasonable efforts to mitigate damages upon tenant abandonment."
+        }
+      ],
+      "draftingTraps": [
+        "CRITICAL WASHINGTON TRAP: Any commercial lease, sublease, or lease extension exceeding 1 year MUST attach a full legal description of the property AND have the landlord's signature notarized under RCW §§ 59.04.010 & 64.04.010, or it may be unenforceable beyond month-to-month!",
+        "Washington's Business & Occupation (B&O) tax generally exempts commercial real estate rentals, but property management fees and short-term/license fees ARE subject to B&O tax.",
+        "Never use self-help lockouts; use unlawful detainer under RCW ch. 59.12."
+      ]
+    },
+    "WV": {
+      "summary": "West Virginia applies contract principles to commercial leases, disfavoring unmitigated passive accumulation of damages while enforcing negotiated commercial covenants, and prohibits forcible self-help eviction. Leases exceeding one year must be in writing under the Statute of Frauds, and leases exceeding five years must be recorded to bind third parties (W. Va. Code § 40-1-9). Third-party property managers leasing or collecting rent for others must hold a West Virginia real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "W. Va. Code §§ 36-1-3, 40-1-9",
+          "rule": "Requires leases exceeding one year to be in writing, and leases exceeding five years to be recorded to bind subsequent purchasers or creditors without notice."
+        },
+        {
+          "citation": "W. Va. Code §§ 55-3A-1 to 55-3A-3",
+          "rule": "Establishes summary judicial proceedings for wrongful occupation of commercial or residential property."
+        },
+        {
+          "citation": "W. Va. Code §§ 30-40-3, 30-40-18",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Teller v. McCoy",
+          "citation": "162 W. Va. 367, 253 S.E.2d 114 (1978)",
+          "holding": "Landmark West Virginia decision shifting lease law from pure property conveyances to mutually dependent contract principles (establishing residential habitability and shaping modern contract-based lease analysis)."
+        }
+      ],
+      "draftingTraps": [
+        "Commercial leases in West Virginia should explicitly define mitigation duties, re-letting cost recovery, and repair responsibilities because statutory landlord-tenant protections focus on residential tenancies.",
+        "Record a Memorandum of Lease under W. Va. Code § 40-1-9 for commercial leases exceeding five years.",
+        "Use judicial wrongful-occupation proceedings (W. Va. Code ch. 55, art. 3A) rather than self-help."
+      ]
+    },
+    "WI": {
+      "summary": "Wisconsin statutorily imposes a duty to mitigate damages on BOTH commercial and residential landlords (Wis. Stat. § 704.29), prohibits self-help eviction, and enforces one of the nation's strictest B2B automatic-renewal statutes (Wis. Stat. § 134.49), which can void auto-renewal clauses in covered business service/management contracts lacking prescribed written disclosures and separate customer initials. Leases exceeding one year must be in writing under Wis. Stat. § 706.02. Third-party property managers leasing real estate for others must hold a Wisconsin real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "Wis. Stat. § 704.29",
+          "rule": "Statutorily requires commercial and residential landlords to make reasonable efforts to mitigate damages by re-letting abandoned premises, while allowing recovery of reasonable re-letting costs."
+        },
+        {
+          "citation": "Wis. Stat. § 134.49",
+          "rule": "Voids automatic renewal clauses in covered B2B service and equipment-lease contracts unless the provider gives prescribed written disclosures with separate customer signature/initials and a renewal reminder notice."
+        },
+        {
+          "citation": "Wis. Stat. § 706.02",
+          "rule": "Statute of Frauds requires leases exceeding one year to be in writing, identify the parties and land, and be signed."
+        },
+        {
+          "citation": "Wis. Stat. §§ 452.01, 452.13",
+          "rule": "Requires a real estate broker license for third-party leasing/management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "First Wisconsin Trust Co. v. L. Wiemann Co.",
+          "citation": "93 Wis. 2d 258, 286 N.W.2d 360 (1980)",
+          "holding": "Applied Wis. Stat. § 704.29 to commercial leases, holding that the landlord must make reasonable efforts to mitigate damages upon tenant abandonment and cannot treat the lease as passively continuing without mitigation."
+        }
+      ],
+      "draftingTraps": [
+        "Wisconsin Property Management Agreements containing automatic renewal clauses risk unenforceability under Wis. Stat. § 134.49 unless the statutory disclosure, separate initials/signature, and advance reminder notice are strictly followed.",
+        "Under Wis. Stat. § 704.29, commercial landlords cannot waive the statutory duty to mitigate, so leases should expressly confirm recovery of brokerage commissions and build-out expenses incurred in re-letting.",
+        "Commercial leases over one year must satisfy Wis. Stat. § 706.02's formal land-description requirements."
+      ]
+    },
+    "WY": {
+      "summary": "Wyoming applies modern contract principles to commercial leases, requiring landlords to take reasonable steps to mitigate damages upon tenant abandonment, while enforcing negotiated commercial lease default and transfer provisions. Leases exceeding one year must be in writing under the Statute of Frauds, and leases exceeding three years should be acknowledged and recorded to bind third parties (Wyo. Stat. Ann. § 34-1-102). Third-party property managers leasing or collecting rent for others must hold a Wyoming real estate broker license.",
+      "keyStatutes": [
+        {
+          "citation": "Wyo. Stat. Ann. § 1-23-105(a)(v)",
+          "rule": "Statute of Frauds requires leases of real property for a period longer than one year to be in writing."
+        },
+        {
+          "citation": "Wyo. Stat. Ann. §§ 1-21-1002, 1-21-1003",
+          "rule": "Governs commercial forcible entry and detainer (FED) actions and requires a statutory three-day notice to quit."
+        },
+        {
+          "citation": "Wyo. Stat. Ann. §§ 33-28-102, 33-28-122",
+          "rule": "Requires a real estate broker license for third-party leasing/property management and mandates segregated trust accounts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "System Terminal Corp. v. Cornelison",
+          "citation": "364 P.2d 91 (Wyo. 1961)",
+          "holding": "Recognized that a commercial landlord should take reasonable steps to minimize damages upon a tenant's abandonment rather than recovering avoidable losses."
+        }
+      ],
+      "draftingTraps": [
+        "Commercial leases exceeding three years should be acknowledged and recorded via a Memorandum of Lease under Wyo. Stat. Ann. §§ 34-1-102 and 34-1-120 to bind third parties.",
+        "Avoid self-help lockouts; use judicial FED actions under Wyo. Stat. Ann. § 1-21-1002.",
+        "Clearly specify re-letting expense recovery alongside mitigation obligations."
+      ]
+    }
+  },
+  "templateSpotlights": {
+    "tpl-commercial-lease-agreement": {
+      "CA": {
+        "summary": "California requires mandatory accessibility (CASp) disclosures, 2025 SB 1103 small-business protections, express statutory language to invoke continuation remedies, and prohibits pre-dispute jury waivers and self-help lockouts.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code § 1938",
+            "rule": "Mandatory Certified Access Specialist (CASp) disclosure in every commercial lease; omission triggers statutory repair presumptions and tenant rescission rights."
+          },
+          {
+            "citation": "Cal. Civ. Code § 1951.4",
+            "rule": "Landlord may continue the lease after breach and collect rent as due ONLY if expressly stated in the lease and assignment/subletting is subject only to reasonable limitations."
+          },
+          {
+            "citation": "Cal. Civ. Code §§ 827, 1632, 1950.9 (SB 1103)",
+            "rule": "Qualified Commercial Tenants (microenterprises, small restaurants, small nonprofits with self-attestation) receive translation rights, 30/90-day rent-increase notices, and 30-day CAM documentation."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Grafton Partners L.P. v. Superior Court",
+            "citation": "36 Cal. 4th 944, 116 P.3d 479 (2005)",
+            "holding": "Voids Section 10's pre-dispute jury waiver in California state courts; substitute binding arbitration or Cal. Code Civ. Proc. § 638 judicial reference."
+          }
+        ],
+        "draftingTraps": [
+          "Insert a dedicated Cal. Civ. Code § 1938 CASp disclosure addendum into Section 3.",
+          "Explicitly add Cal. Civ. Code § 1951.4 continuation language into Section 9 if Landlord wants the option to keep the lease alive after abandonment.",
+          "Add a QCT self-attestation screening step for SB 1103 compliance on small-business leases."
+        ]
+      },
+      "NY": {
+        "summary": "New York commercial leases require strict attention to security deposit trust segregation (GOL § 7-103), real-property auto-renewal notices (GOL § 5-905), landlord negligence indemnity limits (GOL § 5-321), and Yellowstone injunction dynamics.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 7-103",
+            "rule": "Commercial security deposits are statutory trust funds; commingling forfeits the landlord's right to retain the deposit."
+          },
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 5-905",
+            "rule": "Automatic renewal provisions in real property leases are unenforceable unless landlord serves personal or certified-mail notice 15–30 days before the opt-out deadline."
+          },
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 5-321",
+            "rule": "Voids clauses exempting a landlord from its own ordinary negligence unless paired with mutual insurance and waivers of subrogation."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Holy Properties Ltd., L.P. v. Kenneth Cole Productions, Inc.",
+            "citation": "87 N.Y.2d 130, 661 N.E.2d 694 (1995)",
+            "holding": "Commercial landlords in NY have no duty to mitigate damages after tenant abandonment."
+          },
+          {
+            "caseName": "First National Stores, Inc. v. Yellowstone Shopping Center, Inc.",
+            "citation": "21 N.Y.2d 630, 237 N.E.2d 868 (1968)",
+            "holding": "Allows commercial tenants to obtain a pre-expiration injunction tolling cure periods while litigating lease defaults."
+          }
+        ],
+        "draftingTraps": [
+          "Add explicit segregated trust-account language to Section 5 to comply with GOL § 7-103.",
+          "Align Section 7's indemnity with Great Northern Ins. Co. v. Interior Constr. Corp. (mutual insurance + waiver of subrogation) to survive GOL § 5-321."
+        ]
+      },
+      "TX": {
+        "summary": "Texas commercial leases require an express 'AS-IS' waiver of the Davidow implied warranty of suitability, respect the non-waivable statutory duty to mitigate (Tex. Prop. Code § 91.006), and address statutory lockouts (§ 93.002) and 60-day deposit returns (§ 93.005).",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Prop. Code § 93.002",
+            "rule": "Permits commercial lockouts for delinquent rent with mandatory door-posted key-retrieval notice unless superseded by lease terms (§ 93.002(h))."
+          },
+          {
+            "citation": "Tex. Prop. Code § 91.006",
+            "rule": "Makes the landlord's duty to mitigate damages non-waivable; any waiver clause is void."
+          },
+          {
+            "citation": "Tex. Prop. Code § 93.005",
+            "rule": "Sets a 60-day commercial security deposit return window after surrender and forwarding address notice."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Davidow v. Inwood North Professional Group—Phase I",
+            "citation": "747 S.W.2d 373 (Tex. 1988)",
+            "holding": "Implies a warranty of suitability in Texas commercial leases unless expressly waived."
+          },
+          {
+            "caseName": "Gym-N-I Playgrounds, Inc. v. Snider",
+            "citation": "220 S.W.3d 905 (Tex. 2007)",
+            "holding": "Confirmed that a conspicuous 'AS-IS' clause effectively waives the Davidow implied warranty of suitability."
+          }
+        ],
+        "draftingTraps": [
+          "Section 2 lacks an express 'AS-IS' disclaimer of the Davidow implied warranty of suitability—add conspicuous waiver language for Texas landlords.",
+          "Section 5 hardcodes a 30-day deposit return; Texas allows 60 days under Tex. Prop. Code § 93.005."
+        ]
+      },
+      "FL": {
+        "summary": "Florida eliminated both its historic two-witness requirement for leases >1 year (2020) and its commercial rent sales tax (Oct. 1, 2025), while continuing to prohibit self-help lockouts and require mechanic's lien prohibition clauses.",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. § 689.01(1)",
+            "rule": "HB 469 (eff. July 1, 2020) repealed the two-subscribing-witness requirement for real estate leases of any term."
+          },
+          {
+            "citation": "Fla. Stat. § 212.031 (Repealed eff. Oct. 1, 2025)",
+            "rule": "HB 7031 repealed Florida's sales tax on commercial real property rentals for occupancy periods on or after October 1, 2025."
+          },
+          {
+            "citation": "Fla. Stat. § 713.10",
+            "rule": "Allows landlords to shield fee title from tenant-improvement mechanic's liens only if the lease expressly prohibits such liens and a notice/memorandum is recorded."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Coast Federal Savings & Loan Ass'n v. DeLoach",
+            "citation": "362 So. 2d 982 (Fla. 2d DCA 1978)",
+            "holding": "Establishes the three commercial landlord default remedies upon tenant abandonment."
+          }
+        ],
+        "draftingTraps": [
+          "Add Fla. Stat. § 713.10 mechanic's lien prohibition language to Section 6 and record a short-form notice in county land records.",
+          "Do not collect commercial rent sales tax for occupancy periods on or after October 1, 2025, but preserve sales-tax clauses for taxable parking garages, boat slips, or hangars."
+        ]
+      },
+      "GA": {
+        "summary": "Georgia voids pre-dispute jury waivers, presumes leases under five years are non-assignable usufructs (O.C.G.A. § 44-7-1), imposes no duty to mitigate, and permits peaceable self-help if authorized by the lease.",
+        "keyStatutes": [
+          {
+            "citation": "O.C.G.A. § 44-7-1",
+            "rule": "Leases for less than five years are presumed to convey a usufruct (not an estate for years) unless the lease expressly states otherwise."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Bank South, N.A. v. Howard",
+            "citation": "264 Ga. 339, 444 S.E.2d 799 (1994)",
+            "holding": "Pre-dispute jury trial waivers are unenforceable in Georgia."
+          },
+          {
+            "caseName": "Rucker v. Wynn",
+            "citation": "212 Ga. App. 69, 441 S.E.2d 417 (1994)",
+            "holding": "Permits peaceable commercial self-help re-entry if authorized in the lease without breach of the peace."
+          }
+        ],
+        "draftingTraps": [
+          "Section 10's jury waiver is unenforceable in Georgia; use arbitration if a non-jury forum is needed.",
+          "Explicitly state in Section 1 whether a lease under 5 years creates a usufruct or an estate for years."
+        ]
+      },
+      "IL": {
+        "summary": "Illinois mandates commercial mitigation by statute (735 ILCS 5/9-213.1), voids landlord ordinary-negligence indemnity waivers (765 ILCS 705/1), and prohibits self-help eviction.",
+        "keyStatutes": [
+          {
+            "citation": "735 ILCS 5/9-213.1",
+            "rule": "Imposes a mandatory statutory duty on commercial landlords to take reasonable measures to mitigate damages."
+          },
+          {
+            "citation": "765 ILCS 705/1",
+            "rule": "Voids lease provisions exempting a landlord from liability for the landlord's own ordinary negligence."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "St. George Chicago, Inc. v. George J. Murges & Associates, Ltd.",
+            "citation": "296 Ill. App. 3d 285, 695 N.E.2d 503 (1998)",
+            "holding": "Confirmed that landlords bear the burden of proving reasonable mitigation efforts under 735 ILCS 5/9-213.1."
+          }
+        ],
+        "draftingTraps": [
+          "Section 7's indemnity carve-out limited to 'gross negligence or willful misconduct' violates 765 ILCS 705/1; carve out Landlord's ordinary negligence or pair with mutual insurance allocation.",
+          "In Cook County, address property tax proration carefully because taxes are billed in arrears."
+        ]
+      },
+      "OH": {
+        "summary": "Ohio requires notarized landlord acknowledgment for any lease exceeding three years under R.C. § 5301.01 (or it collapses into a periodic tenancy) and imposes a commercial mitigation duty.",
+        "keyStatutes": [
+          {
+            "citation": "Ohio Rev. Code § 5301.01",
+            "rule": "Mandates notarized acknowledgment of the lessor's signature on any lease exceeding three years."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Frenchtown Square Partnership v. Lemstone, Inc.",
+            "citation": "99 Ohio St. 3d 254, 791 N.E.2d 417 (2003)",
+            "holding": "Commercial landlords must make reasonable efforts to mitigate damages upon tenant abandonment."
+          },
+          {
+            "caseName": "Delfino v. Paul Davies Chevrolet, Inc.",
+            "citation": "2 Ohio St. 2d 282, 209 N.E.2d 194 (1965)",
+            "holding": "Defectively acknowledged leases exceeding three years are unenforceable as multi-year leases and convert to periodic tenancies."
+          }
+        ],
+        "draftingTraps": [
+          "Section 11 lacks a notary acknowledgment block—add an Ohio notary block for any lease (or extension) exceeding three years."
+        ]
+      },
+      "WA": {
+        "summary": "Washington requires notarized landlord acknowledgment AND a full legal description of the real property for any commercial lease exceeding one year under RCW §§ 59.04.010 and 64.04.010.",
+        "keyStatutes": [
+          {
+            "citation": "Wash. Rev. Code §§ 59.04.010, 64.04.010",
+            "rule": "Any lease exceeding one year must contain a full legal description and be notarized by the landlord to be enforceable as a multi-year lease."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Hargis v. Mel-Mad Corp.",
+            "citation": "46 Wash. App. 146, 730 P.2d 76 (1986)",
+            "holding": "Commercial landlords have an affirmative duty to mitigate damages upon tenant abandonment."
+          }
+        ],
+        "draftingTraps": [
+          "Attach an Exhibit with the full legal description and add a Washington notary acknowledgment block to Section 11 for any lease exceeding one year."
+        ]
+      }
+    },
+    "tpl-commercial-sublease-agreement": {
+      "CA": {
+        "summary": "California applies both Civ. Code § 1938 CASp disclosures and Civ. Code §§ 1995.210–1995.270 transfer-consent rules to commercial subleases, and voids pre-dispute jury waivers.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code §§ 1995.210–1995.270",
+            "rule": "Codifies commercial assignment/sublease consent rules, including enforcement of negotiated bonus-rent sharing and landlord recapture rights."
+          },
+          {
+            "citation": "Cal. Civ. Code § 1938",
+            "rule": "Applies mandatory CASp accessibility disclosures to commercial subleases as well as direct leases."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Kendall v. Ernest Pestana, Inc.",
+            "citation": "40 Cal. 3d 488, 709 P.2d 837 (1985)",
+            "holding": "Master landlords cannot unreasonably withhold consent to a sublease when the lease requires consent without specifying sole-discretion authority."
+          }
+        ],
+        "draftingTraps": [
+          "Insert a Cal. Civ. Code § 1938 CASp disclosure into Section 2 of the Sublease.",
+          "Specify in Section 4 who pays Master Landlord's consent review fee and how any Master Lease 'bonus rent' sharing is allocated."
+        ]
+      },
+      "NY": {
+        "summary": "New York sublandlords must segregate subtenant security deposits under GOL § 7-103, protect against GOL § 5-321 indemnity invalidation, and address the absence of privity with the Master Landlord.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 7-103",
+            "rule": "Requires Sublandlord to hold Subtenant's security deposit in a segregated trust account without commingling."
+          },
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 5-321",
+            "rule": "Voids Section 7's uncarved-out indemnity to the extent it indemnifies Sublandlord or Master Landlord for their own negligence without mutual insurance allocation."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Great Northern Ins. Co. v. Interior Construction Corp.",
+            "citation": "7 N.Y.3d 412, 857 N.E.2d 60 (2006)",
+            "holding": "Upholds commercial lease indemnities only when paired with mutual insurance and waivers of subrogation."
+          }
+        ],
+        "draftingTraps": [
+          "Add a negligence carve-out or explicit mutual-insurance risk-allocation clause to Section 7 so it survives NY GOL § 5-321.",
+          "Require Sublandlord to place Section 5's Security Deposit in a segregated NY trust account under GOL § 7-103."
+        ]
+      },
+      "TX": {
+        "summary": "Texas statutorily bars subletting without landlord consent (Tex. Prop. Code § 91.005) and applies the Davidow implied warranty of suitability unless expressly disclaimed 'AS-IS.'",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Prop. Code § 91.005",
+            "rule": "Prohibits subletting without the landlord's prior consent; unless the Master Lease imposes reasonableness, Master Landlord may refuse arbitrarily."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Gym-N-I Playgrounds, Inc. v. Snider",
+            "citation": "220 S.W.3d 905 (Tex. 2007)",
+            "holding": "A clear 'AS-IS' clause waives the implied warranty of suitability in commercial leases and subleases."
+          }
+        ],
+        "draftingTraps": [
+          "Ensure Section 2's 'AS-IS' delivery language expressly disclaims the Texas implied warranty of suitability.",
+          "Verify Section 5's 30-day deposit return aligns with or intentionally shortens Texas's 60-day statutory period (Tex. Prop. Code § 93.005)."
+        ]
+      },
+      "IL": {
+        "summary": "Illinois voids Section 7's uncarved-out indemnity for Sublandlord/Master Landlord negligence under 765 ILCS 705/1 and applies the statutory mitigation duty (735 ILCS 5/9-213.1) to sublandlords.",
+        "keyStatutes": [
+          {
+            "citation": "765 ILCS 705/1",
+            "rule": "Voids lease or sublease clauses indemnifying a landlord/sublandlord for its own negligence."
+          },
+          {
+            "citation": "735 ILCS 5/9-213.1",
+            "rule": "Requires Sublandlord to take reasonable measures to mitigate damages upon Subtenant default."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "St. George Chicago, Inc. v. George J. Murges & Associates, Ltd.",
+            "citation": "296 Ill. App. 3d 285, 695 N.E.2d 503 (1998)",
+            "holding": "Places the burden on the lessor/sublessor to prove reasonable mitigation efforts."
+          }
+        ],
+        "draftingTraps": [
+          "Modify Section 7 to carve out Sublandlord's and Master Landlord's own negligence (not solely third-party claims) to comply with 765 ILCS 705/1.",
+          "Ensure Section 8's shortened 2-business-day monetary cure period does not conflict with Illinois's statutory 5-day notice for eviction (735 ILCS 5/9-209) unless properly waived."
+        ]
+      }
+    },
+    "tpl-property-management-agreement": {
+      "CA": {
+        "summary": "California requires a DRE broker license for third-party leasing/rent collection, strict trust accounting, prohibits exclusive agreements lacking a definite termination date, and voids pre-dispute jury waivers.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Bus. & Prof. Code §§ 10131(b), 10145",
+            "rule": "Requires a DRE real estate broker license for leasing and rent collection and mandates segregated trust accounts."
+          },
+          {
+            "citation": "Cal. Bus. & Prof. Code § 10176(f)",
+            "rule": "Prohibits claiming a fee under an exclusive brokerage/leasing agreement that does not contain a definite, specified date of final and complete termination."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Grafton Partners L.P. v. Superior Court",
+            "citation": "36 Cal. 4th 944, 116 P.3d 479 (2005)",
+            "holding": "Voids Section 9's pre-dispute jury waiver in California state courts."
+          }
+        ],
+        "draftingTraps": [
+          "Remove Section 2's automatic renewal clause for exclusive California leasing/management agreements to avoid violating Cal. Bus. & Prof. Code § 10176(f).",
+          "Replace Section 9's jury waiver with arbitration or judicial reference."
+        ]
+      },
+      "GA": {
+        "summary": "Georgia requires a definite expiration date in exclusive management/brokerage agreements (O.C.G.A. § 43-40-25(b)(27)) and categorically voids Section 9's pre-dispute jury waiver (*Bank South v. Howard*).",
+        "keyStatutes": [
+          {
+            "citation": "O.C.G.A. § 43-40-25(b)(27)",
+            "rule": "Makes it an unfair trade practice for a broker to enter an exclusive brokerage/management agreement without a definite termination date."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Bank South, N.A. v. Howard",
+            "citation": "264 Ga. 339, 444 S.E.2d 799 (1994)",
+            "holding": "Pre-dispute jury waivers are unenforceable in Georgia—directly conflicting with Section 9 when Georgia is selected."
+          }
+        ],
+        "draftingTraps": [
+          "Remove Section 2's automatic renewal or make renewal strictly by mutual written extension to satisfy O.C.G.A. § 43-40-25(b)(27).",
+          "Delete or replace Section 9's jury waiver with arbitration when governing_state is Georgia."
+        ]
+      },
+      "IL": {
+        "summary": "Illinois strictly prohibits automatic renewal clauses in exclusive real estate brokerage/management agreements (225 ILCS 454/15-45) and requires an Illinois Managing Broker/Broker license.",
+        "keyStatutes": [
+          {
+            "citation": "225 ILCS 454/15-45",
+            "rule": "Exclusive brokerage/management agreements must have a definite termination date and are prohibited from containing automatic renewal provisions."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Section 2's automatic renewal clause directly conflicts with 225 ILCS 454/15-45 for exclusive Illinois management/leasing agreements and must be deleted."
+        ]
+      },
+      "WI": {
+        "summary": "Wisconsin voids automatic renewal clauses in covered B2B service/management contracts under Wis. Stat. § 134.49 unless strict written disclosures, separate initials, and reminder notices are provided.",
+        "keyStatutes": [
+          {
+            "citation": "Wis. Stat. § 134.49",
+            "rule": "Automatic renewal clauses in covered business service contracts are void unless accompanied by prescribed written disclosures signed/initialed separately by the customer and timely renewal reminders."
+          },
+          {
+            "citation": "Wis. Stat. §§ 452.01, 452.13",
+            "rule": "Requires a Wisconsin real estate broker license for third-party leasing/management and mandates segregated trust accounts."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Either remove Section 2's automatic renewal clause in Wisconsin or add the mandatory Wis. Stat. § 134.49 disclosure block with a separate Owner signature/initial line and 15–60 day reminder notice obligation."
+        ]
+      }
+    }
+  }
+}

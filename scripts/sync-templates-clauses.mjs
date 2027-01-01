@@ -57,8 +57,8 @@ If Receiving Party is legally compelled by subpoena, court order, or governmenta
 ## 6. Term, Return & Survival
 This Agreement applies to disclosures made during the **1-year** period following the Effective Date unless earlier terminated on 30 days' written notice. Confidentiality obligations survive for **{{term_years}} years** following the Effective Date, except that **Trade Secrets** remain protected for so long as they qualify as trade secrets under applicable law. Upon written request, Receiving Party shall promptly return or certify destruction of Confidential Information (excluding routine automated archival backups retained under ongoing confidentiality).
 
-## 7. No License, No Warranty, Equitable Relief
-All Confidential Information remains the sole property of Disclosing Party and is provided "AS IS" without warranty. Unauthorized disclosure may cause irreparable harm for which money damages are inadequate, entitling Disclosing Party to seek injunctive or equitable relief without waiving other remedies.
+## 7. No License, No Warranty, Equitable Relief & DTSA Notice
+All Confidential Information remains the sole property of Disclosing Party and is provided "AS IS" without warranty. Unauthorized disclosure may cause irreparable harm for which money damages are inadequate, entitling Disclosing Party to seek injunctive or equitable relief without waiving other remedies. Pursuant to the Defend Trade Secrets Act (**18 U.S.C. § 1833(b)**), an individual shall not be held criminally or civilly liable under federal or state trade secret law for disclosing a trade secret in confidence to a government official or attorney solely for reporting or investigating a suspected violation of law, or in a sealed court filing.
 
 ## 8. Governing Law, Venue & Entire Agreement
 This Agreement is governed by the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws principles. Exclusive venue lies in the state or federal courts located in **{{venue_county}}, {{governing_state}}**. This Agreement constitutes the entire agreement of the Parties regarding Confidential Information and may be amended only in writing signed by both Parties.
@@ -211,7 +211,7 @@ Any scope, schedule, or fee change requires a mutually signed written Change Ord
       { key: 'compensation', label: 'Fee / Rate', placeholder: '$150/hour capped at $15,000', required: true },
       { key: 'governing_state', label: 'Governing State', placeholder: 'Texas', required: true }
     ],
-    stateClauseHooks: ['governing_law', 'worker_classification'],
+    stateClauseHooks: ['governing_law', 'worker_classification', 'non_compete'],
     jurisdictionNotes: [
       'CRITICAL: In ABC-test states (California AB 5, Massachusetts, New Jersey), contract language alone CANNOT convert an employee performing core business work into a 1099 contractor. Run worker_classification_check and lookup_state_law!',
       'In California, overly broad "work made for hire" phrasing without statutory carve-outs can trigger statutory employee status under Cal. Lab. Code § 3351.5(c) — consult CA counsel!'
@@ -918,7 +918,7 @@ const DEFAULT_LEGACY_HOOKS = {
   'tpl-msa': ['governing_law', 'auto_renewal', 'jury_waiver'],
   'tpl-sow': ['governing_law'],
   'tpl-saas-terms': ['governing_law', 'auto_renewal', 'privacy_recording', 'jury_waiver'],
-  'tpl-employment-offer': ['governing_law', 'worker_classification'],
+  'tpl-employment-offer': ['governing_law', 'worker_classification', 'non_compete'],
   'tpl-severance-checklist': ['governing_law', 'non_compete', 'settlement_1542'],
   'tpl-demand-letter': ['governing_law'],
   'tpl-cease-desist': ['governing_law'],

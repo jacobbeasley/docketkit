@@ -1,0 +1,1081 @@
+{
+  "domain": "employment_hr",
+  "templateIds": [
+    "tpl-independent-contractor",
+    "tpl-employment-offer",
+    "tpl-severance-checklist"
+  ],
+  "states": {
+    "AL": {
+      "summary": "Alabama enforces restrictive covenants only within the statutory exceptions of the Alabama Restrictive Covenant Act (up to 2 years presumed reasonable for employee non-competes and 18 months for customer non-solicits, with judicial blue-penciling permitted and certain professionals exempt). Worker classification follows the common-law right-of-control test alongside federal FLSA economic realities, with mandatory E-Verify enrollment for all employers. Alabama is a strict at-will state that recognizes no general common-law public-policy wrongful discharge tort, has no statutory final-paycheck deadline or mandatory PTO payout absent employer policy, and imposes no special state severance revocation period beyond federal OWBPA.",
+      "keyStatutes": [
+        { "citation": "Ala. Code §§ 8-1-190 to 8-1-197", "rule": "Alabama Restrictive Covenant Act: voids restraints on trade unless within statutory exceptions; presumes 2-year employee non-competes and 18-month customer non-solicits reasonable; permits judicial modification (§ 8-1-195) and exempts certain licensed professionals (§ 8-1-196)." },
+        { "citation": "Ala. Code § 25-5-11.1", "rule": "Prohibits retaliatory termination solely because an employee instituted or maintained a workers' compensation claim or filed a written safety-violation notice." },
+        { "citation": "Ala. Code § 31-13-15", "rule": "Requires all Alabama employers to enroll in and verify new hires through federal E-Verify." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Hoffman-La Roche, Inc. v. Campbell", "citation": "512 So. 2d 725 (Ala. 1987)", "holding": "Employee handbook provisions can modify at-will employment into a binding unilateral contract if specific enough to constitute an offer, unless negated by a clear disclaimer." }
+      ],
+      "draftingTraps": [
+        "Attempting to bind exempt professionals (such as physicians, attorneys, or accountants) to post-employment non-competes is void under Ala. Code § 8-1-196.",
+        "Omitting a clear, prominent at-will disclaimer in offer letters or handbooks risks creating enforceable progressive-discipline rights under Campbell."
+      ]
+    },
+    "AK": {
+      "summary": "Alaska has no statutory non-compete ban and enforces reasonable covenants under common law, allowing judicial blue-penciling only where the employer drafted the restriction in good faith. Worker classification is bifurcated across a modified 3-prong ABC test for unemployment insurance, a strict multi-factor statutory test for workers' compensation, and common-law/economic-realities standards for wage claims. Alaska implies a covenant of good faith and fair dealing into every at-will employment contract, requires final wages within 3 working days after involuntary termination (or next regular payday upon resignation), and enforces written PTO payout policies.",
+      "keyStatutes": [
+        { "citation": "Alaska Stat. § 23.05.140", "rule": "Requires payment of all earned wages within 3 working days after involuntary termination, or on the next regular payday at least 3 days after voluntary resignation." },
+        { "citation": "Alaska Stat. § 23.20.525(a)(8)", "rule": "Applies a three-prong ABC test (with a disjunctive two-part Prong B) to determine independent contractor status for unemployment insurance." },
+        { "citation": "Alaska Stat. § 23.30.230(a)(12)", "rule": "Sets a strict multi-factor statutory independent contractor test for workers' compensation coverage." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Mitford v. de Lasala", "citation": "666 P.2d 1000 (Alaska 1983)", "holding": "Every Alaska employment contract includes an implied covenant of good faith and fair dealing prohibiting bad-faith terminations aimed at depriving earned benefits." }
+      ],
+      "draftingTraps": [
+        "Drafting intentionally overbroad non-competes expecting an Alaska court to narrow them can trigger total invalidation if the court finds a lack of good faith.",
+        "Delaying final pay beyond 3 working days after an involuntary discharge exposes the employer to waiting-time penalties under AS 23.05.140(d)."
+      ]
+    },
+    "AZ": {
+      "summary": "Arizona enforces narrowly tailored non-competes under common law (except statutory broadcast bans and heightened public-interest scrutiny for physicians), but strictly limits blue-penciling to striking grammatically severable clauses without rewriting terms. Worker classification uses the common-law right-to-control test with an optional statutory Declaration of Independent Business Status (DIBS) safe harbor. The Arizona Employment Protection Act codifies at-will employment and restricts wrongful discharge claims to written contracts or statutory/constitutional public policy; final wages are due within 7 working days or the next regular payday (whichever is earlier) upon discharge.",
+      "keyStatutes": [
+        { "citation": "A.R.S. § 23-1501", "rule": "Arizona Employment Protection Act: confirms at-will presumption unless altered by a signed written contract or explicit handbook contract, and limits public-policy claims to Arizona statutes or constitution." },
+        { "citation": "A.R.S. § 23-353", "rule": "Mandates final wage payment within 7 working days or the end of the next regular pay period (whichever is sooner) after involuntary discharge, and by the next regular payday after voluntary resignation." },
+        { "citation": "A.R.S. § 23-1601", "rule": "Creates a rebuttable presumption of independent contractor status when parties execute a written Declaration of Independent Business Status (DIBS) meeting six operational factors." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Valley Medical Specialists v. Farber", "citation": "194 Ariz. 363, 982 P.2d 1277 (1999)", "holding": "Physician non-competes are strictly scrutinized against public policy and Arizona courts will not rewrite overbroad covenants beyond striking grammatically severable terms." }
+      ],
+      "draftingTraps": [
+        "Relying on a general severability clause to rescue an overbroad non-compete fails in Arizona unless the overbroad scope is drafted as grammatically independent, severable sub-clauses (step-down provisions).",
+        "Using a DIBS declaration in an independent contractor agreement creates only a rebuttable presumption that collapses if actual work conditions show employer control."
+      ]
+    },
+    "AR": {
+      "summary": "Arkansas generally enforces reasonable non-competes under Ark. Code Ann. § 4-75-101 (presuming 2 years or less reasonable and requiring judicial reformation of overbroad terms), except that physician non-competes are void effective August 5, 2025 under Act 232. Worker classification is unified around the federal 26 C.F.R. § 31.3121(d)-1 common-law right-to-control test under the Empower Independent Contractors Act. Arkansas recognizes narrow contract-based public-policy and handbook exceptions to at-will employment, requires final wages within 7 days of involuntary discharge, and enforces written PTO forfeiture rules.",
+      "keyStatutes": [
+        { "citation": "Ark. Code Ann. § 4-75-101", "rule": "Enforces employee non-competes protecting legitimate business interests (<=2 years presumed reasonable; mandatory judicial reformation); § 4-75-101(k) voids licensed physician non-competes (eff. Aug. 5, 2025)." },
+        { "citation": "Ark. Code Ann. §§ 11-1-201 to 11-1-204", "rule": "Empower Independent Contractors Act: applies the federal common-law control test (26 C.F.R. § 31.3121(d)-1) across state labor, unemployment, and workers' compensation statutes." },
+        { "citation": "Ark. Code Ann. § 11-4-405", "rule": "Requires payment of earned wages within 7 days of involuntary discharge, with continuing wage penalties if unpaid after written request." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Sterling Drug, Inc. v. Oxford", "citation": "294 Ark. 239, 743 S.W.2d 380 (1988)", "holding": "Recognized a public-policy exception to at-will employment sounding in contract when an employee is discharged for reporting a violation of well-established state law." }
+      ],
+      "draftingTraps": [
+        "Including any post-employment practice restriction in an Arkansas physician offer letter or separation agreement is void under Act 232 of 2025.",
+        "Failing to issue final wages within 7 days of an involuntary termination triggers statutory daily penalty wages under Ark. Code Ann. § 11-4-405."
+      ]
+    },
+    "CA": {
+      "summary": "California strictly voids post-employment non-competes (including out-of-state agreements under SB 699 and AB 1076) and prohibits choice-of-law or out-of-state forum clauses for California-resident employees unless independently represented by counsel. Worker classification is governed by the strict AB 5 / AB 2257 three-prong ABC test (with Borello fallback for statutory exemptions), and 'work made for hire' phrasing in contractor agreements can trigger statutory employee status. California mandates immediate final pay plus non-forfeitable accrued vacation payout upon discharge, requires written invention-assignment carve-outs, and imposes SB 331 (Silenced No More Act) and Civil Code § 1542 rules on severance releases.",
+      "keyStatutes": [
+        { "citation": "Cal. Bus. & Prof. Code §§ 16600, 16600.1, 16600.5", "rule": "Voids employment non-competes and customer non-solicits regardless of where signed (narrow sale-of-business exceptions only) and makes attempting to enforce them a civil violation." },
+        { "citation": "Cal. Lab. Code §§ 2775–2787", "rule": "Codifies the strict three-prong ABC test (AB 5 / AB 2257) presuming employee status unless the hiring entity proves freedom from control, work outside usual business, and an independent trade." },
+        { "citation": "Cal. Lab. Code § 925", "rule": "Allows California-resident employees to void contract clauses requiring out-of-state adjudication or non-California governing law unless represented by independent counsel." },
+        { "citation": "Cal. Gov't Code § 12964.5 & Cal. Civ. Code § 1542", "rule": "SB 331 (Silenced No More Act) requires at least 5 business days to consult counsel for all ages and mandatory carve-out text for non-disparagement/NDAs; § 1542 requires express waiver text to release unknown claims." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Edwards v. Arthur Andersen LLP", "citation": "44 Cal. 4th 937, 189 P.3d 285 (2008)", "holding": "Rejected the 'narrow-restraint' doctrine and held employee non-competes and customer non-solicitation covenants void under Bus. & Prof. Code § 16600." },
+        { "caseName": "Dynamex Operations West, Inc. v. Superior Court", "citation": "4 Cal. 5th 903, 416 P.3d 1 (2018)", "holding": "Adopted the strict three-prong ABC test for determining whether workers are employees or independent contractors under California wage orders." }
+      ],
+      "draftingTraps": [
+        "Using 'work made for hire' language in a California 1099 agreement without statutory exceptions can convert the contractor into a statutory employee under Cal. Lab. Code § 3351.5(c) and Unemp. Ins. Code § 686.",
+        "Omitting the mandatory Cal. Lab. Code § 2870–2872 written invention-assignment notice in offer/PIIA packets or failing to give under-40 employees 5 business days to consult counsel under SB 331 renders provisions unenforceable.",
+        "Withholding undisputed final wages or accrued vacation pending a severance release violates Cal. Lab. Code §§ 201, 206.5, and 227.3 and triggers up to 30 days of waiting-time penalties."
+      ]
+    },
+    "CO": {
+      "summary": "Colorado voids non-competes by default under C.R.S. § 8-2-113 (with $5,000 per-worker penalties), permitting them only for highly compensated workers ($130,014 in 2026; $78,008.40 for customer non-solicits) with separate advance written notice, while SB 25-083 bans healthcare clinician non-competes and patient non-solicits. Worker classification uses a two-prong modified ABC test under C.R.S. § 8-70-115. Colorado mandates immediate final pay upon involuntary termination, bans 'use-it-or-lose-it' forfeiture of earned vacation, requires job-posting pay transparency, and imposes strict mutual-applicability and signed-addendum rules on severance NDAs under the POWR Act.",
+      "keyStatutes": [
+        { "citation": "C.R.S. § 8-2-113", "rule": "Voids non-competes unless limited to trade-secret protection for highly compensated workers ($130,014 in 2026; 60% for customer non-solicits) with separate advance written notice; bans healthcare provider non-competes under SB 25-083." },
+        { "citation": "C.R.S. § 8-70-115", "rule": "Presumes employee status unless the hiring entity proves freedom from control and an independently established trade or business (two-prong test)." },
+        { "citation": "C.R.S. § 8-4-109", "rule": "Requires immediate payment of final wages upon involuntary discharge (or within 6–24 hours if accounting unit is closed) and forbids forfeiture of earned vacation pay." },
+        { "citation": "C.R.S. § 24-34-407", "rule": "POWR Act: voids non-disclosure clauses covering discriminatory or unfair employment practices unless equal/mutual, narrowly tailored, and accompanied by a signed statutory addendum ($5,000 penalty per violation)." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Nieto v. Clark's Market, Inc.", "citation": "2021 CO 48, 488 P.3d 1140 (Colo. 2021)", "holding": "Under the Colorado Wage Claim Act, any policy forfeiting earned vacation pay upon separation is void as a matter of law." },
+        { "caseName": "Martin Marietta Corp. v. Lorenz", "citation": "823 P.2d 100 (Colo. 1992)", "holding": "Recognized a public-policy wrongful discharge exception when an employee is terminated for refusing to perform an illegal act or exercising an important statutory duty." }
+      ],
+      "draftingTraps": [
+        "Embedding a Colorado non-compete inside a general offer letter without a separate standalone written notice delivered before acceptance (or 14 days prior for existing workers) voids the covenant and triggers $5,000 statutory penalties.",
+        "Including one-sided confidentiality or non-disparagement clauses in a Colorado severance agreement without a POWR Act signed addendum exposes the employer to $5,000 per-violation statutory damages."
+      ]
+    },
+    "CT": {
+      "summary": "Connecticut enforces general non-competes under common-law reasonableness (allowing blue-penciling of severable terms), but statutorily bans them for broadcast and home-health workers and caps physician, PA, and APRN covenants at 1 year and 15 miles. Unemployment insurance applies a strict three-prong ABC test under Conn. Gen. Stat. § 31-222(a)(1)(B)(ii). Connecticut recognizes public-policy and handbook implied-contract exceptions to at-will employment and requires final wages by the next business day after involuntary discharge (or next regular payday upon resignation).",
+      "keyStatutes": [
+        { "citation": "Conn. Gen. Stat. § 31-71c", "rule": "Mandates payment of all earned wages no later than the business day next succeeding an involuntary discharge, or the next regular payday after voluntary resignation." },
+        { "citation": "Conn. Gen. Stat. § 31-222(a)(1)(B)(ii)", "rule": "Applies the three-prong ABC test for unemployment compensation worker classification." },
+        { "citation": "Conn. Gen. Stat. §§ 20-14p, 20-12k, 20-101d", "rule": "Limits non-competes for physicians, PAs, and APRNs to 1 year and a 15-mile radius and voids them upon termination without cause." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Sheets v. Teddy's Frosted Foods, Inc.", "citation": "179 Conn. 471, 427 A.2d 385 (1980)", "holding": "Established Connecticut's public-policy exception to at-will employment when discharge contravenes a clear statutory mandate." },
+        { "caseName": "Scott v. General Iron & Welding Co.", "citation": "171 Conn. 132, 368 A.2d 111 (1976)", "holding": "Articulated Connecticut's five-factor reasonableness test for evaluating post-employment covenants not to compete." }
+      ],
+      "draftingTraps": [
+        "Missing the next-business-day final paycheck deadline upon involuntary discharge exposes the employer to double damages and attorney's fees under Conn. Gen. Stat. § 31-72.",
+        "Failing to provide wage-range disclosures to applicants and employees violates Connecticut's pay transparency statute (Conn. Gen. Stat. § 31-40z)."
+      ]
+    },
+    "DE": {
+      "summary": "Delaware enforces reasonable non-competes under common law, but Delaware Chancery and Supreme Court decisions routinely refuse to blue-pencil overbroad employment covenants and strictly void physician non-competes under 6 Del. C. § 2707. Worker classification uses the statutory ABC test for unemployment insurance and construction under the Workplace Fraud Act, while workers' compensation applies Restatement § 220 control factors. Delaware recognizes a narrow implied covenant of good faith and fair dealing in at-will employment, requires final wages by the next regular payday, and voids overbroad employee invention assignments under 19 Del. C. § 805.",
+      "keyStatutes": [
+        { "citation": "6 Del. C. § 2707", "rule": "Voids any covenant restricting a physician's right to practice medicine upon termination of an employment or partnership relationship (permitting reasonable damages clauses)." },
+        { "citation": "19 Del. C. § 805", "rule": "Voids employment agreement provisions requiring assignment of off-duty employee inventions developed entirely without employer resources or relation to employer business." },
+        { "citation": "19 Del. C. § 1103", "rule": "Requires payment of all earned wages on the next regular payday following separation (voluntary or involuntary)." }
+      ],
+      "landmarkCases": [
+        { "caseName": "E.I. DuPont de Nemours & Co. v. Pressman", "citation": "679 A.2d 436 (Del. 1996)", "holding": "Limited the implied covenant of good faith and fair dealing in at-will employment to four narrow categories, including falsifying termination grounds or depriving earned compensation." }
+      ],
+      "draftingTraps": [
+        "Choosing Delaware governing law in an employment offer letter for a non-Delaware employee will not save an overbroad non-compete: Delaware courts now routinely refuse to blue-pencil overbroad covenants and will invalidate them in full.",
+        "Omitting the 19 Del. C. § 805 carve-out in a Delaware invention assignment clause renders the overbroad assignment unenforceable."
+      ]
+    },
+    "DC": {
+      "summary": "The District of Columbia heavily restricts non-competes under the Ban on Non-Compete Agreements Amendment Act, voiding them for workers earning below CPI-adjusted thresholds ($162,164 in 2026; $270,274 for medical specialists) and requiring 14 days' advance written notice and a 365-day cap for highly compensated employees. General wage-and-hour claims follow an FLSA-aligned economic realities test (with a strict ABC test in construction). D.C. recognizes narrow public-policy and handbook exceptions to at-will employment, requires final wages by the next working day after involuntary discharge, and enforces strict pay-transparency rules.",
+      "keyStatutes": [
+        { "citation": "D.C. Code §§ 32-581.01 to 32-581.05", "rule": "Ban on Non-Compete Agreements Amendment Act: voids non-competes below $162,164 (2026) and requires 14 days' advance written notice, statutory disclosure text, and a 365-day cap (730 days for medical specialists)." },
+        { "citation": "D.C. Code § 32-1303", "rule": "Requires final wage payment no later than the working day following involuntary discharge, or the earlier of the next regular payday or 7 days after voluntary resignation." },
+        { "citation": "D.C. Code § 32-1331.04", "rule": "Applies a strict statutory ABC test for worker classification in the construction industry under the Workplace Fraud Act." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Adams v. George W. Cochran & Co.", "citation": "597 A.2d 28 (D.C. 1991)", "holding": "Recognized a narrow public-policy exception to at-will employment when an employee is discharged solely for refusing to violate a statute or municipal regulation." },
+        { "caseName": "Carl v. Children's Hospital", "citation": "702 A.2d 159 (D.C. 1997)", "holding": "Expanded D.C.'s public-policy wrongful discharge exception to terminations closely tied to a clear statutory or constitutional policy." }
+      ],
+      "draftingTraps": [
+        "Delivering a non-compete on the employee's first day without 14 days' advance written notice and the exact statutory notice text under D.C. Code § 32-581.03a voids the covenant.",
+        "Failing to pay final wages on the very next working day after an involuntary termination triggers liquidated damages up to 10% per working day (capped at 100% of unpaid wages) under D.C. Code § 32-1303(4)."
+      ]
+    },
+    "FL": {
+      "summary": "Florida is among the most employer-friendly non-compete jurisdictions, enforcing reasonable written covenants with mandatory judicial modification under Fla. Stat. § 542.335 (<=6 months presumed reasonable) and authorizing up to 4-year non-competes and garden-leave agreements with mandatory preliminary injunctions for covered high earners (>2x county mean wage) under the 2025 CHOICE Act. Worker classification follows common-law right-of-control rather than an ABC test. Florida rejects a broad common-law public-policy exception to at-will employment, imposes no statutory final-paycheck deadline or mandatory PTO payout absent contract, and has no state-specific severance revocation period.",
+      "keyStatutes": [
+        { "citation": "Fla. Stat. § 542.335", "rule": "Enforces written restrictive covenants protecting legitimate business interests (<=6 months presumed reasonable, >2 years presumed unreasonable for employees) and mandates judicial modification of overbroad terms." },
+        { "citation": "Fla. Stat. §§ 542.41–542.45", "rule": "Florida CHOICE Act (eff. July 1, 2025): allows up to 4-year non-competes and garden-leave agreements with mandatory preliminary injunctions for covered non-healthcare workers earning >2x the county annual mean wage." },
+        { "citation": "Fla. Stat. § 448.102", "rule": "Florida Private Whistleblower Act: protects private-sector employees from retaliation for disclosing, objecting to, or refusing to participate in actual legal violations." }
+      ],
+      "landmarkCases": [
+        { "caseName": "White v. Mederi Caretenders Visiting Services of Southeast Florida, LLC", "citation": "226 So. 3d 774 (Fla. 2017)", "holding": "Held that home-health referral sources can constitute a protectable legitimate business interest under Fla. Stat. § 542.335 depending on industry context." }
+      ],
+      "draftingTraps": [
+        "Relying on CHOICE Act 4-year enforcement without verifying the covered worker meets the >2x county mean wage threshold and received the required 7-day advance written notice and right-to-counsel advisement.",
+        "Assuming Florida enforces oral non-competes or non-solicits: Fla. Stat. § 542.335(1)(a) strictly requires a writing signed by the person against whom enforcement is sought."
+      ]
+    },
+    "GA": {
+      "summary": "Georgia enforces non-competes under the Restrictive Covenants Act (O.C.G.A. § 13-8-53) for covered roles (sales, customer solicitation, managers of 2+ employees, key employees, or professionals), presuming 2 years or less reasonable and allowing judicial blue-penciling. Worker classification relies on the common-law right-of-control test (with multi-factor statutory unemployment criteria) rather than an ABC test. Georgia codifies strong at-will employment with no common-law public-policy exception, sets no statutory final-paycheck deadline or mandatory PTO payout, and imposes no state-specific severance waiting period.",
+      "keyStatutes": [
+        { "citation": "O.C.G.A. §§ 13-8-50 to 13-8-59", "rule": "Georgia Restrictive Covenants Act: permits reasonable non-competes (<=2 years presumed reasonable) only for covered customer-facing, managerial, key, or professional roles, and allows judicial blue-penciling." },
+        { "citation": "O.C.G.A. § 34-7-1", "rule": "Codifies at-will employment for indefinite hirings; an agreement specifying a definite term or wage period may rebut at-will status unless disclaimed." },
+        { "citation": "O.C.G.A. § 34-8-35", "rule": "Sets statutory right-of-control criteria (or IRS Form SS-8 determination) for independent contractor status under unemployment insurance." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Reilly v. Alcan Aluminum Corp.", "citation": "272 Ga. 279, 528 S.E.2d 238 (2000)", "holding": "Confirmed that Georgia's at-will statute (O.C.G.A. § 34-7-1) bars judicially created public-policy wrongful discharge exceptions absent express legislative authorization." }
+      ],
+      "draftingTraps": [
+        "Quoting an annual salary in a Georgia offer letter without an express at-will disclaimer can trigger O.C.G.A. § 34-7-1's presumption that hiring at a stated period (e.g., per year) creates a fixed-term contract for that period.",
+        "Imposing a non-compete on a rank-and-file employee who does not fit the four statutory categories in O.C.G.A. § 13-8-53(a) renders the covenant void."
+      ]
+    },
+    "HI": {
+      "summary": "Hawaii voids non-compete and employee non-solicitation clauses for employees of 'technology businesses' (deriving a majority of gross income from software or IT development) under HRS § 480-4(d), while evaluating other restrictive covenants under common-law reasonableness. Unemployment insurance applies a statutory three-prong ABC test under HRS § 383-6 (with a disjunctive Prong B). Hawaii recognizes public-policy and handbook implied-contract exceptions to at-will employment, requires final wages immediately upon involuntary discharge (or next working day if impractical), and strictly enforces statutory whistleblower and discrimination protections.",
+      "keyStatutes": [
+        { "citation": "Haw. Rev. Stat. § 480-4(d)", "rule": "Voids post-employment non-compete and employee non-solicitation clauses for employees of a technology business (software or IT development)." },
+        { "citation": "Haw. Rev. Stat. § 388-3", "rule": "Requires immediate final wage payment upon involuntary discharge (or no later than the next working day if conditions prevent immediate payment), and by the next regular payday upon voluntary resignation." },
+        { "citation": "Haw. Rev. Stat. § 383-6", "rule": "Establishes a three-prong ABC test (with disjunctive Prong B) for unemployment insurance worker classification." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Parnar v. Americana Hotels, Inc.", "citation": "65 Haw. 370, 652 P.2d 625 (1982)", "holding": "Recognized a common-law public-policy tort when an employer discharges an at-will employee in violation of a clear mandate of public policy." },
+        { "caseName": "Kinoshita v. Canadian Pacific Airlines, Ltd.", "citation": "68 Haw. 594, 724 P.2d 110 (1986)", "holding": "Held that specific employee-rulebook promises distributed to employees can create enforceable contractual limits on at-will termination." }
+      ],
+      "draftingTraps": [
+        "Including a non-compete or employee non-solicit in an offer letter for a Hawaii software or IT company is void ab initio under HRS § 480-4(d).",
+        "Delaying an involuntarily terminated Hawaii employee's final paycheck until the next regular payroll cycle violates HRS § 388-3."
+      ]
+    },
+    "ID": {
+      "summary": "Idaho enforces non-competes under Idaho Code §§ 44-2701 to 44-2704 only against 'key employees' or 'key independent contractors' (rebuttably presuming the highest-paid 5%), presumes terms up to 18 months reasonable, and requires courts to blue-pencil overbroad covenants. Worker classification uses a four-factor common-law right-to-control test for workers' compensation and a two-prong statutory test for unemployment insurance. Idaho recognizes narrow public-policy, implied-contract, and good-faith covenant exceptions to at-will employment, and mandates final wage payment by the next regular payday or within 10 days (48 hours upon written request).",
+      "keyStatutes": [
+        { "citation": "Idaho Code §§ 44-2701 to 44-2704", "rule": "Permits non-competes only for key employees or key independent contractors (<=18 months presumed reasonable; longer terms require additional consideration; mandatory judicial modification)." },
+        { "citation": "Idaho Code § 45-606", "rule": "Requires final wages by the earlier of the next regularly scheduled payday or within 10 days of separation, or within 48 hours upon the employee's written request." },
+        { "citation": "Idaho Code § 72-1316(4)", "rule": "Applies a two-prong statutory test (freedom from control + independently established trade) for unemployment insurance classification." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Metcalf v. Intermountain Gas Co.", "citation": "116 Idaho 622, 778 P.2d 744 (1989)", "holding": "Recognized an implied covenant of good faith and fair dealing in Idaho employment relationships protecting earned contractual benefits." }
+      ],
+      "draftingTraps": [
+        "Imposing a non-compete on non-key staff outside the top 5% compensation tier without proving high-level access to trade secrets or customer relationships risks invalidation under Idaho Code § 44-2702.",
+        "Ignoring an employee's written request for accelerated final pay under Idaho Code § 45-606 triggers statutory treble-damages exposure."
+      ]
+    },
+    "IL": {
+      "summary": "Illinois heavily restricts non-competes and non-solicits under the Freedom to Work Act (requiring annualized earnings over $75,000 for non-competes and $45,000 for non-solicits through 2026, rising to $80,000/$47,500 in 2027, plus a 14-day review period, written counsel advisement, and adequate consideration). Illinois applies a strict three-prong ABC test for unemployment and construction and enforces the Freelance Worker Protection Act ($500+ written contracts, 30-day payment). Illinois mandates payout of earned vacation upon separation, requires 21-day review and 7-day revocation for all ages on severance confidentiality/non-disparagement covering unlawful practices under the Workplace Transparency Act, and requires statutory invention-assignment notice.",
+      "keyStatutes": [
+        { "citation": "820 ILCS 90/1 et seq.", "rule": "Illinois Freedom to Work Act: voids non-competes <=$75,000 and non-solicits <=$45,000 (increasing Jan. 1, 2027 to $80,000/$47,500); requires 14-day review period, written counsel advisement, and adequate consideration." },
+        { "citation": "820 ILCS 96/1-30", "rule": "Workplace Transparency Act: requires 21 calendar days to consider and 7 calendar days to revoke for all ages whenever a separation agreement includes confidentiality/non-disparagement covering unlawful employment practices." },
+        { "citation": "820 ILCS 115/5", "rule": "Illinois Wage Payment and Collection Act: mandates final pay by the next regular payday and requires payout of all earned, unused vacation time upon separation." },
+        { "citation": "820 ILCS 193/1 et seq.", "rule": "Freelance Worker Protection Act: requires written contracts and payment within 30 days of completion for freelance engagements of $500 or more, with double damages for late payment." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Reliable Fire Equipment Co. v. Arredondo", "citation": "2011 IL 111871, 965 N.E.2d 393 (Ill. 2011)", "holding": "Established a totality-of-the-circumstances three-prong reasonableness test for evaluating whether a restrictive covenant protects a legitimate business interest." },
+        { "caseName": "Duldulao v. Saint Mary of Nazareth Hospital Center", "citation": "115 Ill. 2d 482, 505 N.E.2d 314 (1987)", "holding": "Held that clear, mandatory employee handbook disciplinary procedures create enforceable contractual rights overcoming at-will status unless conspicuously disclaimed." }
+      ],
+      "draftingTraps": [
+        "Presenting a non-compete or non-solicit without the 14-day review window and written counsel advisement voids the covenant under 820 ILCS 90/20.",
+        "Omitting the 21-day consideration and 7-day revocation periods for under-40 employees in an Illinois severance agreement containing confidentiality or non-disparagement clauses violates the Workplace Transparency Act.",
+        "Omitting the written statutory carve-out notice under 765 ILCS 1060/2 voids off-duty invention assignments."
+      ]
+    },
+    "IN": {
+      "summary": "Indiana enforces reasonable non-competes under common law using a strict erasure-only blue-pencil doctrine (courts may only delete grammatically severable words and will not rewrite terms), while statutorily banning non-competes for primary care physicians and (under 2025 SEA 475) all hospital-employed physicians. Worker classification uses the 10-factor Restatement § 220 test for civil matters and a strict three-prong ABC test for unemployment insurance. Indiana recognizes narrow public-policy exceptions to at-will employment (workers' compensation retaliation and refusal to commit illegal acts) and requires final wages by the next regular payday.",
+      "keyStatutes": [
+        { "citation": "Ind. Code § 25-22.5-5.5", "rule": "Bans primary care physician non-competes (eff. July 1, 2023) and hospital/hospital-system physician non-competes of any specialty plus post-3-year repayment penalties (SEA 475, eff. July 1, 2025)." },
+        { "citation": "Ind. Code § 22-2-9-2", "rule": "Requires payment of final earned wages on the next regular payday following involuntary termination or voluntary resignation." },
+        { "citation": "Ind. Code § 22-4-8-1", "rule": "Applies a strict three-prong ABC ('1-2-3') test for state unemployment insurance classification." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Frampton v. Central Indiana Gas Co.", "citation": "260 Ind. 249, 297 N.E.2d 425 (1973)", "holding": "Recognized a public-policy retaliatory discharge cause of action for employees fired solely for filing a workers' compensation claim." },
+        { "caseName": "Moberly v. Day", "citation": "757 N.E.2d 1007 (Ind. 2001)", "holding": "Adopted the 10-factor Restatement (Second) of Agency § 220 test to distinguish independent contractors from employees in Indiana civil cases." }
+      ],
+      "draftingTraps": [
+        "Drafting a single integrated geographic or customer restriction without grammatically severable clauses risks total invalidation under Indiana's strict erasure-only blue-pencil doctrine.",
+        "Including non-compete or post-3-year repayment provisions in hospital physician offer letters violates SEA 475 (Ind. Code § 25-22.5-5.5)."
+      ]
+    },
+    "IA": {
+      "summary": "Iowa enforces reasonable non-competes under common law and allows judicial reformation of overbroad terms, with targeted statutory bans covering mental health professionals, temporary healthcare staffing agency workers, and UIHC clinical staff. Worker classification applies a common-law right-of-control and economic-realities framework rather than an ABC test. Iowa recognizes public-policy and handbook implied-contract exceptions to at-will employment, requires final wages by the next regular payday, and pays out accrued vacation only if promised by employer policy or agreement.",
+      "keyStatutes": [
+        { "citation": "Iowa Code § 91A.4", "rule": "Requires payment of all earned wages by the next regular payday after termination; accrued vacation is payable only if due under an employer policy or agreement." },
+        { "citation": "Iowa Code §§ 147.161 & 135Q.2", "rule": "Prohibits non-compete provisions for licensed mental health professionals and temporary healthcare staffing agency workers." },
+        { "citation": "Iowa Code ch. 216", "rule": "Iowa Civil Rights Act: prohibits workplace discrimination and retaliation for employers with 4 or more employees." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Iowa Glass Depot, Inc. v. Jindrich", "citation": "338 N.W.2d 376 (Iowa 1983)", "holding": "Established Iowa's three-prong reasonableness test for non-competes (necessary for employer protection, not unreasonably restrictive on employee, not prejudicial to public interest)." }
+      ],
+      "draftingTraps": [
+        "Including non-competes in healthcare staffing agency or mental health clinician agreements violates Iowa Code §§ 135Q.2 and 147.161.",
+        "Failing to define vacation-payout forfeiture rules clearly in writing can make accrued PTO payable as 'wages' under Iowa Code § 91A.2(7)."
+      ]
+    },
+    "KS": {
+      "summary": "Kansas enforces reasonable employee non-competes under common law (Weber v. Tillman) and, under 2025 SB 241 amending K.S.A. 50-163, conclusively presumes written employee/customer non-solicitation covenants reasonable up to 2 years for employees (4 years for owners) with mandatory judicial reformation. Worker classification follows the common-law IRS 20-factor right-to-control test (with intentional misclassification penalties). Kansas recognizes public-policy, whistleblowing, and implied-contract exceptions to at-will employment, mandates final pay by the next regular payday, and requires statutory written notice for employee invention-assignment carve-outs.",
+      "keyStatutes": [
+        { "citation": "K.S.A. § 50-163", "rule": "As amended by SB 241 (eff. July 1, 2025), presumes written employee/customer non-solicitation covenants enforceable up to 2 years for employees (4 years for owners/sellers) and requires judicial reformation of overbroad terms." },
+        { "citation": "K.S.A. § 44-130", "rule": "Voids invention assignment clauses covering off-duty employee inventions and requires explicit written notice to the employee at the time of agreement." },
+        { "citation": "K.S.A. § 44-315", "rule": "Requires payment of final earned wages by the next regular payday following separation." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Weber v. Tillman", "citation": "259 Kan. 457, 913 P.2d 84 (1996)", "holding": "Set Kansas's four-factor reasonableness standard for enforcing post-employment non-compete covenants." },
+        { "caseName": "Morriss v. Coleman Co.", "citation": "241 Kan. 501, 738 P.2d 841 (1987)", "holding": "Held that implied-in-fact contract rights can arise from supervisor assurances and handbook terms, while rejecting an implied covenant of good faith and fair dealing in at-will employment." }
+      ],
+      "draftingTraps": [
+        "Omitting the mandatory written K.S.A. § 44-130 invention-assignment carve-out notice in a Kansas offer letter or PIIA risks invalidating the IP assignment.",
+        "Drafting customer non-solicits covering non-material-contact customers falls outside K.S.A. § 50-163's conclusive safe harbor."
+      ]
+    },
+    "KY": {
+      "summary": "Kentucky enforces reasonable non-competes under common law (with judicial blue-penciling permitted), but strictly requires new, independent consideration beyond continued at-will employment for covenants signed post-hire (Charles T. Creech, Inc. v. Brown) and bans them for temporary direct-care healthcare agency staff. Worker classification applies common-law right-of-control and economic-realities factors rather than an ABC test. Kentucky recognizes narrow statutory-nexus public-policy exceptions to at-will employment, requires final wages by the next normal payday or within 14 days (whichever is later), and defers to written policy on PTO payout.",
+      "keyStatutes": [
+        { "citation": "KRS § 337.055", "rule": "Requires payment of all earned wages in full by the next normal pay period or within 14 days following separation, whichever is later." },
+        { "citation": "KRS § 216.724", "rule": "Prohibits healthcare services agencies from imposing non-compete covenants on temporary direct-care staff." },
+        { "citation": "KRS § 342.197", "rule": "Prohibits retaliatory discharge or harassment for pursuing a workers' compensation claim." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Charles T. Creech, Inc. v. Brown", "citation": "433 S.W.3d 345 (Ky. 2014)", "holding": "Continued at-will employment alone is insufficient consideration to support a post-hire non-compete; the employer must provide new, independent consideration such as a raise, bonus, or promotion." },
+        { "caseName": "Firestone Textile Co. v. Meadows", "citation": "666 S.W.2d 730 (Ky. 1983)", "holding": "Recognized a narrow public-policy wrongful discharge tort anchored in explicit constitutional or statutory provisions." }
+      ],
+      "draftingTraps": [
+        "Presenting a non-compete to an existing Kentucky employee after their start date without fresh monetary consideration (bonus, raise, or severance eligibility) renders the covenant unenforceable under Creech.",
+        "Failing to include a conspicuous handbook disclaimer can allow implied for-cause claims under Shah v. American Synthetic Rubber Corp."
+      ]
+    },
+    "LA": {
+      "summary": "Louisiana voids non-competes by default under La. R.S. 23:921 unless strictly complying with statutory exceptions: capped at 2 years post-termination, explicitly naming the specific parishes or municipalities where the employer conducts a like business, and adhering to 2025 physician burn-off/3-parish caps and 2026 intern/apprentice bans. Worker classification uses a modified ABC test for unemployment insurance with a 6-of-11 statutory presumption, plus a right-of-control test with manual-labor coverage for workers' compensation. Louisiana has no common-law public-policy exception to at-will employment, mandates final wages by the next regular payday or 15 days, and prohibits forfeiture of earned vacation pay.",
+      "keyStatutes": [
+        { "citation": "La. R.S. § 23:921", "rule": "Voids non-competes unless <=2 years and expressly specifying the parishes or municipalities where the employer carries on a like business; caps physician covenants at 3 contiguous parishes with 3/5-year burn-off (eff. Jan. 1, 2025) and bans intern/apprentice non-competes (eff. Aug. 1, 2026)." },
+        { "citation": "La. R.S. § 23:631", "rule": "Requires payment of final wages and accrued vacation by the earlier of the next regular payday or within 15 days of discharge or resignation." },
+        { "citation": "La. R.S. § 23:967", "rule": "Louisiana Whistleblower Statute: protects employees who disclose or object to an actual violation of state law." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Beard v. Summit Institute for Pulmonary Medicine and Rehabilitation, Inc.", "citation": "97-1784 (La. 3/4/98), 707 So. 2d 1233", "holding": "Held that employer policies forfeiting accrued, unused vacation upon termination violate La. R.S. 23:634 and are unenforceable." }
+      ],
+      "draftingTraps": [
+        "Defining a Louisiana non-compete territory by a mileage radius (e.g., 'within 25 miles') instead of explicitly naming each Louisiana parish or municipality voids the covenant under La. R.S. 23:921.",
+        "Including a 'use-it-or-lose-it' forfeiture of earned vacation upon separation violates La. R.S. 23:631 and 23:634 under Beard and exposes the employer to 90 days' penalty wages and attorney's fees."
+      ]
+    },
+    "ME": {
+      "summary": "Maine heavily restricts non-competes under 26 M.R.S. § 599-A: banning them for workers earning <=400% of the federal poverty level, requiring pre-offer disclosure and 3 business days' review, delaying effectiveness until 1 year of employment or 6 months from signing, and (effective July 13, 2026) banning them for non-owner licensed healthcare practitioners. Worker classification follows a strict modified ABC / 5-mandatory-plus-3-of-7 statutory test under 26 M.R.S. § 1043(11)(E). Maine requires final wages by the next regular payday or within 2 weeks, and employers with more than 10 employees must pay out all accrued unused vacation upon termination.",
+      "keyStatutes": [
+        { "citation": "26 M.R.S. § 599-A", "rule": "Bans non-competes <=400% FPL (and for non-owner licensed healthcare practitioners eff. July 13, 2026); requires pre-offer notice, 3 business days' review, delayed effective date, and carries a $5,000 minimum civil penalty." },
+        { "citation": "26 M.R.S. § 626", "rule": "Requires final wage payment by the next regular payday or within 2 weeks of demand; employers with >10 employees must pay out all accrued unused vacation upon separation." },
+        { "citation": "26 M.R.S. § 1043(11)(E)", "rule": "Establishes Maine's unified multi-factor independent contractor test (freedom from control + 5 mandatory criteria + 3 of 7 additional criteria)." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Larrabee v. Penobscot Frozen Foods, Inc.", "citation": "486 A.2d 97 (Me. 1984)", "holding": "Confirmed that parties may modify at-will employment only through an express, clear agreement limiting termination to just cause." }
+      ],
+      "draftingTraps": [
+        "Failing to disclose a non-compete requirement in the job posting/offer stage and give at least 3 business days to review before signing violates 26 M.R.S. § 599-A and triggers a $5,000 minimum fine.",
+        "Forgetting mandatory accrued-vacation payout for Maine employers with more than 10 employees violates 26 M.R.S. § 626."
+      ]
+    },
+    "MD": {
+      "summary": "Maryland voids non-competes under Md. Code, Lab. & Empl. § 3-716 for workers earning <=150% of the state minimum wage (~$46,800/yr), veterinary practitioners/techs, and direct-patient-care healthcare providers earning <=$350,000/yr (capping those above $350,000 at 1 year and 10 miles). Worker classification uses a statutory ABC test for unemployment insurance and construction/landscaping under the Workplace Fraud Act, with common-law control for general claims. Maryland recognizes narrow abusive-discharge public-policy claims (only where no statutory remedy exists), requires final wages by the next regular payday, and requires written notice of any PTO forfeiture policy at hire.",
+      "keyStatutes": [
+        { "citation": "Md. Code, Lab. & Empl. § 3-716", "rule": "Voids non-competes for workers earning <=150% of state minimum wage, veterinary staff, and healthcare providers earning <=$350,000/yr (capping higher-earning clinicians at 1 year / 10 miles)." },
+        { "citation": "Md. Code, Lab. & Empl. § 3-505", "rule": "Requires payment of final wages on or before the next regular payday; accrued unused leave must be paid out unless the employer provided written notice of a forfeiture policy at hire." },
+        { "citation": "Md. Code, Lab. & Empl. § 3-903", "rule": "Workplace Fraud Act: applies a strict ABC test to construction and landscaping independent contractors." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Adler v. American Standard Corp.", "citation": "291 Md. 31, 432 A.2d 464 (1981)", "holding": "Recognized the tort of abusive discharge when termination contravenes a clear mandate of public policy and no statutory civil remedy exists." }
+      ],
+      "draftingTraps": [
+        "Failing to provide written notice of a PTO forfeiture policy at the time of hiring obligates a Maryland employer to pay out all unused accrued leave upon separation under Lab. & Empl. § 3-505(b).",
+        "Applying a standard non-compete to Maryland healthcare clinicians earning <=$350,000 or exceeding 1 year / 10 miles above that threshold is void."
+      ]
+    },
+    "MA": {
+      "summary": "Massachusetts heavily restricts non-competes under the MNAA (M.G.L. c. 149, § 24L), banning them for non-exempt workers, students, minors, and anyone laid off or terminated without cause, and requiring 10 business days' advance notice, right-to-counsel advisement, garden leave (50% salary) or mutually agreed consideration, direct-employer signature, and a 1-year cap. Massachusetts enforces one of the nation's strictest three-prong ABC tests (M.G.L. c. 149, § 148B) carrying mandatory Wage Act treble damages. Massachusetts recognizes a bad-faith implied-covenant exception to at-will employment and mandates immediate final pay plus accrued vacation payout on the exact day of involuntary termination with strict-liability treble damages.",
+      "keyStatutes": [
+        { "citation": "M.G.L. c. 149, § 24L", "rule": "Massachusetts Noncompetition Agreement Act: bans non-competes for non-exempt workers and employees fired without cause/laid off; requires 10 business days' advance notice, counsel advisement, 1-year cap, and 50% garden leave or agreed consideration." },
+        { "citation": "M.G.L. c. 149, § 148B", "rule": "Strict three-prong ABC test presuming employee status unless all three prongs (control, outside usual course of business, independent trade) are met; misclassification carries mandatory treble damages." },
+        { "citation": "M.G.L. c. 149, § 148", "rule": "Wage Act: requires payment of all earned wages and accrued unused vacation on the exact day of involuntary discharge (or next regular payday upon resignation), with strict-liability treble damages for even 1-day delays." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Reuter v. City of Methuen", "citation": "489 Mass. 465 (2022)", "holding": "Held that paying an involuntarily terminated employee's final wages or accrued vacation even one day late triggers mandatory strict-liability treble damages on the full late amount." },
+        { "caseName": "Somers v. Converged Access, Inc.", "citation": "454 Mass. 582 (2009)", "holding": "Confirmed strict liability under M.G.L. c. 149, § 148B for misclassifying an employee as an independent contractor regardless of good faith or higher contractor pay." },
+        { "caseName": "Fortune v. National Cash Register Co.", "citation": "373 Mass. 96, 364 N.E.2d 1251 (1977)", "holding": "Recognized an implied covenant of good faith and fair dealing barring bad-faith at-will terminations designed to deprive an employee of earned commissions." }
+      ],
+      "draftingTraps": [
+        "Failing to hand-deliver or wire final wages and accrued vacation on the exact date of involuntary termination triggers automatic treble damages under Reuter.",
+        "Omitting the 10-business-day advance notice, garden-leave/agreed-consideration clause, or direct-employer signature voids a Massachusetts non-compete under M.G.L. c. 149, § 24L.",
+        "Using a 1099 contractor to perform any service within the company's usual course of business fails Prong B of § 148B regardless of contract wording."
+      ]
+    },
+    "MI": {
+      "summary": "Michigan enforces reasonable non-competes under MCL § 445.774a with no statutory salary threshold, allowing courts to blue-pencil overbroad restrictions. Worker classification uses a multi-factor Economic Realities Test for wage-and-hour and general claims and the IRS 20-factor test for unemployment insurance. Michigan is famous for its Toussaint legitimate-expectations implied-contract exception to at-will employment (making conspicuous written at-will disclaimers essential), recognizes public-policy wrongful discharge, and requires final wages as soon as the amount can with due diligence be determined.",
+      "keyStatutes": [
+        { "citation": "MCL § 445.774a", "rule": "Enforces employee non-competes protecting reasonable competitive business interests if reasonable in duration, geography, and line of business, with judicial blue-penciling permitted." },
+        { "citation": "MCL § 408.475", "rule": "Requires payment of final wages on the regularly scheduled payday (or as soon as determinable with due diligence for discharged employees); fringe benefits like PTO follow written policy." },
+        { "citation": "MCL § 15.362", "rule": "Whistleblowers' Protection Act: protects employees reporting suspected legal violations to public bodies (short 90-day filing period)." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Toussaint v. Blue Cross & Blue Shield of Michigan", "citation": "408 Mich. 579, 292 N.W.2d 880 (1980)", "holding": "Held that employer policy statements or oral assurances of discharge only for just cause can create enforceable legitimate expectations modifying at-will employment." },
+        { "caseName": "Suchodolski v. Michigan Consolidated Gas Co.", "citation": "412 Mich. 692, 316 N.W.2d 710 (1982)", "holding": "Defined Michigan's public-policy wrongful discharge exception for refusing illegal acts or exercising explicit statutory rights." }
+      ],
+      "draftingTraps": [
+        "Omitting an unequivocal written at-will disclaimer stating that only a signed executive agreement can alter at-will status exposes Michigan employers to Toussaint implied-contract claims.",
+        "Overlooking Michigan's Elliott-Larsen Civil Rights Act and Persons with Disabilities Civil Rights Act when drafting general release carve-outs."
+      ]
+    },
+    "MN": {
+      "summary": "Minnesota bans post-employment non-competes entered into on or after July 1, 2023 for both employees and independent contractors under Minn. Stat. § 181.988 (preserving narrow sale-of-business exceptions, NDAs, and customer non-solicits), and prohibits out-of-state choice-of-law clauses to evade the ban. Worker classification generally follows a common-law right-of-control test (with special construction-sector rules). Crucially for severance drafting, Minnesota mandates a 15-calendar-day rescission period for releases of Minnesota Human Rights Act claims (longer than federal OWBPA's 7 days), requires final wages within 24 hours of written demand upon discharge, and mandates written invention-assignment notice.",
+      "keyStatutes": [
+        { "citation": "Minn. Stat. § 181.988", "rule": "Voids post-employment non-competes entered on or after July 1, 2023 for both employees and independent contractors (narrow business-sale/dissolution exceptions only) and bars out-of-state choice-of-law workarounds." },
+        { "citation": "Minn. Stat. § 363A.31", "rule": "Minnesota Human Rights Act: mandates a 15-calendar-day rescission period (with specific written rescission instructions) for any release of MHRA claims." },
+        { "citation": "Minn. Stat. § 181.13", "rule": "Requires payment of all earned wages within 24 hours of a discharged employee's written demand, carrying up to 15 days of penalty wages." },
+        { "citation": "Minn. Stat. § 181.78", "rule": "Voids off-duty invention assignments and requires explicit written statutory notice in the agreement." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Pine River State Bank v. Mettille", "citation": "333 N.W.2d 622 (Minn. 1983)", "holding": "Held that definite employee handbook disciplinary provisions can form a binding unilateral contract modifying at-will employment." },
+        { "caseName": "Phipps v. Clark Oil & Refining Corp.", "citation": "408 N.W.2d 569 (Minn. 1987)", "holding": "Recognized a public-policy wrongful discharge exception for employees fired for refusing to violate a clear mandate of law." }
+      ],
+      "draftingTraps": [
+        "Using a standard 7-day OWBPA revocation period in a Minnesota severance agreement without adding the mandatory 15-calendar-day MHRA rescission notice under Minn. Stat. § 363A.31 renders the MHRA release unenforceable.",
+        "Including a non-compete in a Minnesota independent contractor or employment agreement (or trying to apply another state's law) violates Minn. Stat. § 181.988 and exposes the employer to employee attorney's fees.",
+        "Omitting the mandatory Minn. Stat. § 181.78 written invention-assignment notice invalidates the IP clause."
+      ]
+    },
+    "MS": {
+      "summary": "Mississippi has no statutory non-compete ban or wage threshold, enforcing reasonable covenants under common law with judicial blue-penciling permitted. Worker classification applies common-law right-of-control and multi-factor agency tests rather than an ABC test. Mississippi is a strong at-will jurisdiction recognizing only narrow public-policy exceptions (McArn refusal/reporting of criminal acts and lawful parking-lot firearm storage under Swindol), sets no statutory final-paycheck deadline or mandatory PTO payout, and imposes no state-specific severance revocation rules.",
+      "keyStatutes": [
+        { "citation": "Miss. Code Ann. § 45-9-55", "rule": "Protects employees from termination for lawfully storing a firearm in a locked private vehicle in an employer parking area (basis for Swindol exception)." },
+        { "citation": "Miss. Code Ann. § 71-1-35", "rule": "Requires covered manufacturing and public-service employers to pay wages at least twice monthly; no general statutory final-pay deadline applies across all sectors." }
+      ],
+      "landmarkCases": [
+        { "caseName": "McArn v. Allied Bruce-Terminix Co.", "citation": "626 So. 2d 603 (Miss. 1993)", "holding": "Established Mississippi's two narrow public-policy exceptions to at-will employment: refusing to participate in an illegal act or reporting an employer's criminal act." },
+        { "caseName": "Swindol v. Aurora Flight Sciences Corp.", "citation": "194 So. 3d 847 (Miss. 2016)", "holding": "Recognized a statutory public-policy exception to at-will employment based on Miss. Code Ann. § 45-9-55 for lawful firearm storage in locked vehicles." }
+      ],
+      "draftingTraps": [
+        "Drafting overly broad zero-tolerance weapons policies in Mississippi offer letters or handbooks without carving out locked personal vehicles in non-restricted parking areas risks liability under Swindol.",
+        "Failing to include clear written PTO forfeiture terms can create contract disputes over accrued vacation upon separation."
+      ]
+    },
+    "MO": {
+      "summary": "Missouri enforces reasonable non-competes under common law (permitting judicial blue-penciling) and conclusively presumes post-employment non-solicitation covenants of 1 year or less reasonable under RSMo § 431.202 (excluding purely clerical/secretarial workers). Worker classification follows the common-law right-to-control / IRS 20-factor framework. Missouri strictly rejects handbook implied-contract claims, codifies whistleblower wrongful discharge under RSMo § 285.575, and requires final wages to be paid immediately upon involuntary discharge (with up to 60 days' continuing penalty wages if unpaid within 7 days of written request).",
+      "keyStatutes": [
+        { "citation": "Mo. Rev. Stat. § 431.202", "rule": "Consecutively presumes post-employment non-solicitation covenants of 1 year or less reasonable, while excluding purely secretarial or clerical employees." },
+        { "citation": "Mo. Rev. Stat. § 290.110", "rule": "Requires unpaid earned wages to be paid immediately upon involuntary discharge; failure to pay within 7 days of written request triggers continuing wage penalties up to 60 days." },
+        { "citation": "Mo. Rev. Stat. § 285.575", "rule": "Missouri Whistleblower's Protection Act: codifies and replaces common-law public-policy wrongful discharge claims." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Healthcare Services of the Ozarks, Inc. v. Copeland", "citation": "198 S.W.3d 604 (Mo. 2006)", "holding": "Reaffirmed that Missouri enforces non-competes reasonably tailored in time and space to protect trade secrets or customer contacts." }
+      ],
+      "draftingTraps": [
+        "Delaying an involuntarily discharged Missouri employee's final paycheck after a written request triggers up to 60 days of continuing penalty wages under RSMo § 290.110.",
+        "Imposing non-solicitation covenants on purely clerical or secretarial employees falls outside RSMo § 431.202's statutory protection."
+      ]
+    },
+    "MT": {
+      "summary": "Montana is the ONLY U.S. state that is NOT purely at-will: under the Wrongful Discharge from Employment Act (WDEA, MCA §§ 39-2-901 to -915), employers must have 'good cause' to terminate an employee after the probationary period (default 12 months, extendable up to 18 months). Montana voids general restraints on trade under MCA § 28-2-703 (refusing to blue-pencil, barring enforcement after termination without cause, and banning healthcare clinician non-competes under MCA § 28-2-724), applies a two-prong test plus Independent Contractor Exemption Certificate (ICEC) for contractors, mandates immediate final pay plus non-forfeitable earned vacation, and has a Cal. Civ. Code § 1542-style unknown-claims statute.",
+      "keyStatutes": [
+        { "citation": "Mont. Code Ann. §§ 39-2-901 to 39-2-915", "rule": "Wrongful Discharge from Employment Act (WDEA): after the probationary period (default 12 months; max 18 months), discharge requires 'good cause' and adherence to the employer's written personnel policies (written fixed-term contracts exempt under § 39-2-912)." },
+        { "citation": "Mont. Code Ann. §§ 28-2-703 & 28-2-724", "rule": "Voids overbroad non-competes (no blue-penciling; unenforceable if fired without cause) and bans post-employment non-competes and patient non-solicits for physicians, APRNs, RNs, PAs, and behavioral health providers (expanded eff. Jan. 1, 2026)." },
+        { "citation": "Mont. Code Ann. § 39-71-417", "rule": "Requires a two-prong independence test plus an approved Independent Contractor Exemption Certificate (ICEC) to establish conclusive contractor status." },
+        { "citation": "Mont. Code Ann. §§ 39-3-205 & 28-1-1602", "rule": "Requires immediate final wage payment upon discharge (or within 4 hours/end of business day) and bars forfeiture of earned vacation; § 28-1-1602 bars general releases from covering unknown claims unless expressly waived." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Wrigg v. Junkermier, Clark, Campanella, Stevens, P.C.", "citation": "2011 MT 290, 362 Mont. 496, 265 P.3d 646", "holding": "Held that an employer generally lacks a legitimate business interest to enforce a post-employment non-compete when the employer initiates termination without cause." }
+      ],
+      "draftingTraps": [
+        "Using a generic 'At-Will Employment Offer Letter' in Montana without expressly stating a WDEA probationary period (12 months default, up to 18 months) or a written fixed-term exemption under MCA § 39-2-912 creates direct conflict with Montana law.",
+        "Engaging a Montana 1099 contractor without verifying an active Independent Contractor Exemption Certificate (ICEC) exposes the hiring entity to automatic employee reclassification.",
+        "Omitting an express waiver of Mont. Code Ann. § 28-1-1602 in a Montana severance agreement leaves unknown claims unreleased."
+      ]
+    },
+    "NE": {
+      "summary": "Nebraska disfavors non-competes and strictly refuses to blue-pencil or modify overbroad covenants—voiding the entire restriction if any part exceeds narrow customer-contact or geographic limits (Unlimited Opportunity, Inc. v. Waadah). Worker classification uses a strict ABC test for unemployment insurance and construction/delivery under the Employee Classification Act, with common-law control for general wage and tort claims. Nebraska recognizes narrow public-policy and handbook exceptions to at-will employment, requires final wages by the next regular payday or within 2 weeks, and prohibits forfeiture of earned vacation pay upon separation.",
+      "keyStatutes": [
+        { "citation": "Neb. Rev. Stat. § 48-1230", "rule": "Nebraska Wage Payment and Collection Act: requires final wage payment by the next regular payday or within 2 weeks, and treats earned vacation as non-forfeitable wages payable upon termination." },
+        { "citation": "Neb. Rev. Stat. § 48-604(5)", "rule": "Applies a strict three-prong ABC test for unemployment insurance worker classification." },
+        { "citation": "Neb. Rev. Stat. §§ 48-2901 to 48-2912", "rule": "Employee Classification Act: presumes employee status for construction and delivery services unless ABC and registration criteria are met." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Unlimited Opportunity, Inc. v. Waadah", "citation": "290 Neb. 629, 861 N.W.2d 437 (2015)", "holding": "Reaffirmed Nebraska's strict refusal to blue-pencil or reform overbroad restrictive covenants; any overbroad term voids the entire covenant." },
+        { "caseName": "Ambroz v. Cornhusker Square Ltd.", "citation": "226 Neb. 899, 416 N.W.2d 510 (1987)", "holding": "Recognized a narrow public-policy wrongful discharge exception anchored in clear statutory mandates." }
+      ],
+      "draftingTraps": [
+        "Drafting a non-compete covering customers with whom the employee had no personal contact voids the entire covenant in Nebraska because courts will not blue-pencil.",
+        "Including a 'use-it-or-lose-it' vacation forfeiture clause upon termination violates Neb. Rev. Stat. § 48-1230."
+      ]
+    },
+    "NV": {
+      "summary": "Nevada regulates non-competes under NRS 613.195, banning them entirely for employees paid solely on an hourly wage basis, barring enforcement against voluntary unsolicited customers, restricting enforcement during layoffs without continued pay, requiring blue-penciling unless fundamentally deficient (Tough Turtle Turf), and mandating fee-shifting for prohibited enforcement. Worker classification uses a three-prong ABC test for unemployment insurance and a separate conclusive-presumption statute (NRS 608.0155) for wage-and-hour law. Nevada requires immediate final wage payment upon involuntary discharge (with up to 30 days' waiting-time penalties) and recognizes narrow tortious-discharge and handbook exceptions to at-will employment.",
+      "keyStatutes": [
+        { "citation": "NRS § 613.195", "rule": "Bans non-competes for hourly-wage workers; bars restricting unsolicited former customers; requires compensation during layoffs; mandates attorney's fees against employers attempting prohibited enforcement." },
+        { "citation": "NRS § 608.020", "rule": "Requires immediate payment of earned wages upon involuntary discharge (with continuing wage penalties up to 30 days if unpaid within 3 days)." },
+        { "citation": "NRS § 608.0155", "rule": "Creates a conclusive presumption of independent contractor status for state wage-and-hour law when EIN/tax filing, licensing/insurance, and 3 of 5 independence criteria are satisfied." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Tough Turtle Turf, LLC v. Scott", "citation": "139 Nev. Adv. Op. 47, 537 P.3d 883 (2023)", "holding": "Held that NRS 613.195 does not require courts to rewrite fundamentally deficient or wholly overbroad non-compete agreements." }
+      ],
+      "draftingTraps": [
+        "Having an hourly-paid Nevada employee sign a standard non-compete violates NRS 613.195(3) and triggers mandatory employee attorney's fees if the employer attempts enforcement.",
+        "Delaying an involuntarily terminated Nevada employee's final paycheck more than 3 days triggers up to 30 days of penalty wages under NRS 608.040."
+      ]
+    },
+    "NH": {
+      "summary": "New Hampshire bans non-competes for low-wage workers earning <=200% of the federal minimum wage ($14.50/hr) and for physicians (RSA 329:31-a), and strictly requires employers to provide a copy of any non-compete prior to or concurrent with a job offer or classification change under RSA 275:70. Worker classification uses a strict three-prong ABC test for unemployment insurance and a mandatory 7-factor test for wage-and-hour and workers' compensation. New Hampshire recognizes a bad-faith/malice public-policy exception to at-will employment and requires final wages within 72 hours of involuntary discharge.",
+      "keyStatutes": [
+        { "citation": "N.H. Rev. Stat. Ann. §§ 275:70 & 275:70-a", "rule": "Requires providing a copy of any non-compete prior to or concurrent with an offer of employment (otherwise void) and bans non-competes for workers earning <=200% of the federal minimum wage." },
+        { "citation": "N.H. Rev. Stat. Ann. § 275:44", "rule": "Mandates payment of all earned wages within 72 hours of involuntary discharge, or on the next regular payday upon voluntary resignation." },
+        { "citation": "N.H. Rev. Stat. Ann. § 275:4, II", "rule": "Sets a mandatory 7-factor statutory test to qualify as an independent contractor under New Hampshire labor law." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Cloutier v. Great Atlantic & Pacific Tea Co.", "citation": "121 N.H. 915, 436 A.2d 1140 (1981)", "holding": "Established New Hampshire's two-part public-policy wrongful discharge test requiring bad faith/malice/retaliation plus an act public policy encourages or condemns." }
+      ],
+      "draftingTraps": [
+        "Waiting until onboarding day to present a non-compete in New Hampshire—rather than delivering a copy before or alongside the written offer letter—renders the covenant void under RSA 275:70.",
+        "Missing the 72-hour final wage payment window after an involuntary discharge exposes the employer to liquidated damages under RSA 275:44, IV."
+      ]
+    },
+    "NJ": {
+      "summary": "New Jersey enforces reasonable non-competes under the common-law Solari/Whitmyer three-prong test (allowing judicial blue-penciling), with no general statutory ban enacted. However, New Jersey enforces one of the nation's strictest three-prong ABC tests across unemployment, Wage Payment Law, and Wage and Hour Law (Hargrove v. Sleepy's). New Jersey recognizes both handbook implied-contract (Woolley) and public-policy (Pierce) at-will exceptions, requires final wages by the next regular payday, voids NDAs concealing discrimination/harassment/retaliation under NJLAD (requiring bold statutory notice), and protects off-duty employee inventions under N.J.S.A. § 34:1B-265.",
+      "keyStatutes": [
+        { "citation": "N.J.S.A. § 43:21-19(i)(6)(A)–(C)", "rule": "Strict three-prong ABC test governing unemployment insurance, Wage Payment Law, and Wage and Hour Law worker classification." },
+        { "citation": "N.J.S.A. § 10:5-12.8", "rule": "NJLAD NDA ban: renders unenforceable any provision concealing details of discrimination, retaliation, or harassment claims and mandates bold, prominent statutory notice." },
+        { "citation": "N.J.S.A. § 34:11-4.3", "rule": "Requires payment of final wages no later than the regular payday for the pay period in which termination occurred." },
+        { "citation": "N.J.S.A. § 34:1B-265", "rule": "Voids employment clauses requiring assignment of employee inventions developed entirely on personal time without employer resources." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Hargrove v. Sleepy's, LLC", "citation": "220 N.J. 289, 106 A.3d 449 (2015)", "holding": "Adopted the strict statutory ABC test from N.J.S.A. 43:21-19(i)(6) for determining employee versus independent contractor status under New Jersey wage laws." },
+        { "caseName": "Woolley v. Hoffmann-La Roche, Inc.", "citation": "99 N.J. 284, 491 A.2d 1257 (1985)", "holding": "Held that an employee manual's job-security and termination procedures are contractually enforceable unless negated by a prominent, clear at-will disclaimer." },
+        { "caseName": "Solari Industries, Inc. v. Malady", "citation": "55 N.J. 571, 264 A.2d 53 (1970)", "holding": "Authorized partial enforcement (blue-penciling) of non-competes that protect legitimate interests without undue employee hardship or public injury." }
+      ],
+      "draftingTraps": [
+        "Including a broad confidentiality or non-disparagement clause in a New Jersey severance agreement without the bold statutory NJLAD notice under N.J.S.A. § 10:5-12.8 renders the clause unenforceable against the employee and exposes the employer to fee-shifting.",
+        "Engaging a 1099 contractor to perform core business functions fails Prong B of New Jersey's ABC test under Hargrove, triggering treble damages under the NJ Wage Theft Act."
+      ]
+    },
+    "NM": {
+      "summary": "New Mexico voids post-employment non-competes restricting clinical healthcare services for covered healthcare practitioners (physicians, dentists, NPs, PAs, pharmacists, psychologists) under NMSA 1978, §§ 24A-4-1 to 24A-4-5, while evaluating other workers' covenants under common-law reasonableness. Worker classification uses a modified ABC test for unemployment insurance and common-law/economic-realities standards for wage and workers' compensation claims. New Mexico recognizes implied-contract and public-policy exceptions to at-will employment, requires final wages within 5 days of involuntary discharge for fixed wages, and restricts sexual-harassment NDAs under NMSA 1978, § 50-4-36.",
+      "keyStatutes": [
+        { "citation": "NMSA 1978, §§ 24A-4-1 to 24A-4-5", "rule": "Voids post-employment non-compete provisions restricting clinical healthcare services by covered licensed healthcare practitioners." },
+        { "citation": "NMSA 1978, § 50-4-4", "rule": "Requires payment of fixed and definite earned wages within 5 days of involuntary discharge (10 days for commissions/task-based pay), or next payday upon resignation." },
+        { "citation": "NMSA 1978, § 50-4-36", "rule": "Prohibits employers from requiring NDAs as a condition of employment regarding sexual harassment, discrimination, or retaliation, and limits settlement NDAs unless requested by the employee." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Vigil v. Arzola", "citation": "101 N.M. 687, 687 P.2d 1038 (1984)", "holding": "Recognized a retaliatory discharge tort when an at-will employee is terminated for acts public policy authorizes or encourages." }
+      ],
+      "draftingTraps": [
+        "Missing the 5-day final paycheck deadline for fixed wages upon involuntary discharge triggers continuing wage penalties up to 60 days under NMSA 1978, § 50-4-4(C).",
+        "Including a non-compete in a New Mexico healthcare clinician offer letter violates NMSA 1978, § 24A-4-2."
+      ]
+    },
+    "NY": {
+      "summary": "New York has no general statewide non-compete ban and enforces covenants under BDO Seidman's strict reasonableness test (with statutory bans on broadcast non-competes and stay-or-pay employment promissory notes under Lab. Law Art. 37). Worker classification follows a common-law control test generally (with ABC tests in construction and commercial goods), while the Freelance Isn't Free Act mandates written contracts and 30-day payment for $800+ freelance work. New York requires signed Wage Theft Prevention Act notices at hire, protects off-duty inventions (Lab. Law § 203-f), and strictly restricts severance NDAs covering discrimination/harassment/retaliation under GOL § 5-336.",
+      "keyStatutes": [
+        { "citation": "N.Y. Gen. Oblig. Law § 5-336", "rule": "Bans NDAs covering discrimination, harassment, or retaliation unless the complainant's preference; requires up-to-21-day consideration and non-waivable 7-day revocation for all ages; voids releases with liquidated-damages/clawback clauses or no-discrimination disclaimers." },
+        { "citation": "N.Y. Gen. Bus. Law Art. 44-A (§§ 1410–1415)", "rule": "Freelance Isn't Free Act: requires written contracts and payment within 30 days of completion for $800+ freelance engagements (single or 120-day aggregate), with double damages for non-payment." },
+        { "citation": "N.Y. Lab. Law §§ 195(1) & 203-f", "rule": "Mandates signed written Wage Theft Prevention Act pay notices at hire (§ 195(1)) and voids off-duty employee invention assignment clauses (§ 203-f)." },
+        { "citation": "N.Y. Lab. Law § 191", "rule": "Requires payment of final wages no later than the regular payday for the pay period in which termination occurred." }
+      ],
+      "landmarkCases": [
+        { "caseName": "BDO Seidman v. Hirshberg", "citation": "93 N.Y.2d 382, 712 N.E.2d 1220 (1999)", "holding": "Non-competes are enforceable only to the extent no greater than required to protect a legitimate interest, not imposing undue hardship, and not injurious to the public; partial enforcement requires good faith." },
+        { "caseName": "Weiner v. McGraw-Hill, Inc.", "citation": "57 N.Y.2d 458, 443 N.E.2d 441 (1982)", "holding": "Confirmed New York's strong at-will presumption, overcoming it only where explicit written job-security assurances were relied upon in accepting employment." }
+      ],
+      "draftingTraps": [
+        "Including a liquidated-damages or severance-clawback clause for breaching confidentiality/non-disparagement—or an affirmative statement that the employee suffered no unlawful discrimination—voids the entire release under NY GOL § 5-336(3).",
+        "Conditioning a New York freelancer's payment on 'approved invoice' beyond 30 days after service completion risks double damages under GBL Art. 44-A.",
+        "Failing to issue a signed NY Lab. Law § 195(1) wage notice at hire exposes employers to statutory damages up to $5,000 per employee."
+      ]
+    },
+    "NC": {
+      "summary": "North Carolina enforces written, signed non-competes supported by valuable consideration (new consideration required post-hire) if reasonable in time and territory, but applies a strict blue-pencil doctrine that only strikes grammatically severable clauses without rewriting terms. Worker classification relies on the common-law right-of-control test coordinated under the Employee Fair Classification Act. North Carolina recognizes narrow public-policy wrongful discharge (Coman) and REDA retaliation claims, requires final wages by the next regular payday, and voids off-duty employee invention assignments under N.C.G.S. § 66-57.1.",
+      "keyStatutes": [
+        { "citation": "N.C. Gen. Stat. § 75-4", "rule": "Requires any contract limiting a person's right to do business in North Carolina to be in writing and signed by the party to be bound." },
+        { "citation": "N.C. Gen. Stat. § 95-25.7", "rule": "Requires payment of final earned wages on or before the next regular payday; accrued vacation is payable unless a written forfeiture policy was communicated to employees." },
+        { "citation": "N.C. Gen. Stat. § 66-57.1", "rule": "Renders unenforceable any employment agreement provision assigning employee inventions developed entirely on personal time without employer resources." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Coman v. Thomas Manufacturing Co.", "citation": "325 N.C. 172, 381 S.E.2d 445 (1989)", "holding": "Established North Carolina's public-policy exception to at-will employment when discharge is for an unlawful reason or contravenes public policy." },
+        { "caseName": "Hartman v. W.H. Odell & Associates, Inc.", "citation": "117 N.C. App. 307, 450 S.E.2d 912 (1994)", "holding": "Confirmed North Carolina's strict blue-pencil rule prohibiting courts from rewriting overbroad non-compete territories or durations." }
+      ],
+      "draftingTraps": [
+        "Presenting a non-compete to an existing North Carolina employee without fresh consideration (raise, bonus, or promotion) renders it void.",
+        "Failing to communicate a written vacation-forfeiture policy before accrual obligates payout of unused vacation upon separation under N.C.G.S. § 95-25.12."
+      ]
+    },
+    "ND": {
+      "summary": "North Dakota strictly bans post-employment non-competes under N.D.C.C. § 9-08-06 (even invalidating forfeiture-for-competition clauses in Werlinger), with narrow statutory exceptions only for sale of a business's goodwill or partnership/LLC dissolution. Worker classification uses a common-law 20-factor right-of-control test presuming employee status. North Dakota recognizes public-policy and handbook exceptions to at-will employment, requires final wages by the next regular payday with mandatory payout of earned PTO (subject to narrow voluntary-quit notice exceptions), and has a Cal. Civ. Code § 1542-style unknown-claims statute.",
+      "keyStatutes": [
+        { "citation": "N.D. Cent. Code § 9-08-06", "rule": "Voids every contract restraining anyone from exercising a lawful profession, trade, or business, except upon sale of business goodwill or partnership/LLC dissolution." },
+        { "citation": "N.D. Cent. Code § 34-14-03", "rule": "Requires payment of final wages on the next regular payday (or within 15 days) and generally requires payout of earned PTO upon involuntary separation." },
+        { "citation": "N.D. Cent. Code § 9-13-02", "rule": "Provides that a general release does not extend to claims the creditor does not know or suspect to exist at the time of execution unless expressly waived." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Werlinger v. Mutual Service Casualty Insurance Co.", "citation": "496 N.W.2d 26 (N.D. 1993)", "holding": "Held that N.D.C.C. § 9-08-06 voids not only outright non-competes but also contractual forfeiture-for-competition clauses penalizing post-employment competition." },
+        { "caseName": "Krein v. Marian Manor Nursing Home", "citation": "415 N.W.2d 793 (N.D. 1987)", "holding": "Recognized a public-policy retaliatory discharge tort for firing an employee who sought workers' compensation benefits." }
+      ],
+      "draftingTraps": [
+        "Including a non-compete, customer non-solicitation restraint, or severance forfeiture-for-competition clause in a North Dakota agreement is void under N.D.C.C. § 9-08-06.",
+        "Omitting an express waiver of N.D.C.C. § 9-13-02 in a North Dakota severance release leaves unknown claims unwaived."
+      ]
+    },
+    "OH": {
+      "summary": "Ohio enforces reasonable non-competes under common law (Raimonde v. Van Vlerah) with no statutory salary threshold, allowing courts to modify ('blue-pencil') overbroad covenants to render them reasonable. Worker classification is context-dependent, combining common-law right-to-control (20-factor test for unemployment/construction) with FLSA economic realities for wage claims. Ohio recognizes public-policy (Greeley), implied-contract (Mers), and promissory-estoppel exceptions to at-will employment, requires final wages by the next regular payday or within 15 days, and defers to clear written policy on PTO payout.",
+      "keyStatutes": [
+        { "citation": "Ohio Rev. Code § 4113.15", "rule": "Prompt Pay Act: requires payment of final earned wages by the first day of the month (for wages earned in the first half of the prior month) or the fifteenth day (for the second half), typically next regular payday." },
+        { "citation": "Ohio Rev. Code § 4113.52", "rule": "Ohio Whistleblower Protection Act: protects employees who strictly follow statutory written-report procedures for suspected felonies or safety hazards." },
+        { "citation": "Ohio Rev. Code § 4141.01(B)", "rule": "Applies a direction-and-control / 20-factor framework to determine independent contractor status for unemployment compensation." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Raimonde v. Van Vlerah", "citation": "42 Ohio St. 2d 21, 325 N.E.2d 544 (1975)", "holding": "Adopted the 'reasonableness' test for non-competes and empowered Ohio courts to modify overbroad covenants to make them reasonable." },
+        { "caseName": "Greeley v. Miami Valley Maintenance Contractors, Inc.", "citation": "49 Ohio St. 3d 228, 551 N.E.2d 981 (1990)", "holding": "Recognized a public-policy wrongful discharge tort where discharge violates a clear public policy and no statutory remedy is adequate." }
+      ],
+      "draftingTraps": [
+        "Relying on vague oral promises or un-disclaimed progressive discipline manuals in Ohio can trigger implied-contract or promissory-estoppel claims under Mers v. Dispatch Printing Co.",
+        "Failing to state a clear, unambiguous PTO forfeiture rule in writing risks a court treating accrued unused vacation as owed compensation."
+      ]
+    },
+    "OK": {
+      "summary": "Oklahoma voids employee non-compete agreements under 15 O.S. §§ 217 and 219A, permitting only narrow covenants barring direct solicitation of the employer's established customers (plus sale-of-business and co-worker non-solicitation exceptions under § 219B), and strictly refuses to blue-pencil overbroad restraints. Worker classification follows common-law control factors rather than an ABC test. Oklahoma recognizes the Burk public-policy wrongful discharge tort and implied-contract handbook exceptions, requires final wages by the next regular payday, and enforces written PTO payout policies.",
+      "keyStatutes": [
+        { "citation": "15 Okla. Stat. §§ 217, 219A, 219B", "rule": "Voids employee non-competes except narrow direct solicitation of established customers (§ 219A), co-worker non-solicitation (§ 219B), and sale-of-business/partnership dissolution exceptions." },
+        { "citation": "40 Okla. Stat. § 165.3", "rule": "Requires payment of final earned wages on the next regular designated payday following termination or resignation." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Bayly, Martin & Fay, Inc. v. Pickard", "citation": "1989 OK 122, 780 P.2d 1168", "holding": "Held that Oklahoma courts will not judicially modify (blue-pencil) overbroad restrictive covenants to make them enforceable under 15 O.S. § 217." },
+        { "caseName": "Burk v. K-Mart Corp.", "citation": "1989 OK 22, 770 P.2d 24", "holding": "Recognized a narrow public-policy wrongful discharge tort when termination violates an articulated constitutional, statutory, or decisional Oklahoma public policy." }
+      ],
+      "draftingTraps": [
+        "Drafting an Oklahoma customer non-solicit that bans 'indirect' solicitation or bars accepting unsolicited business from former customers exceeds 15 O.S. § 219A and will be voided completely without blue-penciling.",
+        "Using a non-compete in an Oklahoma employment offer letter violates 15 O.S. § 219A."
+      ]
+    },
+    "OR": {
+      "summary": "Oregon heavily restricts non-competes under ORS 653.295: void unless the worker is salaried exempt, earns over $119,541 (2026 CPI-adjusted), received 2 weeks' advance written notice before employment, is capped at 12 months, and receives a signed copy within 30 days after termination—while SB 951/HB 3410 further void most healthcare clinician covenants. Worker classification uses ORS 670.600's hybrid statutory test for tax/UI/WC and economic realities for wage claims. Oregon requires final wages by the end of the next business day after involuntary discharge and strictly limits severance NDAs, non-disparagement, and no-rehire clauses under the Workplace Fairness Act (requiring a 7-day revocation period for all ages).",
+      "keyStatutes": [
+        { "citation": "Or. Rev. Stat. § 653.295", "rule": "Voids non-competes unless employee is salaried exempt, earns >$119,541 (2026), received 2 weeks' advance written notice, covenant <=12 months, and signed copy provided within 30 days of termination." },
+        { "citation": "Or. Rev. Stat. § 659A.370", "rule": "Oregon Workplace Fairness Act: bans NDAs, non-disparagement, and no-rehire clauses covering discrimination/harassment unless requested by the employee, and mandates a 7-calendar-day revocation period for all ages." },
+        { "citation": "Or. Rev. Stat. § 652.140", "rule": "Requires payment of all earned wages no later than the end of the first business day after involuntary discharge (or immediately upon resignation with >=48 hours' notice)." },
+        { "citation": "Or. Rev. Stat. § 670.600", "rule": "Establishes Oregon's statutory independent contractor standard (freedom from direction/control, licensing, and 3 of 5 independent-business criteria)." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Nees v. Hocks", "citation": "272 Or. 210, 536 P.2d 512 (1975)", "holding": "Established Oregon's common-law wrongful discharge tort for firing an employee for fulfilling an important societal duty such as jury service." }
+      ],
+      "draftingTraps": [
+        "Forgetting to send a signed copy of an Oregon non-compete within 30 days after termination—or failing to give 2 full weeks' advance written notice before the start date—renders it void under ORS 653.295.",
+        "Including a boilerplate no-rehire or non-disparagement clause in an Oregon severance agreement without employee-requested carve-outs and a 7-day revocation period for all ages violates ORS 659A.370."
+      ]
+    },
+    "PA": {
+      "summary": "Pennsylvania enforces reasonable non-competes under common law, but strictly requires new, valuable consideration for covenants signed post-hire (Socko v. Mid-Atlantic Systems) and, under the Fair Contracting for Health Care Practitioners Act (eff. Jan. 1, 2025), caps healthcare practitioner covenants at 1 year and voids them if the employer dismisses the practitioner. Worker classification uses common-law right-of-control generally, a two-prong test for unemployment, and a strict written-contract plus 6-factor test in construction. Pennsylvania maintains a strong at-will presumption with narrow public-policy exceptions and requires final wages by the next regular payday.",
+      "keyStatutes": [
+        { "citation": "35 P.S. § 10321 et seq.", "rule": "Fair Contracting for Health Care Practitioners Act (eff. Jan. 1, 2025): voids non-competes exceeding 1 year—and voids any non-compete if the employer dismisses the practitioner—for MDs, DOs, CRNAs, CRNPs, and PAs." },
+        { "citation": "43 P.S. § 260.5", "rule": "Wage Payment and Collection Law (WPCL): requires payment of all earned wages by the next regular payday following separation." },
+        { "citation": "43 P.S. § 933.3", "rule": "Construction Workplace Misclassification Act: mandates a written contract plus 6 statutory independence criteria for construction contractors." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Socko v. Mid-Atlantic Systems of CPA, Inc.", "citation": "126 A.3d 1266 (Pa. 2015)", "holding": "Held that a non-compete signed after commencement of employment requires new, valuable consideration and cannot be saved by a Uniform Written Obligations Act 'intending to be legally bound' clause alone." }
+      ],
+      "draftingTraps": [
+        "Relying on 'intending to be legally bound' boilerplate under the Uniform Written Obligations Act instead of actual fresh consideration (bonus, raise, equity) for a post-hire Pennsylvania non-compete fails under Socko.",
+        "Omitting a written contract for a Pennsylvania construction subcontractor triggers automatic employee status under 43 P.S. § 933.3."
+      ]
+    },
+    "RI": {
+      "summary": "Rhode Island's Noncompetition Agreement Act (R.I. Gen. Laws §§ 28-59-1 to -3) voids non-competes for FLSA-nonexempt workers, undergraduate/graduate interns, workers age 18 or younger, and low-wage employees earning <=250% of federal poverty guidelines, alongside targeted healthcare bans. Worker classification uses IRS common-law control factors and FLSA economic realities (plus an annual Form DWC-11-IC filing for workers' compensation). Rhode Island rejects common-law public-policy wrongful discharge (Pacheco), requires final wages by the next regular payday, and mandates accrued vacation payout for employees with at least 1 year of service.",
+      "keyStatutes": [
+        { "citation": "R.I. Gen. Laws §§ 28-59-1 to 28-59-3", "rule": "Rhode Island Noncompetition Agreement Act: prohibits non-competes for non-exempt employees, student interns, minors (<=18), and low-wage workers earning <=250% of federal poverty guidelines." },
+        { "citation": "R.I. Gen. Laws § 28-14-4", "rule": "Requires payment of final wages on the next regular payday and mandates payout of accrued vacation pay upon separation for employees who have completed at least 1 year of service." },
+        { "citation": "R.I. Gen. Laws § 28-29-17.1", "rule": "Requires independent contractors to file an annual Notice of Designation as Independent Contractor (Form DWC-11-IC) for workers' compensation purposes." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Pacheco v. Raytheon Co.", "citation": "623 A.2d 464 (R.I. 1993)", "holding": "Rejected a common-law public-policy wrongful discharge tort in Rhode Island, leaving whistleblowing and retaliation remedies to statutory enactments." }
+      ],
+      "draftingTraps": [
+        "Applying a 'use-it-or-lose-it' vacation forfeiture to a Rhode Island employee with 1+ year of service violates R.I. Gen. Laws § 28-14-4(b).",
+        "Failing to verify Form DWC-11-IC filing for a Rhode Island 1099 contractor leaves the hiring entity exposed to workers' compensation liability."
+      ]
+    },
+    "SC": {
+      "summary": "South Carolina strictly construes non-competes under common law, requires new independent consideration if signed post-hire, and refuses to blue-pencil overbroad covenants—voiding the entire restriction if any term is overbroad (Poynter Investments). Worker classification follows fact-intensive common-law right-of-control tests. Crucially for offer letters and handbooks, S.C. Code Ann. § 41-1-110 requires an all-caps, underlined, first-page, employee-signed disclaimer to prevent handbooks from creating implied employment contracts; final wages are due within 48 hours or by the next regular payday (not exceeding 30 days).",
+      "keyStatutes": [
+        { "citation": "S.C. Code Ann. § 41-1-110", "rule": "Mandates that an at-will disclaimer in an employee handbook or personnel manual must be in underlined capital letters on the first page and signed by the employee to prevent implied-contract claims." },
+        { "citation": "S.C. Code Ann. § 41-10-50", "rule": "Requires payment of final wages within 48 hours of separation or on the next regular payday (not to exceed 30 days), with treble-damages exposure for bad-faith nonpayment." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Poynter Investments, Inc. v. Century Builders of Piedmont, Inc.", "citation": "387 S.C. 583, 694 S.E.2d 15 (2010)", "holding": "Confirmed that South Carolina courts will not blue-pencil or rewrite overbroad restrictive covenants; any overbroad scope invalidates the covenant entirely." },
+        { "caseName": "Ludwick v. This Minute of Carolina, Inc.", "citation": "287 S.C. 219, 337 S.E.2d 213 (1985)", "holding": "Recognized a narrow public-policy wrongful discharge exception when an employer requires an employee to violate criminal law." }
+      ],
+      "draftingTraps": [
+        "Burying an at-will disclaimer in normal font on page 2 of a South Carolina handbook or offer packet fails S.C. Code Ann. § 41-1-110's strict underlined-all-caps first-page signed-acknowledgment rule.",
+        "Drafting an overbroad geographic or customer non-compete expecting judicial narrowing fails in South Carolina under Poynter Investments."
+      ]
+    },
+    "SD": {
+      "summary": "South Dakota voids restraints on trade by default under SDCL § 53-9-8, permitting employee non-competes and customer non-solicits only up to 2 years within a specified county, municipality, or area where the employer conducts a like business (SDCL § 53-9-11), while making healthcare clinician covenants voidable under §§ 53-9-11.1–.2. Worker classification applies a two-prong statutory test for unemployment and common-law control for general claims. South Dakota codifies at-will employment (rejecting an implied covenant of good faith), requires final wages by the next regular payday, and has a Cal. Civ. Code § 1542-style unknown-claims statute.",
+      "keyStatutes": [
+        { "citation": "S.D. Codified Laws §§ 53-9-8, 53-9-11, 53-9-11.1", "rule": "Permits employee non-competes up to 2 years within a specified county/municipality/area; makes non-competes voidable for defined licensed healthcare practitioners (and developmental-disability providers eff. July 1, 2026)." },
+        { "citation": "S.D. Codified Laws § 60-11-10", "rule": "Requires payment of final earned wages on the next regular stated pay day following separation." },
+        { "citation": "S.D. Codified Laws § 20-7-11", "rule": "Provides that a general release does not extend to claims the creditor does not know or suspect to exist unless expressly waived." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Johnson v. Kreiser's, Inc.", "citation": "433 N.W.2d 225 (S.D. 1988)", "holding": "Recognized a narrow public-policy wrongful discharge exception (sounding in contract) for employees discharged for refusing to commit a criminal or unlawful act." }
+      ],
+      "draftingTraps": [
+        "Omitting a specific county, municipality, or geographic area—or exceeding 2 years—voids a South Dakota non-compete under SDCL § 53-9-11.",
+        "Omitting an express waiver of SDCL § 20-7-11 in a South Dakota severance agreement leaves unknown claims unreleased."
+      ]
+    },
+    "TN": {
+      "summary": "Tennessee enforces reasonable non-competes under Tenn. Code Ann. §§ 50-1-210 and 50-1-211 (effective July 1, 2026 under HB 1034), which void non-competes for employees earning less than $70,000 in annualized compensation and presume 2 years or less reasonable for employees/contractors (with separate healthcare safe harbors under § 63-1-148). Worker classification uses the IRS 20-factor common-law test for unemployment and wage claims and a 7-factor control test for workers' compensation. Tennessee recognizes statutory whistleblower claims under the TPPA (sole-cause standard) and workers' compensation retaliation, and requires final wages by the next regular payday or within 21 days (whichever is later).",
+      "keyStatutes": [
+        { "citation": "Tenn. Code Ann. §§ 50-1-210 & 50-1-211", "rule": "Effective July 1, 2026 (HB 1034): voids non-competes for employees earning <$70,000 annualized compensation and presumes <=2-year covenants reasonable for employees/contractors." },
+        { "citation": "Tenn. Code Ann. § 50-2-103(g)", "rule": "Requires payment of final wages on the next regular payday or within 21 days after discharge/resignation, whichever is later." },
+        { "citation": "Tenn. Code Ann. § 50-1-304", "rule": "Tennessee Public Protection Act (TPPA): prohibits discharge solely for refusing to participate in or remain silent about illegal activities." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Clanton v. Cain-Sloan Co.", "citation": "677 S.W.2d 441 (Tenn. 1984)", "holding": "Recognized a common-law retaliatory discharge cause of action for employees fired for filing a workers' compensation claim." }
+      ],
+      "draftingTraps": [
+        "Imposing a non-compete on a Tennessee employee earning below $70,000 on or after July 1, 2026 is void under Tenn. Code Ann. § 50-1-210.",
+        "Failing to follow Tenn. Code Ann. § 63-1-148's safe harbor (<=2 years and <=10 miles or county) for licensed healthcare providers (excluding emergency medicine, where non-competes are barred)."
+      ]
+    },
+    "TX": {
+      "summary": "Texas enforces non-competes under Tex. Bus. & Com. Code §§ 15.50–15.51 if ancillary to an otherwise enforceable agreement (such as confidential-information disclosure or equity grants per Sheshunoff and Marsh USA) with mandatory judicial reformation for injunctive relief; however, 2025 SB 1318 caps healthcare practitioner covenants (physicians, dentists, nurses, PAs) at 1 year, 5 miles, and an annual-salary buyout, voiding them on discharge without good cause. Worker classification uses the TWC 20-factor common-law control test. Texas is a strict at-will state recognizing only the narrow Sabine Pilot criminal-act refusal exception, requires final wages within 6 calendar days of involuntary discharge, and defers to written policy on PTO payout.",
+      "keyStatutes": [
+        { "citation": "Tex. Bus. & Com. Code §§ 15.50, 15.501, 15.51", "rule": "Enforces reasonable non-competes ancillary to an otherwise enforceable agreement with mandatory reformation for injunctions; SB 1318 (eff. Sept. 1, 2025) caps physician/dentist/nurse/PA covenants at 1 year, 5 miles, and <=1x annual salary buyout, void if discharged without good cause." },
+        { "citation": "Tex. Lab. Code § 61.014", "rule": "Texas Payday Law: requires final wage payment within 6 calendar days of involuntary discharge, or on the next regularly scheduled payday after voluntary resignation." },
+        { "citation": "Tex. Lab. Code § 201.041", "rule": "Presumes service for pay is employment unless proven free from control under contract and in fact (TWC 20-factor common-law test)." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Marsh USA Inc. v. Cook", "citation": "354 S.W.3d 764 (Tex. 2011)", "holding": "Held that consideration (such as stock options) reasonably related to an employer's interest in protecting goodwill satisfies Tex. Bus. & Com. Code § 15.50's 'otherwise enforceable agreement' requirement." },
+        { "caseName": "Alex Sheshunoff Management Services, L.P. v. Johnson", "citation": "209 S.W.3d 644 (Tex. 2006)", "holding": "Held that an employer's unilateral promise to provide confidential information becomes enforceable when the employer actually performs by providing the information, supporting a non-compete." },
+        { "caseName": "Sabine Pilot Service, Inc. v. Hauck", "citation": "687 S.W.2d 733 (Tex. 1985)", "holding": "Created Texas's sole narrow common-law public-policy exception to at-will employment: discharge for the sole reason that the employee refused to perform an illegal act carrying criminal penalties." }
+      ],
+      "draftingTraps": [
+        "Missing the 6-calendar-day final paycheck deadline after an involuntary discharge violates the Texas Payday Law (Tex. Lab. Code § 61.014).",
+        "Using a legacy physician or nurse non-compete with a buyout exceeding 1x annual salary or radius over 5 miles violates 2025 SB 1318 (§§ 15.50(b), 15.501)."
+      ]
+    },
+    "UT": {
+      "summary": "Utah's Post-Employment Restrictions Act (Utah Code §§ 34-51-101 to -301) caps all post-employment non-competes at 1 year, voids overbroad durations with no blue-penciling, imposes fee-shifting and actual damages against employers enforcing void covenants, and (effective May 6, 2026 under HB 270) prospectively bans healthcare worker non-competes. Worker classification applies a two-prong test for unemployment insurance and right-to-control/economic-realities standards generally. Utah recognizes public-policy and handbook implied-contract exceptions to at-will employment, mandates final wage payment within 24 hours of involuntary termination, and protects off-duty employee inventions under Utah Code § 34-39-3.",
+      "keyStatutes": [
+        { "citation": "Utah Code Ann. §§ 34-51-201 & 34-51-301", "rule": "Caps post-employment non-competes at 1 year (void if longer, no blue-penciling), prospectively bans healthcare worker non-competes (HB 270, eff. May 6, 2026), and awards attorney's fees/damages against employers enforcing void covenants." },
+        { "citation": "Utah Code Ann. § 34-28-5", "rule": "Requires payment of all earned wages within 24 hours of involuntary termination (or next regular payday upon voluntary resignation)." },
+        { "citation": "Utah Code Ann. § 34-39-3", "rule": "Protects employee inventions created entirely on personal time without employer equipment or relation to employer business." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Berube v. Fashion Centre, Ltd.", "citation": "771 P.2d 1033 (Utah 1989)", "holding": "Recognized public-policy and implied-in-fact contract (handbook) exceptions to at-will employment in Utah." }
+      ],
+      "draftingTraps": [
+        "Drafting a 18-month or 2-year non-compete in Utah voids the entire covenant under § 34-51-201 and exposes the employer to mandatory fee-shifting under § 34-51-301 if enforcement is attempted.",
+        "Failing to issue final wages within 24 hours of an involuntary termination triggers up to 60 days of penalty wages under Utah Code § 34-28-5(1)(c)."
+      ]
+    },
+    "VT": {
+      "summary": "Vermont evaluates general non-competes under common-law reasonableness, but under Act 177 (21 V.S.A. § 495q, effective July 1, 2026) voids post-termination non-competes for healthcare providers. Worker classification applies a strict statutory three-prong ABC test across both unemployment insurance (21 V.S.A. § 1301(6)(B)) and state wage-and-hour law (21 V.S.A. § 341). Vermont recognizes handbook implied-contract (Taylor) and public-policy exceptions to at-will employment, mandates final wage payment within 72 hours of involuntary discharge, and bans sexual-harassment settlement NDAs prohibiting future employment with the employer (21 V.S.A. § 495h).",
+      "keyStatutes": [
+        { "citation": "21 V.S.A. § 495q", "rule": "Act 177 (eff. July 1, 2026): voids post-termination non-competes and practice restrictions for healthcare providers in agreements entered, amended, or renewed on or after July 1, 2026." },
+        { "citation": "21 V.S.A. §§ 341 & 1301(6)(B)", "rule": "Applies a strict three-prong ABC test for worker classification under Vermont wage-and-hour and unemployment insurance laws." },
+        { "citation": "21 V.S.A. § 342", "rule": "Requires payment of final wages within 72 hours of involuntary discharge, or on the next regular payday upon voluntary resignation." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Taylor v. National Life Insurance Co.", "citation": "161 Vt. 457, 652 A.2d 466 (1993)", "holding": "Held that personnel manual provisions inconsistent with at-will employment can create an implied contract requiring just cause for termination." }
+      ],
+      "draftingTraps": [
+        "Using a 1099 contractor for core business operations in Vermont fails Prong B of 21 V.S.A. § 341's ABC test.",
+        "Including a no-rehire clause in a Vermont sexual-harassment settlement agreement violates 21 V.S.A. § 495h(h)."
+      ]
+    },
+    "VA": {
+      "summary": "Virginia heavily restricts non-competes under Va. Code § 40.1-28.7:8, banning them for 'low-wage employees' (~$78,364.52/yr in 2026) and all FLSA non-exempt workers, and (effective July 1, 2026) banning them for covered healthcare workers and barring enforcement after discharge without cause absent disclosed monetary payment; Virginia courts also strictly refuse to blue-pencil overbroad covenants (Home Paramount). Virginia presumes remunerated workers are employees unless proven independent under IRS 20-factor guidelines (§ 40.1-28.7:7). Virginia recognizes narrow Bowman public-policy claims, requires final wages by the next regular payday, and restricts sexual-assault/harassment NDAs (§ 40.1-28.01).",
+      "keyStatutes": [
+        { "citation": "Va. Code Ann. § 40.1-28.7:8", "rule": "Bans non-competes for low-wage workers (<~$78,364.52 in 2026) and all FLSA non-exempt workers; eff. July 1, 2026, adds healthcare worker bans and bars enforcement upon discharge without cause absent disclosed severance/monetary payment." },
+        { "citation": "Va. Code Ann. § 40.1-28.7:7", "rule": "Creates a rebuttable presumption of employee status for remunerated services; employer bears the burden of proving independent contractor status under IRS 20-factor common-law guidelines." },
+        { "citation": "Va. Code Ann. § 40.1-29", "rule": "Requires payment of final wages on or before the next regular payday, with treble damages and attorney's fees for knowing nonpayment." },
+        { "citation": "Va. Code Ann. § 40.1-28.01", "rule": "Voids NDA or non-disparagement clauses required as a condition of employment that conceal details of sexual assault or sexual harassment." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Home Paramount Pest Control Cos. v. Shaffer", "citation": "282 Va. 412, 718 S.E.2d 762 (2011)", "holding": "Invalidated an overbroad 'janitor rule' non-compete barring work in any capacity for a competitor and reaffirmed that Virginia courts will not blue-pencil overbroad covenants." },
+        { "caseName": "Bowman v. State Bank of Keysville", "citation": "229 Va. 534, 331 S.E.2d 797 (1985)", "holding": "Recognized Virginia's narrow public-policy wrongful discharge exception tied directly to explicit statutory rights or duties." }
+      ],
+      "draftingTraps": [
+        "Drafting a Virginia non-compete that bars working for a competitor 'in any capacity' (the janitor rule) voids the entire covenant because Virginia courts refuse to blue-pencil.",
+        "Presenting a non-compete to any FLSA non-exempt worker or worker earning below ~$78,364.52 violates Va. Code § 40.1-28.7:8 and carries up to $10,000 civil penalties per violation plus liquidated damages and attorney's fees."
+      ]
+    },
+    "WA": {
+      "summary": "Washington heavily restricts non-competes under RCW 49.62 (requiring annualized earnings >$126,858.83 for employees and >$317,147.09 for independent contractors in 2026, pre-offer disclosure, and an 18-month presumption), while 2026 ESHB 1155 enacts a near-total ban effective June 30, 2027 that retroactively voids existing covenants. Worker classification uses an ABC-style test for unemployment and a strict 6-part statutory test for workers' compensation. Washington enforces the sweeping Silenced No More Act (RCW 49.44.211) barring NDAs/non-disparagement over illegal workplace acts with $10,000 statutory penalties, mandates written invention-assignment notice, and requires final wages at the end of the established pay period.",
+      "keyStatutes": [
+        { "citation": "Wash. Rev. Code §§ 49.62.005–49.62.900", "rule": "Voids non-competes below CPI-adjusted thresholds ($126,858.83 employee / $317,147.09 contractor in 2026) and requires pre-offer disclosure; ESHB 1155 (signed Mar. 2026) enacts a near-total retroactive ban effective June 30, 2027." },
+        { "citation": "Wash. Rev. Code § 49.44.211", "rule": "Silenced No More Act: voids NDA and non-disparagement provisions covering illegal discrimination, harassment, retaliation, sexual assault, or wage-and-hour violations ($10,000 statutory penalty per violation plus attorney's fees)." },
+        { "citation": "Wash. Rev. Code § 49.44.140", "rule": "Voids off-duty invention assignments and mandates explicit written statutory notice to the employee at the time of agreement." },
+        { "citation": "Wash. Rev. Code § 49.48.010", "rule": "Requires payment of final wages at the end of the established pay period following termination or resignation." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Thompson v. St. Regis Paper Co.", "citation": "102 Wash. 2d 219, 685 P.2d 1081 (1984)", "holding": "Established both Washington's public-policy wrongful discharge tort and the enforceable-promises exception for employee handbooks lacking conspicuous disclaimers." }
+      ],
+      "draftingTraps": [
+        "Including broad confidentiality or non-disparagement clauses in a Washington severance or employment agreement without carving out illegal discrimination, harassment, retaliation, sexual assault, and wage-and-hour conduct triggers automatic $10,000 penalties and attorney's fees under RCW 49.44.211.",
+        "Omitting the mandatory written RCW 49.44.140 invention-assignment notice invalidates the IP clause.",
+        "Relying on Washington non-competes for long-term workforce planning without accounting for ESHB 1155's retroactive June 30, 2027 ban."
+      ]
+    },
+    "WV": {
+      "summary": "West Virginia enforces reasonable non-competes under common law (Reddy v. Community Health Found., allowing judicial modification), except that physician non-competes are statutorily capped at 1 year and 30 road miles and are void if the employer terminates the physician (W. Va. Code § 47-11E-1 et seq.). Worker classification uses the Employment Law Worker Classification Act (written contract + business-entity/tax criteria, falling back to the IRS 20-factor test). West Virginia recognizes substantial public-policy wrongful discharge (Harless) and handbook implied-contract exceptions, and requires final wages by the next regular payday.",
+      "keyStatutes": [
+        { "citation": "W. Va. Code §§ 47-11E-1 to 47-11E-5", "rule": "Caps physician non-competes at 1 year and 30 road miles and voids them automatically if the employer terminates the employment relationship." },
+        { "citation": "W. Va. Code § 21-5-4", "rule": "Wage Payment and Collection Act: requires payment of all earned wages on or before the next regular payday following separation, with liquidated damages for late payment." },
+        { "citation": "W. Va. Code § 21-5I-4", "rule": "Employment Law Worker Classification Act: establishes independent contractor status via qualifying written contract and tax/business-entity criteria, or IRS 20-factor control test." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Harless v. First National Bank in Fairmont", "citation": "162 W. Va. 116, 246 S.E.2d 270 (1978)", "holding": "Recognized a public-policy retaliatory discharge tort when an employer's motivation contravenes a substantial public policy principle." },
+        { "caseName": "Reddy v. Community Health Foundation of Man", "citation": "171 W. Va. 368, 298 S.E.2d 906 (1982)", "holding": "Established West Virginia's rule-of-reason framework for evaluating restrictive covenants and protecting legitimate business interests." }
+      ],
+      "draftingTraps": [
+        "Enforcing a physician non-compete after an employer-initiated termination—or exceeding 1 year / 30 road miles—violates W. Va. Code § 47-11E-2.",
+        "Omitting the specific statutory written-contract disclosures in W. Va. Code § 21-5I-4 forfeits the streamlined contractor safe harbor."
+      ]
+    },
+    "WI": {
+      "summary": "Wisconsin strictly regulates restrictive covenants under Wis. Stat. § 103.465 and completely rejects blue-penciling: if any part of a non-compete, non-solicit, or forfeiture-for-competition clause is overbroad, the entire covenant is void (Star Direct v. Dal Pra). Worker classification has no universal ABC test, using hybrid common-law/economic-realities standards for wage claims, a control-plus-6-of-9 test for unemployment, and a 9-factor test for workers' compensation. Wisconsin recognizes narrow public-policy (Brockmeyer) and handbook implied-contract (Ferraro) exceptions to at-will employment and requires final wages by the next regular payday.",
+      "keyStatutes": [
+        { "citation": "Wis. Stat. § 103.465", "rule": "Enforces restrictive covenants only if reasonably necessary to protect the employer; rejects blue-penciling so any overbroad provision voids the entire restraint." },
+        { "citation": "Wis. Stat. § 109.03", "rule": "Requires payment of final earned wages no later than the next regular payday (or within 31 days if no regular payday)." },
+        { "citation": "Wis. Stat. § 108.02(12)(bm)", "rule": "Applies a two-part control plus 6-of-9 economic-independence statutory test for unemployment insurance classification." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Star Direct, Inc. v. Dal Pra", "citation": "2009 WI 76, 319 Wis. 2d 274, 767 N.W.2d 898", "holding": "Confirmed that under Wis. Stat. § 103.465, indivisible overbroad covenants are void in full, while truly separate, independent covenants may be evaluated individually." },
+        { "caseName": "Brockmeyer v. Dun & Bradstreet, Inc.", "citation": "113 Wis. 2d 561, 335 N.W.2d 834 (1983)", "holding": "Recognized a narrow public-policy wrongful discharge exception (sounding in contract) for terminations violating a fundamental, well-defined constitutional or statutory mandate." }
+      ],
+      "draftingTraps": [
+        "Bundling non-compete, customer non-solicit, and confidentiality clauses into a single intertwined paragraph risks voiding all of them under Wis. Stat. § 103.465 if any one restriction is overbroad—draft each covenant as a wholly independent, divisible obligation.",
+        "Omitting conspicuous at-will disclaimers in Wisconsin handbooks risks implied-contract claims under Ferraro v. Koelsch."
+      ]
+    },
+    "WY": {
+      "summary": "Under Wyo. Stat. § 1-23-108 (effective July 1, 2025, prospective only), Wyoming voids covenants not to compete restricting any person's right to receive compensation for skilled or unskilled labor—including all physician non-competes—with narrow statutory exceptions for business sales, trade-secret protection, executive/management personnel plus supporting professional staff, and tiered relocation/training repayment; Wyoming also abolished judicial blue-penciling in Hassler v. Circle C Resources. Worker classification uses a three-part statutory test for unemployment and workers' compensation (requiring freedom from control, public representation as self-employed, and right to substitute). Wyoming recognizes public-policy and handbook at-will exceptions and requires final wages by the next regular payday.",
+      "keyStatutes": [
+        { "citation": "Wyo. Stat. Ann. § 1-23-108", "rule": "Effective July 1, 2025: voids labor and physician non-competes prospectively, except for business sales, trade-secret protection, executive/management and supporting professional staff, and tiered training/relocation clawbacks." },
+        { "citation": "Wyo. Stat. Ann. § 27-4-104", "rule": "Requires payment of final earned wages on the next regular payday following involuntary discharge or voluntary resignation." },
+        { "citation": "Wyo. Stat. Ann. § 27-3-104(b)", "rule": "Applies a three-part statutory independent contractor test (freedom from control, customary public representation as self-employed, and right to substitute another worker)." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Hassler v. Circle C Resources", "citation": "2022 WY 28, 505 P.3d 169 (Wyo. 2022)", "holding": "Abolished the 'blue pencil' rule in Wyoming, holding that courts will no longer narrow or rewrite overbroad restrictive covenants." }
+      ],
+      "draftingTraps": [
+        "Imposing a post-July 1, 2025 non-compete on a Wyoming physician or non-executive/non-management worker is void under Wyo. Stat. § 1-23-108.",
+        "Drafting even slightly overbroad executive non-competes in Wyoming risks complete invalidation because Hassler abolished blue-penciling."
+      ]
+    }
+  },
+  "templateSpotlights": {
+    "tpl-independent-contractor": {
+      "CA": {
+        "summary": "California's AB 5 / AB 2257 strict ABC test (Cal. Lab. Code §§ 2775–2787) presumes every 1099 worker is an employee unless the hiring entity proves all three prongs, while 'work made for hire' copyright language can automatically convert a contractor into a statutory employee under Lab. Code § 3351.5(c). Additionally, the Freelance Worker Protection Act (SB 988) mandates written contracts and 30-day payment for engagements of $250 or more.",
+        "keyStatutes": [
+          { "citation": "Cal. Lab. Code §§ 2775–2787", "rule": "Codifies the strict ABC test; Prong B bars 1099 classification for work within the hiring entity's usual course of business unless a statutory exemption (e.g., B2B or professional services) applies." },
+          { "citation": "Cal. Lab. Code § 3351.5(c) & Unemp. Ins. Code § 686", "rule": "Treats any person creating a specially ordered 'work made for hire' under a written contract as a statutory employee for workers' compensation and unemployment insurance unless exempt." },
+          { "citation": "Cal. Bus. & Prof. Code §§ 18100–18107", "rule": "Freelance Worker Protection Act (SB 988): requires itemized written contracts and payment within 30 days of completion (if unspecified) for $250+ engagements, with double damages." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Dynamex Operations West, Inc. v. Superior Court", "citation": "4 Cal. 5th 903, 416 P.3d 1 (2018)", "holding": "Adopted the strict three-prong ABC test for California wage-order worker classification." },
+          { "caseName": "S.G. Borello & Sons, Inc. v. Department of Industrial Relations", "citation": "48 Cal. 3d 341, 769 P.2d 399 (1989)", "holding": "Established the multi-factor right-of-control test that governs AB 5 statutorily exempt occupations." }
+        ],
+        "draftingTraps": [
+          "Never insert 'work made for hire' phrasing into a California 1099 IP clause for an individual freelancer; rely on explicit present assignment of IP instead.",
+          "Conditioning payment on 'approved invoice' without an objective deadline can violate SB 988's 30-day payment rule and trigger double damages.",
+          "An out-of-state governing-law clause (e.g., Texas) cannot override California's AB 5 classification rules for work performed in California."
+        ]
+      },
+      "MA": {
+        "summary": "Massachusetts enforces one of the strictest three-prong ABC tests in the country under M.G.L. c. 149, § 148B. Prong B requires that the contractor's services be performed outside the usual course of the company's business, and misclassification triggers mandatory, strict-liability Wage Act treble damages and attorney's fees regardless of contract recitals.",
+        "keyStatutes": [
+          { "citation": "M.G.L. c. 149, § 148B", "rule": "Presumes employee status unless the hiring entity proves freedom from control (A), service outside the usual course of business (B), and an independently established trade (C)." },
+          { "citation": "M.G.L. c. 149, § 150", "rule": "Mandates automatic treble damages and reasonable attorney's fees for Wage Act and misclassification violations." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Somers v. Converged Access, Inc.", "citation": "454 Mass. 582 (2009)", "holding": "Held that an employer who misclassifies an employee as a 1099 contractor is strictly liable for Wage Act treble damages even if the worker requested 1099 status or earned a higher rate." }
+        ],
+        "draftingTraps": [
+          "Autonomy boilerplate in Section 1 of a consulting agreement cannot cure a Prong B failure if the contractor builds the company's core product or delivers its core client service.",
+          "Termination-at-will on 14 days' notice weighs against independent business status in Massachusetts audits; prefer milestone-based or breach-based termination."
+        ]
+      },
+      "NJ": {
+        "summary": "New Jersey applies its strict statutory ABC test (N.J.S.A. 43:21-19(i)(6)) across unemployment insurance, Wage Payment Law, and Wage and Hour Law claims (Hargrove v. Sleepy's). Under Prong C, the hiring entity must prove the contractor maintains an independently established business that would survive termination of the engagement—not merely that the contractor formed an LLC.",
+        "keyStatutes": [
+          { "citation": "N.J.S.A. § 43:21-19(i)(6)(A)–(C)", "rule": "Requires proof of all three ABC prongs; failure on any single prong results in employee classification." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Hargrove v. Sleepy's, LLC", "citation": "220 N.J. 289, 106 A.3d 449 (2015)", "holding": "Extended the strict statutory ABC test to all New Jersey Wage Payment Law and Wage and Hour Law misclassification claims." }
+        ],
+        "draftingTraps": [
+          "Contracting with a single-member LLC does not satisfy Prong C in New Jersey unless the contractor actually markets services to other clients and carries independent business overhead.",
+          "Misclassification under New Jersey's Wage Theft Act exposes hiring entities to liquidated damages up to 200% (treble damages) plus stop-work orders."
+        ]
+      },
+      "NY": {
+        "summary": "While New York generally uses a common-law supervision-and-control test (with statutory ABC tests for construction and commercial goods transportation), New York's statewide Freelance Isn't Free Act (GBL Art. 44-A) imposes mandatory written-contract terms, a strict 30-day payment rule, and double-damages penalties on hiring parties engaging freelancers for $800 or more.",
+        "keyStatutes": [
+          { "citation": "N.Y. Gen. Bus. Law §§ 1410–1415", "rule": "Freelance Isn't Free Act: requires a written contract containing itemized services, rate/method of compensation, payment date, and invoice-submission deadline for $800+ engagements (single or 120-day aggregate), with payment due within 30 days of completion if unspecified." },
+          { "citation": "N.Y. Lab. Law Art. 25-B & 25-C", "rule": "Applies strict statutory ABC tests to construction and commercial goods transportation contractors." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Bynog v. Cipriani Group, Inc.", "citation": "1 N.Y.3d 193, 802 N.E.2d 1090 (2003)", "holding": "Articulated New York's five-factor common-law control test for distinguishing independent contractors from employees." }
+        ],
+        "draftingTraps": [
+          "Omitting an explicit invoice-submission date or conditioning payment on subjective 'approved invoice' without a hard 30-day post-completion deadline violates GBL § 1411 and triggers double damages.",
+          "Failing to retain the signed freelance contract for at least 6 years violates GBL § 1411(d) and creates a presumption that the freelancer's version of terms governs."
+        ]
+      },
+      "IL": {
+        "summary": "Illinois combines a strict ABC test for unemployment insurance and construction with the Freelance Worker Protection Act (820 ILCS 193/), which mandates detailed written contracts and 30-day payment deadlines for freelance engagements of $500 or more, backed by double damages and statutory penalties.",
+        "keyStatutes": [
+          { "citation": "820 ILCS 193/1 et seq.", "rule": "Freelance Worker Protection Act: mandates written contracts (itemized products/services, rate, payment date) and payment within 30 days after completion for $500+ engagements, with double damages for late payment." },
+          { "citation": "820 ILCS 405/212 & 820 ILCS 185/10", "rule": "Imposes a strict three-prong ABC test for unemployment insurance and construction-industry classification." }
+        ],
+        "landmarkCases": [
+          { "caseName": "AFM Messenger Service, Inc. v. Department of Employment Security", "citation": "198 Ill. 2d 380, 763 N.E.2d 272 (2001)", "holding": "Strictly enforced all three prongs of the Illinois Unemployment Insurance Act's ABC test, holding that failure on any prong establishes employee status." }
+        ],
+        "draftingTraps": [
+          "Paying an Illinois freelancer more than 30 days after completion of services—or demanding a discount in exchange for timely payment—triggers double damages and attorney's fees under 820 ILCS 193/25.",
+          "Using 1099 agreements for construction workers in Illinois without satisfying all prongs of 820 ILCS 185/10 triggers heavy per-day statutory penalties."
+        ]
+      },
+      "WA": {
+        "summary": "Washington regulates independent contractors both through a strict 6-part statutory workers' compensation test (RCW 51.08.195, requiring separate books, IRS expense schedules, and a WA UBI/DOR account) and through RCW 49.62.030, which sets a separate, much higher $317,147.09 (2026) earnings threshold for contractor non-competes before ESHB 1155's near-total retroactive ban takes effect June 30, 2027.",
+        "keyStatutes": [
+          { "citation": "Wash. Rev. Code § 49.62.030", "rule": "Voids non-competes for independent contractors earning less than $317,147.09 annualized (2026); superseded by ESHB 1155's near-total ban effective June 30, 2027." },
+          { "citation": "Wash. Rev. Code § 51.08.195", "rule": "Requires a 6-part statutory test (including separate business books, IRS Schedule C/tax filings, and WA Department of Revenue registration) to exempt a contractor from workers' compensation." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Anfinson v. FedEx Ground Package System, Inc.", "citation": "174 Wash. 2d 851, 281 P.3d 289 (2012)", "holding": "Adopted the FLSA economic-dependence test for determining employee versus independent contractor status under the Washington Minimum Wage Act." }
+        ],
+        "draftingTraps": [
+          "Including any non-compete in a Washington 1099 agreement below $317,147.09/year triggers statutory $5,000 minimum damages plus attorney's fees under RCW 49.62.080.",
+          "Failing to verify the contractor's active Washington UBI/DOR registration and separate business records leaves the hiring company liable for L&I industrial insurance premiums."
+        ]
+      }
+    },
+    "tpl-employment-offer": {
+      "MT": {
+        "summary": "Montana is the only U.S. state that is NOT purely at-will: under the Wrongful Discharge from Employment Act (MCA §§ 39-2-901 to -915), an offer letter titled 'At-Will Employment Offer Letter' conflicts with state law once the probationary period expires. Employers must explicitly define a written probationary period (default 12 months, extendable up to 18 months) or use a written fixed-term contract exempt under MCA § 39-2-912.",
+        "keyStatutes": [
+          { "citation": "Mont. Code Ann. §§ 39-2-904 & 39-2-910", "rule": "Establishes a 12-month default probationary period (extendable up to 18 months in writing) during which at-will termination is permitted; thereafter, termination requires 'good cause'." },
+          { "citation": "Mont. Code Ann. § 39-2-912", "rule": "Exempts written employment contracts for a specific term from the WDEA's good-cause discharge standard." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Wrigg v. Junkermier, Clark, Campanella, Stevens, P.C.", "citation": "2011 MT 290, 362 Mont. 496, 265 P.3d 646", "holding": "Reinforced Montana's strict public policy against enforcing restrictive covenants when an employer terminates an employee without cause." }
+        ],
+        "draftingTraps": [
+          "Issuing a generic 'at-will' offer letter in Montana without an explicit WDEA probationary-period clause misstates Montana law and leaves the employer exposed to wrongful-discharge claims after month 12.",
+          "Drafting personnel-policy language in the offer letter that the employer later fails to follow violates MCA § 39-2-904(1)(c)."
+        ]
+      },
+      "CA": {
+        "summary": "California employment offer letters must strip all non-compete and customer non-solicitation language (Bus. & Prof. Code §§ 16600, 16600.1, 16600.5), apply California law and venue for CA-resident employees (Lab. Code § 925), attach the mandatory written Lab. Code § 2870–2872 invention-assignment notice, and pair with a Wage Theft Protection Act notice (Lab. Code § 2810.5) for non-exempt hires.",
+        "keyStatutes": [
+          { "citation": "Cal. Lab. Code § 925", "rule": "Voids non-California choice-of-law or out-of-state forum-selection clauses for CA-resident employees unless independently represented by counsel." },
+          { "citation": "Cal. Lab. Code §§ 2870–2872", "rule": "Requires written statutory notice in any invention-assignment agreement that off-duty inventions unrelated to the employer's business are excluded." },
+          { "citation": "Cal. Lab. Code § 2810.5", "rule": "Mandates a written Wage Theft Protection Act notice at hire for all non-exempt employees detailing pay rate, payday, sick leave, and workers' compensation." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Edwards v. Arthur Andersen LLP", "citation": "44 Cal. 4th 937, 189 P.3d 285 (2008)", "holding": "Held post-employment non-competes and customer non-solicits void under Bus. & Prof. Code § 16600." },
+          { "caseName": "Foley v. Interactive Data Corp.", "citation": "47 Cal. 3d 654, 765 P.2d 373 (1988)", "holding": "Confirmed that implied-in-fact contract claims can overcome at-will employment based on personnel policies and assurances, while limiting remedies to contract damages." }
+        ],
+        "draftingTraps": [
+          "Conditioning an offer on signing a national PIIA containing a non-compete or customer non-solicit violates Bus. & Prof. Code § 16600.1 and exposes the employer to injunctive relief and attorney's fees.",
+          "Using an out-of-state governing law clause for a remote California employee violates Lab. Code § 925."
+        ]
+      },
+      "MA": {
+        "summary": "Under the Massachusetts Noncompetition Agreement Act (M.G.L. c. 149, § 24L), if an employment offer includes a non-compete, the employer must deliver it with the formal offer OR at least 10 business days before the start date (whichever is earlier), include explicit right-to-counsel advisement, provide 50% garden leave or mutually agreed consideration, and ensure signature by the actual direct employer.",
+        "keyStatutes": [
+          { "citation": "M.G.L. c. 149, § 24L", "rule": "Mandates 10 business days' advance notice (or delivery with formal offer), counsel advisement, 1-year cap, garden leave or agreed consideration, and excludes all FLSA-nonexempt workers." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Fortune v. National Cash Register Co.", "citation": "373 Mass. 96, 364 N.E.2d 1251 (1977)", "holding": "Established that at-will employment in Massachusetts remains subject to an implied covenant of good faith and fair dealing protecting earned compensation." }
+        ],
+        "draftingTraps": [
+          "Referencing a Confidentiality & Non-Compete Agreement as an onboarding-day condition in a Massachusetts offer letter—without attaching it at least 10 business days pre-start—renders the non-compete void.",
+          "Having a parent holding company rather than the direct employing entity sign the non-compete can invalidate enforcement in Massachusetts."
+        ]
+      },
+      "CO": {
+        "summary": "Colorado offer letters must navigate both C.R.S. § 8-2-113 (requiring a separate standalone written notice before acceptance for any non-compete or customer non-solicit and enforcing $130,014 / $78,008.40 2026 earnings thresholds) and the Equal Pay for Equal Work Act (requiring compensation and benefits disclosures in job postings and internal promotion notices).",
+        "keyStatutes": [
+          { "citation": "C.R.S. § 8-2-113", "rule": "Requires a separate written notice of any restrictive covenant prior to offer acceptance, strict HCE earnings thresholds ($130,014 non-compete / $78,008.40 customer non-solicit in 2026), and imposes $5,000 per-worker statutory penalties." },
+          { "citation": "C.R.S. § 8-5-201", "rule": "Equal Pay for Equal Work Act: requires disclosing hourly/salary compensation ranges and a general description of benefits in job postings." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Martin Marietta Corp. v. Lorenz", "citation": "823 P.2d 100 (Colo. 1992)", "holding": "Defined Colorado's public-policy wrongful discharge exception to at-will employment." }
+        ],
+        "draftingTraps": [
+          "Burying restrictive-covenant notice inside the offer letter instead of providing a separate standalone document signed by the employee voids the covenant and triggers $5,000 penalties under C.R.S. § 8-2-113(4).",
+          "Attempting to apply non-Colorado law or venue to a Colorado-resident employee's restrictive covenant violates C.R.S. § 8-2-113(6)."
+        ]
+      },
+      "NY": {
+        "summary": "New York offer letters must be paired with a mandatory signed Wage Theft Prevention Act notice at hire (N.Y. Lab. Law § 195(1)), comply with statewide and NYC pay-transparency rules, include the statutory off-duty invention carve-out (Lab. Law § 203-f) in any accompanying PIIA, and omit unenforceable stay-or-pay training repayment notes (Lab. Law Art. 37).",
+        "keyStatutes": [
+          { "citation": "N.Y. Lab. Law § 195(1)", "rule": "Requires a signed written pay notice at hire (in English and the employee's primary language) stating pay rate, overtime rate (if non-exempt), pay frequency, and employer details." },
+          { "citation": "N.Y. Lab. Law § 203-f", "rule": "Voids any employment provision requiring assignment of inventions developed entirely on the employee's own time without employer resources." },
+          { "citation": "N.Y. Lab. Law § 194-b", "rule": "Requires disclosing good-faith compensation ranges in job advertisements for roles physically performed in NY or reporting to a NY office." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Weiner v. McGraw-Hill, Inc.", "citation": "57 N.Y.2d 458, 443 N.E.2d 441 (1982)", "holding": "Held that specific written job-security assurances relied upon in accepting an offer can overcome New York's at-will presumption." }
+        ],
+        "draftingTraps": [
+          "Relying solely on a standard offer letter without issuing the separate NY DOL-compliant § 195(1) Wage Theft Prevention Act notice exposes the employer to $50/day statutory damages (up to $5,000 per worker).",
+          "Including training-repayment or 'stay-or-pay' promissory note provisions in New York offer letters violates Labor Law Art. 37."
+        ]
+      },
+      "SC": {
+        "summary": "South Carolina imposes a unique statutory formatting mandate on at-will disclaimers under S.C. Code Ann. § 41-1-110: to prevent employee handbooks or written offer policies from creating implied for-cause contracts, the disclaimer must appear in underlined capital letters on the first page of the document and be signed by the employee.",
+        "keyStatutes": [
+          { "citation": "S.C. Code Ann. § 41-1-110", "rule": "Requires an at-will disclaimer to be in underlined capital letters on the first page of the handbook/manual and signed by the employee to remain conspicuous as a matter of law." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Poynter Investments, Inc. v. Century Builders of Piedmont, Inc.", "citation": "387 S.C. 583, 694 S.E.2d 15 (2010)", "holding": "Confirmed South Carolina's refusal to blue-pencil overbroad restrictive covenants." }
+        ],
+        "draftingTraps": [
+          "Placing an at-will disclaimer in regular mixed-case text inside an offer letter or handbook fails S.C. Code Ann. § 41-1-110's safe harbor.",
+          "Attaching an overbroad nationwide non-compete to a South Carolina offer letter results in complete invalidation without blue-penciling."
+        ]
+      }
+    },
+    "tpl-severance-checklist": {
+      "CA": {
+        "summary": "California severance agreements face three strict statutory traps beyond federal OWBPA: (1) SB 331 (Silenced No More Act) mandates at least 5 business days to consult an attorney for ALL employees (even under age 40) and verbatim statutory carve-out text for any non-disparagement/NDA; (2) Cal. Civ. Code § 1542 requires express waiver text to release unknown claims; and (3) Cal. Lab. Code §§ 201, 206.5, and 227.3 prohibit conditioning undisputed final wages or accrued vacation on signing a release.",
+        "keyStatutes": [
+          { "citation": "Cal. Gov't Code § 12964.5", "rule": "SB 331 (Silenced No More Act): requires >=5 business days to consult counsel for all ages and mandatory statutory disclosure language carving out unlawful workplace acts in any non-disparagement or confidentiality clause." },
+          { "citation": "Cal. Civ. Code § 1542", "rule": "A general release does not extend to unknown claims unless the employee expressly waives § 1542." },
+          { "citation": "Cal. Lab. Code §§ 201, 206.5, 227.3", "rule": "Mandates immediate unconditional payment of earned wages and accrued vacation upon discharge; requiring a release of undisputed wages is void and a misdemeanor." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Chindarah v. Pick Up Stix, Inc.", "citation": "171 Cal. App. 4th 796, 90 Cal. Rptr. 3d 175 (2009)", "holding": "Confirmed that Cal. Lab. Code § 206.5 bars releases of undisputed wages, while allowing bona fide settlements of genuinely disputed wage claims." }
+        ],
+        "draftingTraps": [
+          "Omitting the mandatory 5-business-day attorney-consultation window for under-40 California employees renders a separation agreement's confidentiality/non-disparagement provisions unlawful under SB 331.",
+          "Omitting the exact statutory SB 331 carve-out sentence ('Nothing in this agreement prevents you from discussing or disclosing information about unlawful acts in the workplace...') violates Cal. Gov't Code § 12964.5(b)(1)(B).",
+          "Including a 'no-rehire' clause in a California settlement of an employment dispute violates Cal. Code Civ. Proc. § 1002.5."
+        ]
+      },
+      "NY": {
+        "summary": "New York General Obligations Law § 5-336 (as amended Nov. 2023) strictly governs confidentiality and non-disparagement in releases covering discrimination, harassment, or retaliation: NDA terms are valid only if they reflect the complainant's preference, require an up-to-21-day consideration period and a non-waivable 7-day revocation period for ALL ages, and any release containing liquidated damages, severance clawbacks for NDA breaches, or an affirmative statement that the employee suffered no unlawful discrimination is completely void.",
+        "keyStatutes": [
+          { "citation": "N.Y. Gen. Oblig. Law § 5-336", "rule": "Bans NDAs covering discrimination/harassment/retaliation unless complainant's preference; mandates up-to-21-day consideration (waivable in non-litigation settlements) and non-waivable 7-day revocation for all ages; voids releases with liquidated damages/clawbacks or no-discrimination disclaimers." },
+          { "citation": "N.Y. C.P.L.R. § 5003-b", "rule": "Applies parallel non-waivable 21-day consideration and 7-day revocation requirements to confidentiality terms in litigated discrimination settlements." }
+        ],
+        "landmarkCases": [
+          { "caseName": "BDO Seidman v. Hirshberg", "citation": "93 N.Y.2d 382, 712 N.E.2d 1220 (1999)", "holding": "Sets New York's strict reasonableness and good-faith partial-enforcement standard for any restrictive covenants reaffirmed in a separation agreement." }
+        ],
+        "draftingTraps": [
+          "Including a liquidated-damages or forfeiture/clawback penalty for violating a confidentiality or non-disparagement clause voids the ENTIRE release under NY GOL § 5-336(3).",
+          "Including a boilerplate representation that 'Employee affirms they have not been subjected to unlawful discrimination or harassment' voids the release under NY GOL § 5-336(3)(c)."
+        ]
+      },
+      "MN": {
+        "summary": "Minnesota creates one of the most dangerous traps for national severance templates: under the Minnesota Human Rights Act (Minn. Stat. § 363A.31), a release of MHRA claims is unenforceable unless the agreement grants a 15-calendar-day rescission period—more than double federal OWBPA's 7-day revocation window—with explicit written instructions for hand-delivery or certified-mail rescission.",
+        "keyStatutes": [
+          { "citation": "Minn. Stat. § 363A.31, subd. 2", "rule": "Grants employees 15 calendar days to rescind a waiver/release of Minnesota Human Rights Act claims and requires explicit written notice of the right and method to rescind." },
+          { "citation": "Minn. Stat. § 181.13", "rule": "Mandates payment of unpaid final wages within 24 hours of a discharged employee's written demand." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Somora v. Marriott Corp.", "citation": "812 F. Supp. 917 (D. Minn. 1993)", "holding": "Applied Minn. Stat. § 363A.31's strict 15-day rescission notice requirement to evaluate the validity of a release of Minnesota Human Rights Act claims." }
+        ],
+        "draftingTraps": [
+          "Using only OWBPA's 7-day revocation period in a Minnesota severance agreement leaves all Minnesota Human Rights Act claims completely unreleased.",
+          "Failing to specify that rescission must be in writing and delivered by hand or certified mail within 15 calendar days violates Minn. Stat. § 363A.31."
+        ]
+      },
+      "IL": {
+        "summary": "Under the Illinois Workplace Transparency Act (820 ILCS 96/1-30), any separation or settlement agreement containing confidentiality or non-disparagement covering unlawful employment practices must document valid consideration, advise the employee in writing to consult an attorney, and grant a 21-calendar-day review period and 7-calendar-day revocation period for ALL employees regardless of age. Additionally, all earned unused vacation must be paid unconditionally under 820 ILCS 115/5.",
+        "keyStatutes": [
+          { "citation": "820 ILCS 96/1-30", "rule": "Workplace Transparency Act: mandates written counsel advisement, 21-day consideration, 7-day revocation (for all ages), and documented mutual-preference consideration for confidentiality/non-disparagement covering unlawful employment practices." },
+          { "citation": "820 ILCS 115/5", "rule": "Requires unconditional payout of all earned, unused vacation time by the next regular payday upon separation." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Reliable Fire Equipment Co. v. Arredondo", "citation": "2011 IL 111871, 965 N.E.2d 393 (Ill. 2011)", "holding": "Governs enforceability of any restrictive covenants carried forward or reaffirmed in an Illinois separation agreement." }
+        ],
+        "draftingTraps": [
+          "Treating 21-day review and 7-day revocation as age-40+ OWBPA-only provisions violates the Illinois Workplace Transparency Act for under-40 employees whenever confidentiality/non-disparagement covers unlawful practices.",
+          "Attempting to condition accrued vacation payout on signing a severance release violates 820 ILCS 115/5."
+        ]
+      },
+      "WA": {
+        "summary": "Washington's Silenced No More Act (RCW 49.44.211) is among the strictest NDA bans nationwide: it voids any confidentiality or non-disparagement provision prohibiting disclosure of conduct the worker reasonably believes is illegal discrimination, harassment, retaliation, sexual assault, or a wage-and-hour violation—and imposes an automatic $10,000 statutory penalty plus attorney's fees merely for requesting or attempting to enforce a prohibited clause.",
+        "keyStatutes": [
+          { "citation": "Wash. Rev. Code § 49.44.211", "rule": "Silenced No More Act: voids NDA/non-disparagement clauses covering illegal discrimination, harassment, retaliation, sexual assault, or wage-and-hour violations (allows confidentiality of the settlement dollar amount only); $10,000 statutory penalty per violation." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Thompson v. St. Regis Paper Co.", "citation": "102 Wash. 2d 219, 685 P.2d 1081 (1984)", "holding": "Confirms Washington's strong public-policy protections in workplace discharge and separation disputes." }
+        ],
+        "draftingTraps": [
+          "Simply presenting a Washington employee with a severance agreement containing an un-carved-out general confidentiality or non-disparagement clause triggers a $10,000 statutory penalty under RCW 49.44.211 even if the employee never signs.",
+          "Employers may keep the severance dollar amount confidential, but cannot prohibit disclosure of the underlying facts of alleged unlawful workplace conduct."
+        ]
+      },
+      "CO": {
+        "summary": "Colorado's Protecting Opportunities and Workers' Rights (POWR) Act (C.R.S. § 24-34-407) voids non-disclosure provisions limiting disclosure of discriminatory or unfair employment practices unless they apply equally to all parties, expressly carve out underlying facts and agency/legal disclosures, avoid liquidated-damages traps, and include a signed statutory addendum—carrying $5,000 per-violation statutory penalties. Employers must also pay final wages immediately upon discharge and cannot forfeit earned vacation (Nieto v. Clark's Market).",
+        "keyStatutes": [
+          { "citation": "C.R.S. § 24-34-407", "rule": "POWR Act: voids non-disclosure clauses covering discriminatory/unfair employment practices unless mutual, expressly carving out underlying facts, and accompanied by a signed statutory addendum ($5,000 penalty per violation)." },
+          { "citation": "C.R.S. § 8-4-109", "rule": "Requires immediate final wage payment upon involuntary discharge and forbids forfeiture of earned vacation." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Nieto v. Clark's Market, Inc.", "citation": "2021 CO 48, 488 P.3d 1140 (Colo. 2021)", "holding": "Invalidated vacation-forfeiture clauses under the Colorado Wage Claim Act, requiring unconditional payout of earned vacation at separation." }
+        ],
+        "draftingTraps": [
+          "Omitting the POWR Act mutual-applicability language and signed statutory addendum in a Colorado severance agreement triggers $5,000 per-violation statutory penalties plus actual damages and attorney's fees.",
+          "Withholding earned vacation pay or delaying final wages after involuntary termination violates C.R.S. § 8-4-109 and Nieto."
+        ]
+      }
+    }
+  }
+}

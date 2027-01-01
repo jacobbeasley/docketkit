@@ -1,0 +1,1046 @@
+{
+  "domain": "residential_leasing",
+  "templateIds": [
+    "tpl-residential-lease",
+    "tpl-residential-sublease",
+    "tpl-roommate-agreement",
+    "tpl-lease-termination",
+    "tpl-eviction-notice-pay-or-quit",
+    "tpl-short-term-vacation-rental",
+    "tpl-rental-application-screening",
+    "tpl-notice-to-enter-premises",
+    "tpl-security-deposit-itemization",
+    "tpl-month-to-month-rental",
+    "tpl-move-in-out-inspection-checklist",
+    "tpl-residential-pet-addendum"
+  ],
+  "states": {
+    "AL": {
+      "summary": "Alabama adopted the Uniform Residential Landlord and Tenant Act (Ala. Code § 35-9A-101 et seq.), capping residential security deposits at 1 month's rent (excluding pet or special-liability deposits) with a 60-day return deadline and double-deposit penalties for noncompliance. Landlords owe statutory habitability duties under § 35-9A-204, but tenants are expressly barred from unilateral rent withholding or repair-and-deduct. Nonpayment evictions require 7 business days' written notice, routine landlord entry requires 2 days' (48 hours') notice, and Alabama has no statewide rent control or just-cause eviction mandate.",
+      "keyStatutes": [
+        { "citation": "Ala. Code § 35-9A-201", "rule": "Caps security deposits at 1 month's periodic rent (excluding pet/alteration deposits) and requires itemized return within 60 days of termination and possession delivery, with double-deposit liability for noncompliance." },
+        { "citation": "Ala. Code § 35-9A-204 & § 35-9A-401", "rule": "Imposes statutory habitability and code-compliance duties on landlords; tenants must give 14 days' written notice to cure or terminate and may not unilaterally withhold rent." },
+        { "citation": "Ala. Code § 35-9A-303", "rule": "Requires at least 2 days' (48 hours') advance notice before non-emergency landlord entry at reasonable times." },
+        { "citation": "Ala. Code § 35-9A-421(b)", "rule": "Requires 7 business days' written notice to pay past-due rent before terminating a lease and filing an unlawful detainer action." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Using a 24-hour entry notice clause violates Ala. Code § 35-9A-303, which mandates at least 2 days' (48 hours') notice for non-emergency entry.",
+        "Leases cannot waive statutory habitability obligations or authorize self-help lockouts or confessions of judgment (§ 35-9A-163), and tenants must be cautioned against unilateral rent withholding."
+      ]
+    },
+    "AK": {
+      "summary": "Alaska's Uniform Residential Landlord and Tenant Act (AS 34.03) caps security deposits at 2 months' rent (plus up to 1 month's rent as a pet deposit) for units renting at $2,000/month or less, and enforces a split return deadline of 14 days when no deductions are taken versus 30 days with an itemized accounting. Landlords must maintain habitable premises and working smoke/CO detectors, and non-emergency entry requires 24 hours' advance notice. Nonpayment requires a 7-day written pay-or-quit notice (plus 3 days if mailed), with no statewide rent control or just-cause eviction regime.",
+      "keyStatutes": [
+        { "citation": "AS 34.03.070", "rule": "Caps security deposits at 2 months' rent (plus 1 month pet deposit) when monthly rent is $2,000 or less; requires return within 14 days if no deductions (30 days with itemization if deductions or improper notice)." },
+        { "citation": "AS 34.03.100 & AS 34.03.160", "rule": "Mandates habitable premises, clean common areas, and working utilities/detectors; tenants may give 10 days' written notice for material noncompliance." },
+        { "citation": "AS 34.03.140", "rule": "Requires at least 24 hours' advance notice for non-emergency landlord entry during reasonable times." },
+        { "citation": "AS 34.03.220(b)", "rule": "Requires a 7-day written notice to pay rent or quit (plus 3 days if served by mail) before filing for possession." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Drafting a uniform 30-day deposit return clause overlooks AS 34.03.070(g)'s strict 14-day return deadline when the tenant gives proper notice and no deductions are claimed.",
+        "Deposits must be held in a trust account in a bank, savings and loan, or licensed escrow agent, and cannot be commingled with landlord personal funds (AS 34.03.070(c))."
+      ]
+    },
+    "AZ": {
+      "summary": "The Arizona Residential Landlord and Tenant Act (A.R.S. Title 33, Ch. 10) caps security deposits and prepaid rent combined at 1.5 months' rent unless voluntarily paid in advance, and requires itemized return within 14 business days after termination, surrender, and tenant demand. Landlords must maintain habitable premises including working air conditioning or cooling where installed, and must give 2 days' (48 hours') advance notice before non-emergency entry. Nonpayment evictions proceed on a 5-day pay-or-quit notice, and statewide preemption under A.R.S. § 33-1329 prohibits municipal rent control.",
+      "keyStatutes": [
+        { "citation": "A.R.S. § 33-1321", "rule": "Caps security deposits and prepaid rent at 1.5 months' rent; requires itemized return within 14 business days after termination, surrender, and demand, and requires clear written disclosure of any nonrefundable fees." },
+        { "citation": "A.R.S. § 33-1324", "rule": "Requires landlords to maintain code-compliant, habitable dwellings including electrical, plumbing, heating, and cooling systems in good working order." },
+        { "citation": "A.R.S. § 33-1343", "rule": "Requires at least 2 days' (48 hours') notice of intent to enter for non-emergency repairs, inspections, or showings." },
+        { "citation": "A.R.S. § 33-1368(B)", "rule": "Authorizes a 5-day written notice to pay rent or quit before filing a special detainer action." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Any nonrefundable fee (such as a pet or cleaning fee) is automatically deemed refundable unless its purpose and nonrefundable status are explicitly stated in writing under A.R.S. § 33-1321(B).",
+        "Defaulting to 24 hours' entry notice conflicts with A.R.S. § 33-1343(D)'s mandatory 2-day (48-hour) advance notice rule."
+      ]
+    },
+    "AR": {
+      "summary": "Arkansas is a major national outlier that long followed common-law caveat emptor with no implied warranty of habitability; only leases entered or renewed after November 1, 2021 carry narrow statutory baseline quality standards (Ark. Code Ann. § 18-17-502) whose sole remedy is penalty-free lease termination after 30 days' notice—rent withholding and repair-and-deduct remain barred. Security deposits are capped at 2 months' rent for non-exempt landlords (those owning 6+ units or using a paid manager) with a 60-day return period. Nonpayment requires a 5-day statutory waiting period before termination followed by a 3-day civil unlawful detainer notice, and Arkansas has no statutory entry-notice period or rent control.",
+      "keyStatutes": [
+        { "citation": "Ark. Code Ann. § 18-17-502", "rule": "Establishes baseline implied residential quality standards (water, electricity, sewer, roof, existing HVAC) for leases entered or renewed after Nov. 1, 2021, with a 30-day cure period and lease termination as the exclusive remedy." },
+        { "citation": "Ark. Code Ann. §§ 18-16-304 to 18-16-305", "rule": "Caps deposits at 2 months' rent (exempting landlords with ≤5 units and no paid manager) and requires itemized return within 60 days, with double damages plus fees for wrongful withholding." },
+        { "citation": "Ark. Code Ann. § 18-17-701(b) & § 18-60-304", "rule": "Provides a 5-day grace period after rent is due before lease termination, followed by a 3-day written notice to quit for civil unlawful detainer." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Propst v. McNeill", "citation": "326 Ark. 623, 932 S.W.2d 766 (1996)", "holding": "Reaffirmed Arkansas's common-law caveat emptor doctrine declining to recognize an implied warranty of habitability in residential leases prior to the 2021 statutory baseline." }
+      ],
+      "draftingTraps": [
+        "Generic lease templates reciting a broad common-law 'implied warranty of habitability' overstate Arkansas statutory law, which limits tenant remedies to penalty-free termination after 30 days' notice and prohibits rent withholding.",
+        "Landlords must not rely on Arkansas's legacy criminal 'failure to vacate' statute (§ 18-16-101), which multiple Arkansas courts have held unconstitutional; always use civil unlawful detainer."
+      ]
+    },
+    "CA": {
+      "summary": "California maintains one of the nation's most protective residential tenancy regimes, featuring a non-waivable implied warranty of habitability (Green v. Superior Court), statewide rent-increase caps (5% + CPI up to 10%) and just-cause eviction protections for tenancies over 12 months under AB 1482 (Cal. Civ. Code §§ 1946.2, 1947.12), and a strict 1-month security deposit cap under AB 12 (eff. July 1, 2024) with a narrow small-landlord exception. Security deposits must be returned within 21 calendar days with receipts for deductions over $125 and mandatory before/after photos under AB 2801 (eff. 2025). Nonpayment requires a 3-court-day notice strictly excluding non-rent fees, and entry requires 24 hours' written notice (48 hours for pre-move-out inspections).",
+      "keyStatutes": [
+        { "citation": "Cal. Civ. Code § 1950.5", "rule": "Caps security deposits at 1 month's rent under AB 12 (narrow 2-month exception for small natural-person/LLC landlords owning ≤2 properties/≤4 units), bans nonrefundable deposits, mandates 21-day itemized return with receipts (> $125), pre-move-out inspection notice, and AB 2801 photos." },
+        { "citation": "Cal. Civ. Code §§ 1946.2 & 1947.12 (AB 1482)", "rule": "Imposes statewide just-cause eviction requirements after 12 months of occupancy and caps annual rent increases at 5% + local CPI (max 10%) for covered properties, requiring explicit statutory exemption notices in leases for exempt single-family homes/condos." },
+        { "citation": "Cal. Code Civ. Proc. § 1161(2) & § 1167", "rule": "Requires a 3-court-day written Notice to Pay Rent or Quit (excluding weekends/holidays) stating exact rent owed and payment instructions, and gives tenants 10 court days to respond to an unlawful detainer summons (AB 2347, eff. 2025)." },
+        { "citation": "Cal. Civ. Code § 1954", "rule": "Requires at least 24 hours' written notice for non-emergency entry during normal business hours (6 days if mailed; 48 hours for initial move-out inspection)." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Green v. Superior Court", "citation": "10 Cal. 3d 616 (1974)", "holding": "Recognized a non-waivable implied warranty of habitability in all California residential leases and held that breach is an affirmative defense to an unlawful detainer action for nonpayment of rent." }
+      ],
+      "draftingTraps": [
+        "Omitting the verbatim AB 1482 exemption notice from a single-family home lease forfeits the statutory exemption from statewide rent caps and just-cause eviction rules.",
+        "Including late fees, utilities, or lease-violation demands in a 3-day Pay or Quit notice—or omitting Cal. Civ. Code § 1542 verbatim waiver language in a Mutual Lease Termination—renders the notice or release unenforceable."
+      ]
+    },
+    "CO": {
+      "summary": "Colorado has enacted sweeping residential tenant protections, including statewide for-cause eviction rules (HB 24-1098), strengthened implied warranty of habitability timelines (SB 24-094 requiring action within 24 hours for life/health hazards and 72 hours for other defects), and a 2-month security deposit cap plus strict pet-charge limits ($300 max refundable pet deposit; pet rent capped at greater of $35/month or 1.5% of rent). Security deposits must be returned within 30 days (up to 60 days if specified in the lease), with HB 25-1249 (eff. Jan. 1, 2026) requiring landlords to produce supporting documentation within 14 days of request. Nonpayment requires a 10-day written demand (5 days for exempt small landlords), late fees are capped after a 7-day grace period, and landlords must accept portable reusable screening reports.",
+      "keyStatutes": [
+        { "citation": "C.R.S. §§ 38-12-102.5, 38-12-103 & 38-12-106", "rule": "Caps security deposits at 2 months' rent, caps refundable pet deposits at $300 and monthly pet rent at max($35, 1.5% of rent), bans nonrefundable pet deposits, and requires deposit return within 30 days (up to 60 if stated in lease)." },
+        { "citation": "C.R.S. § 38-12-503 et seq. (SB 24-094)", "rule": "Mandates implied warranty of habitability with 24-hour (life/safety) and 72-hour (other defects) commencement deadlines and potential comparable alternative housing during urgent repairs." },
+        { "citation": "C.R.S. § 38-12-1303 (HB 24-1098) & § 13-40-104(1)(d)", "rule": "Requires for-cause grounds for eviction/non-renewal of covered tenancies and a 10-day written demand to pay or vacate for standard residential nonpayment (5 days for exempt small landlords)." },
+        { "citation": "C.R.S. § 38-12-105 & § 38-12-904", "rule": "Prohibits late fees until rent is 7 days overdue (capped at greater of $50 or 5% of past-due rent) and requires landlords to accept portable tenant screening reports without charging a fee." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Charging a nonrefundable pet fee or pet deposit above $300 violates C.R.S. § 38-12-106, and assessing a late fee before a 7-day grace period violates C.R.S. § 38-12-105.",
+        "Colorado requires 60 days' written notice for rent increases on month-to-month tenancies (C.R.S. § 38-12-701), so conflating rent-increase notice with a 30-day termination notice violates statute."
+      ]
+    },
+    "CT": {
+      "summary": "Connecticut caps residential security deposits at 2 months' rent (1 month for tenants age 62 or older), requires deposits to be held in an escrow account earning statutory annual interest, and enforces a 21-day return deadline (or 15 days after receiving a forwarding address, whichever is later) with double-damages liability. Landlords must observe a mandatory 9-day statutory grace period for monthly rent before charging late fees or serving a 3-day Notice to Quit via a state marshal. Under Conn. Gen. Stat. § 47a-4a, no rent is owed during material health or safety code noncompliance, and tenants in buildings with 5+ units who are elderly or disabled have statutory just-cause eviction protections (§ 47a-23c).",
+      "keyStatutes": [
+        { "citation": "Conn. Gen. Stat. § 47a-21", "rule": "Caps security deposits at 2 months' rent (1 month if tenant is 62+), requires escrow with annual interest, and mandates itemized return within 21 days of termination (or 15 days after forwarding address) with double damages for violations." },
+        { "citation": "Conn. Gen. Stat. § 47a-15a & § 47a-23", "rule": "Establishes a mandatory 9-day grace period for monthly rent (4 days week-to-week) before nonpayment default, followed by a 3-day Notice to Quit served by a state marshal." },
+        { "citation": "Conn. Gen. Stat. §§ 47a-7 & 47a-4a", "rule": "Imposes statutory habitability duties and bars landlords from collecting rent for any period during which premises fail to meet material health and safety codes." },
+        { "citation": "Conn. Gen. Stat. § 47a-16", "rule": "Requires reasonable written or oral notice before non-emergency landlord entry at reasonable times." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Charging a late fee before the 9-day statutory grace period expires—or exceeding the statutory late-fee cap (lesser of $5/day up to $50, 5% of delinquent rent, or 5% of tenant's share under § 47a-15a)—is unenforceable.",
+        "Serving a Notice to Quit by regular mail or personal landlord delivery fails under Conn. Gen. Stat. § 47a-23, which requires service by an indifferent person or state marshal."
+      ]
+    },
+    "DE": {
+      "summary": "Delaware's Residential Landlord-Tenant Code (25 Del. C. Part III) caps security deposits at 1 month's rent for unfurnished leases of one year or longer (furnished units are exempt), requires holding deposits in a Delaware federally insured escrow account, and mandates itemized return within 20 days with double-damages penalties. Nonpayment requires at least 7 days' written notice (expanded from 5 days under SB 116), late fees are capped at 5% after a 5-day grace period, and non-emergency entry requires 48 hours' notice. Landlords owe a non-waivable statutory warranty of habitability with repair-and-deduct rights up to the lesser of $400 or half a month's rent.",
+      "keyStatutes": [
+        { "citation": "25 Del. C. § 5514", "rule": "Caps security deposits at 1 month's rent for leases ≥1 year (exempts furnished units), requires Delaware escrow placement, and mandates itemized return within 20 days with double-damages liability." },
+        { "citation": "25 Del. C. § 5501(d) & § 5502", "rule": "Caps late fees at 5% of monthly rent after a 5-day grace period and requires at least 7 days' written notice to pay past-due rent before filing summary possession." },
+        { "citation": "25 Del. C. §§ 5305, 5307 & 5308", "rule": "Establishes a non-waivable warranty of habitability, repair-and-deduct up to lesser of $400 or half a month's rent, and essential-services remedies after 48-hour notice." },
+        { "citation": "25 Del. C. § 5509(b)", "rule": "Requires at least 48 hours' advance notice for non-emergency landlord entry between 8:00 AM and 9:00 PM." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Using a 24-hour entry notice clause conflicts with 25 Del. C. § 5509(b)'s 48-hour minimum notice requirement.",
+        "Landlords must furnish tenants with the official Delaware Attorney General's Summary of the Residential Landlord-Tenant Code at lease signing (25 Del. C. § 5118) or risk tenant-remedy exposure."
+      ]
+    },
+    "DC": {
+      "summary": "The District of Columbia enforces strict residential tenant protections including the foundational implied warranty of habitability (Javins v. First National Realty Corp.), rent stabilization for covered pre-1976 buildings, and universal just-cause eviction rules under the Rental Housing Act (D.C. Code § 42-3505.01). Security deposits are capped at 1 month's rent, must accrue interest in an escrow account for tenancies of 12+ months, and follow a 45-day return/notice-of-intent deadline (+30 days for final itemization). Nonpayment filings require unpaid rent of at least $600 and pre-filing written notice (amended by the RENTAL Act of 2025), and non-emergency entry requires 48 hours' written notice.",
+      "keyStatutes": [
+        { "citation": "D.C. Code § 42-3505.01", "rule": "Enforces universal just-cause eviction protections, requires at least $600 in unpaid rent and pre-filing written notice (10 days under RENTAL Act of 2025, D.C. Law 26-80, noting statutory text reconciliation with 30-day cure language), and bars no-cause terminations." },
+        { "citation": "14 DCMR §§ 308–309 & D.C. Code § 42-3502.17", "rule": "Caps security deposits at 1 month's rent, requires interest-bearing escrow for tenancies ≥12 months, and requires refund or written notice of intent to withhold within 45 days (+30 days for itemized accounting)." },
+        { "citation": "D.C. Code § 42-3505.51", "rule": "Requires at least 48 hours' written notice before non-emergency landlord entry at reasonable times." },
+        { "citation": "D.C. Code § 42-3541.02 (Fair Criminal Record Screening for Housing Act)", "rule": "Prohibits landlords from inquiring about or screening criminal history until after issuing a conditional offer of housing." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Javins v. First National Realty Corp.", "citation": "428 F.2d 1071 (D.C. Cir. 1970)", "holding": "Held that an implied warranty of habitability, measured by the standards of the D.C. Housing Regulations, is implied by operation of law into all residential leases and cannot be waived." }
+      ],
+      "draftingTraps": [
+        "Fixed-term leases in D.C. automatically convert to month-to-month tenancies upon expiration and cannot be terminated without statutory just cause (D.C. Code § 42-3505.01).",
+        "Running criminal background checks on an initial rental application before extending a conditional offer violates D.C.'s Fair Criminal Record Screening for Housing Act."
+      ]
+    },
+    "FL": {
+      "summary": "Florida's Residential Landlord and Tenant Act (Fla. Stat. Ch. 83, Part II) imposes no statewide security deposit cap and permits a voluntary nonrefundable fee in lieu of a deposit (§ 83.491), but strictly mandates written escrow bank disclosure within 30 days and enforces a 15-day return deadline (no deductions) or 30-day certified-mail/consented-email claim notice with verbatim statutory objection language—missing the deadline forfeits the right to withhold. Nonpayment requires a 3-business-day notice excluding weekends and legal holidays, routine repair entry requires 24 hours' notice (§ 83.53(2)), and Fla. Stat. § 125.0103 preempts local rent control except in rare housing emergencies. Single-family and duplex habitability duties may be modified in writing under § 83.51(1).",
+      "keyStatutes": [
+        { "citation": "Fla. Stat. § 83.49 & § 83.491", "rule": "No deposit cap; requires bank/escrow notice within 30 days, 15-day return if no deductions, or 30-day itemized claim notice with verbatim statutory 15-day objection language (forfeiture if missed); permits voluntary fee-in-lieu." },
+        { "citation": "Fla. Stat. § 83.56(3)", "rule": "Requires a 3-business-day written notice to pay rent or deliver possession (excluding delivery day, weekends, and court holidays) before eviction filing." },
+        { "citation": "Fla. Stat. § 83.53(2)", "rule": "Requires at least 24 hours' advance notice for non-emergency landlord entry to make repairs between 7:30 AM and 8:00 PM." },
+        { "citation": "Fla. Stat. § 83.595(4) & § 404.056(5)", "rule": "Caps agreed liquidated early-termination fees at 2 months' rent (requiring a separate signed addendum at lease inception) and mandates a statutory Radon Gas disclosure in every lease." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Mansur v. Eubanks", "citation": "401 So. 2d 1328 (Fla. 1981)", "holding": "Abrogated caveat emptor in Florida residential leases and held landlords owe a duty to deliver reasonably safe premises and repair dangerous defects upon notice." }
+      ],
+      "draftingTraps": [
+        "Omitting the verbatim statutory objection warning in a 30-day deposit claim letter—or failing to send it by certified mail (or consented email under § 83.505)—forfeits the landlord's right to keep any portion of the deposit.",
+        "Omitting the mandatory Radon Gas disclosure (Fla. Stat. § 404.056(5)) or attempting to collect an early-termination liquidated fee without a separate signed § 83.595(4) addendum violates Florida law."
+      ]
+    },
+    "GA": {
+      "summary": "Georgia's Safe at Home Act (HB 404, eff. July 1, 2024) modernized residential leasing by creating an express, non-waivable warranty of habitability (O.C.G.A. § 44-7-13), capping security deposits at 2 months' rent (§ 44-7-30.1), and mandating a 3-business-day written notice to pay or vacate before filing a dispossessory action (§ 44-7-50). Security deposits must be returned within 30 days with an itemized statement, and landlords owning more than 10 rental units (or using a third-party manager) must hold deposits in escrow and provide written move-in and move-out inspection lists (§§ 44-7-31, 44-7-33). Georgia has no statutory entry-notice period (governed by lease) and preempts local rent control (§ 44-7-19).",
+      "keyStatutes": [
+        { "citation": "O.C.G.A. § 44-7-13 (Safe at Home Act, 2024)", "rule": "Establishes an express, non-waivable duty that residential premises be fit for human habitation and prohibits unlawful disconnection of essential utilities including cooling, heat, light, or water." },
+        { "citation": "O.C.G.A. §§ 44-7-30.1, 44-7-33 & 44-7-34", "rule": "Caps residential security deposits at 2 months' rent, requires move-in/move-out damage lists for landlords with >10 units, and mandates itemized deposit return within 30 days." },
+        { "citation": "O.C.G.A. § 44-7-50", "rule": "Requires a 3-business-day written notice to pay rent or vacate prior to filing a dispossessory affidavit for nonpayment." },
+        { "citation": "O.C.G.A. § 44-7-7", "rule": "Requires 60 days' notice from the landlord (30 days from the tenant) to terminate a tenancy at will." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Thompson v. Crownover", "citation": "259 Ga. 126, 381 S.E.2d 283 (1989)", "holding": "Held that a residential landlord's statutory duty to keep rented premises in repair under O.C.G.A. § 44-7-13 is a matter of public policy that cannot be waived by lease provisions." }
+      ],
+      "draftingTraps": [
+        "Using a symmetric 30-day termination clause in a month-to-month lease violates O.C.G.A. § 44-7-7, which requires landlords to give 60 days' notice to terminate a tenancy at will.",
+        "Landlords with more than 10 units forfeit the right to withhold security deposit funds if they fail to follow O.C.G.A. § 44-7-33's move-in and move-out inspection list procedures."
+      ]
+    },
+    "HI": {
+      "summary": "Hawaii's Residential Landlord-Tenant Code (HRS Ch. 521) caps standard security deposits at 1 month's rent (plus up to 1 additional month as a pet deposit, excluding assistance animals) and enforces a strict 14-calendar-day return deadline with receipts or estimates. Hawaii was one of the first states to adopt the implied warranty of habitability (Lemle v. Breeden; HRS § 521-42) and requires 2 days' (48 hours') advance notice before non-emergency entry. Under Act 278 (eff. Feb. 5, 2026), nonpayment requires a 10-calendar-day written notice with a concurrent copy sent to a state-funded mediation center, staying eviction filing up to 20 days if mediation is scheduled.",
+      "keyStatutes": [
+        { "citation": "HRS § 521-44", "rule": "Caps security deposits at 1 month's rent (plus up to 1 month pet deposit) and requires return with itemized accounting and receipts/estimates within 14 calendar days of lease termination." },
+        { "citation": "HRS § 521-68 (as amended by Act 278, eff. Feb. 5, 2026)", "rule": "Requires a 10-calendar-day written pay-or-quit notice with a concurrent copy sent to a state-funded mediation center, extending the stay to 20 days if mediation is scheduled." },
+        { "citation": "HRS § 521-42 & § 521-53", "rule": "Imposes statutory habitability and code-compliance duties and mandates at least 2 days' (48 hours') advance notice before non-emergency landlord entry." },
+        { "citation": "HRS § 521-71", "rule": "Requires 45 days' written notice from a landlord (28 days from a tenant) to terminate a month-to-month tenancy." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Lemle v. Breeden", "citation": "51 Haw. 426, 462 P.2d 470 (1969)", "holding": "Adopted an implied warranty of habitability and fitness in residential leases grounded in contract principles, allowing tenants to rescind and recover deposits when premises are uninhabitable." }
+      ],
+      "draftingTraps": [
+        "Serving a legacy 5-day pay-or-quit notice without the concurrent mediation-center copy violates Act 278 (HRS § 521-68) and requires dismissal of the summary possession action.",
+        "Using a 30-day landlord termination notice for a month-to-month lease violates HRS § 521-71 (45 days required), and using a 24-hour entry clause violates HRS § 521-53 (2 days required)."
+      ]
+    },
+    "ID": {
+      "summary": "Idaho imposes no statutory cap on residential security deposits and requires itemized return within 21 days after surrender (or up to 30 days if expressly agreed in the lease). Statutory habitability duties under Idaho Code § 6-320 require landlords to maintain weatherproofing, utilities, heating/cooling, and smoke detectors, allowing tenants to sue for up to treble damages after 3 days' written notice of defects. Nonpayment evictions proceed on a 3-day pay-or-vacate notice (which must state that tenants have 72 hours after judgment to remove belongings), and Idaho has no statutory entry-notice period or rent control (preempted by Idaho Code § 55-307).",
+      "keyStatutes": [
+        { "citation": "Idaho Code § 6-321", "rule": "No deposit cap; requires return within 21 days of surrender (or up to 30 days if specified in the lease) with a signed itemized deduction statement." },
+        { "citation": "Idaho Code § 6-320", "rule": "Establishes statutory habitability obligations (water, plumbing, heat, weatherproofing, smoke detectors) and authorizes tenant lawsuits for damages (up to treble damages) after 3 days' written notice." },
+        { "citation": "Idaho Code § 6-303(2)", "rule": "Requires a 3-day written notice to pay rent or vacate, including statutory notice of the 72-hour post-judgment property removal window." },
+        { "citation": "Idaho Code § 55-307", "rule": "Preempts local rent control ordinances statewide and requires 30 days' written notice for rent increases on month-to-month tenancies." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Omitting the 30-day return period in the written lease defaults the landlord to Idaho Code § 6-321's shorter 21-day security deposit return deadline.",
+        "Omitting the statutory 72-hour post-judgment personal-property notice from a 3-day pay-or-quit notice can render the notice defective under Idaho Code § 6-303(2)."
+      ]
+    },
+    "IL": {
+      "summary": "Illinois recognizes a broad implied warranty of habitability across all residential leases (Jack Spring; Glasoe) supplemented by the Residential Tenants' Right to Repair Act (765 ILCS 742/), and imposes no statewide security deposit cap, though landlords of properties with 5+ units must return itemized statements within 30 days (paid receipts within 30 days thereafter) and full deposits within 45 days (765 ILCS 710/). Nonpayment requires a 5-day written demand (735 ILCS 5/9-209), and statewide rent control is preempted by the Rent Control Preemption Act (50 ILCS 825/). However, major local ordinances—especially the Chicago RLTO, Cook County RTLO, and Evanston—impose strict deposit caps, interest, mandatory summaries, 48-hour entry notice, and fair-chance screening rules.",
+      "keyStatutes": [
+        { "citation": "765 ILCS 710/1 (Security Deposit Return Act)", "rule": "For properties with 5+ units, requires itemized damage statement and estimates/receipts within 30 days (paid receipts within 30 days after) and full deposit return within 45 days; bad-faith violations incur double damages plus fees." },
+        { "citation": "735 ILCS 5/9-209", "rule": "Requires a 5-day written demand for unpaid rent before lease termination and eviction filing." },
+        { "citation": "765 ILCS 742/5 (Residential Tenants' Right to Repair Act)", "rule": "Allows tenants after written notice and a 14-day cure period to repair defects and deduct the lesser of $500 or 50% of one month's rent." },
+        { "citation": "765 ILCS 705/20 & 765 ILCS 750/ (Safe Homes Act)", "rule": "Requires reusable screening report disclosures where applicable and grants domestic/sexual violence survivors early lease termination rights." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Jack Spring, Inc. v. Little", "citation": "50 Ill. 2d 351, 280 N.E.2d 208 (1972)", "holding": "Recognized an implied warranty of habitability in multi-unit residential leases measured by local building codes and permitted breach as a defense in forcible entry and detainer actions." },
+        { "caseName": "Glasoe v. Trinkle", "citation": "107 Ill. 2d 1, 479 N.E.2d 915 (1985)", "holding": "Extended the implied warranty of habitability to all residential leases in Illinois regardless of whether a local municipal building code exists." }
+      ],
+      "draftingTraps": [
+        "Using a generic Illinois lease in Chicago or suburban Cook County without attaching the mandatory RLTO/RTLO summary, deposit escrow/interest disclosures, and 48-hour entry notice triggers strict statutory penalties.",
+        "Accepting partial rent during or after a 5-day notice period can waive the notice unless the notice expressly states that only full payment cures the default (735 ILCS 5/9-209)."
+      ]
+    },
+    "IN": {
+      "summary": "Indiana imposes no statutory cap on residential security deposits and allows 45 days after termination and possession delivery to mail an itemized deduction statement and refund, conditioned on the tenant providing a written forwarding address (Ind. Code § 32-31-3-12). Landlords owe non-waivable statutory habitability duties under Ind. Code Ch. 32-31-8, but unilateral rent withholding and repair-and-deduct are not statutorily authorized—tenants must seek court relief after written notice. Nonpayment requires a 10-day notice to quit, landlords must give reasonable notice before non-emergency entry (Ind. Code § 32-31-5-6), and local rent control is preempted (§ 32-31-1-20).",
+      "keyStatutes": [
+        { "citation": "Ind. Code §§ 32-31-3-12 to 32-31-3-14", "rule": "No deposit cap; mandates itemized deduction list and refund within 45 days of termination and surrender once tenant provides a written forwarding address, or landlord forfeits all deductions." },
+        { "citation": "Ind. Code §§ 32-31-8-4 to 32-31-8-6", "rule": "Imposes non-waivable statutory habitability and essential-system maintenance duties; remedies are judicial (damages, injunctions, fees) after notice rather than unilateral rent withholding." },
+        { "citation": "Ind. Code § 32-31-1-6", "rule": "Requires a 10-day notice to quit for nonpayment of rent unless the lease expressly specifies rent is payable in advance and waives notice." },
+        { "citation": "Ind. Code § 32-31-5-6", "rule": "Requires reasonable notice before non-emergency landlord entry and strictly prohibits self-help lockouts or utility shutoffs." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Breezewood Management Co. v. Maltbie", "citation": "411 N.E.2d 670 (Ind. Ct. App. 1980)", "holding": "Recognized an implied warranty of habitability in Indiana residential leases grounded in local housing codes prior to statutory codification." }
+      ],
+      "draftingTraps": [
+        "Missing the 45-day itemized statement deadline under Ind. Code § 32-31-3-12 completely waives the landlord's right to deduct damages from the deposit and exposes the landlord to full return plus attorney's fees.",
+        "Tenants must be cautioned not to unilaterally withhold rent for repairs in Indiana, as Ind. Code § 32-31-8-6 requires judicial enforcement rather than self-help withholding."
+      ]
+    },
+    "IA": {
+      "summary": "Iowa's Uniform Residential Landlord and Tenant Law (Iowa Code Ch. 562A) caps security deposits at 2 months' rent, requires holding deposits in a separate federally insured account, and mandates itemized return within 30 days of termination and receipt of forwarding instructions (with forfeiture and up to 2 months' rent punitive damages for bad-faith retention). Landlords owe statutory and common-law habitability duties (Mease v. Fox; § 562A.15) and must give at least 24 hours' advance notice before non-emergency entry. Nonpayment requires a 3-day written pay-or-quit notice, and Iowa preempts local rent control (Iowa Code § 364.3(9)).",
+      "keyStatutes": [
+        { "citation": "Iowa Code § 562A.12", "rule": "Caps security deposits at 2 months' rent, mandates separate bank account holding, and requires itemized return within 30 days of termination and forwarding address (forfeiture + up to 2 months' rent punitive damages for bad faith)." },
+        { "citation": "Iowa Code §§ 562A.15 & 562A.21–562A.23", "rule": "Requires code-compliant habitable premises and essential utilities, with tenant remedies including termination, damages, or substitute-service procurement after written notice." },
+        { "citation": "Iowa Code § 562A.19 & § 562A.27(2)", "rule": "Requires at least 24 hours' advance notice for non-emergency entry and a 3-day written pay-or-quit notice for nonpayment of rent." },
+        { "citation": "Iowa Code § 562A.9(4)", "rule": "Caps residential late fees at $12/day (max $60/month) for rent ≤$700, or $20/day (max $100/month) for rent >$700." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Mease v. Fox", "citation": "200 N.W.2d 791 (Iowa 1972)", "holding": "Adopted the implied warranty of habitability in Iowa residential leases, establishing that a tenant's duty to pay rent is dependent on the landlord's maintenance of habitable premises." }
+      ],
+      "draftingTraps": [
+        "Charging late fees exceeding Iowa Code § 562A.9(4)'s strict dollar caps ($12/day up to $60/month for rent ≤$700; $20/day up to $100/month for rent >$700) is unenforceable.",
+        "Commingling security deposits with operating funds violates Iowa Code § 562A.12(2), and failing to account within 30 days forfeits all withholding rights."
+      ]
+    },
+    "KS": {
+      "summary": "Kansas's Residential Landlord and Tenant Act (K.S.A. 58-2540 et seq.) caps security deposits at 1 month's rent for unfurnished units and 1.5 months' rent for furnished units (plus up to 0.5 month's rent as a pet deposit), with return due within 14 days after determining deductions and no later than 30 days after termination, surrender, and demand. Landlords owe non-waivable statutory habitability duties (Steele v. Latimer; K.S.A. 58-2553) and must conduct a joint move-in inventory within 5 days of occupancy (K.S.A. 58-2548). Nonpayment requires a 3-day written notice to pay or quit (plus a separate forcible detainer notice under K.S.A. 61-3803), entry requires reasonable notice, and local rent control is preempted (K.S.A. 12-16,120).",
+      "keyStatutes": [
+        { "citation": "K.S.A. 58-2550", "rule": "Caps deposits at 1 month's rent (unfurnished) or 1.5 months' rent (furnished) plus 0.5 month pet deposit; mandates itemized return within 14 days of determining deductions (max 30 days) with 1.5x penalty for bad-faith withholding." },
+        { "citation": "K.S.A. 58-2548", "rule": "Requires landlord and tenant to jointly inventory the premises within 5 days of initial occupancy, with a signed copy furnished to both parties." },
+        { "citation": "K.S.A. 58-2553 & 58-2557", "rule": "Imposes non-waivable habitability duties and requires reasonable notice for non-emergency landlord entry at reasonable hours." },
+        { "citation": "K.S.A. 58-2564(b) & 61-3803", "rule": "Requires a 3-day (three consecutive 24-hour periods) pay-or-quit notice to terminate the lease, followed by a separate 3-day forcible detainer notice before filing suit." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Steele v. Latimer", "citation": "214 Kan. 329, 521 P.2d 304 (1974)", "holding": "Recognized an implied warranty of habitability in urban residential leases incorporating municipal housing code standards." }
+      ],
+      "draftingTraps": [
+        "Skipping the mandatory 5-day joint move-in inventory under K.S.A. 58-2548 undermines the landlord's ability to substantiate move-out damage deductions.",
+        "Filing an eviction immediately after a K.S.A. 58-2564(b) lease-termination notice without also serving the separate K.S.A. 61-3803 forcible detainer notice risks dismissal."
+      ]
+    },
+    "KY": {
+      "summary": "Kentucky operates a bifurcated residential landlord-tenant system: there is no statewide common-law implied warranty of habitability (Miles v. Shauntee), and URLTA (KRS 383.500–383.715) applies only in the roughly 19 counties and cities that have locally adopted it (including Louisville/Jefferson County and Lexington/Fayette County). In URLTA jurisdictions, landlords owe statutory habitability duties, must give 2 days' (48 hours') notice before entry, must give 7 days' written notice for nonpayment, and must hold security deposits in a separate bank account with signed move-in/move-out damage lists or forfeit all withholding rights. In non-URLTA counties, lease terms largely govern deposit handling, habitability, and notice periods, and Kentucky has no statewide deposit cap or rent control.",
+      "keyStatutes": [
+        { "citation": "KRS 383.580 (URLTA jurisdictions)", "rule": "No deposit cap; requires separate bank account disclosure and comprehensive move-in and move-out damage lists—failure to comply forfeits any right to retain the security deposit." },
+        { "citation": "KRS 383.595 & 383.615 (URLTA jurisdictions)", "rule": "Imposes statutory habitability duties (including heat Oct. 1–May 1) and requires 2 days' (48 hours') advance notice before non-emergency entry." },
+        { "citation": "KRS 383.660(2) & 383.195", "rule": "Requires 7 days' written pay-or-quit notice in URLTA jurisdictions; in non-URLTA counties, lease terms or 1 month's notice for at-will tenancies govern." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Miles v. Shauntee", "citation": "664 S.W.2d 512 (Ky. 1983)", "holding": "Confirmed Kentucky recognizes no common-law implied warranty of habitability and invalidated geographically restricted URLTA enactment, prompting Kentucky's local-option URLTA framework." }
+      ],
+      "draftingTraps": [
+        "Always verify whether the property is inside a URLTA-adopting city/county; omitting the separate bank account disclosure or move-in/move-out damage lists in a URLTA county completely forfeits deposit retention under KRS 383.580(4).",
+        "Using a 24-hour entry notice clause in Louisville, Lexington, or other URLTA jurisdictions violates KRS 383.615's 2-day (48-hour) requirement."
+      ]
+    },
+    "LA": {
+      "summary": "Louisiana residential leasing is governed by the Louisiana Civil Code (Arts. 2668–2729) and Revised Statutes Title 9 rather than common law or URLTA. Landlords owe a legal warranty against vices and defects (La. C.C. arts. 2696–2699) and must return security deposits within 1 month (30 days) of lease termination with an itemized statement, facing $300 or double-damages penalties plus attorney's fees for willful failure (La. R.S. 9:3251–9:3252), with no statutory deposit cap. Nonpayment eviction requires at least 5 days' written notice to vacate—which uniquely may be waived in a written lease under La. C.C.P. art. 4701—and Louisiana has no statutory entry-notice period or rent control.",
+      "keyStatutes": [
+        { "citation": "La. R.S. 9:3251–9:3252", "rule": "No deposit cap; requires itemized return within 1 month (30 days) of lease termination, with willful failure triggering $300 or double the wrongfully withheld amount plus attorney's fees." },
+        { "citation": "La. C.C. arts. 2696–2699 & La. R.S. 9:3221", "rule": "Imposes a civil-law warranty against vices and defects and duty to maintain premises fit for intended use; residential tenants have repair-and-deduct or dissolution remedies after notice." },
+        { "citation": "La. C.C.P. art. 4701 & La. C.C. art. 2728", "rule": "Requires 5 days' written notice to vacate before filing an eviction rule (waivable in a written lease) and 10 days' written notice before month-end to terminate a month-to-month lease." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under La. C.C.P. art. 4701, landlords frequently include an express written waiver of the 5-day notice to vacate—tenants must be alerted to this unique Louisiana waiver risk before signing.",
+        "Terminating a month-to-month tenancy requires only 10 calendar days' written notice prior to the end of the month under La. C.C. art. 2728 unless the lease specifies a longer period."
+      ]
+    },
+    "ME": {
+      "summary": "Maine caps residential security deposits at 2 months' rent (14 M.R.S. § 6032), requires holding deposits in a separate protected account, and mandates itemized return within 30 days for written leases or 21 days for tenancies at will (with forfeiture and double damages plus attorney's fees for wrongful retention). Every residential lease carries an implied warranty of habitability (14 M.R.S. § 6021, including heat ≥68°F), late fees are capped at 4% after a mandatory 15-day grace period (§ 6028), and non-emergency entry requires 24 hours' notice. Nonpayment eviction requires a 7-day Notice to Quit (served only after rent is 7 days overdue), landlords must give 45 days' notice for rent increases (75 days if ≥10%), and Portland enforces local rent control.",
+      "keyStatutes": [
+        { "citation": "14 M.R.S. §§ 6032–6034", "rule": "Caps deposits at 2 months' rent and requires itemized return within 30 days (written lease) or 21 days (tenancy at will), with forfeiture and double damages plus fees for wrongful withholding." },
+        { "citation": "14 M.R.S. § 6021 & § 6025", "rule": "Establishes an implied warranty of habitability (including ≥68°F heat when landlord-supplied) and requires 24 hours' reasonable notice for non-emergency entry." },
+        { "citation": "14 M.R.S. § 6002(1) & § 6028", "rule": "Requires a 7-day written Notice to Quit after rent is 7+ days overdue; caps late fees at 4% of monthly rent and prohibits assessment until rent is 15 days overdue." },
+        { "citation": "14 M.R.S. § 6015", "rule": "Requires 45 days' written notice for residential rent increases, or 75 days' written notice if the increase is 10% or more." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Charging a late fee before rent is 15 days late—or exceeding 4% of monthly rent—violates 14 M.R.S. § 6028 and must be disclosed in writing at lease inception.",
+        "Using a 30-day rent-increase notice clause in a month-to-month lease violates 14 M.R.S. § 6015 (which mandates 45 days, or 75 days for ≥10% increases)."
+      ]
+    },
+    "MD": {
+      "summary": "Maryland's Renters' Rights and Stabilization Act (eff. Oct. 1, 2024) reduced the residential security deposit cap to 1 month's rent (with a narrow 2-month utility-assistance exception) and requires itemized return with statutory interest within 45 days (Md. Code, Real Prop. § 8-203). Landlords must give 10 days' written notice of intent to file before initiating a Failure to Pay Rent complaint (§ 8-401), cap late fees at 5% (§ 8-208), and offer tenants a move-in inspection list and pre-move-out inspection upon written request. Maryland enforces statutory habitability and rent-escrow remedies (§ 8-211), requires acceptance of portable screening reports (§ 8-218), and has local rent stabilization in Montgomery County, Prince George's County, and Takoma Park.",
+      "keyStatutes": [
+        { "citation": "Md. Code, Real Prop. § 8-203", "rule": "Caps security deposits at 1 month's rent (for leases signed on/after Oct. 1, 2024), requires escrow with statutory interest, move-in/move-out inspection rights, and itemized return within 45 days (treble damages for wrongful withholding)." },
+        { "citation": "Md. Code, Real Prop. § 8-401", "rule": "Requires 10 days' written notice of intent to file before submitting a Failure to Pay Rent complaint in District Court, plus at least 6 days' notice before executing a Warrant of Restitution." },
+        { "citation": "Md. Code, Real Prop. § 8-211 & § 8-208", "rule": "Imposes statutory habitability duties enforceable via rent escrow, caps late fees at 5% of monthly rent, and voids lease clauses waiving tenant statutory rights or jury trials." },
+        { "citation": "Md. Code, Real Prop. § 8-218", "rule": "Regulates tenant screening fees (capped at $25 for landlords with 5+ units unless actual cost) and requires acceptance of portable reusable tenant screening reports." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Benik v. Hatcher", "citation": "358 Md. 507, 750 A.2d 10 (2000)", "holding": "Held that residential landlords are presumed to know municipal housing code requirements (such as lead-paint safety) at lease inception and may be liable under the Consumer Protection Act for leasing noncompliant dwellings." }
+      ],
+      "draftingTraps": [
+        "Collecting a 2-month security deposit on a lease executed on or after October 1, 2024 violates amended Md. Code, Real Prop. § 8-203 unless the narrow utility-assistance exception applies.",
+        "Omitting the mandatory security deposit receipt disclosures (including the tenant's right to inspect the unit at move-in and move-out) exposes the landlord to statutory penalties under § 8-203(c)."
+      ]
+    },
+    "MA": {
+      "summary": "Massachusetts enforces one of the strictest residential security deposit statutes in the United States (M.G.L. c. 186, § 15B): landlords may only collect first month's rent, last month's rent, a 1-month security deposit, and lock/key costs—banning application fees, pet deposits, and nonrefundable fees—and any technical violation of the Massachusetts escrow account, 10-day Statement of Condition, annual interest, or 30-day sworn itemization rules triggers mandatory treble damages plus attorney's fees (Mellor v. Berman). Residential leases carry a non-waivable implied warranty of habitability tied to the State Sanitary Code (Boston Housing Authority v. Hemingway), and late fees cannot be assessed until rent is 30 days overdue. Nonpayment requires a 14-day Notice to Quit accompanied by the mandatory state accompanying form (§ 31).",
+      "keyStatutes": [
+        { "citation": "M.G.L. c. 186, § 15B", "rule": "Strictly limits upfront charges (banning application/pet fees), caps deposits at 1 month's rent in a separate MA interest-bearing account, mandates a 12pt bold Statement of Condition within 10 days, prohibits late fees until 30 days overdue, and requires sworn itemization under pains and penalties of perjury within 30 days (mandatory treble damages)." },
+        { "citation": "M.G.L. c. 186, §§ 11–12 & § 31", "rule": "Requires a 14-day written Notice to Quit for nonpayment accompanied by the mandatory state Notice to Quit Accompanying Form, with statutory cure rights." },
+        { "citation": "M.G.L. c. 239, § 8A & M.G.L. c. 111, § 127L", "rule": "Authorizes rent withholding, counterclaims, and repair-and-deduct (up to 4 months' rent) for State Sanitary Code violations." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Boston Housing Authority v. Hemingway", "citation": "363 Mass. 184, 293 N.E.2d 831 (1973)", "holding": "Established a non-waivable implied warranty of habitability in Massachusetts residential leases and made the tenant's obligation to pay rent dependent on the landlord's maintenance of habitable premises." },
+        { "caseName": "Mellor v. Berman", "citation": "390 Mass. 275, 454 N.E.2d 907 (1983)", "holding": "Held that treble damages under M.G.L. c. 186, § 15B(7) are mandatory for failure to return a security deposit or comply with statutory escrow/accounting rules, regardless of the landlord's good faith." }
+      ],
+      "draftingTraps": [
+        "Charging a landlord application fee, pet deposit, or late fee before 30 days overdue—or omitting the 'pains and penalties of perjury' jurat on a deposit deduction letter—triggers strict liability and mandatory treble damages under M.G.L. c. 186, § 15B.",
+        "Omitting the mandatory M.G.L. c. 186, § 31 Accompanying Form with a 14-day Notice to Quit invalidates the eviction notice."
+      ]
+    },
+    "MI": {
+      "summary": "Michigan's Landlord and Tenant Relationships Act (MCL § 554.601 et seq.) caps residential security deposits at 1.5 months' rent, requires bank escrow or surety bond disclosure within 14 days, and mandates move-in/move-out inventory checklists plus a 30-day itemized damages notice containing mandatory 12-point boldface tenant-response text (tenants must provide a forwarding address within 4 days of move-out). Landlords owe statutory habitability covenants under MCL § 554.139 (non-waivable in leases under 1 year), and the Truth in Renting Act (MCL § 554.631 et seq.) bans over a dozen abusive lease clauses and requires a statutory notice statement in every lease. Nonpayment requires a 7-day written demand for possession, and local rent control is preempted (MCL § 123.411).",
+      "keyStatutes": [
+        { "citation": "MCL §§ 554.602–554.613", "rule": "Caps deposits at 1.5 months' rent, mandates inventory checklists and 14-day bank disclosure, requires a 30-day itemized damages list with 12pt boldface 7-day response warning, and requires suing within 45 days if the tenant disputes deductions." },
+        { "citation": "MCL § 554.139", "rule": "Establishes statutory covenants of habitability and reasonable repair (non-waivable in leases of less than 1 year)." },
+        { "citation": "MCL § 554.633 & § 554.634 (Truth in Renting Act)", "rule": "Prohibits unlawful lease clauses (waivers of habitability, self-help, confession of judgment) and mandates a 12-point statutory Truth in Renting notice in every residential lease." },
+        { "citation": "MCL § 600.5714(1)(a)", "rule": "Requires a 7-day written demand for possession for nonpayment of rent before filing summary eviction proceedings." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Rome v. Walker", "citation": "38 Mich. App. 458, 196 N.W.2d 850 (1972)", "holding": "Held that a landlord's breach of the statutory covenants of habitability under MCL § 554.139 may be raised as a defense in summary eviction proceedings." }
+      ],
+      "draftingTraps": [
+        "Omitting the mandatory 12-point Truth in Renting Act notice in a lease (MCL § 554.634) or the mandatory 12-point boldface 7-day response warning in a security deposit itemization letter (MCL § 554.609) violates Michigan statute.",
+        "If a tenant timely disputes deposit deductions within 7 days, the landlord must file suit within 45 days of move-out to retain the disputed amount or forfeit it (MCL § 554.613)."
+      ]
+    },
+    "MN": {
+      "summary": "Minnesota's Chapter 504B imposes no statewide security deposit cap (though St. Paul restricts deposits), mandates 1% annual simple interest, and requires itemized return within 21 days of termination and forwarding address receipt, with bad-faith retention incurring a matching penalty plus up to $500 punitive damages. Recent Minnesota reforms require a mandatory 14-day pre-filing written notice with statutory financial/legal-aid disclosures for nonpayment evictions (failure requires dismissal and expungement under § 504B.321, subd. 1a), at least 24 hours' advance notice for non-emergency entry (§ 504B.211), a minimum 68°F heating standard Oct.–Apr. (§ 504B.161), and full disclosure of all non-optional 'junk fees' on the first page of the lease (§ 504B.120).",
+      "keyStatutes": [
+        { "citation": "Minn. Stat. § 504B.178", "rule": "No statewide deposit cap; mandates 1% annual simple interest and itemized return within 21 days of termination and forwarding address (matching penalty + up to $500 punitive damages for bad faith)." },
+        { "citation": "Minn. Stat. § 504B.321, subd. 1a", "rule": "Requires a mandatory 14-day pre-filing written nonpayment notice itemizing amounts due and statutory legal/financial assistance disclosures; omission requires dismissal and eviction expungement." },
+        { "citation": "Minn. Stat. § 504B.161 & § 504B.211", "rule": "Imposes non-waivable habitability covenants (including 68°F minimum heat Oct. 1–Apr. 30) and requires at least 24 hours' advance notice for non-emergency entry between 8:00 AM and 8:00 PM." },
+        { "citation": "Minn. Stat. § 504B.120 & § 504B.177", "rule": "Requires upfront disclosure of all mandatory non-optional fees on the first page of the lease and caps late fees at 8% of overdue rent." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Fritz v. Warthen", "citation": "298 Minn. 54, 213 N.W.2d 339 (1973)", "holding": "Held that statutory covenants of habitability and the tenant's obligation to pay rent are mutually dependent, allowing breach to be asserted as a defense in unlawful detainer actions." }
+      ],
+      "draftingTraps": [
+        "Filing a nonpayment eviction without serving and attaching the 14-day notice containing exact statutory legal/financial-aid text triggers mandatory dismissal and expungement under Minn. Stat. § 504B.321, subd. 1a.",
+        "Hiding mandatory monthly fees (such as trash, billing, or amenity fees) outside the first page of the lease violates Minn. Stat. § 504B.120."
+      ]
+    },
+    "MS": {
+      "summary": "Mississippi's Residential Landlord and Tenant Act (Miss. Code Ann. § 89-8-1 et seq.) imposes no statutory cap on security deposits and allows 45 days after termination, surrender, and tenant demand to return the deposit with an itemized written statement (bad-faith retention carries up to $200 in statutory damages plus actual damages). Landlords must comply with health/safety codes and keep premises habitable (§ 89-8-23), with tenants permitted minor repair-and-deduct remedies up to 1 month's rent after 30 days' notice (§ 89-8-15). Nonpayment requires a 3-day written pay-or-quit notice (§ 89-8-13(5)), and Mississippi has no statutory entry-notice period or rent control.",
+      "keyStatutes": [
+        { "citation": "Miss. Code Ann. § 89-8-21", "rule": "No deposit cap; requires itemized return within 45 days after termination, surrender, and tenant demand, with up to $200 statutory damages plus actual damages for bad-faith retention." },
+        { "citation": "Miss. Code Ann. § 89-8-23 & § 89-8-15", "rule": "Requires code-compliant habitable premises; authorizes minor repair-and-deduct (up to 1 month's rent) after written notice and 30 days without repair when tenant is current on rent." },
+        { "citation": "Miss. Code Ann. § 89-8-13(5)", "rule": "Requires a 3-day written notice to pay rent or vacate before filing a residential eviction for nonpayment." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Because Mississippi has no statutory advance notice rule for landlord entry, leases must explicitly define reasonable entry notice (e.g., 24 hours) and permitted daytime hours.",
+        "Residential nonpayment notices must cite the 3-day residential cure rule under Miss. Code Ann. § 89-8-13(5) rather than commercial/general removal statutes (§ 89-7-27)."
+      ]
+    },
+    "MO": {
+      "summary": "Missouri caps residential security deposits at 2 months' rent (RSMo § 535.300) and requires itemized return within 30 days of tenancy termination, with wrongful withholding exposing landlords to up to double damages. Missouri recognizes an implied warranty of habitability (Detling v. Edelbrock), while statutory repair-and-deduct (RSMo § 441.234) is strictly limited to tenants residing 6+ consecutive months who are current on rent after 14 days' written notice of a code violation. Uniquely, Missouri requires a rent demand before filing a Rent and Possession action but imposes no statutory multi-day waiting period unless required by the lease (RSMo §§ 535.020, 535.060), and tenants retain a pay-and-stay right prior to judgment; Missouri has no statutory entry-notice period and preempts local rent control (RSMo § 441.043).",
+      "keyStatutes": [
+        { "citation": "RSMo § 535.300", "rule": "Caps security deposits at 2 months' rent and requires itemized return within 30 days of tenancy termination, with liability up to twice the amount wrongfully withheld." },
+        { "citation": "RSMo §§ 535.020, 535.060 & 535.160", "rule": "Requires a demand for rent before filing a Rent and Possession action (no statutory multi-day waiting period unless in lease) and gives tenants a right to pay and stay prior to judgment." },
+        { "citation": "RSMo § 441.234", "rule": "Permits repair-and-deduct (greater of $300 or half a month's rent, max 1 month's rent) only for tenants residing 6+ consecutive months who are current on rent after 14 days' written notice of a code violation." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Detling v. Edelbrock", "citation": "671 S.W.2d 265 (Mo. 1984)", "holding": "Formally adopted the implied warranty of habitability in Missouri residential leases as both an affirmative defense and an independent basis for tenant damages." }
+      ],
+      "draftingTraps": [
+        "RSMo § 535.300(4) expressly permits landlords to deduct carpet cleaning costs only if the lease contains a specific provision authorizing carpet cleaning deductions and the landlord provides a receipt for the actual cost.",
+        "Landlords must give tenants reasonable written notice of the date and time of the move-out inspection under RSMo § 535.300(5) so the tenant has the right to attend."
+      ]
+    },
+    "MT": {
+      "summary": "Montana's Residential Landlord and Tenant Act (MCA Title 70, Ch. 24–25) imposes no statutory cap on security deposits, but treats any upfront cleaning or damage fee—even if labeled nonrefundable—as part of the security deposit. Deposits must be returned within 10 days if no deductions are taken, or within 30 days with a written itemized list (and landlords must give tenants a 24-hour notice and opportunity to cure cleaning deficiencies before deducting cleaning charges under MCA § 70-25-201(3)). Landlords owe statutory habitability duties (MCA § 70-24-303), must provide 24 hours' notice before non-emergency entry, and must serve a 3-day written pay-or-quit notice for nonpayment; local rent control is preempted (MCA § 7-1-111).",
+      "keyStatutes": [
+        { "citation": "MCA §§ 70-25-201 to 70-25-206", "rule": "No deposit cap; requires return within 10 days if no deductions or 30 days with written itemization, requires move-in condition statements, and mandates a 24-hour written notice to cure cleaning issues before deducting cleaning costs." },
+        { "citation": "MCA § 70-24-303 & § 70-24-406", "rule": "Imposes statutory habitability duties and allows tenant lease termination or repair-and-deduct (up to 1 month's rent) after 14 days' written notice of material health/safety breaches." },
+        { "citation": "MCA § 70-24-312 & § 70-24-422(2)", "rule": "Requires at least 24 hours' notice before non-emergency landlord entry and a 3-day written pay-or-quit notice for nonpayment of rent." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Deducting cleaning charges from a security deposit without first giving the tenant written notice of specific cleaning deficiencies and 24 hours to complete the cleaning violates MCA § 70-25-201(3).",
+        "Labeling a pet or cleaning deposit 'nonrefundable' is ineffective in Montana, as MCA Title 70, Ch. 25 treats upfront damage/cleaning deposits as refundable security deposits."
+      ]
+    },
+    "NE": {
+      "summary": "Nebraska's Uniform Residential Landlord and Tenant Act (Neb. Rev. Stat. § 76-1401 et seq.) caps security deposits at 1 month's periodic rent (plus up to 0.25 month's rent as a pet deposit) and requires itemized return within 14 days after termination and delivery of forwarding instructions. Landlords owe statutory habitability duties (§ 76-1419) and must give 24 hours' advance notice before non-emergency entry (§ 76-1423); Nebraska has no general repair-and-deduct statute, limiting self-help deductions to essential services (heat, water, hot water) after notice (§ 76-1427). Nonpayment requires a 7-day written notice to pay rent or terminate (§ 76-1431(2)), and there is no statewide rent control or just-cause eviction mandate.",
+      "keyStatutes": [
+        { "citation": "Neb. Rev. Stat. § 76-1416", "rule": "Caps security deposits at 1 month's rent plus up to 0.25 month's rent as a pet deposit, and mandates itemized return within 14 days of termination and receipt of forwarding instructions." },
+        { "citation": "Neb. Rev. Stat. § 76-1419 & § 76-1427", "rule": "Imposes statutory habitability duties and authorizes essential-services procurement/deduction after written notice (no general repair-and-deduct for non-essential defects)." },
+        { "citation": "Neb. Rev. Stat. § 76-1423 & § 76-1431(2)", "rule": "Requires at least 24 hours' advance notice for non-emergency entry and a 7-day written notice to pay rent before lease termination." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Charging a pet deposit exceeding 0.25 month's rent (25% of one month's rent) violates Neb. Rev. Stat. § 76-1416(1).",
+        "Defaulting to a 30-day deposit return window violates Nebraska's strict 14-day statutory return deadline (§ 76-1416(2))."
+      ]
+    },
+    "NV": {
+      "summary": "Nevada's Residential Landlord and Tenant Act (NRS Ch. 118A) permits security deposits up to 3 months' periodic rent (including cash, advance rent equivalents, or surety bonds; only a reasonable cleaning fee may be designated nonrefundable) and requires itemized return within 30 days of tenancy termination. Landlords must maintain habitable premises (NRS 118A.290), with 14 days to cure general defects and 48 hours (excluding weekends/holidays) to restore essential services, and must give 24 hours' advance notice before non-emergency entry. Nonpayment proceeds under Nevada's unique 7-judicial-day summary eviction notice (NRS 40.253), late fees are capped at 5% after a 3-day grace period for monthly leases (NRS 118A.210), and there is no rent control.",
+      "keyStatutes": [
+        { "citation": "NRS 118A.242", "rule": "Caps security deposits (including surety bonds) at 3 months' rent, allows only a reasonable nonrefundable cleaning charge if specified in writing, and mandates itemized return within 30 days." },
+        { "citation": "NRS 40.253", "rule": "Requires a 7-judicial-day Notice to Pay Rent or Quit (excluding weekends and court holidays) under Nevada's summary eviction procedure." },
+        { "citation": "NRS 118A.290, 118A.355 & 118A.380", "rule": "Establishes statutory habitability duties with 14-day general cure periods and 48-hour essential-service restoration deadlines." },
+        { "citation": "NRS 118A.210 & 118A.330", "rule": "Caps late fees at 5% of periodic rent (after a 3-day grace period for monthly tenancies) and requires 24 hours' advance notice for non-emergency entry." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Paullin v. Sutton", "citation": "102 Nev. 421, 724 P.2d 749 (1986)", "holding": "Interpreted residential landlord habitability duties and tenant statutory remedies under Nevada's Residential Landlord and Tenant Act (NRS Ch. 118A)." }
+      ],
+      "draftingTraps": [
+        "Charging a nonrefundable pet fee or administrative fee violates NRS 118A.242, which permits only a reasonable nonrefundable cleaning charge.",
+        "Landlords must ensure written leases include all mandatory NRS 118A.200 disclosures (including emergency contact, nuisance/flag-display notices, and foreclosure status) and cannot charge late fees before 3 days overdue."
+      ]
+    },
+    "NH": {
+      "summary": "New Hampshire caps residential security deposits at 1 month's rent or $100 (whichever is greater) for non-exempt landlords (RSA 540-A:6), requires holding deposits in a New Hampshire bank account with interest for tenancies of 1 year or more, and mandates itemized return with satisfactory evidence of repairs within 30 days. Landlords owe an implied warranty of habitability (Kline v. Burns; minimum housing standards under RSA 48-A:14 including ≥65°F heat) and may not enter without tenant consent except in emergencies (RSA 540-A:3, IV). Uniquely, New Hampshire enforces statutory good-cause eviction protections for most non-owner-occupied residential tenancies under RSA 540:2, requiring a 7-day Demand for Rent and Eviction Notice with statutory cure rights for nonpayment.",
+      "keyStatutes": [
+        { "citation": "RSA 540-A:5 to 540-A:8", "rule": "Caps security deposits at 1 month's rent (exempting owner-occupied ≤5-unit buildings unless tenant is 60+), requires NH bank escrow with interest after 1 year, and mandates 30-day itemized return with repair evidence." },
+        { "citation": "RSA 540:2, 540:3 & 540:9", "rule": "Requires good cause for evictions in covered residential properties and mandates a 7-day written Demand for Rent and Eviction Notice with right to cure by paying arrears, costs, and $15 liquidated damages." },
+        { "citation": "RSA 48-A:14 & RSA 540-A:3", "rule": "Establishes minimum housing standards (including ≥65°F heat), prohibits self-help evictions/utility shutoffs, and prohibits non-emergency landlord entry without tenant permission." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Kline v. Burns", "citation": "111 N.H. 87, 276 A.2d 248 (1971)", "holding": "Adopted the implied warranty of habitability in New Hampshire residential leases and authorized rent abatement for material housing-code violations." }
+      ],
+      "draftingTraps": [
+        "Drafting a standard 'no-cause 30-day termination' clause for a covered non-owner-occupied unit conflicts with RSA 540:2's good-cause eviction requirement.",
+        "Entering a tenant's unit after unilateral 24-hour notice without tenant consent (absent an emergency) can violate RSA 540-A:3, IV; landlords must obtain permission or a court order."
+      ]
+    },
+    "NJ": {
+      "summary": "New Jersey enforces among the nation's strongest tenant protections via the Anti-Eviction Act (N.J.S.A. 2A:18-61.1), which prohibits no-cause eviction or non-renewal for virtually all residential properties (except owner-occupied 2-to-3-unit buildings). Security deposits are capped at 1.5 months' rent (annual increases capped at 10%), must be held in a New Jersey interest-bearing account with 30-day bank notice, and must be returned within 30 days (5 business days after fire/flood displacement) with double-damages penalties. New Jersey recognizes a strong implied warranty of habitability (Marini v. Ireland) and landlord duty to mitigate (Sommer v. Kridel); no pre-suit notice is required for straight nonpayment (though habitual late payment requires a Notice to Cease and 1-month notice), and the Fair Chance in Housing Act bans criminal screening before a conditional offer.",
+      "keyStatutes": [
+        { "citation": "N.J.S.A. 2A:18-61.1 & 2A:18-61.2 (Anti-Eviction Act)", "rule": "Mandates statutory good cause for eviction or lease non-renewal in covered residential properties; straight nonpayment requires no pre-suit notice, while habitual late payment requires a Notice to Cease and 1-month Notice to Quit." },
+        { "citation": "N.J.S.A. 46:8-19 to 46:8-21.2 (Rent Security Deposit Act)", "rule": "Caps deposits at 1.5 months' rent, requires NJ interest-bearing bank disclosure within 30 days, and mandates itemized return within 30 days with double damages plus attorney's fees for wrongful withholding." },
+        { "citation": "N.J.S.A. 46:8-52 et seq. (Fair Chance in Housing Act)", "rule": "Prohibits landlords from inquiring about or running criminal background checks on initial rental applications prior to making a conditional housing offer." },
+        { "citation": "N.J.A.C. 5:10-5.1(c)", "rule": "Requires at least 1 day's (24 hours') notice for non-emergency inspections or repairs in covered multiple dwellings." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Marini v. Ireland", "citation": "56 N.J. 130, 265 A.2d 526 (1970)", "holding": "Established the implied warranty of habitability in New Jersey residential leases and authorized tenants to repair vital facility defects and deduct reasonable costs from rent." },
+        { "caseName": "Sommer v. Kridel", "citation": "74 N.J. 446, 378 A.2d 767 (1977)", "holding": "Held that residential landlords have an affirmative duty to mitigate damages by making reasonable efforts to re-let the premises after a tenant abandons the lease." }
+      ],
+      "draftingTraps": [
+        "Including criminal-history questions or running background checks on an initial rental application before extending a conditional offer violates New Jersey's Fair Chance in Housing Act (N.J.S.A. 46:8-52).",
+        "Failing to provide the 30-day written bank/escrow notice allows the tenant to apply the security deposit directly toward rent (N.J.S.A. 46:8-19(c)), and fixed-term leases cannot be non-renewed without statutory good cause."
+      ]
+    },
+    "NM": {
+      "summary": "New Mexico's Uniform Owner-Resident Relations Act (NMSA 1978, § 47-8-1 et seq.) caps security deposits at 1 month's rent for leases under 1 year (including month-to-month), while leases of 1 year or longer have no dollar cap but require annual interest on deposits exceeding 1 month's rent; itemized return is due within 30 days. New Mexico has no common-law implied warranty of habitability—owner maintenance duties are governed strictly by statute (§ 47-8-20)—and late fees are capped at 10% of total rent (§ 47-8-15(D)). Nonpayment requires a 3-day written pay-or-quit notice, non-emergency entry requires 24 hours' written notice (§ 47-8-24), and local rent control is preempted (§ 47-8A-1).",
+      "keyStatutes": [
+        { "citation": "NMSA 1978, § 47-8-18", "rule": "Caps deposits at 1 month's rent for leases <1 year (no cap for ≥1 year, but requires annual interest if >1 month) and mandates itemized return within 30 days of termination or departure." },
+        { "citation": "NMSA 1978, § 47-8-20 & § 47-8-24", "rule": "Sets statutory owner habitability/maintenance duties (replacing common-law implied warranty) and mandates at least 24 hours' written notice before non-emergency entry." },
+        { "citation": "NMSA 1978, § 47-8-33(D) & § 47-8-15(D)", "rule": "Requires a 3-day written pay-or-quit notice for nonpayment and caps residential late fees at 10% of total rent for the period." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Charging more than 1 month's rent as a security deposit on a month-to-month lease—or failing to pay annual passbook-rate interest on a >1-month deposit for a 1-year lease—violates NMSA 1978, § 47-8-18(A).",
+        "Missing the 30-day itemized statement deadline forfeits the owner's right to withhold any portion of the deposit and triggers statutory civil penalties up to $250 plus attorney's fees."
+      ]
+    },
+    "NY": {
+      "summary": "New York's Housing Stability and Tenant Protection Act of 2019 (HSTPA) and 2024 Good Cause Eviction Law (RPL Art. 6-A, mandatory in NYC and opt-in statewide) create one of the most heavily regulated residential leasing markets in the country. Security deposits are capped at 1 month's rent statewide (GOL § 7-108) with a strict 14-day itemized return deadline (missing it forfeits all deductions, with up to 2x punitive damages for willful violations), application fees are capped at $20 (waived for recent portable reports), and late fees are capped at the lesser of $50 or 5% after a 5-day grace period (RPL § 238-a). Residential leases carry a non-waivable statutory warranty of habitability (RPL § 235-b; Park West Management), landlords have a statutory duty to mitigate (RPL § 227-e), nonpayment requires a 14-day written rent demand (RPAPL § 711(2)), and rent increases >5% or non-renewals require 30/60/90 days' notice based on tenancy length (RPL § 226-c).",
+      "keyStatutes": [
+        { "citation": "N.Y. GOL §§ 7-103, 7-107 & 7-108", "rule": "Caps residential security deposits at 1 month's rent statewide, mandates pre-move-out inspection notice, and requires itemized return within 14 days of vacating (forfeiture if missed; up to 2x punitive damages for willful violations)." },
+        { "citation": "N.Y. RPL §§ 235-b, 226-c, 227-e & 238-a", "rule": "Establishes non-waivable warranty of habitability, 30/60/90-day notice for non-renewals or >5% rent increases, statutory landlord duty to mitigate, $20 application-fee cap, and $50/5% late-fee cap after a 5-day grace period." },
+        { "citation": "N.Y. RPAPL § 711(2) & N.Y. RPL Art. 6-A (Good Cause Eviction)", "rule": "Requires a 14-day written rent demand before filing a nonpayment proceeding and imposes Good Cause Eviction protections and mandatory lease notices in NYC and opt-in municipalities." },
+        { "citation": "N.Y. RPL §§ 226-b, 231-b & 235-f", "rule": "Grants tenants in 4+ unit buildings a statutory right to sublease (reasonable consent), protects the right to one additional roommate, and mandates residential flood-risk disclosures." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Park West Management Corp. v. Mitchell", "citation": "47 N.Y.2d 316, 391 N.E.2d 1288 (1979)", "holding": "Held that New York's statutory implied warranty of habitability (RPL § 235-b) is non-waivable and entitles tenants to rent abatement whenever conditions render premises unfit, even due to third-party strikes." }
+      ],
+      "draftingTraps": [
+        "Missing the 14-day post-vacate itemized deposit return deadline under GOL § 7-108(1-a)(e) automatically forfeits the landlord's right to keep any portion of the security deposit.",
+        "Omitting the mandatory Good Cause Eviction notice (RPL § 231-c) or Flood Risk disclosure (RPL § 231-b), or attempting to prohibit a single roommate (void under RPL § 235-f), creates immediate statutory defects."
+      ]
+    },
+    "NC": {
+      "summary": "North Carolina's Tenant Security Deposit Act (N.C.G.S. § 42-50 et seq.) caps deposits at 2 weeks' rent (week-to-week), 1.5 months' rent (month-to-month), or 2 months' rent (longer terms), requires trust-account deposit with 30-day bank notice, and mandates itemized return within 30 days (extendable to 60 days with a 30-day interim accounting). Landlords owe non-waivable statutory habitability duties under the Residential Rental Agreements Act (N.C.G.S. § 42-42; Miller v. C.W. Myers Trading Post), late fees are capped at the greater of $15 or 5% after a 5-day grace period (§ 42-46), and nonpayment requires a 10-day rent demand unless otherwise specified in the lease (§ 42-3). North Carolina has no statutory entry-notice period and preempts local rent control (§ 42-14.1).",
+      "keyStatutes": [
+        { "citation": "N.C.G.S. §§ 42-50 to 42-55", "rule": "Caps deposits at 2 weeks (week-to-week), 1.5 months (month-to-month), or 2 months (longer leases), mandates trust-account bank notice within 30 days, and requires 30-day itemized return (60 days with 30-day interim accounting)." },
+        { "citation": "N.C.G.S. § 42-42", "rule": "Establishes non-waivable landlord habitability duties covering housing codes, plumbing, heating, provided AC, and smoke/CO alarms." },
+        { "citation": "N.C.G.S. § 42-3 & § 42-46", "rule": "Requires a 10-day rent demand before forfeiture (unless lease specifies otherwise), caps late fees at greater of $15 or 5% after a 5-day grace period, and strictly limits eviction-related administrative fees." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Miller v. C.W. Myers Trading Post, Inc.", "citation": "85 N.C. App. 362, 355 S.E.2d 189 (1987)", "holding": "Held that a landlord's breach of the Residential Rental Agreements Act (N.C.G.S. § 42-42) entitles tenants to rent abatement measured by the difference between warranted and actual fair rental value." }
+      ],
+      "draftingTraps": [
+        "Charging a 2-month security deposit on a month-to-month lease violates N.C.G.S. § 42-51(b)'s 1.5-month cap for month-to-month tenancies.",
+        "Assessing out-of-pocket eviction administrative fees beyond the strict statutory limits in N.C.G.S. § 42-46(e)–(h) exposes landlords to unfair trade practice and fee-forfeiture liability."
+      ]
+    },
+    "ND": {
+      "summary": "North Dakota caps residential security deposits at 1 month's rent (up to 2 months if the tenant has a felony conviction or prior rental judgment), allows a separate pet deposit up to the greater of $2,500 or 2 months' rent, and mandates itemized return within 30 days with accrued interest for tenancies of 9 months or longer (N.D.C.C. § 47-16-07.1). Landlords must maintain fit, habitable premises and essential utilities (§ 47-16-13.1), allowing tenants to repair-and-deduct or vacate after notice (but not unilaterally withhold rent). Nonpayment requires a 3-day Notice of Intention to Evict after rent is 3 days past due (§§ 47-32-01, 47-32-02), non-emergency entry requires reasonable notice (§ 47-16-07.3), and there is no rent control.",
+      "keyStatutes": [
+        { "citation": "N.D.C.C. § 47-16-07.1", "rule": "Caps deposits at 1 month's rent (2 months for felony/prior judgment), caps pet deposits at greater of $2,500 or 2 months' rent, and requires itemized return within 30 days with interest for tenancies ≥9 months." },
+        { "citation": "N.D.C.C. §§ 47-16-13 & 47-16-13.1", "rule": "Requires habitable premises and essential utilities; authorizes repair-and-deduct or lease termination after notice and reasonable cure time, but not unilateral rent withholding." },
+        { "citation": "N.D.C.C. §§ 47-32-01 to 47-32-02 & § 47-16-07.3", "rule": "Authorizes a 3-day Notice of Intention to Evict after rent is 3 days past due and requires reasonable notice for non-emergency landlord entry." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Failing to provide a written move-in statement describing the condition of the premises signed by both landlord and tenant violates N.D.C.C. § 47-16-07.2.",
+        "Mutual lease termination releases intending to waive unknown claims must comply with N.D.C.C. § 9-13-02, which excludes unknown claims unless expressly waived."
+      ]
+    },
+    "OH": {
+      "summary": "Ohio's Landlord-Tenant Act (Ohio Rev. Code Ch. 5321) imposes no statutory cap on security deposits, but requires 5% annual interest on any deposit amount exceeding the greater of $50 or 1 month's rent for tenancies lasting 6+ months, and mandates itemized return within 30 days (provided the tenant gave a written forwarding address), with double damages plus attorney's fees for wrongful withholding. Landlords owe statutory habitability duties under § 5321.04 (violation is negligence per se under Shroades v. Rental Homes), enforceable via court rent escrow (§ 5321.07) only if the tenant is current on rent. Nonpayment requires a 3-day Notice to Leave the Premises containing exact conspicuous statutory warning text (ORC § 1923.04), entry requires 24 hours' reasonable notice (§ 5321.04(A)(8)), and local rent control is preempted (ORC § 5321.20).",
+      "keyStatutes": [
+        { "citation": "Ohio Rev. Code § 5321.16", "rule": "No deposit cap; mandates 5% annual interest on amounts exceeding max($50, 1 month's rent) for tenancies ≥6 months, and requires itemized return within 30 days (double damages + fees for wrongful withholding)." },
+        { "citation": "Ohio Rev. Code § 5321.04 & § 5321.07", "rule": "Imposes statutory habitability duties, requires 24 hours' reasonable notice for non-emergency entry, and provides court rent-escrow remedies after written notice (up to 30 days) for tenants current on rent." },
+        { "citation": "Ohio Rev. Code § 1923.04", "rule": "Requires a 3-day written Notice to Leave the Premises printed or written with mandatory conspicuous statutory warning language before filing forcible entry and detainer." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Shroades v. Rental Homes, Inc.", "citation": "68 Ohio St. 2d 20, 427 N.E.2d 774 (1981)", "holding": "Held that a residential landlord's violation of statutory habitability duties under Ohio Rev. Code § 5321.04 constitutes negligence per se in tenant personal-injury actions." }
+      ],
+      "draftingTraps": [
+        "Omitting the exact statutory warning paragraph in conspicuous type required by Ohio Rev. Code § 1923.04(A) ('You are being asked to leave the premises...') deprives the court of jurisdiction in an eviction action.",
+        "Landlords holding deposits above 1 month's rent for 6+ months frequently overlook the mandatory 5% annual interest payment on the excess under ORC § 5321.16(A)."
+      ]
+    },
+    "OK": {
+      "summary": "Oklahoma's Residential Landlord and Tenant Act (41 O.S. § 101 et seq.) imposes no cap on security deposits, requires holding deposits in a federally insured Oklahoma escrow account, and mandates itemized return within 45 days after termination, delivery of possession, and written tenant demand (unclaimed deposits revert to the landlord after 6 months). Landlords owe statutory habitability duties (41 O.S. § 118), with tenants authorized to repair-and-deduct up to 1 month's rent after 14 days' written notice of material health/safety noncompliance (§ 121). Nonpayment requires a 5-day pay-or-quit notice (§ 131(B)), non-emergency entry requires 1 day's (24 hours') notice (§ 128), and there is no rent control.",
+      "keyStatutes": [
+        { "citation": "41 O.S. § 115", "rule": "No deposit cap; requires Oklahoma escrow account holding and itemized return within 45 days of termination, surrender, and written tenant demand (unclaimed balances revert after 6 months)." },
+        { "citation": "41 O.S. §§ 118 & 121", "rule": "Mandates code-compliant habitable premises and essential utilities; authorizes repair-and-deduct up to 1 month's rent after 14 days' written notice of health/safety breaches." },
+        { "citation": "41 O.S. § 128 & § 131(B)", "rule": "Requires at least 1 day's (24 hours') advance notice for non-emergency entry and a 5-day written pay-or-quit notice for nonpayment of rent." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Commingling security deposits with landlord personal funds violates 41 O.S. § 115(A) and is a statutory misdemeanor under Oklahoma law.",
+        "Landlords must disclose in the lease whether the premises have been flooded within the past 5 years if the landlord has knowledge of flooding (41 O.S. § 113a)."
+      ]
+    },
+    "OR": {
+      "summary": "Oregon enforces statewide rent stabilization (ORS 90.323, capping annual rent increases at 7% + CPI up to a hard 10% cap, with zero increases allowed in the first year and 90 days' written notice required) and statewide just-cause eviction rules after 12 months of occupancy (ORS 90.427, requiring 90 days' notice and 1 month's relocation assistance for qualifying landlord-based causes). There is no statewide security deposit cap (though Portland caps deposits at 1 month's rent, or 0.5 month if last month's rent is collected), and itemized return is due within 31 days with double damages for bad-faith withholding (ORS 90.300). Nonpayment requires a 10-day notice (served day 8+) or 13-day notice (served day 5+) with mandatory OJD disclosures and cure rights up to first appearance (ORS 90.394), and entry requires 24 hours' notice.",
+      "keyStatutes": [
+        { "citation": "ORS 90.323 & ORS 90.427", "rule": "Caps annual rent increases statewide at min(7% + CPI, 10%) after the first year (90 days' notice required; exempts buildings <15 years old) and mandates just-cause grounds after 12 months of occupancy." },
+        { "citation": "ORS 90.394 (as amended by HB 2001)", "rule": "Requires a 10-day (served day 8+) or 13-day (served day 5+) written nonpayment notice with mandatory Oregon Judicial Department disclosures and right to cure up to first court appearance." },
+        { "citation": "ORS 90.300", "rule": "No statewide deposit cap (Portland caps at 1 month); bars deposit increases in year 1 and requires itemized return within 31 days (double damages for bad-faith withholding)." },
+        { "citation": "ORS 90.320 & ORS 90.322", "rule": "Imposes non-waivable habitability duties and requires at least 24 hours' advance notice before non-emergency landlord entry." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Humbert v. Sellars", "citation": "300 Or. 113, 708 P.2d 344 (1985)", "holding": "Held that a residential landlord's statutory habitability duties under the Oregon Residential Landlord and Tenant Act (ORS 90.320) create liability extending to tenants' guests injured by defective conditions." }
+      ],
+      "draftingTraps": [
+        "Serving a 72-hour nonpayment notice on a monthly tenancy—or omitting the mandatory OJD nonpayment disclosure text—invalidates the eviction notice under amended ORS 90.394.",
+        "Using a 30-day rent-increase clause or no-cause termination clause after 12 months of occupancy violates ORS 90.323 (90 days' notice) and ORS 90.427 (just-cause mandate)."
+      ]
+    },
+    "PA": {
+      "summary": "Pennsylvania's Landlord and Tenant Act of 1951 (68 P.S. § 250.101 et seq.) caps security deposits at 2 months' rent during the first year of tenancy and mandates a reduction to 1 month's rent in the second and subsequent years (§ 250.511a), with escrow/interest rules for deposits over $100 and a 30-day itemized return deadline (forfeiture and double damages for noncompliance). Pennsylvania enforces a non-waivable implied warranty of habitability (Pugh v. Holmes) supplemented by the Rent Withholding Act (35 P.S. § 1700-1). Nonpayment requires a 10-day Notice to Quit unless expressly waived in a written lease (§ 250.501(b)), there is no statewide entry-notice statute or rent control, and Philadelphia imposes local good-cause eviction protections for leases under 1 year.",
+      "keyStatutes": [
+        { "citation": "68 P.S. §§ 250.511a–250.512", "rule": "Caps deposits at 2 months' rent in year 1 and 1 month's rent in year 2+, requires escrow for deposits >$100 (interest starting year 3), and mandates itemized return within 30 days (forfeiture + double damages if missed)." },
+        { "citation": "68 P.S. § 250.501(b)", "rule": "Requires a 10-day written Notice to Quit for nonpayment of rent, unless expressly waived in the written lease agreement." },
+        { "citation": "35 P.S. § 1700-1 (Rent Withholding Act)", "rule": "Authorizes tenants in covered cities to deposit rent into escrow when a dwelling is certified unfit for human habitation." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Pugh v. Holmes", "citation": "486 Pa. 272, 405 A.2d 897 (1979)", "holding": "Abolished caveat emptor in Pennsylvania residential leases and adopted a non-waivable implied warranty of habitability supporting rent abatement, repair-and-deduct, and rent withholding." }
+      ],
+      "draftingTraps": [
+        "Failing to refund the excess deposit above 1 month's rent at the start of the second year of tenancy violates 68 P.S. § 250.511a(b), and missing the 30-day itemized return window triggers double-damages liability.",
+        "Tenants must watch for Notice-to-Quit waiver clauses permitted under 68 P.S. § 250.501(e); in Philadelphia, landlords must also obtain a Certificate of Rental Suitability and deliver the Partners for Good Housing handbook before collecting rent or evicting."
+      ]
+    },
+    "RI": {
+      "summary": "Rhode Island's Residential Landlord and Tenant Act (R.I. Gen. Laws Ch. 34-18) caps security deposits at 1 month's periodic rent (excluding separate furniture deposits for furnished units) and requires itemized return within 20 days of termination, surrender, or forwarding address receipt, with up to 2x damages plus attorney's fees for wrongful withholding. Landlords owe a statutory implied warranty of habitability (§ 34-18-22, including heat Oct. 1–May 1 and maintaining at least $100,000 general liability insurance) and must give 2 days' (48 hours') advance notice before non-emergency entry (§ 34-18-26). Uniquely, nonpayment demands may only be mailed after rent is at least 15 days in arrears, giving 5 days to cure (§ 34-18-35), and rent increases require 60 days' notice (120 days for tenants age 62+ under § 34-18-16.1).",
+      "keyStatutes": [
+        { "citation": "R.I. Gen. Laws § 34-18-19", "rule": "Caps security deposits at 1 month's rent and requires itemized return within 20 days of termination, surrender, or forwarding address, with up to 2x damages plus attorney's fees for wrongful withholding." },
+        { "citation": "R.I. Gen. Laws § 34-18-35", "rule": "Prohibits sending a 5-day written demand notice for nonpayment until rent is at least 15 days in arrears." },
+        { "citation": "R.I. Gen. Laws § 34-18-22 & § 34-18-26", "rule": "Imposes statutory habitability duties (including heat Oct. 1–May 1 and ≥$100,000 liability insurance) and mandates 2 days' (48 hours') advance notice before non-emergency entry." },
+        { "citation": "R.I. Gen. Laws § 34-18-16.1", "rule": "Requires at least 60 days' written notice for residential rent increases (120 days for month-to-month tenants aged 62 or older)." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Serving a nonpayment demand before rent is 15 days overdue violates R.I. Gen. Laws § 34-18-35 and invalidates the eviction filing.",
+        "Using a 24-hour entry clause or a 30-day rent-increase clause violates Rhode Island's 2-day entry rule (§ 34-18-26) and 60/120-day rent-increase notice rule (§ 34-18-16.1)."
+      ]
+    },
+    "SC": {
+      "summary": "South Carolina's Residential Landlord and Tenant Act (S.C. Code Ann. § 27-40-10 et seq.) imposes no cap on security deposits and requires itemized return within 30 days of termination and delivery of possession/demand, with willful wrongful withholding exposing landlords to up to treble damages plus attorney's fees (§ 27-40-410). Landlords owe statutory habitability duties (§ 27-40-440) and must give 24 hours' advance notice before non-emergency entry (§ 27-40-530). Nonpayment requires 5 days' written notice to pay or quit (§ 27-40-710(B)), which uniquely may be satisfied by conspicuous statutory language printed in the lease itself, and local rent control is preempted (S.C. Code Ann. § 27-39-60).",
+      "keyStatutes": [
+        { "citation": "S.C. Code Ann. § 27-40-410", "rule": "No deposit cap; mandates itemized return within 30 days of termination and surrender/demand, with up to treble damages plus attorney's fees for willful wrongful withholding." },
+        { "citation": "S.C. Code Ann. § 27-40-440 & § 27-40-530", "rule": "Imposes statutory habitability and code-compliance duties and requires at least 24 hours' advance notice for non-emergency landlord entry." },
+        { "citation": "S.C. Code Ann. § 27-40-710(B)", "rule": "Requires 5 days' written notice to pay or quit for nonpayment, which may be satisfied by conspicuous statutory notice language included directly in the written lease." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under S.C. Code Ann. § 27-40-710(B), if the lease contains the exact conspicuous statutory nonpayment warning, the landlord need not serve a separate 5-day notice before filing ejectment—tenants must be alerted to this waiver-equivalent clause.",
+        "Failure to return a security deposit or provide itemization within 30 days exposes the landlord to treble damages plus attorney's fees under § 27-40-410(b)."
+      ]
+    },
+    "SD": {
+      "summary": "South Dakota caps residential security deposits at 1 month's rent (unless a higher deposit is mutually agreed for special conditions posing a danger to premises maintenance, SDCL § 43-32-6.1), and requires returning the deposit or sending a written withholding statement within 21 days (with an itemized accounting due within 45 days upon request, SDCL § 43-32-24). Landlords owe a non-waivable statutory duty to keep premises fit and habitable (SDCL § 43-32-8), supporting repair-and-deduct, rent escrow, or vacating after notice (§ 43-32-9). Following the 2024 repeal of former SDCL § 21-16-2, no statutory pre-filing notice to quit is required for nonpayment once rent is 3 days overdue (SDCL § 21-16-1(4)), non-emergency entry requires 24 hours' notice (§ 43-32-32), and local rent control is preempted (§ 6-1-13).",
+      "keyStatutes": [
+        { "citation": "SDCL § 43-32-6.1 & § 43-32-24", "rule": "Caps deposits at 1 month's rent (absent agreed special-condition risk) and mandates return or written withholding notice within 21 days (itemized accounting within 45 days upon request)." },
+        { "citation": "SDCL §§ 43-32-8 to 43-32-9", "rule": "Establishes non-waivable statutory habitability duties, authorizing repair-and-deduct, vacating without further liability, or rent escrow after notice." },
+        { "citation": "SDCL § 21-16-1(4) & § 43-32-32", "rule": "Permits forcible entry and detainer filing once rent is 3 days past due without a statutory pre-filing notice (post-2024 repeal of § 21-16-2) and requires 24 hours' written notice for non-emergency entry." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Charging a security deposit above 1 month's rent without documenting specific agreed special conditions posing a danger to the premises violates SDCL § 43-32-6.1.",
+        "Mutual lease termination releases intending to waive unknown claims must address SDCL § 20-7-11, which excludes unknown claims from a general release unless expressly waived."
+      ]
+    },
+    "TN": {
+      "summary": "Tennessee's Uniform Residential Landlord and Tenant Act (Tenn. Code Ann. § 66-28-101 et seq.) applies only in counties with populations exceeding 75,000, creating a bifurcated statewide regime; in smaller counties, common law and general statutes govern. Tennessee imposes no statutory deposit cap or fixed return-days deadline, but in URLTA counties landlords must hold deposits in a separate account, offer a move-out inspection within 4 calendar days (or 10 business days of termination), identify damages within 30 days (or 7 days after a new tenant moves in), and send refund notice. Exculpatory clauses waiving landlord negligence are void as against public policy (Crawford v. Buckner), nonpayment requires a 14-day notice in URLTA counties unless waived in 12-point bold type in the lease (§ 66-28-505), late fees are capped at 10% after a 5-day grace period (§ 66-28-201(d)), and local rent control is preempted (§ 66-35-102).",
+      "keyStatutes": [
+        { "citation": "Tenn. Code Ann. § 66-28-301 (URLTA counties >75k pop.)", "rule": "No deposit cap or fixed return-days deadline; mandates separate bank account, move-out inspection window (4 calendar days / 10 business days), and 30-day damage discovery limit (unclaimed balances retained after 60 days)." },
+        { "citation": "Tenn. Code Ann. § 66-28-304 & § 66-28-201(d)", "rule": "Imposes statutory habitability duties in URLTA counties and caps late fees at 10% of past-due rent after a mandatory 5-day grace period." },
+        { "citation": "Tenn. Code Ann. § 66-28-505(a) & § 66-28-403", "rule": "Requires a 14-day pay-or-quit notice in URLTA counties (waivable in 12-point bold lease text) and requires 24 hours' notice only when showing the unit during the final 30 days of a lease." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Crawford v. Buckner", "citation": "839 S.W.2d 754 (Tenn. 1992)", "holding": "Held that exculpatory clauses in residential leases attempting to absolve landlords from liability for negligence violate Tennessee public policy and are unenforceable." }
+      ],
+      "draftingTraps": [
+        "Charging late fees before the 5-day grace period expires or exceeding 10% of overdue rent violates Tenn. Code Ann. § 66-28-201(d) in URLTA counties.",
+        "Landlords in URLTA counties who fail to offer the statutory move-out inspection or fail to maintain a separate deposit account forfeit the right to retain any portion of the security deposit (§ 66-28-301(h))."
+      ]
+    },
+    "TX": {
+      "summary": "Texas replaced common-law implied habitability (Kamarath v. Bennett) with an exclusive statutory repair-and-remedy scheme (Tex. Prop. Code Ch. 92, Subch. B) requiring landlords to diligently repair conditions materially affecting physical health or safety—only when the tenant is current on rent. There is no statutory security deposit cap, and landlords must return deposits with an itemized accounting within 30 days after surrender and receipt of a written forwarding address (bad-faith retention triggers $100 + 3x wrongfully withheld amount + attorney's fees). Nonpayment requires at least 3 days' written notice to vacate unless modified in the lease (§ 24.005), with SB 38 (eff. Jan. 1, 2026) requiring a pay-or-vacate notice for first-time delinquencies and tightening delivery rules; Texas also mandates strict security-device rules (keyless deadbolts/peepholes), caps late fees after a 2-full-day grace period (§ 92.019), imposes a statutory duty to mitigate (§ 91.006), and preempts local rent control.",
+      "keyStatutes": [
+        { "citation": "Tex. Prop. Code §§ 92.103–92.109", "rule": "No deposit cap; requires itemized return within 30 days of surrender and written forwarding address, with bad-faith retention triggering $100 + 3x the wrongfully withheld amount + attorney's fees." },
+        { "citation": "Tex. Prop. Code § 24.005 (as amended by SB 38, eff. Jan. 1, 2026)", "rule": "Requires at least 3 days' written notice to vacate (modifiable in lease), mandates a pay-or-vacate notice for first-time delinquent tenants, and restricts permissible service methods." },
+        { "citation": "Tex. Prop. Code §§ 92.052, 92.056 & 91.006", "rule": "Establishes exclusive statutory health/safety repair duties (requiring tenant to be current on rent) and a non-waivable landlord duty to mitigate damages upon abandonment." },
+        { "citation": "Tex. Prop. Code §§ 92.0135, 92.019 & 92.153", "rule": "Requires flood-zone disclosure, mandates a 2-full-day grace period and reasonable late-fee cap (12% for ≤4 units; 10% for >4 units), and requires specific security devices (keyless deadbolts, door viewers)." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Kamarath v. Bennett", "citation": "568 S.W.2d 658 (Tex. 1978)", "holding": "Recognized an implied warranty of habitability in Texas residential leases, prompting the Texas Legislature to enact the exclusive statutory repair-and-remedy framework in Tex. Prop. Code Ch. 92." },
+        { "caseName": "Austin Hill Country Realty, Inc. v. Palisades Plaza, Inc.", "citation": "948 S.W.2d 293 (Tex. 1997)", "holding": "Established a landlord's affirmative duty to mitigate damages when a tenant abandons leased premises, subsequently codified in Tex. Prop. Code § 91.006." }
+      ],
+      "draftingTraps": [
+        "Charging late fees before two full days after the due date—or exceeding 12% (≤4 units) or 10% (>4 units)—violates Tex. Prop. Code § 92.019; leases must also include the mandatory flood disclosure (§ 92.0135) and parking-rules addendum (§ 92.0131).",
+        "Deducting from a security deposit without meeting the 30-day deadline after receiving a written forwarding address creates a presumption of bad faith and treble-damages liability under § 92.109."
+      ]
+    },
+    "UT": {
+      "summary": "Utah imposes no statutory cap on residential security deposits, but any nonrefundable fee or deposit must be explicitly disclosed in writing at collection or it is presumed refundable (Utah Code § 57-17-2), and itemized return is due within 30 days of vacating (if missed, tenants may serve a 5-business-day compliance notice before suing for the deposit plus a $100 penalty and costs). Landlords owe habitability duties under both the Utah Fit Premises Act (Title 57, Ch. 22) and common law (Wade v. Jobe), and must give at least 24 hours' notice before non-emergency entry unless the lease states otherwise (§ 57-22-4(2)). Nonpayment requires a 3-business-day Notice to Pay or Vacate (§ 78B-6-802), month-to-month termination requires 15 days' notice, and local rent control is preempted (§ 57-20-1).",
+      "keyStatutes": [
+        { "citation": "Utah Code §§ 57-17-2 to 57-17-5", "rule": "No deposit cap; requires explicit written disclosure of nonrefundable fees and itemized deposit return within 30 days of vacating (with 5-business-day tenant demand notice triggering $100 penalty + costs)." },
+        { "citation": "Utah Code Title 57, Ch. 22 (Utah Fit Premises Act)", "rule": "Requires habitable, safe, weatherproof premises and working utilities, mandates 24 hours' entry notice (unless lease specifies otherwise), and requires upfront disclosure of all fees and rent before collecting an application fee (§ 57-22-4)." },
+        { "citation": "Utah Code § 78B-6-802(1)(c)", "rule": "Requires a 3-business-day Notice to Pay or Vacate for nonpayment of rent and 15 days' notice before period-end for month-to-month termination." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Wade v. Jobe", "citation": "818 P.2d 1006 (Utah 1991)", "holding": "Adopted the implied warranty of habitability in Utah residential leases alongside the Utah Fit Premises Act, allowing tenants to raise breach as a defense and counterclaim." }
+      ],
+      "draftingTraps": [
+        "Collecting an application fee without first providing written disclosure of rent, all non-rent fees, unit availability, and screening criteria violates Utah Code § 57-22-4(3)–(4).",
+        "Failing to label a pet or cleaning fee as 'nonrefundable' in writing at the time of collection renders it legally refundable under Utah Code § 57-17-2."
+      ]
+    },
+    "VT": {
+      "summary": "Vermont's Residential Rental Agreements Act (9 V.S.A. Ch. 137) imposes no statewide security deposit cap (though Burlington caps deposits at 1 month's rent), but enforces a strict 14-day return deadline after vacating or abandonment (60 days for seasonal non-primary residences), where missing the deadline forfeits all withholding rights and willful failure triggers double damages plus attorney's fees. Vermont enforces a robust, non-waivable implied warranty of habitability (Hilder v. St. Peter; 9 V.S.A. § 4457) supporting rent withholding, repair-and-deduct, and compensatory/punitive damages. Landlords are strictly prohibited from charging residential rental application fees (9 V.S.A. § 4456a), must give 48 hours' notice before non-emergency entry (§ 4460), must give 14 days' notice for nonpayment (§ 4467(a)), and must give 60 days' notice for rent increases or no-cause terminations (90 days for tenancies ≥2 years).",
+      "keyStatutes": [
+        { "citation": "9 V.S.A. § 4461", "rule": "No statewide deposit cap; mandates itemized return within 14 days of vacating (60 days for seasonal rentals)—missing the deadline forfeits all deductions, with double damages plus fees for willful violations." },
+        { "citation": "9 V.S.A. § 4456a & § 4460", "rule": "Strictly prohibits landlords from charging residential rental application fees and requires at least 48 hours' notice before non-emergency entry between 9:00 AM and 9:00 PM." },
+        { "citation": "9 V.S.A. §§ 4457–4459", "rule": "Codifies the non-waivable implied warranty of habitability with statutory rent-withholding, repair-and-deduct, and damages remedies." },
+        { "citation": "9 V.S.A. § 4467 & § 4455", "rule": "Requires 14 days' written pay-or-quit notice for nonpayment, 60 days' notice for rent increases, and 60 days' (or 90 days' for tenancies ≥2 years) notice for no-cause termination." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Hilder v. St. Peter", "citation": "144 Vt. 150, 478 A.2d 202 (1984)", "holding": "Adopted a non-waivable implied warranty of habitability in Vermont residential leases, allowing rent withholding, repair-and-deduct, discomfort/annoyance damages, and punitive damages for willful breach." }
+      ],
+      "draftingTraps": [
+        "Charging any residential application fee violates 9 V.S.A. § 4456a, and using a 24-hour entry clause violates 9 V.S.A. § 4460's 48-hour notice and 9:00 AM–9:00 PM window.",
+        "Using a 30-day termination or rent-increase notice in a month-to-month lease violates 9 V.S.A. § 4455 and § 4467 (60/90 days required)."
+      ]
+    },
+    "VA": {
+      "summary": "The Virginia Residential Landlord and Tenant Act (VRLTA, Va. Code § 55.1-1200 et seq.) caps security deposits (including pet deposits) at 2 months' rent and requires itemized return within 45 days (extendable by 15 days with written notice for third-party damage estimates), plus a mandatory move-in inspection report within 5 days of occupancy (§ 55.1-1214). Effective July 1, 2026 (HB 15/SB 48), Virginia extended its nonpayment pay-or-quit notice from 5 days to 14 days (§ 55.1-1245(F)), and routine landlord maintenance entry uniquely requires 72 hours' advance notice (§ 55.1-1229(A)(4)). Application fees are capped at $50 (excluding actual out-of-pocket screening costs, § 55.1-1203), late fees are capped at 10% of periodic rent (§ 55.1-1204(E)), and VRLTA governs habitability contractually without creating common-law tort liability for ordinary repair failures (Isbell v. Commercial Investment Associates).",
+      "keyStatutes": [
+        { "citation": "Va. Code § 55.1-1226 & § 55.1-1214", "rule": "Caps security deposits (including pet deposits) at 2 months' rent, requires a written move-in report within 5 days, and mandates itemized return within 45 days (+15 days with notice for third-party estimates)." },
+        { "citation": "Va. Code § 55.1-1245(F) (eff. July 1, 2026)", "rule": "Requires a 14-day written pay-or-quit notice (extended from 5 days under HB 15/SB 48) before terminating a lease and filing an unlawful detainer action." },
+        { "citation": "Va. Code § 55.1-1229(A)(4)", "rule": "Requires at least 72 hours' advance notice for routine landlord maintenance not requested by the tenant (and reasonable notice for tenant-requested repairs)." },
+        { "citation": "Va. Code § 55.1-1203 & § 55.1-1204(E)", "rule": "Caps nonrefundable application fees at $50 (plus actual out-of-pocket credit/background costs) and caps late fees at the lesser of 10% of periodic rent or 10% of remaining balance." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Isbell v. Commercial Investment Associates, Inc.", "citation": "273 Va. 605, 644 S.E.2d 72 (2007)", "holding": "Held that the VRLTA did not abrogate the common-law rule barring tenant tort recovery against a landlord for ordinary failure to repair defects within a leased dwelling." }
+      ],
+      "draftingTraps": [
+        "Using a 24-hour or 48-hour routine maintenance entry notice violates Va. Code § 55.1-1229(A)(4)'s 72-hour notice rule.",
+        "Serving a legacy 5-day pay-or-quit notice on or after July 1, 2026 violates amended Va. Code § 55.1-1245(F)'s 14-day notice requirement."
+      ]
+    },
+    "WA": {
+      "summary": "Washington's Residential Landlord-Tenant Act (RCW Ch. 59.18) enforces statewide just-cause eviction protections (RCW 59.18.650), a mandatory 14-day statutory Pay-or-Vacate Notice form (RCW 59.18.057), and strict move-in checklist rules—a landlord may not collect any security deposit without providing a written move-in checklist signed by both parties and holding the deposit in a trust account (RCW 59.18.260–.270). Itemized deposit return with supporting invoices or estimates is due within 30 days (RCW 59.18.280), non-emergency entry requires 2 days' (48 hours') written notice (1 day for showings, RCW 59.18.150), and rent increases require at least 60 days' written notice (longer in Seattle and under statewide rent-stabilization legislation). Landlords owe a non-waivable implied warranty of habitability (Foisy v. Wyman; RCW 59.18.060) with 24-hour/72-hour/10-day repair commencement deadlines.",
+      "keyStatutes": [
+        { "citation": "RCW 59.18.260, 59.18.270 & 59.18.280", "rule": "No statewide deposit cap (local caps in Seattle); prohibits collecting any deposit without a signed written move-in checklist and trust-account disclosure, and requires 30-day itemized return with supporting invoices/estimates." },
+        { "citation": "RCW 59.18.057 & RCW 59.18.650", "rule": "Mandates exact statutory 14-day Pay-or-Vacate form for nonpayment and prohibits no-cause eviction/non-renewal statewide absent enumerated just-cause grounds." },
+        { "citation": "RCW 59.18.150 & RCW 59.18.140", "rule": "Requires 2 days' (48 hours') written notice for non-emergency entry (1 day for showings) and at least 60 days' written notice for rent increases (with statutory grace period of 5 days before late fees under RCW 59.18.170)." },
+        { "citation": "RCW 59.18.257", "rule": "Caps tenant screening fees at actual out-of-pocket cost and requires upfront written disclosure of screening criteria and portable-report acceptance policy." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Foisy v. Wyman", "citation": "83 Wash. 2d 22, 515 P.2d 160 (1973)", "holding": "Adopted the implied warranty of habitability in Washington residential leases and held that breach is an affirmative defense in an unlawful detainer action even if the tenant knew of defects at move-in." }
+      ],
+      "draftingTraps": [
+        "Collecting a security deposit without executing and delivering a written move-in condition checklist violates RCW 59.18.260 and forces immediate return of the deposit plus potential attorney's fees.",
+        "Serving a generic pay-or-quit notice instead of the verbatim statutory 14-day form in RCW 59.18.057—or omitting supporting repair invoices/estimates within 30 days under RCW 59.18.280—forfeits the eviction or deposit claim."
+      ]
+    },
+    "WV": {
+      "summary": "West Virginia imposes no statutory cap on residential security deposits and requires itemized return within 60 days of lease termination or 45 days after a subsequent tenant occupies the unit, whichever is shorter (+15 days with timely third-party contractor notice), with 1.5x statutory damages for willful withholding (W. Va. Code §§ 37-6A-2, 37-6A-5). Residential leases carry a statutory implied warranty of habitability (Teller v. McCoy; W. Va. Code § 37-6-30, including heat Oct. 1–Apr. 30), though uniquely the statutory duty to repair does not apply while a tenant is in rent arrears. No statutory pre-filing pay-or-quit notice is required for nonpayment unless mandated by the lease (W. Va. Code § 55-3A-1), and West Virginia has no statutory entry-notice period or rent control.",
+      "keyStatutes": [
+        { "citation": "W. Va. Code §§ 37-6A-2 & 37-6A-5", "rule": "No deposit cap; requires itemized return within 60 days of termination or 45 days after re-occupancy (whichever is shorter; +15 days for third-party contractor work), with 1.5x damages for willful/bad-faith withholding." },
+        { "citation": "W. Va. Code § 37-6-30", "rule": "Codifies the implied warranty of habitability (including heat Oct. 1–Apr. 30), but specifies the landlord's repair duty does not apply while the tenant is in arrears on rent." },
+        { "citation": "W. Va. Code § 55-3A-1", "rule": "Permits filing a Petition for Summary Relief for Wrongful Occupation for nonpayment without a statutory pre-filing pay-or-quit notice (unless required by the lease), with a hearing within 5–10 judicial days." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Teller v. McCoy", "citation": "162 W. Va. 367, 253 S.E.2d 114 (1978)", "holding": "Adopted a non-waivable implied warranty of habitability in West Virginia residential leases, later codified in W. Va. Code § 37-6-30." }
+      ],
+      "draftingTraps": [
+        "Tenants must be cautioned that under W. Va. Code § 37-6-30(b), falling into rent arrears suspends the landlord's statutory repair obligation—so withholding rent without court guidance carries severe risk.",
+        "Landlords must remember the accelerated 45-day deposit return trigger if a new tenant re-occupies the unit before the standard 60-day window expires (§ 37-6A-2)."
+      ]
+    },
+    "WI": {
+      "summary": "Wisconsin's residential leasing framework (Wis. Stat. Ch. 704 and Wis. Admin. Code Ch. ATCP 134) imposes no statewide security deposit cap, mandates itemized return within 21 days of surrender (with double damages plus attorney's fees under Wis. Stat. § 100.20(5) for wrongful withholding), and enforces strict consumer-protection rules including a $25 actual-cost cap on credit-check fees (ATCP 134.05), a 7-day move-in check-in sheet right, and automatic voiding of any lease containing 10 prohibited 'deadly sins' clauses (Wis. Stat. § 704.44). Wisconsin was the first state to recognize an implied warranty of habitability (Pines v. Perssion; Wis. Stat. § 704.07). Nonpayment requires a 5-day pay-or-vacate notice with right to cure for leases ≤1 year or month-to-month (30 days for leases >1 year, § 704.17), non-emergency entry requires 12 hours' advance notice (ATCP 134.09(2)), and local rent control is preempted (§ 66.1015).",
+      "keyStatutes": [
+        { "citation": "Wis. Admin. Code § ATCP 134.06 & Wis. Stat. § 100.20(5)", "rule": "No deposit cap; requires 7-day move-in check-in sheet notice and itemized return within 21 days of surrender (double damages plus attorney's fees for violations)." },
+        { "citation": "Wis. Stat. § 704.44", "rule": "Renders an entire residential lease void and unenforceable if it contains any of 10 prohibited provisions (e.g., self-help eviction, attorney-fee shifting to tenant, confession of judgment, waiving habitability)." },
+        { "citation": "Wis. Stat. § 704.17 & Wis. Admin. Code § ATCP 134.09(2)", "rule": "Requires a 5-day pay-or-vacate notice with right to cure for tenancies ≤1 year (30 days for leases >1 year) and at least 12 hours' advance notice for non-emergency landlord entry." },
+        { "citation": "Wis. Admin. Code § ATCP 134.05", "rule": "Caps credit-check fees at actual cost up to $25 and requires providing the applicant a copy of the credit report." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Pines v. Perssion", "citation": "14 Wis. 2d 590, 111 N.W.2d 409 (1961)", "holding": "First modern U.S. state supreme court decision to reject caveat emptor and recognize an implied warranty of habitability in a residential lease." }
+      ],
+      "draftingTraps": [
+        "Including any of the 10 prohibited clauses listed in Wis. Stat. § 704.44 (such as requiring the tenant to pay the landlord's attorney's fees in an eviction) voids the entire lease at the tenant's election.",
+        "Deducting routine carpet cleaning or nonstandard rental items from a security deposit is prohibited unless authorized in a separate, signed 'Nonstandard Rental Provisions' document under ATCP 134.06(3)(b)."
+      ]
+    },
+    "WY": {
+      "summary": "Wyoming's Residential Rental Property Act (Wyo. Stat. § 1-21-1201 et seq.) imposes no statutory cap on security deposits and requires itemized return within 30 days after termination/surrender (or 15 days after receiving the tenant's forwarding address, whichever is later), extendable by an additional 30 days (up to 60 days total) if there is actual property damage beyond normal wear and tear. Landlords must maintain safe, sanitary, habitable premises and essential utilities (§ 1-21-1202) unless modified by signed written agreement, but tenants must be current on rent to invoke statutory remedies and may not unilaterally withhold rent or repair-and-deduct (§§ 1-21-1203, 1-21-1206). Nonpayment requires at least 3 days' written notice to quit before filing a Forcible Entry and Detainer action (§ 1-21-1003), and Wyoming has no statutory entry-notice period or rent control.",
+      "keyStatutes": [
+        { "citation": "Wyo. Stat. § 1-21-1208", "rule": "No deposit cap; requires itemized return within 30 days of surrender (or 15 days after forwarding address, whichever is later), plus an extra 30 days (up to 60 total) if there is actual property damage." },
+        { "citation": "Wyo. Stat. §§ 1-21-1202 to 1-21-1206", "rule": "Imposes statutory habitability duties (modifiable by signed written agreement); tenants must be current on rent and give formal written notice, and unilateral rent withholding or repair-and-deduct is prohibited." },
+        { "citation": "Wyo. Stat. § 1-21-1003", "rule": "Requires at least 3 days' written notice to quit/vacate before filing a Forcible Entry and Detainer action in circuit court." }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Charging a nonrefundable deposit or fee without explicitly stating in the lease that it is nonrefundable violates Wyo. Stat. § 1-21-1207.",
+        "Tenants must be warned not to unilaterally withhold rent for repairs in Wyoming, as Wyo. Stat. § 1-21-1203 strictly requires the tenant to be current on rent to pursue statutory habitability remedies."
+      ]
+    }
+  },
+  "templateSpotlights": {
+    "tpl-short-term-vacation-rental": {
+      "NY": {
+        "summary": "New York Multiple Dwelling Law § 4(8)(a) and NYC Local Law 18 (eff. Sept. 2023) strictly prohibit unhosted whole-unit short-term rentals under 30 days in Class A multiple dwellings. Hosts in NYC must register with the Mayor's Office of Special Enforcement (OSE), remain physically present during the stay, and host no more than 2 paying guests; additionally, stays of 30+ consecutive days trigger statutory tenancy rights under RPAPL § 711.",
+        "keyStatutes": [
+          { "citation": "N.Y. Multiple Dwelling Law § 4(8)(a) & NYC Admin. Code § 26-3101 (Local Law 18)", "rule": "Bans unhosted <30-day rentals in Class A multiple dwellings and requires OSE registration, host physical presence, and a maximum of 2 paying guests." },
+          { "citation": "N.Y. RPAPL § 711", "rule": "Occupants residing for 30+ consecutive days acquire statutory tenant protections requiring formal judicial eviction rather than lockout." }
+        ],
+        "draftingTraps": [
+          "Labeling an unhosted NYC apartment stay a 'revocable transient license' does not cure illegality under Local Law 18 and exposes the host to heavy municipal fines.",
+          "Allowing any booking or extension to reach 30 consecutive days converts the guest into a residential tenant barred from self-help removal."
+        ]
+      },
+      "CA": {
+        "summary": "California regulates short-term rentals through strict consumer pricing and cancellation laws alongside aggressive municipal ordinances (e.g., Los Angeles Home-Sharing Ordinance, San Francisco Admin. Code Ch. 41A). Under SB 478 and AB 537 (eff. July 1, 2024), hosts must advertise all-in upfront prices including mandatory cleaning/resort fees, and SB 644 mandates a 24-hour penalty-free cancellation window for reservations booked at least 72 hours before check-in.",
+        "keyStatutes": [
+          { "citation": "Cal. Civ. Code § 1770(a)(29) (SB 478) & Cal. Bus. & Prof. Code § 17568.6 (AB 537)", "rule": "Requires all mandatory short-term lodging fees (including cleaning fees) to be included in the advertised upfront price, excluding only government taxes." },
+          { "citation": "Cal. Civ. Code § 1748.80 (SB 644)", "rule": "Grants guests a mandatory 24-hour penalty-free cancellation and full-refund right for reservations made at least 72 hours prior to check-in." }
+        ],
+        "draftingTraps": [
+          "Enforcing a 'strict / nonrefundable upon booking' cancellation clause violates Cal. Civ. Code § 1748.80 for bookings made 72+ hours before check-in.",
+          "Stays exceeding 30 consecutive days (Cal. Civ. Code § 1940(b)) convert the guest into a residential tenant; blanket minimum-age-21 rules should also be vetted under the Unruh Civil Rights Act (§ 51)."
+        ]
+      },
+      "HI": {
+        "summary": "Hawaii counties strictly restrict short-term rentals outside designated resort zones (e.g., Honolulu Ordinance 22-7 requires a 90-day minimum stay outside resort zones; Maui and Kauai enforce strict permit caps and TAT/GET registration). Hosts must display their Transient Accommodations Tax (TAT) and General Excise Tax (GET) registration IDs and designate a local on-island contact person.",
+        "keyStatutes": [
+          { "citation": "HRS § 237D-4 & § 521-43(f)", "rule": "Requires TAT registration, display of tax ID numbers on listings/contracts, and designation of an on-island local agent for out-of-state owners." }
+        ],
+        "draftingTraps": [
+          "Operating a <30-day (or <90-day on Oahu) rental in a residential zone without a grandfathered Nonconforming Use Certificate triggers daily county fines up to $10,000.",
+          "Failure to list an on-island local contact and valid TAT/GET numbers violates Hawaii tax and county STR compliance statutes."
+        ]
+      },
+      "FL": {
+        "summary": "Florida preempts local governments from outright banning vacation rentals (Fla. Stat. § 509.032(7)(b)) while requiring state DBPR Vacation Rental licensing, county tourist development tax collection, and compliance with grandfathered local ordinances. Transient public lodging establishments licensed under Ch. 509 may use statutory police removal for holdover or unruly guests under Fla. Stat. § 509.141, provided proper notice is given.",
+        "keyStatutes": [
+          { "citation": "Fla. Stat. §§ 509.032(7)(b), 509.141 & 509.241", "rule": "Requires DBPR public lodging licensing for vacation rentals, preempts new local STR bans, and authorizes statutory removal of unruly or holdover transient guests." }
+        ],
+        "draftingTraps": [
+          "Attempting self-help or police removal under Fla. Stat. § 509.141 without holding an active DBPR transient lodging license risks wrongful-eviction liability.",
+          "HOA or condominium declarations are not preempted by § 509.032 and can strictly prohibit or cap short-term rentals."
+        ]
+      }
+    },
+    "tpl-security-deposit-itemization": {
+      "MA": {
+        "summary": "Massachusetts M.G.L. c. 186, § 15B(4)(iii) imposes the strictest itemization formalities in the nation: within 30 days of tenancy termination, the landlord must deliver an itemized list of physical damages signed under the pains and penalties of perjury, accompanied by written evidence (bills, invoices, receipts, or written estimates). Any failure forfeits all right to retain any portion of the deposit and triggers mandatory treble damages plus attorney's fees.",
+        "keyStatutes": [
+          { "citation": "M.G.L. c. 186, § 15B(4)(iii) & (7)", "rule": "Requires itemized damage list signed under pains and penalties of perjury plus supporting bills/estimates within 30 days; violations trigger mandatory treble damages plus 5% interest and attorney's fees." }
+        ],
+        "draftingTraps": [
+          "Using a generic 'good faith' certification instead of an explicit signature 'under the pains and penalties of perjury' invalidates all damage deductions in Massachusetts.",
+          "Landlords may not deduct for general cleaning or painting unless actual physical damage beyond reasonable wear and tear is documented."
+        ]
+      },
+      "CA": {
+        "summary": "Under Cal. Civ. Code § 1950.5(g) as amended by AB 2801 (eff. 2025), California landlords must deliver an itemized statement within 21 calendar days of move-out, attach receipts/invoices for deductions exceeding $125, AND provide photographs taken immediately before and after repairs/cleaning (plus move-in photos for tenancies starting on/after July 1, 2025). Landlords must also notify tenants of their right to an initial pre-move-out inspection within 2 weeks of vacating.",
+        "keyStatutes": [
+          { "citation": "Cal. Civ. Code § 1950.5(f)–(g) (AB 2801, eff. 2025)", "rule": "Mandates 21-day itemized return, receipts for deductions >$125, pre-move-out inspection notice, and mandatory move-in/move-out/post-repair photographs to support deductions." }
+        ],
+        "draftingTraps": [
+          "Taking deductions for cleaning or repairs without providing the AB 2801 required before-and-after photographs violates Cal. Civ. Code § 1950.5(g) and risks bad-faith statutory damages up to 2x the deposit.",
+          "Deducting for pre-existing conditions or normal wear and tear (including routine carpet cleaning or repainting after normal use) is strictly barred."
+        ]
+      },
+      "NY": {
+        "summary": "Under N.Y. GOL § 7-108(1-a)(e), New York landlords must deliver an itemized deduction statement and refund within 14 calendar days after the tenant vacates. Missing the 14-day deadline—or failing to offer the mandatory pre-move-out inspection with an opportunity to cure—forfeits the landlord's right to retain any portion of the deposit, with willful violations carrying up to 2x punitive damages.",
+        "keyStatutes": [
+          { "citation": "N.Y. GOL § 7-108(1-a)(d)–(g)", "rule": "Mandates pre-move-out inspection notice (1–2 weeks prior to vacating) and 14-day post-vacate itemized return; failure forfeits all withholding rights." }
+        ],
+        "draftingTraps": [
+          "Waiting 30 days to finalize contractor invoices forfeits the entire security deposit under New York's unforgiving 14-day deadline.",
+          "Landlords cannot deduct for items that were not identified during a requested pre-move-out walkthrough unless they occurred after the inspection."
+        ]
+      },
+      "FL": {
+        "summary": "Florida Fla. Stat. § 83.49(3)(a) requires landlords claiming any deduction to send written notice by certified mail (or consented email under § 83.505) within 30 days of vacating using verbatim statutory language advising the tenant they have 15 days to object in writing. Failure to send timely notice with the statutory objection warning forfeits the landlord's right to impose any claim on the deposit.",
+        "keyStatutes": [
+          { "citation": "Fla. Stat. § 83.49(3)(a) & § 83.505", "rule": "Requires 15-day return if no claim, or 30-day certified-mail/consented-email claim notice containing verbatim statutory 15-day tenant-objection language or claim is forfeited." }
+        ],
+        "draftingTraps": [
+          "Omitting the verbatim Fla. Stat. § 83.49(3)(a) statutory notice text ('This is a notice of my intention to impose a claim for damages...') forfeits the landlord's right to keep the deposit.",
+          "Sending the claim notice by regular first-class mail instead of certified mail (or pre-consented email) is legally ineffective."
+        ]
+      },
+      "TX": {
+        "summary": "Under Tex. Prop. Code §§ 92.103–92.109, the 30-day security deposit return clock does not start until the tenant surrenders the premises AND provides a written forwarding address. However, once triggered, failing to provide an itemized accounting within 30 days creates a statutory presumption of bad faith, exposing the landlord to $100 plus 3x the wrongfully withheld amount and attorney's fees.",
+        "keyStatutes": [
+          { "citation": "Tex. Prop. Code §§ 92.103, 92.107 & 92.109", "rule": "Mandates 30-day itemized accounting after surrender and written forwarding address; failure creates a presumption of bad faith and triggers $100 + 3x damages + attorney's fees." }
+        ],
+        "draftingTraps": [
+          "Even if the tenant owes unpaid rent, landlords must still send a timely 30-day written accounting unless there is no dispute over the rent owed (§ 92.104(c)).",
+          "Requiring advance move-out notice as a condition of deposit return is unenforceable unless the lease underlines or prints that condition in conspicuous bold print (§ 92.103(b))."
+        ]
+      }
+    },
+    "tpl-rental-application-screening": {
+      "NY": {
+        "summary": "Under N.Y. RPL § 238-a(1)(b), residential landlords and agents may charge no more than $20 total for background and credit checks, must provide the applicant a copy of the report and a receipt, and must waive the fee entirely if the applicant supplies a credit/background report conducted within the past 30 days. NYC also prohibits source-of-income discrimination (housing vouchers) and restricts broker-fee shifting under the FARE Act.",
+        "keyStatutes": [
+          { "citation": "N.Y. RPL § 238-a(1)(b)", "rule": "Caps residential screening/application fees at $20, mandates providing report copies and receipts, and waives the fee if the applicant provides a <30-day report." }
+        ],
+        "draftingTraps": [
+          "Charging $50–$75 third-party portal screening fees violates N.Y. RPL § 238-a's hard $20 cap.",
+          "Rejecting applicants because of prior housing-court eviction filings violates N.Y. RPL § 227-f (banning 'tenant blacklists')."
+        ]
+      },
+      "CA": {
+        "summary": "California caps residential application screening fees at actual out-of-pocket costs adjusted annually for CPI (Cal. Civ. Code § 1950.6), requires itemized receipts and a copy of the credit report upon request, and under AB 2493 (eff. Jan. 1, 2025) prohibits collecting screening fees unless the landlord either processes applications in order of receipt or refunds the fee to any applicant not selected. Landlords who choose to accept reusable screening reports (§ 1950.1) cannot charge any fee.",
+        "keyStatutes": [
+          { "citation": "Cal. Civ. Code § 1950.6 (as amended by AB 2493, eff. Jan. 1, 2025)", "rule": "Caps screening fees at CPI-adjusted actual cost and bars keeping fees from unselected applicants unless written screening criteria are disclosed upfront and applications are processed strictly in order of receipt." }
+        ],
+        "draftingTraps": [
+          "Collecting nonrefundable screening fees from multiple simultaneous applicants without following AB 2493's first-qualified-in-order workflow or refunding unselected applicants violates Cal. Civ. Code § 1950.6.",
+          "Failing to provide written screening criteria before taking the fee or failing to refund fees when no unit is available triggers statutory liability."
+        ]
+      },
+      "NJ": {
+        "summary": "New Jersey's Fair Chance in Housing Act (N.J.S.A. 46:8-52 et seq.) strictly prohibits landlords from inquiring about criminal history or running criminal background checks on an initial rental application. Landlords may only evaluate criminal history after issuing a written conditional offer of housing, and even then are permanently barred from considering arrests without conviction, expunged/sealed records, and most older convictions.",
+        "keyStatutes": [
+          { "citation": "N.J.S.A. 46:8-52 to 46:8-64 (Fair Chance in Housing Act)", "rule": "Prohibits criminal-history questions or background checks prior to extending a conditional offer of housing, with mandatory written notice and individualized assessment procedures." }
+        ],
+        "draftingTraps": [
+          "Using a single-step rental application that authorizes a criminal background check upfront violates N.J.S.A. 46:8-55 and triggers steep Division on Civil Rights penalties.",
+          "Denying an applicant after a conditional offer without delivering the mandatory NJ Model Notice of Withdrawal and allowing a 5-business-day dispute window violates the Act."
+        ]
+      },
+      "MA": {
+        "summary": "Under M.G.L. c. 186, § 15B(1)(b), Massachusetts residential landlords are strictly prohibited from charging prospective tenants any application fee, credit-check fee, or screening fee. Landlords may only collect first month's rent, last month's rent, a 1-month security deposit, and lock/key costs at tenancy inception.",
+        "keyStatutes": [
+          { "citation": "M.G.L. c. 186, § 15B(1)(b)", "rule": "Limits upfront tenant charges strictly to first month's rent, last month's rent, 1-month security deposit, and lock/key purchase/installation, prohibiting landlord application and screening fees." }
+        ],
+        "draftingTraps": [
+          "Leaving a non-zero '{{application_fee}}' in a Massachusetts rental application directly violates M.G.L. c. 186, § 15B(1)(b) and M.G.L. c. 93A.",
+          "Even passing through a third-party online screening-portal fee to the applicant is unlawful when required by the landlord."
+        ]
+      },
+      "CO": {
+        "summary": "Colorado's Rental Application Fairness Act (C.R.S. § 38-12-901 et seq.) caps application fees at actual screening costs, requires landlords to provide itemized receipts and written denial reasons within 20 days, and mandates accepting portable reusable tenant screening reports (created within 30 days) with zero application fee charged.",
+        "keyStatutes": [
+          { "citation": "C.R.S. §§ 38-12-903 to 38-12-904", "rule": "Caps fees at actual cost, bars considering rental/credit history older than 7 years or criminal arrests/older convictions (>5 years, with exceptions), and mandates fee-free acceptance of portable screening reports." }
+        ],
+        "draftingTraps": [
+          "Refusing a valid <30-day portable tenant screening report or charging a fee to an applicant who provides one violates C.R.S. § 38-12-904(1.5).",
+          "Considering eviction or criminal records beyond Colorado's statutory lookback limits (7 years rental/credit; 5 years most criminal convictions) exposes landlords to statutory damages and attorney's fees."
+        ]
+      }
+    },
+    "tpl-eviction-notice-pay-or-quit": {
+      "CA": {
+        "summary": "California Code of Civil Procedure § 1161(2) requires a 3-court-day Notice to Pay Rent or Quit (excluding Saturdays, Sundays, and judicial holidays) that demands ONLY unpaid rent (never late fees, utilities, or lease violations) and states the exact name, phone number, address, and usual business hours of the person to receive payment (or bank/EFT details). Overstating rent by even $1 or combining a lease-violation notice invalidates the unlawful detainer.",
+        "keyStatutes": [
+          { "citation": "Cal. Code Civ. Proc. § 1161(2) & § 1167 (AB 2347, eff. 2025)", "rule": "Mandates 3 court days' notice stating exact rent owed and detailed payment instructions; prohibits combining non-rent charges; gives tenants 10 court days to answer an unlawful detainer summons." }
+        ],
+        "draftingTraps": [
+          "Using a hybrid 'Pay Rent or Cure Lease Violation' notice or adding a $50 late fee into the past-due rent total requires dismissal of the eviction action in California.",
+          "Counting weekends or judicial holidays in the 3-day period renders the notice premature and fatally defective."
+        ]
+      },
+      "NY": {
+        "summary": "Under N.Y. RPAPL § 711(2), landlords must serve a standalone 14-day written rent demand before commencing a nonpayment summary proceeding (separate from any lease-violation notice to cure), and must also deliver a 5-day late-rent notice by certified mail under RPL § 235-e(d) when rent is 5 days overdue. In NYC and opt-in municipalities, Good Cause Eviction pleading requirements (RPL Art. 6-A) also apply.",
+        "keyStatutes": [
+          { "citation": "N.Y. RPAPL § 711(2) & N.Y. RPL § 235-e(d)", "rule": "Requires a 14-day written rent demand served per RPAPL § 735 (no non-rent fees allowed under RPAPL § 702) plus a separate 5-day certified-mail late-rent notice." }
+        ],
+        "draftingTraps": [
+          "Including late fees, legal fees, or non-rent charges in a 14-day rent demand violates RPAPL § 702, which strictly restricts summary nonpayment proceedings to base rent.",
+          "Failing to serve the 5-day certified-mail late-rent notice under RPL § 235-e(d) provides an affirmative defense in a nonpayment proceeding."
+        ]
+      },
+      "TX": {
+        "summary": "Under Tex. Prop. Code § 24.005 as amended by SB 38 (eff. Jan. 1, 2026), Texas landlords must serve at least 3 days' written notice (unless modified by lease), must issue a Notice to Pay Rent or Vacate for a tenant's first delinquency before filing forcible detainer, and must strictly follow permissible delivery methods (mail, hand delivery to a resident age 16+, conspicuous inside placement, or agreed electronic notice).",
+        "keyStatutes": [
+          { "citation": "Tex. Prop. Code § 24.005 (amended by SB 38, eff. Jan. 1, 2026)", "rule": "Requires 3 days' written notice (pay-or-vacate for first-time delinquency) and strictly restricts service methods; improper service requires dismissal." }
+        ],
+        "draftingTraps": [
+          "Taping an eviction notice to the outside of a front door without meeting the narrow statutory exceptions in Tex. Prop. Code § 24.005(f-1) invalidates service.",
+          "Serving an unconditional notice to vacate on a first-time delinquent residential tenant without offering the pay-or-vacate cure option violates SB 38."
+        ]
+      },
+      "NJ": {
+        "summary": "Under New Jersey's Anti-Eviction Act (N.J.S.A. 2A:18-61.1(a), 2A:18-61.2), no pre-suit Notice to Quit is required for straight nonpayment of rent—landlords may file directly in Special Civil Part, and tenants retain a statutory right to pay all arrears and court costs to dismiss the action (up to 3 business days after lockout under N.J.S.A. 2A:42-10.16a). By contrast, evicting for habitual late payment or lease violations requires a written Notice to Cease followed by a 1-month Notice to Quit.",
+        "keyStatutes": [
+          { "citation": "N.J.S.A. 2A:18-61.1, 2A:18-61.2 & 2A:42-10.16a", "rule": "No pre-suit notice for straight nonpayment (with post-lockout 3-business-day pay-and-stay right), but habitual late payment and lease violations require a two-step Notice to Cease + 1-month Notice to Quit." }
+        ],
+        "draftingTraps": [
+          "Attempting to evict for a lease violation or habitual late payment using a single pay-or-cure notice without serving the mandatory two-step Notice to Cease and 1-month Notice to Quit results in jurisdictional dismissal.",
+          "Demanding late fees or attorney's fees in a nonpayment complaint is barred unless the written lease explicitly defines them as 'additional rent' and complies with federal/local restrictions."
+        ]
+      },
+      "WA": {
+        "summary": "Washington RCW 59.18.057 mandates using the exact verbatim statutory 14-Day Notice to Pay Rent or Vacate form—including required legal-aid, ERPP/dispute-resolution, and tenant-rights disclosures—before filing an unlawful detainer for nonpayment. Non-rent charges (such as late fees or utility bills not defined as rent) cannot be included, and statewide just-cause rules (RCW 59.18.650) govern all terminations.",
+        "keyStatutes": [
+          { "citation": "RCW 59.18.057 & RCW 59.18.650", "rule": "Requires verbatim statutory 14-day Pay-or-Vacate form for nonpayment (rent only) and strict compliance with statewide just-cause eviction notice periods." }
+        ],
+        "draftingTraps": [
+          "Serving a generic pay-or-quit template instead of the verbatim RCW 59.18.057 statutory form deprives the court of subject-matter jurisdiction in Washington.",
+          "Combining a 10-day comply-or-vacate lease violation notice with a 14-day rent demand violates statutory notice-form rules."
+        ]
+      }
+    },
+    "tpl-residential-pet-addendum": {
+      "CO": {
+        "summary": "Colorado's HB 23-1068 (C.R.S. § 38-12-106) strictly caps refundable pet security deposits at $300, prohibits nonrefundable pet deposits, and caps monthly pet rent at the greater of $35 per month or 1.5% of the tenant's monthly rent. Landlords and insurers are also restricted from arbitrary breed-based exclusions under C.R.S. § 10-4-110.8(16).",
+        "keyStatutes": [
+          { "citation": "C.R.S. § 38-12-106 (HB 23-1068)", "rule": "Caps refundable pet deposits at $300, bans nonrefundable pet deposits, and caps monthly pet rent at max($35, 1.5% of monthly rent)." }
+        ],
+        "draftingTraps": [
+          "Charging a $500 pet deposit, $50/month pet rent on a $2,000 lease, or any nonrefundable pet fee violates C.R.S. § 38-12-106.",
+          "Failing to exempt qualified service and emotional support animals from pet deposits and pet rent violates both the FHA and Colorado fair housing law."
+        ]
+      },
+      "CA": {
+        "summary": "Under California AB 12 (Cal. Civ. Code § 1950.5), any refundable pet deposit counts toward the overall 1-month total security deposit cap (2 months for qualifying small landlords), and Cal. Civ. Code § 1950.5(m) strictly prohibits any nonrefundable security deposit or nonrefundable pet fee. California AB 468 (Cal. Health & Safety Code § 122318) also requires a 30-day client-provider relationship before a healthcare practitioner may issue an emotional support dog letter.",
+        "keyStatutes": [
+          { "citation": "Cal. Civ. Code § 1950.5(c), (m)", "rule": "Includes pet deposits within the 1-month overall security deposit cap (AB 12) and bans all nonrefundable deposits or move-in pet fees." },
+          { "citation": "Cal. Health & Safety Code § 122318 (AB 468)", "rule": "Requires a 30-day provider-client relationship and clinical evaluation for emotional support dog documentation in California." }
+        ],
+        "draftingTraps": [
+          "Collecting a 1-month security deposit plus an additional $500 pet deposit violates AB 12's combined 1-month cap for non-exempt California landlords.",
+          "Inserting a nonrefundable one-time pet fee in Section 3 is void and unenforceable under Cal. Civ. Code § 1950.5(m)."
+        ]
+      },
+      "MA": {
+        "summary": "Massachusetts M.G.L. c. 186, § 15B(1)(b) strictly enumerates the only upfront payments a residential landlord may collect (first month, last month, 1-month security deposit, and lock/key cost). Consequently, charging a separate upfront pet deposit or one-time nonrefundable pet fee is unlawful in Massachusetts and exposes the landlord to statutory penalties.",
+        "keyStatutes": [
+          { "citation": "M.G.L. c. 186, § 15B(1)(b)", "rule": "Prohibits upfront pet deposits and one-time pet fees at lease inception; any additional pet consideration must be structured lawfully within periodic rent if permitted." }
+        ],
+        "draftingTraps": [
+          "Populating either '{{pet_deposit_amount}}' (above the 1-month overall cap) or '{{nonrefundable_pet_fee}}' in a Massachusetts pet addendum violates M.G.L. c. 186, § 15B(1)(b)."
+        ]
+      }
+    },
+    "tpl-lease-termination": {
+      "CA": {
+        "summary": "In California, a mutual lease termination containing a general release of unknown claims is unenforceable unless it quotes the exact statutory text of Cal. Civ. Code § 1542 verbatim. Furthermore, landlord-initiated tenant buyouts ('cash for keys') in San Francisco, Los Angeles, Santa Monica, and Oakland are strictly regulated by municipal buyout ordinances requiring pre-negotiation disclosures, a 30-to-45-day rescission window, and city filing—failure makes the buyout voidable by the tenant.",
+        "keyStatutes": [
+          { "citation": "Cal. Civ. Code § 1542 & § 1671(d)", "rule": "Requires verbatim statutory § 1542 waiver text to release unknown claims and generally invalidates residential lease liquidated-damage penalties." }
+        ],
+        "draftingTraps": [
+          "Paraphrasing Cal. Civ. Code § 1542 instead of reproducing the exact statutory text leaves unknown habitability or deposit claims unreleased.",
+          "Using a standard mutual termination for a landlord-initiated buyout in San Francisco (Admin. Code § 37.9E) or Los Angeles (LAMC § 151.31) without mandatory city disclosures and cooling-off periods renders the agreement voidable."
+        ]
+      }
+    },
+    "tpl-move-in-out-inspection-checklist": {
+      "WA": {
+        "summary": "Under Washington RCW 59.18.260, a landlord is strictly prohibited from collecting any residential security deposit unless a written move-in checklist specifically describing the condition and cleanliness of the premises is signed and dated by both landlord and tenant at move-in, with a copy provided to the tenant.",
+        "keyStatutes": [
+          { "citation": "RCW 59.18.260", "rule": "Makes a mutually signed written move-in condition checklist a mandatory legal prerequisite to collecting or retaining any residential security deposit." }
+        ],
+        "draftingTraps": [
+          "Collecting a security deposit before both parties sign the move-in checklist—or failing to hand the tenant a signed copy—entitles the tenant to full immediate recovery of the deposit plus attorney's fees."
+        ]
+      },
+      "MA": {
+        "summary": "Massachusetts M.G.L. c. 186, § 15B(2)(c) requires landlords who collect a security deposit to deliver a separate written Statement of Condition within 10 days of tenancy commencement, printed with a mandatory verbatim 12-point boldface statutory notice informing the tenant of their 15-day right to return a corrected list.",
+        "keyStatutes": [
+          { "citation": "M.G.L. c. 186, § 15B(2)(c)", "rule": "Mandates delivery of a Statement of Condition with verbatim 12-point boldface statutory text within 10 days of move-in; omission forfeits the right to retain any deposit for physical damage." }
+        ],
+        "draftingTraps": [
+          "Using a generic move-in checklist without the verbatim 12-point boldface statutory notice required by M.G.L. c. 186, § 15B(2)(c) bars the landlord from deducting any physical damage from the security deposit."
+        ]
+      }
+    }
+  }
+}

@@ -6,6 +6,7 @@ import { applyPreScreenSafetyFloor, evaluateLegalRiskFlags } from '../kb/riskFla
 import { searchLegalKB } from '../kb/search';
 import { getSkillById } from '../kb/skills';
 import { assembleStateSpecificContract } from '../kb/stateContractEngine';
+import { loadStateContractNotesDataset } from '../kb/stateContractNotes';
 import { getStateLawByCode, lookupStateLaw, STATE_LAW_ATTRIBUTION } from '../kb/stateLaw';
 import {
   getTemplateOrClauseById,
@@ -614,9 +615,10 @@ export async function executeLegalTool(
       if (!templateId || !rawState) {
         return { error: 'Both template_id and state_code (e.g. "CA", "TX", "NY") are required.' };
       }
-      const [tplDs, stateRes] = await Promise.all([
+      const [tplDs, stateRes, notesDs] = await Promise.all([
         loadTemplatesClausesDataset(),
-        lookupStateLaw(rawState)
+        lookupStateLaw(rawState),
+        loadStateContractNotesDataset().catch(() => null)
       ]);
       const tpl =
         tplDs.templates.find((t) => t.id === templateId) ??
@@ -639,7 +641,7 @@ export async function executeLegalTool(
         if (v !== undefined && v !== null) stringVals[k] = String(v);
       }
 
-      const assembled = assembleStateSpecificContract(tpl, stateProfile, stringVals);
+      const assembled = assembleStateSpecificContract(tpl, stateProfile, stringVals, notesDs);
       ctx.onCitation?.('tpl', tpl.id);
       ctx.onCitation?.('state', stateProfile.stateCode);
 
@@ -671,6 +673,17 @@ export async function executeLegalTool(
         stateName: assembled.stateName,
         citationTokens: [`[[tpl:${tpl.id}]]`, `[[state:${stateProfile.stateCode}]]`],
         stateComplianceAlerts: assembled.stateComplianceAlerts,
+        statePracticeNotesAppendix: assembled.statePracticeAppendix
+          ? {
+              note: 'Reference commentary only — NOT part of the rendered contract.',
+              domain: assembled.statePracticeAppendix.domainLabel,
+              templateSpotlight: assembled.statePracticeAppendix.templateSpotlight?.summary,
+              summary: assembled.statePracticeAppendix.summary,
+              keyStatutes: assembled.statePracticeAppendix.keyStatutes.slice(0, 6),
+              landmarkCases: assembled.statePracticeAppendix.landmarkCases.slice(0, 4),
+              draftingTraps: assembled.statePracticeAppendix.draftingTraps.slice(0, 6)
+            }
+          : undefined,
         fieldsChecklist: assembled.fieldsChecklist,
         missingRequiredFields: assembled.missingRequiredFields,
         lintScore: assembled.lintReport.score,

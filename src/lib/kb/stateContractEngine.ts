@@ -8,9 +8,12 @@
 import type {
   LegalTemplateEntry,
   StateContractHook,
-  StateLawProfile
+  StateContractNotesDataset,
+  StateLawProfile,
+  StatePracticeAppendix
 } from '../types/legal';
 import { lintContractDraft, type ContractLintReport } from '../utils/legalLinters';
+import { resolveStatePracticeAppendix } from './stateContractNotes';
 import { renderTemplateWithVariables } from './templatesAndClauses';
 
 export const COMMUNITY_PROPERTY_STATES = new Set([
@@ -25,7 +28,7 @@ export const COMMUNITY_PROPERTY_STATES = new Set([
   'WI'
 ]);
 
-export const JURY_WAIVER_RESTRICTED_STATES = new Set(['CA', 'GA']);
+export const JURY_WAIVER_RESTRICTED_STATES = new Set(['CA', 'GA', 'NC']);
 
 export interface TemplateFieldChecklistItem {
   key: string;
@@ -48,6 +51,7 @@ export interface StateContractAssemblyResult {
   missingRequiredFields: string[];
   stateComplianceAlerts: string[];
   stateAddendumMarkdown: string;
+  statePracticeAppendix?: StatePracticeAppendix;
   renderedMarkdown: string;
   lintReport: ContractLintReport;
 }
@@ -186,24 +190,46 @@ export function buildStateContractOverlay(
   }
 
   if (hooks.includes('jury_waiver') && JURY_WAIVER_RESTRICTED_STATES.has(stCode)) {
+    const authority =
+      stCode === 'CA'
+        ? 'Grafton Partners v. Superior Court, 36 Cal. 4th 944 (2005)'
+        : stCode === 'GA'
+          ? 'Bank South, N.A. v. Howard, 264 Ga. 339 (1994)'
+          : 'N.C. Gen. Stat. § 22B-10 (statutory prohibition on pre-dispute jury waivers)';
     alerts.push(
-      `CRITICAL (${state.stateName}): Pre-dispute contractual jury trial waivers are UNENFORCEABLE in ${state.stateName} state courts (${stCode === 'CA' ? 'Grafton Partners v. Superior Court (Cal. 2005)' : 'Bank South, N.A. v. Howard (Ga. 1994)'}). Use an express arbitration clause (FAA) or judicial reference if non-jury adjudication is desired.`
+      `CRITICAL (${state.stateName}): Pre-dispute contractual jury trial waivers are UNENFORCEABLE in ${state.stateName} state courts (${authority}). Use an express arbitration clause (FAA) or judicial reference if non-jury adjudication is desired.`
     );
     clauses.push(
       `### ${state.stateName} Pre-Dispute Jury Waiver Limitation\n` +
-        `Notice: Pre-dispute contractual waivers of the right to a civil jury trial are generally unenforceable in **${state.stateName}** courts (${stCode === 'CA' ? 'Grafton Partners v. Superior Court, 36 Cal. 4th 944 (2005)' : 'Bank South, N.A. v. Howard, 264 Ga. 339 (1994)'}). Any jury waiver herein applies only to the maximum extent permitted by applicable law.`
+        `Notice: Pre-dispute contractual waivers of the right to a civil jury trial are generally unenforceable in **${state.stateName}** courts (${authority}). Any jury waiver herein applies only to the maximum extent permitted by applicable law.`
     );
   }
 
-  if (hooks.includes('settlement_1542') && stCode === 'CA') {
-    alerts.push(
-      'California Civil Code § 1542: A general release does NOT extend to unknown claims unless the releasing party expressly quotes and waives Cal. Civ. Code § 1542.'
-    );
-    clauses.push(
-      `### California Civil Code § 1542 Express Waiver\n` +
-        `Each releasing Party expressly waives and relinquishes all rights and benefits afforded by **California Civil Code Section 1542**, which provides:\n\n` +
-        `> *"A GENERAL RELEASE DOES NOT EXTEND TO CLAIMS THAT THE CREDITOR OR RELEASING PARTY DOES NOT KNOW OR SUSPECT TO EXIST IN HIS OR HER FAVOR AT THE TIME OF EXECUTING THE RELEASE AND THAT, IF KNOWN BY HIM OR HER, WOULD HAVE MATERIALLY AFFECTED HIS OR HER SETTLEMENT WITH THE DEBTOR OR RELEASED PARTY."*`
-    );
+  if (hooks.includes('settlement_1542')) {
+    if (stCode === 'CA') {
+      alerts.push(
+        'California Civil Code § 1542: A general release does NOT extend to unknown claims unless the releasing party expressly quotes and waives Cal. Civ. Code § 1542.'
+      );
+      clauses.push(
+        `### California Civil Code § 1542 Express Waiver\n` +
+          `Each releasing Party expressly waives and relinquishes all rights and benefits afforded by **California Civil Code Section 1542**, which provides:\n\n` +
+          `> *"A GENERAL RELEASE DOES NOT EXTEND TO CLAIMS THAT THE CREDITOR OR RELEASING PARTY DOES NOT KNOW OR SUSPECT TO EXIST IN HIS OR HER FAVOR AT THE TIME OF EXECUTING THE RELEASE AND THAT, IF KNOWN BY HIM OR HER, WOULD HAVE MATERIALLY AFFECTED HIS OR HER SETTLEMENT WITH THE DEBTOR OR RELEASED PARTY."*`
+      );
+    } else if (stCode === 'MT' || stCode === 'ND' || stCode === 'SD') {
+      const statCite =
+        stCode === 'MT'
+          ? 'Mont. Code Ann. § 28-1-1602'
+          : stCode === 'ND'
+            ? 'N.D. Cent. Code § 9-13-02'
+            : 'S.D. Codified Laws § 20-7-11';
+      alerts.push(
+        `${state.stateName} Unknown-Claims Statute (${statCite}): A general release does not extend to unknown claims unless expressly waived in writing.`
+      );
+      clauses.push(
+        `### ${state.stateName} Unknown-Claims Statutory Waiver (${statCite})\n` +
+          `Each releasing Party acknowledges **${statCite}** (which provides that a general release does not extend to claims the creditor does not know or suspect to exist in the creditor's favor at the time of executing the release) and expressly waives its protection to the fullest extent permitted by ${state.stateName} law.`
+      );
+    }
   }
 
   if (hooks.includes('estate_witness_notary')) {
@@ -329,7 +355,8 @@ export function buildStateContractOverlay(
 export function assembleStateSpecificContract(
   template: LegalTemplateEntry,
   state: StateLawProfile,
-  userValues: Record<string, string> = {}
+  userValues: Record<string, string> = {},
+  notesDataset?: StateContractNotesDataset | null
 ): StateContractAssemblyResult {
   const mergedValues: Record<string, string> = {
     governing_state: state.stateName,
@@ -375,6 +402,13 @@ export function assembleStateSpecificContract(
     ]
   });
 
+  const statePracticeAppendix = resolveStatePracticeAppendix(
+    template.id,
+    state.stateCode,
+    state.stateName,
+    notesDataset
+  );
+
   return {
     templateId: template.id,
     templateTitle: template.title,
@@ -386,6 +420,7 @@ export function assembleStateSpecificContract(
     missingRequiredFields,
     stateComplianceAlerts: alerts,
     stateAddendumMarkdown: addendumMarkdown,
+    statePracticeAppendix,
     renderedMarkdown,
     lintReport
   };

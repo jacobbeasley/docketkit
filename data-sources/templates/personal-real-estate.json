@@ -708,7 +708,8 @@
     "stateClauseHooks": [
       "governing_law",
       "real_estate_disclosure_closing",
-      "consumer_udap"
+      "consumer_udap",
+      "community_property"
     ],
     "notarizationOrWitnessNote": "Purchase agreements generally do not require notarization to be binding, though the resulting deed at closing must be notarized and recorded. Many states require specific attorney-review periods or state-promulgated disclosure addenda.",
     "variables": [
@@ -853,7 +854,8 @@
     "summary": "Conveyance instrument transferring whatever ownership interest the Grantor currently holds in a parcel of real property to the Grantee, without any warranties or covenants of title. Includes parcel APN, legal description, consideration recital, no-warranty disclaimer, preparer/tax-billing block, and a Notary Acknowledgment for county recording.",
     "stateClauseHooks": [
       "governing_law",
-      "real_estate_deed_recording"
+      "real_estate_deed_recording",
+      "community_property"
     ],
     "notarizationOrWitnessNote": "REQUIRED FOR RECORDING: A Quitclaim Deed must be signed by the Grantor before a licensed Notary Public (and in states such as Florida, Georgia, Connecticut, Louisiana, and South Carolina, also before two subscribing witnesses) and recorded with the County Recorder / Register of Deeds. Verify county margin, font-size, and transfer-tax declaration rules before recording.",
     "variables": [

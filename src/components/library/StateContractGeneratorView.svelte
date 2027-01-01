@@ -1,12 +1,17 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { assembleStateSpecificContract } from '../../lib/kb/stateContractEngine';
+  import {
+    formatStatePracticeAppendixMarkdown,
+    loadStateContractNotesDataset
+  } from '../../lib/kb/stateContractNotes';
   import { loadStateLawDataset } from '../../lib/kb/stateLaw';
   import { loadTemplatesClausesDataset } from '../../lib/kb/templatesAndClauses';
   import { appState } from '../../lib/stores/appState.svelte';
   import { projectsStore } from '../../lib/stores/projects.svelte';
   import type {
     LegalTemplateEntry,
+    StateContractNotesDataset,
     StateLawProfile,
     TemplateAudience
   } from '../../lib/types/legal';
@@ -23,7 +28,10 @@
 
   let templates = $state<LegalTemplateEntry[]>([]);
   let states = $state<StateLawProfile[]>([]);
+  let notesDataset = $state<StateContractNotesDataset | null>(null);
   let loading = $state(true);
+  let notesExpanded = $state(typeof window !== 'undefined' ? window.innerWidth >= 860 : true);
+  let notesCopied = $state(false);
 
   let audienceFilter = $state<'all' | TemplateAudience>('all');
   let categoryFilter = $state<string>('all');
@@ -40,10 +48,12 @@
   });
 
   onMount(async () => {
-    const [tDs, sDs] = await Promise.all([
+    const [tDs, sDs, nDs] = await Promise.all([
       loadTemplatesClausesDataset().catch(() => null),
-      loadStateLawDataset().catch(() => null)
+      loadStateLawDataset().catch(() => null),
+      loadStateContractNotesDataset().catch(() => null)
     ]);
+    if (nDs) notesDataset = nDs;
     if (tDs) {
       templates = tDs.templates;
       if (appState.selectedTemplateId && tDs.templates.some((t) => t.id === appState.selectedTemplateId)) {
@@ -84,9 +94,27 @@
 
   let assembled = $derived(
     activeTemplate && activeState
-      ? assembleStateSpecificContract(activeTemplate, activeState, fieldValues)
+      ? assembleStateSpecificContract(activeTemplate, activeState, fieldValues, notesDataset)
       : null
   );
+
+  let appendix = $derived(assembled?.statePracticeAppendix ?? null);
+
+  async function copyPracticeNotes() {
+    if (!assembled?.statePracticeAppendix) return;
+    const md = formatStatePracticeAppendixMarkdown(assembled.statePracticeAppendix);
+    try {
+      await navigator.clipboard.writeText(md);
+      notesCopied = true;
+      setTimeout(() => (notesCopied = false), 2000);
+    } catch {
+      downloadTextFile(
+        `${activeTemplate?.id ?? 'contract'}-${assembled.stateCode.toLowerCase()}-practice-notes.md`,
+        md,
+        'text/markdown'
+      );
+    }
+  }
 
   let personalCount = $derived(
     templates.filter((t) => t.audience === 'personal' || t.audience === 'both').length
@@ -290,6 +318,89 @@
             </div>
           {/if}
 
+          {#if appendix}
+            <section class="appendix-card" aria-label="State Practice Notes and Case Law Appendix">
+              <div class="appendix-head">
+                <button
+                  type="button"
+                  class="appendix-toggle"
+                  aria-expanded={notesExpanded}
+                  onclick={() => (notesExpanded = !notesExpanded)}
+                >
+                  <span class="appendix-caret" aria-hidden="true">{notesExpanded ? '▾' : '▸'}</span>
+                  <span class="appendix-title">
+                    📚 {appendix.stateName} ({appendix.stateCode}) Practice Notes &amp; Case Law
+                  </span>
+                  <span class="badge appendix-excl-badge">Reference Only · Not Part of Contract</span>
+                </button>
+                <div class="appendix-meta-right">
+                  <span class="appendix-counts">
+                    {appendix.keyStatutes.length} Statutes · {appendix.landmarkCases.length} Cases · {appendix.draftingTraps.length} Traps
+                  </span>
+                  <button
+                    type="button"
+                    class="btn btn-sm"
+                    title="Copy standalone practice notes (not included in contract export)"
+                    onclick={() => void copyPracticeNotes()}
+                  >
+                    {notesCopied ? '✓ Copied' : '📋 Copy Notes'}
+                  </button>
+                </div>
+              </div>
+
+              {#if notesExpanded}
+                <div class="appendix-body">
+                  <p class="appendix-disclaimer">{appendix.excludedFromContractNotice}</p>
+
+                  {#if appendix.templateSpotlight?.summary}
+                    <div class="appendix-spotlight">
+                      <strong>★ {assembled.templateTitle} — {appendix.stateName} Spotlight</strong>
+                      <p>{appendix.templateSpotlight.summary}</p>
+                    </div>
+                  {/if}
+
+                  <div class="appendix-section">
+                    <strong>State Law Overview ({appendix.domainLabel})</strong>
+                    <p>{appendix.summary}</p>
+                  </div>
+
+                  {#if appendix.keyStatutes.length > 0}
+                    <div class="appendix-section">
+                      <strong>Controlling Statutes</strong>
+                      <ul>
+                        {#each appendix.keyStatutes as st}
+                          <li><code>{st.citation}</code> — {st.rule}</li>
+                        {/each}
+                      </ul>
+                    </div>
+                  {/if}
+
+                  {#if appendix.landmarkCases.length > 0}
+                    <div class="appendix-section">
+                      <strong>Key State Case Law</strong>
+                      <ul>
+                        {#each appendix.landmarkCases as c}
+                          <li><em>{c.caseName}</em> ({c.citation}) — {c.holding}</li>
+                        {/each}
+                      </ul>
+                    </div>
+                  {/if}
+
+                  {#if appendix.draftingTraps.length > 0}
+                    <div class="appendix-section">
+                      <strong>State Quirks &amp; Drafting Traps Factored In</strong>
+                      <ul>
+                        {#each appendix.draftingTraps as trap}
+                          <li>{trap}</li>
+                        {/each}
+                      </ul>
+                    </div>
+                  {/if}
+                </div>
+              {/if}
+            </section>
+          {/if}
+
           <div class="fields-box">
             <div class="fields-head">
               <strong>📝 Required Template Fields ({assembled.fieldsChecklist.filter((f) => f.filled).length}/{assembled.fieldsChecklist.length} populated)</strong>
@@ -447,6 +558,112 @@
   .alerts-box ul {
     margin: 6px 0 0;
     padding-left: 18px;
+  }
+
+  .appendix-card {
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-strong, var(--border-subtle));
+    background: var(--bg-surface);
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+  }
+
+  .appendix-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 12px;
+    background: var(--bg-subtle);
+    border-radius: var(--radius-md);
+  }
+
+  .appendix-toggle {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    text-align: left;
+    color: var(--text-primary);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
+  .appendix-caret {
+    font-size: 0.9rem;
+    color: var(--brand);
+    width: 14px;
+    display: inline-block;
+  }
+
+  .appendix-excl-badge {
+    font-size: 0.7rem;
+    font-weight: 500;
+    background: var(--brand-soft);
+    color: var(--brand);
+  }
+
+  .appendix-meta-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .appendix-counts {
+    font-size: 0.74rem;
+    color: var(--text-muted);
+  }
+
+  .appendix-body {
+    padding: 10px 12px 12px;
+    border-top: 1px solid var(--border-subtle);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 0.8rem;
+  }
+
+  .appendix-disclaimer {
+    margin: 0;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+
+  .appendix-spotlight {
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    border-left: 3px solid var(--brand);
+    background: var(--brand-soft);
+  }
+
+  .appendix-spotlight p,
+  .appendix-section p {
+    margin: 4px 0 0;
+    line-height: 1.45;
+  }
+
+  .appendix-section ul {
+    margin: 4px 0 0;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .appendix-section code {
+    font-size: 0.76rem;
+    background: var(--bg-subtle);
+    padding: 1px 4px;
+    border-radius: 3px;
   }
 
   .fields-box {

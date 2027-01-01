@@ -441,7 +441,8 @@
     "stateClauseHooks": [
       "governing_law",
       "residential_lease",
-      "real_estate_disclosure_closing"
+      "real_estate_disclosure_closing",
+      "real_estate_deed_recording"
     ],
     "notarizationOrWitnessNote": "While the lease-option itself is enforceable when signed in writing, recording a short-form Memorandum of Option in the county land records (which requires notarized signatures by both parties) is strongly recommended to protect the Tenant-Buyer's purchase option against subsequent liens or sales.",
     "variables": [
@@ -582,7 +583,8 @@
       "governing_law",
       "usury_promissory",
       "real_estate_disclosure_closing",
-      "real_estate_deed_recording"
+      "real_estate_deed_recording",
+      "community_property"
     ],
     "notarizationOrWitnessNote": "A Land Contract (or a Memorandum of Land Contract) MUST be notarized (and witnessed where required by state law) and recorded in the county land records promptly after execution to protect the Buyer's equitable interest against subsequent liens, judgments, or transfers by the Seller.",
     "variables": [
@@ -861,7 +863,8 @@
     "summary": "Clean-room Real Estate Easement & Right-of-Way Agreement granting an appurtenant or in-gross easement for driveway ingress/egress, utilities, or drainage—defining dominant and servient parcels, exact easement corridor, non-interference, maintenance and repair cost sharing, indemnification, relocation/termination, and recording acknowledgment.",
     "stateClauseHooks": [
       "governing_law",
-      "real_estate_deed_recording"
+      "real_estate_deed_recording",
+      "community_property"
     ],
     "notarizationOrWitnessNote": "Because an easement creates an interest in real property that binds future owners, this Agreement MUST be signed by the Grantor (and Grantee if assuming maintenance obligations), notarized (plus witnesses where required by state law), and recorded in the county land records. Existing mortgage lenders on the Servient Parcel should also sign a Lender Consent / Subordination so foreclosure cannot extinguish the easement.",
     "variables": [

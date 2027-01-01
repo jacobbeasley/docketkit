@@ -536,7 +536,8 @@
     "stateClauseHooks": [
       "governing_law",
       "usury_promissory",
-      "jury_waiver"
+      "jury_waiver",
+      "community_property"
     ],
     "notarizationOrWitnessNote": "Notarization is strongly recommended to prevent future signature disputes and is required by some lenders or landlords when guaranteeing high-value leases or loans.",
     "variables": [

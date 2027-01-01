@@ -1,0 +1,1933 @@
+{
+  "domain": "corporate_ma",
+  "templateIds": [
+    "tpl-llc-operating-agreement",
+    "tpl-general-partnership-agreement",
+    "tpl-founders-shareholder-agreement",
+    "tpl-corporate-bylaws",
+    "tpl-business-asset-purchase"
+  ],
+  "states": {
+    "AL": {
+      "summary": "Alabama governs LLCs under the Alabama Limited Liability Company Law (Ala. Code § 10A-5A-1.01 et seq.), which blends Delaware-style freedom of contract with explicit statutory provisions allowing operating agreements to expand, restrict, or eliminate fiduciary duties except the implied contractual covenant of good faith and fair dealing. Corporations follow the Alabama Business Corporation Law (Ala. Code Title 10A, Chapter 2A, modeled on the MBCA), general partnerships follow RUPA (Ala. Code § 10A-8A-1.01 et seq.), and asset purchasers face Alabama's continuity-of-enterprise successor-liability doctrine in product-liability actions alongside state tax-clearance obligations.",
+      "keyStatutes": [
+        {
+          "citation": "Ala. Code § 10A-5A-1.08",
+          "rule": "Permits an LLC agreement to expand, restrict, or eliminate fiduciary duties (including loyalty and care) except the implied contractual covenant of good faith and fair dealing."
+        },
+        {
+          "citation": "Ala. Code § 10A-2A-1.01 et seq.",
+          "rule": "Alabama Business Corporation Law (MBCA-based) governing corporate bylaws, shareholder meetings, director standards of conduct, and indemnification."
+        },
+        {
+          "citation": "Ala. Code § 10A-8A-1.01 et seq.",
+          "rule": "Alabama Partnership Law (RUPA-based) establishing entity-theory general partnerships with joint and several partner liability."
+        },
+        {
+          "citation": "Ala. Code § 8-1-190(b)(3)",
+          "rule": "Alabama Restrictive Covenant Act expressly permits reasonable sale-of-business non-competition covenants tied to business goodwill."
+        },
+        {
+          "citation": "Ala. Code § 40-23-25",
+          "rule": "Imposes successor liability on an asset purchaser for unpaid Alabama sales tax unless the purchaser withholds sufficient purchase money until the seller produces a tax-paid receipt or certificate."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Andrews v. John E. Smith's Sons Co.",
+          "citation": "369 So. 2d 781 (Ala. 1979)",
+          "holding": "Recognizes a continuity-of-enterprise exception under which an asset purchaser continuing the seller's product line and operations may inherit tort liability despite an contractual exclusion of liabilities."
+        }
+      ],
+      "draftingTraps": [
+        "Failing to withhold purchase price or obtain an Alabama Department of Revenue sales-tax clearance certificate under Ala. Code § 40-23-25 exposes an asset buyer to statutory successor tax liability.",
+        "Under Andrews v. John E. Smith's Sons Co., an APA's Excluded Liabilities clause alone will not insulate an asset buyer from legacy product-liability claims if the buyer retains the seller's management, personnel, location, and trade name.",
+        "Because Ala. Code § 10A-5A-1.08 requires clear contractual language to modify default fiduciary duties, generic RULLCA-style standard-of-care clauses can inadvertently preserve broader duties than intended."
+      ]
+    },
+    "AK": {
+      "summary": "Alaska LLCs operate under the Alaska Revised Limited Liability Company Act (AS 10.50.010 et seq.), which provides strong charging-order exclusivity for both multi-member and single-member LLCs (AS 10.50.380) and broad flexibility in structuring management. Corporations are governed by the Alaska Corporations Code (AS 10.06), general partnerships follow RUPA (AS 32.06), and while Alaska is a common-law marital property state by default, spouses may opt into community property by written agreement under AS 34.77.",
+      "keyStatutes": [
+        {
+          "citation": "AS 10.50.380",
+          "rule": "Establishes a charging order as the exclusive remedy of a judgment creditor against a member's LLC interest, without foreclosure rights."
+        },
+        {
+          "citation": "AS 10.06.005 et seq.",
+          "rule": "Alaska Corporations Code governing corporate bylaws, shareholder voting, cumulative voting defaults (unless eliminated in articles), and director duties."
+        },
+        {
+          "citation": "AS 32.06.201 et seq.",
+          "rule": "Alaska Uniform Partnership Act (RUPA) governing general partnership formation, fiduciary duties, dissociation, and buyouts."
+        },
+        {
+          "citation": "AS 34.77.010 et seq.",
+          "rule": "Alaska Community Property Act allowing married couples to opt into community property by written agreement or trust, which can affect equity transfer restrictions."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under AS 10.06.420(d), cumulative voting for corporate directors applies by default unless expressly eliminated in the Articles of Incorporation—bylaws alone cannot override it.",
+        "Because married founders or LLC members in Alaska may have executed an opt-in community property agreement under AS 34.77, counsel should confirm marital property status before omitting spousal consent addenda.",
+        "Alaska has no general state sales tax, but municipal sales-tax ordinances (e.g., Juneau, Fairbanks boroughs) may impose local tax-clearance obligations in asset sales."
+      ]
+    },
+    "AZ": {
+      "summary": "Arizona modernized its LLC governance under the Arizona Limited Liability Company Act (A.R.S. § 29-3101 et seq., modeled on RULLCA), which restricts eliminating the implied covenant of good faith and fair dealing and requires clear operating-agreement terms to alter default duties. Corporations follow the MBCA-based Arizona Business Corporation Act (A.R.S. Title 10), partnerships follow RUPA (A.R.S. § 29-1001 et seq.), and Arizona's strict community-property regime (A.R.S. § 25-211) makes spousal consent essential for founder equity, LLC transfer restrictions, and business asset sales.",
+      "keyStatutes": [
+        {
+          "citation": "A.R.S. § 29-3105",
+          "rule": "RULLCA-based scope of operating agreement: permits modifying or eliminating duties of loyalty and care if not manifestly unreasonable, but cannot eliminate good faith and fair dealing or authorize willful/intentional misconduct."
+        },
+        {
+          "citation": "A.R.S. § 29-3503",
+          "rule": "Makes a charging order the exclusive remedy for a judgment creditor of an LLC member (applicable to multi-member and single-member LLCs)."
+        },
+        {
+          "citation": "A.R.S. § 25-211 & § 25-214",
+          "rule": "Community property rules requiring joinder of both spouses for certain major dispositions and subjecting a married member's or founder's equity interest to community ownership."
+        },
+        {
+          "citation": "A.R.S. § 42-1110",
+          "rule": "Imposes successor liability on an asset buyer for unpaid Arizona transaction privilege (sales) tax unless the buyer withholds purchase price until the seller delivers a Department of Revenue receipt or certificate."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Omitting a Spousal Consent addendum in an LLC Operating Agreement or Founders Agreement leaves ROFR, vesting repurchase, and drag-along provisions vulnerable in an Arizona community-property dissolution.",
+        "Arizona requires new LLCs to satisfy a newspaper publication requirement in counties other than Maricopa and Pima (A.R.S. § 29-3201(G)), where Arizona Corporation Commission online posting suffices.",
+        "Asset buyers must obtain an Arizona Department of Revenue tax clearance letter under A.R.S. § 42-1110 or escrow funds to avoid inheriting unpaid transaction privilege tax."
+      ]
+    },
+    "AR": {
+      "summary": "Arkansas enacted the Uniform Limited Liability Company Act (Ark. Code Ann. § 4-38-101 et seq., RULLCA) effective September 1, 2021, bringing standardized fiduciary-duty modification limits and charging-order rules. Corporations are governed by the Arkansas Business Corporation Act of 1987 (Ark. Code Ann. § 4-27-101 et seq., MBCA), general partnerships follow RUPA (Ark. Code Ann. § 4-46-101 et seq.), and Ark. Code Ann. § 4-75-101 codifies a dedicated statutory framework for sale-of-business and employment restrictive covenants.",
+      "keyStatutes": [
+        {
+          "citation": "Ark. Code Ann. § 4-38-105",
+          "rule": "RULLCA operating-agreement boundary: bars eliminating the implied covenant of good faith and fair dealing or relieving liability for bad faith, willful/intentional misconduct, or knowing violation of law."
+        },
+        {
+          "citation": "Ark. Code Ann. § 4-27-101 et seq.",
+          "rule": "Arkansas Business Corporation Act governing bylaws, shareholder meetings, director standards, and indemnification."
+        },
+        {
+          "citation": "Ark. Code Ann. § 4-46-101 et seq.",
+          "rule": "Arkansas Uniform Partnership Act (1996 / RUPA) governing general partnership governance, fiduciary duties, and buyouts."
+        },
+        {
+          "citation": "Ark. Code Ann. § 4-75-101",
+          "rule": "Authorizes reasonable restrictive covenants and expressly preserves broader enforceability for sale-of-business non-competition agreements."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Legacy Arkansas operating agreements drafted under the repealed Small Business Entity Tax Pass Through Act (Ark. Code Ann. § 4-32) should be audited against the 2021 RULLCA statute (§ 4-38) for updated default voting and dissociation rules.",
+        "Under Ark. Code Ann. § 4-27-704, shareholder action by less-than-unanimous written consent requires express authorization in the Articles of Incorporation unless all voting shareholders sign.",
+        "Asset buyers should verify Arkansas Department of Finance and Administration gross-receipts tax clearance and UCC filings before closing."
+      ]
+    },
+    "CA": {
+      "summary": "California imposes some of the nation's strictest statutory overlays on corporate, LLC, and M&A agreements: RULLCA (Cal. Corp. Code § 17701.01 et seq.) limits fiduciary-duty waivers and levies an $800 minimum annual franchise tax; Cal. Corp. Code § 2115 purports to apply California corporate governance rules to certain quasi-foreign corporations; pre-dispute jury waivers are void; employee non-competes and non-solicitation clauses are void with affirmative civil-penalty risk under AB 1076/SB 699; and asset acquisitions trigger product-line successor liability, UCC Article 6 bulk-sales notices, and CDTFA/EDD tax-clearance withholding.",
+      "keyStatutes": [
+        {
+          "citation": "Cal. Corp. Code § 17701.10",
+          "rule": "California RULLCA prohibits eliminating the duty of loyalty, duty of care, or implied covenant of good faith and fair dealing, permitting only reasonable contractual modifications."
+        },
+        {
+          "citation": "Cal. Bus. & Prof. Code §§ 16600, 16600.1, 16600.5 & 16601",
+          "rule": "Voids employee non-competes and non-solicitation clauses nationwide as to CA employees (making inclusion an unlawful practice), with a strict exception under § 16601 for bona fide sales of business goodwill limited to specified counties/cities."
+        },
+        {
+          "citation": "Cal. Lab. Code §§ 2870–2872 & § 925",
+          "rule": "Carves out off-duty personal inventions from IP assignments (requiring mandatory written notice under § 2872) and prohibits non-CA choice-of-law/venue for CA-resident employees absent counsel negotiation."
+        },
+        {
+          "citation": "Cal. Corp. Code §§ 307, 600(d), 708 & 2115",
+          "rule": "Mandates 48-hour special board meeting notice (§ 307), 10% shareholder special-meeting right (§ 600(d)), default cumulative voting (§ 708), and quasi-foreign corporation coverage (§ 2115)."
+        },
+        {
+          "citation": "Cal. Com. Code §§ 6101–6111; Cal. Rev. & Tax. Code §§ 6811–6812; Cal. Unemp. Ins. Code § 1731",
+          "rule": "California retains UCC Article 6 bulk-sales notice rules and imposes personal buyer liability for unpaid seller sales and payroll taxes unless purchase funds are withheld pending CDTFA/EDD clearance."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Ray v. Alad Corp.",
+          "citation": "19 Cal. 3d 22 (1977)",
+          "holding": "Establishes California's product-line successor liability doctrine, holding an asset purchaser strictly liable for defective products of the seller's continued manufacturing line despite an Excluded Liabilities clause."
+        },
+        {
+          "caseName": "Grafton Partners L.P. v. Superior Court",
+          "citation": "36 Cal. 4th 944 (2005)",
+          "holding": "Pre-dispute contractual jury trial waivers are unenforceable in California courts; parties seeking to avoid jury trials must use arbitration or statutory judicial reference."
+        },
+        {
+          "caseName": "Edwards v. Arthur Andersen LLP",
+          "citation": "44 Cal. 4th 937 (2008)",
+          "holding": "Rejects the narrow-restraint doctrine and strictly invalidates post-employment non-competition and customer non-solicitation covenants under Cal. Bus. & Prof. Code § 16600 unless within a statutory exception."
+        },
+        {
+          "caseName": "Jones v. H. F. Ahmanson & Co.",
+          "citation": "1 Cal. 3d 93 (1969)",
+          "holding": "Controlling shareholders owe a comprehensive fiduciary duty of good faith and inherent fairness to minority shareholders and may not use control to benefit themselves to the minority's detriment."
+        }
+      ],
+      "draftingTraps": [
+        "Pre-dispute jury trial waivers in all four contract templates are void in California under Grafton Partners; replace with an arbitration or Cal. Code Civ. Proc. § 638 judicial-reference clause.",
+        "Including a post-departure employee non-solicitation clause (as in Founders Agreement Section 7.1) violates Cal. Bus. & Prof. Code §§ 16600/16600.1—a generic savings clause does not eliminate statutory exposure.",
+        "Married California LLC members and founders must execute a Spousal Consent addendum under Cal. Fam. Code § 760 to bind community-property interests to ROFR, vesting, and repurchase terms.",
+        "Bylaws setting a 20% shareholder special-meeting threshold or 24-hour special board notice directly conflict with Cal. Corp. Code § 600(d) (10% statutory right) and § 307(a)(2) (48-hour minimum)."
+      ]
+    },
+    "CO": {
+      "summary": "Colorado governs LLCs under the Colorado Limited Liability Company Act (C.R.S. § 7-80-101 et seq.), a flexible non-RULLCA statute allowing broad contractual tailoring of fiduciary duties (except the implied covenant of good faith and fair dealing). Corporations follow the Colorado Business Corporation Act (C.R.S. Title 7, Articles 101–117, MBCA), general partnerships follow RUPA (C.R.S. § 7-64-101 et seq.), and C.R.S. § 8-2-113 heavily penalizes improper restrictive covenants while preserving a narrow sale-of-business exception.",
+      "keyStatutes": [
+        {
+          "citation": "C.R.S. § 7-80-108",
+          "rule": "Operating agreement may modify or eliminate member/manager fiduciary duties so long as it does not eliminate the implied contractual covenant of good faith and fair dealing."
+        },
+        {
+          "citation": "C.R.S. § 8-2-113(3)(c)",
+          "rule": "Voids most non-competes with up to $5,000 per-worker statutory penalties, but expressly permits reasonable covenants for the purchase and sale of a business or its assets."
+        },
+        {
+          "citation": "C.R.S. § 7-64-101 et seq.",
+          "rule": "Colorado Uniform Partnership Act (1997 / RUPA) governing general partnership governance, dissociation, and buyouts."
+        },
+        {
+          "citation": "C.R.S. § 39-26-117",
+          "rule": "Imposes a first and prior statutory lien for unpaid Colorado sales tax on transferred business assets unless the buyer withholds purchase price pending a Department of Revenue receipt."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under C.R.S. § 8-2-113, an unenforceable founder non-compete or customer non-solicitation clause can trigger $5,000 per-worker statutory penalties, attorney fees, and injunctive relief—do not rely on a generic savings clause.",
+        "Colorado sales-tax liens attach directly to business furniture, fixtures, and equipment under C.R.S. § 39-26-117(1)(a), requiring a tax-status letter and escrow holdback in every Colorado APA.",
+        "Colorado choice-of-law/venue clauses in founder agreements for Colorado-resident workers are void under C.R.S. § 8-2-113(6) as to restrictive-covenant enforcement."
+      ]
+    },
+    "CT": {
+      "summary": "Connecticut adopted the Connecticut Uniform Limited Liability Company Act (Conn. Gen. Stat. § 34-243 et seq., RULLCA), prohibiting elimination of the implied covenant of good faith and fair dealing while allowing reasonable contractual tailoring of loyalty and care duties. Corporations follow the MBCA-based Connecticut Business Corporation Act (Conn. Gen. Stat. § 33-600 et seq.), general partnerships follow RUPA (Conn. Gen. Stat. § 34-300 et seq.), and asset purchasers face strict Connecticut Department of Revenue Services (DRS) successor tax-clearance rules.",
+      "keyStatutes": [
+        {
+          "citation": "Conn. Gen. Stat. § 34-243d",
+          "rule": "RULLCA operating-agreement limits: cannot eliminate good faith and fair dealing or relieve liability for bad faith, willful/intentional misconduct, or knowing violation of law."
+        },
+        {
+          "citation": "Conn. Gen. Stat. § 33-600 et seq.",
+          "rule": "Connecticut Business Corporation Act (MBCA) governing corporate bylaws, meetings, director standards, and shareholder inspection."
+        },
+        {
+          "citation": "Conn. Gen. Stat. § 34-300 et seq.",
+          "rule": "Connecticut Uniform Partnership Act (RUPA) governing general partnerships."
+        },
+        {
+          "citation": "Conn. Gen. Stat. § 12-424",
+          "rule": "Makes an asset purchaser personally liable for the seller's unpaid Connecticut sales and use taxes unless the buyer withholds purchase price until DRS issues a tax clearance certificate."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Failing to request a Connecticut DRS tax clearance certificate under Conn. Gen. Stat. § 12-424 (DRS has 60 days to respond) exposes an APA buyer to personal liability for the seller's unpaid sales/use taxes.",
+        "Connecticut is an 'all-or-nothing' / strict blue-pencil jurisdiction for overbroad restrictive covenants only where grammatically severable; tailor APA sale-of-business non-competes narrowly.",
+        "Under Conn. Gen. Stat. § 33-698, less-than-unanimous shareholder written consent requires express authorization in the Certificate of Incorporation."
+      ]
+    },
+    "DE": {
+      "summary": "Delaware is the premier U.S. corporate and alternative-entity jurisdiction, anchored by the Delaware General Corporation Law (8 Del. C. § 101 et seq.), the Delaware Limited Liability Company Act (6 Del. C. § 18-101 et seq.), and the Delaware Revised Uniform Partnership Act (6 Del. C. § 15-101 et seq.). Delaware policy maximizes freedom of contract in LLC and partnership agreements—permitting full elimination of fiduciary duties (except the implied contractual covenant of good faith and fair dealing)—while Chancery Court jurisprudence closely polices corporate board duties and overbroad sale-of-business non-competes.",
+      "keyStatutes": [
+        {
+          "citation": "6 Del. C. § 18-1101(b), (c), (e) & § 18-1104",
+          "rule": "Grants maximum freedom of contract in LLC agreements and allows total elimination of fiduciary duties and monetary liability (except bad-faith violations of the implied covenant of good faith and fair dealing), while confirming default fiduciary duties apply if not clearly disclaimed."
+        },
+        {
+          "citation": "8 Del. C. §§ 102(b)(7), 109, 145, 211, 216 & 228",
+          "rule": "DGCL framework permitting director/officer exculpation in the charter (§ 102(b)(7)), bylaw amendments (§ 109), mandatory/permissive indemnification (§ 145), remote meetings (§ 211), ≥1/3 quorum (§ 216), and non-unanimous shareholder written consent (§ 228)."
+        },
+        {
+          "citation": "6 Del. C. § 15-103",
+          "rule": "Delaware RUPA allows a partnership agreement to restrict or eliminate fiduciary duties except the implied contractual covenant of good faith and fair dealing—broader than uniform RUPA."
+        },
+        {
+          "citation": "19 Del. C. § 805",
+          "rule": "Voids employee invention assignment clauses covering inventions developed entirely on personal time without employer equipment or trade secrets that do not relate to the employer's business."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Auriga Capital Corp. v. Gatz Properties, LLC",
+          "citation": "40 A.3d 839 (Del. Ch. 2012), aff'd, 59 A.3d 1206 (Del. 2012)",
+          "holding": "Default fiduciary duties apply to Delaware LLC managers unless the LLC agreement clearly and unambiguously restricts or eliminates them (codified in 6 Del. C. § 18-1104)."
+        },
+        {
+          "caseName": "Elf Atochem North America, Inc. v. Jaffari",
+          "citation": "727 A.2d 286 (Del. 1999)",
+          "holding": "An LLC is bound by its LLC agreement's forum-selection and arbitration clauses even if the LLC itself did not sign the agreement, reflecting Delaware's strong freedom-of-contract policy."
+        },
+        {
+          "caseName": "In re Caremark International Inc. Derivative Litigation",
+          "citation": "698 A.2d 959 (Del. Ch. 1996)",
+          "holding": "Corporate directors' duty of loyalty includes a good-faith oversight obligation to implement and monitor mission-critical compliance and reporting systems."
+        },
+        {
+          "caseName": "Revlon, Inc. v. MacAndrews & Forbes Holdings, Inc.",
+          "citation": "506 A.2d 173 (Del. 1986)",
+          "holding": "Once a corporation's sale or breakup becomes inevitable, the board's fiduciary duty shifts to obtaining the highest value reasonably attainable for shareholders."
+        },
+        {
+          "caseName": "VantagePoint Venture Partners 1996 v. Examen, Inc.",
+          "citation": "871 A.2d 1108 (Del. 2005)",
+          "holding": "Under the internal affairs doctrine, Delaware law—not California Corp. Code § 2115—governs the internal corporate voting rights of a Delaware corporation."
+        },
+        {
+          "caseName": "Ainslie v. Cantor Fitzgerald, L.P.",
+          "citation": "312 A.3d 674 (Del. 2024)",
+          "holding": "Forfeiture-for-competition clauses in Delaware limited partnership agreements are enforceable under freedom of contract without traditional employment non-compete reasonableness scrutiny."
+        }
+      ],
+      "draftingTraps": [
+        "Under DGCL § 109(a), the Board of Directors has NO power to adopt, amend, or repeal Bylaws unless that authority is expressly granted in the Certificate of Incorporation.",
+        "Under 6 Del. C. § 18-1104 and Auriga Capital, an LLC Operating Agreement that omits an explicit fiduciary-duty waiver leaves managers subject to full corporate-style duties of loyalty and care.",
+        "Recent Delaware Chancery decisions increasingly refuse to blue-pencil overbroad sale-of-business non-competes that extend to the buyer's broader affiliates rather than the target's actual acquired goodwill."
+      ]
+    },
+    "DC": {
+      "summary": "The District of Columbia consolidated its entity laws into Title 29 of the D.C. Code, enacting RULLCA for LLCs (D.C. Code § 29-801.01 et seq.), the MBCA for corporations (D.C. Code § 29-301.01 et seq.), and RUPA for general partnerships (D.C. Code § 29-601.01 et seq.). D.C. enforces one of the strictest non-compete statutes in the country (D.C. Code § 32-581.01 et seq.), which voids most employee non-competes while carving out bona fide sales of a business, and requires 15-day pre-closing bulk-sales tax notice to the Office of Tax and Revenue.",
+      "keyStatutes": [
+        {
+          "citation": "D.C. Code § 29-801.07",
+          "rule": "D.C. RULLCA restricts operating agreements from eliminating the implied covenant of good faith and fair dealing or relieving bad-faith/willful misconduct."
+        },
+        {
+          "citation": "D.C. Code § 29-301.01 et seq.",
+          "rule": "D.C. Business Corporation Act (MBCA) governing corporate bylaws, meetings, director standards, and indemnification."
+        },
+        {
+          "citation": "D.C. Code § 32-581.02 & § 32-581.01(15)",
+          "rule": "Ban on Non-Compete Agreements Amendment Act voids non-competes for non-highly-compensated employees but expressly exempts covenants entered into in connection with the sale of a business."
+        },
+        {
+          "citation": "D.C. Code § 47-4461",
+          "rule": "Requires an asset purchaser to notify the D.C. Office of Tax and Revenue at least 15 days before taking possession or paying consideration to avoid successor liability for seller sales taxes."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Asset buyers in D.C. must file bulk-sale notice with the Office of Tax and Revenue at least 15 days before closing under D.C. Code § 47-4461 or risk personal liability for the seller's unpaid taxes.",
+        "Founders Agreements covering D.C.-based founders must respect D.C. Code § 32-581.02's income threshold and mandatory 14-day advance notice for any post-employment non-compete.",
+        "D.C. LLCs and corporations must file biennial reports with the Department of Licensing and Consumer Protection (DLCP) to avoid administrative revocation."
+      ]
+    },
+    "FL": {
+      "summary": "Florida governs LLCs under the Florida Revised Limited Liability Company Act (Fla. Stat. ch. 605, RULLCA-based), which contains a famous statutory carve-out denying exclusive charging-order protection to single-member LLCs (Fla. Stat. § 605.0503(4), codifying Olmstead v. FTC). Corporations follow the modernized MBCA-based Florida Business Corporation Act (Fla. Stat. ch. 607), general partnerships follow RUPA (Fla. Stat. ch. 620, Part II), and Florida enforces robust sale-of-business non-competes (up to 3–7 years presumed reasonable under Fla. Stat. § 542.335).",
+      "keyStatutes": [
+        {
+          "citation": "Fla. Stat. § 605.0105 & § 605.0503(4)",
+          "rule": "Prohibits eliminating good faith/fair dealing or liability for bad faith, and allows a judgment creditor of a single-member LLC to foreclose on the sole member's interest if a charging order will not satisfy the judgment."
+        },
+        {
+          "citation": "Fla. Stat. § 607.0101 et seq.",
+          "rule": "Florida Business Corporation Act governing corporate bylaws, shareholder meetings (10% default special-meeting threshold), and director indemnification."
+        },
+        {
+          "citation": "Fla. Stat. § 542.335(1)(d)(3)",
+          "rule": "Presumes sale-of-business non-competition covenants of 3 years or less reasonable and more than 7 years unreasonable, with mandatory judicial modification of overbroad restraints."
+        },
+        {
+          "citation": "Fla. Stat. § 212.10",
+          "rule": "Imposes transferee liability on an asset buyer for unpaid Florida sales and use taxes unless the seller provides a Department of Revenue receipt or certificate of compliance."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Olmstead v. FTC",
+          "citation": "44 So. 3d 76 (Fla. 2010)",
+          "holding": "A charging order is not the exclusive remedy for a judgment creditor against a single-member Florida LLC; the court may order surrender of the sole member's entire interest."
+        }
+      ],
+      "draftingTraps": [
+        "Single-member Florida LLCs lack exclusive charging-order protection under Fla. Stat. § 605.0503(4) and Olmstead; asset-protection planners often use multi-member structures or Delaware/Wyoming LLCs.",
+        "Asset buyers must obtain a Florida Department of Revenue Certificate of Compliance (Form DR-842) or escrow funds under Fla. Stat. § 212.10 to avoid inheriting unpaid sales tax.",
+        "Under Fla. Stat. § 607.0702, shareholders holding 10% of voting shares have a statutory right to call a special meeting unless the Articles of Incorporation specify a higher percentage (up to 50%)—a 20% threshold in Bylaws alone is ineffective."
+      ]
+    },
+    "GA": {
+      "summary": "Georgia LLCs operate under the Georgia Limited Liability Company Act (O.C.G.A. § 14-11-100 et seq.), a flexible non-RULLCA statute allowing broad contractual modification or elimination of fiduciary duties (except intentional misconduct or knowing violations of law). Corporations follow the MBCA-based Georgia Business Corporation Code (O.C.G.A. Title 14, Chapter 2), general partnerships follow Georgia's modified UPA (O.C.G.A. § 14-8-1 et seq.), and Georgia voids pre-dispute contractual jury trial waivers under Bank South v. Howard while enforcing up to 5-year sale-of-business non-competes.",
+      "keyStatutes": [
+        {
+          "citation": "O.C.G.A. § 14-11-305(4)",
+          "rule": "Permits an LLC operating agreement to expand, restrict, or eliminate member/manager fiduciary duties, provided it does not eliminate liability for intentional misconduct or knowing violation of law."
+        },
+        {
+          "citation": "O.C.G.A. § 13-8-57(d)",
+          "rule": "Georgia Restrictive Covenants Act presumes sale-of-business non-competes reasonable for up to 5 years (or the period during which purchase payments are made) and authorizes judicial blue-penciling."
+        },
+        {
+          "citation": "O.C.G.A. § 14-8-1 et seq.",
+          "rule": "Georgia Uniform Partnership Act governing general partnership formation, partner authority, joint and several liability, and dissolution."
+        },
+        {
+          "citation": "O.C.G.A. § 48-8-46",
+          "rule": "Imposes successor liability on an asset purchaser for unpaid Georgia sales and use taxes unless the buyer withholds sufficient purchase price until the seller produces a Department of Revenue receipt or certificate."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Bank South, N.A. v. Howard",
+          "citation": "264 Ga. 339 (1994)",
+          "holding": "Pre-dispute contractual jury trial waivers are unenforceable in Georgia courts because the right to a civil jury trial may only be waived in the manner prescribed by statute after litigation begins."
+        }
+      ],
+      "draftingTraps": [
+        "Pre-dispute jury trial waivers in all four contract templates are void in Georgia under Bank South v. Howard; substitute a binding arbitration clause if avoiding a jury trial is critical.",
+        "Under O.C.G.A. § 14-2-702, a 25% shareholder threshold applies to calling special meetings (or a lower/higher threshold set in the Articles or Bylaws), and non-unanimous written consent requires Articles authorization under O.C.G.A. § 14-2-704.",
+        "Asset buyers must withhold purchase funds or secure a Georgia Department of Revenue sales-tax clearance certificate under O.C.G.A. § 48-8-46."
+      ]
+    },
+    "HI": {
+      "summary": "Hawaii governs LLCs under the Uniform Limited Liability Company Act (HRS ch. 428, ULLCA 1996), corporations under the MBCA-based Hawaii Business Corporation Act (HRS ch. 414), and general partnerships under RUPA (HRS ch. 425, Part IV). Hawaii notably prohibits both non-competition and employee non-solicitation covenants for employees of 'technology businesses' under HRS § 480-4(d) while preserving the sale-of-business exception under HRS § 480-4(c)(1), and imposes a 10-day bulk-sale tax notice requirement for general excise tax.",
+      "keyStatutes": [
+        {
+          "citation": "HRS § 428-103",
+          "rule": "ULLCA operating-agreement boundary: prohibits eliminating the duty of loyalty, unreasonably reducing the duty of care, or eliminating good faith and fair dealing."
+        },
+        {
+          "citation": "HRS § 480-4(c)(1) & (d)",
+          "rule": "Voids non-compete and employee non-solicitation clauses for 'technology business' employees, while permitting reasonable covenants ancillary to the sale of a business."
+        },
+        {
+          "citation": "HRS § 414-1 et seq.",
+          "rule": "Hawaii Business Corporation Act (MBCA) governing bylaws, meetings, director standards, and indemnification."
+        },
+        {
+          "citation": "HRS § 237-43",
+          "rule": "Requires bulk-sale reporting to the Hawaii Department of Taxation within 10 days of a transfer of a major part of business assets; failure can expose the buyer to seller's unpaid General Excise Tax."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Founders Agreements for Hawaii software or IT startups ('technology businesses') cannot include post-departure non-competes or employee non-solicitation covenants under HRS § 480-4(d).",
+        "Asset buyers must file Hawaii Form G-8A (Report of Bulk Sale or Transfer) under HRS § 237-43 to obtain tax clearance and prevent General Excise Tax successor liability.",
+        "Under HRS § 414-124, shareholder action without a meeting requires unanimous written consent unless all voting shareholders sign (or as restricted by statute)."
+      ]
+    },
+    "ID": {
+      "summary": "Idaho enacted RULLCA (Idaho Code § 30-25-101 et seq.), the MBCA-based Idaho Business Corporation Act (Idaho Code § 30-29-101 et seq.), and RUPA (Idaho Code § 30-23-101 et seq.) within its unified Uniform Business Organizations Code (Title 30, Chapter 21). Because Idaho is a community-property state (Idaho Code § 32-906), married founders and LLC members require spousal consent addenda to bind community-property interests to equity transfer and buyout restrictions.",
+      "keyStatutes": [
+        {
+          "citation": "Idaho Code § 30-25-105",
+          "rule": "RULLCA operating-agreement boundary: allows modifying loyalty/care duties if not manifestly unreasonable, but bars eliminating good faith and fair dealing."
+        },
+        {
+          "citation": "Idaho Code § 30-29-101 et seq.",
+          "rule": "Idaho Business Corporation Act (MBCA) governing corporate bylaws, shareholder meetings, and director duties."
+        },
+        {
+          "citation": "Idaho Code § 32-906 & § 32-912",
+          "rule": "Establishes community property ownership of marital acquisitions, making spousal consent essential for equity transfer restrictions and business asset sales."
+        },
+        {
+          "citation": "Idaho Code § 63-3628",
+          "rule": "Imposes successor liability on an asset buyer for unpaid Idaho sales tax unless purchase money is withheld until the seller delivers a State Tax Commission receipt or certificate."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Failing to obtain a Spousal Consent addendum in an Idaho LLC Operating Agreement or Founders Agreement can impair enforceability of ROFR, vesting repurchase, and buyout clauses against a spouse's community interest.",
+        "Asset buyers must obtain an Idaho State Tax Commission clearance certificate or escrow purchase price under Idaho Code § 63-3628.",
+        "Under Idaho Code § 44-2704, employment non-competes are capped at 18 months and restricted to key employees/contractors, so APA covenants must be drafted strictly as sale-of-business covenants."
+      ]
+    },
+    "IL": {
+      "summary": "Illinois governs LLCs under the Illinois Limited Liability Company Act (805 ILCS 180/, aligned with RULLCA via 2017 amendments), corporations under the Illinois Business Corporation Act of 1983 (805 ILCS 5/), and general partnerships under RUPA (805 ILCS 206/). Illinois enforces strict statutory invention-assignment notice rules (765 ILCS 1060/2), imposes income/notice thresholds on non-competes and non-solicits under the Freedom to Work Act (820 ILCS 90/) while carving out business sales, and mandates bulk-sales tax reporting to IDOR and IDES.",
+      "keyStatutes": [
+        {
+          "citation": "805 ILCS 180/15-5",
+          "rule": "Permits an LLC operating agreement to restrict or eliminate the duty of loyalty (if clear and unambiguous) and modify the duty of care, but cannot eliminate the implied covenant of good faith and fair dealing."
+        },
+        {
+          "citation": "820 ILCS 90/5 & 90/10",
+          "rule": "Illinois Freedom to Work Act sets strict salary thresholds ($75,000 non-compete / $45,000 non-solicit) and 14-day review periods for employees, but excludes covenants entered into in connection with purchasing or selling business goodwill."
+        },
+        {
+          "citation": "765 ILCS 1060/2",
+          "rule": "Employee Patent Act voids invention assignments covering personal off-duty inventions and requires written notification of the statutory exclusion at the time the agreement is made."
+        },
+        {
+          "citation": "35 ILCS 5/902(d) & 35 ILCS 120/5j",
+          "rule": "Requires bulk-sales notification (Form CBS-1) to the Illinois Department of Revenue at least 10 business days before closing; failure triggers personal buyer liability for seller income and sales taxes."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Galler v. Galler",
+          "citation": "32 Ill. 2d 16 (1964)",
+          "holding": "Upholds shareholder governance agreements in closely held Illinois corporations even where they depart from traditional corporate board formalities, provided no minority shareholder or creditor is injured."
+        }
+      ],
+      "draftingTraps": [
+        "Asset buyers in Illinois must file Form CBS-1 with IDOR at least 10 business days before closing (35 ILCS 120/5j) and obtain an IDES unemployment-tax clearance letter (820 ILCS 405/2600), or withhold funds in escrow.",
+        "Founders Agreements with Illinois-resident founders must include the mandatory written notice under the Employee Patent Act (765 ILCS 1060/2(3)) and comply with 820 ILCS 90/10 ($45,000 threshold + 14-day review) for any employee non-solicitation clause.",
+        "Under 805 ILCS 5/7.10, less-than-unanimous shareholder written consent requires 5 days' prior notice to non-consenting shareholders unless waived or authorized as prescribed."
+      ]
+    },
+    "IN": {
+      "summary": "Indiana governs LLCs under the Indiana Business Flexibility Act (Ind. Code § 23-18-1-1 et seq.), corporations under the MBCA-based Indiana Business Corporation Law (Ind. Code § 23-1-17-1 et seq.), and general partnerships under the Indiana Uniform Partnership Act (Ind. Code § 23-4-1-1 et seq., UPA-based with LLP provisions). Indiana courts apply a strict 'blue-pencil' doctrine that allows striking divisible overbroad terms from restrictive covenants but forbids rewriting them.",
+      "keyStatutes": [
+        {
+          "citation": "Ind. Code § 23-18-4-2 & § 23-18-4-4",
+          "rule": "Establishes gross-negligence/willful-misconduct baseline for LLC managers/members and allows operating agreements to modify, expand, or restrict fiduciary duties and liabilities."
+        },
+        {
+          "citation": "Ind. Code § 23-1-17-1 et seq.",
+          "rule": "Indiana Business Corporation Law (MBCA) featuring strong business-judgment-rule codification (Ind. Code § 23-1-35-1) and broad constituency considerations in M&A."
+        },
+        {
+          "citation": "Ind. Code § 23-4-1-1 et seq.",
+          "rule": "Indiana Uniform Partnership Act governing general partnership authority, fiduciary duties, and dissolution."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Indiana follows a strict blue-pencil rule (courts may delete independent overbroad clauses but will not add or rewrite geographic or temporal limits), so APA non-competes must be drafted with narrow, divisible terms.",
+        "Because Indiana retains a UPA-based general partnership statute (Ind. Code § 23-4-1), partner withdrawal triggers dissolution unless the partnership agreement expressly provides for continuation and buyout.",
+        "Under Ind. Code § 23-1-29-4, shareholder action without a meeting requires unanimous written consent unless the corporation has 50 or fewer shareholders and the Articles of Incorporation authorize less-than-unanimous consent."
+      ]
+    },
+    "IA": {
+      "summary": "Iowa adopted RULLCA (Iowa Code ch. 489, updated in 2023 effective Jan. 1, 2024), the MBCA-based Iowa Business Corporation Act (Iowa Code ch. 490), and RUPA (Iowa Code ch. 486A). Iowa's 2024 RULLCA update modernized operating-agreement flexibility while preserving non-waivable good faith and fair dealing, and Iowa courts enforce reasonable sale-of-business non-competes and permit partial judicial modification.",
+      "keyStatutes": [
+        {
+          "citation": "Iowa Code § 489.105",
+          "rule": "Updated RULLCA operating-agreement rules permitting contractual tailoring of loyalty and care duties if not manifestly unreasonable, while preserving good faith and fair dealing."
+        },
+        {
+          "citation": "Iowa Code ch. 490",
+          "rule": "Iowa Business Corporation Act (MBCA) governing corporate bylaws, shareholder meetings, director duties, and indemnification."
+        },
+        {
+          "citation": "Iowa Code ch. 486A",
+          "rule": "Iowa Uniform Partnership Act (RUPA) governing general partnerships."
+        },
+        {
+          "citation": "Iowa Code § 421.28",
+          "rule": "Addresses successor liability for unpaid Iowa sales, use, and withholding taxes when acquiring a business or stock of goods."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Verify that Iowa LLC agreements reflect the 2024 revisions to Iowa Code ch. 489 (including updated series-LLC and fiduciary-modification provisions).",
+        "Under Iowa Code § 490.704, non-unanimous shareholder written consent requires express authorization in the Articles of Incorporation.",
+        "Asset buyers should obtain an Iowa Department of Revenue tax clearance letter prior to closing to avoid inheriting seller sales or withholding tax liabilities."
+      ]
+    },
+    "KS": {
+      "summary": "Kansas closely tracks Delaware in both LLC and corporate law: the Kansas Revised Limited Liability Company Act (K.S.A. § 17-7662 et seq.) mirrors Delaware's freedom-of-contract framework, and the Kansas General Corporation Code (K.S.A. § 17-6001 et seq.) is modeled directly on the DGCL. General partnerships follow RUPA (K.S.A. § 56a-101 et seq.), Kansas mandates written employee-invention carve-out notices (K.S.A. § 44-130), and asset buyers face statutory sales-tax successor liability under K.S.A. § 79-3612.",
+      "keyStatutes": [
+        {
+          "citation": "K.S.A. § 17-76,134(b)–(e)",
+          "rule": "Mirrors Delaware 6 Del. C. § 18-1101, giving maximum effect to freedom of contract and permitting full elimination of LLC fiduciary duties except the implied contractual covenant of good faith and fair dealing."
+        },
+        {
+          "citation": "K.S.A. § 17-6001 et seq.",
+          "rule": "Kansas General Corporation Code (DGCL-modeled) governing corporate bylaws, charter/bylaw hierarchy, and director/officer indemnification."
+        },
+        {
+          "citation": "K.S.A. § 44-130",
+          "rule": "Voids employee invention assignments for off-duty personal inventions and requires written notification of the statutory exclusion."
+        },
+        {
+          "citation": "K.S.A. § 79-3612",
+          "rule": "Imposes successor liability on an asset purchaser for unpaid Kansas retailers' sales tax unless purchase money is withheld until the seller delivers a Department of Revenue receipt or certificate."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Because Kansas mirrors the DGCL, the Board of Directors cannot amend corporate bylaws unless that power is expressly conferred in the Articles of Incorporation (K.S.A. § 17-6009).",
+        "Founders Agreements with Kansas-resident founders must include the written statutory notice required by K.S.A. § 44-130(c) for IP assignments.",
+        "Asset buyers must withhold funds or secure a Kansas Department of Revenue tax clearance certificate under K.S.A. § 79-3612."
+      ]
+    },
+    "KY": {
+      "summary": "Kentucky governs LLCs under the Kentucky Limited Liability Company Act (KRS ch. 275), which applies a wanton-or-reckless-misconduct baseline for manager/member liability and permits broad contractual modification of fiduciary duties. Corporations follow the MBCA-based Kentucky Business Corporation Act (KRS ch. 271B), general partnerships follow RUPA (KRS ch. 362, Subchapter 1), and asset buyers must withhold purchase funds or obtain a Kentucky Department of Revenue sales-tax clearance under KRS § 139.680.",
+      "keyStatutes": [
+        {
+          "citation": "KRS § 275.170 & § 275.180",
+          "rule": "Sets a wanton-or-reckless-misconduct liability baseline for LLC members/managers and allows operating agreements to alter or eliminate fiduciary duties and monetary liability."
+        },
+        {
+          "citation": "KRS ch. 271B",
+          "rule": "Kentucky Business Corporation Act (MBCA) governing bylaws, meetings, mandatory cumulative voting defaults (KRS § 271B.7-280), and indemnification."
+        },
+        {
+          "citation": "KRS § 362.1-101 et seq.",
+          "rule": "Kentucky Revised Uniform Partnership Act (RUPA) governing general partnerships."
+        },
+        {
+          "citation": "KRS § 139.680",
+          "rule": "Makes an asset buyer personally liable for unpaid Kentucky sales and use tax unless purchase money is withheld until the seller produces a Department of Revenue receipt or certificate."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Kentucky's constitution and KRS § 271B.7-280 provide for cumulative voting in corporate director elections unless opted out as permitted by statute; verify the Articles of Incorporation before relying on plurality bylaws.",
+        "Kentucky LLC agreements should explicitly specify whether default KRS § 275.170 duties are modified, as Kentucky uses a wanton/reckless threshold rather than ordinary negligence.",
+        "Asset buyers must obtain Kentucky Department of Revenue sales-tax clearance under KRS § 139.680 before releasing closing proceeds."
+      ]
+    },
+    "LA": {
+      "summary": "Louisiana's civil-law heritage creates major structural differences across all five templates: general partnerships are juridical persons under Louisiana Civil Code Arts. 2801–2848 where partners bear virile-share (equal pro rata) liability rather than joint-and-several liability; LLCs follow the Louisiana LLC Law (La. R.S. 12:1301 et seq.); corporations follow the MBCA-based Business Corporation Act (La. R.S. 12:1-101 et seq.); community property (La. Civ. Code art. 2338) requires spousal consent; and La. R.S. 23:921(B) strictly voids any sale-of-business non-compete exceeding 2 years or failing to list specific parishes/municipalities.",
+      "keyStatutes": [
+        {
+          "citation": "La. Civ. Code arts. 2801–2848 (esp. art. 2817)",
+          "rule": "Treats a general partnership as a distinct juridical person; partners are secondarily liable only for their virile share (equal per-capita share) rather than jointly and severally."
+        },
+        {
+          "citation": "La. R.S. 23:921(B)",
+          "rule": "Strictly voids any sale-of-business non-competition covenant unless it is capped at 2 years from the sale date and specifically names the Louisiana parishes or municipalities where the business was carried on."
+        },
+        {
+          "citation": "La. R.S. 12:1314 & 12:1315",
+          "rule": "Louisiana LLC Law allowing articles or written operating agreements to eliminate or limit personal liability of members/managers except for breach of loyalty, intentional misconduct, or knowing violation of law."
+        },
+        {
+          "citation": "La. R.S. 47:308",
+          "rule": "Imposes successor liability on an asset buyer for unpaid Louisiana sales tax unless purchase money is withheld until the seller delivers a Department of Revenue tax-clearance receipt."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "A generic '3-year / 50-mile radius' APA non-compete is completely VOID in Louisiana under La. R.S. 23:921(B)—it must be ≤ 2 years and list exact parishes or municipalities by name.",
+        "General Partnership Agreement Section 6.1's 'joint and several liability' language misstates Louisiana law, where La. Civ. Code art. 2817 imposes virile-share secondary liability.",
+        "Because Louisiana is a community-property state (La. Civ. Code art. 2338), married LLC members and founders must execute spousal consent / concurrence instruments for equity transfer restrictions.",
+        "Asset buyers must obtain both state (La. R.S. 47:308) and parish-level sales-tax clearance certificates."
+      ]
+    },
+    "ME": {
+      "summary": "Maine governs LLCs under the Maine Limited Liability Company Act (31 M.R.S. § 1501 et seq.), which—like Delaware—embraces freedom of contract and allows full elimination of fiduciary duties except the implied contractual covenant of good faith and fair dealing (while requiring a written or oral LLC agreement). Corporations follow the MBCA-based Maine Business Corporation Act (13-C M.R.S. § 101 et seq.), general partnerships follow RUPA (31 M.R.S. § 1001 et seq.), and Maine restricts low-wage non-competes under 26 M.R.S. § 599-A while permitting sale-of-business covenants.",
+      "keyStatutes": [
+        {
+          "citation": "31 M.R.S. § 1521(3) & § 1559",
+          "rule": "Permits an LLC agreement to expand, restrict, or eliminate fiduciary duties (including loyalty and care) except the implied contractual covenant of good faith and fair dealing."
+        },
+        {
+          "citation": "13-C M.R.S. § 101 et seq.",
+          "rule": "Maine Business Corporation Act (MBCA) governing bylaws, meetings, director standards, and indemnification."
+        },
+        {
+          "citation": "31 M.R.S. § 1001 et seq.",
+          "rule": "Maine Uniform Partnership Act (RUPA) governing general partnerships."
+        },
+        {
+          "citation": "36 M.R.S. § 1761",
+          "rule": "Imposes successor liability on an asset buyer for unpaid Maine sales and use taxes unless purchase money is withheld until the seller delivers a Maine Revenue Services receipt or certificate."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Maine's LLC Act (31 M.R.S. § 1521) requires clear contractual language to disclaim default duties; generic RULLCA wording can create unintended ambiguity.",
+        "Asset buyers must withhold funds or obtain Maine Revenue Services clearance under 36 M.R.S. § 1761 to avoid inheriting seller sales-tax debt.",
+        "Under 13-C M.R.S. § 704, shareholder action by less-than-unanimous written consent requires express authorization in the Articles of Incorporation."
+      ]
+    },
+    "MD": {
+      "summary": "Maryland governs LLCs under the Maryland Limited Liability Company Act (Md. Code, Corps. & Ass'ns § 4A-101 et seq., a flexible non-RULLCA statute allowing broad contractual governance), corporations under the Maryland General Corporation Law (MGCL, Corps. & Ass'ns Titles 1–3, widely used by REITs and investment companies), and general partnerships under RUPA (Corps. & Ass'ns Title 9A). Notably, Maryland is one of only two states (with California) that still retains UCC Article 6 Bulk Sales (Md. Code, Com. Law §§ 6-101 to 6-111) alongside state sales-tax bulk-transfer notice requirements.",
+      "keyStatutes": [
+        {
+          "citation": "Md. Code, Corps. & Ass'ns § 4A-402",
+          "rule": "Grants broad contractual flexibility in Maryland LLC operating agreements, including modifying or waiving fiduciary duties and structuring management and voting."
+        },
+        {
+          "citation": "Md. Code, Corps. & Ass'ns § 2-405.1 & § 2-418",
+          "rule": "MGCL codification of director standards of care (business judgment presumption) and corporate indemnification/advancement."
+        },
+        {
+          "citation": "Md. Code, Com. Law §§ 6-101 to 6-111",
+          "rule": "Maryland UCC Article 6 Bulk Transfers Act requiring advance creditor notice for covered bulk inventory transfers."
+        },
+        {
+          "citation": "Md. Code, Tax-Gen. § 11-505",
+          "rule": "Requires an asset buyer to give the Maryland Comptroller at least 10 days' pre-closing notice of a bulk transfer or face personal liability for seller's unpaid sales and use taxes."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Maryland is one of the last two U.S. jurisdictions retaining UCC Article 6 Bulk Transfers (Com. Law §§ 6-101 to 6-111)—failure to send creditor notices (or structure around Article 6) can render an inventory-heavy APA ineffective against seller creditors.",
+        "Asset buyers must also send 10-day advance bulk-transfer notice to the Maryland Comptroller under Tax-Gen. § 11-505.",
+        "Under MGCL § 2-505, less-than-unanimous written consent of common stockholders requires authorization in the corporate charter (unless for preferred stock or unanimous)."
+      ]
+    },
+    "MA": {
+      "summary": "Massachusetts is famous for its heightened close-corporation fiduciary duty jurisprudence (Donahue v. Rodd Electrotype and Wilkes v. Springside Nursing Home), which imposes partnership-like duties of 'utmost good faith and loyalty' among close-corporation shareholders. LLCs operate under the flexible Massachusetts LLC Act (M.G.L. c. 156C), corporations follow the MBCA-based Business Corporation Act (M.G.L. c. 156D), general partnerships remain under the 1914 UPA (M.G.L. c. 108A), and M.G.L. c. 149, § 24L heavily restricts employee non-competes while exempting sale-of-business covenants.",
+      "keyStatutes": [
+        {
+          "citation": "M.G.L. c. 156C, § 63",
+          "rule": "Permits a Massachusetts LLC operating agreement to expand or restrict fiduciary duties and eliminate monetary liability for breaches (within contractual good-faith limits)."
+        },
+        {
+          "citation": "M.G.L. c. 156D, § 1.01 et seq.",
+          "rule": "Massachusetts Business Corporation Act governing corporate bylaws, shareholder meetings, director duties, and indemnification."
+        },
+        {
+          "citation": "M.G.L. c. 108A, § 1 et seq.",
+          "rule": "Massachusetts Uniform Partnership Act (1914 UPA)—partner dissociation dissolves the partnership by default unless continuation is expressly provided by agreement."
+        },
+        {
+          "citation": "M.G.L. c. 149, § 24L",
+          "rule": "Massachusetts Noncompetition Agreement Act imposes garden-leave/consideration and 10-day review mandates on employee non-competes, but expressly exempts covenants made in connection with the sale of a business entity or substantially all operating assets."
+        },
+        {
+          "citation": "M.G.L. c. 62C, § 44",
+          "rule": "Imposes successor tax liability on an asset buyer unless the seller obtains a Massachusetts Department of Revenue Certificate of Good Standing / Waiver of Corporate Tax Lien."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Donahue v. Rodd Electrotype Co. of New England, Inc.",
+          "citation": "367 Mass. 578 (1975)",
+          "holding": "Stockholders in a Massachusetts close corporation owe one another substantially the same strict fiduciary duty of 'utmost good faith and loyalty' that partners owe each other."
+        },
+        {
+          "caseName": "Wilkes v. Springside Nursing Home, Inc.",
+          "citation": "370 Mass. 842 (1976)",
+          "holding": "Tempers Donahue by allowing majority shareholders in a close corporation to take challenged actions if they demonstrate a legitimate business purpose and no less harmful alternative exists."
+        }
+      ],
+      "draftingTraps": [
+        "Under Donahue and Wilkes, freeze-outs, unequal share repurchases, or terminating a minority founder without a documented legitimate business purpose create severe fiduciary liability in Massachusetts close corporations.",
+        "Because Massachusetts still uses the 1914 UPA (M.G.L. c. 108A), general partnerships must include express continuation and buyout language to avoid automatic dissolution upon partner withdrawal.",
+        "Asset buyers of Massachusetts corporations must obtain a DOR Waiver of Corporate Tax Lien under M.G.L. c. 62C, § 44 (and sales-tax clearance under c. 62C, § 51) before closing."
+      ]
+    },
+    "MI": {
+      "summary": "Michigan governs LLCs under the Michigan Limited Liability Company Act (MCL § 450.4101 et seq.), corporations under the Michigan Business Corporation Act (MCL § 450.1101 et seq.), and general partnerships under the 1914 UPA (MCL § 449.1 et seq.). Michigan is a key jurisdiction for asset-purchase risk because Turner v. Bituminous Casualty Co. imposes continuity-of-enterprise successor liability in product-liability cases, and MCL § 205.27a imposes strict state tax-escrow withholding on asset buyers.",
+      "keyStatutes": [
+        {
+          "citation": "MCL § 450.4404 & § 450.4407",
+          "rule": "Sets good-faith/prudent-person standard for LLC managers and allows articles or operating agreements to eliminate monetary liability except for willful neglect, intentional infliction of harm, or unlawful distributions."
+        },
+        {
+          "citation": "MCL § 450.1101 et seq.",
+          "rule": "Michigan Business Corporation Act governing bylaws, shareholder oppression remedies (MCL § 450.1489), and director duties."
+        },
+        {
+          "citation": "MCL § 449.1 et seq.",
+          "rule": "Michigan Uniform Partnership Act (1914 UPA) governing general partnerships."
+        },
+        {
+          "citation": "MCL § 205.27a(1)",
+          "rule": "Requires an asset buyer to escrow sufficient purchase money to cover unpaid Michigan taxes until the seller produces a Michigan Department of Treasury tax clearance certificate."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Turner v. Bituminous Casualty Co.",
+          "citation": "397 Mich. 406 (1976)",
+          "holding": "Adopts the continuity-of-enterprise exception, holding an asset buyer liable for legacy product-liability claims where the buyer continues the seller's enterprise, management, location, and goodwill."
+        },
+        {
+          "caseName": "Dodge v. Ford Motor Co.",
+          "citation": "204 Mich. 459 (1919)",
+          "holding": "Establishes the classic principle that a for-profit business corporation is organized and carried on primarily for the profit of its stockholders."
+        }
+      ],
+      "draftingTraps": [
+        "Michigan's continuity-of-enterprise doctrine (Turner) can override an APA's Excluded Liabilities clause in manufacturing/product acquisitions—buyers should require product-liability tail insurance and robust indemnification.",
+        "Failure to escrow funds or obtain a Michigan Department of Treasury Tax Clearance Certificate (Form 5156) under MCL § 205.27a exposes the buyer to personal liability for seller's unpaid state taxes.",
+        "Because Michigan remains on the 1914 UPA (MCL § 449.1 et seq.), general partnership agreements must explicitly provide for continuation upon partner dissociation."
+      ]
+    },
+    "MN": {
+      "summary": "Minnesota governs LLCs under the Minnesota Revised Uniform Limited Liability Company Act (Minn. Stat. ch. 322C, RULLCA), corporations under the Minnesota Business Corporation Act (Minn. Stat. ch. 302A, notable for robust statutory minority-shareholder oppression remedies under § 302A.751), and general partnerships under RUPA (Minn. Stat. ch. 323A). Minnesota enacted a near-total ban on employment non-competes effective July 1, 2023 (Minn. Stat. § 181.988), while expressly preserving reasonable sale-of-business non-competes and requiring written statutory invention-assignment notices (Minn. Stat. § 181.78).",
+      "keyStatutes": [
+        {
+          "citation": "Minn. Stat. § 322C.0110",
+          "rule": "Minnesota RULLCA restricts eliminating good faith/fair dealing and requires that any modification of loyalty or care duties not be manifestly unreasonable."
+        },
+        {
+          "citation": "Minn. Stat. § 302A.751",
+          "rule": "Grants courts broad equitable authority—including fair-value buyouts—when controlling shareholders act in a manner 'unfairly prejudicial' to minority shareholders' reasonable expectations in a closely held corporation."
+        },
+        {
+          "citation": "Minn. Stat. § 181.988",
+          "rule": "Voids post-employment non-competes entered on or after July 1, 2023, but expressly carves out reasonable covenants agreed upon during the sale of a business or in anticipation of business dissolution."
+        },
+        {
+          "citation": "Minn. Stat. § 181.78",
+          "rule": "Voids invention assignments covering off-duty personal inventions and mandates written notification of the statutory exclusion in the agreement."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Pedro v. Pedro",
+          "citation": "489 N.W.2d 798 (Minn. Ct. App. 1992)",
+          "holding": "Recognizes that minority shareholders in closely held Minnesota corporations may have enforceable reasonable expectations of continued employment and fair-value buyout remedies under Minn. Stat. § 302A.751."
+        }
+      ],
+      "draftingTraps": [
+        "Under Minn. Stat. § 302A.751 and Pedro v. Pedro, written shareholder agreements are presumed to reflect shareholders' 'reasonable expectations'—Founders Agreements must explicitly state whether founders have any right to continued employment and define buyout valuation clearly.",
+        "Founders Agreements with Minnesota residents must omit post-employment non-competes (void under Minn. Stat. § 181.988) and include the verbatim written notice required by Minn. Stat. § 181.78 subd. 3 for IP assignments.",
+        "Under Minn. Stat. § 181.988 subd. 3, employers cannot use non-Minnesota choice-of-law or forum clauses to circumvent Minnesota's non-compete ban for Minnesota-resident workers."
+      ]
+    },
+    "MS": {
+      "summary": "Mississippi governs LLCs under the Revised Mississippi Limited Liability Company Act (Miss. Code Ann. § 79-29-101 et seq.), which grants broad freedom of contract to modify or eliminate fiduciary duties except the implied contractual covenant of good faith and fair dealing. Corporations follow the MBCA-based Mississippi Business Corporation Act (Miss. Code Ann. § 79-4-1.01 et seq.), general partnerships follow RUPA (Miss. Code Ann. § 79-13-101 et seq.), and asset buyers face statutory sales-tax successor liability under Miss. Code Ann. § 27-65-55.",
+      "keyStatutes": [
+        {
+          "citation": "Miss. Code Ann. § 79-29-123",
+          "rule": "Permits an LLC operating agreement to expand, restrict, or eliminate fiduciary duties except the implied contractual covenant of good faith and fair dealing and liability for fraud or knowing violations of law."
+        },
+        {
+          "citation": "Miss. Code Ann. § 79-4-1.01 et seq.",
+          "rule": "Mississippi Business Corporation Act (MBCA) governing bylaws, shareholder meetings, and director duties."
+        },
+        {
+          "citation": "Miss. Code Ann. § 79-13-101 et seq.",
+          "rule": "Mississippi Uniform Partnership Act (1997 / RUPA) governing general partnerships."
+        },
+        {
+          "citation": "Miss. Code Ann. § 27-65-55",
+          "rule": "Imposes personal successor liability on an asset buyer for unpaid Mississippi sales taxes unless purchase money is withheld until the seller delivers a Department of Revenue tax clearance."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Asset buyers must withhold purchase funds or obtain a Mississippi Department of Revenue tax-clearance receipt under Miss. Code Ann. § 27-65-55.",
+        "Mississippi's Constitution (Art. 7, § 194) and Miss. Code Ann. § 79-4-7.28 require cumulative voting in corporate director elections unless valid statutory opt-outs apply—confirm charter compliance when drafting Bylaws.",
+        "Under Miss. Code Ann. § 79-4-7.04, non-unanimous shareholder written consent requires authorization in the Articles of Incorporation."
+      ]
+    },
+    "MO": {
+      "summary": "Missouri governs LLCs under the Missouri Limited Liability Company Act (RSMo ch. 347), which requires every LLC to adopt a written or oral operating agreement (RSMo § 347.081) and permits broad contractual governance. Corporations follow the General and Business Corporation Law of Missouri (RSMo ch. 351), general partnerships remain under the 1914 UPA (RSMo ch. 358), and asset buyers must obtain a Missouri Department of Revenue Certificate of No Tax Due under RSMo § 144.150.",
+      "keyStatutes": [
+        {
+          "citation": "RSMo § 347.081 & § 347.088",
+          "rule": "Requires Missouri LLC members to adopt an operating agreement and allows contractual modification of member/manager fiduciary duties and liabilities."
+        },
+        {
+          "citation": "RSMo ch. 351",
+          "rule": "General and Business Corporation Law of Missouri governing corporate bylaws, mandatory cumulative voting defaults (RSMo § 351.245), and director indemnification."
+        },
+        {
+          "citation": "RSMo ch. 358",
+          "rule": "Missouri Uniform Partnership Law (1914 UPA) governing general partnerships."
+        },
+        {
+          "citation": "RSMo § 144.150",
+          "rule": "Imposes successor liability on an asset buyer for unpaid Missouri sales and withholding taxes unless the buyer withholds purchase price until the seller delivers a Department of Revenue Certificate of No Tax Due."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under RSMo § 351.245, cumulative voting for corporate directors applies by default unless expressly eliminated in the Articles of Incorporation or Bylaws as permitted by statute.",
+        "Because Missouri remains on the 1914 UPA (RSMo ch. 358), general partnership agreements must expressly include continuation and buyout mechanics to prevent dissolution upon withdrawal.",
+        "Asset buyers must obtain a Missouri Department of Revenue Certificate of No Tax Due (Form 943) under RSMo § 144.150 prior to releasing closing proceeds."
+      ]
+    },
+    "MT": {
+      "summary": "Montana governs LLCs under the Montana Limited Liability Company Act (MCA Title 35, Chapter 8, ULLCA 1996-based), corporations under the MBCA-based Montana Business Corporation Act (MCA Title 35, Chapter 14, enacted 2019), and general partnerships under RUPA (MCA Title 35, Chapter 10). Under MCA § 28-2-703 and § 28-2-704, general restraints of trade are void unless within statutory exceptions—most notably the sale of business goodwill in a specified county, city, or part thereof.",
+      "keyStatutes": [
+        {
+          "citation": "MCA § 35-8-109",
+          "rule": "Prohibits an LLC operating agreement from eliminating the duty of loyalty, unreasonably reducing the duty of care, or eliminating the obligation of good faith and fair dealing."
+        },
+        {
+          "citation": "MCA § 35-14-101 et seq.",
+          "rule": "Modernized Montana Business Corporation Act (MBCA) governing corporate bylaws, shareholder meetings, and director duties."
+        },
+        {
+          "citation": "MCA § 28-2-703 & § 28-2-704",
+          "rule": "Voids general restraints on trade but expressly permits a seller of business goodwill to agree not to carry on a similar business within a specified county, city, or part thereof while the buyer carries on a like business."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Sale-of-business non-competes in Montana APAs must specify exact Montana counties or cities under MCA § 28-2-704—overbroad multi-state or radius clauses risk invalidation.",
+        "Under MCA § 35-14-704, less-than-unanimous shareholder written consent requires express authorization in the Articles of Incorporation.",
+        "Montana imposes no statewide sales tax, but asset buyers should verify Montana Department of Revenue withholding/corporate income tax clearance and UCC lien searches."
+      ]
+    },
+    "NE": {
+      "summary": "Nebraska enacted RULLCA (Neb. Rev. Stat. § 21-101 et seq.), the MBCA-based Nebraska Model Business Corporation Act (Neb. Rev. Stat. § 21-201 et seq.), and RUPA (Neb. Rev. Stat. § 67-401 et seq.). Nebraska is a notoriously strict 'all-or-nothing' jurisdiction for restrictive covenants: under Unlimited Opportunity, Inc. v. Waadah, Nebraska courts refuse to blue-pencil or reform overbroad non-competes (even in commercial/business contexts), rendering them completely void.",
+      "keyStatutes": [
+        {
+          "citation": "Neb. Rev. Stat. § 21-110",
+          "rule": "Nebraska RULLCA bars eliminating the implied covenant of good faith and fair dealing and requires any modification of loyalty or care duties not to be manifestly unreasonable."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 21-201 et seq.",
+          "rule": "Nebraska Model Business Corporation Act governing bylaws, shareholder meetings, and director standards."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 67-401 et seq.",
+          "rule": "Nebraska Uniform Partnership Act of 1998 (RUPA) governing general partnerships."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 77-2707",
+          "rule": "Imposes successor liability on an asset purchaser for unpaid Nebraska sales and use taxes unless purchase money is withheld until the seller delivers a Department of Revenue receipt or certificate."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Unlimited Opportunity, Inc. v. Waadah",
+          "citation": "290 Neb. 629 (2015)",
+          "holding": "Nebraska courts will not reform or blue-pencil an overbroad non-competition covenant; if any part is unreasonable in scope or territory, the entire covenant is unenforceable."
+        }
+      ],
+      "draftingTraps": [
+        "APA Section 7.2's blue-penciling request is ineffective in Nebraska under Unlimited Opportunity v. Waadah—the sale-of-business non-compete must be narrowly tailored on day one.",
+        "Nebraska requires LLCs to publish a Notice of Organization for three consecutive weeks in a newspaper near the designated office (Neb. Rev. Stat. § 21-193).",
+        "Asset buyers must withhold purchase funds or secure a Nebraska Department of Revenue tax clearance certificate under Neb. Rev. Stat. § 77-2707."
+      ]
+    },
+    "NV": {
+      "summary": "Nevada rivals Delaware for entity formation through strong statutory director/officer exculpation (NRS 78.138, confirmed as the sole avenue for individual liability in Chur v. Eighth Judicial District Court), exclusive charging-order protection for both single-member and multi-member LLCs (NRS 86.401), and no state corporate income tax. LLCs follow NRS Chapter 86, general partnerships follow RUPA (NRS Chapter 87), and Nevada's community-property regime (NRS 123.220) makes spousal consent essential for equity transfer restrictions.",
+      "keyStatutes": [
+        {
+          "citation": "NRS 86.286 & NRS 86.401",
+          "rule": "Allows LLC operating agreements to expand, restrict, or eliminate fiduciary duties (except the implied contractual covenant of good faith and fair dealing) and makes a charging order the exclusive creditor remedy for both single- and multi-member LLCs."
+        },
+        {
+          "citation": "NRS 78.138(7)",
+          "rule": "Automatically shields corporate directors and officers from individual monetary liability unless the breach involves intentional misconduct, fraud, or a knowing violation of law."
+        },
+        {
+          "citation": "NRS 123.220",
+          "rule": "Establishes community property for marital acquisitions, requiring spousal consent addenda for married Nevada LLC members and startup founders."
+        },
+        {
+          "citation": "NRS 372.620 & NRS 613.195(2)",
+          "rule": "Imposes successor sales-tax liability on asset buyers without Department of Taxation clearance (NRS 372.620) and mandates judicial reformation of overbroad non-competes while preserving sale-of-business covenants (NRS 613.195)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Chur v. Eighth Judicial District Court",
+          "citation": "136 Nev. 68 (2020)",
+          "holding": "Confirms that NRS 78.138(7) is the sole statutory avenue for holding Nevada corporate directors and officers individually liable, barring gross-negligence claims absent intentional misconduct, fraud, or knowing violation of law."
+        }
+      ],
+      "draftingTraps": [
+        "Married Nevada LLC members and founders must sign a Spousal Consent addendum under NRS 123.220 to bind community-property interests to ROFR, buyout, and vesting repurchase provisions.",
+        "Under NRS 78.138, Nevada corporate officers receive automatic statutory exculpation (unlike Delaware's opt-in charter amendment for officers)—verify whether Bylaws indemnification mirrors NRS 78.7502.",
+        "Asset buyers must obtain a Nevada Department of Taxation Certificate of Amount Due / clearance under NRS 372.620 before releasing closing proceeds."
+      ]
+    },
+    "NH": {
+      "summary": "New Hampshire governs LLCs under the Revised New Hampshire Limited Liability Company Act (RSA ch. 304-C), which explicitly favors freedom of contract and allows operating agreements to eliminate fiduciary duties except the implied contractual covenant of good faith and fair dealing. Corporations follow the MBCA-based New Hampshire Business Corporation Act (RSA ch. 293-A), while general partnerships remain governed by the 1914 UPA (RSA ch. 304-A).",
+      "keyStatutes": [
+        {
+          "citation": "RSA 304-C:107 & RSA 304-C:110",
+          "rule": "Permits an LLC operating agreement to modify or eliminate fiduciary duties except the implied contractual covenant of good faith and fair dealing."
+        },
+        {
+          "citation": "RSA ch. 293-A",
+          "rule": "New Hampshire Business Corporation Act (MBCA) governing corporate bylaws, shareholder meetings, and director duties."
+        },
+        {
+          "citation": "RSA ch. 304-A",
+          "rule": "New Hampshire Uniform Partnership Act (1914 UPA) governing general partnerships."
+        },
+        {
+          "citation": "RSA 275:70 & 275:70-a",
+          "rule": "Requires advance disclosure of employment non-competes prior to job offers and bans them for low-wage workers, without restricting bona fide sale-of-business covenants."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Because New Hampshire retains the 1914 UPA (RSA ch. 304-A), general partnership agreements must expressly provide for business continuation and buyout upon partner withdrawal.",
+        "Founders Agreements for New Hampshire-based founders must provide any post-employment non-compete text prior to or concurrently with the offer of employment (RSA 275:70) or it is void.",
+        "New Hampshire has no general sales tax, but asset sales are subject to Business Profits Tax (BPT) gain recognition and real estate transfer tax if real property is included."
+      ]
+    },
+    "NJ": {
+      "summary": "New Jersey governs LLCs under the Revised Uniform Limited Liability Company Act (N.J.S.A. 42:2C-1 et seq., RULLCA), corporations under the New Jersey Business Corporation Act (N.J.S.A. Title 14A, featuring broad minority-shareholder oppression remedies under N.J.S.A. 14A:12-7), and general partnerships under RUPA (N.J.S.A. 42:1A-1 et seq.). Asset purchases in New Jersey carry two major pitfalls: mandatory 10-business-day pre-closing Bulk Sale tax notice (Form C-9600 under N.J.S.A. 54:50-38) and product-line successor liability under Ramirez v. Amsted Industries.",
+      "keyStatutes": [
+        {
+          "citation": "N.J.S.A. 42:2C-11",
+          "rule": "New Jersey RULLCA restricts eliminating the implied covenant of good faith and fair dealing and requires that any alteration of loyalty or care duties not be manifestly unreasonable."
+        },
+        {
+          "citation": "N.J.S.A. 14A:12-7",
+          "rule": "Provides broad equitable remedies (including court-ordered fair-value buyouts) for oppressed minority shareholders in corporations with 25 or fewer shareholders."
+        },
+        {
+          "citation": "N.J.S.A. 54:50-38",
+          "rule": "Requires an asset buyer to file Form C-9600 with the NJ Division of Taxation at least 10 business days before closing and escrow demanded tax amounts, or become personally liable for all of the seller's unpaid NJ state taxes."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Ramirez v. Amsted Industries, Inc.",
+          "citation": "86 N.J. 332 (1981)",
+          "holding": "Adopts the product-line successor liability doctrine, holding an asset purchaser strictly liable for defects in the seller's continued product line regardless of contractual liability disclaimers."
+        },
+        {
+          "caseName": "Brenner v. Berkowitz",
+          "citation": "134 N.J. 488 (1993)",
+          "holding": "Clarifies that minority shareholder oppression under N.J.S.A. 14A:12-7 centers on frustration of reasonable expectations and authorizes flexible equitable remedies short of dissolution."
+        }
+      ],
+      "draftingTraps": [
+        "Failing to file Form C-9600 at least 10 business days before closing under N.J.S.A. 54:50-38 makes the asset buyer personally liable for ALL of the seller's unpaid New Jersey taxes (sales, corporate business, payroll, gross income)—even in small asset deals.",
+        "Under Ramirez v. Amsted Industries, an APA's Excluded Liabilities clause cannot block product-line tort claims against a buyer continuing a manufactured product line.",
+        "In closely held New Jersey corporations (≤25 shareholders), Founders Agreements and Bylaws should clearly document shareholder expectations to mitigate N.J.S.A. 14A:12-7 oppression litigation."
+      ]
+    },
+    "NM": {
+      "summary": "New Mexico governs LLCs under the New Mexico Limited Liability Company Act (NMSA 1978, § 53-19-1 et seq., a flexible non-RULLCA statute notable for strong member privacy and no annual report requirement for LLCs), corporations under the New Mexico Business Corporation Act (NMSA 1978, ch. 53, art. 11–18), and general partnerships under RUPA (NMSA 1978, § 54-1A-101 et seq.). As a community-property state (NMSA 1978, § 40-3-8), New Mexico requires spousal consent addenda for married equity holders, and asset buyers face Gross Receipts Tax successor liability.",
+      "keyStatutes": [
+        {
+          "citation": "NMSA 1978, § 53-19-16",
+          "rule": "Sets gross-negligence/willful-misconduct baseline for LLC members/managers and allows articles or operating agreements to modify or eliminate liability."
+        },
+        {
+          "citation": "NMSA 1978, § 40-3-8 & § 40-3-14",
+          "rule": "Community property rules subjecting marital business interests to shared spousal ownership and requiring joinder/consent for key transfers."
+        },
+        {
+          "citation": "NMSA 1978, § 7-1-61 to § 7-1-63",
+          "rule": "Imposes successor liability on an asset buyer for unpaid New Mexico Gross Receipts Tax and withholding taxes unless funds are withheld pending a Taxation and Revenue Department Certificate of No Tax Due."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Married New Mexico LLC members and founders must execute a Spousal Consent addendum to bind community-property interests to ROFR, vesting, and buyout terms.",
+        "Asset buyers must withhold purchase funds or obtain a New Mexico Certificate of No Tax Due under NMSA 1978, § 7-1-61 to avoid inheriting seller Gross Receipts Tax debt.",
+        "Under NMSA 1978, § 24-1I-2, non-competes for healthcare practitioners are unenforceable, so healthcare practice APAs must be structured carefully around statutory limits."
+      ]
+    },
+    "NY": {
+      "summary": "New York combines unique statutory mandates with foundational common-law governance rules: NY LLCL § 206 requires newly formed LLCs to publish formation notices in two newspapers for six weeks; NY LLCL § 417 mandates a written operating agreement within 90 days; general partnerships remain under the 1914 UPA (NY Partnership Law) guided by Meinhard v. Salmon; corporations follow the NY Business Corporation Law (BCL, including § 630 top-10 shareholder wage liability); and NY Tax Law § 1141(c) requires 10-day pre-closing bulk-sales tax notice.",
+      "keyStatutes": [
+        {
+          "citation": "N.Y. Ltd. Liab. Co. Law § 206 & § 417",
+          "rule": "Requires a written operating agreement within 90 days of formation (§ 417), prohibits eliminating liability for bad faith or intentional misconduct, and mandates six-week newspaper publication (§ 206) or suspension of authority to carry on business."
+        },
+        {
+          "citation": "N.Y. Bus. Corp. Law §§ 615, 630 & 715(e)",
+          "rule": "Requires unanimous shareholder written consent unless the certificate of incorporation permits less (§ 615), imposes personal liability on the 10 largest shareholders of non-public NY corporations for unpaid employee wages (§ 630), and bars one person from holding both President and Secretary unless there is a sole shareholder (§ 715(e))."
+        },
+        {
+          "citation": "N.Y. Partnership Law §§ 1–75 (1914 UPA)",
+          "rule": "Retains the 1914 UPA: partner dissociation dissolves the partnership by default, and partners are jointly (not jointly and severally) liable on partnership contracts (§ 26)."
+        },
+        {
+          "citation": "N.Y. Tax Law § 1141(c)",
+          "rule": "Requires an asset buyer to file Form AU-196.10 with the NY Department of Taxation and Finance at least 10 days before closing and withhold funds if notified, or face personal liability for seller's unpaid sales tax."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Meinhard v. Salmon",
+          "citation": "249 N.Y. 458 (1928)",
+          "holding": "Co-venturers and partners owe one another 'the punctilio of an honor the most sensitive' and may not secretly appropriate business opportunities belonging to the venture."
+        },
+        {
+          "caseName": "Auerbach v. Bennett",
+          "citation": "47 N.Y.2d 619 (1979)",
+          "holding": "New York's business judgment rule bars judicial inquiry into the substantive merits of disinterested corporate board or committee decisions absent bad faith, fraud, or procedural defects."
+        },
+        {
+          "caseName": "Schumacher v. Richards Shear Co.",
+          "citation": "59 N.Y.2d 239 (1983)",
+          "holding": "Rejects California's product-line successor liability exception in New York, limiting asset-buyer liability to the four traditional exceptions (assumption, de facto merger, mere continuation, or fraud)."
+        }
+      ],
+      "draftingTraps": [
+        "Failing to file Form AU-196.10 at least 10 days before closing under N.Y. Tax Law § 1141(c) makes the asset buyer personally liable for the seller's unpaid New York sales and use taxes.",
+        "New York LLCs must complete the six-week newspaper publication requirement under NY LLCL § 206 within 120 days of formation and adopt a written operating agreement under § 417.",
+        "Bylaws permitting one officer to hold both President and Secretary conflict with NY BCL § 715(e) in multi-shareholder corporations, and non-unanimous written consent requires charter authorization under BCL § 615.",
+        "Under NY BCL § 630, the 10 largest shareholders of a private New York corporation face personal liability for unpaid employee wages—a major reason NY startups often incorporate in Delaware."
+      ]
+    },
+    "NC": {
+      "summary": "North Carolina governs LLCs under the North Carolina Limited Liability Company Act (N.C.G.S. ch. 57D), which offers Delaware-style freedom of contract for operating agreements. Corporations follow the MBCA-based North Carolina Business Corporation Act (N.C.G.S. ch. 55), general partnerships follow the 1914 UPA (N.C.G.S. ch. 59, art. 2), pre-dispute contractual jury waivers are void by statute (N.C.G.S. § 22B-10), and North Carolina courts apply a strict blue-pencil rule to restrictive covenants.",
+      "keyStatutes": [
+        {
+          "citation": "N.C.G.S. § 57D-2-30",
+          "rule": "Gives maximum effect to freedom of contract in LLC operating agreements, permitting modification or elimination of fiduciary duties except the implied covenant of good faith and fair dealing."
+        },
+        {
+          "citation": "N.C.G.S. § 22B-10",
+          "rule": "Renders any contractual pre-dispute jury trial waiver unconscionable and unenforceable as against public policy in North Carolina."
+        },
+        {
+          "citation": "N.C.G.S. § 66-57.1",
+          "rule": "Voids employee invention assignment clauses covering inventions developed entirely on personal time without employer resources that do not relate to the employer's business."
+        },
+        {
+          "citation": "N.C.G.S. § 105-164.38",
+          "rule": "Creates a statutory lien and successor liability on an asset buyer for unpaid North Carolina sales and use taxes unless purchase money is withheld until the seller delivers a Department of Revenue receipt."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Pre-dispute jury trial waivers in all four contract templates are VOID under N.C.G.S. § 22B-10—use an arbitration clause instead if jury avoidance is desired.",
+        "North Carolina enforces a strict blue-pencil rule (courts may strike distinct divisible text but will not rewrite overbroad covenants), so APA non-competes must be narrowly drafted and signed in writing (N.C.G.S. § 75-4).",
+        "Asset buyers must withhold funds or obtain North Carolina Department of Revenue sales-tax clearance under N.C.G.S. § 105-164.38."
+      ]
+    },
+    "ND": {
+      "summary": "North Dakota governs LLCs under the Uniform Limited Liability Company Act (N.D.C.C. ch. 10-32.1, RULLCA), corporations under the North Dakota Business Corporation Act (N.D.C.C. ch. 10-19.1, modeled on Minnesota's statute with minority-shareholder unfair-prejudice remedies), and general partnerships under RUPA (N.D.C.C. ch. 45-13). North Dakota strictly bans post-employment non-competes under N.D.C.C. § 9-08-06, with narrow statutory exceptions only for the sale of business goodwill or partnership/LLC dissolution.",
+      "keyStatutes": [
+        {
+          "citation": "N.D.C.C. § 10-32.1-13",
+          "rule": "RULLCA operating-agreement boundary: prohibits eliminating good faith and fair dealing or authorizing bad-faith/willful misconduct."
+        },
+        {
+          "citation": "N.D.C.C. § 9-08-06",
+          "rule": "Voids all restraints on exercising a lawful profession or business except reasonable covenants tied to the sale of business goodwill or dissolution of a partnership/LLC within a specified geographic area."
+        },
+        {
+          "citation": "N.D.C.C. § 10-19.1-115",
+          "rule": "Authorizes equitable relief including fair-value buyouts for unfairly prejudicial conduct toward minority shareholders in closely held corporations."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Founders Agreements covering North Dakota residents cannot include post-employment non-competes (void under N.D.C.C. § 9-08-06), and APA sale-of-business non-competes must strictly specify the geographic area where the sold business operated.",
+        "North Dakota's closely held corporation statute (N.D.C.C. § 10-19.1-115) mirrors Minnesota's reasonable-expectations protection—document buyout terms and employment-at-will status explicitly.",
+        "Verify North Dakota Office of State Tax Commissioner sales-tax clearance prior to closing an asset acquisition."
+      ]
+    },
+    "OH": {
+      "summary": "Ohio modernized its LLC law with the Ohio Revised Limited Liability Company Act (R.C. ch. 1706, effective Feb. 11, 2022), which adopts Delaware-style freedom of contract allowing operating agreements to eliminate fiduciary duties (except the implied covenant of good faith and fair dealing) and authorizing Series LLCs. Corporations follow the Ohio General Corporation Law (R.C. ch. 1701, where Crosby v. Beam imposes heightened fiduciary duties in close corporations), general partnerships follow RUPA (R.C. ch. 1776), and R.C. § 5739.14 imposes strict sales-tax successor liability on asset buyers.",
+      "keyStatutes": [
+        {
+          "citation": "Ohio Rev. Code § 1706.08",
+          "rule": "Modernized 2022 LLC Act allowing operating agreements to expand, restrict, or eliminate fiduciary duties except the implied covenant of good faith and fair dealing."
+        },
+        {
+          "citation": "Ohio Rev. Code § 1701.01 et seq.",
+          "rule": "Ohio General Corporation Law governing corporate Regulations (Ohio's term for Bylaws), shareholder meetings, and director duties."
+        },
+        {
+          "citation": "Ohio Rev. Code § 1776.01 et seq.",
+          "rule": "Ohio Uniform Partnership Act (RUPA) governing general partnerships."
+        },
+        {
+          "citation": "Ohio Rev. Code § 5739.14",
+          "rule": "Imposes personal successor liability on an asset buyer for unpaid Ohio sales tax unless purchase money is withheld until the seller delivers a Department of Taxation receipt or certificate."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Crosby v. Beam",
+          "citation": "47 Ohio St. 3d 105 (1989)",
+          "holding": "Majority shareholders in an Ohio close corporation owe a heightened fiduciary duty to minority shareholders, and minority claims for breach may be brought directly rather than derivatively."
+        }
+      ],
+      "draftingTraps": [
+        "In Ohio corporations, internal governance rules are statutorily titled 'Code of Regulations' (R.C. § 1701.11) rather than 'Bylaws' (which in Ohio refer specifically to board-level rules under R.C. § 1701.59).",
+        "Under Crosby v. Beam, majority founders in an Ohio close corporation face direct fiduciary-duty suits for unequal distributions or freeze-outs unless authorized by a close-corporation agreement under R.C. § 1701.591.",
+        "Asset buyers must withhold purchase funds or obtain an Ohio Department of Taxation sales-tax clearance certificate under R.C. § 5739.14."
+      ]
+    },
+    "OK": {
+      "summary": "Oklahoma governs LLCs under the Oklahoma Limited Liability Company Act (18 O.S. § 2000 et seq.), corporations under the DGCL-modeled Oklahoma General Corporation Act (18 O.S. § 1001 et seq.), and general partnerships under RUPA (54 O.S. § 1-100 et seq.). Oklahoma voids general non-competes under 15 O.S. §§ 217 and 219A (permitting only narrow direct-customer non-solicitation for employees), while expressly allowing sale-of-business non-competes under 15 O.S. § 218 within specified counties or cities.",
+      "keyStatutes": [
+        {
+          "citation": "18 O.S. § 2016 & § 2017",
+          "rule": "Allows an Oklahoma LLC operating agreement to eliminate or limit personal liability of managers for monetary damages except for breach of loyalty, bad faith, or intentional misconduct."
+        },
+        {
+          "citation": "18 O.S. § 1001 et seq.",
+          "rule": "Oklahoma General Corporation Act (modeled on the DGCL) governing corporate bylaws, charter/bylaw hierarchy, and director indemnification."
+        },
+        {
+          "citation": "15 O.S. §§ 217, 218 & 219A",
+          "rule": "Voids employee non-competes (allowing only direct-customer non-solicits under § 219A) while permitting sale-of-business non-competes under § 218 within a specified county, city, or part thereof."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under 15 O.S. § 218, an Oklahoma APA non-compete must specify the exact counties or cities where the sold business operated; broader territorial language risks invalidation.",
+        "Because Oklahoma's corporate statute tracks the DGCL, the Board cannot amend Bylaws unless expressly authorized in the Certificate of Incorporation (18 O.S. § 1013).",
+        "Founders Agreements with Oklahoma residents must omit post-employment non-competes and limit any non-solicitation strictly to established customers per 15 O.S. § 219A."
+      ]
+    },
+    "OR": {
+      "summary": "Oregon governs LLCs under the Oregon Limited Liability Company Act (ORS ch. 63), corporations under the MBCA-based Oregon Business Corporation Act (ORS ch. 60), and general partnerships under RUPA (ORS ch. 67). Oregon strictly regulates employment non-competes under ORS 653.295 (salary threshold, 12-month cap, 2-week advance notice, and garden-leave/post-termination copy rules) without imposing those employee limits on bona fide sale-of-business covenants, and has no state sales tax.",
+      "keyStatutes": [
+        {
+          "citation": "ORS 63.155",
+          "rule": "Defines member/manager duties of loyalty and care and prohibits operating agreements from eliminating the duty of loyalty or good faith and fair dealing, though specific categories of conduct may be carved out if not manifestly unreasonable."
+        },
+        {
+          "citation": "ORS ch. 60",
+          "rule": "Oregon Business Corporation Act (MBCA) governing bylaws, shareholder meetings, and director duties."
+        },
+        {
+          "citation": "ORS 653.295",
+          "rule": "Heavily restricts employee non-competes (12-month cap, CPI-adjusted salary threshold, advance written notice) while leaving bona fide sale-of-business non-competes governed by common-law reasonableness."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Founders Agreements for Oregon-resident founders should omit post-employment non-competes unless every statutory prerequisite of ORS 653.295 (exempt status, salary threshold, 2-week advance notice, 12-month cap) is satisfied.",
+        "Under ORS 60.211, less-than-unanimous shareholder written consent requires express authorization in the Articles of Incorporation.",
+        "While Oregon has no general sales tax, asset buyers should verify Oregon Corporate Activity Tax (CAT), payroll withholding, and county personal-property tax liens before closing."
+      ]
+    },
+    "PA": {
+      "summary": "Pennsylvania governs LLCs under the Pennsylvania Uniform Limited Liability Company Act of 2016 (15 Pa.C.S. ch. 88, RULLCA), corporations under the Pennsylvania Business Corporation Law of 1988 (15 Pa.C.S. Part II, Subpart B), and general partnerships under RUPA (15 Pa.C.S. ch. 84). Asset purchases in Pennsylvania carry two critical risks: mandatory 10-day pre-closing Bulk Sale tax clearance (72 P.S. § 1403 / 72 P.S. § 7240) covering sales, corporate, and unemployment taxes, and product-line successor liability under Dawejko v. Jorgensen Steel Co.",
+      "keyStatutes": [
+        {
+          "citation": "15 Pa.C.S. § 8815",
+          "rule": "Pennsylvania RULLCA restricts eliminating the implied contractual obligation of good faith and fair dealing or relieving recklessness, willful misconduct, or knowing violation of law."
+        },
+        {
+          "citation": "15 Pa.C.S. § 1712 & § 1715",
+          "rule": "Pennsylvania BCL codification of director fiduciary duties and explicit constituency statute allowing directors to consider non-shareholder stakeholders in M&A."
+        },
+        {
+          "citation": "72 P.S. § 1403 & 72 P.S. § 7240",
+          "rule": "Requires 10-day advance bulk-sale notice to the PA Department of Revenue and Department of Labor & Industry when transferring ≥51% of any stock of goods, fixtures, equipment, or real estate; failure makes the buyer liable for seller's unpaid state taxes."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Dawejko v. Jorgensen Steel Co.",
+          "citation": "434 A.2d 106 (Pa. Super. Ct. 1981)",
+          "holding": "Adopts the product-line successor liability exception in Pennsylvania, exposing an asset buyer continuing the seller's product line to strict tort liability despite an Excluded Liabilities clause."
+        }
+      ],
+      "draftingTraps": [
+        "Pennsylvania's bulk-sale clearance law (72 P.S. § 1403) applies to transfers of ≥51% of almost any business asset class—buyers must require a clearance certificate (Form REV-181) or substantial escrow holdback.",
+        "Under Dawejko, asset buyers acquiring manufacturing or consumer-product lines must mitigate legacy tort risk through tail insurance and indemnification.",
+        "Pennsylvania permits non-unanimous shareholder written consent only if expressly authorized in the Bylaws or Articles (15 Pa.C.S. § 1766(b))."
+      ]
+    },
+    "RI": {
+      "summary": "Rhode Island governs LLCs under the Rhode Island Limited Liability Company Act (R.I. Gen. Laws ch. 7-16), corporations under the MBCA-based Rhode Island Business Corporation Act (R.I. Gen. Laws ch. 7-1.2), and modernized its general partnership law by enacting RUPA effective January 1, 2023 (R.I. Gen. Laws ch. 7-12.1). Rhode Island's Noncompetition Agreement Act (R.I. Gen. Laws ch. 28-59) restricts low-wage/non-exempt employee non-competes while exempting sale-of-business covenants, and R.I. Gen. Laws § 44-11-29 requires 5-business-day pre-closing bulk-sale tax notice.",
+      "keyStatutes": [
+        {
+          "citation": "R.I. Gen. Laws § 7-16-17 & § 7-16-18",
+          "rule": "Sets good-faith/prudent-person baseline for LLC managers and allows articles or operating agreements to eliminate or limit monetary liability except for breach of loyalty, bad faith, or intentional misconduct."
+        },
+        {
+          "citation": "R.I. Gen. Laws ch. 7-12.1",
+          "rule": "Rhode Island Uniform Partnership Act (RUPA, effective Jan. 1, 2023) establishing entity-theory general partnerships."
+        },
+        {
+          "citation": "R.I. Gen. Laws § 44-11-29 & § 44-19-22",
+          "rule": "Requires an asset buyer to notify the Rhode Island Division of Taxation at least 5 business days before closing a major asset transfer to obtain a Letter of Good Standing and avoid successor tax liability."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Asset buyers must file bulk-sale notice with the Rhode Island Division of Taxation at least 5 business days before closing under R.I. Gen. Laws § 44-11-29 or risk personal liability for seller's corporate and sales taxes.",
+        "Founders Agreements with Rhode Island residents must respect R.I. Gen. Laws § 28-59-3 (banning non-competes for FLSA non-exempt workers and workers earning ≤250% of the federal poverty level).",
+        "Under R.I. Gen. Laws § 7-1.2-707, non-unanimous shareholder written consent requires authorization in the Articles of Incorporation."
+      ]
+    },
+    "SC": {
+      "summary": "South Carolina governs LLCs under the South Carolina Uniform Limited Liability Company Act of 1996 (S.C. Code Ann. § 33-44-101 et seq., ULLCA), corporations under the MBCA-based South Carolina Business Corporation Act of 1988 (S.C. Code Ann. Title 33, Chapters 1–20), and general partnerships under the 1914 UPA (S.C. Code Ann. Title 33, Chapter 41). South Carolina courts strictly construe restrictive covenants and refuse to blue-pencil overbroad terms under Poynter Investments v. Century Builders.",
+      "keyStatutes": [
+        {
+          "citation": "S.C. Code Ann. § 33-44-103",
+          "rule": "ULLCA operating-agreement boundary: prohibits eliminating the duty of loyalty, unreasonably reducing the duty of care, or eliminating good faith and fair dealing."
+        },
+        {
+          "citation": "S.C. Code Ann. § 33-1-101 et seq.",
+          "rule": "South Carolina Business Corporation Act (MBCA) governing bylaws, meetings, and director duties."
+        },
+        {
+          "citation": "S.C. Code Ann. § 33-41-101 et seq.",
+          "rule": "South Carolina Uniform Partnership Act (1914 UPA) governing general partnerships."
+        },
+        {
+          "citation": "S.C. Code Ann. § 12-54-124",
+          "rule": "Creates a statutory tax lien transferring with business assets unless the seller obtains a South Carolina Department of Revenue Tax Compliance Certificate."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Poynter Investments, Inc. v. Century Builders of Piedmont, Inc.",
+          "citation": "387 S.C. 583 (2010)",
+          "holding": "South Carolina courts will not rewrite or blue-pencil overbroad non-competition covenants; an overbroad geographic or temporal scope renders the covenant wholly unenforceable."
+        }
+      ],
+      "draftingTraps": [
+        "APA Section 7.2's blue-penciling clause will not save an overbroad non-compete in South Carolina under Poynter Investments—draft territorial and temporal limits conservatively.",
+        "Because South Carolina retains the 1914 UPA (Title 33, Ch. 41), general partnership agreements must expressly provide for continuation upon partner dissociation.",
+        "Asset buyers should require a South Carolina Department of Revenue Certificate of Tax Compliance under S.C. Code Ann. § 12-54-124 before closing."
+      ]
+    },
+    "SD": {
+      "summary": "South Dakota governs LLCs under the South Dakota Uniform Limited Liability Company Act (SDCL ch. 47-34A, ULLCA-based with strong exclusive charging-order protection for both single- and multi-member LLCs under SDCL § 47-34A-504), corporations under the MBCA-based South Dakota Business Corporation Act (SDCL ch. 47-1A), and general partnerships under RUPA (SDCL ch. 48-7A). South Dakota voids general restraints on trade under SDCL § 53-9-8, with explicit statutory exceptions for sales of business goodwill (SDCL § 53-9-9) and partnership/LLC dissolutions.",
+      "keyStatutes": [
+        {
+          "citation": "SDCL § 47-34A-103 & § 47-34A-504",
+          "rule": "Sets ULLCA limits on waiving loyalty/care/good faith while making a charging order the exclusive creditor remedy for both single-member and multi-member South Dakota LLCs."
+        },
+        {
+          "citation": "SDCL § 53-9-8 & § 53-9-9",
+          "rule": "Voids general restraints on trade but permits a seller of business goodwill to agree not to compete within a specified county, city, or other specified area for as long as the buyer carries on a like business."
+        },
+        {
+          "citation": "SDCL § 10-45-29",
+          "rule": "Addresses successor liability and tax-clearance requirements for unpaid South Dakota sales and use taxes in business asset transfers."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "APA sale-of-business non-competes in South Dakota must specify exact counties, cities, or defined areas under SDCL § 53-9-9.",
+        "Employee non-competes in South Dakota are capped at 2 years from termination under SDCL § 53-9-11—keep founder covenants strictly within statutory caps.",
+        "Asset buyers should verify South Dakota Department of Revenue sales-tax clearance prior to closing."
+      ]
+    },
+    "TN": {
+      "summary": "Tennessee governs LLCs under the Tennessee Revised Limited Liability Company Act (Tenn. Code Ann. § 48-249-101 et seq.), corporations under the MBCA-based Tennessee Business Corporation Act (Tenn. Code Ann. Title 48, Chapters 11–27), and general partnerships under RUPA (Tenn. Code Ann. § 61-1-101 et seq.). Asset buyers face strict Tennessee Department of Revenue tax-clearance withholding under Tenn. Code Ann. § 67-6-513, and practitioners should verify compliance with Tennessee's 2026 statutory non-compete restrictions (Tenn. Code Ann. §§ 50-1-210 to 50-1-211) while relying on the sale-of-business carve-out in APAs.",
+      "keyStatutes": [
+        {
+          "citation": "Tenn. Code Ann. § 48-249-205",
+          "rule": "Allows an LLC operating agreement to identify specific activities that do not violate the duty of loyalty and alter care standards, while barring elimination of the implied obligation of good faith and fair dealing."
+        },
+        {
+          "citation": "Tenn. Code Ann. Title 48, Ch. 11–27",
+          "rule": "Tennessee Business Corporation Act (MBCA) governing corporate bylaws, shareholder meetings, and director indemnification."
+        },
+        {
+          "citation": "Tenn. Code Ann. § 67-6-513",
+          "rule": "Imposes personal successor liability on an asset buyer for unpaid Tennessee sales and use taxes unless purchase money is withheld until the seller delivers a Department of Revenue receipt or certificate."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Asset buyers must withhold purchase funds or obtain a Tennessee Department of Revenue Certificate of Tax Clearance under Tenn. Code Ann. § 67-6-513 (and franchise/excise tax clearance under § 67-4-2016).",
+        "Under Tenn. Code Ann. § 48-17-104, less-than-unanimous shareholder written consent requires express authorization in the Charter.",
+        "Tennessee permits opt-in community property trusts (Tenn. Code Ann. § 35-17-101 et seq.); verify marital property elections when drafting founder/LLC transfer restrictions."
+      ]
+    },
+    "TX": {
+      "summary": "Texas consolidates all entity laws in the Texas Business Organizations Code (TBOC): LLCs (Title 3, Ch. 101, including Series LLCs and broad contractual freedom to expand or restrict fiduciary duties under § 101.401), corporations (Title 2, Ch. 21), and general partnerships (Title 4, Ch. 152, RUPA-based). Texas is a community-property state (Tex. Fam. Code § 3.002) requiring spousal consent addenda; Ritchie v. Rupe eliminated common-law minority-shareholder oppression buyouts (making contractual protections vital); and Tex. Tax Code § 111.020 imposes successor tax liability on asset buyers without a Certificate of No Tax Due.",
+      "keyStatutes": [
+        {
+          "citation": "Tex. Bus. Orgs. Code § 101.401 & § 101.601 et seq.",
+          "rule": "Permits an LLC company agreement (Texas's statutory term for an Operating Agreement) to expand or restrict member/manager fiduciary duties and authorizes Texas Series LLCs."
+        },
+        {
+          "citation": "Tex. Bus. Orgs. Code § 21.352 & § 6.202",
+          "rule": "Sets a 10% default shareholder threshold for calling special meetings (unless adjusted up to 50% in the Certificate of Formation) and requires Certificate of Formation authorization for less-than-unanimous written consent."
+        },
+        {
+          "citation": "Tex. Fam. Code § 3.002",
+          "rule": "Establishes community property for marital acquisitions, making a Spousal Consent addendum indispensable in Texas LLC company agreements and founder equity agreements."
+        },
+        {
+          "citation": "Tex. Tax Code § 111.020",
+          "rule": "Imposes personal successor liability on an asset buyer for unpaid Texas state taxes (sales, franchise, etc.) unless purchase funds are withheld or the Comptroller issues a Certificate of No Tax Due."
+        },
+        {
+          "citation": "Tex. Bus. & Com. Code § 15.50 & § 15.51",
+          "rule": "Enforces non-competes ancillary to an otherwise enforceable agreement (including business sales) and mandates judicial reformation of overbroad terms (though monetary damages cannot be awarded for pre-reformation breaches)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Ritchie v. Rupe",
+          "citation": "443 S.W.3d 856 (Tex. 2014)",
+          "holding": "Eliminates the common-law cause of action for minority shareholder oppression in Texas and holds that statutory receivership under TBOC § 11.404 is the exclusive remedy, requiring minority holders to negotiate contractual buyout and governance protections."
+        }
+      ],
+      "draftingTraps": [
+        "Under Ritchie v. Rupe, minority shareholders and LLC members in Texas have no common-law oppression buyout right—they must negotiate explicit put rights, tag-along rights, dividend policies, and supermajority vetoes in the governing agreement.",
+        "Married Texas LLC members and startup founders must execute a Spousal Consent addendum under Tex. Fam. Code § 3.002 to bind community-property interests.",
+        "Texas refers to an LLC operating agreement as a 'Company Agreement' (TBOC § 101.052) and requires Certificate of Formation authorization (not just Bylaws) for non-unanimous shareholder written consent (TBOC § 6.202).",
+        "Asset buyers must request a Texas Comptroller Certificate of No Tax Due (Form 86-114) under Tex. Tax Code § 111.020 prior to closing."
+      ]
+    },
+    "UT": {
+      "summary": "Utah governs LLCs under the Utah Revised Uniform Limited Liability Company Act (Utah Code § 48-3a-101 et seq., RULLCA), corporations under the MBCA-based Utah Revised Business Corporation Act (Utah Code § 16-10a-101 et seq.), and general partnerships under RUPA (Utah Code § 48-1d-101 et seq.). Utah's Post-Employment Restrictions Act (Utah Code § 34-51-101 et seq.) caps employee non-competes at 1 year while expressly exempting sale-of-business covenants, and Utah Code § 59-12-112 imposes sales-tax successor liability on asset buyers.",
+      "keyStatutes": [
+        {
+          "citation": "Utah Code § 48-3a-112",
+          "rule": "Utah RULLCA restricts eliminating the implied covenant of good faith and fair dealing and requires any modification of loyalty or care duties not to be manifestly unreasonable."
+        },
+        {
+          "citation": "Utah Code § 34-51-201 & § 34-51-202",
+          "rule": "Caps post-employment non-competes at 1 year (voiding longer clauses with fee-shifting liability) while expressly exempting reasonable covenants entered into in connection with the sale of a business."
+        },
+        {
+          "citation": "Utah Code § 59-12-112",
+          "rule": "Imposes successor liability on an asset purchaser for unpaid Utah sales and use taxes unless purchase money is withheld until the seller delivers a State Tax Commission receipt or certificate."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Founders Agreements with Utah-resident founders cannot include post-employment non-competes exceeding 1 year under Utah Code § 34-51-201 (violation triggers mandatory attorney-fee shifting against the company).",
+        "Asset buyers must withhold purchase funds or obtain Utah State Tax Commission sales-tax clearance under Utah Code § 59-12-112.",
+        "Under Utah Code § 16-10a-704, non-unanimous shareholder written consent is permitted by statute unless restricted by the Articles of Incorporation (with mandatory notice to non-consenting shareholders)."
+      ]
+    },
+    "VT": {
+      "summary": "Vermont governs LLCs under the Vermont Limited Liability Company Act (11 V.S.A. § 4001 et seq., RULLCA-based), corporations under the MBCA-based Vermont Business Corporation Act (11A V.S.A. § 1.01 et seq.), and general partnerships under RUPA (11 V.S.A. § 3201 et seq.). Asset buyers in Vermont must provide at least 10 days' pre-closing bulk-sale notice to the Commissioner of Taxes under 32 V.S.A. § 9280.",
+      "keyStatutes": [
+        {
+          "citation": "11 V.S.A. § 4003",
+          "rule": "Vermont RULLCA restricts operating agreements from eliminating the implied covenant of good faith and fair dealing or authorizing bad-faith/willful misconduct."
+        },
+        {
+          "citation": "11A V.S.A. § 1.01 et seq.",
+          "rule": "Vermont Business Corporation Act (MBCA) governing bylaws, shareholder meetings, and director duties."
+        },
+        {
+          "citation": "32 V.S.A. § 9280",
+          "rule": "Requires an asset buyer to notify the Vermont Commissioner of Taxes at least 10 days before taking possession or paying consideration to avoid personal liability for seller's unpaid sales and use taxes."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Asset buyers must notify the Vermont Department of Taxes at least 10 days prior to closing under 32 V.S.A. § 9280 or face personal liability for seller sales taxes.",
+        "Under 11A V.S.A. § 7.04, non-unanimous shareholder written consent requires express authorization in the Articles of Incorporation.",
+        "Vermont requires clear documentation of member-managed vs. manager-managed authority in the Articles of Organization (11 V.S.A. § 4023) to bind third parties."
+      ]
+    },
+    "VA": {
+      "summary": "Virginia governs LLCs under the Virginia Limited Liability Company Act (Va. Code § 13.1-1000 et seq., using a statutory good-faith business-judgment baseline for managers under § 13.1-1024.1), corporations under the Virginia Stock Corporation Act (Va. Code § 13.1-601 et seq., MBCA-based with statutory monetary liability caps under § 13.1-692.1), and general partnerships under RUPA (Va. Code § 50-73.79 et seq.). Virginia strictly enforces an 'all-or-nothing' anti-blue-penciling rule for non-competes (Home Paramount Pest Control v. Shaffer) and bans non-competes for low-wage/non-exempt workers under Va. Code § 40.1-28.7:8.",
+      "keyStatutes": [
+        {
+          "citation": "Va. Code § 13.1-1024.1 & § 13.1-1025",
+          "rule": "Applies a good-faith business-judgment standard to LLC managers and caps monetary liability (which may be further reduced or eliminated in the articles or operating agreement except for willful misconduct or knowing criminal violation)."
+        },
+        {
+          "citation": "Va. Code § 13.1-657 & § 13.1-692.1",
+          "rule": "Requires Articles of Incorporation authorization for less-than-unanimous shareholder written consent (§ 13.1-657) and imposes default statutory caps on director/officer monetary liability (§ 13.1-692.1)."
+        },
+        {
+          "citation": "Va. Code § 58.1-629",
+          "rule": "Imposes successor liability on an asset buyer for unpaid Virginia retail sales and use taxes unless purchase money is withheld until the seller delivers a Department of Taxation receipt or certificate."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Home Paramount Pest Control Cos. v. Shaffer",
+          "citation": "282 Va. 412 (2011)",
+          "holding": "Virginia courts strictly construe non-competition covenants and refuse to blue-pencil overbroad provisions; any overbreadth in function, geography, or duration renders the covenant completely unenforceable."
+        }
+      ],
+      "draftingTraps": [
+        "APA Section 7.2's blue-penciling request is ineffective in Virginia under Home Paramount—draft sale-of-business non-competes with precision limited to the exact business activities and geography sold.",
+        "Under Va. Code § 13.1-657, corporate Bylaws cannot authorize less-than-unanimous shareholder written consent unless the Articles of Incorporation expressly permit it.",
+        "Asset buyers must withhold purchase funds or obtain Virginia Department of Taxation sales-tax clearance under Va. Code § 58.1-629."
+      ]
+    },
+    "WA": {
+      "summary": "Washington governs LLCs under the Washington Limited Liability Company Act (RCW ch. 25.15, allowing contractual modification or elimination of fiduciary duties except intentional misconduct, knowing violations of law, or the implied covenant of good faith and fair dealing), corporations under the MBCA-based Washington Business Corporation Act (RCW Title 23B), and general partnerships under RUPA (RCW ch. 25.05). Washington is a community-property state (RCW 26.16.030), imposes strict income/notice thresholds on non-competes (RCW 49.62) and mandatory written invention-assignment notices (RCW 49.44.140), and recognizes product-line successor liability (Martin v. Abbott Laboratories).",
+      "keyStatutes": [
+        {
+          "citation": "RCW 25.15.018",
+          "rule": "Permits a Washington LLC agreement to modify or eliminate fiduciary duties except intentional misconduct, knowing violation of law, unlawful distributions, or the implied contractual duty of good faith and fair dealing."
+        },
+        {
+          "citation": "RCW 49.62.020 & RCW 49.62.010(4)",
+          "rule": "Voids employee non-competes below CPI-adjusted earnings thresholds ($126,858.83+ in 2026) and imposes $5,000+ statutory penalties, while expressly excluding bona fide sale-of-business covenants from the statute's definition."
+        },
+        {
+          "citation": "RCW 49.44.140",
+          "rule": "Voids employee invention assignments for off-duty personal inventions and mandates written notification of the statutory carve-out at the time of execution."
+        },
+        {
+          "citation": "RCW 26.16.030 & RCW 82.32.140",
+          "rule": "Establishes community property requiring spousal consent for equity transfer restrictions (RCW 26.16.030) and imposes successor liability for unpaid WA excise/sales taxes unless the buyer notifies DOR or withholds funds (RCW 82.32.140)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Martin v. Abbott Laboratories",
+          "citation": "102 Wn.2d 581 (1984)",
+          "holding": "Adopts the product-line successor liability exception in Washington, exposing an asset purchaser continuing a seller's product line to legacy product-liability claims despite contractual exclusions."
+        }
+      ],
+      "draftingTraps": [
+        "Married Washington LLC members and startup founders must execute a Spousal Consent addendum under RCW 26.16.030 to bind community-property interests.",
+        "Founders Agreements with Washington residents must include the mandatory written statutory notice under RCW 49.44.140(3) and avoid non-competes violating RCW 49.62 (which carry $5,000 statutory penalties plus attorney fees even if never enforced).",
+        "Under Martin v. Abbott Laboratories and RCW 82.32.140, Washington asset buyers must address both product-line tort risk and DOR successor tax clearance."
+      ]
+    },
+    "WV": {
+      "summary": "West Virginia governs LLCs under the Uniform Limited Liability Company Act (W. Va. Code § 31B-1-101 et seq., ULLCA 1996), corporations under the MBCA-based West Virginia Business Corporation Act (W. Va. Code ch. 31D), and general partnerships under RUPA (W. Va. Code ch. 47B). West Virginia courts enforce reasonable sale-of-business non-competes and permit equitable modification, while W. Va. Code § 11-10-11(f) imposes successor tax liability on asset buyers without State Tax Department clearance.",
+      "keyStatutes": [
+        {
+          "citation": "W. Va. Code § 31B-1-103",
+          "rule": "ULLCA operating-agreement boundary: prohibits eliminating the duty of loyalty, unreasonably reducing the duty of care, or eliminating good faith and fair dealing."
+        },
+        {
+          "citation": "W. Va. Code ch. 31D",
+          "rule": "West Virginia Business Corporation Act (MBCA) governing bylaws, shareholder meetings, and director duties."
+        },
+        {
+          "citation": "W. Va. Code § 11-10-11(f)",
+          "rule": "Imposes successor liability on an asset buyer for unpaid West Virginia sales, use, and withholding taxes unless purchase money is withheld until the seller delivers a State Tax Commissioner receipt or certificate."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Asset buyers must withhold purchase funds or obtain a West Virginia State Tax Department tax-clearance certificate under W. Va. Code § 11-10-11(f).",
+        "West Virginia's Constitution (Art. XI, § 4) mandates cumulative voting in corporate director elections—verify Articles and Bylaws do not purport to eliminate it.",
+        "Under W. Va. Code § 31D-7-704, non-unanimous shareholder written consent requires unanimous signatures unless otherwise permitted by statute and charter."
+      ]
+    },
+    "WI": {
+      "summary": "Wisconsin modernized its business entity statutes by enacting RULLCA effective January 1, 2023 (Wis. Stat. ch. 183) and RUPA (Wis. Stat. ch. 178), alongside its MBCA-based Business Corporation Law (Wis. Stat. ch. 180). Wisconsin is a marital/community-property state (Wis. Stat. ch. 766) requiring spousal consent addenda, and Wis. Stat. § 103.465 enforces a strict anti-blue-penciling rule under which any overbroad restrictive covenant is completely void.",
+      "keyStatutes": [
+        {
+          "citation": "Wis. Stat. § 183.0105",
+          "rule": "2023 Wisconsin RULLCA allows operating agreements to alter or eliminate duties of loyalty and care if not manifestly unreasonable, while preserving good faith and fair dealing."
+        },
+        {
+          "citation": "Wis. Stat. § 103.465",
+          "rule": "Renders any restrictive covenant in an employment context completely void and unenforceable (no blue-penciling) if any part imposes an unreasonable restraint; sale-of-business covenants receive more latitude but still require careful scoping."
+        },
+        {
+          "citation": "Wis. Stat. ch. 766",
+          "rule": "Wisconsin Marital Property Act (community-property system) subjecting marital business interests to spousal ownership and requiring spousal consent addenda for transfer and buyout restrictions."
+        },
+        {
+          "citation": "Wis. Stat. § 77.52(18)",
+          "rule": "Imposes successor liability on an asset buyer for unpaid Wisconsin sales and use taxes unless purchase money is withheld until the seller delivers a Department of Revenue clearance certificate."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Married Wisconsin LLC members and founders must execute a Spousal Consent addendum under Wis. Stat. ch. 766 to bind marital property interests.",
+        "Under Wis. Stat. § 103.465, an overbroad founder non-compete or employee non-solicitation clause is wholly void—Wisconsin courts will NOT blue-pencil it.",
+        "Asset buyers must obtain a Wisconsin Department of Revenue Sales & Use Tax Clearance Certificate under Wis. Stat. § 77.52(18) before closing."
+      ]
+    },
+    "WY": {
+      "summary": "Wyoming—the birthplace of the American LLC—governs LLCs under the Wyoming Limited Liability Company Act (Wyo. Stat. § 17-29-101 et seq.), combining RULLCA structure with nation-leading asset-protection features: exclusive charging-order protection for both single-member and multi-member LLCs (Wyo. Stat. § 17-29-503), strong member/manager privacy, no state corporate or personal income tax, and dedicated Close LLC and DAO LLC frameworks. Corporations follow the MBCA-based Wyoming Business Corporation Act (Wyo. Stat. § 17-16-101 et seq.), partnerships follow RUPA (Wyo. Stat. § 17-21-101 et seq.), and Wyo. Stat. § 1-23-108 (effective July 1, 2025) broadly voids non-competes while preserving a sale-of-business exception.",
+      "keyStatutes": [
+        {
+          "citation": "Wyo. Stat. § 17-29-110 & § 17-29-503",
+          "rule": "Allows operating agreements to alter or eliminate fiduciary duties (except good faith and fair dealing) and makes a charging order the exclusive creditor remedy for both multi-member and single-member LLCs."
+        },
+        {
+          "citation": "Wyo. Stat. § 1-23-108",
+          "rule": "Effective July 1, 2025, voids most covenants not to compete as against public policy, with explicit statutory exceptions for the purchase and sale of a business or its assets, trade-secret protection, and executive/management personnel."
+        },
+        {
+          "citation": "Wyo. Stat. § 17-16-101 et seq.",
+          "rule": "Wyoming Business Corporation Act (MBCA) governing corporate bylaws, shareholder meetings, and director duties."
+        },
+        {
+          "citation": "Wyo. Stat. § 39-15-108(d)",
+          "rule": "Imposes successor liability on an asset purchaser for unpaid Wyoming sales tax unless purchase money is withheld until the seller delivers a Department of Revenue receipt or certificate."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Operating agreements for Wyoming LLCs should explicitly document any fiduciary-duty modifications under Wyo. Stat. § 17-29-110 and, if electing Close LLC status (Wyo. Stat. § 17-25-101 et seq.), include the mandatory statutory legend.",
+        "Under Wyo. Stat. § 1-23-108 (eff. July 1, 2025), non-competes in Founders Agreements are void unless the founder qualifies as executive/management personnel or the covenant is tied to a bona fide sale of a business.",
+        "Asset buyers must withhold funds or obtain a Wyoming Department of Revenue sales-tax clearance certificate under Wyo. Stat. § 39-15-108(d)."
+      ]
+    }
+  },
+  "templateSpotlights": {
+    "tpl-llc-operating-agreement": {
+      "DE": {
+        "summary": "Delaware's LLC Act (6 Del. C. § 18-1101) gives maximum effect to freedom of contract, allowing an Operating Agreement to restrict or completely eliminate member and manager fiduciary duties—except the implied contractual covenant of good faith and fair dealing. However, under 6 Del. C. § 18-1104 and Auriga Capital Corp. v. Gatz Properties, default corporate-style fiduciary duties apply unless clearly and unambiguously disclaimed.",
+        "keyStatutes": [
+          {
+            "citation": "6 Del. C. § 18-1101(c), (e) & § 18-1104",
+            "rule": "Permits complete elimination of fiduciary duties and monetary liability (except bad-faith breaches of the implied covenant), while confirming default fiduciary duties apply if silent."
+          },
+          {
+            "citation": "6 Del. C. § 18-703",
+            "rule": "Establishes a charging order as the exclusive judgment-creditor remedy against a member's LLC interest."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Auriga Capital Corp. v. Gatz Properties, LLC",
+            "citation": "40 A.3d 839 (Del. Ch. 2012), aff'd, 59 A.3d 1206 (Del. 2012)",
+            "holding": "Default fiduciary duties govern Delaware LLC managers unless clearly and unambiguously disclaimed in the LLC agreement."
+          },
+          {
+            "caseName": "Elf Atochem North America, Inc. v. Jaffari",
+            "citation": "727 A.2d 286 (Del. 1999)",
+            "holding": "Forum-selection and arbitration clauses in a Delaware LLC agreement bind the LLC itself even without the LLC's signature."
+          }
+        ],
+        "draftingTraps": [
+          "Section 7.1's default 'ordinarily prudent person' language preserves full fiduciary duties in Delaware; replace with an explicit § 18-1101(c) disclaimer if sponsors/managers expect fiduciary-duty elimination.",
+          "Specify whether the Court of Chancery has exclusive jurisdiction (Section 9.1) and designate a Partnership Representative under IRC § 6223 for multi-member LLCs."
+        ]
+      },
+      "NY": {
+        "summary": "New York uniquely requires every LLC to adopt a written operating agreement within 90 days of filing Articles of Organization (NY LLCL § 417) and to publish notice of formation in two county newspapers for six consecutive weeks within 120 days (NY LLCL § 206). Unlike Delaware, NY LLCL § 417(a) forbids eliminating manager liability for bad faith, intentional misconduct, or knowing violations of law.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Ltd. Liab. Co. Law § 206",
+            "rule": "Mandates six-week newspaper publication in two designated county papers within 120 days of formation; failure suspends authority to carry on business in NY courts."
+          },
+          {
+            "citation": "N.Y. Ltd. Liab. Co. Law § 417",
+            "rule": "Requires a written operating agreement within 90 days and prohibits exculpating managers for bad faith, intentional misconduct, knowing violation of law, or personal financial gain to which they were not legally entitled."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Failing to complete the NY LLCL § 206 newspaper publication requirement suspends the LLC's ability to maintain affirmative lawsuits in New York state courts (though it does not impair limited liability or contract validity).",
+          "Section 7.2 indemnification and exculpation cannot override NY LLCL § 417(a)'s mandatory carve-outs for bad faith or improper personal gain."
+        ]
+      },
+      "CA": {
+        "summary": "California's RULLCA (Cal. Corp. Code § 17701.10) forbids eliminating the duty of loyalty, duty of care, or implied covenant of good faith and fair dealing; pre-dispute jury waivers (Section 9.2) are void under Grafton Partners; and California's community-property statute (Cal. Fam. Code § 760) requires a Spousal Consent addendum for married members.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Corp. Code § 17701.10(c)–(g)",
+            "rule": "Allows only reasonable, non-manifestly-unreasonable modifications of loyalty and care duties and prohibits eliminating good faith and fair dealing."
+          },
+          {
+            "citation": "Cal. Rev. & Tax. Code § 17941 & Cal. Fam. Code § 760",
+            "rule": "Imposes an $800 minimum annual franchise tax on California LLCs and classifies marital LLC interests as community property."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Grafton Partners L.P. v. Superior Court",
+            "citation": "36 Cal. 4th 944 (2005)",
+            "holding": "Pre-dispute contractual jury trial waivers are unenforceable in California courts."
+          }
+        ],
+        "draftingTraps": [
+          "Replace Section 9.2's void jury trial waiver with binding arbitration or Cal. Code Civ. Proc. § 638 judicial reference.",
+          "Attach a Spousal Consent addendum for every married California individual member so ROFR and transfer restrictions bind community-property interests."
+        ]
+      },
+      "WY": {
+        "summary": "Wyoming offers nation-leading LLC asset protection and privacy: Wyo. Stat. § 17-29-503 makes a charging order the exclusive creditor remedy for both multi-member and single-member LLCs, Wyo. Stat. § 17-29-110 permits eliminating fiduciary duties (except good faith and fair dealing), and Wyoming imposes no state income tax.",
+        "keyStatutes": [
+          {
+            "citation": "Wyo. Stat. § 17-29-503(g)",
+            "rule": "Explicitly confirms that a charging order is the sole and exclusive remedy of a judgment creditor against both multi-member and single-member Wyoming LLCs."
+          },
+          {
+            "citation": "Wyo. Stat. § 17-29-110",
+            "rule": "Permits altering or eliminating member/manager fiduciary duties in the operating agreement except the implied contractual covenant of good faith and fair dealing."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "If forming a Wyoming Close LLC (Wyo. Stat. § 17-25-101 et seq.), the Articles and Operating Agreement must include the mandatory statutory Close LLC restriction notice.",
+          "Section 7.1 should be revised if members want to take advantage of Wyo. Stat. § 17-29-110's broad fiduciary-duty waiver."
+        ]
+      },
+      "NV": {
+        "summary": "Nevada LLCs combine exclusive charging-order protection for both single-member and multi-member entities (NRS 86.401) with broad contractual freedom to eliminate fiduciary duties under NRS 86.286 (except the implied covenant of good faith and fair dealing). Because Nevada is a community-property state (NRS 123.220), married individual members must execute a Spousal Consent addendum.",
+        "keyStatutes": [
+          {
+            "citation": "NRS 86.286 & NRS 86.401",
+            "rule": "Permits expanding, restricting, or eliminating fiduciary duties (except good faith/fair dealing) and provides exclusive charging-order protection for single- and multi-member LLCs."
+          },
+          {
+            "citation": "NRS 123.220",
+            "rule": "Treats membership interests acquired during marriage as community property requiring spousal consent to bind transfer restrictions."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Omission of a Spousal Consent addendum leaves Section 6 ROFR and transfer restrictions vulnerable to a divorcing spouse's community-property claim.",
+          "Maintain Nevada's annual list and state business license filings to preserve good standing and limited-liability protection."
+        ]
+      },
+      "TX": {
+        "summary": "Texas refers to an LLC operating agreement as a 'Company Agreement' under TBOC § 101.052, permits broad expansion or restriction of fiduciary duties under TBOC § 101.401, and authorizes Series LLCs (TBOC § 101.601 et seq.). Married Texas members must execute a Spousal Consent addendum under Tex. Fam. Code § 3.002, and minority members must negotiate explicit contractual protections because Ritchie v. Rupe eliminated common-law oppression buyouts.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Bus. Orgs. Code § 101.052 & § 101.401",
+            "rule": "Governs Company Agreements and allows contractual expansion or restriction of member/manager fiduciary duties."
+          },
+          {
+            "citation": "Tex. Fam. Code § 3.002",
+            "rule": "Classifies marital LLC interests as community property, requiring spousal consent addenda for ROFR and buyout clauses."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Ritchie v. Rupe",
+            "citation": "443 S.W.3d 856 (Tex. 2014)",
+            "holding": "Eliminates common-law minority-owner oppression buyout remedies in Texas, making contractual supermajority vetoes and buyout clauses essential."
+          }
+        ],
+        "draftingTraps": [
+          "Retitle or cross-reference the agreement as a 'Company Agreement' under TBOC § 101.052 and attach a Texas Spousal Consent addendum for married members.",
+          "Because Texas courts require contractual jury trial waivers to be conspicuous, retain bold/all-caps formatting in Section 9.2."
+        ]
+      },
+      "FL": {
+        "summary": "Florida's RULLCA (Fla. Stat. ch. 605) contains a critical asset-protection trap for single-member LLCs: under Fla. Stat. § 605.0503(4) (codifying Olmstead v. FTC), a judgment creditor of a single-member LLC may foreclose on the sole member's entire interest if a charging order will not satisfy the judgment within a reasonable time.",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. § 605.0503(4)",
+            "rule": "Denies exclusive charging-order protection to single-member Florida LLCs, allowing court-ordered foreclosure and sale of the sole member's interest."
+          },
+          {
+            "citation": "Fla. Stat. § 605.0105",
+            "rule": "Prohibits eliminating the implied covenant of good faith and fair dealing or exculpating bad faith, willful/intentional misconduct, or knowing violations of law."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Olmstead v. FTC",
+            "citation": "44 So. 3d 76 (Fla. 2010)",
+            "holding": "A charging order is not the exclusive creditor remedy against a single-member Florida LLC."
+          }
+        ],
+        "draftingTraps": [
+          "Section 3.3 (Single-Member Applicability) should not be relied on for creditor protection in Florida—consider a bona fide multi-member structure or Delaware/Wyoming formation if charging-order exclusivity is needed."
+        ]
+      }
+    },
+    "tpl-general-partnership-agreement": {
+      "NY": {
+        "summary": "New York remains on the 1914 Uniform Partnership Act (NY Partnership Law), under which a partner's withdrawal dissolves the partnership by default unless continuation is expressly contracted, partners are jointly (not jointly and severally) liable for contract debts (§ 26), and Meinhard v. Salmon imposes strict fiduciary duties of 'the punctilio of an honor the most sensitive.'",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Partnership Law §§ 26, 60–69 & 73",
+            "rule": "Establishes joint-only liability for contract debts (joint and several for torts), default dissolution upon partner withdrawal, and statutory accounting rights for departing partners."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Meinhard v. Salmon",
+            "citation": "249 N.Y. 458 (1928)",
+            "holding": "Partners owe each other the strictest duty of loyalty ('the punctilio of an honor the most sensitive') regarding partnership opportunities."
+          }
+        ],
+        "draftingTraps": [
+          "Section 6.1's blanket statement of 'joint and several' liability overstates New York's contract-debt rule under NY Partnership Law § 26 (joint only for contracts, joint and several for torts).",
+          "Section 7.3's explicit continuation and buyout clause is essential in New York because the 1914 UPA otherwise triggers dissolution upon any partner's dissociation."
+        ]
+      },
+      "LA": {
+        "summary": "Louisiana does not follow UPA or RUPA: under Louisiana Civil Code Arts. 2801–2848, a general partnership is a distinct juridical person and partners are secondarily liable only for their virile share (equal per-capita share) of partnership debts (Art. 2817), directly contradicting Section 6.1's joint-and-several liability language.",
+        "keyStatutes": [
+          {
+            "citation": "La. Civ. Code arts. 2801, 2817 & 2826",
+            "rule": "Creates juridical-person status for partnerships and limits partner personal liability to each partner's virile share (secondary to partnership assets), rather than solidary/joint-and-several liability."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Revise Section 6.1 to reflect Louisiana's virile-share secondary liability under La. Civ. Code art. 2817 rather than common-law joint-and-several liability.",
+          "File the written partnership contract with the Louisiana Secretary of State if the partnership will own immovable (real) property (La. Civ. Code art. 2806)."
+        ]
+      }
+    },
+    "tpl-founders-shareholder-agreement": {
+      "CA": {
+        "summary": "California startup founders face four major statutory traps in this template: Section 7.1's employee non-solicitation clause is void (and creates affirmative civil-penalty risk under AB 1076/SB 699, Cal. Bus. & Prof. Code §§ 16600–16600.5); Section 8.2's jury waiver is void (Grafton Partners); Cal. Lab. Code § 2872 requires written statutory IP-carve-out notice; and married founders need a Spousal Consent addendum under Cal. Fam. Code § 760.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Bus. & Prof. Code §§ 16600, 16600.1 & 16600.5",
+            "rule": "Voids post-employment non-competes and employee non-solicitation clauses for California workers and makes including them an unlawful business practice regardless of where signed."
+          },
+          {
+            "citation": "Cal. Lab. Code §§ 2870–2872 & § 925",
+            "rule": "Requires written notice of the § 2870 personal-invention carve-out (§ 2872) and bars non-CA choice-of-law/venue for CA-resident employees absent counsel negotiation (§ 925)."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Edwards v. Arthur Andersen LLP",
+            "citation": "44 Cal. 4th 937 (2008)",
+            "holding": "Strictly invalidates post-employment non-competition and non-solicitation restraints under Cal. Bus. & Prof. Code § 16600."
+          },
+          {
+            "caseName": "Grafton Partners L.P. v. Superior Court",
+            "citation": "36 Cal. 4th 944 (2005)",
+            "holding": "Pre-dispute contractual jury trial waivers are void in California courts."
+          }
+        ],
+        "draftingTraps": [
+          "Delete Section 7.1's post-departure employee non-solicitation covenant for California founders—a generic savings clause in Section 7.2 does NOT cure AB 1076/SB 699 statutory violation risk.",
+          "Attach a Spousal Consent addendum for married California founders, attach verbatim Cal. Lab. Code § 2870 notice, and replace Section 8.2's jury waiver with arbitration.",
+          "Note that Section 1.2's full-time commitment without cash wages can violate California minimum-wage laws (Cal. Lab. Code § 1194) unless an applicable executive exemption with minimum salary is met."
+        ]
+      },
+      "TX": {
+        "summary": "In Texas, married founders' restricted stock is community property (Tex. Fam. Code § 3.002), making a Spousal Consent addendum critical so vesting repurchase and ROFR rights bind a spouse. In addition, Ritchie v. Rupe eliminated common-law minority-shareholder oppression remedies, so minority founders must negotiate explicit contractual governance and buyout terms.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Fam. Code § 3.002",
+            "rule": "Classifies shares acquired during marriage as community property, requiring spousal consent to enforce vesting repurchase and transfer restrictions against a spouse."
+          },
+          {
+            "citation": "Tex. Bus. & Com. Code § 15.50",
+            "rule": "Permits reasonable non-solicitation and non-compete covenants ancillary to an otherwise enforceable agreement (such as confidential-information disclosure or equity grants)."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Ritchie v. Rupe",
+            "citation": "443 S.W.3d 856 (Tex. 2014)",
+            "holding": "Bars common-law minority shareholder oppression buyout claims in Texas, placing the burden on minority founders to contract for governance and exit protections."
+          }
+        ],
+        "draftingTraps": [
+          "Attach a Texas Spousal Consent addendum for every married founder.",
+          "Add an explicit drag-along clause to Section 6 (currently referenced in the Section 6 heading but omitted from the body text) if investor-ready exit mechanics are desired."
+        ]
+      },
+      "WA": {
+        "summary": "Washington founders agreements must include a Spousal Consent addendum under RCW 26.16.030 (community property), attach the mandatory written statutory invention-assignment notice under RCW 49.44.140(3), and ensure any restrictive covenant complies with RCW 49.62's earnings threshold and statutory-penalty rules.",
+        "keyStatutes": [
+          {
+            "citation": "RCW 49.44.140(3)",
+            "rule": "Mandates written notification of Washington's personal-invention carve-out at the time an IP assignment agreement is executed."
+          },
+          {
+            "citation": "RCW 49.62.020 & RCW 26.16.030",
+            "rule": "Voids non-competes below CPI-adjusted earnings thresholds with $5,000+ statutory penalties (RCW 49.62) and classifies marital founder stock as community property (RCW 26.16.030)."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Include verbatim RCW 49.44.140 statutory notice in Section 5.2 and attach a Washington Spousal Consent addendum for married founders.",
+          "Section 7.1 employee non-solicitation is generally permitted in Washington (excluded from RCW 49.62's definition of non-compete under RCW 49.62.010(4)), but do not add a post-employment non-compete unless the founder exceeds RCW 49.62's annual earnings threshold."
+        ]
+      }
+    },
+    "tpl-corporate-bylaws": {
+      "DE": {
+        "summary": "Under the DGCL, Bylaws sit strictly subordinate to the Certificate of Incorporation (DGCL § 109): the Board of Directors has NO authority to amend Bylaws unless the Certificate expressly grants it, shareholder quorum cannot be set below one-third (DGCL § 216), and indemnification in Section 6.1 must distinguish third-party actions (DGCL § 145(a)) from derivative actions (DGCL § 145(b)).",
+        "keyStatutes": [
+          {
+            "citation": "8 Del. C. §§ 109, 145, 211, 216 & 228",
+            "rule": "Requires charter authority for board bylaw amendments (§ 109), distinguishes third-party vs. derivative indemnification (§ 145), permits remote meetings (§ 211), sets a 1/3 quorum floor (§ 216), and permits non-unanimous shareholder written consent by default (§ 228)."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "In re Caremark International Inc. Derivative Litigation",
+            "citation": "698 A.2d 959 (Del. Ch. 1996)",
+            "holding": "Directors' duty of oversight requires good-faith compliance and reporting systems."
+          },
+          {
+            "caseName": "VantagePoint Venture Partners 1996 v. Examen, Inc.",
+            "citation": "871 A.2d 1108 (Del. 2005)",
+            "holding": "Internal affairs doctrine ensures Delaware law—not California Corp. Code § 2115—governs internal voting rights of Delaware corporations."
+          }
+        ],
+        "draftingTraps": [
+          "Verify the Certificate of Incorporation expressly authorizes the Board to amend Bylaws (Section 8.2) and includes DGCL § 102(b)(7) director and officer exculpation.",
+          "Update Section 6.1 to reflect DGCL § 145(b)'s statutory limit on derivative-action indemnification (expenses only, no judgments/settlements, and court approval required if adjudged liable)."
+        ]
+      },
+      "CA": {
+        "summary": "California's Corporations Code overrides several generic Bylaw defaults: shareholders holding 10% of voting shares have a non-waivable statutory right to call special meetings (Cal. Corp. Code § 600(d)), special Board meetings require at least 48 hours' electronic/phone notice (§ 307(a)(2)), cumulative voting applies by default in private corporations (§ 708), and Cal. Corp. Code § 2115 can impose California rules on certain quasi-foreign corporations.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Corp. Code §§ 212, 307(a)(2), 600(d), 708 & 2115",
+            "rule": "Mandates 10% shareholder special-meeting right (§ 600(d)), 48-hour special board notice (§ 307), default cumulative voting (§ 708), shareholder approval to change board size range (§ 212), and quasi-foreign corporation coverage (§ 2115)."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Jones v. H. F. Ahmanson & Co.",
+            "citation": "1 Cal. 3d 93 (1969)",
+            "holding": "Controlling shareholders owe a fiduciary duty of good faith and inherent fairness to minority shareholders."
+          }
+        ],
+        "draftingTraps": [
+          "Section 2.2's 20% shareholder special-meeting threshold directly conflicts with Cal. Corp. Code § 600(d)'s mandatory 10% statutory right.",
+          "Section 3.3's 24-hour special Board meeting notice conflicts with Cal. Corp. Code § 307(a)(2)'s 48-hour minimum for phone/electronic notice (4 days by mail).",
+          "Under Cal. Corp. Code § 212(a), the Board cannot amend Bylaws to change a fixed board size or alter a variable board's min/max range without shareholder approval."
+        ]
+      }
+    },
+    "tpl-business-asset-purchase": {
+      "CA": {
+        "summary": "California asset purchases carry four major statutory and common-law traps: product-line successor liability (Ray v. Alad Corp.), UCC Article 6 bulk-sales creditor notice (Cal. Com. Code §§ 6101–6111), mandatory CDTFA/EDD tax-clearance withholding (Cal. Rev. & Tax. Code §§ 6811–6812; Unemp. Ins. Code § 1731), and strict territorial limits on sale-of-business non-competes under Cal. Bus. & Prof. Code § 16601.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Bus. & Prof. Code § 16601",
+            "rule": "Permits a sale-of-business non-compete only when selling goodwill/all ownership interest and only within specified geographic areas (counties/cities) where the sold business was actually carried on."
+          },
+          {
+            "citation": "Cal. Com. Code §§ 6101–6111; Cal. Rev. & Tax. Code §§ 6811–6812",
+            "rule": "Retains UCC Article 6 bulk-sales notice requirements and makes buyers personally liable for unpaid seller sales taxes unless purchase funds are withheld pending CDTFA clearance."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Ray v. Alad Corp.",
+            "citation": "19 Cal. 3d 22 (1977)",
+            "holding": "Imposes strict product-line successor tort liability on an asset buyer continuing a seller's manufacturing line despite contractual Excluded Liabilities clauses."
+          },
+          {
+            "caseName": "Fillpoint, LLC v. Maas",
+            "citation": "208 Cal. App. 4th 1170 (2012)",
+            "holding": "Invalidates an overbroad employment non-compete executed alongside a business sale where it exceeded the goodwill-protection scope of Cal. Bus. & Prof. Code § 16601."
+          }
+        ],
+        "draftingTraps": [
+          "Add an explicit Closing Condition in Section 3.2 requiring CDTFA/EDD tax clearance (or escrow holdback) and UCC Article 6 Bulk Sales notice compliance.",
+          "Specify exact California counties/cities in Section 7.1, add individual signature lines for Seller's controlling principals, and replace Section 9.2's void jury waiver with arbitration."
+        ]
+      },
+      "NY": {
+        "summary": "In New York asset acquisitions, N.Y. Tax Law § 1141(c) requires the buyer to file Form AU-196.10 with the Department of Taxation and Finance at least 10 days before closing and withhold funds if notified—otherwise the buyer becomes personally liable for the seller's unpaid sales taxes. On tort successor liability, New York rejects California's product-line rule under Schumacher v. Richards Shear Co.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Tax Law § 1141(c)",
+            "rule": "Mandates filing Form AU-196.10 at least 10 days pre-closing; failure triggers personal buyer liability for seller's unpaid New York sales and use taxes."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Schumacher v. Richards Shear Co.",
+            "citation": "59 N.Y.2d 239 (1983)",
+            "holding": "Rejects product-line successor liability in New York, adhering to the four traditional exceptions (assumption, de facto merger, mere continuation, or fraud)."
+          }
+        ],
+        "draftingTraps": [
+          "Insert a mandatory Section 3.2 closing deliverable for Form AU-196.10 filing and escrow holdback pending NY Tax Department release.",
+          "Add individual joinder signature lines for Seller's controlling principals so Section 7.1's non-compete is personally binding."
+        ]
+      },
+      "NJ": {
+        "summary": "New Jersey imposes one of the nation's broadest bulk-sale tax clearance mandates: N.J.S.A. 54:50-38 requires filing Form C-9600 at least 10 business days before closing (covering all New Jersey state taxes, not just sales tax), and Ramirez v. Amsted Industries imposes product-line successor liability in manufacturing acquisitions.",
+        "keyStatutes": [
+          {
+            "citation": "N.J.S.A. 54:50-38",
+            "rule": "Requires filing Form C-9600 at least 10 business days before closing and escrowing Division of Taxation-specified funds, or the buyer becomes personally liable for all unpaid NJ state taxes of the seller."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Ramirez v. Amsted Industries, Inc.",
+            "citation": "86 N.J. 332 (1981)",
+            "holding": "Adopts product-line successor liability in New Jersey asset acquisitions regardless of contractual Excluded Liabilities clauses."
+          }
+        ],
+        "draftingTraps": [
+          "Never close a New Jersey APA without filing Form C-9600 at least 10 business days prior and establishing the Division of Taxation's escrow holdback.",
+          "For product-manufacturing targets, require tail product-liability insurance and uncapped Excluded Liability indemnification backed by creditworthy principals."
+        ]
+      },
+      "LA": {
+        "summary": "Louisiana strictly enforces La. R.S. 23:921(B) in business asset sales: any sale-of-business non-competition covenant exceeding 2 years from the sale date or failing to list the exact Louisiana parishes or municipalities where the business operated is completely void.",
+        "keyStatutes": [
+          {
+            "citation": "La. R.S. 23:921(B)",
+            "rule": "Caps sale-of-business non-competes at 2 years and mandates listing specific parishes or municipalities by name."
+          },
+          {
+            "citation": "La. R.S. 47:308",
+            "rule": "Imposes successor sales-tax liability on an asset buyer unless purchase funds are withheld pending Department of Revenue clearance."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "The template's placeholder ('3 years within a 50-mile radius') is VOID in Louisiana—limit Section 7.1 to ≤ 2 years and enumerate every covered parish and municipality by name.",
+          "Add individual signature lines for Seller's controlling principals and require both state and parish sales-tax clearance certificates at Closing."
+        ]
+      }
+    }
+  }
+}

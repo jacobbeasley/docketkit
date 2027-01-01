@@ -167,6 +167,59 @@ export interface TemplatesClausesDataset {
   clauses: CommercialClauseEntry[];
 }
 
+export type ContractPracticeDomain =
+  | 'commercial_tech'
+  | 'corporate_ma'
+  | 'employment_hr'
+  | 'residential_leasing'
+  | 'commercial_real_estate'
+  | 'real_estate_sales_deeds'
+  | 'family_estate'
+  | 'personal_finance_waivers'
+  | 'litigation_discovery';
+
+export interface StatePracticeStatuteRef {
+  citation: string;
+  rule: string;
+}
+
+export interface StatePracticeCaseRef {
+  caseName: string;
+  citation: string;
+  holding: string;
+}
+
+export interface StatePracticeNoteEntry {
+  summary: string;
+  keyStatutes: StatePracticeStatuteRef[];
+  landmarkCases: StatePracticeCaseRef[];
+  draftingTraps: string[];
+}
+
+export interface StateContractNotesDataset {
+  source: string;
+  attribution: string;
+  dateGenerated: string;
+  domainCount: number;
+  stateCount: number;
+  templateDomainMap: Record<string, ContractPracticeDomain>;
+  domainStateNotes: Record<ContractPracticeDomain, Record<string, StatePracticeNoteEntry>>;
+  templateSpotlights: Record<string, Record<string, Partial<StatePracticeNoteEntry>>>;
+}
+
+export interface StatePracticeAppendix {
+  domain: ContractPracticeDomain;
+  domainLabel: string;
+  stateCode: string;
+  stateName: string;
+  summary: string;
+  templateSpotlight?: Partial<StatePracticeNoteEntry>;
+  keyStatutes: StatePracticeStatuteRef[];
+  landmarkCases: StatePracticeCaseRef[];
+  draftingTraps: string[];
+  excludedFromContractNotice: string;
+}
+
 export interface LegalGlossaryEntry {
   id: string;
   term: string;

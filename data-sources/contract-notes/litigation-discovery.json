@@ -1,0 +1,2013 @@
+{
+  "domain": "litigation_discovery",
+  "templateIds": [
+    "tpl-demand-letter",
+    "tpl-cease-desist",
+    "tpl-litigation-hold",
+    "tpl-motion-brief",
+    "tpl-research-memo",
+    "tpl-discovery-requests",
+    "tpl-deposition-outline",
+    "tpl-privilege-log",
+    "tpl-subpoena-objection"
+  ],
+  "states": {
+    "AL": {
+      "summary": "Alabama civil practice is governed by the Alabama Rules of Civil Procedure (ARCP) and Title 6 of the Code of Alabama, with a mandatory 15-day pre-suit written demand under the Alabama Deceptive Trade Practices Act (Ala. Code § 8-19-10(e)) and a 6-month municipal claim notice under Ala. Code § 11-47-23. Alabama has no anti-SLAPP statute, relying instead on Rule 12(b)(6) motions and the Alabama Litigation Accountability Act for frivolous-suit fees, and it has adopted UIDDA (Ala. Code §§ 12-21-400 to 12-21-407) for interstate subpoena domestication. While Alabama rejects an independent first-party spoliation tort in favor of ARCP 37 sanctions and adverse inferences, it recognizes an independent tort for third-party spoliation.",
+      "keyStatutes": [
+        {
+          "citation": "Ala. Code § 8-19-10(e)",
+          "rule": "Requires a written demand for relief at least 15 days before filing a private ADTPA action, identifying the claimant and reasonably describing the deceptive act and injury."
+        },
+        {
+          "citation": "ARCP Rule 26(b)(6)(A) & Rule 45(d)(2)",
+          "rule": "Requires express privilege claims with a descriptive log enabling assessment of the privilege without revealing protected substance; nonparty subpoena objections must be served within 15 days."
+        },
+        {
+          "citation": "Ala. Code §§ 12-21-400 to 12-21-407",
+          "rule": "Alabama UIDDA permitting out-of-state subpoenas to be domesticated through the circuit clerk where discovery is sought."
+        },
+        {
+          "citation": "Ala. Code §§ 12-19-270 to 12-19-276",
+          "rule": "Alabama Litigation Accountability Act authorizing fee-shifting against actions or defenses brought without substantial justification."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Smith v. Atkinson",
+          "citation": "771 So. 2d 429 (Ala. 2000)",
+          "holding": "Recognized an independent cause of action for third-party spoliation where a nonparty had actual knowledge of pending or potential litigation and voluntarily assumed or owed a duty to preserve vital evidence."
+        },
+        {
+          "caseName": "Christian v. Kenneth Chandler Construction Co.",
+          "citation": "658 So. 2d 408 (Ala. 1995)",
+          "holding": "Held that Alabama does not recognize an independent first-party spoliation tort because discovery sanctions and adverse inferences in the underlying action provide adequate remedies."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting the mandatory 15-day pre-suit written demand under Ala. Code § 8-19-10(e) bars a private ADTPA claim.",
+        "Assuming FRCP 45's 14-day subpoena objection window applies in Alabama state court—ARCP 45(c)(2)(B) provides 15 days after service (or before compliance if earlier).",
+        "Overlooking third-party spoliation tort exposure under Smith v. Atkinson when an insurer, custodian, or nonparty receives a preservation notice."
+      ]
+    },
+    "AK": {
+      "summary": "Litigation in Alaska follows the Alaska Rules of Civil Procedure and AS Title 09, featuring mandatory automatic initial disclosures under Civil Rule 26(a) and unique prevailing-party partial attorney's fee shifting under Civil Rule 82. Alaska has no anti-SLAPP statute, has adopted UIDDA via Alaska R. Civ. P. 45.1, and imposes no general pre-suit notice requirement under the Alaska Unfair Trade Practices Act (AS 45.50.471–.561). Uniquely, Alaska recognizes an independent common-law tort for intentional spoliation of evidence while remedying negligent spoliation through rebuttable presumptions and burden-shifting.",
+      "keyStatutes": [
+        {
+          "citation": "Alaska R. Civ. P. 26(a) & 26(b)(5)",
+          "rule": "Mandates early initial disclosures and requires a specific privilege log describing withheld documents without disclosing privileged content."
+        },
+        {
+          "citation": "Alaska R. Civ. P. 82",
+          "rule": "Provides presumptive partial attorney's fee shifting to the prevailing party in civil actions, heavily impacting pre-suit demand leverage and fee risk."
+        },
+        {
+          "citation": "Alaska R. Civ. P. 45.1",
+          "rule": "Implements UIDDA for domesticating out-of-state subpoenas through the Alaska Superior Court clerk."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Hazen v. Municipality of Anchorage",
+          "citation": "718 P.2d 456 (Alaska 1986)",
+          "holding": "Recognized an independent common-law tort for intentional spoliation of evidence (intentional interference with a prospective civil action)."
+        },
+        {
+          "caseName": "Sweet v. Sisters of Providence in Washington",
+          "citation": "895 P.2d 484 (Alaska 1995)",
+          "holding": "Established that negligent spoliation of essential records shifts the burden of proof via a rebuttable presumption against the spoliating party."
+        }
+      ],
+      "draftingTraps": [
+        "Failing to warn clients about Alaska Civil Rule 82 fee-shifting in pre-suit demand letters and case-evaluation memos—losing even a good-faith claim triggers automatic partial fee liability.",
+        "Underestimating litigation-hold urgency: intentional destruction creates standalone tort liability under Hazen, and even negligent loss can shift the burden of proof under Sweet.",
+        "Using federal FRCP 26/33 boilerplate without accounting for Alaska Civil Rule 33(a)'s 30-interrogatory limit and mandatory Rule 26(a) disclosure schedules."
+      ]
+    },
+    "AZ": {
+      "summary": "Arizona civil litigation under the Arizona Rules of Civil Procedure (Ariz. R. Civ. P.) is renowned for its expansive mandatory disclosure regime under Rule 26.1—requiring early production of all relevant facts and documents, favorable or unfavorable—alongside tiered discovery limits under Rule 26.2 and a 4-hour presumptive deposition cap under Rule 30(d)(1). Arizona enacted a significantly expanded anti-SLAPP statute (A.R.S. §§ 12-751 to 12-752, eff. Sept. 2022) covering constitutional speech and petitioning with fee-shifting and interlocutory appeal, and has adopted UIDDA via Ariz. R. Civ. P. 45.1. Corporate attorney-client privilege is governed by A.R.S. § 12-2234 (modifying Samaritan Foundation v. Goodfarb), and pre-suit notice is mandatory for claims against public entities within 180 days (A.R.S. § 12-821.01).",
+      "keyStatutes": [
+        {
+          "citation": "Ariz. R. Civ. P. 26.1 & 26.2",
+          "rule": "Requires broad initial disclosure of all relevant facts, witnesses, and documents within 30 days of the first responsive pleading, and assigns cases to Tier 1, 2, or 3 discovery caps."
+        },
+        {
+          "citation": "A.R.S. §§ 12-751 to 12-752",
+          "rule": "Expanded anti-SLAPP statute allowing expedited motions to dismiss/quash, discovery limits, interlocutory appeal, and attorney's fees for claims substantially motivated to deter protected constitutional rights."
+        },
+        {
+          "citation": "A.R.S. § 12-2234",
+          "rule": "Codifies corporate attorney-client privilege covering employee communications made to counsel for legal advice or concerning conduct within the scope of employment."
+        },
+        {
+          "citation": "Ariz. R. Civ. P. 45.1 & 30(d)(1)",
+          "rule": "Implements UIDDA for interstate subpoenas and presumptively caps depositions at 4 hours (not 7) unless stipulated or ordered."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Samaritan Foundation v. Goodfarb",
+          "citation": "176 Ariz. 497, 862 P.2d 870 (Ariz. 1993)",
+          "holding": "Adopted a functional corporate attorney-client privilege test limiting protection for employee interviews to conduct within the scope of employment (subsequently broadened by A.R.S. § 12-2234)."
+        }
+      ],
+      "draftingTraps": [
+        "Using the 7-hour FRCP 30(d)(1) deposition cap in tpl-deposition-outline—Arizona Rule 30(d)(1) caps depositions at 4 hours unless the tier or court permits more.",
+        "Drafting FRCP 33/34 discovery sets without checking Arizona Rule 26.2 tier limits (Tier 1 allows only 5 interrogatories and 5 RFPs; Tier 2 allows 10 each).",
+        "Missing the strict 180-day statutory Notice of Claim deadline (A.R.S. § 12-821.01) for demands involving Arizona public entities or employees."
+      ]
+    },
+    "AR": {
+      "summary": "Arkansas civil procedure follows the Arkansas Rules of Civil Procedure (Ark. R. Civ. P.), retaining traditional fact-pleading standards under Rule 8(a) rather than federal notice pleading and imposing no statutory pre-suit demand under the Arkansas Deceptive Trade Practices Act (Ark. Code Ann. § 4-88-101 et seq.). Arkansas's anti-SLAPP statute (Ark. Code Ann. §§ 16-63-501 to 16-63-508) is narrow, protecting speech and petitioning tied to governmental proceedings via sworn verification requirements, an automatic discovery stay, and mandatory fees. Arkansas has adopted UIDDA (Ark. R. Civ. P. 45.1) and remedies spoliation through discovery sanctions and adverse inference instructions rather than an independent tort.",
+      "keyStatutes": [
+        {
+          "citation": "Ark. Code Ann. §§ 16-63-501 to 16-63-508",
+          "rule": "Citizen Participation in Government Act requiring sworn verification for claims targeting governmental petitioning, with automatic discovery stay and mandatory sanctions/fees."
+        },
+        {
+          "citation": "Ark. R. Civ. P. 26(b)(5) & 45.1",
+          "rule": "Requires express privilege-log descriptions for withheld discovery and adopts UIDDA for domesticating out-of-state subpoenas."
+        },
+        {
+          "citation": "Ark. R. Civ. P. 8(a) & 12(b)(6)",
+          "rule": "Requires fact pleading stating specific facts showing entitlement to relief rather than bare federal-style notice pleading."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Tomlinson v. Racz",
+          "citation": "2013 Ark. 71, 425 S.W.3d 830",
+          "holding": "Confirmed that spoliation in Arkansas is addressed through trial-court evidentiary sanctions and adverse inference instructions requiring a showing of intentional destruction rather than a standalone tort."
+        }
+      ],
+      "draftingTraps": [
+        "Using federal Twombly/Iqbal or notice-pleading boilerplate in Arkansas motion briefs instead of Arkansas's stricter fact-pleading standard under Ark. R. Civ. P. 8(a).",
+        "Filing a claim touching on governmental petitioning without the sworn verification mandated by Ark. Code Ann. § 16-63-505, exposing the plaintiff to mandatory anti-SLAPP dismissal and fees.",
+        "Overlooking Ark. R. Civ. P. 45(d)'s 10-day window (not 14 days) to serve written objections to a subpoena commanding document production."
+      ]
+    },
+    "CA": {
+      "summary": "California civil litigation under the California Code of Civil Procedure (CCP) features strict statutory pre-suit notice rules—most notably the 30-day certified-mail CLRA demand (Cal. Civ. Code § 1782) and 20-day defamation retraction demand (Civ. Code § 48a)—combined with one of the nation's strongest anti-SLAPP statutes (CCP § 425.16). California discovery diverges sharply from the FRCP: CCP § 2030.030 allows 35 specially prepared interrogatories (and prohibits prefatory definitions under § 2030.060(d)), CCP § 2031.240(c) mandates factual privilege-log disclosures without automatic waiver for deficient logs, and UIDDA is codified at CCP §§ 2029.100–2029.900. California rejects an independent first-party spoliation tort in favor of CCP § 2023.030 sanctions and applies the dominant-purpose test for attorney-client privilege.",
+      "keyStatutes": [
+        {
+          "citation": "Cal. Civ. Code § 1782 & § 47(b)",
+          "rule": "Mandates a 30-day pre-suit certified/registered mail notice before seeking CLRA damages; § 47(b) grants absolute litigation privilege to good-faith pre-litigation demands seriously contemplating suit."
+        },
+        {
+          "citation": "Cal. Code Civ. Proc. § 425.16",
+          "rule": "Broad anti-SLAPP special motion to strike claims arising from speech or petitioning on public issues, staying discovery and mandating attorney's fees for prevailing defendants."
+        },
+        {
+          "citation": "Cal. Code Civ. Proc. §§ 2030.030, 2030.060(d), 2031.240(c)",
+          "rule": "Caps special interrogatories at 35, prohibits prefatory definitions/instructions in special interrogatories, and requires sufficient factual privilege-log entries for withheld documents."
+        },
+        {
+          "citation": "Cal. Code Civ. Proc. §§ 1985.3, 2029.100–2029.900",
+          "rule": "Requires Notice to Consumer/Employee before subpoenaing personal records and codifies California's UIDDA interstate subpoena procedure."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Silberg v. Anderson",
+          "citation": "50 Cal. 3d 205, 786 P.2d 365 (1990)",
+          "holding": "Established that California's Civil Code § 47(b) litigation privilege is absolute and bars all derivative tort claims (except malicious prosecution) arising from communicative acts logically related to litigation."
+        },
+        {
+          "caseName": "Flatley v. Mauro",
+          "citation": "39 Cal. 4th 299, 139 P.3d 2 (2006)",
+          "holding": "Held that a pre-litigation demand letter constituting criminal extortion as a matter of law is unprotected by both the § 47(b) litigation privilege and CCP § 425.16 anti-SLAPP."
+        },
+        {
+          "caseName": "Cedars-Sinai Medical Center v. Superior Court",
+          "citation": "18 Cal. 4th 1, 954 P.2d 511 (1998)",
+          "holding": "Rejected an independent tort cause of action for first-party intentional spoliation of evidence, channeling remedies exclusively to CCP § 2023.030 discovery sanctions and adverse evidentiary inferences."
+        },
+        {
+          "caseName": "Costco Wholesale Corp. v. Superior Court",
+          "citation": "47 Cal. 4th 725, 219 P.3d 736 (2009)",
+          "holding": "Held that attorney-client privilege turns on the dominant purpose of the relationship between counsel and client, barring in camera review of the communication itself to test privilege."
+        }
+      ],
+      "draftingTraps": [
+        "Including a 'Definitions' section in California specially prepared interrogatories (tpl-discovery-requests) violates CCP § 2030.060(d) and renders the set objectionable.",
+        "Making threats to report criminal or regulatory misconduct in a California demand letter destroys § 47(b) litigation privilege and anti-SLAPP immunity under Flatley v. Mauro.",
+        "Serving a California subpoena for consumer or employee records without the mandatory Notice to Consumer/Employee under CCP §§ 1985.3 / 1985.6 makes the subpoena unenforceable.",
+        "Filing a California demurrer without the mandatory pre-filing meet-and-confer declaration under CCP § 430.41."
+      ]
+    },
+    "CO": {
+      "summary": "Colorado civil litigation under the Colorado Rules of Civil Procedure (C.R.C.P.) requires robust initial disclosures within 28 days of the at-issue date under C.R.C.P. 26(a)(1) and proportionality-driven discovery caps (30 interrogatories, 20 RFPs, 6-hour depositions under C.R.C.P. 26(b)(2) & 30(d)(2)). Colorado enacted a strong anti-SLAPP statute (C.R.S. § 13-20-1101) with a 63-day special motion to dismiss, automatic discovery stay, and mandatory fee-shifting, and has adopted UIDDA (C.R.S. §§ 13-90.5-101 to 13-90.5-107). Colorado does not require a pre-suit demand under the Colorado Consumer Protection Act (C.R.S. § 6-1-101 et seq.), and trial courts wield broad inherent power to impose adverse-inference sanctions for willful spoliation.",
+      "keyStatutes": [
+        {
+          "citation": "C.R.S. § 13-20-1101",
+          "rule": "Authorizes an expedited anti-SLAPP special motion to dismiss within 63 days of service, triggering an automatic discovery stay and mandatory fees for prevailing defendants."
+        },
+        {
+          "citation": "C.R.C.P. 26(a)(1), 26(b)(2), 26(b)(5) & 30(d)(2)",
+          "rule": "Mandates early disclosures, caps interrogatories at 30 and RFPs at 20, limits depositions to 6 hours per witness, and requires a detailed privilege log."
+        },
+        {
+          "citation": "C.R.S. §§ 13-90.5-101 to 13-90.5-107",
+          "rule": "Colorado UIDDA governing streamlined domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Aloi v. Union Pacific Railroad Corp.",
+          "citation": "129 P.3d 999 (Colo. 2006)",
+          "holding": "Affirmed that Colorado trial courts have broad inherent discretion to give adverse-inference spoliation instructions where a party willfully destroys relevant documents despite reasonably foreseeable litigation."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming a 7-hour deposition cap in Colorado state court—C.R.C.P. 30(d)(2)(A) presumptively caps depositions at 6 hours.",
+        "Overlooking Colorado's strict 182-day statutory notice of claim under the Colorado Governmental Immunity Act (C.R.S. § 24-10-109), which is jurisdictional.",
+        "Drafting C&D letters over public reviews or commentary without accounting for C.R.S. § 13-20-1101's mandatory fee-shifting anti-SLAPP exposure."
+      ]
+    },
+    "CT": {
+      "summary": "Connecticut civil practice is governed by the Connecticut Practice Book and Conn. Gen. Stat. Title 52, using a distinctive serve-before-file return-date system where responsive pleadings run 30 days from the Tuesday Return Date (Practice Book § 10-8). Connecticut's strong anti-SLAPP statute (Conn. Gen. Stat. § 52-196a) provides a special motion to dismiss, automatic discovery stay, immediate interlocutory appeal, and mandatory fees; Connecticut also adopted UIDDA effective July 1, 2023 (Conn. Gen. Stat. §§ 52-655 to 52-660). While CUTPA (Conn. Gen. Stat. § 42-110g) requires no pre-suit demand, Connecticut recognizes an independent tort for intentional spoliation of evidence in addition to adverse-inference sanctions.",
+      "keyStatutes": [
+        {
+          "citation": "Conn. Gen. Stat. § 52-196a",
+          "rule": "Anti-SLAPP special motion to dismiss for speech, petition, or association on matters of public concern, with automatic discovery stay, interlocutory appeal, and mandatory fees."
+        },
+        {
+          "citation": "Conn. Practice Book §§ 13-3, 13-6 to 13-10",
+          "rule": "Governs civil discovery, standard court-approved interrogatories/RFPs in negligence/contract cases, and mandatory privilege log entries under § 13-3(d)."
+        },
+        {
+          "citation": "Conn. Gen. Stat. §§ 52-655 to 52-660",
+          "rule": "Connecticut UIDDA (effective July 1, 2023) streamlining out-of-state subpoena domestication."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Rizzuto v. Davidson Ladders, Inc.",
+          "citation": "280 Conn. 225, 905 A.2d 1165 (2006)",
+          "holding": "Recognized an independent tort cause of action for intentional spoliation of evidence where a party intentionally destroys evidence to defeat an existing or impending civil action."
+        },
+        {
+          "caseName": "Smith v. Supple",
+          "citation": "346 Conn. 928, 293 A.3d 851 (2023)",
+          "holding": "Held that denial of a colorable anti-SLAPP special motion to dismiss under Conn. Gen. Stat. § 52-196a is immediately appealable as an interlocutory order."
+        }
+      ],
+      "draftingTraps": [
+        "Underestimating litigation-hold risk in Connecticut: unlike most states, intentional spoliation exposes a party to a standalone tort suit under Rizzuto v. Davidson Ladders.",
+        "Using generic federal interrogatories in Connecticut Superior Court where Practice Book § 13-6 mandates official Judicial Branch standard interrogatory forms in specified civil actions.",
+        "Triggering Conn. Gen. Stat. § 52-196a anti-SLAPP fee-shifting and immediate interlocutory appeal delays via aggressive defamation or tortious-interference C&D litigation."
+      ]
+    },
+    "DE": {
+      "summary": "Delaware features dual premier trial courts—the Superior Court (law) and the Court of Chancery (equity/corporate)—each with its own Civil Rules, and enacted the Uniform Public Expression Protection Act (UPEPA, 10 Del. C. §§ 6001–6005, eff. Sept. 15, 2025) giving strong anti-SLAPP protection with automatic discovery stays and mandatory fees. Delaware has adopted UIDDA (10 Del. C. § 4311) and imposes no general pre-suit notice under the Delaware Consumer Fraud Act (6 Del. C. § 2513), though corporate derivative demands are strictly governed by Chancery Rule 23.1. Delaware rejects an independent spoliation tort, applying the Sears, Roebuck v. Midcap culpability-and-prejudice framework, and enforces rigorous privilege-log standards in Chancery litigation.",
+      "keyStatutes": [
+        {
+          "citation": "10 Del. C. §§ 6001–6005",
+          "rule": "Delaware UPEPA (eff. Sept. 15, 2025) authorizing expedited dismissal, automatic discovery stay, interlocutory appeal, and mandatory attorney's fees for claims targeting public expression."
+        },
+        {
+          "citation": "Del. Ct. Ch. R. 26(b)(5) & Super. Ct. Civ. R. 26(b)(5)",
+          "rule": "Requires specific privilege logs identifying date, author, recipients, subject matter, and privilege basis; Chancery strictly enforces senior Delaware counsel review of logs."
+        },
+        {
+          "citation": "10 Del. C. § 4311",
+          "rule": "Delaware UIDDA governing domestication of out-of-state subpoenas through the Prothonotary or Register in Chancery."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Sears, Roebuck & Co. v. Midcap",
+          "citation": "893 A.2d 542 (Del. 2006)",
+          "holding": "Held that an adverse-inference spoliation instruction in Delaware requires a preliminary finding of intentional or reckless destruction of evidence, not mere negligence."
+        },
+        {
+          "caseName": "Garner v. Wolfinbarger / Wal-Mart Stores, Inc. v. Indiana Elec. Workers Pension Trust Fund IBEW",
+          "citation": "95 A.3d 1264 (Del. 2014)",
+          "holding": "Adopted the Garner fiduciary exception in Delaware, allowing stockholders showing good cause to pierce corporate attorney-client privilege in plenary and § 220 actions."
+        }
+      ],
+      "draftingTraps": [
+        "Failing to anticipate the Garner fiduciary exception (Wal-Mart v. IBEW) when preparing corporate privilege logs in Delaware Chancery stockholder or § 220 books-and-records litigation.",
+        "Overlooking Delaware's Sept. 2025 UPEPA enactment (10 Del. C. §§ 6001–6005), which dramatically expanded anti-SLAPP fee-shifting exposure beyond former narrow real-estate/permit rules.",
+        "Omitting senior Delaware counsel oversight of document collection and privilege logging in Chancery, where superficial logs routinely result in privilege waiver."
+      ]
+    },
+    "DC": {
+      "summary": "Civil actions in the District of Columbia Superior Court follow the D.C. Superior Court Rules of Civil Procedure (closely modeled on the FRCP) and D.C. Code Titles 13 and 16. The D.C. Anti-SLAPP Act (D.C. Code §§ 16-5501 to 16-5505) provides strong protection with a discovery stay, interlocutory appeal, and mandatory fees in Superior Court (though the D.C. Circuit held it inapplicable in federal diversity actions), and D.C. has adopted UIDDA (D.C. Code §§ 13-441 to 13-448). Notably, D.C. recognizes an independent tort for negligent or reckless third-party spoliation (Holmes v. Amerex Rent-a-Car), and claims against the District require a mandatory 6-month written notice under D.C. Code § 12-309.",
+      "keyStatutes": [
+        {
+          "citation": "D.C. Code §§ 16-5501 to 16-5505",
+          "rule": "D.C. Anti-SLAPP Act providing a special motion to dismiss, discovery stay, interlocutory appeal, and mandatory fees in D.C. Superior Court."
+        },
+        {
+          "citation": "D.C. Code §§ 13-441 to 13-448",
+          "rule": "D.C. UIDDA enabling streamlined issuance of D.C. subpoenas based on foreign state-court subpoenas."
+        },
+        {
+          "citation": "D.C. Code § 12-309",
+          "rule": "Mandatory 6-month written notice to the Mayor before suing the District of Columbia for unliquidated personal injury or property damages."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Holmes v. Amerex Rent-a-Car",
+          "citation": "710 A.2d 846 (D.C. 1998)",
+          "holding": "Recognized an independent cause of action in the District of Columbia for negligent or reckless spoliation of evidence by a third party that significantly impairs an underlying civil claim."
+        },
+        {
+          "caseName": "Abbas v. Foreign Policy Group, LLC",
+          "citation": "783 F.3d 1328 (D.C. Cir. 2015)",
+          "holding": "Held that the D.C. Anti-SLAPP Act's special motion to dismiss conflicts with Federal Rules 12 and 56 and therefore does not apply in federal diversity actions in D.C."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming D.C.'s Anti-SLAPP Act applies in federal district court in D.C.—under Abbas, it applies in D.C. Superior Court only, making forum selection decisive.",
+        "Ignoring third-party spoliation tort liability under Holmes v. Amerex Rent-a-Car when a nonparty custodian receives a preservation letter in D.C.",
+        "Missing the strict 6-month notice to the Mayor under D.C. Code § 12-309 for tort claims against the District."
+      ]
+    },
+    "FL": {
+      "summary": "Florida civil litigation under the Florida Rules of Civil Procedure (Fla. R. Civ. P., significantly modernized in 2024–2025 to incorporate federal-style proportionality, active case management, and Rule 1.280(a) initial disclosures) requires strict statutory pre-suit notices across multiple claim types, including civil theft (30-day treble-damage notice, Fla. Stat. § 772.11), media defamation (5-day notice, § 770.01), medical malpractice (90-day notice, § 766.106), and motor-vehicle dealer FDUTPA claims (30-day notice, § 501.98). Florida's anti-SLAPP statute (Fla. Stat. § 768.295) provides expedited hearings, mandatory prevailing-party fees, and non-final appeal of denials, though no automatic statutory discovery stay; Florida has also adopted UIDDA (Fla. Stat. § 92.251). Florida bars first-party spoliation torts in favor of sanctions and Valcin presumptions, while recognizing third-party spoliation torts.",
+      "keyStatutes": [
+        {
+          "citation": "Fla. Stat. §§ 772.11, 770.01, 766.106",
+          "rule": "Mandatory pre-suit written demand/notice prerequisites for civil theft (30 days), media defamation (5 days), and medical negligence (90 days)."
+        },
+        {
+          "citation": "Fla. Stat. § 768.295",
+          "rule": "Anti-SLAPP statute prohibiting meritless suits targeting free speech on public issues, with expedited hearings, mandatory prevailing-party fees, and interlocutory appeal (Fla. R. App. P. 9.130(a)(3)(J))."
+        },
+        {
+          "citation": "Fla. R. Civ. P. 1.280(b)(6), 1.340 & 1.351",
+          "rule": "Requires specific privilege logs, caps interrogatories at 30, and requires 10 days' prior notice to all parties before issuing a nonparty document subpoena without deposition."
+        },
+        {
+          "citation": "Fla. Stat. § 92.251",
+          "rule": "Florida UIDDA governing domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Martino v. Wal-Mart Stores, Inc.",
+          "citation": "908 So. 2d 342 (Fla. 2005)",
+          "holding": "Held that Florida does not recognize an independent tort for first-party spoliation of evidence, limiting remedies against parties to discovery sanctions and adverse evidentiary presumptions."
+        },
+        {
+          "caseName": "Public Health Trust of Dade County v. Valcin",
+          "citation": "507 So. 2d 596 (Fla. 1987)",
+          "holding": "Established that a party's failure to maintain essential records can trigger a rebuttable presumption of negligence shifting the burden of proof."
+        }
+      ],
+      "draftingTraps": [
+        "Sending a Florida demand letter for civil theft without the exact 30-day statutory treble-damage notice under Fla. Stat. § 772.11 forfeits treble damages and attorney's fees.",
+        "Issuing a Florida state-court nonparty document subpoena without serving the mandatory 10-day Notice of Production from Non-Party under Fla. R. Civ. P. 1.351 (any party's objection blocks issuance).",
+        "Filing a defamation suit against a media defendant without the mandatory 5-day pre-suit notice under Fla. Stat. § 770.01.",
+        "Overlooking Florida's 2021 adoption of the federal Celotex summary-judgment standard (Fla. R. Civ. P. 1.510) and 2025 mandatory initial disclosure rules (Rule 1.280(a))."
+      ]
+    },
+    "GA": {
+      "summary": "Georgia civil practice is governed by the Georgia Civil Practice Act (O.C.G.A. § 9-11-1 et seq.), which caps interrogatories at 50 (O.C.G.A. § 9-11-33) and imposes a mandatory 30-day pre-suit written demand before filing a private Georgia Fair Business Practices Act (FBPA) suit (O.C.G.A. § 10-1-399(b)). Georgia's strong anti-SLAPP statute (O.C.G.A. § 9-11-11.1) triggers an automatic stay of discovery, mandatory fee-shifting, and direct interlocutory appeal for claims targeting public-interest speech or petitioning, and Georgia has adopted UIDDA (O.C.G.A. § 24-13-110 et seq.). Georgia rejects an independent spoliation tort but authorizes severe sanctions—including striking pleadings—once litigation is reasonably contemplated under Cooper Tire & Rubber Co. v. Koch.",
+      "keyStatutes": [
+        {
+          "citation": "O.C.G.A. § 10-1-399(b)",
+          "rule": "Mandates a written demand for relief at least 30 days before filing a private FBPA action, reasonably describing the unfair practice and injury."
+        },
+        {
+          "citation": "O.C.G.A. § 9-11-11.1",
+          "rule": "Broad anti-SLAPP statute triggering an automatic discovery stay, probability-of-prevailing burden shift, direct appeal, and mandatory fees for prevailing defendants."
+        },
+        {
+          "citation": "O.C.G.A. §§ 9-11-33, 9-11-34 & 24-13-110 et seq.",
+          "rule": "Caps interrogatories at 50, governs document production and nonparty subpoenas, and codifies Georgia UIDDA for interstate discovery."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Cooper Tire & Rubber Co. v. Koch",
+          "citation": "303 Ga. 336, 812 S.E.2d 256 (2018)",
+          "holding": "Clarified that a party's duty to preserve evidence arises when litigation is actually pending or reasonably contemplated (not merely possible), evaluated from the spoliating party's perspective."
+        }
+      ],
+      "draftingTraps": [
+        "Filing a Georgia FBPA consumer claim without delivering a compliant 30-day written demand under O.C.G.A. § 10-1-399(b) warrants dismissal.",
+        "Sending an overreaching C&D letter or filing suit over public reviews/commentary without vetting O.C.G.A. § 9-11-11.1's automatic discovery stay and mandatory fee-shifting.",
+        "Overlooking O.C.G.A. § 9-11-34(c)'s requirement to serve notice on all parties before serving a nonparty request for production of documents."
+      ]
+    },
+    "HI": {
+      "summary": "Hawaii civil litigation follows the Hawaii Rules of Civil Procedure (HRCP), with strong anti-SLAPP protections under the Uniform Public Expression Protection Act (UPEPA, HRS Ch. 634G, enacted 2022) providing an automatic discovery stay, interlocutory appeal, and mandatory attorney's fees. Hawaii has adopted UIDDA (HRS Ch. 624D) and imposes no general pre-suit demand under HRS § 480-2 (UDAP), though medical tort claims require pre-suit Medical Inquiry and Conciliation Panel (MICP) submission (HRS Ch. 671). Hawaii rejects an independent spoliation tort in favor of HRCP 37 discovery sanctions and adverse evidentiary inferences.",
+      "keyStatutes": [
+        {
+          "citation": "HRS Chapter 634G",
+          "rule": "Hawaii UPEPA providing an expedited anti-SLAPP motion to dismiss, automatic discovery stay, interlocutory appeal, and mandatory fees for prevailing movants."
+        },
+        {
+          "citation": "HRCP Rules 26(b)(5), 33 & 45",
+          "rule": "Requires specific privilege logs, caps interrogatories at 30 (including subparts), and governs nonparty subpoenas."
+        },
+        {
+          "citation": "HRS Chapter 624D",
+          "rule": "Hawaii UIDDA governing streamlined domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Matsuura v. E.I. du Pont de Nemours & Co.",
+          "citation": "102 Haw. 149, 73 P.3d 687 (2003)",
+          "holding": "Held that Hawaii's litigation privilege does not bar subsequent fraud claims based on fraudulent inducement of a settlement agreement, while confirming discovery misconduct is remedied via sanctions rather than a standalone spoliation tort."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming absolute litigation privilege shields fraudulent factual representations made during settlement negotiations—Matsuura v. DuPont permits fraud-in-the-inducement claims.",
+        "Using aggressive defamation C&D letters in Hawaii without vetting HRS Chapter 634G UPEPA's mandatory fee-shifting and immediate stay.",
+        "Serving more than 30 interrogatories without leave of court under HRCP Rule 33(a)."
+      ]
+    },
+    "ID": {
+      "summary": "Idaho civil procedure under the Idaho Rules of Civil Procedure (I.R.C.P.) adopted the Uniform Public Expression Protection Act (UPEPA, Idaho Code §§ 6-3901 to 6-3915, eff. Jan. 1, 2026), adding a 60-day special motion for expedited relief, automatic discovery stay, and mandatory fee-shifting. Idaho has adopted UIDDA (I.R.C.P. 45(i)) and caps interrogatories at 40 (I.R.C.P. 33(a)), with no general pre-suit demand under the Idaho Consumer Protection Act (Idaho Code § 48-601 et seq.). Notably, the Idaho Supreme Court formally recognized an independent tort for intentional third-party spoliation in Raymond v. Idaho State Police while handling first-party spoliation through sanctions and adverse inferences.",
+      "keyStatutes": [
+        {
+          "citation": "Idaho Code §§ 6-3901 to 6-3915",
+          "rule": "Idaho UPEPA (eff. Jan. 1, 2026) authorizing expedited anti-SLAPP dismissal, automatic discovery stay, and mandatory attorney's fees for prevailing movants."
+        },
+        {
+          "citation": "I.R.C.P. 26(b)(5), 33(a) & 45(i)",
+          "rule": "Requires descriptive privilege logs, caps interrogatories at 40, and implements UIDDA for interstate subpoenas."
+        },
+        {
+          "citation": "Idaho Code § 6-905 & § 6-906",
+          "rule": "Idaho Tort Claims Act requiring a mandatory 180-day written notice of claim before suing state or local government entities."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Raymond v. Idaho State Police",
+          "citation": "165 Idaho 682, 451 P.3d 17 (2019)",
+          "holding": "Formally recognized an independent tort for intentional interference with a prospective civil action by spoliation of evidence committed by a third party."
+        }
+      ],
+      "draftingTraps": [
+        "Overlooking Idaho's newly effective Jan. 1, 2026 UPEPA anti-SLAPP statute (Idaho Code § 6-3901 et seq.) when issuing C&D threats over public-concern speech.",
+        "Ignoring third-party spoliation tort exposure under Raymond v. Idaho State Police when a nonparty receives a preservation demand.",
+        "Missing the 180-day Idaho Tort Claims Act pre-suit notice for claims against public entities."
+      ]
+    },
+    "IL": {
+      "summary": "Illinois civil litigation under the Illinois Code of Civil Procedure (735 ILCS 5/) and Illinois Supreme Court Rules has two major traps for federal-trained practitioners: Illinois rejects the federal Upjohn standard in favor of the narrow 'control group' test for corporate attorney-client privilege (Consolidation Coal Co. v. Bucyrus-Erie Co.), and Ill. Sup. Ct. R. 206(d) limits discovery depositions to just 3 hours! Illinois's Citizen Participation Act (735 ILCS 110/, amended by P.A. 104-0431 eff. Jan. 1, 2026) provides an automatic discovery stay and fee-shifting for retaliatory suits targeting protected participation, and Illinois has adopted UIDDA (735 ILCS 35/1 et seq.). Illinois rejects an independent spoliation tort as a standalone doctrine, instead permitting negligent-spoliation claims strictly under ordinary negligence principles (Boyd v. Travelers Ins. Co.).",
+      "keyStatutes": [
+        {
+          "citation": "Ill. Sup. Ct. R. 201(n), 206(d), 213(c) & 214",
+          "rule": "Requires specific privilege logs (§ 201(n)), caps discovery depositions at 3 hours (§ 206(d)), caps interrogatories at 30 (§ 213(c)), and sets 28-day discovery response deadlines."
+        },
+        {
+          "citation": "735 ILCS 110/1 et seq. (amended eff. Jan. 1, 2026)",
+          "rule": "Illinois Citizen Participation Act (anti-SLAPP) providing a 90-day expedited hearing, automatic discovery stay, and fee-shifting."
+        },
+        {
+          "citation": "735 ILCS 35/1 to 35/9.5",
+          "rule": "Illinois UIDDA streamlining domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Consolidation Coal Co. v. Bucyrus-Erie Co.",
+          "citation": "89 Ill. 2d 103, 432 N.E.2d 250 (1982)",
+          "holding": "Adopted the narrow 'control group' test for corporate attorney-client privilege, protecting only communications with top management and advisors whose input actually forms the basis of final corporate decisions."
+        },
+        {
+          "caseName": "Boyd v. Travelers Insurance Co.",
+          "citation": "166 Ill. 2d 188, 652 N.E.2d 267 (1995)",
+          "holding": "Held that while Illinois does not recognize a standalone spoliation tort, a claim for negligent spoliation may be pleaded under traditional negligence elements if a duty to preserve arose by agreement, statute, or special circumstance."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming Upjohn protects mid-level employee emails on an Illinois privilege log (tpl-privilege-log)—under Consolidation Coal, communications outside the corporate 'control group' are discoverable.",
+        "Planning a 7-hour deposition using tpl-deposition-outline—Ill. Sup. Ct. R. 206(d) caps Illinois discovery depositions at 3 hours absent stipulation or court order.",
+        "Using 30-day FRCP discovery response deadlines instead of Illinois's 28-day deadlines under Ill. Sup. Ct. R. 213(d) and 214(c)."
+      ]
+    },
+    "IN": {
+      "summary": "Indiana civil practice is governed by the Indiana Rules of Trial Procedure (Ind. Trial Rules), with a mandatory pre-suit notice requirement for 'uncured' deceptive acts under the Indiana Deceptive Consumer Sales Act (Ind. Code § 24-5-0.5-5(a)) and 180-day/270-day tort-claim notices for government defendants (Ind. Code §§ 34-13-3-6, -8). Indiana's anti-SLAPP statute (Ind. Code § 34-7-7) treats a motion to dismiss as summary judgment, stays non-relevant discovery, and mandates fees for prevailing defendants, and Indiana has adopted UIDDA (Ind. Code §§ 34-44.5-1-1 to -11). Indiana rejects first-party spoliation torts, remedying intentional destruction via missing-evidence adverse inferences under Cahoon v. Cummings.",
+      "keyStatutes": [
+        {
+          "citation": "Ind. Code § 24-5-0.5-5(a)",
+          "rule": "Requires written notice stating the deceptive act and giving 30 days to cure before suing for an 'uncured' deceptive act under the DCSA (not required for 'incurable' fraudulent acts)."
+        },
+        {
+          "citation": "Ind. Code § 34-7-7-1 to § 34-7-7-10",
+          "rule": "Indiana anti-SLAPP statute staying non-relevant discovery and mandating attorney's fees for prevailing defendants on public-issue speech or petitioning."
+        },
+        {
+          "citation": "Ind. Code §§ 34-44.5-1-1 to -11 & Ind. Trial Rule 26(B)(5)",
+          "rule": "Codifies Indiana UIDDA for interstate subpoenas and requires specific privilege-log descriptions for withheld discovery."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Cahoon v. Cummings",
+          "citation": "734 N.E.2d 535 (Ind. 2000)",
+          "holding": "Confirmed that Indiana does not recognize an independent first-party spoliation tort, instead permitting an adverse-inference instruction where a party intentionally destroys evidence in its exclusive control."
+        }
+      ],
+      "draftingTraps": [
+        "Filing an Indiana DCSA claim for an uncured deceptive act without first sending the mandatory 30-day cure notice under Ind. Code § 24-5-0.5-5(a) (must be sent within 6 months of discovery or 1 year of transaction).",
+        "Ignoring Ind. Trial Rule 34(C)'s mandatory 15-day advance notice to all parties before serving a nonparty request for production of documents.",
+        "Assuming Indiana's anti-SLAPP statute provides an automatic interlocutory appeal of right—denials are not automatically appealable without discretionary certification."
+      ]
+    },
+    "IA": {
+      "summary": "Iowa civil litigation under the Iowa Rules of Civil Procedure (Iowa R. Civ. P. 1.101 et seq.) features mandatory early initial disclosures (Rule 1.500), a 30-interrogatory cap (Rule 1.509), and newly enacted strong anti-SLAPP protection under the Uniform Public Expression Protection Act (UPEPA, Iowa Code Ch. 652, eff. July 1, 2025) with an automatic discovery stay, expedited appeal, and mandatory fees. Iowa has adopted UIDDA (Iowa R. Civ. P. 1.1702) and requires no general pre-suit demand under the Iowa Private Right of Action for Consumer Frauds Act (Iowa Code Ch. 714H, though plaintiffs must mail a copy of the petition to the Attorney General under § 714H.6). Iowa rejects negligent spoliation as an independent tort, channeling remedies to discovery sanctions and adverse inferences (Meyn v. State).",
+      "keyStatutes": [
+        {
+          "citation": "Iowa Code Chapter 652",
+          "rule": "Iowa UPEPA (eff. July 1, 2025) authorizing a 60-day special motion for expedited relief, automatic stay of discovery, expedited appeal, and mandatory fees for prevailing movants."
+        },
+        {
+          "citation": "Iowa R. Civ. P. 1.500, 1.503(5) & 1.509",
+          "rule": "Mandates early initial disclosures, requires specific privilege logs, and caps interrogatories at 30."
+        },
+        {
+          "citation": "Iowa R. Civ. P. 1.1702",
+          "rule": "Iowa UIDDA governing domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Meyn v. State",
+          "citation": "594 N.W.2d 31 (Iowa 1999)",
+          "holding": "Declined to recognize negligent spoliation of evidence as an independent tort in Iowa, restricting remedies to discovery sanctions and adverse-inference instructions."
+        }
+      ],
+      "draftingTraps": [
+        "Overlooking Iowa's July 1, 2025 UPEPA anti-SLAPP statute (Iowa Code Ch. 652) when sending C&D letters or filing defamation/business-tort claims over public-concern expression.",
+        "Forgetting to mail a copy of an Iowa Ch. 714H consumer-fraud petition to the Iowa Attorney General as required by Iowa Code § 714H.6.",
+        "Serving federal-style discovery before holding the mandatory Iowa R. Civ. P. 1.507 discovery conference."
+      ]
+    },
+    "KS": {
+      "summary": "Kansas civil litigation follows the Kansas Code of Civil Procedure (K.S.A. Ch. 60), closely tracking modern FRCP proportionality and initial-disclosure rules, with a 30-interrogatory limit (K.S.A. 60-233) and no general pre-suit demand under the Kansas Consumer Protection Act (K.S.A. 50-623 et seq.). The Kansas Public Speech Protection Act (K.S.A. 60-5320) delivers strong anti-SLAPP protection with an automatic discovery stay, mandatory fees, and immediate interlocutory appeal, and Kansas has adopted UIDDA (K.S.A. 60-228a). Kansas generally refuses to recognize an independent spoliation tort unless a special relationship, contract, or voluntary undertaking created a specific preservation duty (Koplin v. Rosel Well Perforators).",
+      "keyStatutes": [
+        {
+          "citation": "K.S.A. 60-5320",
+          "rule": "Kansas Public Speech Protection Act (anti-SLAPP) providing an automatic discovery stay, two-step prima facie burden shift, immediate interlocutory appeal, and mandatory fees."
+        },
+        {
+          "citation": "K.S.A. 60-226(b)(6), 60-228a & 60-245a",
+          "rule": "Requires specific privilege logs, codifies Kansas UIDDA, and mandates 14 days' prior notice to all parties before serving a nonparty business-records subpoena (§ 60-245a)."
+        },
+        {
+          "citation": "K.S.A. 12-105b(d)",
+          "rule": "Requires a mandatory 120-day pre-suit written notice before filing a tort action against a Kansas municipality."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Koplin v. Rosel Well Perforators, Inc.",
+          "citation": "241 Kan. 206, 734 P.2d 1177 (1987)",
+          "holding": "Held that Kansas does not recognize an independent tort for intentional spoliation absent an independent tort, contract, agreement, voluntary assumption of duty, or special relationship."
+        },
+        {
+          "caseName": "Superior Boiler Works, Inc. v. Kimball",
+          "citation": "292 Kan. 885, 259 P.3d 676 (2011)",
+          "holding": "Reaffirmed Koplin and declined to expand Kansas law to recognize a general independent tort for spoliation of evidence."
+        }
+      ],
+      "draftingTraps": [
+        "Serving a Kansas nonparty business-records subpoena without the mandatory 14-day advance notice to opposing parties under K.S.A. 60-245a(b).",
+        "Filing a tort claim against a Kansas municipality without complying with the jurisdictional 120-day notice requirement in K.S.A. 12-105b(d).",
+        "Underestimating K.S.A. 60-5320 anti-SLAPP exposure when threatening litigation over public reviews or commentary."
+      ]
+    },
+    "KY": {
+      "summary": "Kentucky civil practice is governed by the Kentucky Rules of Civil Procedure (CR), which cap interrogatories at 30 (CR 33.01), require no pre-suit demand under the Kentucky Consumer Protection Act (KRS 367.170), and feature strong anti-SLAPP protection under Kentucky's Uniform Public Expression Protection Act (UPEPA, KRS 454.460 to 454.478) with a 60-day expedited motion, automatic discovery stay, and mandatory fee-shifting. Kentucky has adopted UIDDA (KRS 421.360). Kentucky strictly rejects an independent spoliation tort (Monsanto Co. v. Reed), limiting remedies to missing-evidence jury instructions that require proof of intentional bad-faith destruction (University Medical Center v. Beglin).",
+      "keyStatutes": [
+        {
+          "citation": "KRS 454.460 to 454.478",
+          "rule": "Kentucky UPEPA authorizing a 60-day special motion for expedited relief, automatic stay of discovery, interlocutory appeal, and mandatory fees for prevailing movants."
+        },
+        {
+          "citation": "Ky. CR 26.02(5), 33.01 & 45.04",
+          "rule": "Requires specific privilege logs, caps interrogatories at 30, and gives nonparties 10 days (or before compliance) to serve written subpoena objections."
+        },
+        {
+          "citation": "KRS 421.360",
+          "rule": "Kentucky UIDDA governing domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Monsanto Co. v. Reed",
+          "citation": "950 S.W.2d 811 (Ky. 1997)",
+          "holding": "Declined to create an independent civil tort for spoliation of evidence, confining remedies to evidentiary inferences and discovery sanctions."
+        },
+        {
+          "caseName": "University Medical Center, Inc. v. Beglin",
+          "citation": "375 S.W.3d 783 (Ky. 2011)",
+          "holding": "Clarified that a Kentucky missing-evidence instruction is permissive and generally requires proof of intentional or bad-faith destruction rather than mere negligence or routine loss."
+        }
+      ],
+      "draftingTraps": [
+        "Relying on FRCP 45's 14-day subpoena objection deadline—Kentucky CR 45.04(2) requires written objections within 10 days after service (or before compliance if earlier).",
+        "Assuming negligent loss of ESI yields an adverse-inference instruction in Kentucky—Beglin sets a high intentional/bad-faith bar.",
+        "Sending defamation or business-tort C&D threats over public expression without checking KRS 454.460 UPEPA fee-shifting exposure."
+      ]
+    },
+    "LA": {
+      "summary": "Louisiana's civil-law system is governed by the Louisiana Code of Civil Procedure (La. C.C.P.), featuring distinctive pleading terminology (petitions, declinatory/dilatory/peremptory exceptions), a 35-interrogatory cap (La. C.C.P. art. 1457), and no mandatory pre-suit demand under LUTPA (La. R.S. 51:1405, though plaintiffs must mail a copy of the petition to the Attorney General under § 1409(B)). La. C.C.P. art. 971 provides a special motion to strike with an automatic discovery stay and mandatory prevailing-party fees (though the Fifth Circuit declines to apply Art. 971 in federal diversity cases), and Louisiana has adopted UIDDA (La. R.S. 13:3825). The Louisiana Supreme Court rejected negligent spoliation as a tort in Reynolds v. Bordelon, channeling evidence-loss remedies to adverse presumptions and discovery sanctions.",
+      "keyStatutes": [
+        {
+          "citation": "La. C.C.P. art. 971",
+          "rule": "Authorizes a special motion to strike claims arising from speech or petitioning on public issues, triggering an automatic discovery stay and mandatory attorney's fees in state court."
+        },
+        {
+          "citation": "La. C.C.P. arts. 1424(C), 1457 & 1354",
+          "rule": "Requires specific privilege logs, caps interrogatories at 35, and allows nonparty subpoena objections within 15 days of service (or before compliance)."
+        },
+        {
+          "citation": "La. R.S. 13:3825",
+          "rule": "Louisiana UIDDA governing domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Reynolds v. Bordelon",
+          "citation": "172 So. 3d 589 (La. 2015)",
+          "holding": "Held that Louisiana does not recognize an independent tort cause of action for negligent spoliation of evidence, limiting remedies to adverse presumptions and discovery sanctions."
+        }
+      ],
+      "draftingTraps": [
+        "Using common-law motion terminology ('Motion to Dismiss') in Louisiana state court instead of Louisiana's Peremptory Exception of No Cause of Action (La. C.C.P. art. 927).",
+        "Assuming Art. 971 anti-SLAPP applies in Louisiana federal diversity actions—the Fifth Circuit holds it procedural and inapplicable in federal court.",
+        "Missing the 15-day subpoena objection deadline under La. C.C.P. art. 1354(C) or failing to notify the Louisiana Attorney General when filing a private LUTPA suit."
+      ]
+    },
+    "ME": {
+      "summary": "Maine civil practice under the Maine Rules of Civil Procedure (M.R. Civ. P.) requires a mandatory 30-day pre-suit written demand before filing a private Maine Unfair Trade Practices Act action (5 M.R.S. § 213(1-A)) and allows serve-before-file commencement (M.R. Civ. P. 3). Effective January 1, 2025, Maine enacted the Uniform Public Expression Protection Act (UPEPA, 14 M.R.S. §§ 731–742, repealing former narrow § 556), establishing strong anti-SLAPP protection with an automatic discovery stay, interlocutory appeal, and mandatory fees. Maine has adopted UIDDA (14 M.R.S. §§ 401–409), caps interrogatories at 30 (M.R. Civ. P. 33(a)), and addresses spoliation through discovery sanctions and adverse inferences.",
+      "keyStatutes": [
+        {
+          "citation": "5 M.R.S. § 213(1-A)",
+          "rule": "Requires a written demand for relief at least 30 days before filing a private Maine UTPA lawsuit, identifying the claimant and reasonably describing the unfair practice and injury."
+        },
+        {
+          "citation": "14 M.R.S. §§ 731–742",
+          "rule": "Maine UPEPA (eff. Jan. 1, 2025) providing a 60-day special motion for expedited relief, automatic discovery stay, interlocutory appeal, and mandatory fees for prevailing movants."
+        },
+        {
+          "citation": "14 M.R.S. §§ 401–409 & M.R. Civ. P. 26(b)(5), 33(a)",
+          "rule": "Codifies Maine UIDDA, mandates privilege logs for withheld documents, and caps interrogatories at 30."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Corey v. Norman, Hanson & DeTroy",
+          "citation": "1999 ME 196, 742 A.2d 933",
+          "holding": "Held that inadvertent disclosure of a privileged document by counsel does not automatically waive attorney-client privilege in Maine, requiring courts to consider confidentiality and fairness."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting the 30-day pre-suit written demand required by 5 M.R.S. § 213(1-A) before filing a Maine UTPA suit—failure to send it can bar attorney's fees and costs even if the plaintiff prevails.",
+        "Relying on outdated pre-2025 Maine anti-SLAPP case law under repealed 14 M.R.S. § 556 instead of the broad UPEPA framework at 14 M.R.S. §§ 731–742.",
+        "Ignoring Maine's strict M.R. Civ. P. 26(g) pre-motion discovery-dispute conference procedure, which forbids filing written discovery motions without prior judicial approval."
+      ]
+    },
+    "MD": {
+      "summary": "Maryland civil practice under Title 2 (Circuit Court) and Title 3 (District Court) of the Maryland Rules imposes a 30-interrogatory limit (Md. Rule 2-421), requires explicit privilege logs (Md. Rule 2-402(e)), and provides a narrow anti-SLAPP statute (Md. Code, Cts. & Jud. Proc. § 5-807) that requires proof of bad faith and lacks mandatory fee-shifting. Maryland has adopted UIDDA (Md. Code, Cts. & Jud. Proc. §§ 9-401 to 9-407) and requires no general pre-suit demand under the Maryland Consumer Protection Act (Com. Law § 13-101 et seq.), though local-government tort claims require a 1-year written notice (Cts. & Jud. Proc. § 5-304). Maryland courts strictly police attorney-client privilege boundaries (Newman v. State) and remedy spoliation through sanctions and adverse-inference instructions (Md. Pattern Jury Instruction 1:16).",
+      "keyStatutes": [
+        {
+          "citation": "Md. Rule 2-402(e), 2-421 & 2-510",
+          "rule": "Requires specific privilege logs, caps interrogatories at 30, and requires nonparty subpoena objections within 10 days after service (or before compliance)."
+        },
+        {
+          "citation": "Md. Code, Cts. & Jud. Proc. § 5-807",
+          "rule": "Narrow anti-SLAPP immunity limited to public/governmental communications made without constitutional malice, lacking mandatory fee-shifting."
+        },
+        {
+          "citation": "Md. Code, Cts. & Jud. Proc. §§ 9-401 to 9-407",
+          "rule": "Maryland UIDDA governing streamlined interstate subpoena domestication."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Newman v. State",
+          "citation": "384 Md. 285, 863 A.2d 321 (2004)",
+          "holding": "Articulated Maryland's strict foundational framework for attorney-client privilege, emphasizing confidentiality and legal-advice purpose while delineating the crime-fraud exception."
+        },
+        {
+          "caseName": "Klupt v. Krongard",
+          "citation": "126 Md. App. 179, 728 A.2d 727 (1999)",
+          "holding": "Confirmed that intentional destruction of evidence after litigation is reasonably foreseeable supports severe spoliation sanctions up to dismissal."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming a 14-day subpoena objection window in Maryland Circuit Court—Md. Rule 2-510(f) requires written objections within 10 days after service (or before compliance).",
+        "Assuming Maryland's anti-SLAPP statute shifts attorney's fees like CA or DC—§ 5-807 has no mandatory fee-shifting.",
+        "Overlooking Maryland's all-party recording consent statute (Md. Code, Cts. & Jud. Proc. § 10-402) during pre-suit witness interviews and litigation-hold guidance."
+      ]
+    },
+    "MA": {
+      "summary": "Massachusetts civil litigation under the Massachusetts Rules of Civil Procedure (Mass. R. Civ. P.) is famous for its mandatory 30-day pre-suit written demand under M.G.L. c. 93A, § 9 for consumer claims (not required for § 11 B2B claims), which unlocks double or treble damages and mandatory attorney's fees if the recipient fails to make a reasonable written settlement offer. Crucially, Massachusetts has NOT adopted UIDDA—domesticating an out-of-state subpoena requires a court order or commission under M.G.L. c. 223A, § 11! Massachusetts's anti-SLAPP statute (M.G.L. c. 231, § 59H) applies solely to petitioning activity (narrowed for mixed claims in Bristol Asphalt Co. v. Rochester Bituminous Products, 2024), and the SJC enforces aggressive spoliation sanctions including default judgment for negligent destruction (Keene v. Brigham & Women's Hospital).",
+      "keyStatutes": [
+        {
+          "citation": "M.G.L. c. 93A, § 9(3) & § 11",
+          "rule": "Mandates a 30-day pre-suit written demand describing the unfair act and injury for § 9 consumer claims (unlocking 2x–3x damages and fees); § 11 B2B claims require no pre-suit demand."
+        },
+        {
+          "citation": "M.G.L. c. 223A, § 11",
+          "rule": "Non-UIDDA interstate discovery statute requiring a Massachusetts Superior Court order or out-of-state commission to compel testimony or documents from a Massachusetts nonparty."
+        },
+        {
+          "citation": "M.G.L. c. 231, § 59H",
+          "rule": "Anti-SLAPP special motion to dismiss for claims based solely on petitioning activity, triggering a discovery stay and mandatory fees."
+        },
+        {
+          "citation": "Mass. R. Civ. P. 26(b)(5), 33(a)(2) & 45(d)(1)",
+          "rule": "Requires specific privilege logs, caps interrogatories at 30, and gives nonparties 10 days after service to serve written subpoena objections."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Keene v. Brigham & Women's Hospital",
+          "citation": "439 Mass. 223, 786 N.E.2d 824 (2003)",
+          "holding": "Affirmed severe spoliation sanctions—including default on liability—even for negligent destruction of critical records where the opposing party suffered irreversible prejudice."
+        },
+        {
+          "caseName": "Bristol Asphalt Co., Inc. v. Rochester Bituminous Products, Inc.",
+          "citation": "493 Mass. 539, 227 N.E.3d 1019 (2024)",
+          "holding": "Overhauled Massachusetts anti-SLAPP procedure under § 59H, holding that mixed claims involving non-petitioning conduct cannot be parsed or dismissed on a special motion."
+        }
+      ],
+      "draftingTraps": [
+        "Sending a Massachusetts consumer demand letter without explicitly invoking M.G.L. c. 93A § 9 and giving 30 days to tender a reasonable settlement offer forfeits statutory multiple damages and fees.",
+        "Attempting to domesticate an out-of-state subpoena in Massachusetts via a UIDDA clerk form—Massachusetts is a non-UIDDA state requiring a court application under M.G.L. c. 223A, § 11.",
+        "Missing the 10-day deadline to serve written objections to a Massachusetts state subpoena under Mass. R. Civ. P. 45(d)(1).",
+        "Underestimating negligent-spoliation risk under Keene—Massachusetts triggers preservation duties when litigation is reasonably foreseeable and punishes negligent loss severely."
+      ]
+    },
+    "MI": {
+      "summary": "Michigan civil practice under the Michigan Court Rules (MCR, extensively overhauled in 2020 to mandate MCR 2.302(A) initial disclosures, a 20-interrogatory limit under MCR 2.309, and 7-hour depositions) recently gained strong anti-SLAPP protection via Michigan's Uniform Public Expression Protection Act (UPEPA, Public Act 52 of 2025, MCL § 691.1851 et seq., eff. March 24, 2026) with an automatic discovery stay and mandatory fees. Michigan has adopted UIDDA (MCL §§ 600.2201–600.2209) and imposes no general pre-suit demand under the Michigan Consumer Protection Act (MCL § 445.901 et seq.), though medical-malpractice claims require a 182-day Notice of Intent (MCL § 600.2912b). Michigan imposes strict pre-litigation preservation duties and authorizes exclusion or dismissal even for negligent spoliation causing unfair prejudice (Brenner v. Kolk).",
+      "keyStatutes": [
+        {
+          "citation": "MCL § 691.1851 et seq. (PA 52 of 2025)",
+          "rule": "Michigan UPEPA (eff. March 24, 2026) authorizing a 60-day special motion for expedited relief, automatic discovery stay, and mandatory attorney's fees for prevailing movants."
+        },
+        {
+          "citation": "MCR 2.302(A), 2.309(A)(2) & 2.305",
+          "rule": "Mandates early initial disclosures, caps interrogatories at 20 (lower than FRCP 33's 25!), and requires at least 14 days for nonparty subpoena production."
+        },
+        {
+          "citation": "MCL §§ 600.2201–600.2209",
+          "rule": "Michigan UIDDA governing streamlined out-of-state subpoena domestication."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Brenner v. Kolk",
+          "citation": "226 Mich. App. 149, 573 N.W.2d 65 (1997)",
+          "holding": "Held that a party's duty to preserve evidence arises before suit when litigation is reasonably foreseeable, and severe sanctions may be imposed even for negligent destruction causing unfair prejudice."
+        }
+      ],
+      "draftingTraps": [
+        "Serving 25 interrogatories using FRCP 33 boilerplate in Michigan state court violates MCR 2.309(A)(2)'s stricter 20-interrogatory cap.",
+        "Overlooking Michigan's March 2026 UPEPA anti-SLAPP enactment (MCL § 691.1851 et seq.) when drafting defamation or business-interference C&D letters.",
+        "Assuming negligent ESI deletion is safe in Michigan—Brenner v. Kolk authorizes severe evidentiary sanctions without proof of bad faith."
+      ]
+    },
+    "MN": {
+      "summary": "Minnesota civil litigation under the Minnesota Rules of Civil Procedure (Minn. R. Civ. P.) features 'hip-pocket' service (actions commence upon service before court filing, Rule 3.01), mandatory initial disclosures (Rule 26.01), and a 50-interrogatory cap (Rule 33.01). Minnesota enacted the Uniform Public Expression Protection Act (UPEPA, Minn. Stat. §§ 554.07–554.20, eff. May 25, 2024) providing strong anti-SLAPP dismissal, discovery stays, and mandatory fees, and has adopted UIDDA (Minn. R. Civ. P. 45.06). In two landmark decisions, the Minnesota Supreme Court adopted the 'predominant purpose' test for dual-purpose business/legal communications (In re Polaris, Inc.) and formally recognized the common-interest doctrine (Energy Policy Advocates v. Ellison).",
+      "keyStatutes": [
+        {
+          "citation": "Minn. Stat. §§ 554.07–554.20",
+          "rule": "Minnesota UPEPA (eff. May 2024) providing an expedited anti-SLAPP dismissal motion, automatic discovery stay, immediate appeal, and mandatory fees."
+        },
+        {
+          "citation": "Minn. R. Civ. P. 26.01, 26.02(f), 33.01 & 45.06",
+          "rule": "Mandates initial disclosures, requires specific privilege logs, caps interrogatories at 50, and adopts UIDDA for interstate subpoenas."
+        },
+        {
+          "citation": "Minn. R. Civ. P. 3.01 & 5.04(a)",
+          "rule": "Permits commencing a lawsuit by service before filing ('hip-pocket' service), but actions must be filed within 1 year of commencement or face automatic dismissal with prejudice."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "In re Polaris, Inc.",
+          "citation": "967 N.W.2d 397 (Minn. 2021)",
+          "holding": "Adopted the 'predominant purpose' test for dual-purpose corporate communications, holding that attorney-client privilege applies only if seeking or providing legal advice predominates over business purposes."
+        },
+        {
+          "caseName": "Energy Policy Advocates v. Ellison",
+          "citation": "978 N.W.2d 884 (Minn. 2022)",
+          "holding": "Formally recognized the common-interest doctrine in Minnesota, preserving privilege when separate parties share communications in furtherance of a common legal interest."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming in-house counsel business-compliance emails are automatically privileged on a Minnesota privilege log—under In re Polaris, mixed business/legal documents fail unless legal advice is the predominant purpose.",
+        "Ignoring a Minnesota 'hip-pocket' summons and complaint because no court docket number appears—service alone starts the 21-day answer clock under Minn. R. Civ. P. 3.01 and 12.01.",
+        "Overlooking Minnesota's 2024 UPEPA anti-SLAPP statute when sending C&D letters targeting public commentary or reviews."
+      ]
+    },
+    "MS": {
+      "summary": "Mississippi civil practice follows the Mississippi Rules of Civil Procedure (M.R.C.P.), capping interrogatories at 30 (M.R.C.P. 33(a)) and imposing no general anti-SLAPP statute. Mississippi has adopted UIDDA (Miss. Code Ann. §§ 11-59-1 to 11-59-15) and imposes a mandatory informal dispute-resolution prerequisite under the Mississippi Consumer Protection Act (Miss. Code Ann. § 75-24-15(2)) before filing a private suit, plus a 90-day pre-suit notice under the Mississippi Tort Claims Act (§ 11-46-11). Mississippi addresses spoliation via adverse-inference jury instructions and discovery sanctions rather than an independent tort (DeLaughter v. Lawrence County Hospital).",
+      "keyStatutes": [
+        {
+          "citation": "Miss. Code Ann. § 75-24-15(2)",
+          "rule": "Requires consumers to attempt an informal dispute settlement program approved by the Attorney General before filing a private Mississippi Consumer Protection Act lawsuit."
+        },
+        {
+          "citation": "Miss. Code Ann. §§ 11-59-1 to 11-59-15",
+          "rule": "Mississippi UIDDA governing domestication of out-of-state subpoenas."
+        },
+        {
+          "citation": "M.R.C.P. 26(b)(6), 33(a) & 45(d)(2)(B)",
+          "rule": "Requires descriptive privilege logs, caps interrogatories at 30, and requires nonparty subpoena objections within 10 days after service (or before compliance)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "DeLaughter v. Lawrence County Hospital",
+          "citation": "601 So. 2d 818 (Miss. 1992)",
+          "holding": "Held that unexplained loss or destruction of essential records by a party in control permits an adverse evidentiary inference that the missing records would have been unfavorable."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming FRCP 45's 14-day subpoena objection window applies in Mississippi state court—M.R.C.P. 45(d)(2)(B) gives only 10 days after service.",
+        "Filing a private Mississippi Consumer Protection Act suit without first satisfying the informal dispute-resolution prerequisite in Miss. Code Ann. § 75-24-15(2).",
+        "Missing the strict 90-day pre-suit notice under Miss. Code Ann. § 11-46-11 for tort claims against state or local government entities."
+      ]
+    },
+    "MO": {
+      "summary": "Missouri civil litigation is governed by Missouri Supreme Court Rules 41–103 and Title XXXV RSMo, retaining fact-pleading standards (Rule 55.05) and no fixed statewide interrogatory cap in Rule 57.01 (subject to local circuit caps, often 25–30). Critically, Missouri has NOT adopted UIDDA—domesticating an out-of-state subpoena in Missouri requires a formal commission or petition under Mo. Sup. Ct. R. 57.08 and RSMo § 492.270! Missouri enacted UPEPA at RSMo § 537.529 (eff. Aug. 28, 2026) bringing strong anti-SLAPP protections, requires no pre-suit demand under the MMPA (RSMo § 407.020), and enforces broad attorney-client privilege under RSMo § 491.060(3) (State ex rel. Great American Ins. Co. v. Smith).",
+      "keyStatutes": [
+        {
+          "citation": "Mo. Sup. Ct. R. 57.08 & RSMo § 492.270",
+          "rule": "Non-UIDDA interstate discovery procedure requiring a foreign commission or Missouri circuit court order to compel testimony or documents from a Missouri nonparty."
+        },
+        {
+          "citation": "RSMo § 537.529",
+          "rule": "Missouri UPEPA (eff. Aug. 28, 2026, replacing narrow § 537.528) establishing expedited anti-SLAPP dismissal, automatic discovery stay, and mandatory attorney's fees."
+        },
+        {
+          "citation": "Mo. Sup. Ct. R. 56.01(b)(5) & 57.09",
+          "rule": "Requires specific privilege logs and allows nonparty subpoena objections within 10 days after service (or before compliance)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "State ex rel. Great American Insurance Co. v. Smith",
+          "citation": "574 S.W.2d 379 (Mo. 1978)",
+          "holding": "Construing RSMo § 491.060(3), held that Missouri's attorney-client privilege broadly protects confidential attorney-client communications in pending or contemplated litigation."
+        }
+      ],
+      "draftingTraps": [
+        "Serving an out-of-state state-court subpoena on a Missouri witness using a UIDDA clerk form—Missouri is one of the few non-UIDDA states and requires compliance with Rule 57.08 / RSMo § 492.270.",
+        "Missing the 10-day deadline to serve written objections to a Missouri subpoena under Mo. Sup. Ct. R. 57.09(c).",
+        "Overlooking Missouri's fact-pleading requirement (Rule 55.05) in motion-to-dismiss briefs and Missouri's Aug. 2026 UPEPA anti-SLAPP expansion."
+      ]
+    },
+    "MT": {
+      "summary": "Montana civil practice follows the Montana Rules of Civil Procedure (M.R.Civ.P., Title 25 Ch. 20 MCA), with strong new anti-SLAPP protections under the Uniform Public Expression Protection Act (UPEPA, MCA §§ 27-34-101 to 27-34-112, enacted May 2025) providing a 60-day special motion, automatic discovery stay, and mandatory fee-shifting. Montana has adopted UIDDA (M.R.Civ.P. 28(c)) and imposes no general pre-suit demand under the Montana Consumer Protection Act (MCA § 30-14-103), though Montana is an all-party recording-consent state (MCA § 45-8-213). Montana imposes rigorous pre-litigation preservation obligations on repeat corporate litigants (Spotted Horse v. BNSF Ry. Co.) and protects attorney-client privilege against constitutional right-to-know requests (Nelson v. City of Billings).",
+      "keyStatutes": [
+        {
+          "citation": "MCA §§ 27-34-101 to 27-34-112",
+          "rule": "Montana UPEPA (enacted May 2025) providing a 60-day expedited anti-SLAPP motion, automatic discovery stay, and mandatory attorney's fees."
+        },
+        {
+          "citation": "M.R.Civ.P. 26(b)(6), 28(c), 33(a) & 45(d)(2)(B)",
+          "rule": "Requires specific privilege logs, adopts UIDDA, caps interrogatories at 25, and gives 14 days for nonparty subpoena objections."
+        },
+        {
+          "citation": "MCA § 45-8-213",
+          "rule": "All-party recording consent statute making secret recording of private conversations unlawful."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Spotted Horse v. BNSF Railway Co.",
+          "citation": "2015 MT 148, 379 Mont. 314, 350 P.3d 52",
+          "holding": "Held that sophisticated, repeat corporate litigants owe an affirmative pre-litigation duty to preserve relevant video and electronic evidence once litigation is reasonably foreseeable."
+        },
+        {
+          "caseName": "Nelson v. City of Billings",
+          "citation": "2018 MT 36, 390 Mont. 290, 412 P.3d 1058",
+          "holding": "Held that documents protected by attorney-client privilege and work-product immunity are exempt from disclosure under Montana's constitutional Right to Know."
+        }
+      ],
+      "draftingTraps": [
+        "Delaying a litigation hold for video or auto-deleting ESI in Montana—Spotted Horse v. BNSF holds repeat corporate litigants to a heightened pre-suit preservation standard.",
+        "Overlooking Montana's May 2025 UPEPA anti-SLAPP statute when issuing C&D letters over public-interest expression.",
+        "Failing to warn witnesses and investigators of Montana's all-party recording consent rule (MCA § 45-8-213)."
+      ]
+    },
+    "NE": {
+      "summary": "Nebraska civil litigation under Neb. Rev. Stat. Ch. 25 and the Nebraska Court Rules of Discovery (Neb. Ct. R. Disc. §§ 6-301 to 6-337) caps interrogatories at 50 (§ 6-333) and has only a narrow anti-SLAPP statute (Neb. Rev. Stat. §§ 25-21,241 to 25-21,246) limited to public-permit/licensing applicants. Nebraska has adopted UIDDA (Neb. Rev. Stat. §§ 25-1273.01 to 25-1273.09) and requires no general pre-suit demand under the Nebraska Consumer Protection Act (§ 59-1601 et seq.). Nebraska enforces strict statutory lawyer-client privilege under Neb. Rev. Stat. § 27-503 (with implied 'at-issue' waiver under Unland v. City of Lincoln) and requires proof of intentional bad-faith destruction for severe spoliation sanctions.",
+      "keyStatutes": [
+        {
+          "citation": "Neb. Ct. R. Disc. §§ 6-326(b)(5), 6-333 & 6-334(A)",
+          "rule": "Requires specific privilege logs, caps interrogatories at 50, and mandates 10 days' prior notice to all parties before serving a nonparty production subpoena (§ 6-334(A))."
+        },
+        {
+          "citation": "Neb. Rev. Stat. §§ 25-1273.01 to 25-1273.09",
+          "rule": "Nebraska UIDDA governing streamlined domestication of out-of-state subpoenas."
+        },
+        {
+          "citation": "Neb. Rev. Stat. §§ 25-21,241 to 25-21,246",
+          "rule": "Narrow anti-SLAPP statute limited to actions brought by public applicants or permittees targeting public participation."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Unland v. City of Lincoln",
+          "citation": "247 Neb. 837, 530 N.W.2d 624 (1995)",
+          "holding": "Held that a litigant impliedly waives statutory attorney-client privilege under Neb. Rev. Stat. § 27-503 by affirmatively placing privileged communications 'at issue' in the litigation."
+        }
+      ],
+      "draftingTraps": [
+        "Serving a Nebraska nonparty document subpoena without providing the mandatory 10-day advance notice to opposing parties under Neb. Ct. R. Disc. § 6-334(A)(c)(2).",
+        "Assuming broad anti-SLAPP protection exists in Nebraska—§§ 25-21,241 to -246 apply only to public-permit/licensing disputes.",
+        "Accidentally triggering implied privilege waiver under Unland v. City of Lincoln by pleading 'advice of counsel' or good-faith reliance in a motion or answer."
+      ]
+    },
+    "NV": {
+      "summary": "Nevada civil litigation under the Nevada Rules of Civil Procedure (NRCP, modernized in 2019 to track federal Rule 26 initial disclosures and proportionality) features strong anti-SLAPP protection under NRS 41.635–41.670 (60-day special motion to dismiss, discovery stay, mandatory fees, and immediate appeal) and UIDDA adoption (NRS 53.100–53.200). Nevada requires no general pre-suit demand under NRS 41.600 / Ch. 598 (DTPA), caps interrogatories at 40 (NRCP 33(a)), and has a notorious deposition trap: under Las Vegas Sands Corp. v. Eighth Judicial District Court, showing privileged documents to refresh a witness's memory before a deposition triggers mandatory waiver under NRS 50.125! Nevada rejects a standalone spoliation tort but applies adverse-inference presumptions under Bass-Davis v. Davis.",
+      "keyStatutes": [
+        {
+          "citation": "NRS 41.635–41.670",
+          "rule": "Strong anti-SLAPP statute authorizing a 60-day special motion to dismiss, discovery stay, immediate appeal, and mandatory fees for good-faith communications on public issues."
+        },
+        {
+          "citation": "NRS 49.095, 49.115 & 50.125",
+          "rule": "Codifies strict statutory attorney-client privilege exceptions and triggers waiver when privileged writings are used to refresh witness recollection before or during testimony."
+        },
+        {
+          "citation": "NRCP 16.1, 26(b)(5), 33(a) & NRS 53.100–53.200",
+          "rule": "Mandates early disclosures, requires specific privilege logs, caps interrogatories at 40, and adopts UIDDA."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Las Vegas Sands Corp. v. Eighth Judicial District Court",
+          "citation": "130 Nev. 118, 319 P.3d 618 (2014)",
+          "holding": "Held that reviewing privileged documents to refresh a witness's recollection before or during a deposition results in mandatory waiver of attorney-client privilege and work product under NRS 50.125."
+        },
+        {
+          "caseName": "Bass-Davis v. Davis",
+          "citation": "122 Nev. 442, 134 P.3d 103 (2006)",
+          "holding": "Established Nevada's spoliation framework, distinguishing a permissible adverse inference for negligent loss from a rebuttable presumption for willful destruction."
+        },
+        {
+          "caseName": "Canarelli v. Eighth Judicial District Court",
+          "citation": "136 Nev. 168, 464 P.3d 114 (2020)",
+          "holding": "Declined to adopt a common-law fiduciary exception to Nevada's statutory attorney-client privilege, restricting exceptions strictly to NRS 49.115."
+        }
+      ],
+      "draftingTraps": [
+        "Showing privileged memos or counsel emails to a witness during deposition prep in Nevada (tpl-deposition-outline)—under Las Vegas Sands, NRS 50.125 mandates full privilege waiver!",
+        "Sending aggressive defamation or business-tort C&D letters in Nevada without evaluating NRS 41.635–41.670 anti-SLAPP fee-shifting and statutory additional damages up to $10,000.",
+        "Using FRCP 33's 25-interrogatory limit when NRCP 33(a) allows 40 interrogatories (and NRCP 16.1 mandates early case-conference disclosures)."
+      ]
+    },
+    "NH": {
+      "summary": "New Hampshire civil practice under the New Hampshire Superior Court Civil Rules and N.H. RSA Title LII has NO statewide anti-SLAPP statute and—critically—has NOT adopted UIDDA! Domesticating an out-of-state subpoena in New Hampshire requires an out-of-state commission/letters rogatory or formal petition under N.H. RSA 517:18 and Superior Court rules. New Hampshire imposes no mandatory pre-suit demand under the Consumer Protection Act (N.H. RSA Ch. 358-A), caps interrogatories at 25 (Super. Ct. R. 23(a)), enforces strict all-party recording consent (RSA 570-A), and governs spoliation adverse inferences under Rodriguez v. Webb.",
+      "keyStatutes": [
+        {
+          "citation": "N.H. RSA 517:18 & Super. Ct. R. 26",
+          "rule": "Non-UIDDA interstate discovery framework requiring a formal commission, letters rogatory, or New Hampshire court order to compel nonparty testimony or records."
+        },
+        {
+          "citation": "N.H. Super. Ct. R. 22, 23(a) & 21(c)",
+          "rule": "Mandates automatic initial disclosures (Rule 22), caps interrogatories at 25, and requires privilege logs for withheld discovery."
+        },
+        {
+          "citation": "N.H. RSA 570-A:2",
+          "rule": "Strict all-party recording consent statute carrying criminal and civil penalties for unconsented wiretapping/recording."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Rodriguez v. Webb",
+          "citation": "141 N.H. 177, 680 A.2d 604 (1996)",
+          "holding": "Held that an adverse-inference spoliation instruction is warranted where a party intentionally or with culpable state of mind destroys relevant evidence despite notice of a potential claim."
+        }
+      ],
+      "draftingTraps": [
+        "Attempting to serve a UIDDA clerk-issued subpoena in New Hampshire—New Hampshire is one of the few non-UIDDA states, making an undomesticated foreign subpoena void.",
+        "Overlooking mandatory automatic initial disclosures under N.H. Superior Court Rule 22 (due 30 days after the answer).",
+        "Failing to warn clients and witnesses about New Hampshire's strict all-party recording consent law (RSA 570-A:2) during pre-suit investigation."
+      ]
+    },
+    "NJ": {
+      "summary": "New Jersey civil litigation is governed by the New Jersey Rules of Court (Part IV for Law/Chancery Divisions; Part VI for Special Civil Part), featuring track-based case management, uniform interrogatories in personal-injury/contract cases (R. 4:17-1), and strong anti-SLAPP protection under New Jersey's Uniform Public Expression Protection Act (UPEPA, N.J.S.A. 2A:53A-49 to -61, enacted 2023) with order-to-show-cause dismissal, discovery stay, and mandatory fees. New Jersey has adopted UIDDA (N.J. Ct. R. 4:11-4(b)) and imposes no pre-suit demand under the NJ Consumer Fraud Act (N.J.S.A. 56:8-19, which mandates treble damages and fees). Uniquely, New Jersey allows an aggrieved party to pursue BOTH an adverse-inference instruction and a separate tort for fraudulent concealment of evidence when spoliation is discovered (Tartaglia v. UBS PaineWebber).",
+      "keyStatutes": [
+        {
+          "citation": "N.J.S.A. 2A:53A-49 to -61",
+          "rule": "New Jersey UPEPA (2023) authorizing expedited order-to-show-cause anti-SLAPP dismissal, presumptive discovery stay, and mandatory attorney's fees."
+        },
+        {
+          "citation": "N.J. Ct. R. 4:10-2(e), 4:11-4(b) & 4:14-7(c)",
+          "rule": "Requires specific privilege logs, codifies UIDDA interstate subpoena domestication, and mandates 10 days' prior notice to all parties for nonparty document subpoenas (which cannot command production earlier than the deposition date)."
+        },
+        {
+          "citation": "N.J.S.A. 2A:84A-20 (N.J.R.E. 504)",
+          "rule": "Codifies New Jersey's statutory attorney-client privilege and exceptions."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Tartaglia v. UBS PaineWebber, Inc.",
+          "citation": "197 N.J. 81, 961 A.2d 1167 (2008)",
+          "holding": "Held that when intentional spoliation is discovered during litigation, a plaintiff may seek both an adverse-inference instruction and a bifurcated independent tort claim for fraudulent concealment of evidence."
+        },
+        {
+          "caseName": "Fellerman v. Bradley",
+          "citation": "99 N.J. 493, 493 A.2d 1239 (1985)",
+          "holding": "Clarified the boundaries of New Jersey's statutory attorney-client privilege (N.J.S.A. 2A:84A-20) and the crime-fraud / judicial-administration exceptions."
+        }
+      ],
+      "draftingTraps": [
+        "Underestimating spoliation exposure in New Jersey—under Tartaglia, intentional ESI deletion can trigger a separate fraudulent-concealment tort claim with punitive damages.",
+        "Serving a standalone New Jersey nonparty document subpoena without noticing a deposition—under N.J. Ct. R. 4:14-7(c), a records subpoena must be accompanied by a deposition notice (with an option to produce records in lieu of appearance).",
+        "Drafting C&D letters over public expression without vetting N.J.S.A. 2A:53A-49 UPEPA fee-shifting and order-to-show-cause dismissal risk."
+      ]
+    },
+    "NM": {
+      "summary": "New Mexico civil litigation under the New Mexico Rules of Civil Procedure for the District Courts (NMRA, Rules 1-001 to 1-140) caps interrogatories at 25 (Rule 1-033), has adopted UIDDA (Rule 1-045.1), and has only a narrow anti-SLAPP statute (NMSA 1978, §§ 38-2-9.1 to 38-2-9.2) confined to public meetings/hearings before local quasi-judicial bodies. New Mexico imposes no general pre-suit demand under the Unfair Practices Act (NMSA 1978, § 57-12-1 et seq.), though Tort Claims Act suits against public entities require a 90-day written notice (§ 41-4-16). Importantly, New Mexico is one of the few states recognizing an independent tort for intentional spoliation of evidence triggered once a defendant knows a lawsuit is probable (Torres v. El Paso Electric Co.).",
+      "keyStatutes": [
+        {
+          "citation": "NMRA, Rules 1-026(B)(7), 1-033 & 1-045.1",
+          "rule": "Requires specific privilege logs, caps interrogatories at 25, and implements UIDDA for interstate subpoena domestication."
+        },
+        {
+          "citation": "NMSA 1978, §§ 38-2-9.1 & 38-2-9.2",
+          "rule": "Narrow anti-SLAPP statute providing expedited dismissal and mandatory fees only for conduct/speech at quasi-judicial public hearings of local political subdivisions."
+        },
+        {
+          "citation": "NMSA 1978, § 41-4-16",
+          "rule": "Requires written notice within 90 days of an occurrence before suing a New Mexico public entity under the Tort Claims Act."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Torres v. El Paso Electric Co.",
+          "citation": "1999-NMSC-029, 127 N.M. 729, 987 P.2d 386",
+          "holding": "Established the elements of New Mexico's independent tort of intentional spoliation of evidence, holding that the duty to preserve attaches upon knowledge of the probability of a future lawsuit."
+        }
+      ],
+      "draftingTraps": [
+        "Delaying a litigation hold in New Mexico until a complaint is filed—under Torres v. El Paso Electric Co., knowledge of a probable lawsuit triggers independent intentional-spoliation tort liability.",
+        "Assuming broad anti-SLAPP protection exists in New Mexico—§§ 38-2-9.1/.2 apply only to local quasi-judicial public hearings.",
+        "Missing the 90-day written notice under NMSA 1978, § 41-4-16 for tort claims against New Mexico government entities."
+      ]
+    },
+    "NY": {
+      "summary": "New York civil litigation under the Civil Practice Law and Rules (CPLR) diverges sharply from federal practice: CPLR 3130 bars using BOTH interrogatories and depositions of the same party in negligence/personal-injury actions, CPLR 3122 gives 20 days (not 30 or 14) to object to document demands and nonparty subpoenas, and CPLR 3101(a)(4) requires every nonparty subpoena to state on its face the 'circumstances or reasons' disclosure is sought (Kapon v. Koch). New York's expanded 2020 anti-SLAPP law (Civil Rights Law §§ 70-a, 76-a & CPLR 3211(g)) is among the nation's strongest, imposing an automatic discovery stay, actual-malice proof, and mandatory fees; New York has also adopted UIDDA (CPLR 3119). Critically, under Pegasus Aviation I v. Varig Logistica, New York permits adverse-inference sanctions for ordinary NEGLIGENT spoliation if relevance is shown (far stricter than FRCP 37(e)), and Commercial Division Rule 11-b favors categorical privilege logs.",
+      "keyStatutes": [
+        {
+          "citation": "N.Y. Civil Rights Law §§ 70-a, 76-a & CPLR 3211(g)",
+          "rule": "Expanded anti-SLAPP statute covering public-interest communications, triggering an automatic discovery stay, substantial-basis/actual-malice burden, and mandatory attorney's fees."
+        },
+        {
+          "citation": "N.Y. CPLR 3101(a)(4), 3119, 3122 & 3130",
+          "rule": "Mandates facial notice of 'circumstances or reasons' on nonparty subpoenas, codifies UIDDA (CPLR 3119), sets a 20-day objection deadline (CPLR 3122), and restricts interrogatories in negligence suits (CPLR 3130)."
+        },
+        {
+          "citation": "22 NYCRR 202.20-a, 202.20-b & Commercial Div. Rule 11-b",
+          "rule": "Caps interrogatories at 25 and depositions at 7 hours in Supreme Court, and expresses a strong preference for categorical privilege logs with counsel certification in Commercial Division cases."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Pegasus Aviation I, Inc. v. Varig Logistica S.A.",
+          "citation": "26 N.Y.3d 543, 46 N.E.3d 601 (2015)",
+          "holding": "Held that in New York, intentional or grossly negligent spoliation creates a presumption of relevance, and even ordinary negligent spoliation warrants adverse-inference sanctions if the moving party proves the lost ESI was relevant."
+        },
+        {
+          "caseName": "Kapon v. Koch",
+          "citation": "23 N.Y.3d 32, 11 N.E.3d 709 (2014)",
+          "holding": "Confirmed that CPLR 3101(a)(4) requires a nonparty subpoena to state on its face the circumstances or reasons disclosure is sought, while construing 'material and necessary' liberally."
+        },
+        {
+          "caseName": "Ambac Assurance Corp. v. Countrywide Home Loans, Inc.",
+          "citation": "27 N.Y.3d 616, 57 N.E.3d 30 (2016)",
+          "holding": "Held that New York's common-interest exception to attorney-client privilege waiver applies ONLY when litigation is pending or reasonably anticipated—not in purely commercial M&A transactions."
+        }
+      ],
+      "draftingTraps": [
+        "Relying on FRCP 37(e)'s 'intent to deprive' safe harbor for a New York litigation hold—under Pegasus Aviation, ordinary negligent failure to suspend auto-delete can trigger adverse-inference sanctions in NY state court!",
+        "Serving a New York nonparty subpoena without stating the 'circumstances or reasons' on its face (CPLR 3101(a)(4) / Kapon v. Koch) renders the subpoena facially defective and subject to quashing.",
+        "Sharing privileged deal-counsel memos during a New York M&A transaction without anticipated litigation waives privilege under Ambac Assurance Corp. v. Countrywide.",
+        "Serving both interrogatories and a deposition notice on the same party in a NY negligence action violates CPLR 3130(1)."
+      ]
+    },
+    "NC": {
+      "summary": "North Carolina civil litigation under the North Carolina Rules of Civil Procedure (N.C.G.S. § 1A-1) caps interrogatories at 50 (Rule 33(a)), has NO general anti-SLAPP statute, and has adopted UIDDA (N.C.G.S. §§ 1F-1 to 1F-7). North Carolina requires no pre-suit demand under its potent Unfair and Deceptive Trade Practices Act (N.C.G.S. § 75-1.1, carrying automatic treble damages under § 75-16), though defamation actions against newspapers/broadcasters require a 5-day retraction notice (N.C.G.S. § 99-1). North Carolina rejects an independent first-party spoliation tort, instead permitting permissive adverse-inference instructions once litigation is likely or probable (McLain v. Taco Bell Corp.).",
+      "keyStatutes": [
+        {
+          "citation": "N.C.G.S. § 1A-1, Rules 26(b)(5), 33(a) & 45(c)(3)",
+          "rule": "Requires specific privilege logs, caps interrogatories at 50, and requires nonparty subpoena objections within 10 days after service (or before compliance)."
+        },
+        {
+          "citation": "N.C.G.S. §§ 1F-1 to 1F-7",
+          "rule": "North Carolina UIDDA governing streamlined domestication of out-of-state subpoenas."
+        },
+        {
+          "citation": "N.C.G.S. § 99-1 & § 75-1.1",
+          "rule": "Mandates a 5-day pre-suit retraction notice for media defamation claims; § 75-1.1 authorizes treble-damage UDTPA claims without a pre-suit demand."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "McLain v. Taco Bell Corp.",
+          "citation": "137 N.C. App. 179, 527 S.E.2d 712 (2000)",
+          "holding": "Held that intentional or negligent destruction of relevant evidence when litigation is likely or probable gives rise to a permissive adverse inference against the spoliator."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming FRCP 45's 14-day subpoena objection deadline applies in North Carolina—Rule 45(c)(3) requires written objections within 10 days after service (or before compliance).",
+        "Filing a media defamation action in North Carolina without serving the mandatory 5-day retraction notice under N.C.G.S. § 99-1.",
+        "Overlooking the North Carolina Business Court's specialized mandatory Case Management Report and ESI/privilege-log rules (BCR 10) in complex commercial disputes."
+      ]
+    },
+    "ND": {
+      "summary": "North Dakota civil practice under the North Dakota Rules of Civil Procedure (N.D.R.Civ.P.) permits 'hip-pocket' service commencing actions upon service before filing (Rule 3), has NO general anti-SLAPP statute, and has adopted UIDDA (N.D.R.Civ.P. 5.1 / N.D.C.C. § 31-08-08). North Dakota imposes no mandatory pre-suit demand under its Unlawful Sales or Advertising Practices Act (N.D.C.C. ch. 51-15) and has no fixed statewide interrogatory cap in Rule 33 (relying on proportionality). North Dakota trial courts possess broad inherent authority to sanction spoliation even without a court order or bad-faith finding, weighing culpability, prejudice, and lesser sanctions under Bachmeier v. Wallwork Truck Centers.",
+      "keyStatutes": [
+        {
+          "citation": "N.D.R.Civ.P. 26(b)(5), 33 & 45(c)(2)",
+          "rule": "Requires specific privilege logs, governs proportionality-based interrogatories, and gives nonparties 10 days after service (or before compliance) to object to a subpoena."
+        },
+        {
+          "citation": "N.D.R.Civ.P. 5.1",
+          "rule": "Implements UIDDA for domesticating out-of-state subpoenas in North Dakota."
+        },
+        {
+          "citation": "N.D.R.Civ.P. 3 & 4",
+          "rule": "Commences civil actions upon service of summons before filing with the clerk ('hip-pocket' service)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Bachmeier v. Wallwork Truck Centers",
+          "citation": "544 N.W.2d 122 (N.D. 1996)",
+          "holding": "Held that North Dakota trial courts have broad inherent authority to sanction spoliation—even without a prior court order or bad faith—by balancing culpability, prejudice, and lesser sanctions."
+        }
+      ],
+      "draftingTraps": [
+        "Ignoring a served North Dakota summons because it lacks a court file number—service commences the action and starts the 21-day answer clock under N.D.R.Civ.P. 3 and 12(a).",
+        "Missing the 10-day written objection window for nonparty subpoenas under N.D.R.Civ.P. 45(c)(2)(B).",
+        "Assuming bad faith is required for spoliation sanctions—Bachmeier permits severe sanctions including summary judgment if negligent destruction causes severe prejudice."
+      ]
+    },
+    "OH": {
+      "summary": "Ohio civil litigation under the Ohio Rules of Civil Procedure (Ohio Civ.R.) caps interrogatories at 40 (Civ.R. 33(A)), mandates initial disclosures (Civ.R. 26(B)(3)), and gained strong anti-SLAPP protection effective April 9, 2025 under Ohio's Uniform Public Expression Protection Act (UPEPA, Ohio Rev. Code §§ 2747.01–2747.06) with a 60-day expedited motion, automatic discovery stay, immediate appeal, and mandatory fees. Ohio has adopted UIDDA (Ohio Rev. Code § 2319.09) and imposes no pre-suit demand under the Ohio CSPA (ORC § 1345.01 et seq.). Notably, Ohio is one of the rare states recognizing an independent tort for intentional spoliation of evidence (Smith v. Howard Johnson Co.), though Elliott-Thomas v. Smith strictly limited the tort to actual physical destruction or alteration of evidence.",
+      "keyStatutes": [
+        {
+          "citation": "Ohio Rev. Code §§ 2747.01–2747.06",
+          "rule": "Ohio UPEPA (eff. April 9, 2025) authorizing a 60-day special motion to dismiss, automatic discovery stay, immediate appeal, and mandatory attorney's fees."
+        },
+        {
+          "citation": "Ohio Civ.R. 26(B)(3), 26(B)(8), 33(A) & 45(C)(2)(b)",
+          "rule": "Mandates initial disclosures, requires specific privilege logs, caps interrogatories at 40, and provides 14 days for nonparty subpoena objections."
+        },
+        {
+          "citation": "Ohio Rev. Code § 2319.09",
+          "rule": "Ohio UIDDA governing streamlined domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Smith v. Howard Johnson Co.",
+          "citation": "67 Ohio St. 3d 28, 615 N.E.2d 1037 (1993)",
+          "holding": "Recognized an independent tort cause of action in Ohio for willful/intentional spoliation of evidence (while rejecting negligent spoliation as a tort)."
+        },
+        {
+          "caseName": "Elliott-Thomas v. Smith",
+          "citation": "154 Ohio St. 3d 11, 110 N.E.3d 1231 (2018)",
+          "holding": "Strictly limited Ohio's intentional spoliation tort to physical destruction or alteration of evidence, holding that concealment or interference is remedied exclusively through Civ.R. 37 sanctions."
+        }
+      ],
+      "draftingTraps": [
+        "Underestimating litigation-hold risk in Ohio: willful physical destruction of ESI or physical items exposes the spoliator to an independent tort suit under Smith v. Howard Johnson.",
+        "Overlooking Ohio's April 2025 UPEPA anti-SLAPP statute (ORC §§ 2747.01–2747.06) when drafting C&D letters targeting public reviews or commentary.",
+        "Omitting mandatory Ohio Civ.R. 26(B)(3) initial disclosures before propounding discovery."
+      ]
+    },
+    "OK": {
+      "summary": "Oklahoma civil litigation under the Oklahoma Pleading Code and Discovery Code (12 O.S. §§ 2001 et seq., 3224 et seq.) caps interrogatories at 30 (12 O.S. § 3233), requires mandatory initial disclosures (§ 3226(A)(2)), and provides strong anti-SLAPP protection under the Oklahoma Citizens Participation Act (12 O.S. §§ 1430–1440) with mandatory fee-shifting and strict statutory hearing/ruling deadlines. Oklahoma has adopted UIDDA (12 O.S. §§ 3250–3257) and imposes no general pre-suit demand under the Oklahoma Consumer Protection Act (15 O.S. § 751 et seq.), though Governmental Tort Claims Act suits require a 1-year notice (51 O.S. § 156). Oklahoma rejects independent civil tort actions for litigation misconduct or spoliation (Patel v. OMH Medical Center), confining remedies to 12 O.S. § 3237 discovery sanctions and adverse inferences.",
+      "keyStatutes": [
+        {
+          "citation": "12 O.S. §§ 1430–1440",
+          "rule": "Oklahoma Citizens Participation Act (anti-SLAPP) providing a 60-day motion to dismiss, discovery stay, clear-and-specific-evidence burden shift, and mandatory fees."
+        },
+        {
+          "citation": "12 O.S. §§ 3226(B)(5), 3233 & 2004.1",
+          "rule": "Requires specific privilege logs, caps interrogatories at 30, and requires 7 days' prior notice to all parties before serving a nonparty production subpoena (§ 2004.1(A)(4))."
+        },
+        {
+          "citation": "12 O.S. §§ 3250–3257",
+          "rule": "Oklahoma UIDDA governing domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Patel v. OMH Medical Center, Inc.",
+          "citation": "1999 OK 33, 987 P.2d 1185",
+          "holding": "Held that Oklahoma does not recognize independent civil tort causes of action for spoliation or litigation misconduct, restricting remedies to procedural sanctions and vacatur rules."
+        }
+      ],
+      "draftingTraps": [
+        "Serving an Oklahoma nonparty document subpoena without giving the mandatory advance notice to all parties under 12 O.S. § 2004.1(A)(4).",
+        "Missing the strict statutory hearing and ruling deadlines under the Oklahoma Citizens Participation Act (12 O.S. §§ 1433–1434), which can result in automatic denial by operation of law.",
+        "Using federal FRCP 33's 25-interrogatory cap instead of Oklahoma's 30-interrogatory limit under 12 O.S. § 3233."
+      ]
+    },
+    "OR": {
+      "summary": "Oregon civil practice under the Oregon Rules of Civil Procedure (ORCP) is famously distinctive: Oregon DOES NOT ALLOW WRITTEN INTERROGATORIES in general state civil litigation (no ORCP 33!) and severely restricts expert discovery (no routine expert depositions or reports!). Oregon provides strong anti-SLAPP protection under ORS 31.150–31.155 (automatic discovery stay, mandatory fees, immediate interlocutory appeal, expanded Jan. 2026), has adopted UIDDA (ORCP 38 C), and requires no pre-suit demand under the Oregon UTPA (ORS 646.638, though plaintiffs must mail a copy of the complaint to the Attorney General). Oregon channels spoliation remedies through statutory evidentiary presumptions (OEC 311(1)(c)) and ORCP 46 sanctions rather than an independent tort.",
+      "keyStatutes": [
+        {
+          "citation": "ORCP 36, 43 & 55",
+          "rule": "Governs Oregon civil discovery—notably omits interrogatories entirely from general civil practice, requires privilege claims on withheld records, and governs nonparty subpoenas (14-day objection window)."
+        },
+        {
+          "citation": "ORS 31.150–31.155",
+          "rule": "Strong anti-SLAPP special motion to strike with immediate discovery stay, prima facie evidence shift, immediate interlocutory appeal, and mandatory prevailing-defendant fees."
+        },
+        {
+          "citation": "ORCP 38 C & OEC 311(1)(c)",
+          "rule": "Implements Oregon UIDDA for interstate subpoenas and creates a statutory evidentiary presumption that willfully suppressed evidence would be adverse."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Classen v. Arete NW, LLC",
+          "citation": "254 Or. App. 216, 294 P.3d 520 (2012)",
+          "holding": "Declined to recognize an independent tort for spoliation of evidence in Oregon, confirming that remedies lie under OEC 311(1)(c) presumptions and ORCP 46 discovery sanctions."
+        }
+      ],
+      "draftingTraps": [
+        "Serving tpl-discovery-requests's Interrogatories section in Oregon state court—Oregon's ORCP completely omits written interrogatories, so any interrogatories served in Oregon state court are a procedural nullity!",
+        "Assuming federal-style expert discovery applies in Oregon state court—ORCP prohibits routine expert depositions and expert reports.",
+        "Sending aggressive defamation C&D threats in Oregon without vetting ORS 31.150–31.155's mandatory fee-shifting anti-SLAPP exposure and ORS 31.210's 20-day media retraction statute."
+      ]
+    },
+    "PA": {
+      "summary": "Pennsylvania civil litigation under the Pennsylvania Rules of Civil Procedure (Pa.R.C.P.) uses fact pleading and Preliminary Objections (Pa.R.C.P. 1028) rather than federal notice pleading, imposes no fixed statewide interrogatory cap (governed by proportionality and local rules), and requires 20 days' advance written notice to all parties before serving a nonparty production subpoena (Pa.R.C.P. 4009.21). Act 72 of 2024 enacted UPEPA (42 Pa.C.S. §§ 8340.11–8340.18), creating strong substantive anti-SLAPP immunity, mandatory fees, and immediate interlocutory appeal; Pennsylvania has also adopted UIDDA (42 Pa.C.S. § 5335). Pennsylvania rejects negligent spoliation as an independent tort (Pyeritz v. Commonwealth), applying the Schmid balancing test for discovery sanctions.",
+      "keyStatutes": [
+        {
+          "citation": "42 Pa.C.S. §§ 8340.11–8340.18 (Act 72 of 2024)",
+          "rule": "Pennsylvania UPEPA establishing substantive civil immunity, mandatory attorney's fees, and immediate interlocutory appeal for protected public expression."
+        },
+        {
+          "citation": "Pa.R.C.P. 4009.21 & 42 Pa.C.S. § 5335",
+          "rule": "Requires 20 days' prior written Notice of Intent to all parties before serving a nonparty document subpoena (§ 4009.21) and codifies Pennsylvania UIDDA (§ 5335)."
+        },
+        {
+          "citation": "Pa.R.C.P. 1028 & 18 Pa.C.S. § 5703",
+          "rule": "Requires Preliminary Objections (not federal Rule 12(b)(6) motions) to challenge pleadings; § 5703 enforces strict all-party recording consent."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Pyeritz v. Commonwealth",
+          "citation": "613 Pa. 80, 32 A.3d 687 (2011)",
+          "holding": "Held that Pennsylvania does not recognize a common-law tort cause of action for negligent spoliation of evidence, confining remedies to discovery sanctions and adverse inferences."
+        },
+        {
+          "caseName": "Gillard v. AIG Insurance Co.",
+          "citation": "609 Pa. 65, 15 A.3d 44 (2011)",
+          "holding": "Held that Pennsylvania's attorney-client privilege (42 Pa.C.S. § 5928) operates in a two-way fashion, protecting both client-to-counsel and counsel-to-client confidential legal advice."
+        }
+      ],
+      "draftingTraps": [
+        "Serving a Pennsylvania nonparty document subpoena without first serving the mandatory 20-day Notice of Intent under Pa.R.C.P. 4009.21—immediate grounds to strike/quash.",
+        "Filing a federal-style 'Motion to Dismiss' in Pennsylvania Court of Common Pleas instead of Preliminary Objections under Pa.R.C.P. 1028.",
+        "Overlooking Pennsylvania's strict all-party wiretap law (18 Pa.C.S. § 5703) during pre-suit investigation or witness interviews."
+      ]
+    },
+    "RI": {
+      "summary": "Rhode Island civil practice under the Rhode Island Superior Court Rules of Civil Procedure (R.I. Super. R. Civ. P.) caps interrogatories at 30 (Rule 33(a)), has adopted UIDDA (R.I. Gen. Laws §§ 9-18.1-1 to -9), and provides strong anti-SLAPP conditional immunity under R.I. Gen. Laws § 9-33-2 (automatic discovery stay and mandatory attorney's fees unless the challenged speech or petitioning is an objectively and subjectively baseless 'sham'). Rhode Island requires no general pre-suit demand under its Unfair Trade Practices Act (R.I. Gen. Laws § 6-13.1-1 et seq.). Under Tancrelle v. Friendly Ice Cream Corp., Rhode Island enforces the doctrine of spoliation through adverse evidentiary inferences whenever relevant evidence is destroyed while litigation is reasonably foreseeable.",
+      "keyStatutes": [
+        {
+          "citation": "R.I. Gen. Laws § 9-33-2",
+          "rule": "Grants conditional anti-SLAPP immunity for speech or petitioning on matters of public concern (absent 'sham' activity), triggering an automatic discovery stay and mandatory fees."
+        },
+        {
+          "citation": "R.I. Super. R. Civ. P. 26(b)(5), 33(a) & 45(c)(2)(B)",
+          "rule": "Requires specific privilege logs, caps interrogatories at 30, and gives nonparties 14 days to serve written subpoena objections."
+        },
+        {
+          "citation": "R.I. Gen. Laws §§ 9-18.1-1 to -9",
+          "rule": "Rhode Island UIDDA governing streamlined domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Tancrelle v. Friendly Ice Cream Corp.",
+          "citation": "756 A.2d 744 (R.I. 2000)",
+          "holding": "Confirmed that Rhode Island permits an adverse-inference instruction under the doctrine of spoliation when a party destroys relevant evidence despite notice of a potential claim, even without proof of bad faith."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming bad faith is required for a spoliation adverse inference in Rhode Island—Tancrelle permits an adverse inference even for negligent destruction if the party had notice of a potential claim.",
+        "Overlooking R.I. Gen. Laws § 9-33-2's mandatory fee-shifting when threatening defamation or business-tort litigation over public-concern speech.",
+        "Serving more than 30 interrogatories without leave under R.I. Super. R. Civ. P. 33(a)."
+      ]
+    },
+    "SC": {
+      "summary": "South Carolina civil litigation under the South Carolina Rules of Civil Procedure (SCRCP) features standardized discovery interrogatories (SCRCP 33(b), capping standard interrogatories at 50 for cases over $25,000), NO comprehensive anti-SLAPP statute, and UIDDA adoption (S.C. Code Ann. §§ 15-47-100 to 15-47-160). South Carolina requires no pre-suit demand under SCUTPA (S.C. Code Ann. § 39-5-20, which requires proving an adverse impact on the public interest), though medical-malpractice claims require a mandatory Notice of Intent to File Suit and pre-suit mediation (§ 15-79-125). South Carolina rejects an independent spoliation tort, authorizing adverse-inference jury instructions once litigation is reasonably anticipated (Kershaw County Bd. of Educ. v. U.S. Gypsum Co.).",
+      "keyStatutes": [
+        {
+          "citation": "SCRCP 26(b)(5), 33(b) & 45(c)(2)(B)",
+          "rule": "Requires specific privilege logs, limits interrogatories to 50 (or 7 standard interrogatories in smaller cases), and gives nonparties 14 days to object to subpoenas."
+        },
+        {
+          "citation": "S.C. Code Ann. §§ 15-47-100 to 15-47-160",
+          "rule": "South Carolina UIDDA governing streamlined domestication of out-of-state subpoenas."
+        },
+        {
+          "citation": "S.C. Code Ann. § 15-79-125",
+          "rule": "Mandates a pre-suit Notice of Intent, expert affidavit, and pre-suit mediation before filing a medical-malpractice action."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Kershaw County Board of Education v. U.S. Gypsum Co.",
+          "citation": "302 S.C. 390, 396 S.E.2d 369 (1990)",
+          "holding": "Confirmed that South Carolina remedies spoliation through adverse-inference jury instructions when a party destroys material evidence while on notice of pending or foreseeable litigation, rather than via a standalone tort."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming a purely private B2B breach of contract supports a SCUTPA treble-damage demand—S.C. Code Ann. § 39-5-20 requires showing an adverse impact on the public interest (capability of repetition).",
+        "Ignoring SCRCP 45(a)(4)'s requirement to give at least 10 days' prior notice to all parties before serving a nonparty document subpoena.",
+        "Overlooking mandatory statewide circuit-court ADR/mediation rules in South Carolina civil litigation."
+      ]
+    },
+    "SD": {
+      "summary": "South Dakota civil practice under SDCL Chapter 15-6 (South Dakota Rules of Civil Procedure) allows 'hip-pocket' service commencing actions upon service before filing (SDCL § 15-2-30), has adopted UIDDA (SDCL § 15-6-28.1 et seq.), and newly enacted strong anti-SLAPP protections via UPEPA (2026 SB 137, eff. July 1, 2026) providing a 60-day special motion to dismiss, automatic discovery stay, and mandatory fee-shifting. South Dakota imposes no general pre-suit demand under its Deceptive Trade Practices law (SDCL Ch. 37-24), though public-entity tort claims require a 180-day written notice (SDCL § 3-21-2). South Dakota addresses intentional spoliation through adverse evidentiary inferences and discovery sanctions (Thyen v. Hubbard Feeds, Inc.).",
+      "keyStatutes": [
+        {
+          "citation": "SDCL Title 15 (2026 SB 137, SL 2026, ch. 91)",
+          "rule": "South Dakota UPEPA (eff. July 1, 2026) providing a 60-day special motion to dismiss, automatic discovery stay, and mandatory attorney's fees for protected public expression."
+        },
+        {
+          "citation": "SDCL §§ 15-6-26(b)(5), 15-6-28.1 to 15-6-28.6 & 15-6-45(c)",
+          "rule": "Requires specific privilege logs, codifies South Dakota UIDDA, and gives nonparties 14 days to serve written subpoena objections."
+        },
+        {
+          "citation": "SDCL § 3-21-2",
+          "rule": "Requires written notice within 180 days of injury before suing South Dakota public entities."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Thyen v. Hubbard Feeds, Inc.",
+          "citation": "2011 S.D. 61, 804 N.W.2d 435",
+          "holding": "Reaffirmed that intentional destruction or withholding of relevant evidence permits an adverse inference against the spoliating party, which must be squarely addressed by the fact-finder."
+        }
+      ],
+      "draftingTraps": [
+        "Overlooking South Dakota's July 1, 2026 UPEPA anti-SLAPP statute when issuing C&D threats over public-concern speech.",
+        "Ignoring a served South Dakota summons lacking a court docket number—service commences the action and starts the 30-day answer clock (SDCL § 15-6-12(a)).",
+        "Missing the 180-day written notice under SDCL § 3-21-2 for tort claims against South Dakota public entities."
+      ]
+    },
+    "TN": {
+      "summary": "Tennessee civil litigation under the Tennessee Rules of Civil Procedure (Tenn. R. Civ. P.) features strong anti-SLAPP protection under the Tennessee Public Participation Act (TPPA, Tenn. Code Ann. §§ 20-17-101 to 20-17-110, automatic discovery stay and mandatory fee-shifting), UIDDA adoption (Tenn. Code Ann. §§ 24-9-201 to 24-9-207), and a 30-interrogatory cap (Tenn. R. Civ. P. 33.01, though local rules vary). Tennessee requires no pre-suit demand under the Tennessee Consumer Protection Act (Tenn. Code Ann. § 47-18-104), though health-care liability actions mandate a 60-day pre-suit notice (§ 29-26-121). In Tatham v. Bridgestone Americas Holding, Inc., the Tennessee Supreme Court abolished the intentional-misconduct prerequisite for spoliation sanctions, adopting a flexible four-factor totality-of-the-circumstances test.",
+      "keyStatutes": [
+        {
+          "citation": "Tenn. Code Ann. §§ 20-17-101 to 20-17-110",
+          "rule": "Tennessee Public Participation Act (anti-SLAPP) providing a 60-day petition to dismiss, discovery stay, prima facie burden shift, immediate appeal, and mandatory fees."
+        },
+        {
+          "citation": "Tenn. R. Civ. P. 26.02(5), 34A.02 & 45.07",
+          "rule": "Requires specific privilege logs, authorizes spoliation sanctions under Rule 34A.02/37.02, and gives nonparties 21 days (or before compliance) to object to subpoenas."
+        },
+        {
+          "citation": "Tenn. Code Ann. §§ 24-9-201 to 24-9-207",
+          "rule": "Tennessee UIDDA governing streamlined domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Tatham v. Bridgestone Americas Holding, Inc.",
+          "citation": "473 S.W.3d 734 (Tenn. 2015)",
+          "holding": "Held that intentional misconduct is NOT required for spoliation sanctions in Tennessee; trial courts apply a flexible four-factor totality-of-the-circumstances test balancing culpability, prejudice, foreseeability, and least-severe remedy."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming FRCP 37(e)'s 'intent to deprive' shield protects negligent ESI deletion in Tennessee—under Tatham, negligent destruction can trigger sanctions including adverse inferences.",
+        "Threatening defamation or business-tort litigation over public reviews without vetting TPPA (§ 20-17-101) mandatory fee-shifting.",
+        "Assuming FRCP 45's 14-day subpoena objection window applies—Tenn. R. Civ. P. 45.07 gives nonparties 21 days after service."
+      ]
+    },
+    "TX": {
+      "summary": "Texas civil litigation under the Texas Rules of Civil Procedure (Tex. R. Civ. P.) and CPRC has highly distinctive statutory traps: the Texas DTPA mandates a 60-day pre-suit written notice itemizing economic damages, mental anguish, and attorney's fees (Tex. Bus. & Com. Code § 17.505), and Ch. 38 contract attorney's-fee recovery requires 30-day presentment (CPRC § 38.002). The Texas Citizens Participation Act (TCPA, CPRC Ch. 27) provides strong anti-SLAPP dismissal within 60 days with an automatic discovery stay and mandatory fees; Texas officially implemented UIDDA effective August 31, 2025 via Tex. R. Civ. P. 201.3 (replacing former slow letters-rogatory practice). Discovery uses tiered Discovery Control Plans (Rule 190), mandatory Initial Disclosures (Rule 194), 6-hour deposition caps (Rule 199.5(c)), a unique two-step privilege withholding/log process with a 10-day 'snap-back' clawback (Rule 193.3), and a strict intentionality requirement for spoliation instructions under Brookshire Bros. v. Aldridge.",
+      "keyStatutes": [
+        {
+          "citation": "Tex. Bus. & Com. Code § 17.505 & Tex. Civ. Prac. & Rem. Code § 38.002",
+          "rule": "Mandates a 60-day itemized pre-suit written notice for DTPA claims and 30-day pre-suit presentment to recover statutory attorney's fees on breach-of-contract claims."
+        },
+        {
+          "citation": "Tex. Civ. Prac. & Rem. Code Chapter 27 (TCPA)",
+          "rule": "Strong anti-SLAPP statute authorizing a 60-day motion to dismiss, automatic discovery stay, interlocutory appeal, and mandatory fees (subject to 2019 commercial/contract exemptions)."
+        },
+        {
+          "citation": "Tex. R. Civ. P. 190, 193.3, 194, 199.5(c) & 201.3",
+          "rule": "Imposes tiered discovery caps, mandatory 30-day initial disclosures, two-step privilege withholding/15-day log + 10-day snap-back (193.3), 6-hour deposition cap (199.5(c)), and UIDDA interstate subpoena domestication (Rule 201.3, eff. Aug. 31, 2025)."
+        },
+        {
+          "citation": "Tex. R. Civ. P. 176.3 & 176.6(d)",
+          "rule": "Caps nonparty subpoena travel at 150 miles (not 100) and allows written objections any time before compliance."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Brookshire Bros., Ltd. v. Aldridge",
+          "citation": "438 S.W.3d 9 (Tex. 2014)",
+          "holding": "Held that spoliation is exclusively a question for the trial judge and that an adverse-inference spoliation jury instruction is permitted ONLY for intentional destruction (or rare negligent loss causing irreparable inability to present a claim)."
+        },
+        {
+          "caseName": "In re Lipsky",
+          "citation": "460 S.W.3d 579 (Tex. 2015)",
+          "holding": "Clarified the TCPA 'clear and specific evidence' standard, holding that circumstantial evidence suffices to defeat an anti-SLAPP dismissal motion at the prima facie stage."
+        }
+      ],
+      "draftingTraps": [
+        "Sending a Texas DTPA demand letter with a 14-day or 30-day deadline instead of the mandatory 60-day itemized notice under Tex. Bus. & Com. Code § 17.505 triggers automatic abatement.",
+        "Using a 7-hour FRCP 30 cap in tpl-deposition-outline—Tex. R. Civ. P. 199.5(c) caps depositions at 6 hours per witness.",
+        "Producing a full privilege log upfront instead of using Texas's two-step Rule 193.3 withholding statement (full log is due only within 15 days after the requesting party demands one, and post-suit counsel communications are exempt under Rule 193.3(c)).",
+        "Assuming Texas is still a non-UIDDA state—Tex. R. Civ. P. 201.3 implemented UIDDA effective August 31, 2025, though nonparty geographic limits remain 150 miles under Rule 176.3."
+      ]
+    },
+    "UT": {
+      "summary": "Utah civil litigation under the Utah Rules of Civil Procedure (URCP) operates under a strict three-tier proportional discovery framework (URCP 26(c)(5)) that ties interrogatory, RFP, and total fact-deposition hour limits directly to the dollar amount in controversy (Tier 1 ≤$50k: 0 interrogatories, 5 RFPs, 3 total deposition hours!). Utah enacted the Uniform Public Expression Protection Act (UPEPA, Utah Code § 78B-25-101 et seq., eff. May 2023) providing strong anti-SLAPP dismissal, automatic discovery stay, and mandatory fees, and has adopted UIDDA (Utah Code §§ 78B-17-101 to -302). Utah rejects an independent spoliation tort (Hills v. United Service, Inc.), confining remedies to URCP 37 discovery sanctions.",
+      "keyStatutes": [
+        {
+          "citation": "URCP Rule 26(a) & 26(c)(5)",
+          "rule": "Mandates early initial disclosures and assigns cases to Tier 1, 2, or 3 discovery caps (Tier 1 allows ZERO interrogatories and only 3 total fact-deposition hours; Tier 2 allows 10 interrogatories and 15 hours)."
+        },
+        {
+          "citation": "Utah Code § 78B-25-101 et seq.",
+          "rule": "Utah UPEPA providing a 60-day special motion for expedited anti-SLAPP relief, automatic discovery stay, and mandatory attorney's fees."
+        },
+        {
+          "citation": "Utah Code §§ 78B-17-101 to -302 & URCP 45",
+          "rule": "Codifies Utah UIDDA and requires 14 days' prior notice to all parties before serving a nonparty document subpoena."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Hills v. United Service, Inc.",
+          "citation": "2010 UT 39, 232 P.3d 1049",
+          "holding": "Declined to recognize an independent civil tort for third-party spoliation of evidence, holding that spoliation remedies are confined to the Utah Rules of Civil Procedure."
+        }
+      ],
+      "draftingTraps": [
+        "Serving tpl-discovery-requests's interrogatories in a Utah Tier 1 case (claims ≤$50,000)—URCP 26(c)(5) allows ZERO interrogatories in Tier 1!",
+        "Planning a 7-hour deposition in a Utah Tier 1 case where total fact-deposition hours for the entire side are capped at 3 hours.",
+        "Overlooking Utah's UPEPA anti-SLAPP statute (§ 78B-25-101) when sending defamation C&D letters over public-interest commentary."
+      ]
+    },
+    "VT": {
+      "summary": "Vermont civil practice under the Vermont Rules of Civil Procedure (V.R.C.P.) generally uses a serve-before-file framework (V.R.C.P. 3), caps interrogatories at 25 (V.R.C.P. 33(a)), and has adopted UIDDA (V.R.C.P. 45(f)). Vermont's anti-SLAPP statute (12 V.S.A. § 1041) provides a 60-day special motion to strike, automatic discovery stay, and mandatory fees, though Felis v. Downs Rachlin Martin PLLC requires a genuine public-issue nexus. Crucially for IP C&D letters, Vermont pioneered the nation's first Bad Faith Assertions of Patent Infringement statute (9 V.S.A. §§ 4195–4199), exposing overreaching patent C&D senders to bond requirements, exemplary damages, and attorney's fees! Vermont rejects an independent spoliation tort, applying common-law adverse inferences.",
+      "keyStatutes": [
+        {
+          "citation": "9 V.S.A. §§ 4195–4199",
+          "rule": "Vermont Bad Faith Assertions of Patent Infringement Act authorizing targets of bad-faith patent C&D letters to sue for equitable relief, actual damages, attorney's fees, and exemplary damages."
+        },
+        {
+          "citation": "12 V.S.A. § 1041",
+          "rule": "Anti-SLAPP special motion to strike within 60 days for free speech or petitioning in connection with a public issue, with automatic discovery stay and mandatory fees."
+        },
+        {
+          "citation": "V.R.C.P. 26(b)(5), 33(a) & 45(f)",
+          "rule": "Requires specific privilege logs, caps interrogatories at 25, and implements UIDDA for interstate subpoena domestication."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Felis v. Downs Rachlin Martin PLLC",
+          "citation": "2015 VT 129, 200 Vt. 465, 133 A.3d 836",
+          "holding": "Held that Vermont's anti-SLAPP statute (12 V.S.A. § 1041) requires a genuine connection to a 'public issue' and does not apply to purely private litigation disputes."
+        },
+        {
+          "caseName": "Lavalette v. Noyes",
+          "citation": "124 Vt. 353, 205 A.2d 413 (1964)",
+          "holding": "Confirmed that Vermont handles spoliation via evidentiary presumptions/adverse inferences where a party with a preservation obligation destroys evidence, rather than a standalone tort."
+        }
+      ],
+      "draftingTraps": [
+        "Sending a vague, high-pressure patent C&D letter into Vermont without specific claim charts and infringement analysis violates 9 V.S.A. § 4197 and exposes the sender to a $250,000 bond and exemplary damages.",
+        "Assuming 12 V.S.A. § 1041 covers private contract/business litigation—Felis requires a genuine public-issue nexus.",
+        "Ignoring a served Vermont complaint lacking a docket number under V.R.C.P. 3's serve-before-file rule."
+      ]
+    },
+    "VA": {
+      "summary": "Virginia civil litigation under Title 8.01 of the Code of Virginia and Part 3/Part 4 of the Rules of the Supreme Court of Virginia is uniquely procedural: Virginia uses Demurrers (not Rule 12(b)(6) motions) and Pleas in Bar, prohibits using deposition transcripts to support summary judgment in most civil cases absent agreement (Va. Code § 8.01-420!), and caps interrogatories at 30 (Va. Sup. Ct. R. 4:8(g)). Virginia's anti-SLAPP statute (Va. Code § 8.01-223.2, expanded eff. July 1, 2025) grants substantive immunity and discretionary fees via plea in bar without an automatic discovery stay; Virginia has also adopted UIDDA (Va. Code §§ 8.01-412.8 to -412.15). Under Emerald Point, LLC v. Hawkins, Virginia prohibits spoliation adverse-inference instructions absent bad-faith or intentional destruction.",
+      "keyStatutes": [
+        {
+          "citation": "Va. Code § 8.01-420",
+          "rule": "Strictly limits the use of discovery depositions as a basis for summary judgment in Virginia state courts unless all parties agree (with narrow B2B commercial exceptions for claims ≥$50,000)."
+        },
+        {
+          "citation": "Va. Code § 8.01-223.2 (amended eff. July 1, 2025)",
+          "rule": "Grants substantive anti-SLAPP tort immunity and discretionary attorney's fees for protected statements on matters of public concern, raised via plea in bar."
+        },
+        {
+          "citation": "Va. Sup. Ct. R. 4:1(b)(6), 4:8(g), 4:9A & Va. Code §§ 8.01-412.8 to -412.15",
+          "rule": "Requires specific privilege logs, caps interrogatories at 30, governs nonparty subpoenas duces tecum, and codifies Virginia UIDDA."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Emerald Point, LLC v. Hawkins",
+          "citation": "294 Va. 544, 808 S.E.2d 384 (2017)",
+          "holding": "Held that a Virginia trial court may NOT give an adverse-inference spoliation jury instruction absent proof of bad-faith or intentional/willful destruction of evidence."
+        }
+      ],
+      "draftingTraps": [
+        "Drafting a Virginia state-court summary judgment brief (tpl-motion-brief) relying on deposition transcripts without verifying Va. Code § 8.01-420's severe statutory restriction on deposition-based MSJs!",
+        "Using federal 'Motion to Dismiss' terminology in Virginia Circuit Court instead of a Demurrer (Va. Code § 8.01-273) or Plea in Bar.",
+        "Assuming negligent ESI loss warrants an adverse-inference instruction in Virginia—Emerald Point requires intentional/bad-faith destruction."
+      ]
+    },
+    "WA": {
+      "summary": "Washington civil practice under the Washington Superior Court Civil Rules (CR) retains notice pleading (explicitly rejecting Twombly/Iqbal in McCurry v. Chevy Chase Bank), allows 'hip-pocket' service (CR 3(a)), and has no statewide interrogatory cap in CR 33 (local county rules typically cap at 25–40). Washington was the first state to enact the Uniform Public Expression Protection Act (UPEPA, RCW 4.105), which uniquely requires 14 days' prior written notice before filing a 60-day special motion to dismiss and mandates attorney's fees and an automatic stay; Washington has also adopted UIDDA (RCW Ch. 5.51). Washington is an all-party recording consent state (RCW 9.73.030) and evaluates spoliation under Henderson v. Tyrrell's two-factor relevance-and-culpability test.",
+      "keyStatutes": [
+        {
+          "citation": "RCW Chapter 4.105",
+          "rule": "Washington UPEPA requiring 14 days' prior written notice before filing a 60-day special motion for expedited anti-SLAPP relief, triggering an automatic stay and mandatory fees."
+        },
+        {
+          "citation": "RCW Chapter 5.51 & Wash. CR 26(b)(5), 45(c)(2)(B)",
+          "rule": "Codifies Washington UIDDA, requires specific privilege logs, and gives nonparties 14 days to serve written subpoena objections."
+        },
+        {
+          "citation": "RCW 9.73.030 & RCW 19.350",
+          "rule": "Enforces strict all-party recording consent (§ 9.73.030) and prohibits bad-faith assertions of patent infringement in C&D letters (Ch. 19.350)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "McCurry v. Chevy Chase Bank, FSB",
+          "citation": "169 Wn.2d 96, 233 P.3d 861 (2010)",
+          "holding": "Explicitly rejected the federal Twombly/Iqbal plausibility pleading standard, preserving Washington's traditional CR 12(b)(6) 'any hypothetical set of facts' notice-pleading standard."
+        },
+        {
+          "caseName": "Henderson v. Tyrrell",
+          "citation": "80 Wn. App. 592, 910 P.2d 522 (1996)",
+          "holding": "Established Washington's two-factor spoliation framework weighing (1) the potential importance or relevance of the missing evidence and (2) the culpability or fault of the offending party."
+        }
+      ],
+      "draftingTraps": [
+        "Citing Twombly/Iqbal plausibility standards in a Washington state-court CR 12(b)(6) motion brief (tpl-motion-brief)—the Washington Supreme Court explicitly rejected them in McCurry.",
+        "Filing a Washington UPEPA anti-SLAPP motion without giving the mandatory 14-day pre-filing written notice required by RCW 4.105.020(1).",
+        "Overlooking Washington's all-party recording consent law (RCW 9.73.030) and bad-faith patent C&D statute (RCW 19.350)."
+      ]
+    },
+    "WV": {
+      "summary": "West Virginia significantly modernized its Rules of Civil Procedure effective January 1, 2025 (increasing the answer deadline to 30 days, adopting federal-style proportionality, and capping interrogatories at 40 under W. Va. R. Civ. P. 33). Critically, the West Virginia Consumer Credit and Protection Act requires a mandatory 20-day certified-mail pre-suit cure notice before filing a private consumer claim (W. Va. Code § 46A-6-106(c)). West Virginia has NO general anti-SLAPP statute, has adopted UIDDA (W. Va. R. Civ. P. 45 / W. Va. Code § 56-12-1 et seq.), and—while rejecting negligent first-party spoliation as a tort—recognizes independent torts for intentional spoliation and negligent third-party spoliation under Hannah v. Heeter.",
+      "keyStatutes": [
+        {
+          "citation": "W. Va. Code § 46A-6-106(c)",
+          "rule": "Mandates a 20-day written pre-suit notice by certified mail, return receipt requested, giving the seller/lessor an opportunity to make a cure offer before filing a private WVCCPA suit."
+        },
+        {
+          "citation": "W. Va. R. Civ. P. 26(b)(5), 33 & 45 (amended eff. Jan. 1, 2025)",
+          "rule": "Requires specific privilege logs, caps interrogatories at 40, and governs modernized nonparty subpoena procedures."
+        },
+        {
+          "citation": "W. Va. Code §§ 56-12-1 to 56-12-8",
+          "rule": "West Virginia UIDDA governing streamlined domestication of out-of-state subpoenas."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Hannah v. Heeter",
+          "citation": "213 W. Va. 704, 584 S.E.2d 560 (2003)",
+          "holding": "Held that while West Virginia rejects negligent first-party spoliation as a tort, it recognizes standalone tort claims for intentional spoliation (first- or third-party) and negligent third-party spoliation."
+        }
+      ],
+      "draftingTraps": [
+        "Filing a West Virginia WVCCPA consumer lawsuit without first serving the mandatory 20-day certified-mail cure notice under W. Va. Code § 46A-6-106(c).",
+        "Underestimating spoliation tort exposure in West Virginia—under Hannah v. Heeter, both intentional spoliation and negligent third-party spoliation are actionable standalone torts.",
+        "Relying on pre-2025 West Virginia civil procedure deadlines instead of the Jan. 1, 2025 amended Rules (30-day answer, updated Rule 26/33/34 proportionality)."
+      ]
+    },
+    "WI": {
+      "summary": "Wisconsin civil practice under Wis. Stat. Chapters 801–847 imposes a 25-interrogatory cap (Wis. Stat. § 804.08(1)(am)), a 5-year/10-deposition-limit/7-hour proportionality framework (enacted via 2017 Wis. Act 235), and NO general anti-SLAPP statute. Wisconsin has adopted UIDDA (Wis. Stat. § 887.24) and requires no general pre-suit demand under Wis. Stat. § 100.18 (DTPA), though municipal tort claims require a 120-day written notice (§ 893.80). In American Family Mut. Ins. Co. v. Golke, the Wisconsin Supreme Court established a practical safe harbor: a party satisfies its preservation duty and avoids spoliation sanctions by giving reasonable notice and an opportunity to inspect before discarding physical evidence.",
+      "keyStatutes": [
+        {
+          "citation": "Wis. Stat. §§ 804.01(2)(e), 804.08(1)(am) & 805.07",
+          "rule": "Requires specific privilege logs, caps interrogatories at 25, limits document production to a 5-year lookback (absent good cause), and governs nonparty subpoenas."
+        },
+        {
+          "citation": "Wis. Stat. § 887.24",
+          "rule": "Wisconsin UIDDA governing streamlined domestication of out-of-state subpoenas."
+        },
+        {
+          "citation": "Wis. Stat. § 893.80(1d)",
+          "rule": "Requires a 120-day notice of circumstances and itemized notice of claim before suing Wisconsin governmental bodies."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "American Family Mutual Insurance Co. v. Golke",
+          "citation": "2009 WI 81, 319 Wis. 2d 397, 768 N.W.2d 729",
+          "holding": "Held that a party satisfies its duty to preserve physical evidence and avoids spoliation sanctions by providing opposing parties reasonable notice and a meaningful opportunity to inspect before disposal."
+        }
+      ],
+      "draftingTraps": [
+        "Requesting more than 5 years of documents in a Wisconsin RFP set without showing good cause—Wis. Stat. § 804.09(2)(a)3 presumptively limits requests for production to a 5-year lookback period.",
+        "Failing to use the Golke notice-and-inspection safe harbor before disposing of bulky or perishable physical evidence in Wisconsin.",
+        "Missing the 120-day notice of claim under Wis. Stat. § 893.80 for claims against Wisconsin municipalities or state agencies."
+      ]
+    },
+    "WY": {
+      "summary": "Wyoming civil litigation under the Wyoming Rules of Civil Procedure (W.R.C.P.) closely tracks the modern FRCP (25-interrogatory limit under Rule 33, mandatory Rule 26(a)(1) initial disclosures, and 7-hour depositions), has NO anti-SLAPP statute, and has adopted UIDDA (Wyo. Stat. §§ 1-12-115 to 1-12-121 / W.R.C.P. 28(c)). Crucially, the Wyoming Consumer Protection Act (Wyo. Stat. § 40-12-109) bars a private action unless the consumer gives written notice of the alleged uncured unlawful deceptive trade practice within the earlier of 1 year after initial discovery or 2 years after the transaction! Wyoming rejects an independent spoliation tort, confining remedies to evidentiary inferences and W.R.C.P. 37 discovery sanctions (Abraham v. Great Western Energy, LLC).",
+      "keyStatutes": [
+        {
+          "citation": "Wyo. Stat. § 40-12-109",
+          "rule": "Requires consumers to give written notice of an alleged uncured deceptive trade practice within 1 year of discovery (and within 2 years of the transaction) as a strict prerequisite to a private WCPA suit."
+        },
+        {
+          "citation": "Wyo. Stat. §§ 1-12-115 to 1-12-121 & W.R.C.P. 28(c)",
+          "rule": "Wyoming UIDDA governing streamlined domestication of out-of-state subpoenas through the Wyoming district court clerk."
+        },
+        {
+          "citation": "W.R.C.P. 26(a)(1), 26(b)(5), 33(a) & 45(c)(2)(B)",
+          "rule": "Mandates initial disclosures, requires specific privilege logs, caps interrogatories at 25, and gives nonparties 14 days to serve written subpoena objections."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Abraham v. Great Western Energy, LLC",
+          "citation": "2004 WY 145, 101 P.3d 446",
+          "holding": "Confirmed that Wyoming addresses spoliation of evidence through discovery sanctions and adverse evidentiary inferences under W.R.C.P. 37 rather than an independent civil tort."
+        }
+      ],
+      "draftingTraps": [
+        "Filing a private Wyoming Consumer Protection Act suit without proving timely written pre-suit notice under Wyo. Stat. § 40-12-109 (within 1 year of discovery / 2 years of transaction) bars the claim entirely.",
+        "Failing to serve mandatory W.R.C.P. 26(a)(1) initial disclosures within 30 days after the Rule 26(f) conference.",
+        "Missing the strict 2-year itemized Notice of Claim requirement under the Wyoming Governmental Claims Act (Wyo. Stat. § 1-39-113) for public-entity demands."
+      ]
+    }
+  },
+  "templateSpotlights": {
+    "tpl-demand-letter": {
+      "MA": {
+        "summary": "For Massachusetts consumer claims under M.G.L. c. 93A, § 9, a formal written demand letter sent at least 30 days before filing is a mandatory statutory prerequisite—and the key to unlocking double or treble damages plus mandatory attorney's fees if the business fails to tender a reasonable written settlement offer within 30 days. Note that B2B claims under § 11 do NOT require a 30-day demand letter.",
+        "keyStatutes": [
+          {
+            "citation": "M.G.L. c. 93A, § 9(3)",
+            "rule": "Mandates a 30-day pre-suit written demand identifying the claimant and reasonably describing the unfair/deceptive act and injury suffered."
+          },
+          {
+            "citation": "M.G.L. c. 93A, § 11",
+            "rule": "Governs business-to-business unfair trade practice claims and imposes no mandatory 30-day pre-suit demand prerequisite."
+          }
+        ],
+        "draftingTraps": [
+          "Stamping 'FRE 408 / INADMISSIBLE' without carving out statutory notice—a 93A § 9 demand letter must be pleaded and proved at trial to establish compliance and multiple-damage entitlement.",
+          "Giving a 10-day or 14-day response deadline instead of the full 30 calendar days required by M.G.L. c. 93A, § 9(3)."
+        ]
+      },
+      "CA": {
+        "summary": "California's Consumers Legal Remedies Act (CLRA, Cal. Civ. Code § 1782) strictly mandates a 30-day pre-suit notice delivered by certified or registered mail, return receipt requested, before suing for damages. Simultaneously, under Flatley v. Mauro (39 Cal. 4th 299 (2006)), threatening criminal or regulatory reporting in a California demand letter strips away both Cal. Civ. Code § 47(b) litigation privilege and CCP § 425.16 anti-SLAPP protection.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code § 1782(a)",
+            "rule": "Requires 30-day pre-suit notice by certified or registered mail, return receipt requested, identifying the specific § 1770 violation and demanding correction/rectification."
+          },
+          {
+            "citation": "Cal. Civ. Code § 47(b)",
+            "rule": "Grants absolute litigation privilege to good-faith pre-litigation demand letters seriously contemplating litigation, except when the letter constitutes criminal extortion (Flatley v. Mauro)."
+          }
+        ],
+        "draftingTraps": [
+          "Sending a CLRA demand by email or regular mail alone—Cal. Civ. Code § 1782(a) strictly requires certified or registered mail, return receipt requested.",
+          "Threatening to report the recipient to prosecutors, the IRS, or licensing boards forfeits § 47(b) privilege and invites an extortion counterclaim under Flatley v. Mauro."
+        ]
+      },
+      "TX": {
+        "summary": "Texas requires a mandatory 60-day pre-suit written notice under the Deceptive Trade Practices Act (Tex. Bus. & Com. Code § 17.505) itemizing economic damages, mental anguish, and attorney's fees, and requires 30-day presentment under CPRC § 38.002 to recover statutory attorney's fees on breach-of-contract claims. Failure to send a compliant 60-day DTPA notice triggers automatic abatement.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Bus. & Com. Code § 17.505(a)",
+            "rule": "Requires 60 days' advance written notice detailing the specific complaint and exact amounts of economic damages, mental anguish, and attorney's fees."
+          },
+          {
+            "citation": "Tex. Civ. Prac. & Rem. Code § 38.002",
+            "rule": "Requires pre-suit presentment of a contract claim and non-payment within 30 days to recover statutory attorney's fees."
+          }
+        ],
+        "draftingTraps": [
+          "Using tpl-demand-letter's default 14-day deadline for a Texas DTPA claim—§ 17.505 mandates 60 days and separate itemization of economic damages, mental anguish, and attorney's fees.",
+          "Failing to present a breach-of-contract demand at least 30 days before trial forfeits CPRC § 38.001 attorney's fees."
+        ]
+      },
+      "GA": {
+        "summary": "Under the Georgia Fair Business Practices Act (O.C.G.A. § 10-1-399(b)), a claimant must deliver a written demand for relief at least 30 days before filing a private suit, identifying the claimant and reasonably describing the unfair or deceptive act and injury. A timely, reasonable tender of settlement within 30 days caps recovery and blocks treble damages.",
+        "keyStatutes": [
+          {
+            "citation": "O.C.G.A. § 10-1-399(b)",
+            "rule": "Mandates a 30-day written pre-suit demand for private FBPA claims (waived only if the defendant has no place of business or assets in Georgia)."
+          }
+        ],
+        "draftingTraps": [
+          "Omitting the 30-day FBPA demand letter is a fatal defect requiring dismissal of private Georgia FBPA claims.",
+          "Failing to describe the consumer-marketplace impact—Georgia courts limit FBPA claims to acts impacting the consuming public rather than isolated private contract disputes."
+        ]
+      },
+      "FL": {
+        "summary": "Florida imposes multiple strict, claim-specific pre-suit written demand prerequisites that supersede generic demand-letter deadlines: 30 days for civil theft treble damages (Fla. Stat. § 772.11), 5 days for defamation against media defendants (§ 770.01), 30 days for motor-vehicle dealer FDUTPA claims (§ 501.98), and 90 days for medical negligence (§ 766.106).",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. § 772.11(1)",
+            "rule": "Requires a 30-day written demand for $200 or treble damages before filing a Florida civil theft claim; payment within 30 days releases the claim."
+          },
+          {
+            "citation": "Fla. Stat. § 770.01",
+            "rule": "Requires 5 days' written notice specifying the allegedly defamatory statements before suing a newspaper, periodical, or broadcast medium."
+          }
+        ],
+        "draftingTraps": [
+          "Demanding treble damages for civil theft without citing Fla. Stat. § 772.11 and giving the full 30-day statutory payment window.",
+          "Serving a defamation demand on a Florida publisher or broadcaster without satisfying § 770.01's 5-day notice prerequisite."
+        ]
+      }
+    },
+    "tpl-cease-desist": {
+      "CA": {
+        "summary": "Sending a Cease & Desist letter over online reviews, commentary, or public statements in California carries acute anti-SLAPP exposure under CCP § 425.16 if followed by litigation: a prevailing defendant recovers mandatory attorney's fees, discovery stays immediately, and denials are immediately appealable. For defamation against media, Cal. Civ. Code § 48a also requires a 20-day retraction demand to preserve general and exemplary damages.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Code Civ. Proc. § 425.16",
+            "rule": "Authorizes an expedited anti-SLAPP motion to strike claims arising from speech or petitioning on public issues, with an automatic discovery stay and mandatory prevailing-defendant fees."
+          },
+          {
+            "citation": "Cal. Civ. Code § 48a",
+            "rule": "Limits defamation plaintiffs against daily/weekly news publications or broadcasters to special damages unless a written correction demand is served within 20 days of knowledge."
+          }
+        ],
+        "draftingTraps": [
+          "Threatening defamation or interference litigation over Yelp/Google reviews without vetting CCP § 425.16—losing an anti-SLAPP motion results in mandatory fee-shifting.",
+          "Sending a C&D to a competitor's customers without a good-faith intent to sue can forfeit § 47(b) litigation privilege and trigger a tortious-interference counterclaim."
+        ]
+      },
+      "TX": {
+        "summary": "Texas's Citizens Participation Act (TCPA, Tex. Civ. Prac. & Rem. Code Ch. 27) exposes aggressive defamation, business-disparagement, and tortious-interference C&D campaigns to a 60-day expedited dismissal motion, automatic discovery stay, and mandatory fee-shifting if suit is filed over public-concern expression. For defamation, the Texas Defamation Mitigation Act (CPRC § 73.055) also requires a timely written request for correction, clarification, or retraction.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Civ. Prac. & Rem. Code Chapter 27 (TCPA)",
+            "rule": "Provides a 60-day motion to dismiss, automatic discovery stay, and mandatory fees for claims based on or in response to free speech, petition, or association rights."
+          },
+          {
+            "citation": "Tex. Civ. Prac. & Rem. Code § 73.055",
+            "rule": "Defamation Mitigation Act requiring a timely written request for correction/retraction (within the limitations period, and within 90 days to preserve exemplary damages)."
+          }
+        ],
+        "draftingTraps": [
+          "Omiting a Texas Defamation Mitigation Act (§ 73.055) correction/retraction request in a defamation C&D forfeits exemplary damages and exposes the suit to abatement.",
+          "Sending bad-faith patent infringement C&Ds into Texas violates Tex. Bus. & Com. Code § 17.952 (enforced by the Texas Attorney General)."
+        ]
+      },
+      "NY": {
+        "summary": "New York's 2020 anti-SLAPP overhaul (Civil Rights Law §§ 70-a and 76-a, paired with CPLR 3211(g)) dramatically raised the stakes for defamation and speech-targeting C&D letters: if litigation ensues over any communication on an issue of 'public interest' (broadly defined), discovery is automatically stayed, the plaintiff must prove actual malice by clear and convincing evidence, and fee-shifting is MANDATORY upon dismissal.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Civil Rights Law §§ 70-a & 76-a",
+            "rule": "Broadly protects communications on issues of public interest, requires clear-and-convincing proof of actual malice, and mandates attorney's fees for prevailing anti-SLAPP defendants."
+          },
+          {
+            "citation": "N.Y. CPLR 3211(g)",
+            "rule": "Automatically stays all discovery upon filing an anti-SLAPP motion to dismiss and requires the plaintiff to show a 'substantial basis in law.'"
+          }
+        ],
+        "draftingTraps": [
+          "Treating a negative consumer review or industry critique as a purely private dispute—NY courts construe 'public interest' under CRL § 76-a broadly, triggering mandatory fee-shifting.",
+          "Overstating IP rights in a C&D letter sent to NY platforms/retailers without verifiable registration details, inviting declaratory-judgment and tortious-interference counterclaims."
+        ]
+      }
+    },
+    "tpl-subpoena-objection": {
+      "TX": {
+        "summary": "Texas officially adopted UIDDA effective August 31, 2025 via Tex. R. Civ. P. 201.3 (replacing former slow letters-rogatory practice), but Texas nonparty subpoena rules still diverge sharply from FRCP 45: Rule 176.3(a) sets a 150-mile geographic limit (not 100), and Rule 176.6(d) permits serving written objections any time before the time specified for compliance (no fixed 14-day cutoff).",
+        "keyStatutes": [
+          {
+            "citation": "Tex. R. Civ. P. 201.3 (eff. Aug. 31, 2025)",
+            "rule": "Implements UIDDA in Texas, allowing foreign state subpoenas to be domesticated via the Texas district clerk."
+          },
+          {
+            "citation": "Tex. R. Civ. P. 176.3(a) & 176.6(d)",
+            "rule": "Caps nonparty compliance travel at 150 miles from the county of residence/service and allows written objections before the specified compliance time."
+          }
+        ],
+        "draftingTraps": [
+          "Citing FRCP 45's 100-mile limit in a Texas state-court subpoena objection instead of Rule 176.3's 150-mile limit.",
+          "Failing to verify whether an out-of-state subpoena was properly domesticated under Tex. R. Civ. P. 201.3 (effective Aug. 31, 2025)—an undomesticated foreign subpoena is void in Texas."
+        ]
+      },
+      "MA": {
+        "summary": "Massachusetts is one of the few remaining NON-UIDDA states! An out-of-state state-court subpoena served directly on a Massachusetts nonparty—or stamped via a generic UIDDA clerk form—is legally unenforceable; the issuing party must obtain a Massachusetts Superior Court order or out-of-state commission under M.G.L. c. 223A, § 11. For valid Massachusetts state subpoenas, Mass. R. Civ. P. 45(d)(1) gives only 10 days (not 14) to serve written objections.",
+        "keyStatutes": [
+          {
+            "citation": "M.G.L. c. 223A, § 11",
+            "rule": "Non-UIDDA statute requiring a Massachusetts Superior Court application/order (or foreign commission) to compel nonparty testimony or documents for an out-of-state action."
+          },
+          {
+            "citation": "Mass. R. Civ. P. 45(d)(1)",
+            "rule": "Requires written objections to a subpoena commanding document production within 10 days after service (or before compliance if earlier)."
+          }
+        ],
+        "draftingTraps": [
+          "Missing the 10-day objection deadline in Mass. R. Civ. P. 45(d)(1) by relying on tpl-subpoena-objection's 14-day FRCP 45 timeline.",
+          "Complying with an undomesticated out-of-state subpoena without raising M.G.L. c. 223A, § 11 invalidity—which can waive confidentiality protections."
+        ]
+      },
+      "NH": {
+        "summary": "New Hampshire has NOT adopted UIDDA. An out-of-state state-court subpoena has zero legal force in New Hampshire unless domesticated through a formal commission, letters rogatory, or New Hampshire Superior Court order under N.H. RSA 517:18. Nonparties receiving an undomesticated foreign subpoena should promptly object on lack of jurisdiction and improper domestication.",
+        "keyStatutes": [
+          {
+            "citation": "N.H. RSA 517:18",
+            "rule": "Non-UIDDA statute requiring a formal foreign commission, letters rogatory, or New Hampshire court order to compel discovery from a New Hampshire nonparty."
+          },
+          {
+            "citation": "N.H. Super. Ct. R. 26",
+            "rule": "Governs discovery scope, protective orders, and motions to quash or modify burdensome nonparty subpoenas."
+          }
+        ],
+        "draftingTraps": [
+          "Assuming UIDDA applies in New Hampshire—New Hampshire remains a non-UIDDA holdout where clerk-only foreign domestication is invalid.",
+          "Failing to seek a protective order or cost-shifting when a foreign litigant attempts informal document demands disguised as a subpoena."
+        ]
+      },
+      "MO": {
+        "summary": "Missouri has NOT adopted UIDDA. To compel documents or testimony from a Missouri nonparty for an out-of-state state-court action, the issuing party must obtain a formal commission or order under Mo. Sup. Ct. R. 57.08 and RSMo § 492.270. For properly issued Missouri subpoenas, Mo. Sup. Ct. R. 57.09(c) requires written objections within 10 days after service (not 14).",
+        "keyStatutes": [
+          {
+            "citation": "Mo. Sup. Ct. R. 57.08 & RSMo § 492.270",
+            "rule": "Non-UIDDA interstate discovery procedure requiring a foreign commission or Missouri circuit court order to compel nonparty testimony or records."
+          },
+          {
+            "citation": "Mo. Sup. Ct. R. 57.09(c)",
+            "rule": "Requires written objections to a document subpoena within 10 days after service (or before compliance if earlier)."
+          }
+        ],
+        "draftingTraps": [
+          "Using FRCP 45's 14-day objection deadline in Missouri state court instead of Mo. Sup. Ct. R. 57.09(c)'s 10-day cutoff.",
+          "Overlooking non-UIDDA domestication defects when an out-of-state party mails a foreign state subpoena directly to a Missouri business."
+        ]
+      },
+      "WY": {
+        "summary": "Wyoming has adopted UIDDA (Wyo. Stat. §§ 1-12-115 to 1-12-121 / W.R.C.P. 28(c)), requiring an out-of-state subpoena to be submitted to the clerk of the Wyoming district court in the county where discovery is sought before a valid Wyoming subpoena issues. Once properly domesticated, W.R.C.P. 45(c)(2)(B) mirrors FRCP 45's 14-day written objection window and undue-burden/cost-shifting protections.",
+        "keyStatutes": [
+          {
+            "citation": "Wyo. Stat. §§ 1-12-115 to 1-12-121",
+            "rule": "Wyoming UIDDA requiring clerk-issued domestication in the Wyoming county where discovery is sought before an out-of-state subpoena is enforceable."
+          },
+          {
+            "citation": "W.R.C.P. 45(c)(2)(B)",
+            "rule": "Requires written objections within 14 days after service (or before compliance) and mandates protection of nonparties from undue burden or expense."
+          }
+        ],
+        "draftingTraps": [
+          "Treating a raw out-of-state subpoena as valid in Wyoming without confirming it was re-issued by the local Wyoming district court clerk under Wyo. Stat. § 1-12-117.",
+          "Failing to note Wyoming's 100-mile compliance limit under W.R.C.P. 45(c)(3)(A)(ii) in rural counties where travel distances are substantial."
+        ]
+      }
+    },
+    "tpl-privilege-log": {
+      "IL": {
+        "summary": "Illinois is the premier state trap for corporate privilege logs: under Consolidation Coal Co. v. Bucyrus-Erie Co. (89 Ill. 2d 103 (1982)), Illinois rejects the federal Upjohn test and limits corporate attorney-client privilege strictly to the 'control group' (top management and advisors whose input forms the actual basis of final corporate decisions). Every Illinois privilege log entry must substantiate each employee's control-group status in the Author/Recipient role column.",
+        "keyStatutes": [
+          {
+            "citation": "Ill. Sup. Ct. R. 201(n)",
+            "rule": "Requires express privilege claims supported by a description of the nature of withheld documents sufficient to enable the demanding party to evaluate the claim."
+          }
+        ],
+        "draftingTraps": [
+          "Logging routine emails between in-house counsel and mid-level managers/engineers as privileged in Illinois—outside the Consolidation Coal 'control group,' those communications are discoverable.",
+          "Omitting specific decision-making authority titles from the 'Author (Name & Role*)' column of tpl-privilege-log."
+        ]
+      },
+      "CA": {
+        "summary": "Under Cal. Code Civ. Proc. § 2031.240(c)(1), a party objecting to document production on privilege grounds must provide 'sufficient factual information for other parties to evaluate the merits of that claim, including, if necessary, a privilege log.' Under Costco Wholesale Corp. v. Superior Court (47 Cal. 4th 725 (2009)), privilege turns on the dominant purpose of the relationship, and under Catalina Island Yacht Club v. Superior Court (242 Cal. App. 4th 1116 (2015)), a deficient log does not automatically waive privilege—though courts impose monetary sanctions and compel supplemental logs.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Code Civ. Proc. § 2031.240(c)(1)",
+            "rule": "Requires sufficient factual information (typically a privilege log) enabling evaluation of each withheld document's privilege basis."
+          },
+          {
+            "citation": "Cal. Evid. Code § 915 & § 954",
+            "rule": "Codifies California's attorney-client privilege and generally bars trial courts from demanding in camera review of purportedly privileged documents to rule on privilege (Costco)."
+          }
+        ],
+        "draftingTraps": [
+          "Serving boilerplate privilege objections without accompanying factual information or a privilege log violates CCP § 2031.240(c)(1) and invites monetary sanctions.",
+          "Voluntarily submitting privileged documents for in camera review in California—Cal. Evid. Code § 915 and Costco prohibit compelled in camera disclosure of attorney-client communications."
+        ]
+      },
+      "NY": {
+        "summary": "In New York Supreme Court Commercial Division cases, Commercial Division Rule 11-b (22 NYCRR 202.70) establishes an explicit preference for CATEGORICAL privilege logs rather than document-by-document logs, accompanied by a certification from a responsible attorney. Additionally, under Ambac Assurance Corp. v. Countrywide Home Loans (27 N.Y.3d 616 (2016)), common-interest privilege entries fail unless litigation was pending or reasonably anticipated at the time of communication.",
+        "keyStatutes": [
+          {
+            "citation": "22 NYCRR 202.70, Commercial Div. Rule 11-b",
+            "rule": "Expressly prefers categorical privilege logs over document-by-document logs and requires a responsible-attorney certification."
+          },
+          {
+            "citation": "N.Y. CPLR 3122(b)",
+            "rule": "Requires a notice stating the legal ground for withholding, document type, general subject matter, date, and other information sufficient to identify the document."
+          }
+        ],
+        "draftingTraps": [
+          "Spending tens of thousands of dollars building a document-by-document log in NY Commercial Division without first meeting and conferring on a categorical log under Rule 11-b.",
+          "Claiming 'Common Interest Privilege' on pre-closing M&A deal emails in New York—Ambac strictly requires pending or reasonably anticipated litigation."
+        ]
+      },
+      "TX": {
+        "summary": "Texas uses a unique two-step privilege procedure under Tex. R. Civ. P. 193.3: a responding party first serves a brief 'withholding statement' identifying that privileged material was withheld, and only prepares a detailed privilege log within 15 days AFTER the requesting party specifically requests it! Furthermore, Rule 193.3(c) completely exempts post-litigation communications with trial counsel from logging, and Rule 193.3(d) provides a 10-day 'snap-back' clawback for inadvertent production.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. R. Civ. P. 193.3(a)–(c)",
+            "rule": "Establishes Texas's two-step withholding statement and 15-day privilege-log-on-request procedure, while exempting post-litigation communications with trial counsel."
+          },
+          {
+            "citation": "Tex. R. Civ. P. 193.3(d)",
+            "rule": "Texas 'snap-back' rule allowing a party to claw back inadvertently produced privileged documents without waiver by notifying the recipient within 10 days of actual discovery."
+          }
+        ],
+        "draftingTraps": [
+          "Unnecessarily logging post-suit emails with trial counsel in Texas—Tex. R. Civ. P. 193.3(c) expressly exempts them.",
+          "Missing the strict 10-day 'snap-back' notice deadline under Rule 193.3(d) after discovering inadvertent privilege production."
+        ]
+      }
+    },
+    "tpl-litigation-hold": {
+      "NY": {
+        "summary": "New York's spoliation standard is far stricter than FRCP 37(e): under Pegasus Aviation I, Inc. v. Varig Logistica S.A. (26 N.Y.3d 543 (2015)), ordinary NEGLIGENT failure to issue a litigation hold or suspend auto-deletion can result in an adverse-inference sanction if the moving party shows the lost ESI was relevant—and gross negligence triggers an automatic presumption of relevance.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. CPLR 3126",
+            "rule": "Authorizes severe discovery and spoliation sanctions—including adverse inferences, issue preclusion, and striking pleadings—for failure to preserve or disclose evidence."
+          }
+        ],
+        "draftingTraps": [
+          "Assuming FRCP 37(e)'s 'intent to deprive' safe harbor shields negligent auto-delete losses in New York state court—Pegasus Aviation allows adverse-inference sanctions for ordinary negligence."
+        ]
+      },
+      "TX": {
+        "summary": "Under Brookshire Bros., Ltd. v. Aldridge (438 S.W.3d 9 (Tex. 2014)), Texas sharply restricts spoliation jury instructions to intentional destruction (or rare negligent loss causing irreparable inability to present a claim), and requires the trial judge—not the jury—to adjudicate spoliation.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. R. Civ. P. 215.2",
+            "rule": "Authorizes proportional discovery and spoliation sanctions tailored directly to the prejudice caused."
+          }
+        ],
+        "draftingTraps": [
+          "Delaying suspension of video-surveillance or messaging auto-overwrite policies after receiving a demand letter—even under Brookshire Bros., willful continuation of auto-deletion after notice can establish intentionality."
+        ]
+      },
+      "CA": {
+        "summary": "California rejects an independent first-party spoliation tort (Cedars-Sinai Medical Center v. Superior Court, 18 Cal. 4th 1 (1998)), but authorizes devastating CCP § 2023.030 issue, evidentiary, and terminating sanctions plus CACI 204 willful-suppression instructions—and requires employer reimbursement under Cal. Labor Code § 2802 if BYOD personal devices are imaged.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Code Civ. Proc. § 2023.030",
+            "rule": "Authorizes monetary, issue, evidence, and terminating sanctions for misuse of the discovery process, including ESI spoliation."
+          }
+        ],
+        "draftingTraps": [
+          "Instructing California employees to preserve/surrender personal BYOD phones without addressing California privacy protections and Labor Code § 2802 expense reimbursement."
+        ]
+      }
+    },
+    "tpl-discovery-requests": {
+      "CA": {
+        "summary": "Using FRCP 33/34 boilerplate in California Superior Court triggers immediate statutory objections: CCP § 2030.030 allows 35 specially prepared interrogatories (plus unlimited Judicial Council Form Interrogatories), and CCP § 2030.060(d) EXPRESSLY PROHIBITS prefatory definitions or instructions in specially prepared interrogatories!",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Code Civ. Proc. §§ 2030.030 & 2030.060(d)",
+            "rule": "Caps specially prepared interrogatories at 35 (without a Declaration for Additional Discovery) and forbids any preface or instruction/definitions block."
+          }
+        ],
+        "draftingTraps": [
+          "Keeping tpl-discovery-requests's 'DEFINITIONS & ESI INSTRUCTIONS' block in California specially prepared interrogatories violates CCP § 2030.060(d); each special interrogatory must be 'full and complete in and of itself.'"
+        ]
+      },
+      "NY": {
+        "summary": "In New York Supreme Court, CPLR 3130(1) prohibits serving BOTH written interrogatories AND conducting a deposition of the same party in personal injury, property damage, or wrongful death negligence actions, and CPLR 3122(a) sets a 20-day (not 30-day) deadline to serve objections to document demands.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. CPLR 3130(1) & 22 NYCRR 202.20",
+            "rule": "Bars combining interrogatories with depositions of the same party in negligence actions and caps interrogatories at 25 in Supreme Court."
+          },
+          {
+            "citation": "N.Y. CPLR 3122(a)",
+            "rule": "Requires written objections to document production demands within 20 days of service."
+          }
+        ],
+        "draftingTraps": [
+          "Serving tpl-discovery-requests's interrogatories in a New York negligence case inadvertently forfeits the right to depose the opposing party (or vice versa) under CPLR 3130(1)."
+        ]
+      }
+    }
+  }
+}

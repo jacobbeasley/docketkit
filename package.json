@@ -19,6 +19,7 @@
     "test:watch": "vitest",
     "sync:rules": "node scripts/sync-federal-rules.mjs",
     "sync:templates": "node scripts/sync-templates-clauses.mjs",
+    "sync:contract-notes": "node scripts/build-state-contract-notes.mjs",
     "sync:glossary": "node scripts/sync-legal-glossary.mjs",
     "build:states": "node scripts/build-state-law-kb.mjs",
     "research:state": "node scripts/ddg-state-research.mjs",

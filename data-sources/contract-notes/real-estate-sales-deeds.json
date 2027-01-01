@@ -1,0 +1,2131 @@
+{
+  "domain": "real_estate_sales_deeds",
+  "templateIds": [
+    "tpl-real-estate-purchase-offer",
+    "tpl-quitclaim-deed",
+    "tpl-private-mortgage-deed-of-trust",
+    "tpl-purchase-counteroffer-repair-addendum",
+    "tpl-buyer-broker-representation-agreement",
+    "tpl-general-warranty-deed",
+    "tpl-special-warranty-deed",
+    "tpl-commercial-real-estate-psa",
+    "tpl-rent-to-own-lease-option",
+    "tpl-seller-financing-land-contract",
+    "tpl-co-ownership-tic-agreement",
+    "tpl-easement-and-right-of-way",
+    "tpl-residential-construction-remodel"
+  ],
+  "states": {
+    "AK": {
+      "summary": "Alaska is a title-and-escrow, non-judicial deed-of-trust state with zero state or local real estate transfer tax and statewide recording through 34 DNR Recording Districts. It is an opt-in community property state where spousal joinder is nonetheless required to convey or encumber a family homestead, and 1–4 unit residential sellers must deliver a statutory transfer disclosure statement with a 3-day rescission right. Advance mechanics' lien waivers for future work are void by statute.",
+      "keyStatutes": [
+        {
+          "citation": "AS 34.15.010(b); AS 34.77",
+          "rule": "Spousal joinder is required to convey or encumber a family home/homestead; community property applies only if spouses opt in via a written community property agreement or trust."
+        },
+        {
+          "citation": "AS 34.70.010–.200",
+          "rule": "Sellers of 1–4 unit residential property must deliver the Alaska Residential Real Property Transfer Disclosure Statement, triggering a 3-day buyer rescission window if delivered after offer."
+        },
+        {
+          "citation": "AS 34.35.064, 34.35.117",
+          "rule": "Optional Notice of Right to Lien preserves a 120-day filing window even if the owner records a Notice of Completion; advance lien waivers for future work and waivers by individual laborers are void."
+        },
+        {
+          "citation": "AS 08.18.025",
+          "rule": "Contractors must register with Alaska CBPL with a statutory surety bond and hold a residential contractor endorsement for 1–4 unit dwellings."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Curry v. Tucker",
+          "citation": "616 P.2d 8 (Alaska 1980)",
+          "holding": "Held that forfeiture clauses in installment land contracts are strictly scrutinized in equity, and courts may refuse forfeiture and order judicial sale or restitution where the buyer has built substantial equity."
+        }
+      ],
+      "draftingTraps": [
+        "Including an advance 'no-lien' or future-work lien waiver in a residential construction contract violates AS 34.35.117 and is void.",
+        "Relying on an automatic forfeiture clause in a seller-financed land contract without accounting for substantial buyer equity risks equitable conversion to judicial foreclosure under Curry v. Tucker.",
+        "Failing to obtain a non-titled spouse's signature on a deed or deed of trust covering a family residence violates AS 34.15.010(b).",
+        "Omitting the 5-business-day cancellation notice required by AS 45.02.350 for home-solicited residential remodeling contracts exposes the contractor to rescission."
+      ]
+    },
+    "AL": {
+      "summary": "Alabama is an attorney-closing, non-judicial mortgage state that adheres to strict caveat emptor for used residential sales. Non-owning spouses must join in any conveyance or mortgage of a homestead or the instrument is void, and deeds/mortgages incur county probate recording privilege taxes. Subcontractors lacking owner privity must send pre-furnishing notice to secure a full-price mechanics' lien rather than an unpaid-balance lien.",
+      "keyStatutes": [
+        {
+          "citation": "Ala. Code § 6-10-3; Ala. Const. Art. X § 205",
+          "rule": "Non-owning spouse must join in any deed or mortgage of the homestead or the conveyance/lien is void; dower and curtesy are abolished (Ala. Code § 43-8-57)."
+        },
+        {
+          "citation": "Ala. Code §§ 40-22-1, 40-22-2",
+          "rule": "Deed recording privilege tax ($0.50/$500 of net equity) and mortgage privilege tax ($0.15/$100 of indebtedness) are collected by the County Judge of Probate."
+        },
+        {
+          "citation": "Ala. Code §§ 35-11-210, 35-11-218",
+          "rule": "Subcontractors/suppliers must give pre-furnishing notice to owner for a full-price lien; otherwise recovery is capped at the unpaid balance owed to the general contractor."
+        },
+        {
+          "citation": "Ala. Code § 34-14A-2",
+          "rule": "Alabama Home Builders Licensure Board license is required for residential construction/remodeling over $10,000; unlicensed builders cannot enforce contracts or liens."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Moore v. Prudential Residential Services Ltd. P'ship",
+          "citation": "849 So. 2d 914 (Ala. 2002)",
+          "holding": "Reaffirmed strict caveat emptor in used residential real estate sales, limiting seller disclosure duties to fiduciary relationships, specific buyer inquiries, and known health/safety defects."
+        },
+        {
+          "caseName": "Cashion v. Ahmadi",
+          "citation": "345 So. 2d 268 (Ala. 1977)",
+          "holding": "Established that while caveat emptor governs used homes, a seller or broker who knows of a defect affecting health or safety that is not readily observable has a duty to disclose it."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting spousal joinder and homestead acknowledgment on a quitclaim deed, warranty deed, or private mortgage encumbering an Alabama homestead renders the instrument completely void.",
+        "Using a generic 'deed of trust' form instead of an Alabama mortgage with power of sale conflicts with local recording and non-judicial foreclosure custom.",
+        "Failing to verify the contractor's Home Builders Licensure Board credential on residential projects over $10,000 bars the contractor from enforcing the contract or mechanics' lien.",
+        "Relying on generic statutory seller-disclosure boilerplate in a purchase agreement without adding express inspection and specific-inquiry warranties leaves buyers exposed under Alabama's strict caveat emptor rule."
+      ]
+    },
+    "AR": {
+      "summary": "Arkansas retains statutory dower and curtesy alongside strict homestead joinder, requires a $3.30/$1,000 real property transfer tax, and permits both judicial and non-judicial foreclosures under mortgages or deeds of trust. While used-home sales follow a caveat emptor baseline, new-home builder-vendors owe an implied warranty of habitability. Residential general contractors must deliver a statutory pre-construction lien notice before work starts to preserve any lien rights.",
+      "keyStatutes": [
+        {
+          "citation": "Ark. Code Ann. §§ 18-12-403, 28-11-301",
+          "rule": "Non-owning spouse must join in conveying or encumbering the homestead and expressly relinquish dower/curtesy and homestead rights."
+        },
+        {
+          "citation": "Ark. Code Ann. § 26-60-105",
+          "rule": "Imposes a real property transfer tax of $3.30 per $1,000 of consideration over $100, accompanied by a tax affidavit at recording."
+        },
+        {
+          "citation": "Ark. Code Ann. §§ 18-44-114, 18-44-115",
+          "rule": "General contractors on 1–4 unit residential jobs must serve a statutory pre-construction notice before starting work; commercial subs send notice within 75 days; all claimants must serve a 10-day notice of intent to lien."
+        },
+        {
+          "citation": "Ark. Code Ann. § 18-12-102",
+          "rule": "The words 'grant, bargain, and sell' in a deed imply statutory limited covenants of title unless expressly restricted."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Wawak v. Stewart",
+          "citation": "247 Ark. 1093, 449 S.W.2d 922 (1970)",
+          "holding": "Abandoned caveat emptor for new residential construction, holding that a builder-vendor impliedly warrants that a new house is constructed in a workmanlike manner and fit for habitation."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting an express relinquishment of dower, curtesy, and homestead signed by the non-titled spouse clouds title and invalidates homestead conveyances under Ark. Code Ann. § 18-12-403.",
+        "Failing to include the mandatory pre-construction residential lien notice under Ark. Code Ann. § 18-44-115(a) before work begins forfeits the residential contractor's statutory lien rights.",
+        "Using 'grant, bargain, and sell' in a special warranty or quitclaim deed without express disclaimer can trigger statutory implied covenants under Ark. Code Ann. § 18-12-102."
+      ]
+    },
+    "AZ": {
+      "summary": "Arizona is a community-property, title-and-escrow, non-judicial deed-of-trust state with a constitutional prohibition on real estate transfer taxes and strong residential anti-deficiency protection. Installment land contracts ('Agreements for Sale') are strictly regulated with tiered statutory forfeiture grace periods scaling up to 9 months. Arizona mandates 20-day preliminary lien notices and exact statutory conditional/unconditional lien waiver forms.",
+      "keyStatutes": [
+        {
+          "citation": "A.R.S. § 25-214(C); Ariz. Const. Art. IX, § 24",
+          "rule": "Both spouses must join to convey or encumber community real property; real estate transfer taxes are constitutionally prohibited (Affidavit of Property Value required under A.R.S. § 11-1133)."
+        },
+        {
+          "citation": "A.R.S. § 33-814(G)",
+          "rule": "Anti-deficiency statute bars deficiency judgments after trustee's sale on residential dwellings (1–2 family) on 2.5 acres or less."
+        },
+        {
+          "citation": "A.R.S. § 33-741 et seq.",
+          "rule": "Regulates forfeiture of Agreements for Sale (land contracts) with mandatory cure grace periods of 30 days (<20% paid), 60 days (20%–30%), 120 days (30%–50%), and 9 months (50%+ paid)."
+        },
+        {
+          "citation": "A.R.S. §§ 33-992.01, 33-1008",
+          "rule": "Requires a 20-day preliminary notice for lien claimants and mandates verbatim statutory conditional/unconditional progress and final lien waiver forms."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Baker v. Gardner",
+          "citation": "160 Ariz. 98, 770 P.2d 766 (1989)",
+          "holding": "Held that Arizona's anti-deficiency statutes (A.R.S. §§ 33-729(A) and 33-814(G)) prohibit a purchase-money lender on protected residential property from waiving the security and suing directly on the promissory note."
+        },
+        {
+          "caseName": "Frazier v. Southwest Savings & Loan Ass'n",
+          "citation": "134 Ariz. 12, 653 P.2d 362 (Ariz. Ct. App. 1982)",
+          "holding": "Addressed real estate seller/broker liability for nondisclosure and misrepresentation of material latent defects in residential transactions."
+        }
+      ],
+      "draftingTraps": [
+        "Using custom or generic mechanics' lien waivers instead of the verbatim statutory forms in A.R.S. § 33-1008 renders the waiver unenforceable in Arizona.",
+        "Drafting a short 30-day forfeiture clause in an Arizona land contract conflicts with A.R.S. § 33-742's mandatory tiered grace periods (up to 9 months once 50%+ is paid).",
+        "Assuming a private lender can sue a residential borrower personally on the promissory note for a deficiency violates Arizona's anti-deficiency statute (A.R.S. § 33-814(G)) and Baker v. Gardner.",
+        "Omitting spousal joinder on a deed, easement, or deed of trust affecting community property violates A.R.S. § 25-214(C)."
+      ]
+    },
+    "CA": {
+      "summary": "California is a community-property, title-and-escrow, non-judicial deed-of-trust state with stringent consumer protections across real estate sales, financing, brokerage, and home improvement. Sellers must deliver statutory TDS and NHD forms, purchase-money and non-judicial foreclosures are subject to strict anti-deficiency and one-action rules, and buyer-broker agreements for individuals are capped at 3 months under AB 2992 (eff. 2025). Home improvement deposits are strictly capped at the lesser of $1,000 or 10%, and four verbatim statutory lien-waiver forms are mandatory.",
+      "keyStatutes": [
+        {
+          "citation": "Cal. Fam. Code § 1102; Cal. Civ. Code § 1113",
+          "rule": "Both spouses must join to convey or encumber community real property; California customarily uses Grant Deeds with two implied limited covenants."
+        },
+        {
+          "citation": "Cal. Civ. Code §§ 1102 et seq., 1675–1677, 1670.50",
+          "rule": "Mandates TDS/NHD seller disclosures (3- or 5-day rescission); requires separate initialing for residential liquidated-damages clauses (3% cap presumption); caps residential buyer-broker agreements at 3 months with no auto-renewal (AB 2992)."
+        },
+        {
+          "citation": "Cal. Civ. Proc. Code §§ 580b, 580d, 726",
+          "rule": "Bars deficiency judgments on purchase-money loans (1–4 units) and after any non-judicial trustee's sale; enforces the 'one-form-of-action' security-first rule."
+        },
+        {
+          "citation": "Cal. Bus. & Prof. Code §§ 7031, 7048, 7159, 7159.5; Cal. Civ. Code §§ 8132–8138",
+          "rule": "Requires CSLB license for jobs >=$1,000 (strict disgorgement if unlicensed), caps home-improvement deposits at the lesser of $1,000 or 10%, requires 3-day (5-day for seniors 65+) cancellation notices, and mandates 4 statutory lien-waiver forms."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Lingsch v. Savage",
+          "citation": "213 Cal. App. 2d 729 (Cal. Ct. App. 1963)",
+          "holding": "Held that a seller (and broker) who knows of facts materially affecting property value or desirability not known to or reachable by the buyer has an affirmative duty to disclose them, regardless of an 'as-is' clause."
+        },
+        {
+          "caseName": "Easton v. Strassburger",
+          "citation": "152 Cal. App. 3d 90 (Cal. Ct. App. 1984)",
+          "holding": "Established a residential listing broker's affirmative duty to conduct a reasonably competent and diligent visual inspection and disclose all discovered material facts (later codified in Cal. Civ. Code § 2079)."
+        },
+        {
+          "caseName": "Petersen v. Hartell",
+          "citation": "40 Cal. 3d 102, 707 P.2d 232 (1985)",
+          "holding": "Held that a willfully defaulting vendee under an installment land contract who has paid a substantial part of the purchase price has an absolute right to redeem by paying the remaining balance, effectively barring non-judicial forfeiture."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting separate boldface initialing blocks for Buyer and Seller on the earnest-money liquidated-damages clause renders the clause void under Cal. Civ. Code §§ 1675–1677.",
+        "Including a pre-dispute contractual jury trial waiver in a commercial PSA is unenforceable in California state courts under Grafton Partners L.P. v. Superior Court, 36 Cal. 4th 944 (2005).",
+        "Setting a residential buyer-broker agreement term longer than 3 months (or including an automatic renewal) violates Cal. Civ. Code § 1670.50 (AB 2992).",
+        "Accepting a home-improvement deposit above $1,000 or 10% (whichever is less) or omitting the 5-business-day senior cancellation notice and statutory Civ. Code §§ 8132–8138 lien waivers violates Bus. & Prof. Code §§ 7159–7159.5."
+      ]
+    },
+    "CO": {
+      "summary": "Colorado is a title-and-escrow, Public Trustee non-judicial deed-of-trust state where new transfer taxes are constitutionally barred under TABOR (save grandfathered resort towns and a $0.01/$100 documentary fee). Installment land contracts must designate the Public Trustee as tax escrow agent under C.R.S. § 38-35-126, and Colorado permits servient owners to relocate easements unilaterally unless restricted. Construction contractors face strict civil-theft treble damages under the Colorado Construction Trust Fund statute.",
+      "keyStatutes": [
+        {
+          "citation": "C.R.S. § 38-41-202(3); Colo. Const. Art. X, § 20",
+          "rule": "If a recorded homestead declaration exists, both spouses must sign any conveyance or encumbrance; TABOR bars new real estate transfer taxes (state documentary fee is $0.01/$100 under C.R.S. § 39-13-102)."
+        },
+        {
+          "citation": "C.R.S. § 38-35-126",
+          "rule": "Installment land contracts must designate the County Public Trustee as escrow agent for property taxes unless exempt; buyers may void non-compliant contracts."
+        },
+        {
+          "citation": "C.R.S. §§ 38-22-109(3), 38-22-127",
+          "rule": "Lien claimants must serve a 10-day Notice of Intent to File Lien before recording; diverting construction project funds triggers Construction Trust Fund civil theft and treble damages."
+        },
+        {
+          "citation": "C.R.S. § 12-10-407",
+          "rule": "Colorado prohibits dual agency in real estate brokerage; brokers assisting both sides must act strictly as a neutral Transaction-Broker."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Roaring Fork Club, L.P. v. St. Jude's Co.",
+          "citation": "36 P.3d 1229 (Colo. 2001)",
+          "holding": "Adopted Restatement (Third) of Property § 4.8(3), holding that a servient estate owner may unilaterally relocate an easement at its own expense if the relocation does not lessen utility or increase burden (subject to court approval if disputed)."
+        }
+      ],
+      "draftingTraps": [
+        "Naming a private individual instead of the County Public Trustee as trustee on a Colorado deed of trust strips the lender of Colorado's streamlined Public Trustee non-judicial foreclosure process.",
+        "Omitting Public Trustee property-tax escrow designation in an installment land contract violates C.R.S. § 38-35-126 and gives the buyer a statutory voiding remedy.",
+        "Allowing 'dual agency' in a Colorado buyer-broker agreement violates C.R.S. § 12-10-407, which limits double-sided representation to Transaction-Brokerage.",
+        "Failing to include an express contractual bar on unilateral relocation in an easement agreement leaves the easement open to servient-owner relocation under Roaring Fork Club."
+      ]
+    },
+    "CT": {
+      "summary": "Connecticut is an attorney-closing, judicial-foreclosure mortgage state where deeds are recorded with municipal Town Clerks and require 2 subscribing witnesses plus notarization. Transfers incur tiered state conveyance taxes (0.75% up to $800k, 1.25% to $2.5M, 2.25% above $2.5M) plus municipal conveyance tax, and failure to deliver the statutory Residential Property Condition Report triggers a $500 closing credit. Home improvement contractors must register with DCP and use written contracts with a 3-day cancellation notice.",
+      "keyStatutes": [
+        {
+          "citation": "Conn. Gen. Stat. §§ 47-5, 12-494",
+          "rule": "Deeds must be witnessed by 2 subscribing witnesses and acknowledged before a notary/authorized officer; state conveyance tax is tiered at 0.75% / 1.25% / 2.25% plus 0.25%–0.50% municipal tax."
+        },
+        {
+          "citation": "Conn. Gen. Stat. § 20-327b",
+          "rule": "Requires a Residential Property Condition Report for 1–4 family dwellings; failure to deliver triggers an automatic $500 credit to the buyer at closing."
+        },
+        {
+          "citation": "Conn. Gen. Stat. §§ 49-34, 49-35",
+          "rule": "Subcontractors must serve Notice of Intent to Claim a Lien and record a Certificate of Mechanic's Lien within 90 days after ceasing work/materials."
+        },
+        {
+          "citation": "Conn. Gen. Stat. § 20-418 et seq.",
+          "rule": "Home Improvement Act requires DCP registration, written contracts with start/completion dates, and a 3-day cancellation notice; non-compliant contracts are generally unenforceable by the contractor."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Giametti v. Inspections, Inc.",
+          "citation": "76 Conn. App. 352, 824 A.2d 1 (2003)",
+          "holding": "Clarified that Conn. Gen. Stat. § 20-327b imposes liability only for knowing misrepresentations on the Residential Property Condition Report and does not displace common-law negligent misrepresentation claims."
+        }
+      ],
+      "draftingTraps": [
+        "Recording a deed, easement, or mortgage in Connecticut without 2 subscribing witnesses (in addition to notarization) violates Conn. Gen. Stat. § 47-5 and renders the instrument defective.",
+        "Attempting non-judicial foreclosure or strict land-contract forfeiture in Connecticut conflicts with Connecticut's judicial foreclosure regime (strict foreclosure or foreclosure by sale).",
+        "Omitting Connecticut Home Improvement Act mandatory elements (DCP registration number, start/completion dates, 3-day cancellation notice) bars a contractor from enforcing the contract or recovering in quantum meruit absent bad faith."
+      ]
+    },
+    "DC": {
+      "summary": "The District of Columbia is a hybrid-closing deed-of-trust jurisdiction (permitting judicial and non-judicial foreclosure, subject to mandatory Foreclosure Mediation) with dual Deed Recordation and Transfer Taxes (1.1% each under $400k; 1.45% each at $400k+; 2.5% each for commercial >=$2M). Sellers of 1–4 unit residences must deliver a statutory disclosure statement prior to or at contract execution. Unlicensed home improvement contractors are strictly barred from accepting advance deposits or enforcing contracts.",
+      "keyStatutes": [
+        {
+          "citation": "D.C. Code §§ 42-1103, 47-903",
+          "rule": "Imposes dual Deed Recordation Tax (buyer) and Deed Transfer Tax (seller): 1.1% each (<$400k), 1.45% each ($400k+), and 2.5% each for commercial transfers >=$2M (first-time buyer recordation reduction to 0.725%)."
+        },
+        {
+          "citation": "D.C. Code § 42-1301 et seq.",
+          "rule": "Mandates delivery of a Seller's Disclosure Statement for 1–4 unit residential transfers prior to or at contract signing."
+        },
+        {
+          "citation": "D.C. Code § 40-301.02",
+          "rule": "Notice of Mechanic's Lien must be recorded within 90 days after completion/termination and served on the owner within 5 business days."
+        },
+        {
+          "citation": "16 DCMR § 800 et seq.",
+          "rule": "Home improvement contractors must be licensed and bonded with DLCP; unlicensed contractors cannot legally accept advance deposits or enforce home improvement contracts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Ehrenhaft v. Malcolm Price, Inc.",
+          "citation": "483 A.2d 1192 (D.C. 1984)",
+          "holding": "Applied the discovery rule to statutes of limitations in residential construction-defect actions against contractors and architects for latent design and construction defects."
+        }
+      ],
+      "draftingTraps": [
+        "Accepting any advance deposit on a DC residential remodeling contract before obtaining a DLCP Home Improvement Contractor license and bond violates 16 DCMR § 800 and renders the contract void and unenforceable.",
+        "Attempting non-judicial foreclosure on a DC residential deed of trust without completing DC's mandatory Foreclosure Mediation Program (D.C. Code § 42-815.02) invalidates the sale.",
+        "Failing to budget for DC's combined 2.2%–2.9% residential (or 5.0% commercial >=$2M) transfer and recordation taxes distorts net-proceeds calculations."
+      ]
+    },
+    "DE": {
+      "summary": "Delaware is an attorney-closing, judicial-foreclosure mortgage state with a high combined 4% realty transfer tax (2.5% state + 1.5% local, customarily split 50/50, with a first-time buyer exemption on the first $400k). Dower and curtesy are abolished, and sellers of 1–4 unit residences must deliver the statutory Seller's Disclosure Report and Radon Disclosure. Land contracts carry recording and disclosure mandates under 25 Del. C. § 314, and mechanics' liens are filed in Superior Court.",
+      "keyStatutes": [
+        {
+          "citation": "30 Del. C. § 5402; 12 Del. C. § 511",
+          "rule": "Combined 4% realty transfer tax (customarily split 50/50; 0.5% first-time buyer exemption on first $400k); dower and curtesy are abolished."
+        },
+        {
+          "citation": "6 Del. C. § 2570 et seq.",
+          "rule": "Buyer Property Protection Act mandates a written Seller's Disclosure of Real Property Condition Report and Radon Disclosure for 1–4 unit residential sales."
+        },
+        {
+          "citation": "25 Del. C. § 314",
+          "rule": "Regulates residential installment land contracts with mandatory recording and statutory disclosures."
+        },
+        {
+          "citation": "25 Del. C. § 2711",
+          "rule": "General contractors must file a mechanics' lien Statement of Claim in Superior Court within 180 days of completion; subcontractors within 120 days."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Council of Unit Owners of Breakwater House Condominium v. Simpler",
+          "citation": "603 A.2d 792 (Del. 1992)",
+          "holding": "Held that a developer-vendor of renovated residential condominium units is subject to an implied warranty of good quality and workmanship."
+        }
+      ],
+      "draftingTraps": [
+        "Failing to engage a Delaware-licensed attorney to conduct real estate closings violates Delaware unauthorized-practice-of-law rules (In re Mid-Atlantic Settlement Services).",
+        "Underestimating closing costs by omitting Delaware's 4% combined transfer tax (2% buyer / 2% seller) creates major cash-to-close shortfalls.",
+        "Failing to record an installment land contract or attach required disclosures violates 25 Del. C. § 314."
+      ]
+    },
+    "FL": {
+      "summary": "Florida is a judicial-foreclosure mortgage state with strict constitutional homestead spousal-joinder rules and a mandatory 2-witness deed execution requirement (including witness post-office addresses since Jan 1, 2024). Under Johnson v. Davis, residential sellers must disclose all known material latent defects, and Fla. Stat. § 697.01 deems every land contract ('agreement for deed') to be a mortgage requiring judicial foreclosure. Construction contracts >$2,500 require boldface statutory lien warnings, recorded Notices of Commencement, and statutory Ch. 713 lien waivers.",
+      "keyStatutes": [
+        {
+          "citation": "Fla. Const. Art. X, § 4(c); Fla. Stat. §§ 689.01, 695.26",
+          "rule": "Spousal joinder is strictly required to convey or mortgage homestead property; deeds require notarization plus 2 subscribing witnesses with printed names and post-office addresses."
+        },
+        {
+          "citation": "Fla. Stat. § 697.01",
+          "rule": "Any instrument conveying or selling property as security—including an Agreement for Deed / land contract—is statutorily deemed a mortgage requiring full judicial foreclosure."
+        },
+        {
+          "citation": "Fla. Stat. §§ 713.015, 713.06, 713.13, 713.20",
+          "rule": "Requires 12-pt boldface statutory lien warning in residential contracts >$2,500, recorded Notice of Commencement, 45-day Notice to Owner by non-privity claimants, and statutory lien waiver forms."
+        },
+        {
+          "citation": "Fla. Stat. §§ 489.126, 475.278",
+          "rule": "Contractors accepting >10% deposit must apply for permits within 30 days and start work within 90 days; dual agency is prohibited in Florida (Transaction Broker or Single Agent only)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Johnson v. Davis",
+          "citation": "480 So. 2d 625 (Fla. 1985)",
+          "holding": "Held that a residential seller who knows of facts materially affecting the value of the property that are not readily observable and not known to the buyer has an affirmative duty to disclose them."
+        },
+        {
+          "caseName": "Gable v. Silver",
+          "citation": "258 So. 2d 11 (Fla. Dist. Ct. App. 1972), adopted, 264 So. 2d 418 (Fla. 1972)",
+          "holding": "Recognized implied warranties of fitness and merchantability in the sale of new homes and condominiums by builder-developers."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting witness post-office addresses on a Florida deed causes County Clerk rejection under Fla. Stat. § 695.26 (effective Jan 1, 2024).",
+        "Omitting spousal joinder (or a non-homestead recital for non-homestead property) on a deed or mortgage by a married Florida grantor violates Fla. Const. Art. X, § 4(c).",
+        "Including a forfeiture clause in a Florida land contract is unenforceable because Fla. Stat. § 697.01 converts all agreements for deed into mortgages requiring judicial foreclosure.",
+        "Authorizing 'dual agency' in a Florida buyer-broker agreement violates Fla. Stat. § 475.278, and omitting the 12-pt boldface Fla. Stat. § 713.015 lien notice or Ch. 558 right-to-repair notice violates Florida construction statutes."
+      ]
+    },
+    "GA": {
+      "summary": "Georgia is an attorney-closing state that uses a unique title-conveying Security Deed (Deed to Secure Debt) with rapid first-Tuesday non-judicial foreclosure, and requires deeds to be attested by 1 unofficial witness plus 1 official witness/notary. Used residential sales follow a caveat emptor baseline (though brokers must disclose known adverse material facts under BRRETA), and pre-dispute contractual jury trial waivers are unenforceable in Georgia state courts. Georgia mandates statutory mechanics' lien waiver forms that automatically become unconditional after 90 days unless an Affidavit of Nonpayment is filed.",
+      "keyStatutes": [
+        {
+          "citation": "O.C.G.A. §§ 44-2-15, 44-5-30",
+          "rule": "Deeds and security deeds require attestation by 1 unofficial witness and 1 official witness (notary public); dower and curtesy are abolished (O.C.G.A. § 53-1-1)."
+        },
+        {
+          "citation": "O.C.G.A. §§ 44-14-60, 48-6-61",
+          "rule": "Security Deeds (Deeds to Secure Debt) convey legal title as security with non-judicial power of sale; long-term (>3 yr) notes incur intangible recording tax ($1.50/$500, capped at $25,000)."
+        },
+        {
+          "citation": "O.C.G.A. §§ 44-14-361.5, 44-14-366",
+          "rule": "Lower-tier subs must send Notice to Contractor within 30 days if a Notice of Commencement is filed; statutory interim/final lien waivers are mandatory and convert to unconditional waivers after 90 days unless an Affidavit of Nonpayment is recorded."
+        },
+        {
+          "citation": "O.C.G.A. § 10-6A-5",
+          "rule": "BRRETA requires real estate licensees to disclose known adverse material facts even though sellers follow a caveat emptor baseline."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Bank South, N.A. v. Howard",
+          "citation": "264 Ga. 339, 444 S.E.2d 799 (1994)",
+          "holding": "Held that pre-dispute contractual jury trial waivers are unenforceable in Georgia state courts under the Georgia Constitution and Civil Practice Act."
+        }
+      ],
+      "draftingTraps": [
+        "Using a standard mortgage or three-party deed of trust instead of a Georgia Security Deed (Deed to Secure Debt) impairs non-judicial first-Tuesday foreclosure remedies.",
+        "Including a pre-dispute jury trial waiver in a commercial PSA is void in Georgia state courts under Bank South, N.A. v. Howard.",
+        "Signing a Georgia statutory lien waiver without tracking the 90-day window under O.C.G.A. § 44-14-366 extinguishes lien rights automatically even if the check bounces unless an Affidavit of Nonpayment is recorded.",
+        "Failing to have a Georgia-licensed attorney supervise closing and witness/attest the deed violates Georgia UPL rules and recording statutes."
+      ]
+    },
+    "HI": {
+      "summary": "Hawaii is a title-and-escrow mortgage state with a dual statewide recording system (Regular System and Torrens Land Court) and an all-or-nothing single-tier Conveyance Tax scaling up to 1.25% for investors. Sellers must deliver a mandatory SRPDS within 10 days of acceptance (with a 15-day buyer rescission window), and Agreements of Sale (land contracts) are protected from harsh forfeiture under Jenkins v. Wise. Uniquely, mechanics' liens do not attach by unilateral recording—claimants must file a Circuit Court application within 45 days of completion and obtain a probable-cause order.",
+      "keyStatutes": [
+        {
+          "citation": "HRS §§ 247-2, 509-2",
+          "rule": "All-or-nothing single-tier Conveyance Tax (0.10%–1.00% homeowner-exempt; 0.15%–1.25% non-exempt); Tenancy by the Entirety requires both spouses to convey or encumber."
+        },
+        {
+          "citation": "HRS Ch. 508D",
+          "rule": "Mandates delivery of the Seller's Real Property Disclosure Statement within 10 calendar days of acceptance, granting buyers a 15-calendar-day rescission window."
+        },
+        {
+          "citation": "HRS § 507-43",
+          "rule": "Mechanics' liens require filing a judicial Application for Mechanic's Lien in Circuit Court within 45 days after completion and obtaining a probable-cause court order."
+        },
+        {
+          "citation": "HRS §§ 444-9, 444-25.5",
+          "rule": "DCCA contractor license required for jobs >$1,500 or requiring a permit; residential contractors must provide written lien-rights and bonding disclosures."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Jenkins v. Wise",
+          "citation": "58 Haw. 592, 574 P.2d 1337 (1978)",
+          "holding": "Held that equity abhors forfeiture under an Agreement of Sale (installment land contract) and will refuse strict cancellation in favor of judicial foreclosure or cure when the buyer has built substantial equity."
+        }
+      ],
+      "draftingTraps": [
+        "Recording a deed or easement in the Regular System when the parcel is registered in Hawaii's Land Court (Torrens System) fails to perfect title or encumbrance.",
+        "Relying on automatic forfeiture in a Hawaii Agreement of Sale without judicial process violates Jenkins v. Wise when the buyer holds substantial equity.",
+        "Omitting mandatory HRS § 444-25.5 written lien-rights and bonding disclosures in a residential construction contract exposes the contractor to DCCA discipline and contract defenses."
+      ]
+    },
+    "IA": {
+      "summary": "Iowa is uniquely an attorney-abstract state where private title insurance is statutorily prohibited (replaced by Iowa Title Guaranty) and attorneys issue title opinions. Strict spousal joinder is required for both homesteads and non-homestead real property (due to statutory one-third distributive share), and real estate contract forfeitures require a statutory 30-day Notice of Forfeiture under Iowa Code ch. 656. Residential construction lien rights depend on timely electronic postings to the Iowa Mechanics' Notice and Lien Registry (MNLR).",
+      "keyStatutes": [
+        {
+          "citation": "Iowa Code §§ 561.13, 633.211",
+          "rule": "Strict spousal joinder is required to convey or encumber a homestead, and non-owner spouses hold a statutory one-third distributive (dower) share in non-homestead realty."
+        },
+        {
+          "citation": "Iowa Code § 515.48(10)",
+          "rule": "Prohibits private title insurance in Iowa; title assurance is provided via attorney abstract opinions and Iowa Title Guaranty."
+        },
+        {
+          "citation": "Iowa Code ch. 656 (§§ 656.2–.4)",
+          "rule": "Requires formal written Notice of Forfeiture and a 30-day statutory cure period to forfeit a real estate installment contract."
+        },
+        {
+          "citation": "Iowa Code §§ 572.13A, 572.13B",
+          "rule": "Residential GCs must post a Notice of Commencement on the MNLR within 10 days of starting work, and subcontractors must post a Preliminary Notice on the MNLR to preserve lien rights."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Kirk v. Ridgway",
+          "citation": "373 N.W.2d 491 (Iowa 1985)",
+          "holding": "Adopted the implied warranty of workmanlike construction in the sale of a new home by a builder-vendor."
+        }
+      ],
+      "draftingTraps": [
+        "Specifying an 'ALTA Owner's Policy of Title Insurance' in an Iowa purchase contract conflicts with Iowa Code § 515.48(10)'s ban on private title insurance—replace with Abstract of Title / Attorney Title Opinion and Iowa Title Guaranty.",
+        "Omitting a non-titled spouse's signature on any Iowa deed (even non-homestead realty) leaves an unreleased one-third statutory dower/distributive share clouding title.",
+        "Failing to post a Notice of Commencement on the Iowa MNLR within 10 days of starting a residential job forfeits the general contractor's statutory mechanics' lien."
+      ]
+    },
+    "ID": {
+      "summary": "Idaho is a community-property, non-disclosure, title-and-escrow, non-judicial deed-of-trust state with zero real estate transfer tax. Both spouses must join in executing and acknowledging any conveyance or encumbrance of community property or a homestead, and 1–4 unit sellers must deliver a statutory Property Condition Disclosure Form. General contractors on residential projects over $2,000 must register with DOPL and deliver a pre-contract homeowner-rights disclosure to preserve lien rights.",
+      "keyStatutes": [
+        {
+          "citation": "Idaho Code §§ 32-912, 55-1007",
+          "rule": "Both spouses must join in executing and acknowledging any deed or encumbrance of community real property or a homestead."
+        },
+        {
+          "citation": "Idaho Code § 55-2501 et seq.",
+          "rule": "Idaho Property Condition Disclosure Act mandates delivery of a statutory disclosure form for 1–4 unit residential transfers."
+        },
+        {
+          "citation": "Idaho Code §§ 45-507, 45-525",
+          "rule": "Mechanics' liens must be recorded within 90 days of last furnishing; residential GCs on jobs >$2,000 must give a written homeowner-rights disclosure before contracting."
+        },
+        {
+          "citation": "Idaho Code § 54-5208",
+          "rule": "Unregistered contractors (for projects >=$2,000) are barred from filing a mechanics' lien or suing to collect compensation."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Graves v. Cupic",
+          "citation": "75 Idaho 451, 272 P.2d 1020 (1954)",
+          "holding": "Held that a forfeiture clause in a land sale contract is an unenforceable penalty where the retained payments are disproportionate to the seller's actual damages."
+        },
+        {
+          "caseName": "Bethlahmy v. Bechtel",
+          "citation": "91 Idaho 55, 415 P.2d 698 (1966)",
+          "holding": "Adopted the implied warranty of fitness for habitation in the sale of a newly constructed home by a builder-vendor."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting spousal joinder on a deed, easement, or deed of trust affecting Idaho community real property renders the conveyance void under Idaho Code § 32-912.",
+        "Drafting a harsh forfeiture clause in an Idaho land contract without proportionality to actual damages risks invalidation as an unenforceable penalty under Graves v. Cupic.",
+        "Failing to provide the statutory Idaho Code § 45-525 homeowner-rights disclosure before signing a residential remodel contract >$2,000 jeopardizes the contractor's lien rights."
+      ]
+    },
+    "IL": {
+      "summary": "Illinois is a judicial-foreclosure mortgage state requiring spousal homestead release on deeds/mortgages, with customary 5-business-day attorney review in Chicagoland and hefty home-rule transfer taxes (e.g., Chicago). The Installment Sales Contract Act (765 ILCS 67) tightly regulates residential land contracts with 10-day recording, 90-day cure periods, and mandatory judicial foreclosure once term >5 years and unpaid principal <80%. Subcontractors on existing owner-occupied single-family homes must serve a 60-day preliminary notice.",
+      "keyStatutes": [
+        {
+          "citation": "735 ILCS 5/12-904; 765 ILCS 5/27",
+          "rule": "Spousal joinder and express homestead waiver are required to convey or mortgage a marital homestead; dower and curtesy are abolished."
+        },
+        {
+          "citation": "765 ILCS 67; 735 ILCS 5/15-1106",
+          "rule": "Installment Sales Contract Act mandates disclosures, 10-day recording, 90-day cure period, and judicial mortgage foreclosure if the contract exceeds 5 years and unpaid balance is under 80%."
+        },
+        {
+          "citation": "765 ILCS 77; 420 ILCS 46",
+          "rule": "Mandates Residential Real Property Disclosure Report and Illinois Radon Awareness Act disclosures."
+        },
+        {
+          "citation": "770 ILCS 60/5(b)(ii), 60/24; 815 ILCS 513",
+          "rule": "Requires 60-day notice by subs on existing owner-occupied single-family homes and 90-day notice by all subs; Home Repair and Remodeling Act requires written contracts and consumer brochure for work >$1,000."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Petersen v. Hubschman Construction Co.",
+          "citation": "76 Ill. 2d 31, 389 N.E.2d 1154 (1979)",
+          "holding": "Established an implied warranty of habitability in the sale of a new residence by a builder-vendor, requiring clear and conspicuous knowing waiver to disclaim."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting an express waiver of homestead rights and spousal signature in an Illinois deed or mortgage leaves the homestead estate unextinguished under 765 ILCS 5/27.",
+        "Failing to record a residential land contract within 10 days or provide a 90-day cure notice violates 765 ILCS 67 and exposes the seller to rescission and UDAP penalties.",
+        "Using a generic purchase offer in Northern Illinois without a 5-business-day attorney-review/modification rider clashes with local Multi-Board practice.",
+        "Failing to deliver the Illinois Attorney General Home Repair consumer rights brochure on remodeling jobs >$1,000 violates 815 ILCS 513."
+      ]
+    },
+    "IN": {
+      "summary": "Indiana is a title-and-escrow, judicial-foreclosure mortgage state with zero state transfer tax (requiring a Sales Disclosure Form 46021 and County Auditor endorsement prior to recording). Under the landmark Skendzel v. Marshall decision, residential land contracts cannot be forfeited once the buyer has paid more than minimal equity and must be judicially foreclosed as mortgages. Subcontractors on 1–2 family residential jobs face strict 30-day (remodel) or 60-day (new construction) pre-lien notice recording deadlines.",
+      "keyStatutes": [
+        {
+          "citation": "Ind. Code §§ 29-1-2-11, 32-17-3-1, 6-1.1-5.5",
+          "rule": "No spousal joinder needed for separately titled realty (unless tenancy by the entirety); zero transfer tax, but Sales Disclosure Form 46021 and County Auditor stamp are required."
+        },
+        {
+          "citation": "Ind. Code ch. 32-21-5",
+          "rule": "Residential Real Estate Sales Disclosure Act requires State Form 46234 for 1–4 unit residential transfers."
+        },
+        {
+          "citation": "Ind. Code § 32-28-3-1(h)–(i)",
+          "rule": "Subcontractors/suppliers on 1–2 family residential projects must record and mail a pre-lien notice within 60 days (new construction) or 30 days (remodeling/repair) of first furnishing."
+        },
+        {
+          "citation": "Ind. Code ch. 24-5-11",
+          "rule": "Home Improvement Contracts Act requires written contracts over $150 with specific statutory disclosures and warranties."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Skendzel v. Marshall",
+          "citation": "261 Ind. 226, 301 N.E.2d 641 (1973)",
+          "holding": "Held that a conditional land sales contract functions as a secured mortgage; except where the buyer has abandoned the property or paid only a minimal amount, the seller must pursue judicial foreclosure rather than forfeiture."
+        }
+      ],
+      "draftingTraps": [
+        "Drafting an Indiana land contract assuming summary forfeiture is enforceable violates Skendzel v. Marshall once the buyer builds more than minimal equity.",
+        "Missing the short 30-day pre-lien notice window on residential remodeling projects (Ind. Code § 32-28-3-1(h)) completely extinguishes a subcontractor's lien rights.",
+        "Omitting mandatory Indiana Home Improvement Contracts Act disclosures (Ind. Code ch. 24-5-11) on contracts over $150 constitutes a deceptive act under Indiana consumer law."
+      ]
+    },
+    "KS": {
+      "summary": "Kansas is a title-and-escrow, judicial-foreclosure mortgage state with zero state transfer or mortgage registration tax (repealed 2019), but strict constitutional homestead joinder and a statutory one-half spousal interest in non-homestead realty. There is no comprehensive statewide residential seller disclosure statute (though radon and offender-registry notices are mandatory), and Kansas prohibits dual agency in real estate brokerage. Subcontractors on residential jobs must deliver a Warning Statement (remodels) or file a Notice of Intent to Perform (new builds).",
+      "keyStatutes": [
+        {
+          "citation": "Kan. Const. Art. 15, § 9; K.S.A. §§ 59-505, 60-2301",
+          "rule": "Both spouses must join to convey or encumber a homestead; non-owner spouse also holds a statutory one-half interest in non-homestead realty conveyed without consent."
+        },
+        {
+          "citation": "K.S.A. §§ 58-3078, 58-3078a, 79-1437c",
+          "rule": "Mandates offender-registry and radon disclosures in residential sales; Real Estate Sales Validation Questionnaire required at recording (transfer tax repealed 2019)."
+        },
+        {
+          "citation": "K.S.A. §§ 60-1103a, 60-1103b",
+          "rule": "Residential subcontractors must deliver a Warning Statement to the owner on remodel/existing-home jobs or file a Notice of Intent to Perform on new residential builds."
+        },
+        {
+          "citation": "K.S.A. § 58-30,106",
+          "rule": "Kansas prohibits dual agency; brokers assisting both sides must act as Transaction Brokers and disclose known adverse material facts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "McFeeters v. Renollet",
+          "citation": "210 Kan. 158, 500 P.2d 47 (1972)",
+          "holding": "Held that a builder-vendor who constructs and sells a new residence owes an implied duty/warranty to build in a workmanlike manner using reasonable skill."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting spousal joinder on a deed or mortgage of Kansas real estate (both homestead and non-homestead) violates Kan. Const. Art. 15, § 9 and K.S.A. § 59-505.",
+        "Authorizing dual agency in a Kansas buyer-broker agreement violates Kansas brokerage statutes (only Single Agency or Transaction Brokerage is permitted).",
+        "Omitting the mandatory K.S.A. § 60-1103a Warning Statement on residential remodeling projects destroys a subcontractor's lien rights."
+      ]
+    },
+    "KY": {
+      "summary": "Kentucky is an attorney-closing, judicial-foreclosure mortgage state that retains statutory dower and curtesy and requires a sworn Consideration Certificate signed by BOTH grantor and grantee on every deed. Under Sebastian v. Floyd, all installment land contracts are treated as equitable mortgages requiring judicial foreclosure rather than forfeiture. Subcontractors on owner-occupied residential projects must send notice of intent to claim a lien within 75 days of last furnishing.",
+      "keyStatutes": [
+        {
+          "citation": "KRS §§ 392.020, 392.040, 382.135",
+          "rule": "Non-owning spouse must join deeds to release dower/curtesy (purchase-money mortgages exempt); every deed requires a sworn Consideration Certificate signed by both grantor and grantee."
+        },
+        {
+          "citation": "KRS § 142.050",
+          "rule": "Real estate transfer tax of $0.50 per $500 of full value declared in the consideration certificate, payable by grantor."
+        },
+        {
+          "citation": "KRS § 324.360",
+          "rule": "Mandates a Seller's Disclosure of Property Conditions form on single-family residential sales involving a licensed real estate agent."
+        },
+        {
+          "citation": "KRS § 376.010(3)–(4)",
+          "rule": "Subcontractors/suppliers without direct owner privity must send written notice of intent to lien within 75 days of last furnishing on owner-occupied residential property (or 120 days on commercial claims >$1,000)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Sebastian v. Floyd",
+          "citation": "585 S.W.2d 381 (Ky. 1979)",
+          "holding": "Held that an installment land contract creates an equitable mortgage and that a seller cannot enforce a forfeiture clause upon default, but must instead pursue judicial foreclosure."
+        }
+      ],
+      "draftingTraps": [
+        "Recording a Kentucky deed without a notarized Consideration Certificate signed by BOTH grantor and grantee causes County Clerk rejection under KRS § 382.135.",
+        "Omitting spousal joinder to release dower/curtesy on a non-purchase-money mortgage or deed clouds title under KRS § 392.020.",
+        "Including a summary forfeiture remedy in a Kentucky land contract is void under Sebastian v. Floyd."
+      ]
+    },
+    "LA": {
+      "summary": "Louisiana is a civil-law, community-property, attorney-closing, judicial-foreclosure (including executory process) state that uses civil-law Acts of Sale executed by Authentic Act before a notary and 2 witnesses rather than common-law quitclaim or warranty deeds. Sellers owe an implied civil-law warranty against redhibitory (hidden) defects unless expressly waived in a clear 'as-is' clause, and Bond for Deed (land contract) sales require mortgage-holder release guarantees and Louisiana bank escrow. General contractors on projects over $100,000 must record a Notice of Contract before work starts under the Private Works Act.",
+      "keyStatutes": [
+        {
+          "citation": "La. Civ. Code arts. 1833, 2347",
+          "rule": "Concurrence of both spouses is strictly required to alienate or encumber community immovables; Authentic Acts require execution before a notary public and 2 subscribing witnesses."
+        },
+        {
+          "citation": "La. Civ. Code arts. 2520, 2548; La. R.S. 9:3196",
+          "rule": "Imposes civil-law implied warranty against redhibitory defects unless expressly waived in clear, unambiguous language (waiver void if seller commits fraud); Residential Property Disclosure Act mandates standard disclosure form."
+        },
+        {
+          "citation": "La. R.S. 9:2941–2948",
+          "rule": "Regulates Bond for Deed contracts: requires written mortgage-holder guarantee to release lien on payoff, payments escrowed through a Louisiana bank/escrow agent, and 45 days' certified-mail default notice."
+        },
+        {
+          "citation": "La. R.S. 9:4801–4855 (Private Works Act)",
+          "rule": "General contractors on projects >$100,000 must record a Notice of Contract before work starts to preserve lien rights; residential material suppliers must send a 75-day Notice of Nonpayment."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Pursell v. Kelly",
+          "citation": "244 La. 323, 152 So. 2d 36 (1963)",
+          "holding": "Clarified the distinction between apparent defects discoverable by simple inspection and hidden redhibitory defects entitling a real estate buyer to rescission or price reduction under La. Civ. Code art. 2520."
+        },
+        {
+          "caseName": "Amend v. McCabe",
+          "citation": "664 So. 2d 1183 (La. 1995)",
+          "holding": "Enforced contractual termite-inspection and disclosure obligations in a Louisiana residential real estate purchase agreement."
+        }
+      ],
+      "draftingTraps": [
+        "Using a common-law 'Quitclaim Deed' or 'General Warranty Deed' template without adapting it into a Louisiana Authentic Act (notary + 2 witnesses) and civil-law Act of Sale Without/With Warranty violates Louisiana civil-law conveyance practice.",
+        "Omitting an express, conspicuous waiver of redhibition (La. Civ. Code art. 2548) in a Louisiana purchase agreement or Act of Sale leaves the seller strictly liable for hidden defects.",
+        "Executing a Louisiana Bond for Deed on mortgaged property without a written mortgage-holder release guarantee and a Louisiana escrow bank is unlawful under La. R.S. 9:2942–2943.",
+        "Failing to record a Notice of Contract before commencing a project over $100,000 strips the general contractor of lien rights under La. R.S. 9:4811."
+      ]
+    },
+    "MA": {
+      "summary": "Massachusetts is an attorney-closing, non-judicial mortgage state with strict Homestead Act spousal-release rules (up to $1,000,000 declared homestead) and a caveat emptor baseline (except lead paint, Title 5 septic, and broker c. 93A duties). Massachusetts uniquely uses 'Quitclaim Deeds' with statutory quitclaim covenants (equivalent to special warranty) as the standard residential conveyance, and allows servient owners to relocate easements unilaterally under M.P.M. Builders. Home improvement deposits are capped at the lesser of one-third or special-order materials, and statutory lien waivers apply.",
+      "keyStatutes": [
+        {
+          "citation": "M.G.L. c. 188; M.G.L. c. 183, § 11",
+          "rule": "Homestead Act ($125k automatic / $1M declared) requires non-owner spouse to join or release homestead on principal-residence deeds; Massachusetts 'Quitclaim Covenants' equal special warranty covenants."
+        },
+        {
+          "citation": "M.G.L. c. 64D, § 1; 310 CMR 15.301",
+          "rule": "State deed excise tax is $4.56/$1,000 ($6.48 Barnstable; +2% Land Bank on Vineyard/Nantucket); Title 5 septic inspection and lead-paint disclosures (c. 111, § 197A) are mandatory."
+        },
+        {
+          "citation": "M.G.L. c. 254, § 1 et seq.",
+          "rule": "Mechanics' liens require strict statutory recording of a Notice of Contract (and 30-day Notice of Identification for sub-subs) and Statement of Account; statutory partial lien-waiver form applies."
+        },
+        {
+          "citation": "M.G.L. c. 142A",
+          "rule": "Requires HIC registration and CSL licensing; caps residential advance deposits at the lesser of one-third of the contract price or actual cost of special-order materials."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "M.P.M. Builders, LLC v. Dwyer",
+          "citation": "442 Mass. 87, 809 N.E.2d 1053 (2004)",
+          "holding": "Adopted Restatement (Third) of Property § 4.8(3), allowing a servient estate owner to unilaterally relocate an easement at its own expense if the change does not significantly lessen utility or frustrate the easement's purpose."
+        }
+      ],
+      "draftingTraps": [
+        "Using a generic 'no-warranty' quitclaim deed in Massachusetts without realizing that Massachusetts 'Quitclaim Covenants' (M.G.L. c. 183, § 11) imply special warranty covenants—for a true zero-warranty transfer, use a 'Release Deed.'",
+        "Omitting a non-titled spouse's homestead release on a Massachusetts principal-residence deed leaves the property encumbered by up to $1,000,000 in homestead rights under M.G.L. c. 188.",
+        "Demanding a residential remodeling deposit above one-third of the contract price (unless strictly for special-order materials) violates M.G.L. c. 142A and triggers c. 93A treble-damages liability."
+      ]
+    },
+    "MD": {
+      "summary": "Maryland is a hybrid-closing deed-of-trust state (requiring a signed Certificate of Preparation on every deed) with layered state transfer, county transfer, and county recordation taxes. Residential sellers must deliver either a Disclosure Statement or Disclaimer Statement (known latent defects must still be disclosed), and the Land Installment Contracts Act mandates 15-day recording and grants buyers the right to demand a deed/mortgage at 40% paid. Mechanics' liens attach only via Circuit Court order, and MHIC home-improvement deposits are strictly capped at one-third.",
+      "keyStatutes": [
+        {
+          "citation": "Md. Code, Real Prop. § 3-104(f); Tax-Prop. § 13-203",
+          "rule": "Every deed requires a Certificate of Preparation signed by a Maryland attorney or party; layered 0.5% state transfer tax, 0.5%–1.5% county transfer tax, and county recordation tax apply."
+        },
+        {
+          "citation": "Md. Code, Real Prop. § 10-702",
+          "rule": "Single-family residential sellers must deliver either a Disclosure Statement or Disclaimer Statement; known latent defects must be disclosed even if disclaiming."
+        },
+        {
+          "citation": "Md. Code, Real Prop. § 10-101 et seq.",
+          "rule": "Land Installment Contracts Act mandates written contracts recorded within 15 days, lets buyers demand a deed and mortgage after paying 40%, and prohibits strict forfeiture."
+        },
+        {
+          "citation": "Md. Code, Real Prop. § 9-104; Bus. Reg. §§ 8-301, 8-617",
+          "rule": "Subcontractors must serve Notice of Intention within 120 days and petition Circuit Court within 180 days (no lien until court order); MHIC license required and residential deposits strictly capped at one-third."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Fegeas v. Sherrill",
+          "citation": "218 Md. 472, 147 A.2d 223 (1958)",
+          "holding": "Addressed caveat emptor and active concealment of latent termite damage in Maryland real estate sales, establishing the baseline later modified by Md. Code, Real Prop. § 10-702."
+        },
+        {
+          "caseName": "Loch Hill Construction Co. v. Fricke",
+          "citation": "284 Md. 708, 399 A.2d 883 (1979)",
+          "holding": "Enforced Maryland's statutory implied warranty of habitability and fitness for new residential construction under Real Property Article § 10-203."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting a Certificate of Preparation signed by a Maryland attorney or a party to the instrument causes Maryland Circuit Court Clerks to reject the deed under Real Prop. § 3-104(f).",
+        "Charging an upfront deposit exceeding one-third of the contract price on a Maryland home improvement contract violates Md. Code, Bus. Reg. § 8-617 and triggers MHIC penalties.",
+        "Failing to record a Maryland residential land contract within 15 days or including a strict forfeiture clause violates Md. Code, Real Prop. § 10-101 et seq."
+      ]
+    },
+    "ME": {
+      "summary": "Maine is a hybrid-closing, judicial-foreclosure mortgage state with a $4.40/$1,000 transfer tax (split 50/50) and customary spousal joinder to release marital/homestead claims. Residential sellers must disclose private water, heating, septic, and hazardous materials under 33 M.R.S. § 173, and land installment contracts require a 60-day statutory cure notice. The Maine Home Construction Contracts Act mandates written contracts for jobs >$3,000 and strictly caps initial down payments at one-third of the contract price.",
+      "keyStatutes": [
+        {
+          "citation": "36 M.R.S. § 4641-A; 14 M.R.S. § 4422",
+          "rule": "Real Estate Transfer Tax of $4.40/$1,000 split 50/50 (RETTD required); $80k/$160k homestead exemption and surviving-spouse elective share (18-C M.R.S. § 2-201)."
+        },
+        {
+          "citation": "33 M.R.S. § 173",
+          "rule": "Requires 1–4 unit residential sellers to disclose private water supply, heating system, private waste disposal/septic, and known hazardous materials (arsenic, radon, lead, meth)."
+        },
+        {
+          "citation": "14 M.R.S. § 6203-F",
+          "rule": "Requires sellers under residential bond-for-deed / land installment contracts to deliver a 60-day right-to-cure notice before termination."
+        },
+        {
+          "citation": "10 M.R.S. § 1487; 10 M.R.S. § 3253",
+          "rule": "Home Construction Contracts Act requires written contracts >$3,000 and strictly caps down payments at one-third of the total contract price; non-privity lien claimants must record within 90 days."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Eaton v. Sontag",
+          "citation": "387 A.2d 33 (Me. 1978)",
+          "holding": "Addressed actionable misrepresentation versus seller puffery in real estate sales and the buyer's remedies of rescission or damages."
+        }
+      ],
+      "draftingTraps": [
+        "Collecting an upfront deposit exceeding one-third of the contract price on a Maine residential construction contract over $3,000 violates 10 M.R.S. § 1487 and constitutes a Maine Unfair Trade Practices Act violation.",
+        "Attempting a 30-day forfeiture on a Maine residential land contract violates 14 M.R.S. § 6203-F's mandatory 60-day cure period.",
+        "Using non-judicial power-of-sale language in a Maine residential mortgage conflicts with Maine's mandatory judicial foreclosure process."
+      ]
+    },
+    "MI": {
+      "summary": "Michigan is a title-and-escrow mortgage state permitting both non-judicial foreclosure by advertisement and judicial foreclosure, with combined state ($3.75/$500) and county ($0.55–$0.75/$500) transfer taxes. Statutory dower was abolished in 2017, though spousal joinder remains required for tenancy by the entirety and constitutional homesteads. Land contract forfeitures follow strict statutory notice and 90-day (or 6-month if 50%+ paid) redemption rules, and Michigan mandates statutory construction lien waivers and a 20-day Notice of Furnishing.",
+      "keyStatutes": [
+        {
+          "citation": "MCL §§ 558.30, 600.6023; Mich. Const. art. X, § 3",
+          "rule": "Dower abolished in 2017, but spousal joinder is still required for tenancy by the entirety and constitutional homestead conveyances/mortgages."
+        },
+        {
+          "citation": "MCL §§ 565.951 et seq., 207.525",
+          "rule": "Seller Disclosure Act requires statutory disclosure for 1–4 unit homes; state transfer tax is 0.75% ($3.75/$500) plus county transfer tax."
+        },
+        {
+          "citation": "MCL §§ 600.5726, 600.5744",
+          "rule": "Land contract summary forfeiture requires a 15-day notice of forfeiture and provides a 90-day redemption period (6 months if 50%+ of purchase price has been paid)."
+        },
+        {
+          "citation": "MCL §§ 570.1108, 570.1109, 570.1115, 570.151",
+          "rule": "Requires Notice of Commencement, 20-day Notice of Furnishing, and statutory conditional/unconditional lien waiver forms; Builders' Trust Fund Act imposes fiduciary/criminal duties on contract funds."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Rothenberg v. Follman",
+          "citation": "19 Mich. App. 383, 172 N.W.2d 845 (1969)",
+          "holding": "Held that courts of equity retain jurisdiction to relieve a defaulting land-contract vendee from harsh forfeiture even after statutory forfeiture proceedings when forfeiture would be unreasonable."
+        },
+        {
+          "caseName": "Weeks v. Slavik Builders, Inc.",
+          "citation": "384 Mich. 257, 181 N.W.2d 271 (1970)",
+          "holding": "Recognized an implied warranty of fitness for purpose intended in the sale of a new residential home by a builder-vendor."
+        }
+      ],
+      "draftingTraps": [
+        "Using non-statutory mechanics' lien waiver language instead of the statutory forms in MCL § 570.1115 creates enforceability challenges in Michigan.",
+        "Attempting immediate repossession on a Michigan land contract without serving the 15-day forfeiture notice and honoring the 90-day or 6-month statutory redemption period violates MCL § 600.5726 et seq.",
+        "Contracting for residential construction or remodeling >=$600 without a LARA Residential Builder license bars the contractor from suing to collect or enforcing a lien (MCL § 339.2412)."
+      ]
+    },
+    "MN": {
+      "summary": "Minnesota is a title-and-escrow mortgage state (with both Abstract and Torrens land registration systems) that enforces strict spousal joinder for homesteads and requires grantor marital status on every deed. Contracts for deed require statutory cancellation with a 60-day cure period—expanded to 90 days with mandatory disclosures and 4-month recording for investor-sellers under Minn. Stat. ch. 559A. General contractors must embed statutory pre-lien notice language directly inside residential written contracts (or serve within 10 days).",
+      "keyStatutes": [
+        {
+          "citation": "Minn. Stat. §§ 507.02, 507.021",
+          "rule": "Both spouses must join in conveying or mortgaging a homestead regardless of title; grantor marital status must be stated on every deed."
+        },
+        {
+          "citation": "Minn. Stat. §§ 287.21, 287.035",
+          "rule": "State Deed Tax of 0.33% (0.34% Hennepin/Ramsey) and Mortgage Registry Tax of 0.23% (0.24% Hennepin/Ramsey), plus eCRV for sales >$3,000."
+        },
+        {
+          "citation": "Minn. Stat. § 559.21; Minn. Stat. ch. 559A",
+          "rule": "Statutory cancellation of a contract for deed requires personal service and a 60-day cure period (90 days, disclosures, and 4-month recording for covered residential investor-sellers under ch. 559A)."
+        },
+        {
+          "citation": "Minn. Stat. § 514.011; § 326B.805",
+          "rule": "General contractors must include exact statutory pre-lien notice in the written contract (or serve within 10 days); subcontractors must serve pre-lien notice within 45 days; residential builders >=$15k/yr must be DLI-licensed."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Miller v. Snedeker",
+          "citation": "257 Minn. 204, 101 N.W.2d 213 (1960)",
+          "holding": "Addressed cancellation of real estate purchase contracts under Minn. Stat. § 559.21 and the exclusivity of statutory cancellation procedures for terminating a buyer's equitable interest."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting the grantor's marital status on a Minnesota deed (even for an unmarried grantor) violates Minn. Stat. § 507.021 and creates a title defect.",
+        "Omitting the verbatim Minn. Stat. § 514.011 pre-lien notice inside a residential construction contract (or failing to serve it within 10 days) completely forfeits the general contractor's lien rights.",
+        "Using a generic 30-day forfeiture clause in a Minnesota contract for deed is void under Minn. Stat. § 559.21 (60-day cure) and ch. 559A (90-day cure for investor-sellers)."
+      ]
+    },
+    "MO": {
+      "summary": "Missouri is a title-and-escrow deed-of-trust state (predominantly non-judicial) with zero state transfer tax, where title insurers routinely require spousal joinder to clear marital-fraud claims under RSMo § 474.150(2). There is no comprehensive statewide seller disclosure statute (except meth and landfill disclosures), though standardized brokerage forms are customary. Missouri has unique residential lien prerequisites: original contractors must give a statutory Notice to Owner prior to payment, remodel subcontractors need a signed Consent of Owner, and statutory lien waivers apply.",
+      "keyStatutes": [
+        {
+          "citation": "RSMo §§ 474.150(2), 442.420",
+          "rule": "Non-owner spouse can challenge conveyances in fraud of marital rights (spousal joinder customary); 'grant, bargain, and sell' implies statutory covenants of title unless restricted."
+        },
+        {
+          "citation": "RSMo §§ 442.606, 260.213",
+          "rule": "Mandates disclosure of prior methamphetamine production and solid-waste/demolition landfills on residential property."
+        },
+        {
+          "citation": "RSMo §§ 429.012, 429.013, 429.016",
+          "rule": "Original residential contractors must give verbatim Notice to Owner before receiving payment; residential repair/remodel subs require a signed Consent of Owner; new residential construction uses Notice of Rights; statutory lien waivers apply."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Smith v. Old Warson Development Co.",
+          "citation": "479 S.W.2d 795 (Mo. 1972)",
+          "holding": "Held that a builder-vendor of a new home impliedly warrants habitability and quality of construction, abandoning caveat emptor for new residential sales."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting the verbatim boldface RSMo § 429.012 Notice to Owner in a Missouri residential construction contract (before receiving any payment) completely bars the original contractor from filing a mechanics' lien.",
+        "Failing to obtain a signed Consent of Owner under RSMo § 429.013 strips subcontractors of lien rights on residential remodeling/repair projects.",
+        "Using 'grant, bargain, and sell' in a Missouri special warranty or quitclaim deed without express limitation can inadvertently trigger statutory covenants under RSMo § 442.420."
+      ]
+    },
+    "MS": {
+      "summary": "Mississippi is an attorney-closing, non-judicial deed-of-trust state with zero real estate transfer or mortgage recording tax, where deeds are recorded with the County Chancery Clerk. Non-owning spouses must sign any deed or deed of trust encumbering a homestead or the instrument is void, and broker-assisted 1–4 unit residential sales require a Property Condition Disclosure Statement. Mississippi mandates statutory mechanics' lien waiver forms and a 10-day pre-lien notice on single-family residential jobs.",
+      "keyStatutes": [
+        {
+          "citation": "Miss. Code Ann. § 89-1-29",
+          "rule": "Non-owning spouse must sign any conveyance or deed of trust encumbering the homestead or the instrument is void; dower and curtesy are abolished (§ 93-3-5)."
+        },
+        {
+          "citation": "Miss. Code Ann. §§ 89-1-501 to 89-1-523",
+          "rule": "Mandates delivery of a Property Condition Disclosure Statement (PCDS) on 1–4 unit residential sales involving a licensed broker or agent."
+        },
+        {
+          "citation": "Miss. Code Ann. §§ 85-7-407, 85-7-409, 85-7-419",
+          "rule": "Requires 10-day Pre-Lien Notice to owner on single-family residential projects, 30-day Notice to Contractor on commercial/bonded jobs, and mandatory statutory lien waiver forms."
+        },
+        {
+          "citation": "Miss. Code Ann. §§ 31-3-1 et seq., 73-59-1 et seq.",
+          "rule": "MS State Board of Contractors license required for residential construction >$50,000, residential remodeling >$10,000, and commercial >$50,000."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Oliver v. City Builders, Inc.",
+          "citation": "303 So. 2d 466 (Miss. 1974)",
+          "holding": "Recognized an implied warranty of reasonable skill and habitability in the sale of a new home by a builder-vendor to the initial purchaser."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting a non-titled spouse's signature on a deed or deed of trust encumbering a Mississippi homestead renders the instrument void under Miss. Code Ann. § 89-1-29.",
+        "Using non-statutory mechanics' lien waivers instead of the statutory forms prescribed by Miss. Code Ann. § 85-7-419 risks unenforceability.",
+        "Performing residential remodeling over $10,000 without a Mississippi residential remodeler license exposes the contractor to statutory penalties and contract defenses."
+      ]
+    },
+    "MT": {
+      "summary": "Montana is a non-disclosure, title-and-escrow, non-judicial deed-of-trust (Small Tract Financing Act) state with a constitutional ban on real estate transfer taxes (Realty Transfer Certificate still required). If a Homestead Declaration is recorded, both spouses must execute and acknowledge any conveyance or encumbrance. Contracts for Deed are common and enforceable, subject to Montana's statutory anti-forfeiture relief (Mont. Code Ann. § 28-1-104), and subcontractors must serve and file a 20-day Notice of Right to Claim a Lien.",
+      "keyStatutes": [
+        {
+          "citation": "Mont. Code Ann. §§ 70-32-301, 15-7-308; Mont. Const. Art. VIII, § 17",
+          "rule": "Both spouses must execute/acknowledge deeds or encumbrances of a declared homestead; transfer taxes are constitutionally barred and Realty Transfer Certificates are confidential."
+        },
+        {
+          "citation": "Mont. Code Ann. §§ 70-20-115, 70-16-703, 75-3-606",
+          "rule": "Mandates residential Seller's Property Disclosure Statement, plus statutory mold, radon, and meth disclosures."
+        },
+        {
+          "citation": "Mont. Code Ann. § 28-1-104",
+          "rule": "Anti-forfeiture statute allows a defaulting buyer under a Contract for Deed to obtain equitable relief from forfeiture upon making full compensation, absent gross negligence or willful breach."
+        },
+        {
+          "citation": "Mont. Code Ann. §§ 71-3-531, 71-3-535",
+          "rule": "Non-privity claimants must serve a Notice of Right to Claim a Lien within 20 days of first furnishing and file it with the county clerk within 5 business days; liens must be filed within 90 days of final furnishing."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Chandler v. Madsen",
+          "citation": "197 Mont. 234, 642 P.2d 1028 (1982)",
+          "holding": "Held that a builder-vendor of a new residence is strictly liable under an implied warranty of habitability for latent structural defects (such as settling caused by expansive soils)."
+        }
+      ],
+      "draftingTraps": [
+        "Assuming a Montana Small Tract Financing Act Trust Indenture (deed of trust) applies to parcels exceeding 40 acres—parcels over 40 acres must use a mortgage and judicial foreclosure (Mont. Code Ann. § 71-1-304).",
+        "Omitting spousal joinder on a deed or trust indenture when a Homestead Declaration is of record violates Mont. Code Ann. § 70-32-301.",
+        "Missing the 20-day service AND 5-business-day county-clerk filing deadlines for the Notice of Right to Claim a Lien (Mont. Code Ann. § 71-3-531) destroys subcontractor lien rights."
+      ]
+    },
+    "NC": {
+      "summary": "North Carolina is an attorney-closing, non-judicial deed-of-trust state where residential contracts uniquely use a non-refundable 'Due Diligence Fee' paid directly to the seller for an unrestricted termination window. Non-owning spouses must join deeds to waive statutory marital rights (N.C.G.S. § 29-30), and contracts for deed and lease-options are strictly regulated under Chapters 47H and 47G (5-business-day recording, 30-day cure notices). Private construction projects costing $40,000+ require a designated Lien Agent (liensnc.com) and 15-day Notice to Lien Agent.",
+      "keyStatutes": [
+        {
+          "citation": "N.C.G.S. §§ 29-30, 39-13, 105-228.30",
+          "rule": "Non-owning spouse must join deeds to waive marital elective/life-estate rights (purchase-money deeds of trust exempt); state excise tax is $1.00/$500 (plus 1% local tax in 7 coastal counties)."
+        },
+        {
+          "citation": "N.C.G.S. Ch. 47E; N.C.G.S. § 22B-10",
+          "rule": "Mandates RPOADS and MOG disclosures (sellers may check 'No Representation'); pre-dispute contractual jury trial waivers are void under § 22B-10."
+        },
+        {
+          "citation": "N.C.G.S. Ch. 47G (Option Contracts); Ch. 47H (Contracts for Deed)",
+          "rule": "Requires recording within 5 business days, mandatory title/lien disclosures, 30-day written cure notice before forfeiture, and 3-business-day buyer cancellation right."
+        },
+        {
+          "citation": "N.C.G.S. §§ 44A-11.2, 87-1",
+          "rule": "Projects $40,000+ (excluding owner-occupied single-family residences) require a designated Lien Agent and 15-day Notice to Lien Agent; GC license required at $40,000+."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Hinson v. Jefferson",
+          "citation": "287 N.C. 422, 215 S.E.2d 102 (1975)",
+          "holding": "Held that where restrictive covenants limited property to residential use but the land could not support a septic system, the buyer was entitled to rescission under an implied warranty/mutual mistake exception to caveat emptor."
+        }
+      ],
+      "draftingTraps": [
+        "Including a pre-dispute jury trial waiver in a North Carolina commercial PSA is void and unenforceable under N.C.G.S. § 22B-10.",
+        "Omitting spousal joinder on a deed by a married North Carolina grantor leaves marital life-estate rights unextinguished under N.C.G.S. § 29-30.",
+        "Failing to record a residential lease-option (Ch. 47G) or contract for deed (Ch. 47H) within 5 business days violates North Carolina statutes and triggers UDAP remedies.",
+        "Omitting a Due Diligence Fee / Due Diligence Date structure in a North Carolina residential offer diverges from standard NC Offer to Purchase practice."
+      ]
+    },
+    "ND": {
+      "summary": "North Dakota is a title-and-escrow, judicial-foreclosure mortgage state with zero state real estate transfer tax (requiring a Statement of Full Consideration on the face of the deed) and strict spousal homestead joinder. Cancellation of a contract for deed is heavily protected under N.D.C.C. ch. 32-18, granting a 6-month (or 1-year) statutory cure/redemption period. All mechanics' lien claimants must serve a 10-day written notice of intent before recording, and contractors performing work over $4,000 must hold a state license.",
+      "keyStatutes": [
+        {
+          "citation": "N.D.C.C. §§ 47-18-05, 11-18-02.2",
+          "rule": "Both spouses must execute and acknowledge conveyances or mortgages of a homestead; zero transfer tax, but a Statement of Full Consideration must appear on the face of the deed."
+        },
+        {
+          "citation": "N.D.C.C. ch. 32-18 (§ 32-18-04)",
+          "rule": "Statutory cancellation of a contract for deed grants a 6-month (or 1-year in specified default circumstances) statutory cure/redemption period."
+        },
+        {
+          "citation": "N.D.C.C. § 35-27-02; ch. 43-07",
+          "rule": "All construction lien claimants must serve 10-day written notice of intent before recording; state contractor license (Class A–D) required for jobs >$4,000."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Dobler v. Malloy",
+          "citation": "214 N.W.2d 510 (N.D. 1973)",
+          "holding": "Adopted the implied warranty of fitness for purpose/habitability in residential construction contracts where the builder constructs a home for a homeowner."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting the Statement of Full Consideration (or statutory exemption) on the face of a North Dakota deed results in County Recorder rejection under N.D.C.C. § 11-18-02.2.",
+        "Drafting a 30-day forfeiture clause in a North Dakota contract for deed is void under N.D.C.C. § 32-18-04's 6-month to 1-year statutory redemption period.",
+        "Recording a construction lien without first serving the 10-day notice of intent under N.D.C.C. § 35-27-02 invalidates the lien."
+      ]
+    },
+    "NE": {
+      "summary": "Nebraska is a title-and-escrow state permitting both mortgages (judicial) and deeds of trust (non-judicial), with a $2.25/$1,000 Documentary Stamp Tax and strict spousal homestead joinder (both spouses must sign and acknowledge the same instrument). Residential sellers must deliver a statutory Property Condition Disclosure Statement (plus SID disclosures where applicable), and installment land contracts are generally treated as equitable mortgages requiring judicial foreclosure. Contractors must register with the Nebraska Department of Labor.",
+      "keyStatutes": [
+        {
+          "citation": "Neb. Rev. Stat. §§ 40-104, 76-901",
+          "rule": "Both spouses must execute and acknowledge the same instrument to convey or encumber a homestead; Documentary Stamp Tax is $2.25/$1,000 (Form 521 required)."
+        },
+        {
+          "citation": "Neb. Rev. Stat. §§ 76-2,120, 31-727.03",
+          "rule": "Mandates Seller Property Condition Disclosure Statement for residential sales and Sanitary and Improvement District (SID) disclosures."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 52-125 et seq.",
+          "rule": "Nebraska Construction Lien Act requires no mandatory pre-work preliminary notice; liens are recorded within 120 days of final furnishing."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 48-2101 et seq.",
+          "rule": "Contractor Registration Act requires Department of Labor registration with proof of liability and workers' compensation insurance."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Henggeler v. Jindra",
+          "citation": "191 Neb. 317, 214 N.W.2d 625 (1974)",
+          "holding": "Held that a building contractor/builder-vendor impliedly warrants that a newly constructed home is built in a workmanlike manner and is reasonably fit for habitation."
+        },
+        {
+          "caseName": "Riffey v. Schulke",
+          "citation": "193 Neb. 317, 227 N.W.2d 4 (1975)",
+          "holding": "Reaffirmed that strict foreclosure of a land contract is a harsh remedy and Nebraska courts will generally treat installment land contracts as equitable mortgages with redemption rights."
+        }
+      ],
+      "draftingTraps": [
+        "Having spouses execute separate counterpart deeds for a Nebraska homestead violates Neb. Rev. Stat. § 40-104, which requires both spouses to execute and acknowledge the SAME instrument.",
+        "Relying on summary non-judicial forfeiture in a Nebraska land contract conflicts with Nebraska equitable-mortgage precedent (Riffey v. Schulke).",
+        "Omitting Sanitary and Improvement District (SID) disclosures in suburban Omaha/Lincoln residential contracts violates Neb. Rev. Stat. § 31-727.03."
+      ]
+    },
+    "NH": {
+      "summary": "New Hampshire is a hybrid-closing, non-judicial mortgage state with a 1.5% Real Estate Transfer Tax ($15/$1,000, split 0.75% buyer / 0.75% seller) and a strict spousal homestead-release rule ($120k per person / $240k married). Sellers must provide written disclosures of water supply, sewage disposal, insulation, radon, arsenic, and lead under RSA 477:4-d. Mechanics' liens are perfected through a court writ of attachment within 120 days of last work, and subcontractors must provide 30-day written accounts.",
+      "keyStatutes": [
+        {
+          "citation": "N.H. RSA 480:5-a; RSA 78-B:1",
+          "rule": "Non-titled spouse must sign deed to release homestead rights ($120k/$240k); transfer tax is 1.5% ($15/$1,000) split equally between buyer and seller."
+        },
+        {
+          "citation": "N.H. RSA 477:4-a, 477:4-d",
+          "rule": "Mandates written disclosure of water supply, sewage disposal, insulation, radon, arsenic, and lead paint in residential property sales."
+        },
+        {
+          "citation": "N.H. RSA 447:5–10",
+          "rule": "Subcontractors must give owner notice and 30-day written accounts; mechanics' liens are perfected via court writ of attachment within 120 days of last labor/materials."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Lempke v. Dagenais",
+          "citation": "130 N.H. 782, 547 A.2d 290 (1988)",
+          "holding": "Held that the implied warranty of workmanlike quality in new residential construction extends to subsequent purchasers without privity of contract for latent defects."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting a non-titled spouse's homestead release signature on a New Hampshire deed leaves the conveyance subject to a $120,000 statutory homestead right under RSA 480:5-a.",
+        "Attempting to perfect a New Hampshire mechanics' lien merely by recording a notice in the Registry of Deeds without obtaining a court writ of attachment within 120 days fails under RSA 447:10.",
+        "Failing to budget for the 0.75% buyer-side and 0.75% seller-side transfer tax creates closing shortfalls."
+      ]
+    },
+    "NJ": {
+      "summary": "New Jersey is an attorney-closing, judicial-foreclosure mortgage state with a mandatory 3-business-day Attorney Review clause in all broker-prepared residential contracts, a 1% buyer-paid Mansion Tax above $1M, and statutory spousal joint-possession release for the principal matrimonial residence. Developers and brokers must disclose known material off-site conditions (Strawn v. Canuso), and flood-risk disclosure is mandatory under P.L. 2023, c. 93. Residential construction liens require filing a Notice of Unpaid Balance (NUB) within 60 days AND completing mandatory AAA arbitration before filing a lien.",
+      "keyStatutes": [
+        {
+          "citation": "N.J.S.A. 3B:28-3; N.J.S.A. 46:15-7, 46:15-7.2",
+          "rule": "Non-titled spouse must join to convey the principal matrimonial residence; graduated seller Realty Transfer Fee plus 1% buyer Mansion Tax on transfers >$1,000,000."
+        },
+        {
+          "citation": "N.J.S.A. 46:8-50 (P.L. 2023, c. 93); N.J.S.A. 54:50-38",
+          "rule": "Mandates Flood Risk disclosures in residential sales; Bulk Sales Act requires Form C-9600 filing 10 business days before commercial closings to shield buyer from seller tax liability."
+        },
+        {
+          "citation": "N.J.S.A. 2A:44A-21",
+          "rule": "Residential construction liens require filing a Notice of Unpaid Balance (NUB) within 60 days of last work AND completing mandatory AAA arbitration before filing the lien claim within 120 days."
+        },
+        {
+          "citation": "N.J.S.A. 56:8-138",
+          "rule": "Home Improvement Contractors must register with NJ DCA, carry $500,000 CGL insurance, and use written contracts >$500 with a 3-day cancellation notice."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "New Jersey State Bar Ass'n v. New Jersey Ass'n of Realtor Boards",
+          "citation": "93 N.J. 470, 461 A.2d 1112 (1983)",
+          "holding": "Approved broker-prepared residential sales contracts only if they contain a verbatim, conspicuous 3-business-day Attorney Review clause allowing either party's counsel to disapprove the contract."
+        },
+        {
+          "caseName": "Strawn v. Canuso",
+          "citation": "140 N.J. 43, 657 A.2d 420 (1995)",
+          "holding": "Held that builder-developers and their brokers have an affirmative duty to disclose known off-site physical conditions (such as a nearby hazardous waste landfill) materially affecting property value."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting the verbatim 3-business-day Attorney Review clause in a broker-prepared New Jersey residential purchase offer violates NJSBA v. NJAR and risks contract invalidation.",
+        "Filing a residential construction lien in New Jersey without first filing a NUB within 60 days and completing AAA arbitration under N.J.S.A. 2A:44A-21 renders the lien void.",
+        "Closing a New Jersey commercial real estate PSA without filing a Bulk Sale Notification (Form C-9600) at least 10 business days pre-closing exposes the buyer to personal liability for the seller's NJ taxes.",
+        "Omitting NJ Consumer Fraud Act / HIC registration disclosures (N.J.S.A. 56:8-138) on residential remodel contracts >$500 exposes the contractor to treble damages and attorney fees."
+      ]
+    },
+    "NM": {
+      "summary": "New Mexico is a community-property, non-disclosure, title-and-escrow, judicial-foreclosure mortgage state with zero state transfer tax. Any unilateral conveyance or mortgage of community real property without both spouses' signatures is strictly VOID (not merely voidable) under N.M. Stat. Ann. § 40-3-13. Real Estate Contracts (land contracts with escrowed deeds) are widely used but cannot be forfeited where forfeiture shocks the conscience, and unlicensed contractors are strictly barred from suing or filing mechanics' liens.",
+      "keyStatutes": [
+        {
+          "citation": "N.M. Stat. Ann. § 40-3-13",
+          "rule": "Both spouses MUST join in all conveyances or mortgages of community real property; any unilateral instrument is void ab initio."
+        },
+        {
+          "citation": "N.M. Stat. Ann. §§ 47-13-1 et seq., 7-38-12.1",
+          "rule": "Real Estate Disclosure Act mandates estimated property tax levy disclosure prior to offer acceptance; confidential Residential Property Transfer Affidavit must be filed within 30 days of recording."
+        },
+        {
+          "citation": "N.M. Stat. Ann. §§ 48-2-2.1, 48-2-6",
+          "rule": "Requires 60-day preliminary notice on 1–4 unit residential jobs >$5,000 for non-privity claimants; liens due within 120 days (original contractor) or 90 days (subcontractors)."
+        },
+        {
+          "citation": "N.M. Stat. Ann. § 60-13-30",
+          "rule": "CID contractor licensing required; unlicensed contractors are strictly barred from filing a mechanics' lien or suing to collect."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Eiferle v. Toppino",
+          "citation": "90 N.M. 469, 565 P.2d 340 (1977)",
+          "holding": "Held that while New Mexico Real Estate Contracts are generally enforceable, forfeiture will not be enforced where it shocks the conscience of the court given the buyer's substantial equity or equitable defenses."
+        },
+        {
+          "caseName": "Paperchase Partnership v. Bruckner",
+          "citation": "102 N.M. 221, 693 P.2d 587 (1985)",
+          "holding": "Addressed non-assignment clauses in New Mexico real estate contracts, holding that a subsequent independent sub-contract for sale did not constitute a prohibited assignment of the original real estate contract."
+        }
+      ],
+      "draftingTraps": [
+        "Allowing one spouse to sign a deed, easement, or mortgage on New Mexico community real estate renders the instrument completely VOID under N.M. Stat. Ann. § 40-3-13.",
+        "Using a deed-of-trust non-judicial foreclosure template on standard residential property (where judicial mortgage foreclosure is standard unless qualifying under the Deed of Trust Act) misstates remedies.",
+        "Omitting the mandatory pre-offer estimated property tax levy disclosure violates N.M. Stat. Ann. § 47-13-4."
+      ]
+    },
+    "NV": {
+      "summary": "Nevada is a community-property, title-and-escrow, non-judicial deed-of-trust state with county-tiered Real Property Transfer Taxes (up to $5.10/$1,000 in Clark County) and strict spousal joinder for community property and declared homesteads ($605,000 exemption). Sellers must deliver the statutory SRPD at least 10 days before conveyance. Nevada mandates a 31-day Notice of Right to Lien, a 15-day residential Notice of Intent to Lien, verbatim statutory lien waivers (NRS 108.2457), and a $1,000/10% deposit cap on residential pool/spa contracts.",
+      "keyStatutes": [
+        {
+          "citation": "NRS 123.230, 115.040; NRS Ch. 375",
+          "rule": "Both spouses must join to convey or encumber community realty or a declared homestead ($605k); RPTT is $1.95/$500 base ($2.55/$500 Clark County; $2.05/$500 Washoe/Churchill)."
+        },
+        {
+          "citation": "NRS 113.130, 116.4109",
+          "rule": "Mandates Seller's Real Property Disclosure Form at least 10 days before conveyance and CIC/HOA resale package with 5-day buyer cancellation right."
+        },
+        {
+          "citation": "NRS 108.245, 108.226(6), 108.2457",
+          "rule": "Requires 31-day Notice of Right to Lien (non-prime claimants), 15-day Notice of Intent to Lien on residential projects, and mandatory statutory lien waiver forms."
+        },
+        {
+          "citation": "NRS 624.320, 624.940",
+          "rule": "NSCB license required for projects >$1,000 or requiring a permit (unlicensed contractors barred from suing/liening); residential pool/spa deposits capped at lesser of $1,000 or 10%."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Nelson v. Heer",
+          "citation": "123 Nev. 217, 163 P.3d 420 (2007)",
+          "holding": "Held that under NRS Ch. 113 (NRS 113.140), a residential seller is only required to disclose defects of which the seller is actually aware, and has no statutory duty to disclose fully repaired prior water damage where no ongoing defect is known."
+        }
+      ],
+      "draftingTraps": [
+        "Using non-statutory mechanics' lien waivers instead of the verbatim NRS 108.2457 forms renders the waiver invalid under Nevada law.",
+        "Filing a residential mechanics' lien without serving the mandatory 15-day Notice of Intent to Lien (NRS 108.226(6)) invalidates the lien.",
+        "Omitting spousal joinder on a deed or deed of trust covering Nevada community property or a declared homestead violates NRS 123.230 and NRS 115.040."
+      ]
+    },
+    "NY": {
+      "summary": "New York is an attorney-closing, judicial-foreclosure mortgage state with substantial layered transfer taxes (0.4%–0.65% state, 1%–3.9% buyer Mansion Tax >=$1M, plus NYC RPTT and Mortgage Recording Tax). Effective March 20, 2024, New York REPEALED the $500 PCDA opt-out credit—1–4 family residential sellers must now deliver a completed Property Condition Disclosure Statement (with expanded flood questions). Long-term land contracts require judicial foreclosure (Bean v. Walker), and home improvement contracts >$500 must comply with GBL § 771 and escrow/bond advance deposits.",
+      "keyStatutes": [
+        {
+          "citation": "N.Y. Real Prop. Law § 462 (amended eff. Mar. 20, 2024)",
+          "rule": "Repealed the $500 opt-out credit; 1–4 unit residential sellers must deliver a completed Property Condition Disclosure Statement (including flood-risk disclosures) unless statutorily exempt."
+        },
+        {
+          "citation": "N.Y. Tax Law §§ 1402, 1402-a",
+          "rule": "State transfer tax (0.4%, rising to 0.65% on NYC residential >=$3M / commercial >=$2M) plus buyer Mansion Tax (1% statewide >=$1M; escalating to 3.9% in NYC at $25M+), plus NYC RPTT and Mortgage Recording Tax."
+        },
+        {
+          "citation": "N.Y. Lien Law §§ 10, 11, 71-a(4)",
+          "rule": "Mechanic's lien must be filed within 4 months of last work on single-family residential (8 months commercial) and served within 30 days; residential advance deposits must be escrowed or bonded."
+        },
+        {
+          "citation": "N.Y. Gen. Bus. Law § 771",
+          "rule": "Mandates written home improvement contracts >$500 with statutory notices, escrow/bond disclosures, progress-payment schedules, and a 3-business-day right to cancel."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Stambovsky v. Ackley",
+          "citation": "169 A.D.2d 254, 572 N.Y.S.2d 672 (N.Y. App. Div. 1st Dep't 1991)",
+          "holding": "Carved an equitable exception to caveat emptor, granting rescission where a seller publicized a home's 'haunted' reputation and failed to disclose a condition created by the seller that impaired value and could not be discovered by inspection."
+        },
+        {
+          "caseName": "Bean v. Walker",
+          "citation": "95 A.D.2d 70, 464 N.Y.S.2d 895 (N.Y. App. Div. 4th Dep't 1983)",
+          "holding": "Held that a residential land-contract vendee who has built substantial equity holds equitable title and cannot be summarily evicted; the vendor must foreclose as an equitable mortgage."
+        }
+      ],
+      "draftingTraps": [
+        "Including a '$500 seller disclosure credit' clause in a New York residential purchase contract is obsolete and unlawful after New York's March 20, 2024 repeal of the PCDA opt-out.",
+        "Failing to hold residential remodeling advance deposits in an escrow account or post a bond violates N.Y. Gen. Bus. Law § 771 and N.Y. Lien Law § 71-a(4).",
+        "Attempting summary eviction or non-judicial forfeiture under a New York land contract violates Bean v. Walker.",
+        "Omitting New York's Bargain and Sale Deed with Covenant Against Grantor's Acts (with statutory Lien Law § 13 trust-fund covenant) breaks NY title-recording custom."
+      ]
+    },
+    "OH": {
+      "summary": "Ohio is a title-and-escrow, judicial-foreclosure mortgage state that retains statutory inchoate dower (requiring non-owner spouses to join deeds and mortgages) and levies county conveyance fees ($1–$4/$1,000). The Ohio Land Installment Contracts Act (ORC ch. 5313) mandates 16 contract disclosures, 20-day recording, 30-day default notice, and mandatory judicial foreclosure once the buyer has paid for 5 years or 20% of the price. Residential construction contracts over $25,000 are governed by the Home Construction Service Suppliers Act (10% down-payment cap).",
+      "keyStatutes": [
+        {
+          "citation": "ORC § 2103.02; ORC §§ 319.54, 322.02",
+          "rule": "Retains statutory dower (inchoate one-third life estate) requiring non-owner spouse to join deeds/mortgages; county conveyance fee is $1–$4/$1,000 with DTE 100 statement."
+        },
+        {
+          "citation": "ORC § 5302.30",
+          "rule": "Residential Property Disclosure Act mandates the state-prescribed disclosure form for 1–4 unit residential transfers."
+        },
+        {
+          "citation": "ORC ch. 5313 (§§ 5313.02, 5313.07)",
+          "rule": "Land Installment Contracts Act mandates 16 statutory disclosures, recording within 20 days, 30-day default notice, and mandatory judicial foreclosure once 5 years or 20% of price is paid."
+        },
+        {
+          "citation": "ORC §§ 1311.011, 1311.05; ORC ch. 4722",
+          "rule": "21-day Notice of Furnishing if Notice of Commencement recorded; payment-in-full homeowner protection on residential jobs; Home Construction Service Suppliers Act (>=$25k) caps initial deposit at 10% (75% special-order)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Layman v. Binns",
+          "citation": "35 Ohio St. 3d 176, 519 N.E.2d 642 (1988)",
+          "holding": "Reaffirmed that caveat emptor bars recovery for patent, observable defects in real estate sales absent fraud or concealment, while preserving liability for fraudulent nondisclosure of latent defects."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting a non-titled spouse's dower release signature on an Ohio deed or mortgage leaves an unreleased one-third dower cloud on title under ORC § 2103.02.",
+        "Attempting summary forfeiture on an Ohio land contract after 5 years or 20% paid—or omitting any of ORC § 5313.02's 16 required disclosures—violates ORC ch. 5313.",
+        "Collecting more than a 10% down payment on a residential construction contract exceeding $25,000 (absent special-order materials) violates ORC § 4722.02."
+      ]
+    },
+    "OK": {
+      "summary": "Oklahoma is a hybrid-closing abstract-of-title state (where attorneys examine abstracts and issue Title Opinions) using mortgages with both judicial and non-judicial power-of-sale options, plus documentary stamp and mortgage recording taxes. Constitutional homestead joinder requires BOTH spouses to sign any homestead deed, mortgage, or contract, and 16 O.S. § 11A statutorily deems every contract for deed to be a mortgage requiring judicial foreclosure. Construction funds are subject to strict criminal embezzlement trust-fund duties under 42 O.S. §§ 152–153.",
+      "keyStatutes": [
+        {
+          "citation": "Okla. Const. Art. XII, § 2; 16 O.S. § 4",
+          "rule": "No deed, mortgage, or contract relating to a homestead is valid unless subscribed by BOTH spouses."
+        },
+        {
+          "citation": "16 O.S. § 11A",
+          "rule": "All contracts for deed establishing an immediate and continuing right of possession are statutorily deemed mortgages and must be judicially foreclosed—summary forfeiture is prohibited."
+        },
+        {
+          "citation": "60 O.S. § 831 et seq.; 68 O.S. §§ 1904, 3201",
+          "rule": "Mandates OREC Residential Property Condition Disclosure (or Disclaimer) Statement; Documentary Stamp Tax ($0.75/$500) and Real Estate Mortgage Tax ($0.02–$0.10/$100) apply."
+        },
+        {
+          "citation": "42 O.S. §§ 142.1, 142.6, 152–153",
+          "rule": "Requires 75-day pre-lien notice on owner-occupied residential and commercial ($10k+) jobs, statutory owner-occupied lien disclosure by original contractors, and strict Construction Trust Fund fiduciary/embezzlement duties."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Jeanguneat v. Jackie Hames Construction Co.",
+          "citation": "1978 OK 31, 576 P.2d 761",
+          "holding": "Adopted the implied warranty of habitability and workmanlike construction in the sale of a new home by a builder-vendor."
+        }
+      ],
+      "draftingTraps": [
+        "Including a summary forfeiture clause in an Oklahoma land contract is void under 16 O.S. § 11A, which treats all contracts for deed as mortgages requiring judicial foreclosure.",
+        "Omitting spousal joinder on a homestead deed, mortgage, or purchase contract renders the instrument void under Okla. Const. Art. XII, § 2.",
+        "Omitting Oklahoma's Abstract of Title examination / Attorney Title Opinion closing contingency conflicts with standard Oklahoma closing practice."
+      ]
+    },
+    "OR": {
+      "summary": "Oregon is a title-and-escrow, non-judicial deed-of-trust state with a constitutional ban on real estate transfer taxes (except grandfathered Washington County at $1/$1,000) and residential anti-deficiency protection after trustee's sale. Sellers of 1–4 unit homes must deliver a statutory disclosure statement with a 5-business-day buyer revocation window, and land sale contract forfeitures are strictly governed by ORS 93.905–.940 (60- to 120-day cure periods). Construction contractors must hold an Oregon CCB license, use written contracts over $2,000, and deliver the CCB Information Notice to Owner.",
+      "keyStatutes": [
+        {
+          "citation": "Or. Const. Art. IX, § 15; ORS 93.180",
+          "rule": "Prohibits state and local transfer taxes statewide (except grandfathered Washington County); recognizes Tenancy by the Entirety for married couples."
+        },
+        {
+          "citation": "ORS 105.464, 105.475; ORS 86.797",
+          "rule": "Mandates residential Seller's Property Disclosure Statement with a 5-business-day buyer right to revoke; bars deficiency judgments after non-judicial trustee's sale."
+        },
+        {
+          "citation": "ORS 93.905–.940",
+          "rule": "Exclusive non-judicial land-contract forfeiture statute requiring recorded Notice of Default and 60- to 120-day cure periods scaling by percentage paid."
+        },
+        {
+          "citation": "ORS 87.021, 87.093; ORS 701.131",
+          "rule": "Requires 8-business-day Notice of Right to a Lien (non-privity), CCB Information Notice to Owner on residential jobs >$2,000, and active CCB license (unlicensed contractors barred from suing/liening)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Yepsen v. Burgess",
+          "citation": "269 Or. 635, 525 P.2d 1019 (1974)",
+          "holding": "Adopted the implied warranty of workmanlike construction and habitability in the sale of a new house by a builder-vendor."
+        }
+      ],
+      "draftingTraps": [
+        "Attempting non-judicial forfeiture of an Oregon land contract without recording the statutory Notice of Default and honoring the 60- to 120-day cure window under ORS 93.905–.940 voids the forfeiture.",
+        "Omitting the CCB Information Notice to Owner (ORS 87.093) on a residential construction contract over $2,000 forfeits the direct contractor's statutory lien rights.",
+        "Assuming a private deed-of-trust lender can recover a deficiency judgment after a non-judicial trustee's sale violates ORS 86.797."
+      ]
+    },
+    "PA": {
+      "summary": "Pennsylvania is a title-and-escrow, judicial-foreclosure mortgage state with a 2% standard combined Realty Transfer Tax (1% state + 1% local, escalating to 4.278% in Philadelphia and 5% in Pittsburgh). Residential sellers must deliver a statutory RESDL disclosure prior to signing, and land contracts in Philadelphia and Pittsburgh are regulated by the Installment Land Contract Law (68 P.S. § 901). Under HICPA (73 P.S. § 517.1 et seq.), home improvement contracts >$5,000 strictly cap deposits at one-third plus special-order materials.",
+      "keyStatutes": [
+        {
+          "citation": "72 P.S. § 8102-C; 21 P.S. § 8",
+          "rule": "1% state + 1%+ local Realty Transfer Tax (4.278% Philadelphia; 5% Pittsburgh); 'grant and convey' implies special warranty covenants in deeds."
+        },
+        {
+          "citation": "68 Pa.C.S. § 7301 et seq.",
+          "rule": "Real Estate Seller Disclosure Law (RESDL) mandates delivery of a written Property Disclosure Statement for 1–4 unit residential transfers before signing."
+        },
+        {
+          "citation": "68 P.S. § 901 et seq.; 41 P.S. § 403 (Act 6)",
+          "rule": "Installment Land Contract Law (Philadelphia/Pittsburgh) requires 30-day cure notice and limits forfeiture; Act 6 pre-foreclosure notice protections apply statewide to covered residential mortgages/contracts."
+        },
+        {
+          "citation": "73 P.S. § 517.1 et seq. (HICPA); 49 P.S. § 1501.3",
+          "rule": "HICPA mandates AG registration, 3-day rescission notice, and caps deposits on contracts >$5,000 at one-third plus special-order materials; State Construction Notices Directory applies to projects >=$1.5M."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Elderkin v. Gaster",
+          "citation": "447 Pa. 118, 288 A.2d 771 (1972)",
+          "holding": "Abandoned caveat emptor for new home sales, holding that a builder-vendor impliedly warrants reasonable workmanship and habitability (including a potable water supply)."
+        }
+      ],
+      "draftingTraps": [
+        "Charging an upfront deposit exceeding one-third of the contract price (plus documented special-order materials) on a Pennsylvania home improvement contract >$5,000 violates HICPA (73 P.S. § 517.7) and voids contractor enforcement.",
+        "Omitting HICPA's mandatory contractor registration number, approximate start/completion dates, and 3-business-day right-of-rescission notice renders a residential remodel contract unenforceable by the contractor.",
+        "Failing to budget for Philadelphia's 4.278% or Pittsburgh's 5% combined realty transfer tax causes severe closing-cost errors."
+      ]
+    },
+    "RI": {
+      "summary": "Rhode Island is an attorney-closing, non-judicial mortgage state where deeds are recorded with municipal City or Town Clerks and incur a tiered Real Estate Conveyance Tax ($4.60/$1,000 up to $800k; $9.20/$1,000 above $800k) plus non-resident withholding. Residential sellers must deliver a detailed statutory disclosure prior to signing under R.I. Gen. Laws § 5-20.8-2. General contractors must include a statutory Notice of Possible Mechanic's Lien in the contract (or serve within 10 business days) and register with the CRLB.",
+      "keyStatutes": [
+        {
+          "citation": "R.I. Gen. Laws §§ 44-25-1, 33-25-2, 9-26-4.1",
+          "rule": "Conveyance Tax is 0.46% up to $800k and 0.92% on residential portion >$800k (6%/7% non-resident withholding); dower abolished, but surviving spouses hold a statutory life estate and $500k homestead exemption exists."
+        },
+        {
+          "citation": "R.I. Gen. Laws § 5-20.8-2",
+          "rule": "Mandates delivery of a detailed Real Estate Sales Disclosure form for 1–4 unit residential properties prior to signing a transfer agreement."
+        },
+        {
+          "citation": "R.I. Gen. Laws §§ 34-28-4, 34-28-4.1; § 5-65-3",
+          "rule": "General contractors must include statutory Notice of Possible Mechanic's Lien in contract or serve within 10 business days; all claimants must record/mail Notice of Intention within 200 days; CRLB registration required."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Padula v. J.J. Deb-Cin Homes, Inc.",
+          "citation": "111 R.I. 29, 298 A.2d 529 (1973)",
+          "holding": "Adopted the implied warranty of reasonable workmanship and habitability in the sale of a newly constructed home by a builder-vendor."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting the statutory Notice of Possible Mechanic's Lien (R.I. Gen. Laws § 34-28-4.1) inside a Rhode Island construction contract (or failing to serve it within 10 business days) forfeits the general contractor's lien rights.",
+        "Failing to account for Rhode Island's 6% (individual) or 7% (corporate) non-resident seller withholding at closing.",
+        "Recording deeds at a county level instead of the municipal City or Town Clerk Land Evidence Records."
+      ]
+    },
+    "SC": {
+      "summary": "South Carolina is an attorney-closing, judicial-foreclosure mortgage state requiring 2 subscribing witnesses on deeds (the notary may serve as the second witness) and a $3.70/$1,000 deed recording fee. Dower and curtesy were abolished (Boan v. Watson), and 1–4 unit residential sellers must deliver a statutory disclosure statement unless waived in writing. Under Lewis v. Premium Investment Corp., installment land contracts with substantial buyer equity cannot be forfeited and require judicial foreclosure.",
+      "keyStatutes": [
+        {
+          "citation": "S.C. Code Ann. §§ 27-7-10, 12-24-10, 20-5-10",
+          "rule": "Deeds require 2 subscribing witnesses (notary may be second witness); deed recording fee is $1.85/$500 ($3.70/$1,000); dower and curtesy are abolished."
+        },
+        {
+          "citation": "S.C. Code Ann. §§ 27-50-10 to 27-50-110",
+          "rule": "Residential Property Condition Disclosure Act mandates a disclosure statement for 1–4 unit sales unless exempt or waived in writing."
+        },
+        {
+          "citation": "S.C. Code Ann. §§ 29-5-23, 40-59-30",
+          "rule": "If GC files Notice of Project Commencement within 15 days, sub-subs must serve Notice of Furnishing; Residential Builders license required for jobs >$5,000."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Lewis v. Premium Investment Corp.",
+          "citation": "351 S.C. 167, 568 S.E.2d 361 (2002)",
+          "holding": "Held that an installment land contract vests equitable title in the buyer, and South Carolina courts will disallow strict forfeiture and require judicial foreclosure when the buyer has accumulated substantial equity."
+        },
+        {
+          "caseName": "Boan v. Watson",
+          "citation": "281 S.C. 516, 316 S.E.2d 401 (1984)",
+          "holding": "Abolished common-law dower in South Carolina prospectively as an unconstitutional gender-based classification (codified in S.C. Code Ann. § 20-5-10)."
+        }
+      ],
+      "draftingTraps": [
+        "Executing a South Carolina deed or easement without 2 subscribing witnesses violates S.C. Code Ann. § 27-7-10 and prevents recording.",
+        "Conducting a South Carolina real estate closing or title search without a South Carolina-licensed attorney constitutes unauthorized practice of law.",
+        "Enforcing a strict forfeiture clause in a South Carolina land contract where the buyer has built substantial equity violates Lewis v. Premium Investment Corp."
+      ]
+    },
+    "SD": {
+      "summary": "South Dakota is a title-and-escrow state permitting both mortgages and deeds of trust (judicial and non-judicial), with a $0.50/$500 Real Estate Transfer Fee and strict spousal homestead joinder (both spouses must sign the same joint instrument). Residential sellers must deliver a detailed statutory Seller's Property Condition Disclosure Statement, and foreclosure of an installment land contract requires a judicial action under SDCL ch. 21-50 with a court-set redemption period.",
+      "keyStatutes": [
+        {
+          "citation": "SDCL §§ 43-31-17, 43-4-21",
+          "rule": "Both spouses must concur in and sign the SAME joint instrument to convey or encumber a homestead; Real Estate Transfer Fee is $0.50/$500 (Certificate of Real Estate Value required)."
+        },
+        {
+          "citation": "SDCL §§ 43-4-37 to 43-4-44",
+          "rule": "Mandates a detailed statutory Seller's Property Condition Disclosure Statement for residential real property transfers."
+        },
+        {
+          "citation": "SDCL ch. 21-50",
+          "rule": "Foreclosure of an installment real estate contract requires a judicial strict-foreclosure action with a court-set equitable cure period (minimum 10 days)."
+        },
+        {
+          "citation": "SDCL §§ 44-9-50, 44-9-53",
+          "rule": "If owner/GC posts a Notice of Project Commencement, sub-tier claimants must serve a Notice of Furnishing within 60 days of last furnishing."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Waggoner v. Midwestern Development, Inc.",
+          "citation": "83 S.D. 57, 154 N.W.2d 803 (1967)",
+          "holding": "Adopted the implied warranty of reasonable workmanship and habitability in the sale of a new residential home by a builder-vendor."
+        }
+      ],
+      "draftingTraps": [
+        "Having spouses sign separate counterpart deeds for a South Dakota homestead violates SDCL § 43-31-17, which requires both spouses to sign the SAME joint instrument.",
+        "Attempting non-judicial forfeiture of a South Dakota land contract violates SDCL ch. 21-50's judicial foreclosure mandate.",
+        "Omitting the Contractor's Excise Tax license disclosure/registration under SDCL ch. 10-46A creates state tax liability."
+      ]
+    },
+    "TN": {
+      "summary": "Tennessee is a hybrid-closing, non-judicial deed-of-trust state with a $0.37/$100 transfer tax, a $0.115/$100 mortgage recordation tax (above $2,000), and mandatory spousal homestead joinder. Residential sellers must deliver a statutory disclosure statement unless the buyer signs a written waiver/as-is disclaimer. Uniquely, remote subcontractors have NO mechanics' lien rights on 1–4 unit owner-occupied residential property (Tenn. Code Ann. § 66-11-146), and home improvement contractors are capped at a one-third upfront deposit.",
+      "keyStatutes": [
+        {
+          "citation": "Tenn. Const. Art. XI, § 11; Tenn. Code Ann. §§ 26-2-301, 67-4-409",
+          "rule": "Non-owning spouse must join to waive homestead rights; transfer tax is $0.37/$100 and mortgage recordation tax is $0.115/$100 on indebtedness >$2,000."
+        },
+        {
+          "citation": "Tenn. Code Ann. §§ 66-5-201 to 66-5-210",
+          "rule": "Residential Property Disclosure Act mandates disclosure for 1–4 unit sales unless buyer signs a written as-is waiver/disclaimer."
+        },
+        {
+          "citation": "Tenn. Code Ann. §§ 66-11-145, 66-11-146",
+          "rule": "Remote subcontractors have NO lien rights on 1–4 unit owner-occupied residential property; on other projects, remote contractors must send a 90-day monthly Notice of Nonpayment."
+        },
+        {
+          "citation": "Tenn. Code Ann. §§ 62-6-501, 62-6-508",
+          "rule": "Contractor license required at $25,000+ (home improvement license $3k–$24,999 in designated counties); home improvement upfront deposits are strictly capped at one-third of the contract price."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Dixon v. Mountain City Construction Co.",
+          "citation": "632 S.W.2d 538 (Tenn. 1982)",
+          "holding": "Adopted the implied warranty of good workmanship and materials in new residential construction contracts by builder-vendors."
+        }
+      ],
+      "draftingTraps": [
+        "Demanding a deposit exceeding one-third of the contract price on a regulated Tennessee home improvement contract violates Tenn. Code Ann. § 62-6-508.",
+        "Omitting spousal joinder on a deed or deed of trust encumbering a Tennessee homestead fails to waive constitutional homestead rights.",
+        "Failing to account for Tennessee's $0.115/$100 mortgage recordation tax (above $2,000) when recording a private deed of trust."
+      ]
+    },
+    "TX": {
+      "summary": "Texas is a community-property, non-disclosure, title-and-escrow, non-judicial deed-of-trust state with zero transfer tax and the nation's strictest constitutional homestead protections (Art. XVI, § 50). Quitclaim deeds strip subsequent buyers of bona fide purchaser status (Geodyne Energy), residential contracts for deed and lease-options >180 days are heavily penalized under Tex. Prop. Code Ch. 5 Subch. D, and homestead mechanics' liens are void unless both spouses sign a written contract recorded before work starts. Statutory lien waivers (Tex. Prop. Code § 53.284) must be notarized.",
+      "keyStatutes": [
+        {
+          "citation": "Tex. Const. Art. XVI, § 50; Tex. Fam. Code § 5.001",
+          "rule": "Strict spousal joinder required to sell or encumber a homestead (even if separate property); home-equity loans face strict § 50(a)(6) limits (80% LTV, 12-day notice, non-recourse, title/attorney/lender office closing)."
+        },
+        {
+          "citation": "Tex. Prop. Code §§ 5.008, 13.006, 51.003",
+          "rule": "Mandates Seller's Disclosure Notice (incl. flood history); quitclaim deeds block BFP status for 4 years (§ 13.006); deficiency actions after non-judicial sale are subject to fair-market-value offset (§ 51.003)."
+        },
+        {
+          "citation": "Tex. Prop. Code Ch. 5, Subch. D (§§ 5.061–5.086)",
+          "rule": "Regulates residential contracts for deed and lease-options >180 days: bars underlying liens without strict exceptions (§ 5.085), mandates 30-day recording, annual accounting ($100–$250/day penalty), and trustee's sale (not forfeiture) at 40% paid or 48 payments."
+        },
+        {
+          "citation": "Tex. Prop. Code §§ 53.056, 53.254, 53.281, 53.284",
+          "rule": "Monthly fund-trapping notices (15th of 2nd/3rd month); homestead liens require a written contract signed by BOTH spouses and recorded before work begins; statutory lien waivers MUST be notarized."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Geodyne Energy Income Production Partnership I-E v. Newton Corp.",
+          "citation": "161 S.W.3d 482 (Tex. 2005)",
+          "holding": "Reaffirmed that a quitclaim deed conveys only the grantor's chance of title without warranty and puts the grantee on notice of title defects, precluding bona fide purchaser protection."
+        },
+        {
+          "caseName": "Humber v. Morton",
+          "citation": "426 S.W.2d 554 (Tex. 1968)",
+          "holding": "Held that a builder-vendor of a new house impliedly warrants that the house was constructed in a good workmanlike manner and is suitable for human habitation."
+        }
+      ],
+      "draftingTraps": [
+        "Using a Quitclaim Deed in Texas clouds title and blocks BFP protection for 4 years (Geodyne Energy; Tex. Prop. Code § 13.006)—use a Texas Deed Without Warranty instead.",
+        "Using a residential lease-option >180 days or a contract for deed on mortgaged Texas property without complying with Tex. Prop. Code Ch. 5 Subch. D (§ 5.085) gives the buyer a statutory right to rescind and recover all payments plus $100–$250/day accounting penalties.",
+        "Failing to have BOTH spouses sign and RECORD a residential remodeling contract before work begins voids any mechanics' lien on a Texas homestead (Tex. Prop. Code § 53.254), and unnotarized Texas statutory lien waivers are invalid (§ 53.281).",
+        "Using a generic private mortgage/deed of trust for a non-purchase-money loan on a Texas homestead violates Tex. Const. Art. XVI, § 50(a)(6) and forfeits all principal and interest."
+      ]
+    },
+    "UT": {
+      "summary": "Utah is a non-disclosure, title-and-escrow, non-judicial deed-of-trust state with zero transfer tax, where spousal joinder is customarily required on homestead conveyances. While there is no general statutory seller disclosure form, Utah REPC contracts mandate disclosures alongside statutory meth/HOA rules, and land-contract forfeitures are scrutinized under a 'shock the conscience' standard. Utah operates a mandatory electronic State Construction Registry (SCR) requiring 20-day preliminary filings, mandates statutory lien waivers (Utah Code § 38-1a-802), and protects homeowners who pay the GC in full via the Residence Lien Recovery Fund.",
+      "keyStatutes": [
+        {
+          "citation": "Utah Code §§ 78B-5-503, 78B-5-504",
+          "rule": "Automatic homestead exemption; title insurers customarily require spousal joinder on marital residence conveyances; zero transfer tax (non-disclosure state)."
+        },
+        {
+          "citation": "Utah Code §§ 38-1a-501, 38-1a-802",
+          "rule": "Mandatory electronic Preliminary Notice on the Utah State Construction Registry (SCR) within 20 days of first furnishing; verbatim statutory conditional/unconditional lien waivers required."
+        },
+        {
+          "citation": "Utah Code §§ 38-11-101 et seq., 58-55-604",
+          "rule": "Residence Lien Restriction protects homeowners who paid the original contractor in full; DOPL license required for projects >$3,000 (unlicensed contractors barred from suing/liening)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Dugan v. Jones",
+          "citation": "615 P.2d 1239 (Utah 1980)",
+          "holding": "Held that a real estate seller and broker can be held liable for negligent or fraudulent misrepresentation of material property facts (such as acreage), allowing buyer damages or rescission."
+        }
+      ],
+      "draftingTraps": [
+        "Failing to file an electronic Preliminary Notice on the Utah State Construction Registry (SCR) within 20 days of first furnishing forfeits prior-work lien rights under Utah Code § 38-1a-501.",
+        "Using non-statutory mechanics' lien waivers instead of the verbatim Utah Code § 38-1a-802 forms renders the waiver unenforceable.",
+        "Omitting DOPL contractor licensing verification on jobs >$3,000 risks unlicensed-contractor bars under Utah Code § 58-55-604."
+      ]
+    },
+    "VA": {
+      "summary": "Virginia is a hybrid-closing, non-judicial deed-of-trust state with both a seller-paid Grantor's Tax (plus regional Northern VA / Hampton Roads surtaxes) and a buyer-paid state and local Recordation Tax on deeds and deeds of trust. The Virginia Residential Property Disclosure Act is strictly 'buyer beware'—sellers deliver a statutory disclaimer acknowledgment directing buyers to inspect, though active concealment remains actionable (Van Deusen v. Snead). On 1–2 family residential projects with a designated Mechanics' Lien Agent (MLA), claimants must serve a 30-day Notice to MLA.",
+      "keyStatutes": [
+        {
+          "citation": "Va. Code Ann. §§ 58.1-801, 58.1-802, 58.1-803",
+          "rule": "Seller pays Grantor's Tax ($0.50/$500 + regional surtaxes); buyer pays state Recordation Tax ($0.25/$100) plus 1/3 local recordation tax on deeds and deeds of trust."
+        },
+        {
+          "citation": "Va. Code Ann. §§ 55.1-700 to 55.1-714, 55.1-2312",
+          "rule": "Strictly buyer-beware statutory acknowledgment form (with narrow mandatory disclosures for military airfields, defective drywall, septic waivers, and building-code violations); 3-day cancellation right on HOA/condo resale certificates."
+        },
+        {
+          "citation": "Va. Code Ann. § 43-4.01; § 54.1-1100 et seq.",
+          "rule": "30-day Notice to Mechanics' Lien Agent (MLA) required on 1–2 family residential jobs where an MLA is named on the building permit; DPOR Class C/B/A contractor license required at $1,000+."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Van Deusen v. Snead",
+          "citation": "247 Va. 324, 441 S.E.2d 207 (1994)",
+          "holding": "Held that while Virginia follows caveat emptor, a seller who takes affirmative steps to conceal a material defect (such as hiding foundation cracks) commits actionable fraud."
+        }
+      ],
+      "draftingTraps": [
+        "Treating Virginia's statutory disclosure form as an affirmative seller warranty rather than a buyer-beware disclaimer leaves buyers unprotected unless they add explicit inspection contingencies.",
+        "Failing to serve a 30-day Notice to Mechanics' Lien Agent (Va. Code Ann. § 43-4.01) when an MLA is listed on the residential building permit forfeits lien rights.",
+        "Underestimating Virginia closing costs by omitting the buyer-paid deed and deed-of-trust Recordation Taxes and regional Northern VA / Hampton Roads Grantor's surtaxes."
+      ]
+    },
+    "VT": {
+      "summary": "Vermont is an attorney-closing, judicial-foreclosure mortgage state where deeds are recorded with municipal Town/City Clerks and carry a strict spousal homestead-joinder rule (27 V.S.A. § 141 — unilateral homestead conveyances are wholly inoperative). Buyer-paid Property Transfer Tax is tiered (0.5%/1.45% primary residence; 3.62% non-primary/second homes since Aug 2024), plus 2.5% non-resident withholding and Land Gains Tax on short-term land flips. Residential land contracts require judicial foreclosure (12 V.S.A. § 4931), and contractors doing jobs >=$10,000 must register with OPR and use written contracts.",
+      "keyStatutes": [
+        {
+          "citation": "27 V.S.A. § 141; 32 V.S.A. §§ 9602, 10001",
+          "rule": "Non-titled spouse MUST join any homestead deed or non-purchase-money mortgage or it is wholly inoperative; tiered buyer-paid Property Transfer Tax (3.62% on second homes) and Land Gains Tax on <6-year land flips."
+        },
+        {
+          "citation": "12 V.S.A. § 4931 et seq.",
+          "rule": "Requires judicial foreclosure (rather than strict forfeiture) to terminate a buyer's equitable interest under a residential installment land contract."
+        },
+        {
+          "citation": "9 V.S.A. §§ 1921, 1924; 26 V.S.A. § 5501 et seq.",
+          "rule": "Mechanics' lien memorandum must be recorded within 180 days of payment due and enforced by writ of attachment within 180 days; OPR Residential Contractor Registry and written contracts required for jobs >=$10,000."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Bolkum v. Staab",
+          "citation": "133 Vt. 467, 346 A.2d 210 (1975)",
+          "holding": "Adopted the implied warranty against structural defects in the sale of a newly constructed home by a builder-vendor."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting a non-titled spouse's signature on a Vermont homestead deed or non-purchase-money mortgage renders the instrument wholly inoperative as to the homestead under 27 V.S.A. § 141.",
+        "Failing to account for Vermont's 3.62% Property Transfer Tax on non-primary/second homes or the Land Gains Tax on unimproved land held under 6 years.",
+        "Performing residential construction >=$10,000 without OPR registry and a compliant written contract violates 26 V.S.A. § 5501 et seq."
+      ]
+    },
+    "WA": {
+      "summary": "Washington is a community-property, title-and-escrow, non-judicial deed-of-trust state with graduated seller-paid Real Estate Excise Tax (1.10%–3.00% + local) and strong anti-deficiency protection after trustee's sale. Form 17 Seller Disclosure Statements are mandatory even for commercial and unimproved property (unless expressly waived), and SB 5191 (RCW 18.86.020, eff. 2024) strictly regulates written buyer-brokerage agreements and limited dual agency. Land contract forfeitures follow the exclusive 90-day statutory procedure in RCW Ch. 61.30.",
+      "keyStatutes": [
+        {
+          "citation": "RCW 26.16.030; RCW 82.45.060",
+          "rule": "Both spouses/registered domestic partners must join to convey or encumber community realty; graduated REET (1.10% up to $551k, up to 3.00% over $3.051M) plus local REET."
+        },
+        {
+          "citation": "RCW Ch. 64.06; RCW 18.86.020 (SB 5191)",
+          "rule": "Mandates Form 17 Seller Disclosure (3-business-day rescission) for residential, unimproved, AND commercial sales unless waived; mandates written brokerage services agreements with conspicuous compensation and limited-dual-agency disclosures."
+        },
+        {
+          "citation": "RCW 61.24.100; RCW Ch. 61.30",
+          "rule": "Bars deficiency judgments after non-judicial deed-of-trust trustee's sale; Real Estate Contract Forfeiture Act provides exclusive 90-day non-judicial land-contract forfeiture procedure."
+        },
+        {
+          "citation": "RCW 60.04.031; RCW 18.27.040, 18.27.114",
+          "rule": "60-day Notice of Right to Claim a Lien (10 days for new single-family residential); direct residential contractors (>=$1,000) must give Model Disclosure Statement and carry L&I registration/$30k bond."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Alejandre v. Bull",
+          "citation": "159 Wash. 2d 674, 153 P.3d 864 (2007)",
+          "holding": "Applied the economic loss rule (later refined as the independent duty doctrine) to bar a residential buyer's negligent-misrepresentation tort claim where the parties allocated defect risk in the purchase contract."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting an express written waiver of Washington's Form 17C Commercial Seller Disclosure (RCW 64.06.013) in a commercial PSA leaves the buyer with a 3-business-day statutory rescission right.",
+        "Failing to execute a compliant written brokerage services agreement with separate limited-dual-agency initialing and explicit exclusivity terms violates Washington SB 5191 (RCW 18.86.020).",
+        "Omitting the Model Disclosure Statement (RCW 18.27.114) on residential construction contracts >=$1,000 bars the contractor from asserting a mechanics' lien.",
+        "Attempting non-judicial land-contract forfeiture with less than the 90-day statutory cure period under RCW Ch. 61.30 voids the forfeiture."
+      ]
+    },
+    "WI": {
+      "summary": "Wisconsin is a Marital Property (community property), title-and-escrow, judicial-foreclosure mortgage state with a $3.00/$1,000 transfer fee (eRETR) and strict spousal homestead joinder (Wis. Stat. § 706.02(1)(f)). Transactions customarily use DSPS-approved WB-11 forms alongside statutory Real Estate Condition Reports, and land contracts cannot be forfeited non-judicially—vendors must file judicial strict foreclosure under Wis. Stat. § 846.30. Prime residential contractors must embed a statutory Identification Notice in the written contract (or serve within 10 days) and follow ATCP 110 home-improvement rules.",
+      "keyStatutes": [
+        {
+          "citation": "Wis. Stat. ch. 766; Wis. Stat. § 706.02(1)(f); § 77.22",
+          "rule": "Marital Property state with strict spousal joinder required to convey or encumber any homestead regardless of title; Real Estate Transfer Fee is $3.00/$1,000 with eRETR."
+        },
+        {
+          "citation": "Wis. Stat. § 709.02; § 846.30",
+          "rule": "Mandates statutory Real Estate Condition Report for 1–4 unit homes; land-contract defaults require judicial strict foreclosure with court-set redemption period (no non-judicial forfeiture)."
+        },
+        {
+          "citation": "Wis. Stat. §§ 779.02(2), 779.06(2); Wis. Admin. Code ch. ATCP 110",
+          "rule": "Prime residential contractors must include statutory Identification Notice in contract (or serve within 10 days), subs serve 60-day notice, and all claimants serve 30-day Notice of Intent; ATCP 110 strictly regulates home-improvement contracts."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Ollerman v. O'Rourke Co.",
+          "citation": "94 Wis. 2d 17, 288 N.W.2d 95 (1980)",
+          "holding": "Held that a subdivider-vendor of a residential lot has a duty to disclose known material sub-surface conditions (such as an uncapped well) not readily discernible to a non-commercial buyer."
+        },
+        {
+          "caseName": "Locke v. Bort",
+          "citation": "10 Wis. 2d 585, 103 N.W.2d 555 (1960)",
+          "holding": "Established core Wisconsin contract-construction principles for real estate purchase contingencies and conditions precedent."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting a non-titled spouse's signature on a deed or mortgage of a Wisconsin homestead violates Wis. Stat. § 706.02(1)(f) and renders the conveyance void.",
+        "Omitting the verbatim Wis. Stat. § 779.02(2)(a) Identification Notice in a 1–4 family residential construction contract (or failing to serve it within 10 days) forfeits the prime contractor's lien rights.",
+        "Including a non-judicial forfeiture clause in a Wisconsin land contract is unenforceable under Wis. Stat. § 846.30."
+      ]
+    },
+    "WV": {
+      "summary": "West Virginia is an attorney-closing, non-judicial deed-of-trust state with combined state and county realty transfer excise taxes ($2.20–$2.75/$500). Although there is no mandatory statutory seller disclosure form, Thacker v. Tyree imposes a clear common-law duty on sellers to disclose known material latent defects not discoverable by diligent inspection. Subcontractors need no pre-work notice but must serve and record a Notice of Mechanic's Lien within 100 days of completion, and residential contractors must be licensed at $5,000+.",
+      "keyStatutes": [
+        {
+          "citation": "W. Va. Code §§ 43-1-1, 43-1-2, 11-22-2",
+          "rule": "Dower and curtesy abolished, though spousal notice rules apply to address marital elective-share rights; realty transfer excise tax is $1.10 state + $0.55–$1.65 county per $500."
+        },
+        {
+          "citation": "W. Va. Code § 30-40-26",
+          "rule": "Licensed real estate brokers must disclose known material defects even though West Virginia has no statutory seller disclosure form."
+        },
+        {
+          "citation": "W. Va. Code §§ 38-2-8 to 38-2-11; § 30-42-6",
+          "rule": "Subcontractors/suppliers must serve and record Notice of Mechanic's Lien within 100 days of completion/last furnishing; contractor license required for residential jobs $5,000+ and commercial $25,000+."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Thacker v. Tyree",
+          "citation": "171 W. Va. 110, 297 S.E.2d 885 (1982)",
+          "holding": "Held that where a vendor is aware of defects or conditions that substantially affect the value or habitability of real property and are not discoverable by a diligent inspection, the vendor has a duty to disclose them."
+        }
+      ],
+      "draftingTraps": [
+        "Relying on an 'as-is' clause in West Virginia to shield a seller who conceals known latent structural or habitability defects fails under Thacker v. Tyree.",
+        "Conducting a West Virginia real estate closing or title examination without a West Virginia-licensed attorney risks UPL violations.",
+        "Missing the strict 100-day service AND recording deadline for subcontractor mechanics' liens under W. Va. Code § 38-2-9 extinguishes lien rights."
+      ]
+    },
+    "WY": {
+      "summary": "Wyoming is a non-disclosure, title-and-escrow, non-judicial foreclosure state (using both mortgages with power of sale and deeds of trust) with zero transfer tax. Conveyances or mortgages of a homestead require BOTH spousal joinder AND a verbatim statutory homestead release clause under Wyo. Stat. § 34-2-121, or the instrument is void as to the homestead. General contractors must serve a Preliminary Notice of Right to Lien BEFORE receiving any payment (including advances), and Wyoming mandates a statutory lien waiver form (Wyo. Stat. § 29-10-101).",
+      "keyStatutes": [
+        {
+          "citation": "Wyo. Stat. §§ 34-2-121, 34-1-142",
+          "rule": "Requires BOTH spousal joinder AND an express statutory homestead release clause in deeds/mortgages of a homestead; zero transfer tax, confidential Statement of Consideration required."
+        },
+        {
+          "citation": "Wyo. Stat. §§ 29-2-112, 29-10-101",
+          "rule": "General contractors must send Preliminary Notice of Right to Lien to the owner PRIOR to receiving any payment (including deposits); subcontractors must send notice within 30 days; statutory lien waiver form is mandatory."
+        },
+        {
+          "citation": "Wyo. Stat. § 33-28-303",
+          "rule": "Real estate licensees must disclose known adverse material facts; dual agency is not permitted (intermediary brokerage only)."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Tavares v. Horstman",
+          "citation": "542 P.2d 1275 (Wyo. 1975)",
+          "holding": "Abandoned caveat emptor for new home sales, holding that a builder-vendor impliedly warrants that a newly constructed residence is built in a skillful, workmanlike manner and is fit for habitation."
+        }
+      ],
+      "draftingTraps": [
+        "Omitting the exact statutory homestead release clause AND spousal execution/acknowledgment under Wyo. Stat. § 34-2-121 renders a homestead deed or mortgage void as to the homestead right.",
+        "Accepting an initial deposit or advance on a Wyoming construction contract before serving the Wyo. Stat. § 29-2-112 Preliminary Notice of Right to Lien forfeits the general contractor's lien rights.",
+        "Using non-statutory mechanics' lien waivers instead of the mandatory Wyo. Stat. § 29-10-101 form risks unenforceability."
+      ]
+    }
+  },
+  "templateSpotlights": {
+    "tpl-quitclaim-deed": {
+      "TX": {
+        "summary": "In Texas, quitclaim deeds are strongly disfavored because a quitclaim in the chain of title puts all subsequent purchasers on notice of potential title defects and strips them of bona fide purchaser (BFP) protection for 4 years. Texas practitioners use a 'Deed Without Warranty' instead, and married grantors must always include spousal joinder for homestead or community property.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Prop. Code § 13.006",
+            "rule": "A recorded quitclaim deed prevents subsequent purchasers from claiming BFP status until 4 years after recording (enacted 2021)."
+          },
+          {
+            "citation": "Tex. Const. Art. XVI, § 50; Tex. Fam. Code § 5.001",
+            "rule": "Both spouses must join in conveying a Texas homestead even if titled solely in one spouse's name."
+          }
+        ],
+        "draftingTraps": [
+          "Using 'quitclaim' language instead of a Texas Deed Without Warranty makes the property uninsurable by most Texas title companies for 4 years (Geodyne Energy, 161 S.W.3d 482).",
+          "Omitting spousal joinder or a non-homestead recital voids a homestead conveyance."
+        ]
+      },
+      "FL": {
+        "summary": "A Florida quitclaim deed requires strict execution formalities: notarization PLUS 2 subscribing witnesses whose printed names and post-office addresses appear on the instrument (mandatory since Jan 1, 2024). Married grantors conveying homestead property must have their spouse join in executing the deed, or include an express non-homestead recital.",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. §§ 689.01, 695.26(1)(c)",
+            "rule": "Requires 2 subscribing witnesses with witness post-office addresses in addition to notarization for recording."
+          },
+          {
+            "citation": "Fla. Const. Art. X, § 4(c)",
+            "rule": "Spousal joinder is mandatory to alienate homestead property regardless of how title is held."
+          }
+        ],
+        "draftingTraps": [
+          "Omitting witness post-office addresses causes immediate County Clerk recording rejection under Fla. Stat. § 695.26.",
+          "Transferring mortgaged Florida property by quitclaim deed still triggers Documentary Stamp Tax ($0.70/$100) on the unpaid mortgage balance unless a statutory marital/exempt transfer applies."
+        ]
+      },
+      "LA": {
+        "summary": "Louisiana is a civil-law jurisdiction that does not recognize common-law quitclaim deeds. To convey immovable property without warranties of title, parties must execute a civil-law 'Act of Sale Without Warranty' (or Donation/Transfer Without Warranty) by Authentic Act before a Louisiana notary and 2 witnesses, with both spouses concurring for community property.",
+        "keyStatutes": [
+          {
+            "citation": "La. Civ. Code arts. 1833, 2347",
+            "rule": "Authentic Act requires notary + 2 witnesses; concurrence of both spouses is mandatory to alienate community immovables."
+          },
+          {
+            "citation": "La. Civ. Code art. 2503",
+            "rule": "Exclusion of warranty of title must be expressly stated; even without warranty, seller remains liable for eviction caused by seller's own personal acts."
+          }
+        ],
+        "draftingTraps": [
+          "Using common-law 'remise, release, and quitclaim' recitals without civil-law Authentic Act formalities and parish conveyance-office recitals creates unmarketable title.",
+          "Failing to waive redhibition explicitly (La. Civ. Code art. 2548) leaves the transferor exposed to hidden-defect claims."
+        ]
+      }
+    },
+    "tpl-residential-construction-remodel": {
+      "CA": {
+        "summary": "California imposes the nation's strictest Home Improvement Contract (HIC) regime under Bus. & Prof. Code § 7159. Deposits are capped at the lesser of $1,000 or 10%, exact boldface statutory notices and a 3-day (5-day for seniors 65+) detachable Notice of Cancellation are mandatory, CSLB licensing is required at >=$1,000 (AB 2622, eff. 2025), and 4 verbatim statutory lien waivers must be used.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Bus. & Prof. Code §§ 7031, 7048, 7159, 7159.5",
+            "rule": "CSLB license required >=$1,000 (strict disgorgement if unlicensed); down payment capped at lesser of $1,000 or 10%; 3-day (5-day senior 65+) cancellation notice mandatory."
+          },
+          {
+            "citation": "Cal. Civ. Code §§ 8132, 8134, 8136, 8138",
+            "rule": "Mandates verbatim statutory conditional and unconditional progress and final mechanics' lien waiver forms."
+          }
+        ],
+        "draftingTraps": [
+          "Collecting a down payment above $1,000 or 10% (whichever is less) is a misdemeanor under Bus. & Prof. Code § 7159.5.",
+          "Omitting the 5-business-day cancellation notice for homeowners age 65+ or using non-statutory lien waivers violates California law."
+        ]
+      },
+      "FL": {
+        "summary": "Florida residential construction contracts over $2,500 must include a verbatim 12-point boldface Construction Lien Law warning (Fla. Stat. § 713.015), a Chapter 558 right-to-repair notice, and a recorded Notice of Commencement before work starts. Contractors taking >10% deposit face strict 30-day permit-application and 90-day start deadlines under Fla. Stat. § 489.126.",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. §§ 713.015, 713.13, 713.20",
+            "rule": "Mandates 12-pt boldface lien warning in contracts >$2,500, recorded Notice of Commencement, and statutory Ch. 713 lien waiver forms."
+          },
+          {
+            "citation": "Fla. Stat. §§ 489.126, 558.005",
+            "rule": "Deposits >10% trigger 30-day permit / 90-day start deadlines; conspicuous Ch. 558 pre-suit construction-defect notice required."
+          }
+        ],
+        "draftingTraps": [
+          "Omitting the 12-pt boldface Fla. Stat. § 713.015 lien warning or failing to record a Notice of Commencement exposes owners to double-payment risk and contractors to statutory defenses.",
+          "Accepting >10% deposit without applying for permits within 30 days triggers criminal/disciplinary liability under Fla. Stat. § 489.126."
+        ]
+      },
+      "TX": {
+        "summary": "A contractor CANNOT obtain a valid mechanics' lien on a Texas homestead unless the written contract sets forth the terms, is signed by BOTH spouses BEFORE work begins, and is recorded with the County Clerk (Tex. Prop. Code § 53.254). Residential contracts must also include statutory disclosure statements (§ 53.255) and RCLA notices (Ch. 27), and statutory lien waivers MUST be notarized.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Prop. Code §§ 53.254, 53.255",
+            "rule": "Homestead lien requires a written contract signed by BOTH spouses before work starts and recorded with the County Clerk, plus mandatory residential disclosure statement."
+          },
+          {
+            "citation": "Tex. Prop. Code §§ 53.281, 53.284; Ch. 27 (RCLA)",
+            "rule": "Statutory conditional/unconditional lien waivers must be notarized; RCLA notice required in residential construction contracts."
+          }
+        ],
+        "draftingTraps": [
+          "Having only one spouse sign a Texas residential remodeling contract—or failing to record it before starting work—completely voids the contractor's homestead lien.",
+          "Collecting unnotarized lien waivers violates Tex. Prop. Code § 53.281 and leaves the waiver unenforceable."
+        ]
+      },
+      "NY": {
+        "summary": "New York Gen. Bus. Law § 771 regulates all residential home improvement contracts over $500, requiring exact statutory notices, local licensing disclosures (e.g., NYC DCWP, Nassau/Suffolk/Westchester), a 3-business-day right to cancel, and mandatory escrow or surety-bond protection for all advance deposits under Lien Law § 71-a(4).",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Bus. Law § 771",
+            "rule": "Mandates written contracts >$500 with start/completion dates, progress-payment schedule, statutory lien notice, and 3-day cancellation notice."
+          },
+          {
+            "citation": "N.Y. Lien Law § 71-a(4)",
+            "rule": "Requires contractors to deposit residential advance payments into an escrow account within 5 business days or post an indemnity bond."
+          }
+        ],
+        "draftingTraps": [
+          "Depositing a New York homeowner's advance payment into a general operating account without a bond violates Lien Law § 71-a(4) and GBL § 771.",
+          "Performing work in NYC, Nassau, Suffolk, or Westchester without a local Home Improvement Contractor license bars the contractor from suing to collect or recovering in quantum meruit."
+        ]
+      },
+      "PA": {
+        "summary": "Pennsylvania's Home Improvement Consumer Protection Act (HICPA, 73 P.S. § 517.1 et seq.) requires Attorney General registration for contractors doing >=$5,000/yr, mandates specific written contract terms and a 3-business-day right of rescission for jobs >$500, and strictly caps deposits on contracts >$5,000 at one-third of the price plus special-order materials.",
+        "keyStatutes": [
+          {
+            "citation": "73 P.S. §§ 517.7, 517.9",
+            "rule": "Mandates AG registration number, start/completion dates, 3-day rescission notice, and caps deposits on contracts >$5,000 at one-third plus special-order materials."
+          }
+        ],
+        "draftingTraps": [
+          "Omitting any mandatory HICPA term (such as the AG registration number or toll-free AG verification phone number) renders the contract unenforceable by the contractor.",
+          "Collecting more than 1/3 upfront on a contract >$5,000 without documented special-order material invoices violates HICPA."
+        ]
+      }
+    },
+    "tpl-seller-financing-land-contract": {
+      "TX": {
+        "summary": "Texas Property Code Chapter 5, Subchapter D imposes the nation's harshest restrictions on residential contracts for deed. Selling mortgaged property on a land contract is generally illegal without strict § 5.085 compliance, contracts must be recorded within 30 days, sellers must send annual accounting statements by Jan 31 ($100–$250/day statutory penalty), and buyers who pay 40%+ or 48 payments cannot be forfeited—seller must hold a trustee's sale.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Prop. Code §§ 5.066, 5.076, 5.077, 5.085",
+            "rule": "Mandates 30-day recording, annual accounting ($100–$250/day penalty), fee-simple title/lender-consent rules (§ 5.085), and mandatory trustee's sale instead of forfeiture at 40% paid or 48 payments."
+          }
+        ],
+        "draftingTraps": [
+          "Using a Texas land contract while an existing mortgage remains on the property without satisfying § 5.085 entitles the buyer to rescind and recover all payments plus improvements.",
+          "Failing to send an annual accounting statement by January 31 triggers $100–$250/day statutory liquidated damages."
+        ]
+      },
+      "IN": {
+        "summary": "Under Indiana's landmark Skendzel v. Marshall decision, a residential land contract is treated as a secured mortgage rather than an executory contract subject to forfeiture. Unless the buyer has abandoned the property or paid only a minimal amount of the purchase price, the seller must pursue judicial mortgage foreclosure.",
+        "keyStatutes": [
+          {
+            "citation": "Ind. Code ch. 32-29-7 (Judicial Mortgage Foreclosure)",
+            "rule": "Governs judicial foreclosure and sheriff's sale required for residential land contracts with more than minimal buyer equity under Skendzel v. Marshall."
+          }
+        ],
+        "draftingTraps": [
+          "Drafting a summary forfeiture clause without recognizing Skendzel v. Marshall (261 Ind. 226) misleads both parties—judicial foreclosure is required once the buyer has meaningful equity."
+        ]
+      },
+      "KY": {
+        "summary": "Under Sebastian v. Floyd, 585 S.W.2d 381 (Ky. 1979), Kentucky strictly treats all installment land contracts as equitable mortgages. Forfeiture clauses are unenforceable as a matter of public policy, and sellers must foreclose judicially through the Master Commissioner upon buyer default.",
+        "keyStatutes": [
+          {
+            "citation": "KRS §§ 426.005, 382.135",
+            "rule": "Judicial foreclosure and Master Commissioner sale govern enforcement; recorded land contracts and resulting deeds must satisfy Kentucky recording/consideration rules."
+          }
+        ],
+        "draftingTraps": [
+          "Including a summary forfeiture or eviction remedy in a Kentucky land contract is void under Sebastian v. Floyd."
+        ]
+      },
+      "OH": {
+        "summary": "Ohio's Land Installment Contracts Act (ORC ch. 5313) mandates 16 specific written disclosures inside the contract, recording within 20 days, a 30-day statutory notice of default, and mandatory judicial foreclosure (prohibiting forfeiture) once the buyer has paid for 5 or more years or paid 20% or more of the purchase price.",
+        "keyStatutes": [
+          {
+            "citation": "ORC §§ 5313.02, 5313.05, 5313.06, 5313.07",
+            "rule": "Mandates 16 statutory disclosures, 20-day recording, 30-day forfeiture notice, and mandatory judicial foreclosure after 5 years or 20% paid."
+          }
+        ],
+        "draftingTraps": [
+          "Omitting any of the 16 mandatory disclosures in ORC § 5313.02 or failing to record within 20 days gives the buyer statutory remedies.",
+          "Filing a forfeiture action once the buyer hits 5 years or 20% paid violates ORC § 5313.07."
+        ]
+      },
+      "IL": {
+        "summary": "The Illinois Installment Sales Contract Act (765 ILCS 67) requires residential land contracts to include mandatory disclosures, be recorded within 10 days, provide a 90-day cure period for defaults, and be judicially foreclosed under the Illinois Mortgage Foreclosure Law whenever the contract term exceeds 5 years and the unpaid balance is under 80%.",
+        "keyStatutes": [
+          {
+            "citation": "765 ILCS 67; 735 ILCS 5/15-1106",
+            "rule": "Mandates 10-day recording, 90-day default cure period, and judicial foreclosure when term >5 years and unpaid principal <80%."
+          }
+        ],
+        "draftingTraps": [
+          "Using a 30-day default cure period or failing to record within 10 days violates 765 ILCS 67 and triggers Illinois Consumer Fraud Act liability."
+        ]
+      },
+      "FL": {
+        "summary": "Under Fla. Stat. § 697.01, every Florida Agreement for Deed (land contract) is statutorily deemed a mortgage as a matter of law. Summary forfeiture and eviction are strictly prohibited—upon default, the seller must file a full judicial mortgage foreclosure action in Circuit Court.",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. § 697.01",
+            "rule": "Deems all instruments selling/conveying property as security (including Agreements for Deed) to be mortgages requiring judicial foreclosure."
+          }
+        ],
+        "draftingTraps": [
+          "Attempting to evict a defaulting Florida land-contract buyer in county court instead of filing a Circuit Court judicial foreclosure violates Fla. Stat. § 697.01."
+        ]
+      }
+    },
+    "tpl-private-mortgage-deed-of-trust": {
+      "CA": {
+        "summary": "California uses a three-party Deed of Trust with non-judicial trustee's sale, governed by strict anti-deficiency (CCP §§ 580b, 580d) and one-action (CCP § 726) statutes. Private lenders must also verify California usury exemptions (Cal. Const. Art. XV caps non-exempt loans at 10%, though seller-financing and broker-arranged loans are exempt).",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Proc. Code §§ 580b, 580d, 726",
+            "rule": "Bars deficiency judgments on purchase-money 1–4 unit loans and after any non-judicial trustee's sale; enforces security-first one-action rule."
+          },
+          {
+            "citation": "Cal. Const. Art. XV, § 1",
+            "rule": "10% usury cap on non-exempt private real estate loans (exemptions apply for seller carrybacks and licensed CA real estate broker-arranged loans)."
+          }
+        ],
+        "draftingTraps": [
+          "Suing directly on the promissory note instead of foreclosing the Deed of Trust first triggers CCP § 726's one-action sanction, waiving the security lien.",
+          "Charging >10% interest on a non-seller-financed private loan without a licensed California real estate broker arranging it violates California usury law."
+        ]
+      },
+      "TX": {
+        "summary": "Texas uses a three-party Deed of Trust with rapid non-judicial foreclosure (first Tuesday of the month after 20-day residential cure notice and 21-day sale notice), subject to a fair-market-value deficiency offset (Tex. Prop. Code § 51.003). Non-purchase-money home-equity loans on a Texas homestead are strictly regulated by Tex. Const. Art. XVI, § 50(a)(6)—any violation forfeits principal and interest.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Prop. Code §§ 51.002, 51.003",
+            "rule": "Requires 20-day residential cure notice + 21-day notice of sale for first-Tuesday non-judicial foreclosure; borrower may assert FMV offset against any deficiency."
+          },
+          {
+            "citation": "Tex. Const. Art. XVI, § 50(a)(6)",
+            "rule": "Homestead equity loans require 80% LTV cap, 12-day cooling-off notice, closing at title/attorney/lender office, non-recourse terms, and judicial order to foreclose."
+          }
+        ],
+        "draftingTraps": [
+          "Recording a private non-purchase-money Deed of Trust against a Texas homestead without full Art. XVI, § 50(a)(6) compliance creates an invalid lien and risks forfeiture of all principal and interest.",
+          "Omitting spousal joinder on a homestead Deed of Trust renders the lien void."
+        ]
+      },
+      "FL": {
+        "summary": "Florida is a two-party judicial-foreclosure mortgage state where recorded mortgages incur BOTH Documentary Stamp Tax ($0.35/$100) and Nonrecurring Intangible Tax (2 mills / $0.002). Homestead mortgages require spousal joinder under Fla. Const. Art. X, § 4(c), and Florida usury caps loans under $500,000 at 18% (25% above $500,000).",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. §§ 199.133, 201.08, 687.03",
+            "rule": "Mortgages incur $0.35/$100 doc stamps and 2-mill intangible tax; usury cap is 18% (<$500k) and 25% ($500k+)."
+          },
+          {
+            "citation": "Fla. Const. Art. X, § 4(c)",
+            "rule": "Non-borrowing spouse must sign any mortgage encumbering a Florida homestead."
+          }
+        ],
+        "draftingTraps": [
+          "Using a three-party 'Deed of Trust with Power of Sale' in Florida—non-judicial power of sale is unenforceable and judicial foreclosure is mandatory.",
+          "Failing to pay Florida documentary stamp and intangible taxes bars enforcement of the mortgage in Florida courts (Fla. Stat. § 201.08(1)(b))."
+        ]
+      },
+      "NY": {
+        "summary": "New York is a judicial-foreclosure mortgage state with substantial Mortgage Recording Tax (0.75%–2.80% depending on county and loan size; 1.80%–1.925% for NYC residential loans). Residential foreclosures require a mandatory 90-day pre-foreclosure notice (RPAPL § 1304) and mandatory court settlement conferences (CPLR 3408), and civil usury is capped at 16%.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. RPAPL § 1304; N.Y. CPLR 3408",
+            "rule": "Requires 90-day pre-foreclosure notice and mandatory court settlement conferences in residential mortgage foreclosures."
+          },
+          {
+            "citation": "N.Y. Tax Law § 253; N.Y. Gen. Oblig. Law § 5-501",
+            "rule": "Imposes Mortgage Recording Tax at recording; civil usury cap is 16% (25% criminal usury)."
+          }
+        ],
+        "draftingTraps": [
+          "Failing to send the strict statutory 90-day RPAPL § 1304 notice (with housing-counselor list) requires dismissal of a residential foreclosure action.",
+          "Underestimating closing costs by omitting New York's Mortgage Recording Tax (especially in NYC and surrounding counties)."
+        ]
+      },
+      "GA": {
+        "summary": "Georgia does not use a standard mortgage or three-party deed of trust; it uses a two-party title-conveying 'Security Deed' (Deed to Secure Debt, O.C.G.A. § 44-14-60) with fast non-judicial foreclosure on the first Tuesday of the month. Security Deeds require 1 unofficial witness plus 1 notary, and long-term (>3 year) notes incur Georgia's intangible recording tax ($1.50/$500, capped at $25,000).",
+        "keyStatutes": [
+          {
+            "citation": "O.C.G.A. §§ 44-14-60, 44-14-162.2",
+            "rule": "Security Deed conveys legal title as security with non-judicial power of sale upon 30-day certified-mail notice and 4-week newspaper advertisement."
+          },
+          {
+            "citation": "O.C.G.A. § 48-6-61",
+            "rule": "Imposes intangible recording tax of $1.50/$500 (capped at $25,000) on notes with maturity exceeding 3 years; unpaid tax bars foreclosure/suit on the note."
+          }
+        ],
+        "draftingTraps": [
+          "Using a generic mortgage or three-party deed of trust instead of a Georgia Security Deed attested by 1 unofficial witness + 1 notary.",
+          "Failing to pay Georgia intangible recording tax on a note longer than 3 years creates a statutory bar to enforcing the note or Security Deed (O.C.G.A. § 48-6-77)."
+        ]
+      }
+    },
+    "tpl-buyer-broker-representation-agreement": {
+      "WA": {
+        "summary": "Washington's landmark SB 5191 (RCW 18.86.020, effective Jan 1, 2024) mandates a written brokerage services agreement before or as soon as reasonably practicable after commencing real estate brokerage services. Agreements must state whether representation is exclusive or non-exclusive (defaulting to non-exclusive), state exact negotiable compensation, and obtain separate initialing for limited dual agency.",
+        "keyStatutes": [
+          {
+            "citation": "RCW 18.86.020, 18.86.060 (SB 5191)",
+            "rule": "Requires written buyer brokerage services agreement with explicit exclusivity election, negotiable compensation terms, and separate written consent/initialing for limited dual agency."
+          }
+        ],
+        "draftingTraps": [
+          "Treating a Washington buyer-broker agreement as 'exclusive' without explicit statutory language—RCW 18.86.020 defaults ambiguous agreements to non-exclusive.",
+          "Omitting the updated 2024 Washington Real Estate Brokerage Pamphlet and separate limited-dual-agency initialing."
+        ]
+      },
+      "CA": {
+        "summary": "Effective January 1, 2025, California AB 2992 (Cal. Civ. Code § 1670.50) requires written buyer-broker representation agreements as soon as practicable (and no later than executing a purchase offer) and strictly caps agreement duration for individual buyers at 3 months, prohibiting automatic renewals.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code § 1670.50 (AB 2992, eff. Jan 1, 2025)",
+            "rule": "Caps residential buyer-broker agreements for natural persons at 3 months, bars automatic renewals (renewals must be in writing and <=3 months), and voids non-compliant agreements."
+          }
+        ],
+        "draftingTraps": [
+          "Setting a 6-month or 12-month term—or including an automatic extension/renewal clause—in a California individual buyer-broker agreement violates Civ. Code § 1670.50 and renders the agreement void and unenforceable."
+        ]
+      },
+      "NY": {
+        "summary": "New York Real Property Law § 443 mandates delivery of the statutory New York State Disclosure Form for Buyer and Seller at the first substantive contact, with explicit written consent required for dual agency or dual agency with designated sales agents. Broker compensation must be objectively ascertainable and conspicuously negotiable.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Real Prop. Law § 443",
+            "rule": "Mandates statutory Agency Disclosure Form at first substantive contact and explicit informed written consent for dual agency or designated sales agents."
+          }
+        ],
+        "draftingTraps": [
+          "Failing to attach and obtain signatures on the verbatim N.Y. Real Prop. Law § 443 Agency Disclosure Form at first substantive contact violates NY Department of State licensing rules."
+        ]
+      }
+    },
+    "tpl-real-estate-purchase-offer": {
+      "NJ": {
+        "summary": "In New Jersey, every residential real estate purchase contract prepared by a licensed real estate broker MUST include a verbatim 3-business-day Attorney Review clause under NJSBA v. NJAR (93 N.J. 470). Sellers must also deliver the statutory Flood Risk disclosure (P.L. 2023, c. 93), and buyers paying over $1,000,000 face a 1% Mansion Tax.",
+        "keyStatutes": [
+          {
+            "citation": "N.J.A.C. 11:5-6.2(g); N.J.S.A. 46:8-50",
+            "rule": "Codifies the mandatory 3-business-day Attorney Review clause in broker-prepared residential contracts and mandates Flood Risk disclosures."
+          }
+        ],
+        "draftingTraps": [
+          "Making a broker-prepared New Jersey residential offer immediately binding without the verbatim 3-business-day Attorney Review clause violates NJSBA v. NJAR and N.J.A.C. 11:5-6.2(g)."
+        ]
+      },
+      "NC": {
+        "summary": "North Carolina residential practice centers on a non-refundable 'Due Diligence Fee' paid directly to the seller upon contract formation in exchange for the buyer's unrestricted right to terminate for any reason before the Due Diligence Date—separate from Earnest Money. Sellers must deliver statutory RPOADS and MOG disclosures (where 'No Representation' is allowed).",
+        "keyStatutes": [
+          {
+            "citation": "N.C.G.S. Ch. 47E",
+            "rule": "Mandates delivery of RPOADS and Mineral/Oil/Gas Rights disclosures prior to offer (granting buyer a 3-day cancellation right if delivered late)."
+          }
+        ],
+        "draftingTraps": [
+          "Using a generic inspection-contingency offer without distinguishing North Carolina's non-refundable Due Diligence Fee from refundable Earnest Money creates major confusion in NC closings."
+        ]
+      },
+      "CA": {
+        "summary": "California residential purchase agreements require separate boldface initialing by BOTH Buyer and Seller to enforce an earnest-money liquidated-damages clause (capped at a 3% presumption for 1–4 unit owner-occupied homes under Civ. Code § 1675), and require mandatory TDS and NHD disclosures carrying 3- or 5-day statutory buyer rescission rights.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code §§ 1675–1677, 1102 et seq., 1103 et seq.",
+            "rule": "Requires separate initialing (10-pt bold / 8-pt red) for residential liquidated damages (3% cap presumption) and mandates TDS/NHD disclosures with 3- or 5-day rescission windows."
+          }
+        ],
+        "draftingTraps": [
+          "Omitting separate Buyer and Seller initial lines next to the liquidated-damages earnest-money clause renders the clause void under Cal. Civ. Code § 1677."
+        ]
+      }
+    }
+  }
+}

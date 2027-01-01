@@ -1,0 +1,1123 @@
+{
+  "domain": "personal_finance_waivers",
+  "templateIds": [
+    "tpl-personal-loan-agreement",
+    "tpl-promissory-note",
+    "tpl-vehicle-bill-of-sale",
+    "tpl-general-bill-of-sale",
+    "tpl-personal-guaranty",
+    "tpl-release-liability-waiver"
+  ],
+  "states": {
+    "AL": {
+      "summary": "Alabama caps written personal loan interest at 8% per annum under Ala. Code § 8-8-1 (6% if unwritten) for loans up to $2,000, while written loans over $2,000 are exempt from usury caps under § 8-8-5(a). Guaranties must be in writing expressing consideration under the Statute of Frauds (Ala. Code § 8-9-2(3)), private vehicle transfers require a properly assigned title and bill of sale (no notarization required), and pre-injury liability waivers are strictly construed and void if they implicate a public duty or wantonness.",
+      "keyStatutes": [
+        { "citation": "Ala. Code §§ 8-8-1, 8-8-5(a)", "rule": "Legal interest rate is 6% unwritten and 8% by written contract, but written loans exceeding $2,000 may bear any agreed interest rate." },
+        { "citation": "Ala. Code § 8-9-2(3)", "rule": "Statute of Frauds requires every special promise to answer for the debt, default, or miscarriage of another to be in writing, signed by the guarantor, and expressing consideration." },
+        { "citation": "Ala. Code § 32-8-44", "rule": "Private motor vehicle transfers require assignment and warranty of title on the certificate of title with odometer disclosure; notarization is not statutorily mandated." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Morgan v. South Central Bell Telephone Co.", "citation": "466 So. 2d 107 (Ala. 1985)", "holding": "Adopted six public-interest criteria (modeled on Tunkl) under which exculpatory clauses affecting a public service or exhibiting gross bargaining disparity are void as against public policy." },
+        { "caseName": "Barnes v. Birmingham International Raceway, Inc.", "citation": "551 So. 2d 929 (Ala. 1989)", "holding": "Pre-injury recreational releases can bar ordinary negligence claims when clearly drafted, but cannot release wantonness or willful misconduct." }
+      ],
+      "draftingTraps": [
+        "For private loans of $2,000 or less, charging above 8% forfeits all interest under Ala. Code § 8-8-12.",
+        "Alabama's Statute of Frauds expressly requires the written guaranty to state the consideration on its face; omitting a consideration recital invites invalidation.",
+        "Secured promissory notes recorded as mortgages or liens trigger Alabama mortgage privilege tax ($0.15 per $100) under Ala. Code § 40-22-2."
+      ]
+    },
+    "AK": {
+      "summary": "Alaska caps interest on private loans up to $25,000 at 5 percentage points above the Federal Reserve discount rate (or 10.5% if no rate is specified), while written contracts exceeding $25,000 have no usury cap under Alaska Stat. § 45.45.010. Private motor vehicle transfers require title endorsement and a DMV notice of transfer within 30 days (no notarization required), and pre-injury liability waivers for ordinary negligence are enforceable if clear, conspicuous, and limited to voluntary recreational activities.",
+      "keyStatutes": [
+        { "citation": "Alaska Stat. § 45.45.010(a)–(b)", "rule": "Default legal rate is 10.5%; written contracts up to $25,000 are capped at 5% above the 12th Federal Reserve District discount rate, while loans over $25,000 are uncapped." },
+        { "citation": "Alaska Stat. § 09.25.010(a)(3)", "rule": "A promise to answer for the debt or default of another is unenforceable unless in writing and signed by the guarantor." },
+        { "citation": "Alaska Stat. § 28.10.271", "rule": "Seller must endorse title with odometer reading and notify the DMV of transfer; buyer must apply for new title within 30 days." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Moore v. Hartley Motors, Inc.", "citation": "36 P.3d 628 (Alaska 2001)", "holding": "Pre-injury recreational liability waivers are enforceable only if clear, explicit, and unambiguous as to ordinary negligence, and they do not cover undisclosed hazards outside the inherent risks described." },
+        { "caseName": "Kissick v. Schmierer", "citation": "816 P.2d 188 (Alaska 1991)", "holding": "A covenant not to sue or release must clearly and unequivocally express intent to release negligence, and will be strictly construed against the drafter." }
+      ],
+      "draftingTraps": [
+        "Charging usurious interest on a private loan of $25,000 or less exposes the lender to double-interest forfeiture penalties under Alaska Stat. § 45.45.030.",
+        "Alaska allows married couples to opt into community property under Alaska Stat. § 34.77; verify whether a guarantor has executed a community property agreement before relying on marital assets.",
+        "Under Moore v. Hartley Motors, generic waivers that fail to identify specific activity risks will not bar claims arising from concealed or organizer-created hazards."
+      ]
+    },
+    "AZ": {
+      "summary": "Arizona imposes no statutory usury cap on written contracts so long as the borrower agrees to the interest rate in writing (10% default if unspecified) under A.R.S. § 44-1201. However, Arizona strictly requires both spouses' signatures on any personal guaranty to bind marital community property (A.R.S. § 25-214(C)(2)), mandates notarization on paper motor vehicle title transfers (A.R.S. § 28-2058), and submits every assumption-of-risk or pre-injury waiver defense to a jury under Ariz. Const. art. 18, § 5.",
+      "keyStatutes": [
+        { "citation": "A.R.S. § 44-1201(A)", "rule": "Interest on any loan or indebtedness is 10% per annum unless a different rate is contracted for in writing, with no statutory usury ceiling on written rates." },
+        { "citation": "A.R.S. § 25-214(C)(2)", "rule": "Joinder of both spouses is mandatory to bind community property in any transaction of guaranty, indemnity, or suretyship." },
+        { "citation": "Ariz. Const. art. 18, § 5", "rule": "The defense of contributory negligence or assumption of risk is in all cases a question of fact that must at all times be left to the jury." },
+        { "citation": "A.R.S. § 28-2058", "rule": "Private vehicle title transfers require the seller's notarized signature on the title assignment (unless executed via authorized electronic title or MVD agent)." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Phelps v. Firebird Raceway, Inc.", "citation": "210 Ariz. 403, 111 P.3d 1003 (2005)", "holding": "Express contractual assumption-of-risk and liability waivers fall within Ariz. Const. art. 18, § 5, meaning enforceability of the waiver is a jury question rather than a matter for summary judgment." },
+        { "caseName": "Rackmaster Systems, Inc. v. Maderia", "citation": "219 Ariz. 60, 193 P.3d 314 (Ct. App. 2008)", "holding": "A personal guaranty signed by only one spouse is void as to marital community property under A.R.S. § 25-214(C)(2), even if the guaranty benefited the community." }
+      ],
+      "draftingTraps": [
+        "Omitting a spousal joinder block on a personal guaranty leaves the creditor unable to reach any marital community assets in Arizona.",
+        "Under Phelps v. Firebird Raceway, a pre-injury liability waiver cannot guarantee pretrial dismissal on summary judgment because assumption of risk must go to a jury.",
+        "Private vehicle sellers must have the title signature notarized (or use AZ MVD eTitle) and file a Sold Notice to cut off post-sale liability."
+      ]
+    },
+    "AR": {
+      "summary": "Arkansas caps non-bank private loan interest at 17% per annum under Ark. Const. amend. 89, § 3 (with a 6% default where no rate is agreed), and charging above the constitutional cap voids all interest and allows recovery of twice the interest paid. Personal guaranties require a signed writing under Ark. Code Ann. § 4-59-101, private vehicle transfers do not require notarization (title assignment + bill of sale suffice), and pre-injury liability waivers are heavily disfavored and strictly scrutinized for specificity and conspicuousness.",
+      "keyStatutes": [
+        { "citation": "Ark. Const. amend. 89, §§ 3, 6", "rule": "Caps interest on non-federally-insured private loans at 17% per annum; usurious contracts forfeit all unpaid interest and entitle the borrower to recover double the interest paid." },
+        { "citation": "Ark. Code Ann. § 4-59-101(a)(2)", "rule": "Statute of Frauds bars enforcement of any promise to answer for the debt, default, or miscarriage of another unless in writing and signed." },
+        { "citation": "Ark. Code Ann. § 27-14-902", "rule": "Seller must endorse assignment and warranty of title with odometer disclosure; buyer must register within 30 days." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Plant v. Wilbur", "citation": "345 Ark. 487, 47 S.W.3d 889 (2001)", "holding": "Exculpatory contracts for recreational activities are enforceable only if the signer knew of the specific liability being waived, benefited from the activity, and the waiver clearly and conspicuously sets out the negligent liability released." },
+        { "caseName": "Finagin v. Arkansas Development Finance Authority", "citation": "355 Ark. 440, 139 S.W.3d 797 (2003)", "holding": "Enforced express contractual waivers of suretyship defenses in a commercial guaranty where the guarantor clearly consented to modifications." }
+      ],
+      "draftingTraps": [
+        "Private lenders cannot rely on Amendment 89's higher bank-lender rules; any non-bank private loan or default interest rate exceeding 17% violates the Arkansas Constitution.",
+        "Under Plant v. Wilbur, Arkansas courts evaluate the total circumstances and will strike broad, fine-print waivers that do not clearly identify the specific risks of the activity."
+      ]
+    },
+    "CA": {
+      "summary": "California caps non-exempt private personal loans at 10% per annum under Cal. Const. art. XV, § 1, prohibits pre-dispute jury waivers in state court (Grafton Partners), and requires specific statutory safe-harbor language under Cal. Civ. Code § 2856 to waive real-property-secured guaranty defenses. Private vehicle sellers must supply a valid smog certificate within 90 days under Cal. Veh. Code § 24007(b)(2) regardless of an 'As-Is' clause, while pre-injury liability waivers cannot release gross negligence (City of Santa Barbara) or public-interest services (Tunkl).",
+      "keyStatutes": [
+        { "citation": "Cal. Const. art. XV, § 1", "rule": "Caps interest on non-exempt personal, family, or household loans at 10% per annum (exempting licensed lenders, real-estate-broker-arranged loans, and certain commercial lenders)." },
+        { "citation": "Cal. Civ. Code § 1668", "rule": "All contracts having for their object to exempt anyone from responsibility for fraud, willful injury, or violation of law (whether willful or negligent) are against the policy of the law." },
+        { "citation": "Cal. Civ. Code § 2856", "rule": "Provides statutory safe-harbor wording required for a guarantor to effectively waive suretyship and real-property anti-deficiency (Gradsky / CCP §§ 580a, 580b, 580d, 726) defenses." },
+        { "citation": "Cal. Veh. Code § 24007(b)(2)", "rule": "Requires private sellers of non-exempt motor vehicles to obtain and deliver a valid smog certification within 90 days prior to transfer; cannot be waived by an 'As-Is' clause." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Tunkl v. Regents of the University of California", "citation": "60 Cal. 2d 92, 383 P.2d 441 (1963)", "holding": "Established the six-factor public-interest test invalidating pre-injury exculpatory clauses in transactions affecting the public interest." },
+        { "caseName": "City of Santa Barbara v. Superior Court", "citation": "41 Cal. 4th 747, 161 P.3d 1095 (2007)", "holding": "An agreement made in the context of sports or recreational programs cannot enforceably release liability for future gross negligence." },
+        { "caseName": "Grafton Partners L.P. v. Superior Court", "citation": "36 Cal. 4th 944, 116 P.3d 479 (2005)", "holding": "Pre-dispute contractual jury trial waivers are unenforceable under Cal. Code Civ. Proc. § 631." }
+      ],
+      "draftingTraps": [
+        "Charging more than 10% on a private non-exempt personal loan forfeits all interest and exposes the lender to treble-interest damages under the California Usury Law.",
+        "One-sided attorney's fee clauses in promissory notes and guaranties are automatically converted into reciprocal prevailing-party clauses under Cal. Civ. Code § 1717.",
+        "Attempting to shift California smog-check responsibility to the buyer in a vehicle bill of sale is void under Cal. Veh. Code § 24007(b)(2)."
+      ]
+    },
+    "CO": {
+      "summary": "Colorado caps non-consumer written private loan interest at 45% per annum (criminal usury threshold under Colo. Rev. Stat. § 18-15-104; 8% statutory default under § 5-12-101), while supervised consumer loans face lower UCCC caps (12% for unlicensed lenders under § 5-2-201). Private vehicle transfers do not require notarization on the title or bill of sale, and pre-injury liability waivers are evaluated under the four-factor Jones v. Dressel test (and parental waivers for minors are expressly authorized by statute under § 13-22-107).",
+      "keyStatutes": [
+        { "citation": "Colo. Rev. Stat. §§ 5-12-101, 5-12-103, 18-15-104", "rule": "Legal rate is 8% if unspecified; written non-consumer loans may charge up to 45% APR, above which criminal usury applies; unlicensed consumer loans are capped at 12% under § 5-2-201." },
+        { "citation": "Colo. Rev. Stat. § 13-22-107", "rule": "Expressly permits a parent or legal guardian to execute a prospective waiver of ordinary negligence claims on behalf of a minor child for recreational activities." },
+        { "citation": "Colo. Rev. Stat. § 38-10-112(1)(b)", "rule": "Every special promise to answer for the debt, default, or miscarriage of another is void unless in writing and signed by the guarantor." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Jones v. Dressel", "citation": "623 P.2d 370 (Colo. 1981)", "holding": "Established Colorado's four-part test for exculpatory agreements: (1) existence of a duty to the public, (2) nature of the service performed, (3) whether the contract was fairly entered into, and (4) whether the parties' intention is expressed in clear and unambiguous language." },
+        { "caseName": "Chadwick v. Colt Ross Outfitters, Inc.", "citation": "100 P.3d 465 (Colo. 2004)", "holding": "Upheld a clearly worded recreational release under Jones v. Dressel even without magic words, so long as ordinary negligence is unmistakably encompassed." }
+      ],
+      "draftingTraps": [
+        "Private lenders making consumer loans without a Colorado UCCC supervised lender license cannot exceed 12% APR under Colo. Rev. Stat. § 5-2-201.",
+        "Colorado requires Front Range counties (Denver metro/Boulder/Larimer/Weld) to obtain emissions inspections on gas vehicles prior to registration—clarify emissions compliance in private vehicle sales.",
+        "Under Jones v. Dressel, waivers for essential public services or housing/medical contexts fail even if clearly worded."
+      ]
+    },
+    "CT": {
+      "summary": "Connecticut enforces a strict 12% civil and criminal usury cap on non-exempt private loans under Conn. Gen. Stat. §§ 37-4 and 37-8, forfeiting both principal and interest for violations (exempting bona fide real estate mortgages over $5,000 and banks). Private vehicle sales require a signed bill of sale (Form H-31) and title assignment without notarization, and pre-injury liability waivers for commercial recreational facilities open to the general public are generally void as against public policy under Hanks v. Powder Ridge.",
+      "keyStatutes": [
+        { "citation": "Conn. Gen. Stat. §§ 37-4, 37-7, 37-8", "rule": "Prohibits loaning money at a rate greater than 12% per annum (civil and criminal penalty); no action may be brought to recover principal or interest on a usurious loan." },
+        { "citation": "Conn. Gen. Stat. § 52-550(a)(2)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "Conn. Gen. Stat. § 42a-2-316(5)", "rule": "Prohibits exclusion or modification of implied warranties of merchantability and fitness in sales of new or unused consumer goods by merchants." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Hanks v. Powder Ridge Restaurant Corp.", "citation": "276 Conn. 314, 885 A.2d 734 (2005)", "holding": "Held that exculpatory agreements releasing a commercial recreational operator (snowtubing) open to the general public from its own ordinary negligence violate Connecticut public policy and are unenforceable." },
+        { "caseName": "Hyson v. White Water Mountain Resorts of Connecticut, Inc.", "citation": "265 Conn. 636, 829 A.2d 827 (2003)", "holding": "A party cannot be released from liability for its own future negligence absent unmistakable, express language referring to negligence." }
+      ],
+      "draftingTraps": [
+        "Charging over 12% on an unsecured private personal loan in Connecticut is a criminal offense and completely bars judicial recovery of both principal and interest under Conn. Gen. Stat. § 37-8.",
+        "Under Hanks v. Powder Ridge, liability waivers for fee-based public recreational venues (ski areas, gyms, tubing, adventure parks) are routinely invalidated in Connecticut."
+      ]
+    },
+    "DE": {
+      "summary": "Delaware permits any agreed interest rate on written loans exceeding $100,000 (or where no statutory cap applies to banks/creditors) and caps smaller non-exempt loans at 5% above the Federal Reserve discount rate under 6 Del. C. § 2301. Personal guaranties require a signed writing under 6 Del. C. § 2714, private vehicle transfers require title assignment (no notarization), and Delaware upholds clear, unequivocal pre-injury liability waivers for ordinary negligence under Ketler v. PFPA, LLC.",
+      "keyStatutes": [
+        { "citation": "6 Del. C. § 2301(a), (c)", "rule": "Caps interest at 5% over the Federal Reserve discount rate for loans up to $100,000 without collateral, while loans exceeding $100,000 not secured by a principal residence have no usury limit." },
+        { "citation": "6 Del. C. § 2714(a)", "rule": "No action may be brought on a promise to charge any person upon the debt, default, or miscarriage of another unless in writing and signed." },
+        { "citation": "21 Del. C. § 2503", "rule": "Private vehicle transfers require endorsement of the certificate of title with odometer disclosure and notice to the DMV." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Ketler v. PFPA, LLC", "citation": "132 A.3d 746 (Del. 2016)", "holding": "Upheld a gym's pre-injury liability waiver releasing ordinary negligence where the release was unambiguous, not unconscionable, and not barred by Delaware public policy." },
+        { "caseName": "J.A. Jones Construction Co. v. City of Dover", "citation": "372 A.2d 540 (Del. Super. Ct. 1977)", "holding": "Exculpatory clauses purporting to relieve a party from its own negligence must be 'crystal clear and unequivocal' and expressly reference negligence." }
+      ],
+      "draftingTraps": [
+        "Do not assume Delaware is completely uncapped for small private loans: unsecured personal loans of $100,000 or less between individuals remain subject to the Fed discount rate + 5% cap under 6 Del. C. § 2301(a).",
+        "Under J.A. Jones and Ketler, omitting an explicit reference to the Released Party's own 'negligence' renders a Delaware waiver ineffective."
+      ]
+    },
+    "DC": {
+      "summary": "The District of Columbia caps written private loan interest at 24% per annum under D.C. Code § 28-3301 (6% default if unwritten), with business/commercial loans over $1,000 exempt. D.C. strictly prohibits 'As-Is' disclaimers of implied warranties in consumer goods sales by merchants (D.C. Code § 28:2-316.1), requires title assignment with odometer disclosure for private vehicle sales, and enforces clear, unambiguous pre-injury liability waivers for ordinary negligence under Moore v. Waller.",
+      "keyStatutes": [
+        { "citation": "D.C. Code §§ 28-3301, 28-3302, 28-3303", "rule": "Caps written non-exempt loans at 24% APR (6% legal rate if unspecified); usurious contracts forfeit all interest." },
+        { "citation": "D.C. Code § 28-3502", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "D.C. Code § 28:2-316.1", "rule": "Voids any merchant attempt to exclude or modify implied warranties of merchantability or fitness in the sale of consumer goods." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Moore v. Waller", "citation": "930 A.2d 176 (D.C. 2007)", "holding": "Enforced a fitness club's pre-injury liability waiver where the release clearly, conspicuously, and unambiguously expressed intent to waive ordinary negligence and did not implicate a public duty." }
+      ],
+      "draftingTraps": [
+        "Charging over 24% on a private personal loan in D.C. triggers forfeiture of all interest under D.C. Code § 28-3303.",
+        "Commercial resellers using a general bill of sale in D.C. cannot disclaim implied warranties on consumer goods under D.C. Code § 28:2-316.1."
+      ]
+    },
+    "FL": {
+      "summary": "Florida caps civil usury at 18% per annum for loans up to $500,000 and 25% for loans exceeding $500,000 (with >25% constituting criminal usury forfeiting both principal and interest under Fla. Stat. § 687.071), and requires documentary stamp tax ($0.35/$100) on promissory notes under Fla. Stat. § 201.08 to be enforceable in court. Private vehicle transfers require title assignment and HSMV Form 82050 notice of sale (no notarization required), and pre-injury waivers for ordinary negligence are enforceable even without the word 'negligence' if the language is clear and unequivocal (Sanislo).",
+      "keyStatutes": [
+        { "citation": "Fla. Stat. §§ 687.02, 687.03, 687.071", "rule": "Civil usury cap is 18% (≤$500,000) and 25% (>$500,000); exceeding 25% is criminal usury (misdemeanor; felony >45%) rendering the entire debt unenforceable." },
+        { "citation": "Fla. Stat. § 201.08(1)", "rule": "Imposes documentary stamp tax ($0.35 per $100, capped at $2,450 for unsecured notes) on promissory notes made, executed, or delivered in Florida; unpaid notes are unenforceable in Florida courts." },
+        { "citation": "Fla. Stat. § 744.301(3)", "rule": "Authorizes parents to waive a minor child's claims for inherent risks of commercial recreational activities using mandatory statutory notice text (in 14-point bold uppercase), though not for operator negligence." },
+        { "citation": "Fla. Stat. § 57.105(7)", "rule": "Automatically converts any unilateral contractual attorney's fee clause into a reciprocal prevailing-party fee provision." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Sanislo v. Give Kids the World, Inc.", "citation": "157 So. 3d 256 (Fla. 2015)", "holding": "Held that exculpatory clauses are enforceable to bar ordinary negligence claims even without expressly using the word 'negligence,' provided the wording is clear and understandable to an ordinary person." },
+        { "caseName": "Jersey Palm-Gross, Inc. v. Paper", "citation": "658 So. 2d 531 (Fla. 1995)", "holding": "A usury savings clause is only one factor in assessing corrupt intent and cannot rescue a loan that is usurious on its face." },
+        { "caseName": "Somma v. Metra Electronics Corp.", "citation": "727 So. 2d 302 (Fla. 5th DCA 1999)", "holding": "A promissory note is unenforceable in Florida courts unless the required documentary stamp tax under Fla. Stat. § 201.08 has been paid." }
+      ],
+      "draftingTraps": [
+        "Failing to pay Florida's documentary stamp tax under Fla. Stat. § 201.08 allows a defaulting borrower to obtain dismissal of a note enforcement suit.",
+        "Do not rely on a usury savings clause to cure an interest rate above 18% (or 25% criminal usury) in Florida under Jersey Palm-Gross.",
+        "A private vehicle seller must file HSMV 82050 immediately to avoid vicarious liability under Florida's dangerous instrumentality doctrine."
+      ]
+    },
+    "GA": {
+      "summary": "Georgia caps written private loans of $3,000 or less at 16% per annum, allows any written rate up to the 5%-per-month (60% APR) criminal usury ceiling for loans between $3,000 and $250,000, and removes all usury caps above $250,000 (O.C.G.A. §§ 7-4-2, 7-4-18). Pre-dispute contractual jury waivers are strictly unenforceable in Georgia state courts (Bank South v. Howard), attorney's fees on notes require a 10-day statutory notice (O.C.G.A. § 13-1-11), and pre-injury liability waivers for ordinary negligence are generally enforceable unless barred by statute (e.g., O.C.G.A. § 13-8-2).",
+      "keyStatutes": [
+        { "citation": "O.C.G.A. §§ 7-4-2, 7-4-18", "rule": "Legal rate is 7% if unwritten; written loans ≤$3,000 are capped at 16% APR; loans $3,000–$250,000 are subject to the 5%/month criminal usury cap; loans >$250,000 are uncapped." },
+        { "citation": "O.C.G.A. § 13-1-11", "rule": "Attorney's fee clauses in promissory notes and guaranties are enforceable only if the creditor gives 10 days' written notice after maturity allowing the debtor to pay principal and interest without fees." },
+        { "citation": "O.C.G.A. § 13-5-30(2)", "rule": "A promise to answer for the debt, default, or miscarriage of another must be in writing and signed by the guarantor." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Bank South, N.A. v. Howard", "citation": "264 Ga. 339, 444 S.E.2d 799 (1994)", "holding": "Pre-litigation contractual waivers of the right to a jury trial are unenforceable under the Georgia Constitution and Civil Practice Act." },
+        { "caseName": "Flood v. Young Woman's Christian Ass'n of Brunswick, Georgia, Inc.", "citation": "398 F.3d 1261 (11th Cir. 2005)", "holding": "Applying Georgia law, upheld a prominent, unambiguous recreational liability waiver barring ordinary negligence claims." }
+      ],
+      "draftingTraps": [
+        "Pre-dispute jury trial waivers in personal guaranties are void in Georgia state courts under Bank South v. Howard; use an FAA arbitration clause if non-jury resolution is desired.",
+        "Creditors cannot collect contractual attorney's fees on a promissory note or guaranty in Georgia without serving the mandatory 10-day O.C.G.A. § 13-1-11 notice."
+      ]
+    },
+    "HI": {
+      "summary": "Hawaii caps written consumer/personal loans at 12% per annum (10% statutory default) under Haw. Rev. Stat. § 478-4, while commercial and real-estate-secured loans are largely exempt (§ 478-8). Private vehicle transfers require title endorsement and a seller notice of transfer within 10 days without notarization, and Haw. Rev. Stat. § 663-1.54 restricts recreational waivers by allowing waivers only for inherent risks of commercial recreational activities—not for operator negligence.",
+      "keyStatutes": [
+        { "citation": "Haw. Rev. Stat. §§ 478-2, 478-4, 478-8", "rule": "Legal rate is 10%; written private non-exempt loans are capped at 12% per annum (1% per month), with business/commercial loans exempt." },
+        { "citation": "Haw. Rev. Stat. § 663-1.54", "rule": "Exempts commercial recreational activity owners from liability for inherent risks if a compliant written disclosure/waiver is signed, but expressly preserves liability for negligence." },
+        { "citation": "Haw. Rev. Stat. § 656-1(2)", "rule": "Statute of Frauds requires a signed writing to charge any person upon a special promise to answer for the debt, default, or misdoings of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Courbat v. Dahana Ranch, Inc.", "citation": "111 Haw. 254, 141 P.3d 427 (2006)", "holding": "Held that a commercial recreational operator's waiver is invalid as to non-inherent risks and operator negligence under Haw. Rev. Stat. § 663-1.54, and deceptive waiver practices can trigger UDAP liability." }
+      ],
+      "draftingTraps": [
+        "Charging over 12% on a private personal loan in Hawaii forfeits all interest under Haw. Rev. Stat. § 478-4.",
+        "Under Haw. Rev. Stat. § 663-1.54 and Courbat, a broad waiver purporting to release a commercial recreational operator's own negligence is unenforceable in Hawaii."
+      ]
+    },
+    "ID": {
+      "summary": "Idaho eliminated general usury caps for written contracts (12% default if no rate is stated under Idaho Code § 28-22-104), making private loan rates enforceable as written unless unconscionable or regulated under the Idaho Credit Code. Idaho is a community property state (Idaho Code § 32-912), private vehicle transfers require title assignment and a Release of Liability filing without notarization, and pre-injury liability waivers are enforceable for ordinary negligence unless they involve a public duty or gross bargaining disparity.",
+      "keyStatutes": [
+        { "citation": "Idaho Code § 28-22-104(1)", "rule": "Default legal interest rate is 12% per annum when there is no express written contract fixing a different rate; written contracts have no general usury ceiling." },
+        { "citation": "Idaho Code § 9-505(2)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "Idaho Code § 32-912", "rule": "Either spouse may manage community personal property, but both spouses must join to convey or encumber community real estate." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Jesse v. Lindsley", "citation": "149 Idaho 70, 233 P.3d 1 (2008)", "holding": "Exculpatory clauses are strictly construed against the party relying on them and are unenforceable where a public duty is owed or an obvious disadvantage in bargaining power exists." },
+        { "caseName": "Lee v. Sun Valley Co.", "citation": "107 Idaho 976, 695 P.2d 361 (1984)", "holding": "Upheld a clearly drafted recreational release for horseback riding where no statutory public duty was violated." }
+      ],
+      "draftingTraps": [
+        "Under Jesse v. Lindsley, waivers that fail to clearly specify ordinary negligence or that arise in a regulated/public-duty setting will be strictly construed against the organizer.",
+        "Although one spouse can bind community personal property in Idaho, obtaining both spouses' signatures on a personal guaranty avoids disputes over separate vs. community obligation."
+      ]
+    },
+    "IL": {
+      "summary": "Illinois caps general private loan interest at 9% per annum under 815 ILCS 205/4 (5% default if unwritten), while exempting business loans, real-estate-secured loans, and loans to corporations/LLCs. Private vehicle transfers require title endorsement and an Illinois Department of Revenue RUT-50 tax form (no notarization required), and pre-injury liability waivers are enforceable for adult ordinary negligence if clear and explicit (Harris v. Walker), though parental waivers for minors are unenforceable (Meyer v. Naperville Manner).",
+      "keyStatutes": [
+        { "citation": "815 ILCS 205/4", "rule": "Caps general written private personal loans at 9% per annum (5% legal rate if unwritten), with broad exemptions for business loans and real-estate-secured loans." },
+        { "citation": "740 ILCS 80/1", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "765 ILCS 705/1", "rule": "Voids exculpatory clauses exempting landlords from liability for negligence in real property leases." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Harris v. Walker", "citation": "119 Ill. 2d 542, 519 N.E.2d 917 (1988)", "holding": "Upheld an adult recreational liability waiver where the release clearly and explicitly encompassed the foreseeable risks of the activity and did not violate public policy." },
+        { "caseName": "Meyer v. Naperville Manner, Inc.", "citation": "262 Ill. App. 3d 141, 634 N.E.2d 411 (1994)", "holding": "A parent cannot execute a binding pre-injury liability waiver releasing a minor child's future personal injury claims under Illinois law." }
+      ],
+      "draftingTraps": [
+        "Charging over 9% on an unsecured personal (non-business) loan between private individuals violates the Illinois Interest Act (815 ILCS 205/4) and triggers statutory double-interest forfeiture plus attorney's fees (815 ILCS 205/6).",
+        "Do not use a general adult activity waiver for minor participants in Illinois—parental pre-injury waivers are void under Meyer."
+      ]
+    },
+    "IN": {
+      "summary": "Indiana has no general civil usury cap on non-consumer written contracts (8% default under Ind. Code § 24-4.6-1-102), though consumer loans are regulated under the Indiana UCCC (Ind. Code § 24-4.5-3-201) and loansharking above 72% is a felony (§ 35-45-7-2). Private vehicle transfers require title assignment and bill of sale (no notarization), and pre-injury liability waivers for ordinary negligence are enforced only if they specifically and explicitly refer to the released party's own negligence.",
+      "keyStatutes": [
+        { "citation": "Ind. Code §§ 24-4.6-1-102, 35-45-7-2", "rule": "8% legal rate if no contract rate is specified; no general civil usury cap on non-UCCC written loans, but charging >72% APR constitutes felony loansharking." },
+        { "citation": "Ind. Code § 32-21-1-1(b)(2)", "rule": "Statute of Frauds requires a signed writing to charge any person upon a special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "Ind. Code § 9-17-3-3.4", "rule": "Private vehicle sellers must execute the title assignment and odometer statement; notarization is not required." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Moore Heating & Plumbing, Inc. v. Huber, Hunt & Nichols", "citation": "583 N.E.2d 142 (Ind. Ct. App. 1991)", "holding": "An exculpatory or indemnity clause releasing a party from its own negligence must be clear, unequivocal, and specifically refer to the party's own negligence." },
+        { "caseName": "Marsh v. Dixon", "citation": "707 N.E.2d 998 (Ind. Ct. App. 1999)", "holding": "Invalidated a recreational release that failed to specifically and explicitly state that the participant was releasing the operator from its own negligence." }
+      ],
+      "draftingTraps": [
+        "Under Marsh v. Dixon, Indiana strictly requires explicit reference to the Released Party's own 'negligence'—general 'all claims' language will fail.",
+        "Regularly making personal loans above 25% APR without an Indiana DFI license violates the Indiana Uniform Consumer Credit Code (Ind. Code § 24-4.5-3-502)."
+      ]
+    },
+    "IA": {
+      "summary": "Iowa ties its general usury ceiling to 2 percentage points above the monthly 10-year constant maturity U.S. Treasury note rate (published monthly by the Iowa Superintendent of Banking under Iowa Code § 535.2), with exemptions for business/agricultural loans and real-estate-secured loans. Private vehicle sales require a signed title assignment, odometer statement, and mandatory bill of sale (since 2020) without notarization, and Iowa enforces clear adult pre-injury waivers while voiding parental waivers for minors (Galloway v. State).",
+      "keyStatutes": [
+        { "citation": "Iowa Code § 535.2(3)", "rule": "Caps non-exempt written private loans at 2% above the 10-year U.S. Treasury constant maturity rate (5% legal default if unwritten), exempting business, agricultural, and real-estate-secured loans." },
+        { "citation": "Iowa Code § 622.32(2)", "rule": "Statute of Frauds requires written evidence signed by the guarantor for any contract to answer for the debt, default, or miscarriage of another." },
+        { "citation": "Iowa Code § 321.45", "rule": "Requires title assignment and a signed bill of sale stating the purchase price for private motor vehicle transfers." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Sweeney v. City of Bettendorf", "citation": "762 N.W.2d 873 (Iowa 2009)", "holding": "Exculpatory clauses are enforceable against adults only if the intention to release negligence is expressed clearly and unequivocally in the text." },
+        { "caseName": "Galloway v. State", "citation": "790 N.W.2d 252 (Iowa 2010)", "holding": "Pre-injury liability waivers signed by parents on behalf of minor children violate Iowa public policy and are unenforceable." }
+      ],
+      "draftingTraps": [
+        "Private personal loans in Iowa are bound by the floating monthly Treasury-indexed cap under Iowa Code § 535.2(3); verify the current month's published cap before signing.",
+        "Iowa county treasurers require a written bill of sale showing the purchase price for every private vehicle title transfer.",
+        "Never use a pre-injury release for minor participants in Iowa under Galloway v. State."
+      ]
+    },
+    "KS": {
+      "summary": "Kansas caps general written private loans at 15% per annum under K.S.A. § 16-207 (10% statutory default under § 16-201), while business and agricultural loans are exempt. Kansas prohibits 'As-Is' disclaimers of implied warranties in consumer transactions by suppliers (K.S.A. § 50-639), requires title assignment without notarization for private vehicle sales, and enforces clear adult pre-injury liability waivers for ordinary negligence while barring waivers of wanton or willful conduct.",
+      "keyStatutes": [
+        { "citation": "K.S.A. §§ 16-201, 16-207", "rule": "Legal rate is 10% if unwritten; written private non-exempt loans are capped at 15% per annum, with business/agricultural loans exempt." },
+        { "citation": "K.S.A. § 33-106", "rule": "Statute of Frauds bars enforcement of any special promise to answer for the debt, default, or miscarriage of another unless in writing and signed." },
+        { "citation": "K.S.A. § 50-639", "rule": "Prohibits suppliers from excluding, modifying, or limiting implied warranties of merchantability or fitness in consumer transactions under the Kansas Consumer Protection Act." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Talley v. Skelly Oil Co.", "citation": "199 Kan. 767, 433 P.2d 425 (1967)", "holding": "Exculpatory clauses exempting a party from ordinary negligence are valid between consenting adults if clear, unambiguous, and not contrary to public policy." },
+        { "caseName": "Wolfgang v. Mid-America Motorsports, Inc.", "citation": "111 F.3d 1515 (10th Cir. 1997)", "holding": "Applying Kansas law, confirmed that while a recreational release bars ordinary negligence, it cannot bar claims for wanton misconduct." }
+      ],
+      "draftingTraps": [
+        "Charging over 15% on an unsecured private personal loan in Kansas forfeits all excess interest plus a penalty equal to the excess charged under K.S.A. § 16-207(e).",
+        "Commercial sellers or frequent resellers using a general bill of sale in Kansas cannot disclaim implied warranties under K.S.A. § 50-639."
+      ]
+    },
+    "KY": {
+      "summary": "Kentucky caps private written loans of $15,000 or less at the lesser of 19% or 4% above the Federal Reserve discount rate (8% default if unwritten) under Ky. Rev. Stat. § 360.010, while written loans over $15,000 have no usury cap. Kentucky requires notarization of both buyer and seller signatures on vehicle title transfers (KRS § 186A.215), mandates specific statutory maximum-liability and termination-date fields on personal guaranties (KRS § 371.065), and strictly limits pre-injury liability waivers (Hargis v. Baize).",
+      "keyStatutes": [
+        { "citation": "Ky. Rev. Stat. § 360.010", "rule": "Legal rate is 8%; written loans ≤$15,000 are capped at the lesser of 19% or 4% above the 90-day commercial paper discount rate; loans >$15,000 are uncapped." },
+        { "citation": "Ky. Rev. Stat. § 371.065", "rule": "A guaranty is UNENFORCEABLE unless it is written on or expressly refers to the instrument being guaranteed, or specifies both a maximum aggregate liability AND a termination date." },
+        { "citation": "Ky. Rev. Stat. § 186A.215", "rule": "Requires notarized signatures of both seller and buyer on the vehicle title transfer / VTR form." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Hargis v. Baize", "citation": "168 S.W.3d 36 (Ky. 2005)", "holding": "Pre-injury releases are disfavored and unenforceable unless they explicitly reference negligence or use unmistakably clear language, and they can never waive liability for breaching a statutory safety duty." },
+        { "caseName": "Cumberland Valley Contractors, Inc. v. Bell County Coal Corp.", "citation": "238 S.W.3d 644 (Ky. 2007)", "holding": "Commercial exculpatory clauses between sophisticated parties of equal bargaining power are enforceable if clear and not violating public policy." }
+      ],
+      "draftingTraps": [
+        "CRITICAL GUARANTY TRAP (KRS § 371.065): A standalone Kentucky personal guaranty that does NOT either (a) appear on/expressly reference the underlying instrument OR (b) state BOTH a dollar cap AND an explicit termination date is completely void.",
+        "Private vehicle transfers in Kentucky require notarization of both buyer and seller signatures on the title/VTR form.",
+        "Under Hargis v. Baize, pre-injury waivers cannot excuse statutory safety violations."
+      ]
+    },
+    "LA": {
+      "summary": "Louisiana is a Civil Law jurisdiction that voids any pre-injury clause excluding or limiting liability for physical injury or intentional/gross fault under La. Civ. Code art. 2004. Private written loans are capped at 12% per annum under La. Civ. Code art. 2924 (with commercial/business exemptions under La. R.S. 9:3509), private vehicle transfers require notarization (authentic act or acknowledged bill of sale under La. R.S. 32:705), and personal property sales are governed by redhibition (La. Civ. Code arts. 2520, 2548) rather than UCC Article 2.",
+      "keyStatutes": [
+        { "citation": "La. Civ. Code art. 2004", "rule": "Any clause is null that, in advance, excludes or limits the liability of one party for causing physical injury to the other party, or for intentional or gross fault." },
+        { "citation": "La. Civ. Code art. 2924; La. R.S. 9:3500", "rule": "Caps conventional written interest on non-exempt private loans at 12% per annum; commercial/business loans are exempt under La. R.S. 9:3509." },
+        { "citation": "La. Civ. Code arts. 2520, 2548", "rule": "Imposes a warranty against redhibitory (hidden) defects; waiver of redhibition must be clear, unambiguous, and brought to the buyer's attention (and is void if the seller knew of the defect)." },
+        { "citation": "La. R.S. 32:705", "rule": "Private motor vehicle title assignment and bill of sale must be executed before a notary public (authentic act or acknowledged act)." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Ramirez v. Fair Grounds Corp.", "citation": "575 So. 2d 811 (La. 1991)", "holding": "Strictly enforced La. Civ. Code art. 2004 to invalidate a pre-injury release purporting to waive physical injury claims." }
+      ],
+      "draftingTraps": [
+        "CRITICAL WAIVER TRAP: Pre-injury personal injury liability waivers are statutorily NULL in Louisiana under La. Civ. Code art. 2004—do not rely on them to bar bodily injury claims.",
+        "UCC Article 2 'As-Is' language in a general bill of sale does not automatically waive Louisiana's Civil Code warranty against redhibitory defects unless drafted and highlighted per La. Civ. Code art. 2548.",
+        "Vehicle bills of sale and title transfers in Louisiana must be notarized to pass OMV inspection."
+      ]
+    },
+    "ME": {
+      "summary": "Maine imposes no general usury ceiling on non-consumer written private loans (6% legal rate if unspecified under 9-B M.R.S. § 432), though consumer credit transactions are regulated under the Maine Consumer Credit Code (9-A M.R.S. § 2-401). Maine prohibits 'As-Is' disclaimers of implied warranties in consumer goods sales by merchants (11 M.R.S. § 2-316(5)), does not require notarization on private vehicle bills of sale, and enforces pre-injury liability waivers only when they expressly and unequivocally spell out the intent to release negligence.",
+      "keyStatutes": [
+        { "citation": "9-B M.R.S. § 432; 9-A M.R.S. § 2-401", "rule": "Legal rate is 6% if unwritten; no general usury cap on non-consumer written contracts, while supervised consumer loans are capped under the Maine Consumer Credit Code." },
+        { "citation": "33 M.R.S. § 51(2)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or misdoings of another." },
+        { "citation": "11 M.R.S. § 2-316(5)", "rule": "Voids any merchant attempt to exclude or modify implied warranties of merchantability or fitness in consumer goods sales." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Lloyd v. Sugarloaf Mountain Corp.", "citation": "2003 ME 117, 833 A.2d 1", "holding": "Upheld an adult recreational release where the text expressly and unmistakably stated that the participant released the operator from its own negligence." },
+        { "caseName": "Doyle v. Bowdoin College", "citation": "403 A.2d 1206 (Me. 1979)", "holding": "Exculpatory clauses are strictly construed and will not bar negligence claims unless they expressly spell out the intention to release negligence; parental waivers for minors are unenforceable." }
+      ],
+      "draftingTraps": [
+        "Under Doyle v. Bowdoin College, waivers that omit explicit reference to 'negligence' fail in Maine, and parents cannot waive a minor's claims.",
+        "Merchant sellers cannot use an 'As-Is' general bill of sale for consumer goods in Maine under 11 M.R.S. § 2-316(5)."
+      ]
+    },
+    "MD": {
+      "summary": "Maryland caps general written private loans at 8% per annum under Md. Code, Com. Law § 12-103(a) (6% default under Md. Const. art. III, § 57), with exemptions for commercial loans over $15,000 ($75,000 if secured by residential real estate) and written loans up to 24% under § 12-103(c) if non-real-estate unsecured consumer-compliant. Maryland voids merchant 'As-Is' disclaimers on consumer goods (Com. Law § 2-316.1), requires notarization on a vehicle bill of sale if the price is below book value (MVA VR-181), and enforces clear adult pre-injury waivers for ordinary negligence under Wolf v. Ford.",
+      "keyStatutes": [
+        { "citation": "Md. Code, Com. Law §§ 12-102, 12-103", "rule": "Default legal rate is 6%; written private loans are capped at 8% (or up to 24% under § 12-103(c) for certain unsecured loans meeting statutory disclosure rules); commercial loans >$15,000 are exempt." },
+        { "citation": "Md. Code, Com. Law § 2-316.1", "rule": "Renders unenforceable any oral or written language by a seller of consumer goods attempting to exclude or modify implied warranties of merchantability or fitness." },
+        { "citation": "Md. Code, Cts. & Jud. Proc. § 5-901(1)", "rule": "Statute of Frauds requires a signed writing to charge a defendant on any special promise to answer for the debt, default, or miscarriage of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Wolf v. Ford", "citation": "335 Md. 525, 644 A.2d 522 (1994)", "holding": "Exculpatory clauses for ordinary negligence are generally valid in Maryland unless they excuse intentional/reckless/grossly negligent conduct, result from grossly unequal bargaining power, or implicate a public-interest transaction." }
+      ],
+      "draftingTraps": [
+        "Charging over 8% on an informal private loan in Maryland without qualifying for a § 12-103 statutory exemption triggers forfeiture of triple the excess interest under Com. Law § 12-114.",
+        "If a private vehicle is sold for less than NADA book value (or is 7 years old or newer), Maryland MVA requires a notarized Bill of Sale (Form VR-181) to avoid excise tax assessment on full book value."
+      ]
+    },
+    "MA": {
+      "summary": "Massachusetts caps criminal usury at 20% per annum (including fees and expenses) under Mass. Gen. Laws ch. 271, § 49 (6% default if unwritten under ch. 107, § 3), unless the lender notifies the Attorney General in advance and maintains statutory records. Massachusetts strictly bars merchant 'As-Is' disclaimers on consumer goods (ch. 106, § 2-316A), requires a written bill of sale plus title assignment for private vehicle sales (no notarization), and generally enforces clear adult and parental pre-injury liability waivers for ordinary negligence under Sharon v. City of Newton.",
+      "keyStatutes": [
+        { "citation": "Mass. Gen. Laws ch. 271, § 49; ch. 107, § 3", "rule": "Default legal rate is 6%; charging over 20% APR (including fees) is criminal usury unless prior notice is filed with the Attorney General." },
+        { "citation": "Mass. Gen. Laws ch. 106, § 2-316A", "rule": "Voids any attempt by a merchant to exclude or modify implied warranties of merchantability or fitness in sales of consumer goods." },
+        { "citation": "Mass. Gen. Laws ch. 259, § 1", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or misdoings of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Sharon v. City of Newton", "citation": "437 Mass. 99, 769 N.E.2d 738 (2002)", "holding": "Upheld a clear, unambiguous pre-injury liability waiver—including one signed by a parent for a minor's school/recreational activity—for ordinary negligence, while affirming gross negligence cannot be waived." }
+      ],
+      "draftingTraps": [
+        "All loan origination fees, late charges, and points count toward Massachusetts's 20% criminal usury threshold under ch. 271, § 49; exceeding 20% without prior AG registration risks voiding the loan.",
+        "Massachusetts Lemon Aid Law (Mass. Gen. Laws ch. 90, § 7N) allows a private vehicle buyer to cancel the sale within 7 days if the vehicle fails state safety/emissions inspection and repairs exceed 10% of the purchase price, overriding an 'As-Is' clause."
+      ]
+    },
+    "MI": {
+      "summary": "Michigan caps private written loans at 7% per annum under Mich. Comp. Laws § 438.31 (5% unwritten) and criminal usury at 25% under § 438.41, with exemptions for business-entity loans and certain real-estate-secured loans. Private vehicle transfers do not require notarization (title assignment + odometer disclosure suffice), and Michigan enforces clear, unambiguous adult pre-injury liability waivers for ordinary negligence (Skotak), while barring parental waivers for minors (Woodman v. Kera LLC).",
+      "keyStatutes": [
+        { "citation": "Mich. Comp. Laws §§ 438.31, 438.41, 438.61", "rule": "Civil usury cap is 7% written (5% unwritten) for private non-exempt loans; >25% is criminal usury; business-entity loans are exempt." },
+        { "citation": "Mich. Comp. Laws § 566.132(1)(b)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or misdoings of another." },
+        { "citation": "Mich. Comp. Laws § 700.5109", "rule": "Allows a parent to release a minor's claims only for noncommercial recreational activities sponsored by a nongovernmental, nonprofit organization." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Skotak v. Vic Tanny International, Inc.", "citation": "203 Mich. App. 616, 513 N.W.2d 428 (1994)", "holding": "Enforced a broad, unambiguous health-club pre-injury liability waiver barring ordinary negligence claims." },
+        { "caseName": "Woodman v. Kera LLC", "citation": "486 Mich. 228, 785 N.W.2d 1 (2010)", "holding": "A parent lacks authority under Michigan common law to execute a pre-injury liability waiver binding a minor child in a for-profit recreational activity." }
+      ],
+      "draftingTraps": [
+        "Michigan's 7% civil usury cap on private personal loans between individuals is one of the lowest in the country—charging above 7% forfeits all interest, fees, and attorney's fees under M.C.L. § 438.32.",
+        "For-profit recreational operators cannot enforce parental waivers for minors under Woodman v. Kera LLC."
+      ]
+    },
+    "MN": {
+      "summary": "Minnesota caps general written private loans at 8% per annum under Minn. Stat. § 334.01 (6% unwritten), while exempting loans of $100,000 or more and business/agricultural loans. Private vehicle sales require title assignment and a Notice of Sale filing without notarization, and Minnesota voids pre-injury liability waivers for consumer recreational services purporting to release greater-than-ordinary negligence under Minn. Stat. § 604.055 while strictly scrutinizing ordinary-negligence waivers under Schlobohm and Yang.",
+      "keyStatutes": [
+        { "citation": "Minn. Stat. §§ 334.01, 334.011", "rule": "Legal rate is 6% unwritten and 8% by written contract; loans of $100,000+ and qualifying business/agricultural loans are exempt." },
+        { "citation": "Minn. Stat. § 604.055", "rule": "Voids any agreement releasing a provider of consumer recreational services from liability for conduct greater than ordinary negligence (and clarifies severability)." },
+        { "citation": "Minn. Stat. § 513.01(2)", "rule": "Statute of Frauds requires a signed writing expressing consideration for any special promise to answer for the debt, default, or doings of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Schlobohm v. Spa Petite, Inc.", "citation": "326 N.W.2d 920 (Minn. 1982)", "holding": "Upheld a fitness-center exculpatory clause for ordinary negligence where the clause was unambiguous and the service was not an essential public necessity." },
+        { "caseName": "Yang v. Voyagaire Houseboats, Inc.", "citation": "701 N.W.2d 783 (Minn. 2005)", "holding": "Invalidated an exculpatory clause in a houseboat rental agreement because the provider acted like an innkeeper owing a public duty." }
+      ],
+      "draftingTraps": [
+        "Charging over 8% on a private personal loan under $100,000 violates Minn. Stat. § 334.01 and renders the contract void under § 334.03.",
+        "Minnesota's Statute of Frauds (Minn. Stat. § 513.01) requires the written guaranty to express the consideration.",
+        "An overbroad Minnesota liability waiver that fails to carve out greater-than-ordinary negligence risks invalidation under Minn. Stat. § 604.055."
+      ]
+    },
+    "MS": {
+      "summary": "Mississippi caps private written loans at the greater of 10% or 5% above the Federal Reserve discount rate under Miss. Code Ann. § 75-17-1 (8% unwritten), while exempting commercial loans over $5,000. Mississippi prohibits 'As-Is' disclaimers of implied warranties in consumer goods sales (Miss. Code Ann. § 11-7-18), does not require notarization on private vehicle bills of sale, and disfavors pre-injury liability waivers unless clearly negotiated, specific, and conspicuous (Turnbough v. Ladner).",
+      "keyStatutes": [
+        { "citation": "Miss. Code Ann. § 75-17-1(1)–(2)", "rule": "Legal rate is 8%; written non-exempt loans are capped at the greater of 10% or 5% above the Federal Reserve discount rate; commercial loans >$5,000 are uncapped." },
+        { "citation": "Miss. Code Ann. § 15-3-1(a)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "Miss. Code Ann. § 11-7-18", "rule": "Prohibits any limitation of remedies or disclaimer of implied warranties of merchantability or fitness in sales of consumer goods." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Turnbough v. Ladner", "citation": "754 So. 2d 467 (Miss. 1999)", "holding": "Strictly construed a pre-printed scuba-diving release against the drafter and refused to enforce broad, boilerplate waiver language that was not specifically negotiated or clearly brought to the participant's attention." }
+      ],
+      "draftingTraps": [
+        "Charging more than 20% above the statutory maximum in Mississippi forfeits both principal and all interest under Miss. Code Ann. § 75-17-1(1).",
+        "Under Turnbough v. Ladner, generic pre-printed liability waivers that do not specifically call out the exact negligence risks are routinely struck down in Mississippi."
+      ]
+    },
+    "MO": {
+      "summary": "Missouri caps general written private loans at the greater of 10% or the monthly 10-year Treasury market rate plus 3% under Mo. Rev. Stat. § 408.030 (9% unwritten under § 408.020), while exempting business loans and real-estate-secured loans. Private vehicle sellers must provide a Missouri safety inspection certificate (if applicable) and Notice of Sale (Form 5049) without notarization, and Missouri requires pre-injury liability waivers to use the exact word 'negligence' (or unmistakable equivalent) conspicuously under Alack v. Vic Tanny.",
+      "keyStatutes": [
+        { "citation": "Mo. Rev. Stat. §§ 408.020, 408.030, 408.035", "rule": "Legal rate is 9%; written private loans are capped at the greater of 10% or the monthly market rate; business loans and real-estate loans are exempt." },
+        { "citation": "Mo. Rev. Stat. § 432.010", "rule": "Statute of Frauds requires a signed writing to charge any person upon a special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "Mo. Rev. Stat. § 301.210", "rule": "Strictly voids any private motor vehicle sale unless the endorsed certificate of ownership is delivered at the time of sale." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Alack v. Vic Tanny International of Missouri, Inc.", "citation": "923 S.W.2d 330 (Mo. 1996)", "holding": "Held that an exculpatory clause releasing future ordinary negligence in a consumer contract is unenforceable unless it conspicuously uses the word 'negligence' or 'fault' (or unmistakable equivalent) in clear, prominent language." }
+      ],
+      "draftingTraps": [
+        "CRITICAL VEHICLE SALE TRAP (Mo. Rev. Stat. § 301.210): Selling a motor vehicle in Missouri without delivering the properly assigned Certificate of Title at the time of sale renders the entire sale fraudulent and void.",
+        "Under Alack v. Vic Tanny, omitting the conspicuous word 'negligence' (or burying it in small print) renders a Missouri liability waiver unenforceable."
+      ]
+    },
+    "MT": {
+      "summary": "Montana statutorily voids all pre-injury contracts exempting anyone from responsibility for fraud, willful injury, or violation of law—which the Montana Supreme Court applies to invalidate virtually all pre-injury negligence waivers under Mont. Code Ann. § 28-2-702 (Miller v. Fallon County). Private written loans are capped at the greater of 15% or 6% above the NY prime rate (§ 31-1-107), and private motor vehicle title transfers require notarization under Mont. Code Ann. § 61-3-201.",
+      "keyStatutes": [
+        { "citation": "Mont. Code Ann. § 28-2-702", "rule": "All contracts having for their object to exempt anyone from responsibility for fraud, willful injury, or violation of law (whether willful or negligent) are against the policy of the law—interpreted to void pre-injury negligence waivers." },
+        { "citation": "Mont. Code Ann. §§ 31-1-106, 31-1-107", "rule": "Legal rate is 10% unwritten; written non-exempt loans are capped at the greater of 15% or 6% above the New York prime rate." },
+        { "citation": "Mont. Code Ann. § 61-3-201", "rule": "Requires seller's notarized signature on the certificate of title for private motor vehicle transfers." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Miller v. Fallon County", "citation": "222 Mont. 214, 721 P.2d 342 (1986)", "holding": "Interpreted Mont. Code Ann. § 28-2-702 to hold that pre-injury exculpatory clauses attempting to release a party from liability for its own future ordinary negligence are void as against Montana public policy." }
+      ],
+      "draftingTraps": [
+        "CRITICAL WAIVER TRAP: Pre-injury personal-injury liability waivers for ordinary negligence are void per se in Montana under Mont. Code Ann. § 28-2-702 and Miller v. Fallon County; rely on express inherent-risk disclosures and statutory activity immunities (e.g., equine/skiing) instead.",
+        "Private vehicle title transfers in Montana must be notarized before the county treasurer will issue a new title."
+      ]
+    },
+    "NE": {
+      "summary": "Nebraska caps general written private loans at 16% per annum under Neb. Rev. Stat. § 45-101.03 (12% unwritten under § 45-102), while exempting loans of $25,000 or more and business/agricultural loans (§ 45-101.04). Nebraska strictly voids contractual attorney's fee shifting provisions in promissory notes as against public policy (First National Bank v. Schroeder), requires a written bill of sale for private vehicle transfers, and enforces clear adult pre-injury waivers for ordinary negligence unless involving a public duty or gross negligence (New Light Co.).",
+      "keyStatutes": [
+        { "citation": "Neb. Rev. Stat. §§ 45-101.03, 45-101.04", "rule": "Caps general written private loans at 16% per annum, exempting loans of $25,000 or more and business/commercial loans." },
+        { "citation": "Neb. Rev. Stat. § 36-202(2)", "rule": "Statute of Frauds requires a signed writing for every special promise to answer for the debt, default, or misdoings of another." },
+        { "citation": "Neb. Rev. Stat. § 60-149", "rule": "Requires endorsed certificate of title and signed bill of sale/odometer disclosure for private vehicle transfers." }
+      ],
+      "landmarkCases": [
+        { "caseName": "New Light Co. v. Wells Fargo Alarm Services", "citation": "247 Neb. 57, 525 N.W.2d 25 (1994)", "holding": "Exculpatory clauses are evaluated against public policy and are strictly unenforceable to shield a party from gross negligence or willful and wanton misconduct." },
+        { "caseName": "First National Bank in Ord v. Schroeder", "citation": "218 Neb. 397, 355 N.W.2d 780 (1984)", "holding": "A contractual provision in a promissory note or security agreement requiring the borrower to pay the lender's attorney's fees upon default is contrary to Nebraska public policy and void." }
+      ],
+      "draftingTraps": [
+        "CRITICAL PROMISSORY NOTE TRAP: Contractual attorney's fee recovery clauses in promissory notes and personal loans are void as against public policy in Nebraska under First National Bank v. Schroeder.",
+        "Charging over 16% on a private personal loan under $25,000 forfeits all interest and costs under Neb. Rev. Stat. § 45-105."
+      ]
+    },
+    "NV": {
+      "summary": "Nevada imposes no statutory usury ceiling on written contracts—parties may agree to any rate of interest in writing under Nev. Rev. Stat. § 99.050 (default rate is prime + 2% under § 99.040). Nevada is a community property state, private vehicle transfers do not require notarization (title assignment + bill of sale + smog in Clark/Washoe counties), and pre-injury liability waivers for ordinary negligence are generally enforceable if clear and unambiguous (Miller v. A & R Joint Venture).",
+      "keyStatutes": [
+        { "citation": "Nev. Rev. Stat. § 99.050", "rule": "Parties may agree in writing for the payment of any rate of interest, for compounding of interest, or for any other charges or fees." },
+        { "citation": "Nev. Rev. Stat. § 111.220(2)", "rule": "Statute of Frauds requires a signed writing expressing consideration for every special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "Nev. Rev. Stat. § 445B.800", "rule": "Requires a passing emissions (smog) inspection for vehicle registration/transfer in urban Clark (Las Vegas) and Washoe (Reno) counties." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Miller v. A & R Joint Venture", "citation": "97 Nev. 580, 636 P.2d 277 (1981)", "holding": "Upheld a clear, unambiguous exculpatory clause barring ordinary negligence claims where no statutory prohibition or public-policy bar applied." }
+      ],
+      "draftingTraps": [
+        "Nevada's Statute of Frauds (NRS § 111.220) requires a written personal guaranty to express consideration on its face.",
+        "In Clark and Washoe counties, private vehicle sales require smog compliance for registration; clarify who pays for repairs if the vehicle fails smog."
+      ]
+    },
+    "NH": {
+      "summary": "New Hampshire imposes no general statutory usury cap on written loans (10% legal rate if no rate is specified under N.H. Rev. Stat. Ann. § 336:1). Private vehicle transfers require a bill of sale and title assignment (for vehicles 2000 model year and newer) without notarization, and New Hampshire strictly scrutinizes pre-injury liability waivers—enforcing them only if a reasonable person would clearly understand that ordinary negligence is being waived and no public-interest duty is implicated (Barnes v. New Hampshire Karting Ass'n).",
+      "keyStatutes": [
+        { "citation": "N.H. Rev. Stat. Ann. § 336:1", "rule": "Sets the legal default interest rate at 10% per annum where no written rate is agreed; imposes no general usury ceiling on written agreements." },
+        { "citation": "N.H. Rev. Stat. Ann. § 506:2", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "N.H. Rev. Stat. Ann. § 261:14", "rule": "Governs private motor vehicle title assignment and odometer disclosure; notarization is not required." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Barnes v. New Hampshire Karting Ass'n", "citation": "128 N.H. 102, 509 A.2d 151 (1986)", "holding": "Exculpatory agreements are strictly construed and enforceable only if they do not violate public policy, the plaintiff understood the import of the agreement, and the claims fall within the contemplated risks." },
+        { "caseName": "McGrath v. SNH Development, Inc.", "citation": "158 N.H. 540, 969 A.2d 392 (2009)", "holding": "Upheld a clear, conspicuous ski-resort release against ordinary negligence claims under Barnes." }
+      ],
+      "draftingTraps": [
+        "New Hampshire requires a separate written bill of sale for title-exempt older vehicles (pre-2000 model years) in addition to registration documentation.",
+        "Under Barnes, waivers that are obscured, overly technical, or fail to clearly explain ordinary-negligence release will be invalidated."
+      ]
+    },
+    "NJ": {
+      "summary": "New Jersey caps civil usury on private written personal loans at 16% per annum (6% unwritten) under N.J.S.A. § 31:1-1 and criminal usury at 30% for individuals (50% for corporations) under N.J.S.A. § 2C:21-19, with exemptions for loans of $50,000 or more (except 1–6 family residential mortgages). Private vehicle sales require title assignment without notarization, and pre-injury liability waivers are enforceable for inherent recreational risks and ordinary negligence if clear and conspicuous (Stelluti), but cannot release statutory duties or reckless conduct.",
+      "keyStatutes": [
+        { "citation": "N.J.S.A. §§ 31:1-1, 2C:21-19", "rule": "Civil usury cap is 16% written (6% unwritten) for private loans under $50,000; criminal usury is 30% for individuals and 50% for corporations." },
+        { "citation": "N.J.S.A. § 25:1-15", "rule": "A promise to be liable for the obligation of another person is unenforceable unless in writing and signed by the guarantor." },
+        { "citation": "N.J.S.A. § 39:10-9", "rule": "Requires endorsed certificate of ownership and odometer statement for private vehicle transfers; notarization is not required." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Stelluti v. Casapenn Enterprises, LLC", "citation": "203 N.J. 286, 1 A.3d 678 (2010)", "holding": "Enforced a fitness center's clear, prominent exculpatory clause waiving ordinary negligence for inherent exercise risks, while holding that waivers cannot excuse reckless, gross, or intentional misconduct or statutory safety violations." },
+        { "caseName": "Gershon v. Regency Diving Center, Inc.", "citation": "368 N.J. Super. 237, 845 A.2d 720 (App. Div. 2004)", "holding": "A decedent's pre-injury liability waiver cannot bar the independent statutory wrongful-death claims of surviving heirs who did not sign the release." }
+      ],
+      "draftingTraps": [
+        "Charging over 16% on a private personal loan under $50,000 forfeits all interest under N.J.S.A. § 31:1-3; exceeding 30% is a criminal offense.",
+        "Under Gershon, a New Jersey pre-injury waiver will NOT extinguish non-signing heirs' statutory wrongful death claims.",
+        "Under Stelluti, waivers must be visually prominent and cannot release premises-safety duties unrelated to the activity's inherent risks."
+      ]
+    },
+    "NM": {
+      "summary": "New Mexico imposes no general statutory usury cap on written loans (15% default if no rate is specified under N.M. Stat. Ann. § 56-8-3), though small consumer lenders are regulated under the Small Loan Act (capped at 36% APR under § 58-15-17). New Mexico is a community property state requiring both spouses' signatures to encumber community real estate (§ 40-3-13), private vehicle transfers do not require notarization, and pre-injury liability waivers for commercial recreational activities are strictly scrutinized and often invalidated under Berlangieri.",
+      "keyStatutes": [
+        { "citation": "N.M. Stat. Ann. §§ 56-8-3, 56-8-9", "rule": "Default legal rate is 15% if unwritten; written non-regulated contracts have no general usury ceiling, while licensed small loans are capped at 36% APR." },
+        { "citation": "N.M. Stat. Ann. § 40-3-13", "rule": "Both spouses must join in all transfers, conveyances, or mortgages of community real property." },
+        { "citation": "N.M. Stat. Ann. § 42-13-4", "rule": "Equine Liability Act governs inherent risks of equine activities without permitting waivers of operator negligence." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Berlangieri v. Running Elk Corp.", "citation": "2003-NMSC-024, 134 N.M. 341, 76 P.3d 1098", "holding": "Invalidated a pre-injury recreational liability waiver on public-policy grounds (applying Tunkl factors), holding that commercial recreational operators cannot shift the risk of their own negligence onto patrons." }
+      ],
+      "draftingTraps": [
+        "Under Berlangieri, pre-injury waivers for commercial recreational operators in New Mexico face extreme public-policy hostility and are frequently unenforceable.",
+        "In Bernalillo County (Albuquerque), private vehicle transfers require a passing emissions inspection."
+      ]
+    },
+    "NY": {
+      "summary": "New York enforces one of the strictest usury regimes in the country: 16% civil usury (N.Y. Gen. Oblig. Law § 5-501; N.Y. Banking Law § 14-a) and 25% criminal usury (N.Y. Penal Law § 190.40), rendering usurious loans void ab initio with complete forfeiture of principal and interest (Adar Bays). Additionally, N.Y. Gen. Oblig. Law § 5-326 statutorily voids pre-injury liability waivers for fee-charging gyms, pools, and places of amusement or recreation, and Gross v. Sweet requires unmistakable clarity even for non-fee or instructional waivers.",
+      "keyStatutes": [
+        { "citation": "N.Y. Gen. Oblig. Law §§ 5-501, 5-511; N.Y. Penal Law § 190.40", "rule": "Caps civil usury at 16% APR (exempting loans ≥$250,000 non-1-2-family residential and ≥$2.5M from criminal usury); >25% is criminal usury; usurious loans are void ab initio forfeiting principal and interest." },
+        { "citation": "N.Y. Gen. Oblig. Law § 5-326", "rule": "Declares void as against public policy any agreement exempting the owner or operator of a pool, gymnasium, place of public amusement or recreation, or similar establishment from liability for negligence where a fee is charged." },
+        { "citation": "N.Y. Gen. Oblig. Law § 5-701(a)(2)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Gross v. Sweet", "citation": "49 N.Y.2d 102, 400 N.E.2d 306 (1979)", "holding": "Even outside GOL § 5-326, an exculpatory clause will not bar ordinary negligence unless the language unmistakably and plainly expresses that the participant is releasing the operator's own negligence." },
+        { "caseName": "Adar Bays, LLC v. GeneSYS ID, Inc.", "citation": "37 N.Y.3d 320, 179 N.E.3d 612 (2021)", "holding": "Confirmed that loans violating New York's 25% criminal usury cap are void ab initio (forfeiting both principal and interest), and equity conversion options/fees count toward the interest calculation." }
+      ],
+      "draftingTraps": [
+        "CRITICAL USURY TRAP: Under N.Y. GOL § 5-511 and Adar Bays, a usury savings clause will NOT save a facially usurious New York loan—exceeding 16% (civil) or 25% (criminal) forfeits the entire principal and interest.",
+        "CRITICAL WAIVER TRAP (N.Y. GOL § 5-326): Pre-injury liability waivers are statutorily VOID for fee-charging gyms, pools, raceways, ski areas, and recreational venues (though narrow instructional-only facilities may fall outside § 5-326).",
+        "Private vehicle sales in New York require DMV Form MV-912 (Bill of Sale) and DTF-802 (Statement of Transaction) for sales tax verification."
+      ]
+    },
+    "NC": {
+      "summary": "North Carolina caps written private loans of $25,000 or less at the greater of 16% or 6% above the 6-month Treasury bill rate under N.C. Gen. Stat. § 24-1.1 (8% unwritten), while loans over $25,000 have no usury cap. North Carolina statutorily voids pre-dispute contractual jury waivers (N.C. Gen. Stat. § 22B-10), caps attorney's fees on promissory notes at 15% with a mandatory 5-day notice (N.C. Gen. Stat. § 6-21.2), requires notarization of motor vehicle title assignments (N.C. Gen. Stat. § 20-72), and enforces clear adult pre-injury waivers unless involving a public duty (Hall v. Sinclair Refining).",
+      "keyStatutes": [
+        { "citation": "N.C. Gen. Stat. § 24-1.1", "rule": "Legal rate is 8%; written loans ≤$25,000 are capped at the greater of 16% or 6% over the 6-month T-bill rate; loans >$25,000 are uncapped." },
+        { "citation": "N.C. Gen. Stat. § 22B-10", "rule": "Any provision in a contract requiring a party to waive the right to a jury trial is unconscionable as a matter of law and unenforceable." },
+        { "citation": "N.C. Gen. Stat. § 6-21.2", "rule": "Caps attorney's fee recovery on notes and guaranties at 15% of the outstanding balance and requires 5 days' written notice after maturity allowing payment without fees." },
+        { "citation": "N.C. Gen. Stat. § 20-72", "rule": "Requires the seller's signature on a motor vehicle certificate of title assignment to be notarized." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Hall v. Sinclair Refining Co.", "citation": "242 N.C. 707, 89 S.E.2d 396 (1955)", "holding": "Exculpatory clauses for ordinary negligence are generally valid in North Carolina unless they violate a statute, involve a substantial public interest, or result from inequality of bargaining power." }
+      ],
+      "draftingTraps": [
+        "CRITICAL JURY WAIVER TRAP: Pre-dispute contractual jury waivers in personal guaranties are void by statute in North Carolina under N.C. Gen. Stat. § 22B-10.",
+        "Creditors enforcing a promissory note or guaranty in North Carolina cannot recover attorney's fees unless they serve the mandatory 5-day notice under N.C. Gen. Stat. § 6-21.2 (and recovery is capped at 15%).",
+        "Private vehicle title assignments in North Carolina must be notarized."
+      ]
+    },
+    "ND": {
+      "summary": "North Dakota caps non-exempt private written loans at 5.5% above the 6-month U.S. Treasury bill rate (with a 7% floor; 6% unwritten default) under N.D. Cent. Code § 47-14-09, while exempting loans over $35,000 and business/commercial loans. Private vehicle sales require title assignment without notarization, and North Dakota enforces clear, unambiguous pre-injury liability waivers for ordinary negligence while barring waivers of willful injury or violation of law under N.D. Cent. Code § 9-08-02 (Reed v. University of North Dakota).",
+      "keyStatutes": [
+        { "citation": "N.D. Cent. Code §§ 47-14-05, 47-14-09", "rule": "Legal rate is 6%; written non-exempt private loans ≤$35,000 are capped at 5.5% above the 6-month T-bill rate (min 7%); loans >$35,000 and business loans are exempt." },
+        { "citation": "N.D. Cent. Code § 9-08-02", "rule": "Voids contracts exempting anyone from responsibility for fraud, willful injury, or violation of law, but permits clear waivers of ordinary negligence." },
+        { "citation": "N.D. Cent. Code § 9-06-04(2)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Reed v. University of North Dakota", "citation": "1999 ND 25, 589 N.W.2d 880", "holding": "Upheld an unambiguous pre-injury athletic release for ordinary negligence, holding that N.D. Cent. Code § 9-08-02 bars only fraud, willful injury, and statutory violations—not ordinary negligence." }
+      ],
+      "draftingTraps": [
+        "Charging usurious interest on a private loan of $35,000 or less forfeits all interest plus 25% of principal under N.D. Cent. Code § 47-14-10.",
+        "Under Reed, waivers must be clear and unambiguous and cannot excuse willful misconduct or statutory duties."
+      ]
+    },
+    "OH": {
+      "summary": "Ohio caps general written private loans at 8% per annum under Ohio Rev. Code § 1343.01, while exempting loans exceeding $100,000, business loans, and real-estate mortgages. Ohio voids contractual attorney's fee provisions in non-commercial consumer contracts of indebtedness (Ohio Rev. Code § 1319.02; Wilborn v. Bank One), mandates notarization on motor vehicle title assignments (Ohio Rev. Code § 4505.06), and enforces clear adult and nonprofit-parental pre-injury waivers for ordinary negligence (Zivich v. Mentor Soccer Club).",
+      "keyStatutes": [
+        { "citation": "Ohio Rev. Code § 1343.01", "rule": "Caps general private written loans at 8% per annum, exempting loans over $100,000, business loans, and real-estate-secured loans." },
+        { "citation": "Ohio Rev. Code § 1319.02", "rule": "Permits contractual attorney's fee clauses only in commercial contracts of indebtedness exceeding $100,000; attorney's fee shifting in personal/consumer promissory notes is generally void." },
+        { "citation": "Ohio Rev. Code § 4505.06", "rule": "Requires the seller's signature on a motor vehicle certificate of title assignment to be notarized." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Zivich v. Mentor Soccer Club, Inc.", "citation": "82 Ohio St. 3d 367, 696 N.E.2d 201 (1998)", "holding": "Upheld a clear pre-injury liability waiver for ordinary negligence, including a parental release on behalf of a minor participating in a nonprofit community sport." },
+        { "caseName": "Wilborn v. Bank One Corp.", "citation": "121 Ohio St. 3d 546, 906 N.E.2d 396 (2009)", "holding": "Confirmed Ohio's settled common-law rule that contractual provisions obligating a debtor to pay a lender's attorney's fees upon default in non-commercial loans are void as against public policy." }
+      ],
+      "draftingTraps": [
+        "CRITICAL LOAN TRAP: Private personal loans ≤$100,000 between individuals in Ohio are capped at 8% APR under Ohio Rev. Code § 1343.01, and unilateral/default attorney's fee shifting in personal notes is unenforceable under Wilborn.",
+        "Private vehicle sellers MUST have their signature notarized on the Ohio Certificate of Title under Ohio Rev. Code § 4505.06."
+      ]
+    },
+    "OK": {
+      "summary": "Oklahoma caps non-consumer written private loans at 45% per annum (criminal/constitutional ceiling under Okla. Const. art. XIV, § 2; 6% unwritten default under 15 O.S. § 266), while consumer loans are capped at 10% for unlicensed lenders under the Oklahoma UCCC (14A O.S. § 3-201). Private motor vehicle title transfers require notarization under 47 O.S. § 1107, and pre-injury liability waivers are enforceable for ordinary negligence under Schmidt v. United States only if clear, specific, and involving equal bargaining power.",
+      "keyStatutes": [
+        { "citation": "15 O.S. § 266; 14A O.S. § 3-201", "rule": "Legal rate is 6% unwritten; unlicensed consumer loans are capped at 10% APR under the UCCC, while non-consumer written loans are capped at 45% APR." },
+        { "citation": "15 O.S. § 136(2)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "47 O.S. § 1107", "rule": "Requires the seller's signature on a motor vehicle certificate of title assignment to be notarized." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Schmidt v. United States", "citation": "1996 OK 29, 912 P.2d 871", "holding": "Established a three-part test for exculpatory clauses: (1) clear and unambiguous intent to excuse ordinary negligence, (2) no vast disparity in bargaining power, and (3) no injury to public health, safety, or morals." }
+      ],
+      "draftingTraps": [
+        "Private lenders making consumer loans without an Oklahoma supervised-lender license cannot exceed 10% APR under 14A O.S. § 3-201.",
+        "Oklahoma requires notarization of the seller's signature on the vehicle Certificate of Title before Service Oklahoma will process the transfer."
+      ]
+    },
+    "OR": {
+      "summary": "Oregon caps private written loans of $50,000 or less at the greater of 12% or 5% above the Federal Reserve discount rate under Or. Rev. Stat. § 82.010 (9% unwritten), while loans over $50,000 and business loans are exempt. Private vehicle transfers do not require notarization (title assignment + DMV Notice of Sale within 10 days), and Oregon strictly invalidates take-it-or-leave-it pre-injury liability waivers for public recreational venues as substantively unconscionable under Bagley v. Mt. Bachelor, Inc.",
+      "keyStatutes": [
+        { "citation": "Or. Rev. Stat. §§ 82.010, 82.025", "rule": "Legal rate is 9%; written private loans ≤$50,000 are capped at the greater of 12% or 5% over the Fed discount rate; loans >$50,000 and business loans are exempt." },
+        { "citation": "Or. Rev. Stat. § 20.096", "rule": "Automatically makes any unilateral contractual attorney's fee provision reciprocal in favor of the prevailing party." },
+        { "citation": "Or. Rev. Stat. § 41.580(1)(b)", "rule": "Statute of Frauds requires a signed writing expressing consideration for any agreement to answer for the debt, default, or miscarriage of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Bagley v. Mt. Bachelor, Inc.", "citation": "356 Or. 543, 340 P.3d 27 (2014)", "holding": "Held that a ski resort's anticipatory release of ordinary negligence on a take-it-or-leave-it basis for a recreational facility open to the general public was unconscionable and unenforceable." }
+      ],
+      "draftingTraps": [
+        "CRITICAL WAIVER TRAP: Under Bagley v. Mt. Bachelor, non-negotiable pre-injury liability waivers for commercial recreational facilities open to the public are routinely struck down as unconscionable in Oregon.",
+        "Oregon's Statute of Frauds (ORS § 41.580) requires a written personal guaranty to express consideration on its face."
+      ]
+    },
+    "PA": {
+      "summary": "Pennsylvania caps general written private loans of $50,000 or less at 6% per annum under 41 P.S. § 201 (with exemptions for loans over $50,000, business loans over $10,000, and unsecured/non-residential loans). Private motor vehicle title transfers require notarization (or execution before a PennDOT issuing agent) under 75 Pa. C.S. § 1111, and Pennsylvania enforces clear adult pre-injury liability waivers for voluntary recreational activities (Chepkevich), while barring waivers for minors and strictly enforcing Topp Copy standards.",
+      "keyStatutes": [
+        { "citation": "41 P.S. §§ 201, 301", "rule": "Caps general private non-exempt loans ≤$50,000 at 6% per annum, exempting loans >$50,000, business loans >$10,000, and certain real-estate-secured loans." },
+        { "citation": "33 P.S. § 3", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt or default of another." },
+        { "citation": "75 Pa. C.S. § 1111", "rule": "Requires notarization (or authorized PennDOT agent verification) of the seller's signature on a motor vehicle certificate of title assignment." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Chepkevich v. Hidden Valley Resort, L.P.", "citation": "607 Pa. 1, 2 A.3d 1174 (2010)", "holding": "Upheld a clearly worded ski-resort pre-injury liability waiver barring ordinary negligence claims under Pennsylvania's Topp Copy framework." },
+        { "caseName": "Topp Copy Products, Inc. v. Singletary", "citation": "533 Pa. 468, 626 A.2d 98 (1993)", "holding": "An exculpatory clause is valid if it does not contravene public policy, relates solely to private affairs, is not a contract of adhesion, and spells out intent with utmost particularity." }
+      ],
+      "draftingTraps": [
+        "CRITICAL USURY TRAP: Unsecured private personal loans of $50,000 or less between individuals in Pennsylvania are capped at just 6% per annum under 41 P.S. § 201; exceeding 6% exposes the lender to treble-interest damages under 41 P.S. § 502.",
+        "Private vehicle transfers in Pennsylvania must be notarized or completed in person at a PennDOT authorized tag/title agent."
+      ]
+    },
+    "RI": {
+      "summary": "Rhode Island caps written private loans at the greater of 21% per annum or 9% above the domestic prime/Treasury index under R.I. Gen. Laws § 6-26-2 (12% default if unwritten), and usurious loans are void forfeiting principal and interest under § 6-26-4. Private vehicle sales require a bill of sale and title assignment (for vehicles 2001+) without notarization, and Rhode Island enforces clear, unambiguous adult pre-injury liability waivers for ordinary negligence under Dudley Service Corp.",
+      "keyStatutes": [
+        { "citation": "R.I. Gen. Laws §§ 6-26-1, 6-26-2, 6-26-4", "rule": "Legal rate is 12%; written loans are capped at the greater of 21% or 9% above the index rate; usurious loans are void, entitling the borrower to recover all principal and interest paid." },
+        { "citation": "R.I. Gen. Laws § 9-1-4(4)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "R.I. Gen. Laws § 31-3.1-12", "rule": "Governs private motor vehicle title assignment and odometer disclosure; notarization is not required." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Rhode Island Hospital Trust National Bank v. Dudley Service Corp.", "citation": "605 A.2d 1325 (R.I. 1992)", "holding": "Confirmed that private parties may contractually limit or release liability for future ordinary negligence when expressed clearly and voluntarily." },
+        { "caseName": "Corrente v. Conforti & Eisele Co.", "citation": "468 A.2d 920 (R.I. 1983)", "holding": "Exculpatory clauses are strictly construed against the drafter and must be sufficiently specific to bar negligence claims." }
+      ],
+      "draftingTraps": [
+        "Violating Rhode Island's 21% usury cap renders the entire loan void under R.I. Gen. Laws § 6-26-4, forfeiting both principal and interest.",
+        "Although Best Impressions (641 A.2d 1323) held 'negligence' is not strictly a magic word, explicitly referencing ordinary negligence is essential to survive strict construction."
+      ]
+    },
+    "SC": {
+      "summary": "South Carolina imposes no general statutory usury cap on written non-consumer loans (8.75% legal rate if unwritten under S.C. Code Ann. § 34-31-20), while consumer loans are regulated under the South Carolina Consumer Protection Code (capped at 12% for unlicensed lenders under § 37-3-201). Private vehicle transfers do not require notarization (title assignment + bill of sale suffice), and South Carolina enforces clear, unambiguous adult pre-injury liability waivers for voluntary recreational activities under Huckaby.",
+      "keyStatutes": [
+        { "citation": "S.C. Code Ann. §§ 34-31-20, 37-3-201", "rule": "Legal rate is 8.75%; unlicensed consumer loans are capped at 12% APR under the Consumer Protection Code, while written non-consumer loans have no statutory cap." },
+        { "citation": "S.C. Code Ann. § 32-3-10(2)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "S.C. Code Ann. § 56-19-360", "rule": "Governs private motor vehicle title assignment and odometer disclosure; notarization is not required." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Huckaby v. Confederate Motor Speedway, Inc.", "citation": "276 S.C. 629, 281 S.E.2d 223 (1981)", "holding": "Upheld a clearly drafted motorsport pre-injury waiver releasing ordinary negligence as a valid voluntary assumption of risk not violating public policy." },
+        { "caseName": "Fisher v. Stevens", "citation": "355 S.C. 290, 584 S.E.2d 149 (Ct. App. 2003)", "holding": "Strictly construed an overly broad exculpatory clause against the drafter and refused to extend it beyond the specific risks contemplated." }
+      ],
+      "draftingTraps": [
+        "Private individuals making consumer loans in South Carolina without a supervised lender license cannot exceed 12% APR under S.C. Code Ann. § 37-3-201.",
+        "Under Fisher v. Stevens, overly broad catch-all waivers that do not clearly tie the release to the specific activity are vulnerable to invalidation."
+      ]
+    },
+    "SD": {
+      "summary": "South Dakota eliminated all general usury caps on written contracts under S.D. Codified Laws § 54-3-1.1, allowing parties to agree in writing to any rate of interest (15% default if unwritten under § 54-3-4). Private vehicle transfers do not require notarization (title assignment + odometer statement suffice), and South Dakota enforces clear, unambiguous pre-injury liability waivers for ordinary negligence under Lee v. Beauchene while barring releases of willful injury or violation of law under S.D. Codified Laws § 53-9-3.",
+      "keyStatutes": [
+        { "citation": "S.D. Codified Laws § 54-3-1.1", "rule": "Eliminates maximum interest rate caps on all written contracts where the rate is agreed to by the parties." },
+        { "citation": "S.D. Codified Laws § 53-9-3", "rule": "Voids contracts exempting anyone from responsibility for fraud, willful injury, or violation of law, but does not bar clear ordinary-negligence waivers." },
+        { "citation": "S.D. Codified Laws § 53-8-2(2)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Lee v. Beauchene", "citation": "337 N.W.2d 827 (S.D. 1983)", "holding": "Upheld an unambiguous pre-injury recreational waiver releasing ordinary negligence, confirming that S.D. Codified Laws § 53-9-3 does not prohibit ordinary-negligence releases." }
+      ],
+      "draftingTraps": [
+        "Although South Dakota has no written usury cap, unconscionable consumer loan terms can still be challenged under general contract law and the Deceptive Trade Practices Act (SDCL ch. 37-24).",
+        "Waivers must carve out gross negligence, willful injury, and statutory violations to comply with S.D. Codified Laws § 53-9-3."
+      ]
+    },
+    "TN": {
+      "summary": "Tennessee caps written private loans at the lesser of 24% per annum or 4% above the average prime loan rate (the 'formula rate' published weekly by the TN Dept. of Financial Institutions under Tenn. Code Ann. § 47-14-103; 10% unwritten). Secured promissory notes recorded in Tennessee trigger the state indebtedness tax ($0.115 per $100 over $2,000 under § 67-4-409), private vehicle sales do not require notarization, and pre-injury liability waivers are enforceable for ordinary negligence unless involving a public-interest service under Olson v. Molzen.",
+      "keyStatutes": [
+        { "citation": "Tenn. Code Ann. §§ 47-14-103, 47-14-104", "rule": "Caps written private loans at the weekly published formula rate (4% over prime, capped at 24% APR); default legal rate is 10%." },
+        { "citation": "Tenn. Code Ann. § 67-4-409(b)", "rule": "Imposes a recordation/indebtedness tax of $0.115 per $100 of principal exceeding $2,000 when recording a security instrument or UCC-1 financing statement." },
+        { "citation": "Tenn. Code Ann. § 29-2-101(a)(2)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or miscarriage of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Olson v. Molzen", "citation": "558 S.W.2d 429 (Tenn. 1977)", "holding": "Adopted California's six-factor Tunkl public-interest test, invalidating pre-injury exculpatory clauses in professional/public-service contexts while permitting them in private recreational settings." },
+        { "caseName": "Childress v. Madison County", "citation": "777 S.W.2d 1 (Tenn. Ct. App. 1989)", "holding": "Parents cannot execute a binding pre-injury liability waiver releasing a minor child's future personal injury claims in Tennessee." }
+      ],
+      "draftingTraps": [
+        "Verify the current weekly Tennessee 'formula rate' before setting an interest rate on a private loan—charging above it triggers forfeiture of all excess interest plus up to 100% penalty for willful usury (Tenn. Code Ann. § 47-14-117).",
+        "Do not use adult activity waivers for minor participants in Tennessee under Childress."
+      ]
+    },
+    "TX": {
+      "summary": "Texas caps general written private loans at 10% per annum unless the contract specifies a rate ceiling under Tex. Fin. Code Ch. 303 (typically 18% minimum weekly ceiling, or up to 24%/28% for commercial loans) under Tex. Fin. Code §§ 302.001 and 303.009. Private vehicle sales require a signed Title and Form 130-U (no notarization), and pre-injury liability waivers and indemnities must satisfy Texas's strict two-prong 'Fair Notice' doctrine: the Express Negligence Rule and Conspicuousness (Dresser Industries v. Page Petroleum).",
+      "keyStatutes": [
+        { "citation": "Tex. Fin. Code §§ 302.001, 303.001, 303.009", "rule": "Default cap is 10% per annum unless the parties elect a Chapter 303 rate ceiling (minimum 18% floor, up to 24% consumer / 28% commercial); usury penalties reach 3x excess interest plus principal forfeiture if >2x the cap (§ 305.001–.002)." },
+        { "citation": "Tex. Bus. & Com. Code § 26.01(b)(2)", "rule": "Statute of Frauds requires a signed writing for any promise by one person to answer for the debt, default, or miscarriage of another." },
+        { "citation": "Tex. Transp. Code §§ 501.071, 501.147", "rule": "Private vehicle sales require title assignment and joint Application for Texas Title (Form 130-U); seller should file a Vehicle Transfer Notification (VTR-346) within 30 days." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Dresser Industries, Inc. v. Page Petroleum, Inc.", "citation": "853 S.W.2d 505 (Tex. 1993)", "holding": "Extended Texas's strict 'Fair Notice' requirements—both the Express Negligence Doctrine and Conspicuousness (UCC § 1-201(b)(10) standard)—to pre-injury liability releases as well as indemnity clauses." },
+        { "caseName": "Ethyl Corp. v. Daniel Construction Co.", "citation": "725 S.W.2d 705 (Tex. 1987)", "holding": "Established the Express Negligence Doctrine: intent to shift or release liability for a party's own negligence must be specifically stated within the four corners of the contract." }
+      ],
+      "draftingTraps": [
+        "CRITICAL USURY TRAP: Charging over 10% on a Texas private loan without properly contracting within Tex. Fin. Code Ch. 303 triggers harsh treble-excess penalties and principal forfeiture if exceeding twice the lawful rate.",
+        "CRITICAL WAIVER TRAP (Dresser Industries): A Texas pre-injury liability waiver is unenforceable unless it satisfies BOTH Express Negligence AND Conspicuousness (e.g., bold all-caps, contrasting font/color, or separate initialed box).",
+        "Texas is a community property state; while one spouse's guaranty can bind joint-management community property, obtaining both spouses' signatures prevents disputes over sole-management community assets (Tex. Fam. Code § 3.202)."
+      ]
+    },
+    "UT": {
+      "summary": "Utah imposes no statutory usury ceiling on written contracts—parties may agree in writing to any interest rate under Utah Code Ann. § 15-1-1 (10% default if unwritten). Private vehicle transfers do not require notarization (title assignment + bill of sale + emissions in Wasatch Front counties), and Utah enforces clear adult pre-injury liability waivers for ordinary negligence (Pearce v. Utah Athletic Foundation) while strictly voiding parental waivers for minors (Hawkins v. Peart).",
+      "keyStatutes": [
+        { "citation": "Utah Code Ann. § 15-1-1", "rule": "Parties to a lawful written contract may agree upon any rate of interest; default legal rate is 10% per annum if unspecified." },
+        { "citation": "Utah Code Ann. § 25-5-4(1)(b)", "rule": "Statute of Frauds requires a signed writing for every promise to answer for the debt, default, or miscarriage of another." },
+        { "citation": "Utah Code Ann. § 78B-5-826", "rule": "Authorizes courts to award reciprocal prevailing-party attorney's fees whenever a written contract allows at least one party to recover fees." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Pearce v. Utah Athletic Foundation", "citation": "2008 UT 13, 179 P.3d 760", "holding": "Upheld a clear, unambiguous adult recreational pre-injury waiver releasing ordinary negligence, noting recreational activities are not essential public services." },
+        { "caseName": "Hawkins ex rel. Hawkins v. Peart", "citation": "2001 UT 94, 37 P.3d 1062", "holding": "Held that pre-injury liability waivers and indemnification agreements signed by a parent on behalf of a minor child violate Utah public policy and are void." }
+      ],
+      "draftingTraps": [
+        "Under Hawkins v. Peart, both parental pre-injury waivers AND parental indemnity clauses shifting a minor's claims back to the parent are void in Utah.",
+        "One-sided attorney's fee provisions in promissory notes may be made reciprocal by Utah courts under Utah Code Ann. § 78B-5-826."
+      ]
+    },
+    "VT": {
+      "summary": "Vermont caps general written private loans at 12% per annum under 9 V.S.A. § 41a(a) (with exemptions for commercial/business loans and real-estate-secured loans under § 46). Vermont prohibits merchant 'As-Is' disclaimers on consumer goods (9A V.S.A. § 2-316(5)), does not require notarization on private vehicle sales, and strictly invalidates pre-injury liability waivers for commercial recreational venues open to the general public as contrary to public policy under Dalury v. S-K-I, Ltd.",
+      "keyStatutes": [
+        { "citation": "9 V.S.A. §§ 41a(a), 46", "rule": "Caps general private written loans at 12% per annum, exempting business/commercial obligations and certain real-estate-secured loans." },
+        { "citation": "12 V.S.A. § 181(2)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or misdoings of another." },
+        { "citation": "9A V.S.A. § 2-316(5)", "rule": "Voids any merchant attempt to exclude or modify implied warranties of merchantability or fitness in sales of new or unused consumer goods." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Dalury v. S-K-I, Ltd.", "citation": "164 Vt. 329, 670 A.2d 795 (1995)", "holding": "Invalidated a ski resort's pre-injury liability waiver as contrary to public policy, holding that businesses inviting the general public onto their premises have a non-delegable duty to maintain safe conditions." },
+        { "caseName": "Thompson v. Hi Tech Motor Sports, Inc.", "citation": "2008 VT 15, 183 Vt. 218, 945 A.2d 368", "holding": "Even where public policy does not bar a release, a Vermont waiver must unambiguously express intent to release the party's own negligence." }
+      ],
+      "draftingTraps": [
+        "CRITICAL WAIVER TRAP: Under Dalury v. S-K-I, Ltd., pre-injury liability waivers for recreational venues open to the general public (ski areas, gyms, sports facilities) are void as against public policy in Vermont.",
+        "Charging over 12% on a non-exempt private personal loan in Vermont forfeits all interest plus 50% of principal under 9 V.S.A. § 50."
+      ]
+    },
+    "VA": {
+      "summary": "Virginia strictly voids pre-injury liability waivers for personal injury caused by future negligence as against public policy under Hiett v. Lake Barcroft Community Ass'n. Private written loans are capped at 12% per annum under Va. Code Ann. § 6.2-303 (6% unwritten), with broad exemptions for business loans of $5,000+ (§ 6.2-317) and first-lien real estate loans; private vehicle sales require title assignment and a signed bill of sale/price certification without notarization.",
+      "keyStatutes": [
+        { "citation": "Va. Code Ann. §§ 6.2-301, 6.2-303, 6.2-317", "rule": "Legal rate is 6%; written non-exempt private loans are capped at 12% per annum, while business/investment loans of $5,000 or more are uncapped." },
+        { "citation": "Va. Code Ann. § 11-2(4)", "rule": "Statute of Frauds requires a signed writing to charge any person upon a promise to answer for the debt, default, or misdoings of another." },
+        { "citation": "Va. Code Ann. § 46.2-628", "rule": "Requires seller endorsement of title, odometer statement, and purchase price certification for private vehicle transfers." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Hiett v. Lake Barcroft Community Ass'n", "citation": "244 Va. 191, 418 S.E.2d 894 (1992)", "holding": "Held that pre-injury release provisions purporting to exempt a party from liability for future personal injury caused by ordinary negligence are universally void as against Virginia public policy." },
+        { "caseName": "Estes Express Lines, Inc. v. Chopper Express, Inc.", "citation": "273 Va. 358, 641 S.E.2d 476 (2007)", "holding": "Distinguished commercial indemnity provisions between sophisticated businesses from personal-injury releases barred by Hiett, confirming Hiett remains strict law for bodily-injury waivers." }
+      ],
+      "draftingTraps": [
+        "CRITICAL WAIVER TRAP: Pre-injury personal injury liability waivers are VOID PER SE in Virginia under Hiett v. Lake Barcroft; organizers should rely on clear assumption-of-risk disclosures (since Virginia is a pure contributory negligence state) and insurance rather than expecting a waiver to bar suit.",
+        "Charging over 12% on a non-exempt personal loan forfeits all interest and allows the borrower to recover twice the interest paid within 2 years under Va. Code Ann. § 6.2-305."
+      ]
+    },
+    "WA": {
+      "summary": "Washington caps general written private loans at the greater of 12% or 4% above the 26-week U.S. Treasury bill rate under Wash. Rev. Code § 19.52.020, while exempting commercial/business loans (§ 19.52.080). Washington is a community property state where personal guaranties must be evaluated for community benefit (RCW 26.16.030), private vehicle transfers require a Bill of Sale (TD-420-065) and Seller's Report of Sale within 5 days, and pre-injury liability waivers are strictly limited by the six-factor Wagenblast public-policy test and cannot bind minors (Scott v. Pacific West Mountain Resort).",
+      "keyStatutes": [
+        { "citation": "Wash. Rev. Code §§ 19.52.020, 19.52.080", "rule": "Caps written non-commercial private loans at the greater of 12% or 4% above the 26-week T-bill rate; business/commercial loans are exempt." },
+        { "citation": "Wash. Rev. Code § 4.84.330", "rule": "Automatically converts any unilateral contractual attorney's fee clause into a bilateral prevailing-party fee provision." },
+        { "citation": "Wash. Rev. Code § 19.36.010(2)", "rule": "Statute of Frauds requires a signed writing for any special promise to answer for the debt, default, or misdoings of another." },
+        { "citation": "Wash. Rev. Code § 26.16.030", "rule": "Governs management of community property; obtaining both spouses' signatures on a personal guaranty ensures clear enforceability against marital community assets." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Wagenblast v. Odessa School District No. 105-157-166J", "citation": "110 Wash. 2d 845, 758 P.2d 968 (1988)", "holding": "Adopted the six-factor Tunkl public-policy test to invalidate pre-injury liability waivers in public-interest settings (such as public school athletics)." },
+        { "caseName": "Vodopest v. MacGregor", "citation": "128 Wash. 2d 840, 913 P.2d 779 (1996)", "holding": "Pre-injury waivers are strictly construed and void if they implicate public policy (such as medical research) or purport to release gross negligence." },
+        { "caseName": "Scott v. Pacific West Mountain Resort", "citation": "119 Wash. 2d 484, 834 P.2d 6 (1992)", "holding": "A parent cannot execute a binding pre-injury liability waiver releasing a minor child's future negligence claims in Washington." }
+      ],
+      "draftingTraps": [
+        "Charging usurious interest on a private personal loan in Washington triggers severe penalties under RCW 19.52.030 (deducting all accrued interest plus twice the interest paid from principal).",
+        "Under Scott v. Pacific West Mountain Resort, parental pre-injury waivers for minors are void in Washington.",
+        "Private vehicle sellers must submit a Report of Sale within 5 business days (RCW 46.12.650) to terminate post-sale liability."
+      ]
+    },
+    "WV": {
+      "summary": "West Virginia caps general written private loans at 8% per annum under W. Va. Code § 47-6-5 (6% unwritten), with exemptions for loans to corporations/LLCs and bank/licensed-lender rates. West Virginia prohibits merchant 'As-Is' disclaimers on consumer goods (W. Va. Code § 46A-6-107), requires a notarized bill of sale if a private vehicle is sold for less than 50% of NADA value, and enforces clear adult pre-injury waivers for ordinary negligence while barring waivers of statutory safety duties or reckless conduct (Murphy v. North American River Runners).",
+      "keyStatutes": [
+        { "citation": "W. Va. Code § 47-6-5", "rule": "Legal rate is 6% unwritten and 8% by written contract for private non-exempt loans; usurious interest triggers a penalty of 4x all interest agreed to be paid (§ 47-6-6)." },
+        { "citation": "W. Va. Code § 46A-6-107", "rule": "Prohibits merchants from excluding or modifying implied warranties of merchantability or fitness in consumer transactions." },
+        { "citation": "W. Va. Code § 55-1-1(b)", "rule": "Statute of Frauds requires a signed writing for any promise to answer for the debt, default, or misdoings of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Murphy v. North American River Runners, Inc.", "citation": "186 W. Va. 310, 412 S.E.2d 504 (1991)", "holding": "Held that a pre-injury release cannot excuse a commercial recreational operator from violating a statutory standard of care (such as the West Virginia Whitewater Responsibility Act) or from reckless/intentional conduct." }
+      ],
+      "draftingTraps": [
+        "CRITICAL USURY TRAP: Charging over 8% on an unsecured private personal loan in West Virginia exposes the lender to a statutory penalty of FOUR TIMES all agreed interest (minimum $100) under W. Va. Code § 47-6-6.",
+        "If a private vehicle is sold for less than 50% of NADA loan value, West Virginia DMV requires a notarized Bill of Sale (Form DMV-7-TR) to avoid higher privilege tax assessment."
+      ]
+    },
+    "WI": {
+      "summary": "Wisconsin has no general civil usury ceiling on written non-consumer loans (5% default if unwritten under Wis. Stat. § 138.04), though consumer transactions are regulated by the Wisconsin Consumer Act (Wis. Stat. ch. 421–427). Wisconsin is a marital (community) property state requiring spousal notice/joinder analysis for guaranties (Wis. Stat. § 766.55), does not require notarization on private vehicle sales, and has one of the most hostile judicial standards in the nation against pre-injury liability waivers (Atkins v. Swimwest; Yauger).",
+      "keyStatutes": [
+        { "citation": "Wis. Stat. §§ 138.04, 138.05", "rule": "Legal rate is 5% if unwritten; no general civil usury cap on written loans, subject to Wisconsin Consumer Act limits for consumer lenders." },
+        { "citation": "Wis. Stat. § 766.55", "rule": "Governs marital property liability for obligations incurred during marriage; creditors seeking to reach both spouses' marital assets under a personal guaranty should obtain spousal joinder or a marital-purpose statement." },
+        { "citation": "Wis. Stat. § 241.02(1)(b)", "rule": "Statute of Frauds requires a signed writing expressing consideration for every special promise to answer for the debt, default, or miscarriage of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Atkins v. Swimwest Family Fitness Center", "citation": "2005 WI 4, 277 Wis. 2d 303, 691 N.W.2d 334", "holding": "Invalidated a fitness center's guest-registration liability waiver on public-policy grounds because it was overly broad, served dual purposes (registration + waiver), and offered no opportunity to bargain." },
+        { "caseName": "Yauger v. Skiing Enterprises, Inc.", "citation": "206 Wis. 2d 76, 557 N.W.2d 60 (1996)", "holding": "Invalidated a ski-pass release that did not clearly and conspicuously highlight the waiver of negligence on a standalone form." }
+      ],
+      "draftingTraps": [
+        "CRITICAL WAIVER TRAP (Atkins & Yauger): Wisconsin courts almost never enforce standard recreational waivers unless the waiver is a standalone single-purpose document (not combined with medical consent or registration), narrowly tailored to specific risks, conspicuous, and gives the signer an actual opportunity to bargain.",
+        "Wisconsin's Statute of Frauds (Wis. Stat. § 241.02(1)(b)) requires a written guaranty to express consideration on its face."
+      ]
+    },
+    "WY": {
+      "summary": "Wyoming imposes no general usury ceiling on written non-consumer loans (7% legal default if unwritten under Wyo. Stat. Ann. § 40-14-106), while consumer loans are regulated under the Wyoming UCCC (10% cap for unlicensed consumer lenders under § 40-14-310). Private motor vehicle title transfers require notarization under Wyo. Stat. Ann. § 31-2-104, and Wyoming enforces clear, unambiguous adult pre-injury liability waivers for voluntary recreational activities (Schutkowski v. Carey) provided they do not implicate a public duty or willful/wanton misconduct.",
+      "keyStatutes": [
+        { "citation": "Wyo. Stat. Ann. §§ 40-14-106, 40-14-310", "rule": "Legal rate is 7% unwritten; unlicensed consumer loans are capped at 10% APR under the UCCC, while non-consumer written contracts have no general usury cap." },
+        { "citation": "Wyo. Stat. Ann. § 31-2-104", "rule": "Requires the seller's signature on a motor vehicle certificate of title assignment to be notarized." },
+        { "citation": "Wyo. Stat. Ann. § 1-23-105(a)(ii)", "rule": "Statute of Frauds requires a signed writing for every special promise to answer for the debt, default, or miscarriage of another." }
+      ],
+      "landmarkCases": [
+        { "caseName": "Schutkowski v. Carey", "citation": "725 P.2d 1057 (Wyo. 1986)", "holding": "Upheld a skydiving pre-injury release for ordinary negligence where the intent was clear and unambiguous, the activity was private/recreational rather than a public duty, and no willful or wanton misconduct occurred." }
+      ],
+      "draftingTraps": [
+        "Private vehicle title transfers in Wyoming MUST be notarized before the county clerk will issue a new title under Wyo. Stat. Ann. § 31-2-104.",
+        "Private individuals making consumer loans without a Wyoming supervised-lender license cannot exceed 10% APR under Wyo. Stat. Ann. § 40-14-310."
+      ]
+    }
+  },
+  "templateSpotlights": {
+    "tpl-release-liability-waiver": {
+      "VA": {
+        "summary": "In Virginia, pre-injury personal-injury liability waivers for future negligence are categorically VOID as against public policy under Hiett v. Lake Barcroft Community Ass'n. This template's Section 3 ordinary-negligence release will NOT bar a bodily injury lawsuit in Virginia state court.",
+        "keyStatutes": [
+          { "citation": "Va. Code Ann. § 3.2-6202", "rule": "Narrow statutory inherent-risk immunity applies only to specific legislated activities (such as equine activities), not general negligence waivers." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Hiett v. Lake Barcroft Community Ass'n", "citation": "244 Va. 191, 418 S.E.2d 894 (1992)", "holding": "Pre-injury releases of liability for future personal injury caused by ordinary negligence are universally void in Virginia." }
+        ],
+        "draftingTraps": [
+          "Do not rely on Section 3's release of ordinary negligence to dismiss a Virginia personal-injury claim; instead, emphasize Section 2's detailed express assumption-of-risk and safety-rule acknowledgments (relevant to Virginia's pure contributory negligence defense) and maintain liability insurance."
+        ]
+      },
+      "LA": {
+        "summary": "Louisiana Civil Code art. 2004 declares NULL any pre-injury clause that excludes or limits liability for causing physical injury to another party. Section 3 of this template is unenforceable as to bodily injury claims in Louisiana.",
+        "keyStatutes": [
+          { "citation": "La. Civ. Code art. 2004", "rule": "Any clause is null that, in advance, excludes or limits the liability of one party for causing physical injury to the other party or for intentional or gross fault." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Ramirez v. Fair Grounds Corp.", "citation": "575 So. 2d 811 (La. 1991)", "holding": "Enforced La. Civ. Code art. 2004 to void a pre-injury release covering bodily injury." }
+        ],
+        "draftingTraps": [
+          "Section 3 cannot waive physical injury claims in Louisiana (though it may still cover pure property damage caused by ordinary negligence); rely on Section 2 risk disclosures, safety protocols, and commercial general liability coverage."
+        ]
+      },
+      "MT": {
+        "summary": "Montana statutorily voids pre-injury liability waivers for ordinary negligence under Mont. Code Ann. § 28-2-702 as interpreted in Miller v. Fallon County. Section 3's negligence release is unenforceable in Montana.",
+        "keyStatutes": [
+          { "citation": "Mont. Code Ann. § 28-2-702", "rule": "Voids any contract attempting to exempt a party from responsibility for fraud, willful injury, or negligent/willful violation of law—applied to invalidate pre-injury negligence waivers." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Miller v. Fallon County", "citation": "222 Mont. 214, 721 P.2d 342 (1986)", "holding": "Held that pre-injury waivers releasing a party from its own future ordinary negligence violate Mont. Code Ann. § 28-2-702 and are void." }
+        ],
+        "draftingTraps": [
+          "Do not expect Section 3 to bar a negligence suit in Montana; focus on Section 2's specific inherent-risk disclosures and applicable Montana statutory activity-immunity acts (e.g., skiing or equine)."
+        ]
+      },
+      "CA": {
+        "summary": "California enforces clear, conspicuous adult pre-injury waivers for ordinary negligence in voluntary recreational activities, but strictly voids waivers for gross negligence (City of Santa Barbara), statutory violations (Cal. Civ. Code § 1668), and public-interest services (Tunkl).",
+        "keyStatutes": [
+          { "citation": "Cal. Civ. Code § 1668", "rule": "Prohibits contracts exempting anyone from fraud, willful injury, or violation of law (willful or negligent)." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Tunkl v. Regents of the University of California", "citation": "60 Cal. 2d 92, 383 P.2d 441 (1963)", "holding": "Invalidated exculpatory clauses in transactions affecting the public interest under six factors." },
+          { "caseName": "City of Santa Barbara v. Superior Court", "citation": "41 Cal. 4th 747, 161 P.3d 1095 (2007)", "holding": "Pre-injury recreational waivers cannot release future gross negligence." }
+        ],
+        "draftingTraps": [
+          "Section 4's explicit carve-out for gross negligence is essential in California so a court does not strike the entire waiver.",
+          "Ensure the release is printed in clear, readable type (not buried in fine print) and is limited to non-essential recreational/volunteer activities rather than childcare, medical, or essential public services."
+        ]
+      },
+      "NY": {
+        "summary": "New York General Obligations Law § 5-326 statutorily voids pre-injury liability waivers for fee-charging gyms, pools, and places of public amusement or recreation. Even where § 5-326 does not apply (e.g., free community events or pure instruction), Gross v. Sweet requires unmistakable clarity.",
+        "keyStatutes": [
+          { "citation": "N.Y. Gen. Oblig. Law § 5-326", "rule": "Voids any agreement exempting the owner or operator of a fee-charging pool, gymnasium, or place of public amusement or recreation from liability for negligence." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Gross v. Sweet", "citation": "49 N.Y.2d 102, 400 N.E.2d 306 (1979)", "holding": "Requires unmistakable, plain-English language stating that the participant releases the operator's own negligence." }
+        ],
+        "draftingTraps": [
+          "If the organizer charges an admission or membership fee for a recreational venue in New York, Section 3 is void under GOL § 5-326.",
+          "For non-fee volunteer or instructional activities outside § 5-326, keep Section 3's explicit bold reference to ordinary negligence intact."
+        ]
+      },
+      "TX": {
+        "summary": "Texas enforces pre-injury liability waivers for ordinary negligence ONLY if they strictly satisfy both prongs of the Fair Notice Doctrine under Dresser Industries v. Page Petroleum: Express Negligence and Conspicuousness.",
+        "keyStatutes": [
+          { "citation": "Tex. Bus. & Com. Code § 1.201(b)(10)", "rule": "Defines 'conspicuous' as written, displayed, or presented so that a reasonable person against whom it is to operate ought to have noticed it (e.g., larger/contrasting type, bold all-caps)." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Dresser Industries, Inc. v. Page Petroleum, Inc.", "citation": "853 S.W.2d 505 (Tex. 1993)", "holding": "Applied both the Express Negligence Rule and Conspicuousness requirement to pre-injury liability releases." }
+        ],
+        "draftingTraps": [
+          "Format the entirety of Section 3 (not just one phrase) in bold, contrasting, or larger type—or add a separate initialed acknowledgment box—so it unambiguously meets Texas's conspicuousness test.",
+          "Keep Section 5's indemnification limited to Participant's own acts; indemnifying the organizer for the organizer's own negligence fails unless expressly stated under Ethyl Corp."
+        ]
+      },
+      "WI": {
+        "summary": "Wisconsin courts are among the most hostile in the U.S. toward pre-injury liability waivers, routinely invalidating forms that are overly broad, serve dual purposes (combining registration or medical consent with a waiver), or deny an opportunity to bargain (Atkins v. Swimwest).",
+        "keyStatutes": [
+          { "citation": "Wis. Stat. § 895.525", "rule": "Addresses participant responsibility in recreational activities without authorizing broad operator-negligence waivers." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Atkins v. Swimwest Family Fitness Center", "citation": "2005 WI 4, 277 Wis. 2d 303, 691 N.W.2d 334", "holding": "Voided a liability waiver because it was overly broad, combined registration with release terms, and provided no opportunity to bargain." },
+          { "caseName": "Yauger v. Skiing Enterprises, Inc.", "citation": "206 Wis. 2d 76, 557 N.W.2d 60 (1996)", "holding": "Struck down a release that was not a clear, conspicuous, standalone waiver of negligence." }
+        ],
+        "draftingTraps": [
+          "CRITICAL TEMPLATE CONFLICT: Section 6 embeds Emergency Medical Treatment Consent inside the waiver, creating a 'dual-purpose' form that Wisconsin courts strike down under Atkins v. Swimwest—separate medical consent onto its own page.",
+          "Narrow Section 3 to the specific activity risks rather than 'any and all claims of any kind,' and document an opt-out or bargaining opportunity if feasible."
+        ]
+      },
+      "VT": {
+        "summary": "Vermont invalidates pre-injury liability waivers for commercial recreational facilities open to the general public as contrary to public policy under Dalury v. S-K-I, Ltd., holding that premises owners owe a non-delegable duty of reasonable care to invited patrons.",
+        "keyStatutes": [
+          { "citation": "12 V.S.A. § 1037", "rule": "Provides statutory assumption of inherent risks in sports (such as skiing) without permitting waivers of operator negligence." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Dalury v. S-K-I, Ltd.", "citation": "164 Vt. 329, 670 A.2d 795 (1995)", "holding": "Voided a ski resort's pre-injury liability waiver on public-policy grounds." }
+        ],
+        "draftingTraps": [
+          "Organizers operating a recreational venue open to the general public in Vermont cannot rely on Section 3 to bar ordinary-negligence premises claims."
+        ]
+      }
+    },
+    "tpl-vehicle-bill-of-sale": {
+      "CA": {
+        "summary": "In California, a private vehicle seller MUST provide a valid smog certification obtained within 90 days before sale under Cal. Veh. Code § 24007(b)(2) (unless exempt, e.g., ≤4 model years old, electric, or pre-1976). Section 5's 'As-Is' clause CANNOT legally shift smog compliance to the buyer.",
+        "keyStatutes": [
+          { "citation": "Cal. Veh. Code § 24007(b)(2)", "rule": "Requires private sellers to deliver a valid smog inspection certificate prior to or at transfer; non-waivable by 'As-Is' language." },
+          { "citation": "Cal. Health & Safety Code § 44015", "rule": "Governs issuance and 90-day validity period of California smog certificates of compliance." },
+          { "citation": "Cal. Veh. Code § 5900", "rule": "Requires the seller to file a Notice of Transfer and Release of Liability (DMV Form REG 138) within 5 calendar days of sale." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "TEMPLATE CONFLICT: Section 3 shifts post-transfer inspection fees to Buyer and Section 5 disclaims all mechanical condition warranties, but in California the Seller MUST still obtain and deliver a valid smog certificate before transfer unless exempt.",
+          "File California DMV REG 138 online immediately upon delivery to cut off parking-ticket, toll, and civil-owner liability."
+        ]
+      },
+      "OH": {
+        "summary": "Ohio strictly requires the seller's signature on the Certificate of Title assignment to be notarized under Ohio Rev. Code § 4505.06. This template's Section 8 lacks a notary acknowledgment block, so parties must still appear before a notary to endorse the title.",
+        "keyStatutes": [
+          { "citation": "Ohio Rev. Code § 4505.06", "rule": "Requires notarization of the seller's signature on the Ohio motor vehicle certificate of title assignment." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Saturn of Kings Automall, Inc. v. Mike Albert Leasing, Inc.", "citation": "92 Ohio St. 3d 513, 751 N.E.2d 1019 (2001)", "holding": "Under Ohio's Certificate of Motor Vehicle Title Act (R.C. § 4505.04), ownership of a motor vehicle passes strictly via a properly executed certificate of title." }
+        ],
+        "draftingTraps": [
+          "Do not sign the back of the Ohio Certificate of Title until standing in front of an Ohio Notary Public—pre-signed titles will be rejected by the Clerk of Courts.",
+          "Include an explicit notary block if using this Bill of Sale alongside the notarized title."
+        ]
+      },
+      "LA": {
+        "summary": "Louisiana requires private motor vehicle bills of sale and title assignments to be notarized (authentic act or acknowledged act before a notary) under La. R.S. 32:705, and 'As-Is' disclaimers must satisfy Louisiana's Civil Code redhibition waiver rules (La. Civ. Code art. 2548).",
+        "keyStatutes": [
+          { "citation": "La. R.S. 32:705", "rule": "Requires private vehicle title transfers and bills of sale to be notarized before submission to the Louisiana Office of Motor Vehicles." },
+          { "citation": "La. Civ. Code art. 2548", "rule": "Waiver of the warranty against redhibitory defects must be clear, unambiguous, and specifically brought to the buyer's attention." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Boos v. Benson Jeep-Eagle Co.", "citation": "717 So. 2d 661 (La. Ct. App. 1998)", "holding": "A valid waiver of redhibition in a vehicle sale must be written in clear and unambiguous terms and expressly brought to the buyer's attention." }
+        ],
+        "draftingTraps": [
+          "Add a Louisiana notary acknowledgment block (plus two witnesses for authentic-act form) before signing.",
+          "Add explicit Louisiana redhibition-waiver language referencing La. Civ. Code arts. 2520 and 2548 rather than relying solely on UCC § 2-316 terminology."
+        ]
+      },
+      "TX": {
+        "summary": "Texas does not require notarization for private vehicle sales, but both parties must sign the Certificate of Title and Texas Form 130-U (Application for Texas Title), and the seller should file Form VTR-346 within 30 days to terminate post-sale liability.",
+        "keyStatutes": [
+          { "citation": "Tex. Transp. Code § 501.071", "rule": "A motor vehicle may not be the subject of a subsequent sale unless the owner designated on the title transfers the title." },
+          { "citation": "Tex. Transp. Code § 501.147", "rule": "Filing a Vehicle Transfer Notification (VTR-346) within 30 days establishes a rebuttable presumption that the buyer is the owner and relieves the seller of post-sale liability." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Vibbert v. PAR, Inc.", "citation": "224 S.W.3d 317 (Tex. App.—El Paso 2006)", "holding": "Confirmed that Texas's Certificate of Title Act governs motor vehicle transfers alongside UCC Article 2, with proper title transfer essential to protect against third-party claims." }
+        ],
+        "draftingTraps": [
+          "Complete and sign Texas Form 130-U at the same time as this Bill of Sale; Texas county tax assessor-collectors calculate sales tax on the greater of the purchase price or Standard Presumptive Value (SPV).",
+          "Keep the license plates (or transfer them) and file VTR-346 online within 30 days."
+        ]
+      },
+      "FL": {
+        "summary": "Florida does not require notarization on private vehicle bills of sale, but sellers MUST immediately file Form HSMV 82050 (Notice of Sale) to terminate vicarious tort liability under Florida's strict 'dangerous instrumentality' doctrine.",
+        "keyStatutes": [
+          { "citation": "Fla. Stat. § 319.22(2)", "rule": "Protects a seller from civil liability for post-sale vehicle operation once the endorsed title is delivered and Notice of Sale (HSMV 82050) is filed." },
+          { "citation": "Fla. Stat. § 319.14", "rule": "Requires written disclosure of salvage, rebuilt, flood, or lemon-law buyback title brands prior to sale." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Southern Cotton Oil Co. v. Anderson", "citation": "80 Fla. 441, 86 So. 629 (1920)", "holding": "Established Florida's dangerous instrumentality doctrine imposing strict vicarious liability on a motor vehicle's title owner for negligent operation by permissive drivers." }
+        ],
+        "draftingTraps": [
+          "Remove the Florida license plate upon sale (plates stay with the seller in Florida) and file HSMV 82050 immediately to cut off dangerous-instrumentality liability.",
+          "Disclose any rebuilt/salvage/flood brand in writing per Fla. Stat. § 319.14—'As-Is' does not cure nondisclosure."
+        ]
+      }
+    },
+    "tpl-personal-loan-agreement": {
+      "CA": {
+        "summary": "California caps non-exempt private personal loans at 10% per annum under Cal. Const. art. XV, § 1, makes unilateral attorney's fee clauses reciprocal under Cal. Civ. Code § 1717, and restricts excessive late fees or default-interest penalties under Cal. Civ. Code § 1671.",
+        "keyStatutes": [
+          { "citation": "Cal. Const. art. XV, § 1", "rule": "Caps interest on non-exempt personal, family, or household loans at 10% per annum." },
+          { "citation": "Cal. Civ. Code § 1671(d)", "rule": "Liquidated damages (including late fees) in consumer/personal contracts are void unless fixing actual damages is impracticable or extremely difficult." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Honchariw v. FJM Private Mortgage Fund, LLC", "citation": "83 Cal. App. 5th 893 (2022)", "holding": "Held that a default-interest charge assessed against the entire unpaid principal balance upon a missed installment is an unenforceable liquidated-damages penalty under Cal. Civ. Code § 1671 unless tied to actual default costs." }
+        ],
+        "draftingTraps": [
+          "Keep {{interest_rate}} at or below 10.0% for non-exempt private personal loans in California, and keep {{late_fee_amount}} modest and proportional to actual administrative costs under Cal. Civ. Code § 1671.",
+          "Making multiple personal loans in California may trigger licensing requirements under the California Financing Law (Cal. Fin. Code § 22000 et seq.)."
+        ]
+      },
+      "NY": {
+        "summary": "New York enforces a 16% civil usury cap (N.Y. GOL § 5-501) and 25% criminal usury cap (Penal Law § 190.40), under which usurious loans are VOID AB INITIO with complete forfeiture of both principal and interest—and Section 2's boilerplate usury savings clause will NOT save a facially usurious rate (Adar Bays).",
+        "keyStatutes": [
+          { "citation": "N.Y. Gen. Oblig. Law §§ 5-501, 5-511", "rule": "Caps civil usury at 16% APR and declares usurious contracts void, forfeiting all principal and interest." },
+          { "citation": "N.Y. Penal Law § 190.40", "rule": "Charging or receiving interest above 25% APR is criminal usury in the second degree (Class E felony)." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Adar Bays, LLC v. GeneSYS ID, Inc.", "citation": "37 N.Y.3d 320, 179 N.E.3d 612 (2021)", "holding": "Confirmed that criminally usurious loans are void ab initio under N.Y. GOL § 5-511, forfeiting principal and interest." }
+        ],
+        "draftingTraps": [
+          "Never rely on Section 2's usury savings clause in New York: ensure {{interest_rate}} plus any origination or disguised fees stays strictly at or below 16% APR."
+        ]
+      },
+      "FL": {
+        "summary": "Florida caps civil usury at 18% APR (≤$500,000) and criminal usury at 25% APR (forfeiting both principal and interest under Fla. Stat. § 687.071), rejects automatic rescue via boilerplate usury savings clauses (Jersey Palm-Gross), and requires documentary stamp tax ($0.35/$100) under Fla. Stat. § 201.08 if the agreement operates as a written promise to pay executed/delivered in Florida.",
+        "keyStatutes": [
+          { "citation": "Fla. Stat. §§ 687.02, 687.071", "rule": "Civil cap is 18% (≤$500k) and 25% (>$500k); exceeding 25% is criminal usury rendering the entire debt unenforceable." },
+          { "citation": "Fla. Stat. § 201.08(1)", "rule": "Imposes documentary stamp tax ($0.35 per $100, capped at $2,450 for unsecured obligations) on written promises to pay executed or delivered in Florida." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Jersey Palm-Gross, Inc. v. Paper", "citation": "658 So. 2d 531 (Fla. 1995)", "holding": "A usury savings clause cannot by itself rescue a loan that is usurious on its face." }
+        ],
+        "draftingTraps": [
+          "Remit Florida documentary stamp tax to the Florida Department of Revenue (Form DR-228) upon execution if the loan agreement is signed or delivered in Florida.",
+          "Keep total interest and fees strictly ≤18% APR."
+        ]
+      },
+      "TX": {
+        "summary": "Texas caps general private personal loans at 10% per annum under Tex. Fin. Code § 302.001 unless the agreement properly contracts within a Chapter 303 rate ceiling (minimum 18% floor under § 303.009). Usury penalties are severe (3x excess interest, plus principal forfeiture if >2x the cap).",
+        "keyStatutes": [
+          { "citation": "Tex. Fin. Code §§ 302.001, 303.009", "rule": "10% default cap unless Chapter 303 rate ceiling (18% floor, 24% consumer cap) applies." },
+          { "citation": "Tex. Fin. Code §§ 305.001, 305.002", "rule": "Penalizes usury by the greater of 3x excess interest or $2,000/20% of principal, and forfeits all principal if interest exceeds twice the lawful ceiling." }
+        ],
+        "landmarkCases": [
+          { "caseName": "First USA Management, Inc. v. Esmond", "citation": "960 S.W.2d 625 (Tex. 1997)", "holding": "Texas courts give effect to usury savings clauses when the contract is ambiguous, but a savings clause will not defeat usury when the contract's unambiguous terms exact an unlawful rate." }
+        ],
+        "draftingTraps": [
+          "Keep private personal loan rates at or below 10% (or explicitly reference compliance with the Tex. Fin. Code Ch. 303 weekly ceiling, never exceeding 18% without verifying current OCCC published rates)."
+        ]
+      }
+    },
+    "tpl-personal-guaranty": {
+      "CA": {
+        "summary": "In California, Section 7's pre-dispute jury trial waiver is UNENFORCEABLE in state court (Grafton Partners), and Section 5's generic suretyship waivers are insufficient if the underlying debt is secured by California real property—Cal. Civ. Code § 2856 statutory safe-harbor waiver text is required.",
+        "keyStatutes": [
+          { "citation": "Cal. Civ. Code § 2856", "rule": "Sets out express statutory safe-harbor language for waiving suretyship and real-property anti-deficiency (Gradsky / CCP §§ 580a, 580b, 580d, 726) defenses." },
+          { "citation": "Cal. Civ. Code § 1799.91", "rule": "Requires a mandatory statutory 'Notice to Cosigner' (in English and Spanish) for consumer credit contracts; omission bars enforcement against the guarantor." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Grafton Partners L.P. v. Superior Court", "citation": "36 Cal. 4th 944, 116 P.3d 479 (2005)", "holding": "Pre-dispute contractual jury waivers are unenforceable in California state courts." },
+          { "caseName": "Union Bank v. Gradsky", "citation": "265 Cal. App. 2d 40 (1968)", "holding": "A lender's election of non-judicial foreclosure destroys a guarantor's subrogation rights and exonerates the guarantor unless expressly waived (now codified in Cal. Civ. Code § 2856)." }
+        ],
+        "draftingTraps": [
+          "Add Cal. Civ. Code § 2856(c)–(d) safe-harbor waiver language if the underlying obligation is secured by California real estate.",
+          "Replace Section 7's jury waiver with an FAA arbitration or judicial-reference clause if non-jury adjudication is desired in California."
+        ]
+      },
+      "AZ": {
+        "summary": "Arizona strictly requires BOTH spouses to sign a personal guaranty to bind marital community property under A.R.S. § 25-214(C)(2). Because this template has only one Guarantor signature block, a married guarantor's signature alone CANNOT reach community assets in Arizona.",
+        "keyStatutes": [
+          { "citation": "A.R.S. § 25-214(C)(2)", "rule": "Requires joinder of both spouses to bind marital community property in any transaction of guaranty, indemnity, or suretyship." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Rackmaster Systems, Inc. v. Maderia", "citation": "219 Ariz. 60, 193 P.3d 314 (Ct. App. 2008)", "holding": "A personal guaranty signed by only one spouse is unenforceable against marital community property under A.R.S. § 25-214(C)(2)." }
+        ],
+        "draftingTraps": [
+          "CRITICAL TEMPLATE GAP: Add a Spousal Consent / Co-Guarantor signature block for any married guarantor residing in Arizona, or recovery will be limited strictly to the signing spouse's separate property."
+        ]
+      },
+      "WA": {
+        "summary": "Washington is a community property state (RCW 26.16.030) where a single spouse's personal guaranty binds community property only if incurred for the benefit of the marital community—making spousal joinder essential to avoid litigation over separate vs. community debt.",
+        "keyStatutes": [
+          { "citation": "Wash. Rev. Code § 26.16.030", "rule": "Governs management and liability of marital community property; spousal joinder eliminates disputes over whether a guaranty benefited the marital community." },
+          { "citation": "Wash. Rev. Code § 4.84.330", "rule": "Ensures prevailing-party reciprocity for contractual attorney's fee provisions." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Grayson v. Platis", "citation": "95 Wash. App. 824, 978 P.2d 1105 (1999)", "holding": "A suretyship or guaranty obligation signed by one spouse does not bind community property unless the creditor proves the guaranty was undertaken for a genuine community benefit." }
+        ],
+        "draftingTraps": [
+          "Add a spousal joinder/consent signature line when the guarantor is married in Washington, especially if guaranteeing a third party's or family member's debt."
+        ]
+      },
+      "WI": {
+        "summary": "Wisconsin is a marital (community) property state (Wis. Stat. § 766.55) requiring a written marital-purpose statement or spousal joinder to clearly reach both spouses' marital property, and its Statute of Frauds (Wis. Stat. § 241.02(1)(b)) requires the guaranty to express consideration on its face.",
+        "keyStatutes": [
+          { "citation": "Wis. Stat. § 766.55(2)", "rule": "Obligations incurred in the interest of the marriage or family may be satisfied from marital property; obtaining a spousal joinder or marital-purpose recital avoids classification disputes." },
+          { "citation": "Wis. Stat. § 241.02(1)(b)", "rule": "A written guaranty must express the consideration on its face to satisfy the Statute of Frauds." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Bank One, Appleton, NA v. Reynolds", "citation": "176 Wis. 2d 218, 500 N.W.2d 337 (Ct. App. 1993)", "holding": "Confirmed that marital property recovery under a personal guaranty turns on compliance with Wis. Stat. § 766.55 and statutory marital-purpose / spousal-notice requirements." }
+        ],
+        "draftingTraps": [
+          "Preserve Section 1's express consideration recital (mandatory under Wis. Stat. § 241.02(1)(b)) and add a Wisconsin Marital Property Statement / spousal joinder block if the guarantor is married."
+        ]
+      }
+    }
+  }
+}

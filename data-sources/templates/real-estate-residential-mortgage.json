@@ -17,7 +17,8 @@
       "governing_law",
       "usury_promissory",
       "real_estate_deed_recording",
-      "real_estate_disclosure_closing"
+      "real_estate_disclosure_closing",
+      "community_property"
     ],
     "notarizationOrWitnessNote": "A residential mortgage or deed of trust MUST be notarized (and witnessed where required by state recording statutes, such as Florida, Georgia, or South Carolina) in the exact acknowledgment form required by the county recorder in the state where the property is located in order to be recorded and perfected against third parties.",
     "variables": [
@@ -531,7 +532,8 @@
     "summary": "Clean-room residential real estate counteroffer and inspection-resolution addendum used to modify purchase price, earnest money, closing date, seller closing-cost credits, or agreed pre-closing repairs. Includes workmanship standards, re-inspection rights, lender-approval conditions, contingency release status, and a firm acceptance deadline.",
     "stateClauseHooks": [
       "governing_law",
-      "real_estate_disclosure_closing"
+      "real_estate_disclosure_closing",
+      "mechanics_lien_construction"
     ],
     "notarizationOrWitnessNote": "Notarization is not required for residential purchase counteroffers or inspection repair addenda; however, under the Statute of Frauds, the addendum must be signed by all Buyers and Sellers (and delivered before the expiration deadline) to modify a real estate purchase contract.",
     "variables": [
