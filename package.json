@@ -27,6 +27,7 @@
     "test:eval:raw": "node scripts/run-legal-eval.mjs --mode=raw",
     "test:eval:compare": "node scripts/run-legal-eval.mjs --mode=compare",
     "test:eval:local": "node scripts/run-webllm-eval.mjs",
+    "test:bar": "vitest run tests/barExamMbe.eval.test.ts",
     "test:mcp:live": "node scripts/run-mcp-ollama-test.mjs"
   },
   "dependencies": {
