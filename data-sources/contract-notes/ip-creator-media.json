@@ -1,0 +1,1769 @@
+{
+  "domain": "ip_creator_media",
+  "templateIds": [
+    "tpl-ip-assignment",
+    "tpl-ip-software-license",
+    "tpl-media-model-location-release",
+    "tpl-influencer-sponsorship",
+    "tpl-website-terms-privacy"
+  ],
+  "states": {
+    "AL": {
+      "summary": "Alabama protects commercial persona rights under the Alabama Right of Publicity Act (Ala. Code §§ 6-5-770 to 6-5-774), which extends 55 years post-mortem and covers name, image, voice, signature, and likeness. Trade secrets are governed by the Alabama Trade Secrets Act (Ala. Code §§ 8-27-1 to 8-27-6) with an unusually short 2-year statute of limitations, while deceptive endorsements fall under the Alabama Deceptive Trade Practices Act (§ 8-19-5). Alabama has no statutory employee invention-assignment carve-out, and its general consumer data framework relies on the Data Breach Notification Act (§§ 8-38-1 to 8-38-12).",
+      "keyStatutes": [
+        {
+          "citation": "Ala. Code §§ 6-5-770 to 6-5-774",
+          "rule": "Alabama Right of Publicity Act creates a transferable property right in an individual's indicia of identity (including voice and likeness) lasting 55 years after death, with statutory damages of $5,000 or actual damages plus profits."
+        },
+        {
+          "citation": "Ala. Code §§ 8-27-1 to 8-27-6",
+          "rule": "Alabama Trade Secrets Act protects proprietary technology and know-how with a 2-year limitations period (§ 8-27-5) and exemplary damages for willful and malicious misappropriation."
+        },
+        {
+          "citation": "Ala. Code § 8-19-5",
+          "rule": "Alabama Deceptive Trade Practices Act prohibits false or misleading commercial advertising and undisclosed deceptive endorsements."
+        },
+        {
+          "citation": "Ala. Code §§ 8-38-1 to 8-38-12",
+          "rule": "Alabama Data Breach Notification Act mandates reasonable security safeguards and resident notice within 45 days of determining a breach occurred."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Ala. Code § 6-5-772(b) requires written consent for commercial exploitation of a person's indicia of identity; ensure model and influencer releases explicitly cover voice and post-mortem survival.",
+        "Because Alabama's Trade Secrets Act uses a 2-year limitations period (§ 8-27-5) rather than the uniform 3-year UTSA standard, IP assignees and licensors must police misappropriation promptly.",
+        "Overly broad post-campaign exclusivity restrictions in influencer deals can run afoul of Alabama's restrictive-covenant statute (Ala. Code § 8-1-190 et seq.) if not tied to a protectable interest."
+      ]
+    },
+    "AK": {
+      "summary": "Alaska has no statutory Right of Publicity act, instead protecting commercial likeness and identity through common-law invasion of privacy and appropriation torts alongside the Unfair Trade Practices and Consumer Protection Act (Alaska Stat. § 45.50.471). Proprietary code and know-how are protected under the Alaska Uniform Trade Secrets Act (Alaska Stat. §§ 45.50.910–45.50.945). Alaska has neither a comprehensive consumer privacy statute nor an employee invention-assignment carve-out statute, regulating online personal data primarily through its Personal Information Protection Act (Alaska Stat. §§ 45.48.010–45.48.090).",
+      "keyStatutes": [
+        {
+          "citation": "Alaska Stat. §§ 45.50.910–45.50.945",
+          "rule": "Alaska Uniform Trade Secrets Act provides a 3-year discovery-based limitations period and exemplary damages up to 2x actual loss for willful misappropriation."
+        },
+        {
+          "citation": "Alaska Stat. § 45.50.471",
+          "rule": "Unfair Trade Practices and Consumer Protection Act prohibits deceptive advertising, false endorsements, and unfair online practices with treble-damages exposure (§ 45.50.531)."
+        },
+        {
+          "citation": "Alaska Stat. §§ 45.48.010–45.48.090",
+          "rule": "Personal Information Protection Act mandates expeditious data breach notification and secure disposal of consumer personal records."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Because Alaska lacks a statutory publicity act defining post-mortem rights or synthetic-voice scope, media releases should spell out AI/digital-replica boundaries and estate bindingness explicitly.",
+        "Alaska Civil Rule 82 imposes default partial prevailing-party attorney's fees in state court IP and contract disputes even without a contractual fee-shifting clause.",
+        "Undisclosed sponsored posts or misleading privacy disclosures can trigger treble damages under Alaska's UTPA (Alaska Stat. § 45.50.531)."
+      ]
+    },
+    "AZ": {
+      "summary": "Arizona recognizes a common-law Right of Publicity for commercial misappropriation of name or likeness (with statutory protection limited to soldiers under A.R.S. § 12-761) and polices deceptive creator marketing under the Arizona Consumer Fraud Act (A.R.S. § 44-1522). Trade secrets are governed by the Arizona Uniform Trade Secrets Act (A.R.S. §§ 44-401 to 44-407), while online operators face 45-day breach-notice duties under A.R.S. §§ 18-551 to 18-552 rather than an omnibus state privacy act. Arizona has no statutory employee invention-assignment carve-out, making contractual Background IP schedules essential.",
+      "keyStatutes": [
+        {
+          "citation": "A.R.S. §§ 44-401 to 44-407",
+          "rule": "Arizona Uniform Trade Secrets Act protects proprietary software, algorithms, and know-how with a 3-year limitations period and attorney's fees for willful misappropriation."
+        },
+        {
+          "citation": "A.R.S. § 44-1522",
+          "rule": "Arizona Consumer Fraud Act prohibits deception, fraud, or omission of material facts—including undisclosed paid endorsements—in connection with the sale or advertisement of merchandise."
+        },
+        {
+          "citation": "A.R.S. §§ 18-551 to 18-552",
+          "rule": "Mandates notification to affected Arizona residents within 45 days of determining a data breach occurred (and Attorney General notice if over 1,000 residents are affected)."
+        },
+        {
+          "citation": "A.R.S. § 12-341.01",
+          "rule": "Authorizes courts to award reasonable attorney's fees to the successful party in any contested action arising out of an express or implied contract, including IP licenses."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under A.R.S. § 12-341.01, statutory prevailing-party attorney's fees apply to contested IP assignment and software license disputes unless the contract expressly allocates fees.",
+        "Because Arizona's general Right of Publicity is common-law rather than codified, written model releases should explicitly define permitted media, AI restrictions, and revocation limits.",
+        "Written contracts executed outside Arizona carry a 4-year limitations period (A.R.S. § 12-544(3)) versus 6 years for in-state written contracts (§ 12-548)."
+      ]
+    },
+    "AR": {
+      "summary": "Arkansas protects living and deceased individuals' commercial persona rights under the Frank Broyles Publicity Rights Protection Act (Ark. Code Ann. §§ 4-75-1101 to 4-75-1111), which establishes a freely transferable property right lasting 50 years post-mortem. Trade secrets are governed by the Arkansas Trade Secrets Act (§§ 4-75-601 to 4-75-607), and deceptive creator marketing or privacy misrepresentations violate the Arkansas Deceptive Trade Practices Act (§ 4-88-107). Arkansas has no comprehensive adult consumer privacy statute or employee invention-assignment carve-out, relying on the Personal Information Protection Act (§ 4-110-101 et seq.) for breach notice.",
+      "keyStatutes": [
+        {
+          "citation": "Ark. Code Ann. §§ 4-75-1101 to 4-75-1111",
+          "rule": "Frank Broyles Publicity Rights Protection Act protects name, voice, signature, photograph, and likeness as a transferable property right enduring 50 years after death."
+        },
+        {
+          "citation": "Ark. Code Ann. §§ 4-75-601 to 4-75-607",
+          "rule": "Arkansas Trade Secrets Act governs misappropriation of confidential software, data, and business methods."
+        },
+        {
+          "citation": "Ark. Code Ann. § 4-88-107",
+          "rule": "Arkansas Deceptive Trade Practices Act prohibits false, misleading, or unconscionable commercial advertising practices."
+        },
+        {
+          "citation": "Ark. Code Ann. §§ 4-110-101 to 4-110-108",
+          "rule": "Personal Information Protection Act requires reasonable data-security procedures and prompt breach notification."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under the Frank Broyles Act, unauthorized commercial use of a voice or likeness triggers actual damages, profits, and injunctive relief; obtain signed written consent before publishing promotional content.",
+        "Website operators with subscription features must also comply with Arkansas Act 652 of 2025 (Ark. Code Ann. § 4-86-112) governing consumer auto-renewal disclosures and click-to-cancel.",
+        "Because Arkansas has no statutory employee invention carve-out, founders and employees should document pre-existing works carefully on the Background IP schedule."
+      ]
+    },
+    "CA": {
+      "summary": "California maintains the nation's most demanding IP, creator, and privacy regime: statutory Right of Publicity (Cal. Civ. Code §§ 3344, 3344.1, 70-year post-mortem) plus digital-replica contract restrictions (Cal. Lab. Code § 927, AB 2602), CCPA/CPRA comprehensive privacy (Cal. Civ. Code § 1798.100 et seq.), mandatory employee invention-assignment carve-outs (Cal. Lab. Code §§ 2870–2872), and child-influencer trust statutes (AB 1880 / SB 764). California also bans post-engagement non-competes (Cal. Bus. & Prof. Code § 16600), voids pre-dispute jury waivers, and treats independent contractors signing 'work made for hire' clauses as statutory employees (Cal. Lab. Code § 3351.5(c)).",
+      "keyStatutes": [
+        {
+          "citation": "Cal. Civ. Code §§ 3344 & 3344.1",
+          "rule": "Imposes minimum $750 statutory damages (or actual damages plus profits) and mandatory prevailing-party attorney's fees for unauthorized commercial use of a living or deceased (70-year post-mortem) person's name, voice, signature, photograph, or likeness."
+        },
+        {
+          "citation": "Cal. Lab. Code § 927",
+          "rule": "Enacted via AB 2602: renders a personal or professional services contract provision allowing a computer-generated digital replica unenforceable unless it specifies intended uses and the performer was represented by legal counsel or a union."
+        },
+        {
+          "citation": "Cal. Lab. Code §§ 2870–2872",
+          "rule": "Voids employee invention assignments covering off-duty, self-resourced inventions unrelated to the employer's business and requires mandatory written statutory notice (§ 2872)."
+        },
+        {
+          "citation": "Cal. Civ. Code § 1798.100 et seq. & Cal. Bus. & Prof. Code §§ 22575–22579",
+          "rule": "CCPA/CPRA grants California residents access, deletion, correction, Sensitive Personal Information limits, and mandatory Global Privacy Control (GPC) opt-out rights; CalOPPA requires conspicuous privacy policy links and Do Not Track disclosures."
+        },
+        {
+          "citation": "Cal. Fam. Code § 6750 et seq. (AB 1880) & SB 764",
+          "rule": "Extends Coogan blocked-trust rules (15% of gross earnings) to contracted child influencers and mandates proportionate trust set-asides (65% of minor's share) and recordkeeping for monetized family vlogs featuring minors >=30% of content."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Midler v. Ford Motor Co.",
+          "citation": "849 F.2d 460 (9th Cir. 1988)",
+          "holding": "Held that under California common law, deliberately imitating a professional singer's distinctive voice to sell a commercial product without consent is an actionable tort of misappropriation of identity."
+        },
+        {
+          "caseName": "Comedy III Productions, Inc. v. Gary Saderup, Inc.",
+          "citation": "25 Cal. 4th 387, 21 P.3d 797, 106 Cal. Rptr. 2d 126 (2001)",
+          "holding": "Established California's 'transformative use' test balancing First Amendment expression against statutory Right of Publicity claims under Cal. Civ. Code § 3344.1."
+        },
+        {
+          "caseName": "Berman v. Freedom Financial Network, LLC",
+          "citation": "30 F.4th 849 (9th Cir. 2022)",
+          "holding": "Held that online Terms of Use (and embedded arbitration clauses) are unenforceable under California and New York law unless the website provides reasonably conspicuous notice and obtains unambiguous affirmative assent (clickwrap)."
+        },
+        {
+          "caseName": "Grafton Partners v. Superior Court",
+          "citation": "36 Cal. 4th 944, 116 P.3d 479, 32 Cal. Rptr. 3d 5 (2005)",
+          "holding": "Invalidated pre-dispute contractual jury trial waivers under the California Constitution and Code of Civil Procedure § 631."
+        }
+      ],
+      "draftingTraps": [
+        "Never insert 'work made for hire' language into a California individual contractor's IP assignment: under Cal. Lab. Code § 3351.5(c), doing so reclassifies the contractor as a statutory employee for workers' compensation and unemployment insurance.",
+        "Under Cal. Lab. Code § 927 (AB 2602), permitting AI digital replicas in a model or creator release is unenforceable unless the contract specifies intended uses AND the talent was represented by counsel or a union.",
+        "Post-campaign category exclusivity extending after deliverables are complete risks invalidation as an unlawful restraint on trade under Cal. Bus. & Prof. Code § 16600; tie exclusivity strictly to an active campaign term."
+      ]
+    },
+    "CO": {
+      "summary": "Colorado protects commercial persona rights through common-law appropriation of name or likeness and enforces one of the country's most detailed consumer privacy frameworks under the Colorado Privacy Act (Colo. Rev. Stat. § 6-1-1301 et seq.), which requires honoring universal opt-out signals (GPC) and includes heightened biometric/neural-data protections. Trade secrets are governed by the Colorado Uniform Trade Secrets Act (§§ 7-74-101 to 7-74-110), and deceptive endorsements trigger the Colorado Consumer Protection Act (§ 6-1-105). Colorado has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "Colo. Rev. Stat. § 6-1-1301 et seq.",
+          "rule": "Colorado Privacy Act (CPA) grants access, correction, deletion, portability, and targeted-advertising/sale opt-out rights, legally mandates Global Privacy Control (GPC) recognition, and covers biological/neural data."
+        },
+        {
+          "citation": "Colo. Rev. Stat. §§ 7-74-101 to 7-74-110",
+          "rule": "Colorado Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to the amount of actual damages awarded."
+        },
+        {
+          "citation": "Colo. Rev. Stat. § 6-1-105",
+          "rule": "Colorado Consumer Protection Act prohibits deceptive trade practices, including false or undisclosed commercial sponsorships."
+        },
+        {
+          "citation": "Colo. Rev. Stat. § 8-2-113",
+          "rule": "Strictly restricts non-competition agreements to highly compensated workers protecting trade secrets; overbroad creator exclusivity or NDA non-use clauses risk statutory penalties."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under the CPA (C.R.S. § 6-1-1306), websites subject to Colorado law MUST honor browser-based Universal Opt-Out Mechanisms (such as GPC) and provide a clear right-to-appeal mechanism for denied privacy requests.",
+        "Avoid framing post-campaign creator exclusivity as a non-compete restriction: C.R.S. § 8-2-113 imposes $5,000 per-worker statutory penalties for presenting void non-competes.",
+        "Because Colorado lacks a statutory Right of Publicity act, model and creator releases should expressly define voice, synthetic likeness, and perpetual vs. limited-term boundaries."
+      ]
+    },
+    "CT": {
+      "summary": "Connecticut protects likeness and identity rights under common-law invasion of privacy (commercial appropriation) while regulating online data practices through the Connecticut Data Privacy Act (Conn. Gen. Stat. § 42-515 et seq.), which mandates universal opt-out (GPC) compliance and strict opt-in protections for minors' data. Trade secrets are protected by the Connecticut Uniform Trade Secrets Act (Conn. Gen. Stat. §§ 35-50 to 35-58), and deceptive creator marketing violates CUTPA (§ 42-110b). Connecticut has not enacted an employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "Conn. Gen. Stat. § 42-515 et seq.",
+          "rule": "Connecticut Data Privacy Act (CTDPA) establishes consumer access, correction, deletion, and opt-out rights, mandates GPC signal recognition, and requires opt-in consent for targeted advertising/sales involving minors."
+        },
+        {
+          "citation": "Conn. Gen. Stat. §§ 35-50 to 35-58",
+          "rule": "Connecticut Uniform Trade Secrets Act authorizes injunctive relief, actual damages, and punitive damages up to 2x actual loss for willful and malicious misappropriation."
+        },
+        {
+          "citation": "Conn. Gen. Stat. § 42-110b",
+          "rule": "Connecticut Unfair Trade Practices Act (CUTPA) prohibits unfair or deceptive acts in trade or commerce, including undisclosed influencer sponsorships and inaccurate privacy policies."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "CTDPA imposes strict opt-in consent rules for processing sensitive data and for targeted advertising or data sales involving consumers aged 13–15 (and heightened duty-of-care rules for under-18 users), exceeding federal COPPA's under-13 baseline.",
+        "Connecticut's sunset of the mandatory cure period under CTDPA means the Attorney General can bring immediate enforcement actions for non-compliant privacy policies or ignored GPC signals.",
+        "CUTPA (Conn. Gen. Stat. § 42-110g) permits private actions with punitive damages and attorney's fees for ascertainable losses caused by deceptive commercial practices."
+      ]
+    },
+    "DE": {
+      "summary": "Delaware is the premier corporate domicile for IP holding companies and combines a statutory employee invention-assignment carve-out (19 Del. C. § 805) with the Delaware Personal Data Privacy Act (Del. Code tit. 6, § 12D-101 et seq.), which applies at a low 35,000-consumer threshold and mandates GPC opt-out signals. Commercial likeness rights are governed by common-law appropriation principles, while trade secrets fall under the Delaware Uniform Trade Secrets Act (6 Del. C. §§ 2001–2009). Delaware courts strictly enforce sophisticated commercial IP assignments and software licenses as written.",
+      "keyStatutes": [
+        {
+          "citation": "19 Del. C. § 805",
+          "rule": "Renders unenforceable any employment-agreement provision requiring assignment of an invention developed entirely on the employee's own time without employer resources, unless it relates to the employer's business or R&D or results from work performed for the employer."
+        },
+        {
+          "citation": "Del. Code tit. 6, § 12D-101 et seq.",
+          "rule": "Delaware Personal Data Privacy Act (DPDPA) applies to controllers processing data of 35,000+ Delaware consumers (or 10,000+ with >20% revenue from data sales), mandates GPC recognition, and protects teens aged 13–17 from targeted ads without opt-in consent."
+        },
+        {
+          "citation": "6 Del. C. §§ 2001–2009",
+          "rule": "Delaware Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss for willful misappropriation."
+        },
+        {
+          "citation": "6 Del. C. § 2532",
+          "rule": "Delaware Uniform Deceptive Trade Practices Act prohibits passing off, false endorsement, and misleading commercial representations."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Even though 19 Del. C. § 805 does not require a separate statutory warning box like California, overbroad founder/employee IP assignments that omit the § 805 carve-out are unenforceable as to off-duty unrelated inventions.",
+        "DPDPA's low 35,000-consumer threshold and lack of a blanket nonprofit exemption catch many mid-sized SaaS websites and creator platforms that fall below CCPA or VCDPA thresholds.",
+        "Under DPDPA, targeted advertising or data sales involving consumers known to be 13–17 require affirmative opt-in consent, requiring age-gating beyond federal COPPA's under-13 rule."
+      ]
+    },
+    "DC": {
+      "summary": "The District of Columbia recognizes common-law commercial appropriation of name or likeness (following Restatement (Second) of Torts § 652C) and enforces broad consumer protection rules under the D.C. Consumer Protection Procedures Act (D.C. Code § 28-3904). Trade secrets are governed by the D.C. Uniform Trade Secrets Act (D.C. Code §§ 36-401 to 36-410), and data breaches are regulated under D.C. Code §§ 28-3851 to 28-3853. D.C. has neither a comprehensive consumer privacy statute nor an employee invention-assignment carve-out statute, though it heavily restricts non-competes (D.C. Code § 32-581.01 et seq.).",
+      "keyStatutes": [
+        {
+          "citation": "D.C. Code §§ 36-401 to 36-410",
+          "rule": "D.C. Uniform Trade Secrets Act governs misappropriation of confidential software, data, and know-how with a 3-year limitations period."
+        },
+        {
+          "citation": "D.C. Code § 28-3904",
+          "rule": "Consumer Protection Procedures Act (CPPA) prohibits deceptive trade practices, false endorsements, and misleading privacy disclosures, with statutory damages and treble-damages remedies (§ 28-3905(k))."
+        },
+        {
+          "citation": "D.C. Code §§ 28-3851 to 28-3853",
+          "rule": "Security Breach Protection Amendment Act mandates reasonable security safeguards, prompt resident breach notice, and Attorney General notification when >=50 D.C. residents are affected."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "The D.C. CPPA provides unusually broad private standing (including public-interest organizations) and statutory damages of $1,500 per violation for deceptive privacy policies or undisclosed sponsored endorsements.",
+        "D.C.'s Ban on Non-Compete Agreements Amendment Act (D.C. Code § 32-581.01 et seq.) restricts non-competes for most covered employees; ensure individual creator exclusivity or IP confidentiality clauses are narrowly tailored.",
+        "Because D.C. has no statutory publicity act, written model releases should explicitly address voice, digital replicas, and commercial sublicensing."
+      ]
+    },
+    "FL": {
+      "summary": "Florida codifies commercial likeness protection in Fla. Stat. § 540.08, prohibiting unauthorized commercial publication of any person's name, portrait, photograph, or likeness during life and for 40 years post-mortem. Online consumer privacy is governed by the Florida Digital Bill of Rights (Fla. Stat. § 501.701 et seq.), though its $1 billion global revenue threshold exempts most small and mid-sized operators (who remain subject to FDUTPA, Fla. Stat. § 501.204, and FIPA breach notice, § 501.171). Florida has no statutory employee invention-assignment carve-out and enforces trade secrets under Fla. Stat. §§ 688.001–688.009.",
+      "keyStatutes": [
+        {
+          "citation": "Fla. Stat. § 540.08",
+          "rule": "Prohibits publishing, printing, or publicly using any person's name, portrait, photograph, or other likeness for trade or advertising without express written or oral consent (surviving 40 years post-mortem), with punitive damages available."
+        },
+        {
+          "citation": "Fla. Stat. § 501.701 et seq.",
+          "rule": "Florida Digital Bill of Rights (FDBR) imposes comprehensive privacy, voice/facial-recognition opt-out, and sensitive-data consent duties on controllers with >$1 billion in annual global gross revenue."
+        },
+        {
+          "citation": "Fla. Stat. §§ 688.001–688.009",
+          "rule": "Florida Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss for willful and malicious misappropriation."
+        },
+        {
+          "citation": "Fla. Stat. § 501.204 & § 501.171",
+          "rule": "FDUTPA prohibits deceptive commercial advertising and false endorsements; FIPA mandates data breach notification within 30 days."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Fla. Stat. § 540.08 requires express consent (and written consent is essential for evidentiary proof) before using any model's or creator's image in paid ads; unauthorized use exposes brands to royalty-based actual damages and punitive damages.",
+        "Florida is an all-party recording-consent state (Fla. Stat. § 934.03): audio/video shoots capturing live conversations must include explicit written recording consent in the Model & Location Release.",
+        "FIPA's 30-day breach notification deadline (Fla. Stat. § 501.171) is among the shortest in the U.S. and applies to all commercial website operators regardless of FDBR's $1 billion threshold."
+      ]
+    },
+    "GA": {
+      "summary": "Georgia recognizes a robust, descendible common-law Right of Publicity established by the Georgia Supreme Court in Martin Luther King, Jr., Center for Social Change, Inc. v. American Heritage Products, Inc., protecting both living and deceased individuals' commercial persona rights. Trade secrets are governed by the Georgia Trade Secrets Act (O.C.G.A. §§ 10-1-760 to 10-1-767), and deceptive endorsements or privacy statements are policed under the Georgia Fair Business Practices Act (§ 10-1-393). Georgia has no comprehensive consumer privacy law or employee invention-assignment carve-out statute, and pre-dispute contractual jury waivers are unenforceable.",
+      "keyStatutes": [
+        {
+          "citation": "O.C.G.A. §§ 10-1-760 to 10-1-767",
+          "rule": "Georgia Trade Secrets Act provides a 5-year statute of limitations (§ 10-1-766—longer than the uniform 3-year UTSA period) and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "O.C.G.A. § 10-1-393",
+          "rule": "Georgia Fair Business Practices Act prohibits unfair or deceptive acts in consumer transactions, including undisclosed paid endorsements and false privacy claims."
+        },
+        {
+          "citation": "O.C.G.A. §§ 10-1-910 to 10-1-915",
+          "rule": "Georgia Personal Identity Protection Act requires expeditious notification to affected residents following a data breach."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Martin Luther King, Jr., Center for Social Change, Inc. v. American Heritage Products, Inc.",
+          "citation": "250 Ga. 135, 296 S.E.2d 697 (1982)",
+          "holding": "Held that Georgia recognizes a common-law Right of Publicity that is inheritable and descendible after death even if the individual did not commercially exploit it during life."
+        }
+      ],
+      "draftingTraps": [
+        "Pre-dispute contractual jury trial waivers are unenforceable under Georgia law; rely on arbitration or bench-trial carve-outs rather than a standalone jury waiver in Georgia software licenses.",
+        "Because Georgia's Right of Publicity is descendible regardless of lifetime commercial exploitation, releases should expressly bind heirs, estates, and assigns.",
+        "Georgia's Trade Secrets Act carries a 5-year limitations period (O.C.G.A. § 10-1-766), extending exposure for software and IP misappropriation claims."
+      ]
+    },
+    "HI": {
+      "summary": "Hawaii enacted the Hawaii Publicity Rights Act (Haw. Rev. Stat. § 482P-1 et seq.), establishing a transferable property right in every individual's name, voice, signature, and likeness that endures for 70 years after death. Trade secrets are governed by the Hawaii Uniform Trade Secrets Act (Haw. Rev. Stat. §§ 482B-1 to 482B-9), and deceptive endorsements or misleading privacy policies trigger Haw. Rev. Stat. § 480-2. Hawaii has neither a comprehensive consumer privacy statute nor an employee invention-assignment carve-out statute, regulating breaches under Haw. Rev. Stat. § 487N-1 et seq.",
+      "keyStatutes": [
+        {
+          "citation": "Haw. Rev. Stat. §§ 482P-1 to 482P-8",
+          "rule": "Hawaii Publicity Rights Act establishes a freely transferable, licensable property right in an individual's name, voice, signature, and likeness lasting 70 years post-mortem."
+        },
+        {
+          "citation": "Haw. Rev. Stat. §§ 482B-1 to 482B-9",
+          "rule": "Hawaii Uniform Trade Secrets Act protects proprietary software, algorithms, and know-how with a 3-year limitations period."
+        },
+        {
+          "citation": "Haw. Rev. Stat. § 480-2",
+          "rule": "Prohibits unfair methods of competition and unfair or deceptive acts or practices in any trade or commerce."
+        },
+        {
+          "citation": "Haw. Rev. Stat. § 487N-1 et seq.",
+          "rule": "Mandates notice without unreasonable delay to affected Hawaii residents (and the Office of Consumer Protection if >1,000 residents are affected) following a security breach."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Haw. Rev. Stat. § 482P-5 explicitly covers voice and likeness as transferable property rights; model and creator releases for Hawaii shoots should clearly define AI/synthetic-voice boundaries.",
+        "Hawaii prohibits non-compete and non-solicitation clauses for employees of technology businesses (Haw. Rev. Stat. § 480-4(d)); ensure IP assignments for Hawaii tech workers do not bundle prohibited non-competes.",
+        "Ensure influencer sponsorship disclosures comply with both FTC 16 CFR Part 255 and Haw. Rev. Stat. § 480-2 to avoid treble-damages consumer claims."
+      ]
+    },
+    "ID": {
+      "summary": "Idaho protects commercial likeness rights through common-law invasion of privacy (appropriation of name or likeness) rather than a dedicated publicity statute. Trade secrets are governed by the Idaho Trade Secrets Act (Idaho Code §§ 48-801 to 48-807), while deceptive marketing or privacy misstatements are policed under the Idaho Consumer Protection Act (Idaho Code § 48-603). Idaho has neither a comprehensive consumer privacy law nor an employee invention-assignment carve-out statute, relying on Idaho Code §§ 28-51-104 to 28-51-107 for breach notification.",
+      "keyStatutes": [
+        {
+          "citation": "Idaho Code §§ 48-801 to 48-807",
+          "rule": "Idaho Trade Secrets Act governs misappropriation of confidential software, inventions, and business information with a 3-year limitations period."
+        },
+        {
+          "citation": "Idaho Code § 48-603",
+          "rule": "Idaho Consumer Protection Act prohibits misleading advertising, false sponsorship claims, and deceptive consumer representations."
+        },
+        {
+          "citation": "Idaho Code §§ 28-51-104 to 28-51-107",
+          "rule": "Requires expedient notification to affected Idaho residents after discovering a security breach involving unencrypted personal information."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Because Idaho lacks a statutory Right of Publicity framework, clearly specify the commercial scope, AI-replica restrictions, and revocation limits inside written model releases.",
+        "Idaho Code § 29-110 voids contractual clauses that shorten Idaho's statutory limitations periods; do not add a 1-year contractual claim bar to Idaho-governed IP licenses or website terms.",
+        "Document excluded Background IP thoroughly in founder/employee IP assignments since Idaho has no statutory employee invention carve-out."
+      ]
+    },
+    "IL": {
+      "summary": "Illinois combines three high-stakes creator and privacy statutes: the Illinois Right of Publicity Act (765 ILCS 1075, 50-year post-mortem right), the Biometric Information Privacy Act (740 ILCS 14, creating a private right of action for voiceprints and facial geometry), and the nation's first child-influencer trust-account statute (SB 1782 / 820 ILCS 205 & 206). Illinois also enforces a mandatory employee invention-assignment carve-out with written notice under the Employee Patent Act (765 ILCS 1060/2) and protects trade secrets under the Illinois Trade Secrets Act (765 ILCS 1065/1 et seq.).",
+      "keyStatutes": [
+        {
+          "citation": "765 ILCS 1075/1 to 1075/60",
+          "rule": "Illinois Right of Publicity Act (IRPA) requires written consent for commercial use of an individual's identity (surviving 50 years post-mortem), with minimum $1,000 statutory damages or actual damages plus profits."
+        },
+        {
+          "citation": "740 ILCS 14/1 et seq.",
+          "rule": "Biometric Information Privacy Act (BIPA) mandates written notice, informed written release, and a published retention/destruction schedule before collecting voiceprints or facial geometry, backed by a private right of action."
+        },
+        {
+          "citation": "765 ILCS 1060/2",
+          "rule": "Employee Patent Act voids assignment clauses covering off-duty, self-resourced inventions unrelated to the employer's business and requires mandatory written statutory notice at signing."
+        },
+        {
+          "citation": "820 ILCS 205 & 820 ILCS 206 (SB 1782)",
+          "rule": "Requires vloggers featuring minors under 16 in >=30% of compensated content to set aside 50% of gross earnings from that content in a blocked trust account and grants former child influencers a right to demand deletion at age 18."
+        },
+        {
+          "citation": "765 ILCS 1065/1 et seq.",
+          "rule": "Illinois Trade Secrets Act provides a 5-year statute of limitations (765 ILCS 1065/7) and exemplary damages up to 2x actual damages."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "If an Illinois model or creator release permits AI voice cloning or facial scanning, BIPA (740 ILCS 14/15) requires a separate written biometric release and published retention/destruction policy—and strictly prohibits profiting from biometric identifiers.",
+        "Under the Illinois Freelance Worker Protection Act (820 ILCS 193), contracts with Illinois freelance creators valued at >=$500 must be in writing and paid within 30 days of completion (or the contract date), with double-damages penalties for late payment.",
+        "Omitting the mandatory written statutory notice under 765 ILCS 1060/2(3) exposes Illinois employee IP assignments to enforceability challenges."
+      ]
+    },
+    "IN": {
+      "summary": "Indiana boasts one of the broadest Right of Publicity statutes in the United States: the Indiana Right of Publicity Act (Ind. Code §§ 32-36-1-1 to 32-36-1-20) protects name, voice, signature, photograph, image, likeness, distinctive appearance, gestures, and mannerisms for an extraordinary 100 years after death. Online data practices are governed by the Indiana Consumer Data Protection Act (Ind. Code § 24-15-1 et seq.), while trade secrets fall under the Indiana UTSA (Ind. Code §§ 24-2-3-1 to 24-2-3-8). Indiana has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "Ind. Code §§ 32-36-1-1 to 32-36-1-20",
+          "rule": "Indiana Right of Publicity Act protects expansive indicia of personality—including voice, gestures, and mannerisms—for 100 years post-mortem, with $1,000 minimum statutory damages or actual damages plus profits and treble damages for knowing violations."
+        },
+        {
+          "citation": "Ind. Code § 24-15-1 et seq.",
+          "rule": "Indiana Consumer Data Protection Act (INCDPA) grants consumers access, correction, deletion, portability, and targeted-advertising/sale opt-out rights, enforced exclusively by the Attorney General with a 30-day cure period."
+        },
+        {
+          "citation": "Ind. Code §§ 24-2-3-1 to 24-2-3-8",
+          "rule": "Indiana Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss for willful misappropriation."
+        },
+        {
+          "citation": "Ind. Code § 24-5-0.5-3",
+          "rule": "Indiana Deceptive Consumer Sales Act prohibits deceptive commercial representations, including undisclosed sponsored endorsements."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Because Ind. Code § 32-36-1-1 applies broadly to acts occurring in Indiana regardless of the personality's domicile, obtaining explicit written consent covering gestures, voice, and digital replicas is critical for national campaigns.",
+        "Under INCDPA (Ind. Code § 24-15-4-1), controllers must obtain opt-in consent before processing sensitive data and provide a clear appeal process for denied consumer privacy requests.",
+        "Indiana courts strictly enforce reasonable written IP assignments, but because there is no statutory employee invention carve-out, clearly schedule excluded Background IP."
+      ]
+    },
+    "IA": {
+      "summary": "Iowa protects commercial likeness rights under common-law invasion of privacy (appropriation) and regulates online consumer data through the business-friendly Iowa Consumer Data Protection Act (Iowa Code § 715D.1 et seq.), which omits a right to correct and provides a permanent 90-day Attorney General cure period. Trade secrets are governed by the Iowa Uniform Trade Secrets Act (Iowa Code §§ 550.1–550.8), while deceptive creator endorsements fall under the Iowa Consumer Fraud Act (§ 714.16). Iowa has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "Iowa Code § 715D.1 et seq.",
+          "rule": "Iowa Consumer Data Protection Act (ICDPA) grants access, deletion, portability, and data-sale opt-out rights (with opt-out rather than opt-in for sensitive data and a 90-day cure period), enforced exclusively by the Attorney General."
+        },
+        {
+          "citation": "Iowa Code §§ 550.1–550.8",
+          "rule": "Iowa Uniform Trade Secrets Act protects proprietary code, algorithms, and know-how with a 3-year limitations period."
+        },
+        {
+          "citation": "Iowa Code § 714.16",
+          "rule": "Iowa Consumer Fraud Act prohibits deception, fraud, or omission of material facts in connection with the advertisement or sale of merchandise."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Although Iowa's ICDPA is more flexible than California's CCPA, websites operating nationally should keep the full multi-state privacy rights block intact while ensuring Iowa's opt-out notice for sensitive data is clearly presented.",
+        "Because Iowa relies on common-law appropriation rather than a publicity statute, model releases should explicitly state consideration, irrevocability, and AI-replica prohibitions.",
+        "Include a clear Background IP exclusion schedule in IP assignments since Iowa has no statutory employee invention carve-out."
+      ]
+    },
+    "KS": {
+      "summary": "Kansas enforces a mandatory statutory employee invention-assignment carve-out under Kan. Stat. Ann. § 44-130, requiring employers to provide written notice that off-duty, self-resourced inventions unrelated to the employer's business are excluded. Commercial likeness rights are governed by common-law appropriation of name or likeness, while trade secrets fall under the Kansas Uniform Trade Secrets Act (K.S.A. §§ 60-3320 to 60-3330). Kansas has no comprehensive consumer data privacy statute, relying on the Kansas Consumer Protection Act (K.S.A. § 50-626) and breach-notice law (§ 50-7a02).",
+      "keyStatutes": [
+        {
+          "citation": "Kan. Stat. Ann. § 44-130",
+          "rule": "Voids employee invention assignment clauses covering inventions developed entirely on the employee's own time without employer equipment, supplies, facilities, or trade secrets (unless related to employer's business/R&D), and mandates written notice (§ 44-130(c))."
+        },
+        {
+          "citation": "Kan. Stat. Ann. §§ 60-3320 to 60-3330",
+          "rule": "Kansas Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss for willful misappropriation."
+        },
+        {
+          "citation": "Kan. Stat. Ann. § 50-626",
+          "rule": "Kansas Consumer Protection Act prohibits deceptive commercial acts and false or undisclosed sponsorships, carrying civil penalties up to $10,000 per violation."
+        },
+        {
+          "citation": "Kan. Stat. Ann. § 50-7a02",
+          "rule": "Requires notification to affected Kansas residents in the most expedient time possible following a security breach."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Every Kansas employment or founder IP assignment agreement MUST include the written statutory carve-out notice required by K.S.A. § 44-130(c) at the time the agreement is executed.",
+        "Kansas's Consumer Protection Act prohibits excluding or limiting implied warranties in consumer transactions (K.S.A. § 50-639); ensure B2B software licenses clearly document commercial status and B2C website terms include state-law savings language.",
+        "Spell out AI and synthetic-likeness limits in Kansas model releases, as Kansas lacks a dedicated digital-replica publicity statute."
+      ]
+    },
+    "KY": {
+      "summary": "Kentucky codifies a 50-year post-mortem Right of Publicity for public figures under Ky. Rev. Stat. Ann. § 391.170 alongside common-law commercial appropriation for living individuals, and regulates online consumer data under the Kentucky Consumer Data Protection Act (Ky. Rev. Stat. Ann. § 367.3611 et seq.). Trade secrets are protected under the Kentucky Uniform Trade Secrets Act (KRS §§ 365.880 to 365.900), while deceptive endorsements fall under the Kentucky Consumer Protection Act (KRS § 367.170). Kentucky has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "Ky. Rev. Stat. Ann. § 391.170",
+          "rule": "Recognizes a descendible property right in the name and likeness of a public figure lasting 50 years after death, requiring written consent of the executor or administrator for commercial use."
+        },
+        {
+          "citation": "Ky. Rev. Stat. Ann. § 367.3611 et seq.",
+          "rule": "Kentucky Consumer Data Protection Act (KCDPA) grants consumers access, correction, deletion, portability, and targeted-advertising/sale opt-out rights, enforced exclusively by the Attorney General with a 30-day cure period."
+        },
+        {
+          "citation": "Ky. Rev. Stat. Ann. §§ 365.880 to 365.900",
+          "rule": "Kentucky Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "Ky. Rev. Stat. Ann. § 367.170",
+          "rule": "Kentucky Consumer Protection Act prohibits unfair, false, misleading, or deceptive acts in trade or commerce."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Because KRS § 391.170 protects a public figure's name and likeness for 50 years after death, commercial releases should expressly address post-mortem survival and estate authorization.",
+        "Under KCDPA (KRS § 367.3615), website operators meeting statutory thresholds must obtain opt-in consent for sensitive data and maintain a documented consumer-appeal process.",
+        "Clearly schedule excluded Background IP in Kentucky IP assignments, as Kentucky lacks a statutory employee invention carve-out."
+      ]
+    },
+    "LA": {
+      "summary": "Louisiana protects living and deceased individuals' persona rights under the Allen Toussaint Legacy Act (La. R.S. 51:470.1 to 51:470.6), which establishes a 50-year post-mortem property right and explicitly regulates unauthorized digital replicas. Trade secrets fall under the Louisiana Uniform Trade Secrets Act (La. R.S. 51:1431 to 51:1439), while commercial software licenses and IP agreements must navigate civil-law rules—including La. C.C. art. 2004 (voiding gross-fault liability caps) and redhibition waivers (La. C.C. arts. 2520–2548). Louisiana has no comprehensive consumer privacy law or employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "La. R.S. 51:470.1 to 51:470.6",
+          "rule": "Allen Toussaint Legacy Act creates a transferable, 50-year post-mortem property right in name, voice, signature, photograph, or likeness, including express civil remedies against unauthorized digital replicas."
+        },
+        {
+          "citation": "La. R.S. 51:1431 to 51:1439",
+          "rule": "Louisiana Uniform Trade Secrets Act (LUTSA) governs trade secret misappropriation with a 3-year prescriptive period."
+        },
+        {
+          "citation": "La. C.C. art. 2004",
+          "rule": "Nullifies any contractual clause that excludes or limits liability in advance for intentional or gross fault (gross negligence) or physical injury."
+        },
+        {
+          "citation": "La. R.S. 51:1405",
+          "rule": "Louisiana Unfair Trade Practices and Consumer Protection Law (LUTPA) prohibits unfair or deceptive methods of competition and advertising."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under La. C.C. art. 2004, software license and website-terms limitation-of-liability clauses MUST carve out gross fault (gross negligence) and physical injury, or the cap is null in Louisiana.",
+        "Because Louisiana has not adopted UCC Article 2, software/technology licenses with implied-warranty disclaimers should include a clear, conspicuous waiver of redhibitory defects under La. C.C. art. 2548.",
+        "Louisiana strictly limits non-competes to specified parishes and 2 years (La. R.S. 23:921); keep creator exclusivity tied to an active campaign rather than a post-term restraint."
+      ]
+    },
+    "ME": {
+      "summary": "Maine protects commercial likeness rights under common-law invasion of privacy (appropriation of name or likeness) and enforces trade-secret protection through the Maine Uniform Trade Secrets Act (10 M.R.S. §§ 1541–1548). While Maine lacks an omnibus commercial consumer privacy act (its Broadband Internet Access Service Privacy Act, 35-A M.R.S. § 9301, applies only to ISPs), online operators must comply with the Maine Unfair Trade Practices Act (5 M.R.S. § 207) and 30-day breach-notice rules (10 M.R.S. § 1348). Maine has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "10 M.R.S. §§ 1541–1548",
+          "rule": "Maine Uniform Trade Secrets Act protects confidential code, algorithms, and know-how with a 4-year limitations period (14 M.R.S. § 752 / 10 M.R.S. § 1547) and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "5 M.R.S. § 207",
+          "rule": "Maine Unfair Trade Practices Act prohibits unfair or deceptive acts in trade or commerce, including undisclosed influencer endorsements and deceptive privacy disclosures."
+        },
+        {
+          "citation": "10 M.R.S. §§ 1346–1350-B",
+          "rule": "Notice of Risk to Personal Data Act mandates breach notification to affected Maine residents as expediently as possible and no later than 30 days after awareness."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Maine's 30-day hard breach-notification deadline (10 M.R.S. § 1348) is stricter than most states and applies to website operators collecting Maine resident data.",
+        "Because Maine relies on common-law appropriation rather than a publicity statute, model releases should explicitly address AI voice cloning, synthetic replicas, and irrevocability.",
+        "Maine's UTSA provides a 4-year limitations period (10 M.R.S. § 1547), longer than the standard 3-year uniform period."
+      ]
+    },
+    "MD": {
+      "summary": "Maryland is one of only two states to have enacted the Uniform Computer Information Transactions Act (UCITA, Md. Code Ann., Com. Law § 22-101 et seq.), making an explicit UCITA opt-out essential in commercial software licenses. In consumer privacy, the Maryland Online Data Privacy Act (MODPA, Md. Code Ann., Com. Law § 14-4701 et seq.) imposes some of the nation's strictest rules—including a flat ban on selling sensitive data and strict data minimization—alongside mandatory GPC recognition. Commercial likeness is protected via common-law appropriation, trade secrets via Md. Code, Com. Law §§ 11-1201 to 11-1209, and Maryland has no statutory employee invention carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "Md. Code Ann., Com. Law § 22-101 et seq.",
+          "rule": "Maryland UCITA imposes specialized default rules for computer information and software licenses (including mass-market license terms, implied warranties, and electronic self-help restrictions) unless expressly opted out."
+        },
+        {
+          "citation": "Md. Code Ann., Com. Law § 14-4701 et seq.",
+          "rule": "Maryland Online Data Privacy Act (MODPA) strictly prohibits selling sensitive personal data (even with consent), enforces data-minimization limits, mandates GPC recognition, and bans targeted ads/sales for consumers under 18."
+        },
+        {
+          "citation": "Md. Code Ann., Com. Law §§ 11-1201 to 11-1209",
+          "rule": "Maryland Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss for willful misappropriation."
+        },
+        {
+          "citation": "Md. Code Ann., Com. Law § 13-303",
+          "rule": "Maryland Consumer Protection Act prohibits unfair, abusive, or deceptive trade practices in consumer advertising and online disclosures."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Always retain an explicit UCITA opt-out clause in Maryland-governed software licenses so default UCITA rules under Md. Code Ann., Com. Law § 22-101 et seq. do not override negotiated warranties and remedies.",
+        "MODPA strictly prohibits the sale of sensitive data (even with user opt-in) and bars targeted advertising to consumers known to be under 18—exceeding federal COPPA and most other state privacy laws.",
+        "Maryland is an all-party recording-consent state (Md. Code, Cts. & Jud. Proc. § 10-402); include explicit written audio/video recording consent in Model & Location Releases."
+      ]
+    },
+    "MA": {
+      "summary": "Massachusetts codifies commercial likeness protection in M.G.L. c. 214, § 3A (authorizing treble damages for knowing unauthorized commercial use of a person's name, portrait, or picture) and enforces trade secrets under the Massachusetts Uniform Trade Secrets Act (M.G.L. c. 93, §§ 42–42G). Although Massachusetts has not enacted an omnibus CCPA-style privacy statute, its Data Security Regulations (201 CMR 17.00 under M.G.L. c. 93H) mandate a comprehensive Written Information Security Program (WISP) for any entity holding Massachusetts residents' personal information, and M.G.L. c. 93A imposes potent B2B and B2C treble-damages exposure. Massachusetts has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "M.G.L. c. 214, § 3A",
+          "rule": "Prohibits unauthorized use of any living person's name, portrait, or picture for advertising or trade purposes, authorizing injunctive relief, actual damages, and treble damages for knowing violations."
+        },
+        {
+          "citation": "M.G.L. c. 93, §§ 42–42G",
+          "rule": "Massachusetts Uniform Trade Secrets Act protects proprietary software and know-how with a 3-year limitations period and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "M.G.L. c. 93H & 201 CMR 17.00",
+          "rule": "Requires every person or business owning or licensing personal information of Massachusetts residents to maintain a Written Information Security Program (WISP) with encryption and vendor-oversight covenants."
+        },
+        {
+          "citation": "M.G.L. c. 93A, §§ 2, 9, 11",
+          "rule": "Prohibits unfair or deceptive acts in both consumer (§ 9) and B2B commercial (§ 11) transactions, with double or treble damages and mandatory attorney's fees for willful violations."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "M.G.L. c. 214, § 3A requires written consent for commercial use of a person's name, portrait, or picture and exposes brands to treble damages for knowing non-consensual use.",
+        "Website operators handling Massachusetts residents' financial or account credentials must maintain an actual Written Information Security Program (WISP) under 201 CMR 17.00, not merely a generic privacy policy statement.",
+        "Massachusetts is a strict all-party recording-consent state (M.G.L. c. 272, § 99); obtain explicit written consent before recording live audio during location shoots or creator interviews."
+      ]
+    },
+    "MI": {
+      "summary": "Michigan recognizes an expansive common-law Right of Publicity—famously applied in Carson v. Here's Johnny Portable Toilets, Inc. to protect a celebrity's distinctive catchphrase even without using their name or photograph. Trade secrets are governed by the Michigan Uniform Trade Secrets Act (MCL §§ 445.1901–445.1910), while deceptive endorsements and privacy statements are policed under the Michigan Consumer Protection Act (MCL § 445.903). Michigan has neither a comprehensive consumer privacy statute nor an employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "MCL §§ 445.1901–445.1910",
+          "rule": "Michigan Uniform Trade Secrets Act provides a 3-year limitations period and attorney's fees for willful and malicious misappropriation (note: Michigan omitted the UTSA exemplary-damages provision)."
+        },
+        {
+          "citation": "MCL § 445.903",
+          "rule": "Michigan Consumer Protection Act prohibits unfair, unconscionable, or deceptive commercial practices, including false sponsorship or endorsement claims."
+        },
+        {
+          "citation": "MCL § 445.72",
+          "rule": "Identity Theft Protection Act requires prompt notification to affected Michigan residents following a data breach."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Carson v. Here's Johnny Portable Toilets, Inc.",
+          "citation": "698 F.2d 831 (6th Cir. 1983)",
+          "holding": "Held under Michigan common law that the Right of Publicity protects a celebrity's commercial identity beyond literal name or image—including a closely associated catchphrase—against unauthorized commercial exploitation."
+        }
+      ],
+      "draftingTraps": [
+        "Because Michigan's UTSA omits statutory exemplary/punitive damages for trade-secret theft, IP assignments and software licenses should pair confidentiality clauses with clear injunctive-relief and attorney's-fee provisions.",
+        "Under Carson, commercial campaigns evoking a creator's or celebrity's signature phrase, voice style, or persona without written consent can trigger common-law Right of Publicity liability even without showing their face.",
+        "Include an explicit Background IP exclusion schedule in Michigan IP assignments, as Michigan has no statutory employee invention carve-out."
+      ]
+    },
+    "MN": {
+      "summary": "Minnesota is a high-compliance jurisdiction for creators and tech companies: it enforces a mandatory employee invention-assignment carve-out with written notice (Minn. Stat. § 181.78), a strict child-influencer statute barring children under 14 from monetized content creation and granting deletion rights (Minn. Stat. § 181A.13), and the Minnesota Consumer Data Privacy Act (Minn. Stat. § 325O.01 et seq., mandating GPC and specific third-party disclosure lists). Minnesota also bans post-employment non-competes (Minn. Stat. § 181.988), recognizes common-law appropriation of likeness, and protects trade secrets under Minn. Stat. §§ 325C.01–325C.08.",
+      "keyStatutes": [
+        {
+          "citation": "Minn. Stat. § 181.78",
+          "rule": "Voids employee invention assignments covering off-duty, self-resourced inventions unrelated to the employer's business and requires mandatory written statutory notice (subd. 3)."
+        },
+        {
+          "citation": "Minn. Stat. § 181A.13",
+          "rule": "Prohibits children under 14 from engaging in compensated content creation, mandates trust-account set-asides when minors appear in >=30% of monetized content, and grants minors aged 13+ the right to demand permanent deletion of childhood content."
+        },
+        {
+          "citation": "Minn. Stat. § 325O.01 et seq.",
+          "rule": "Minnesota Consumer Data Privacy Act (MCDPA) mandates universal opt-out (GPC) compliance, grants consumers the right to obtain a list of specific third parties receiving their data, and provides algorithmic-profiling explanation rights."
+        },
+        {
+          "citation": "Minn. Stat. § 181.988",
+          "rule": "Voids post-engagement covenants not to compete entered into with employees or independent contractors (with narrow sale-of-business exceptions)."
+        },
+        {
+          "citation": "Minn. Stat. §§ 325C.01–325C.08",
+          "rule": "Minnesota Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Minn. Stat. § 181A.13's right of a minor (aged 13+) to demand permanent deletion of childhood content directly conflicts with perpetual or fixed-term brand usage licenses in influencer contracts; verify talent age before contracting.",
+        "Because Minn. Stat. § 181.988 voids non-competes for BOTH employees and independent contractors, post-campaign category exclusivity extending after deliverables are finished risks invalidation in Minnesota.",
+        "Under MCDPA (Minn. Stat. § 325O.05), website operators must be able to produce a list of specific third parties (not just generic categories) to whom personal data was disclosed."
+      ]
+    },
+    "MS": {
+      "summary": "Mississippi protects commercial persona rights through common-law appropriation of name or likeness and enforces trade secrets under the Mississippi Uniform Trade Secrets Act (Miss. Code Ann. §§ 75-26-1 to 75-26-19). Deceptive creator marketing and inaccurate privacy policies are policed under the Mississippi Consumer Protection Act (Miss. Code Ann. § 75-24-5), with data breaches governed by § 75-24-29. Mississippi has no comprehensive consumer privacy law or employee invention-assignment carve-out statute, and Miss. Code Ann. § 15-1-5 voids contractual attempts to shorten statutory limitations periods.",
+      "keyStatutes": [
+        {
+          "citation": "Miss. Code Ann. §§ 75-26-1 to 75-26-19",
+          "rule": "Mississippi Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss for willful and malicious misappropriation."
+        },
+        {
+          "citation": "Miss. Code Ann. § 75-24-5",
+          "rule": "Mississippi Consumer Protection Act prohibits unfair or deceptive trade practices, including misleading sponsorship claims."
+        },
+        {
+          "citation": "Miss. Code Ann. § 15-1-5 & § 75-2-315.1",
+          "rule": "Voids any contractual stipulation shortening Mississippi's statutory limitations periods (§ 15-1-5) and prohibits disclaiming implied warranties of merchantability/fitness in consumer transactions (§ 75-2-315.1)."
+        },
+        {
+          "citation": "Miss. Code Ann. § 75-24-29",
+          "rule": "Requires notification without unreasonable delay to affected Mississippi residents following a security breach."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Do not insert a 1-year contractual claim-filing limitation in Mississippi-governed website terms or software licenses—it is statutorily void under Miss. Code Ann. § 15-1-5.",
+        "Confirm pure B2B status before relying on AS-IS implied warranty disclaimers in software licenses, as Miss. Code Ann. § 75-2-315.1 bars implied-warranty disclaimers in consumer transactions.",
+        "Spell out AI voice/likeness boundaries explicitly in model releases because Mississippi lacks a statutory publicity act."
+      ]
+    },
+    "MO": {
+      "summary": "Missouri recognizes a well-developed common-law Right of Publicity protecting commercial use of an individual's name, likeness, or identity, balanced against expressive First Amendment uses. Trade secrets are governed by the Missouri Uniform Trade Secrets Act (RSMo §§ 417.450–417.467) with a generous 5-year statute of limitations, while deceptive endorsements and misleading privacy policies are strictly policed under the Missouri Merchandising Practices Act (RSMo § 407.020). Missouri has neither a comprehensive consumer privacy statute nor an employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "RSMo §§ 417.450–417.467",
+          "rule": "Missouri Uniform Trade Secrets Act establishes a 5-year limitations period (RSMo § 417.461) and authorizes punitive damages for outrageous misappropriation."
+        },
+        {
+          "citation": "RSMo § 407.020",
+          "rule": "Missouri Merchandising Practices Act prohibits deception, fraud, false pretense, or concealment of material facts in connection with the advertisement or sale of merchandise."
+        },
+        {
+          "citation": "RSMo § 407.1500",
+          "rule": "Mandates notification without unreasonable delay to affected Missouri residents (and the Attorney General if >1,000 residents are affected) following a data breach."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Missouri courts strictly enforce the Missouri Merchandising Practices Act against undisclosed commercial sponsorships and inaccurate consumer privacy representations.",
+        "Missouri's UTSA carries a 5-year statute of limitations (RSMo § 417.461), extending trade-secret litigation exposure relative to standard 3-year UTSA states.",
+        "Because Missouri's Right of Publicity is common-law, written model and creator releases should expressly define AI/synthetic-replica scope and post-mortem survival."
+      ]
+    },
+    "MT": {
+      "summary": "Montana regulates online personal data under the Montana Consumer Data Privacy Act (Mont. Code Ann. § 30-14-2801 et seq.), which applies at a low 50,000-consumer threshold, mandates universal opt-out (GPC) recognition, and requires opt-in consent for targeted ads or data sales involving minors aged 13–15. Commercial likeness rights are governed by common-law appropriation principles, while trade secrets fall under the Montana Uniform Trade Secrets Act (MCA §§ 30-14-401 to 30-14-409). Montana has no statutory employee invention-assignment carve-out, and MCA § 28-2-708 voids contractual attempts to shorten statutory limitations periods.",
+      "keyStatutes": [
+        {
+          "citation": "Mont. Code Ann. § 30-14-2801 et seq.",
+          "rule": "Montana Consumer Data Privacy Act (MCDPA) applies to controllers processing data of 50,000+ Montana residents (or 25,000+ with >25% revenue from data sales), mandates GPC recognition, and protects minors aged 13–15."
+        },
+        {
+          "citation": "Mont. Code Ann. §§ 30-14-401 to 30-14-409",
+          "rule": "Montana Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "Mont. Code Ann. § 30-14-103",
+          "rule": "Montana Unfair Trade Practices and Consumer Protection Act prohibits unfair or deceptive commercial acts and false endorsements."
+        },
+        {
+          "citation": "Mont. Code Ann. § 28-2-708",
+          "rule": "Voids contractual provisions that restrict a party from enforcing rights in ordinary tribunals or limit the statutory time within which a party may enforce its rights."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Montana's low 50,000-consumer MCDPA threshold and mandatory GPC signal recognition apply to many mid-sized e-commerce and SaaS websites.",
+        "Under MCA § 28-2-708, do not include a shortened contractual limitations period in Montana-governed software licenses or website terms.",
+        "Montana is an all-party recording-consent state (MCA § 45-8-213); ensure location and model releases explicitly authorize audio and video capture."
+      ]
+    },
+    "NE": {
+      "summary": "Nebraska codifies commercial likeness protection in Neb. Rev. Stat. §§ 20-202 to 20-205 (prohibiting unauthorized commercial exploitation of a natural person's name or likeness) and enacted the Nebraska Data Privacy Act (Neb. Rev. Stat. § 87-1101 et seq.), which uniquely applies to non-small businesses without a minimum consumer-count threshold and mandates GPC opt-out compliance. Trade secrets are governed by the Nebraska Trade Secrets Act (Neb. Rev. Stat. §§ 87-501 to 87-507), and deceptive sponsorships violate the Nebraska Consumer Protection Act (§ 59-1602). Nebraska has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "Neb. Rev. Stat. §§ 20-202 to 20-205",
+          "rule": "Imposes civil liability for exploiting a natural person's name, picture, portrait, or personality for advertising or commercial purposes without consent."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 87-1101 et seq.",
+          "rule": "Nebraska Data Privacy Act (NDPA) applies to non-small businesses (defined via SBA standards) processing Nebraska residents' data regardless of volume, mandates GPC recognition, and grants access, correction, deletion, and opt-out rights."
+        },
+        {
+          "citation": "Neb. Rev. Stat. §§ 87-501 to 87-507",
+          "rule": "Nebraska Trade Secrets Act provides a 4-year limitations period (§ 87-506) and injunctive/damages remedies (omitting punitive damages, consistent with Nebraska's constitutional bar on punitive damages)."
+        },
+        {
+          "citation": "Neb. Rev. Stat. § 59-1602",
+          "rule": "Nebraska Consumer Protection Act prohibits unfair methods of competition and unfair or deceptive acts in trade or commerce."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Like Texas, Nebraska's NDPA uses an SBA small-business exemption rather than a 100,000-consumer floor—meaning any non-small business website serving even a handful of Nebraska residents must honor NDPA rights and GPC signals.",
+        "Nebraska constitutionally prohibits punitive damages in civil litigation; rely on actual damages, disgorgement, and injunctive relief in IP enforcement clauses.",
+        "Obtain express written consent under Neb. Rev. Stat. § 20-202 prior to commercial publication of a model's or creator's name or image."
+      ]
+    },
+    "NV": {
+      "summary": "Nevada offers a comprehensive statutory Right of Publicity (NRS §§ 597.770 to 597.810, protecting name, voice, signature, photograph, and likeness for 50 years post-mortem) and an employer-friendly default invention statute (NRS § 600.500, making directly related patentable employee inventions presumptively employer property unless otherwise agreed in writing). In privacy, Nevada enforces an online monetary-sale opt-out right (NRS §§ 603A.300 to 603A.360) plus a standalone Consumer Health Data privacy law (NRS § 603A.400 et seq.) modeled on Washington's MHMDA. Trade secrets are governed by NRS §§ 600A.010–600A.100.",
+      "keyStatutes": [
+        {
+          "citation": "NRS §§ 597.770 to 597.810",
+          "rule": "Establishes a transferable Right of Publicity in a person's name, voice, signature, photograph, or likeness lasting 50 years after death, with minimum $750 statutory damages and exemplary damages for knowing violations."
+        },
+        {
+          "citation": "NRS § 600.500",
+          "rule": "Uniquely provides that unless otherwise expressly agreed in writing, an employer is the sole owner of any patentable invention developed by an employee during employment that relates directly to the employer's work or uses employer resources."
+        },
+        {
+          "citation": "NRS §§ 603A.300 to 603A.360 & § 603A.400 et seq.",
+          "rule": "Requires website operators to provide a designated request address for Nevada consumers to opt out of monetary data sales (§ 603A.340) and mandates a separate Consumer Health Data privacy policy and opt-in consent for health data (§ 603A.400 et seq.)."
+        },
+        {
+          "citation": "NRS §§ 600A.010–600A.100",
+          "rule": "Nevada Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Even websites below CCPA/VCDPA thresholds must include a designated email or web address in their Privacy Policy for Nevada residents to opt out of monetary sales under NRS § 603A.340.",
+        "If a website collects wellness, fitness, or location-inferred consumer health data, NRS § 603A.400 et seq. requires a separate Consumer Health Data privacy policy and affirmative opt-in consent before collection or sharing.",
+        "Because NRS § 600.500 reverses the typical employee-carve-out default, Nevada employees and founders must explicitly list excluded Background IP in writing to retain ownership."
+      ]
+    },
+    "NH": {
+      "summary": "New Hampshire enacted the New Hampshire Privacy Law (N.H. Rev. Stat. Ann. § 507-H:1 et seq.), applying at a 35,000-consumer threshold and mandating universal opt-out (GPC) signal recognition alongside opt-in consent for sensitive data. Commercial likeness rights are governed by common-law appropriation of name or likeness, while trade secrets fall under the New Hampshire Uniform Trade Secrets Act (N.H. RSA §§ 350-B:1 to 350-B:9) and deceptive endorsements under RSA § 358-A:2. New Hampshire has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "N.H. Rev. Stat. Ann. § 507-H:1 et seq.",
+          "rule": "New Hampshire Privacy Law (NHPL) applies to controllers processing data of 35,000+ New Hampshire consumers (or 10,000+ with >25% revenue from data sales), mandates GPC opt-out signals, and grants access, correction, deletion, and appeal rights."
+        },
+        {
+          "citation": "N.H. RSA §§ 350-B:1 to 350-B:9",
+          "rule": "New Hampshire Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "N.H. RSA § 358-A:2",
+          "rule": "New Hampshire Consumer Protection Act prohibits unfair or deceptive commercial acts, authorizing double or treble damages for willful violations (§ 358-A:10)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "NHPL's low 35,000-consumer threshold and mandatory GPC signal recognition apply to mid-sized online platforms serving New Hampshire users.",
+        "New Hampshire is an all-party recording-consent state (N.H. RSA § 570-A:2); ensure Model & Location Releases include express written consent to audio/video recording.",
+        "Because New Hampshire relies on common-law appropriation, spell out AI voice-cloning and digital-replica boundaries explicitly in talent releases."
+      ]
+    },
+    "NJ": {
+      "summary": "New Jersey combines a strong common-law Right of Publicity (descendible post-mortem), a statutory employee invention-assignment carve-out (N.J.S.A. § 34:1B-265), and the comprehensive New Jersey Privacy Act (N.J.S.A. § 56:8-166.4 et seq., mandating GPC recognition and treating financial information as sensitive data). Website operators must also navigate the Truth-in-Consumer Contract, Warranty and Notice Act (TCCWNA, N.J.S.A. §§ 56:12-14 to 56:12-18), which penalizes generic 'void where prohibited' savings clauses in online Terms of Use. Trade secrets are governed by N.J.S.A. §§ 56:15-1 to 56:15-9.",
+      "keyStatutes": [
+        {
+          "citation": "N.J.S.A. § 56:8-166.4 et seq.",
+          "rule": "New Jersey Privacy Act (NJPA) grants access, correction, deletion, portability, and opt-out rights, mandates GPC recognition, defines financial account/credential data as sensitive (requiring opt-in), and restricts targeted ads to teens aged 13–16."
+        },
+        {
+          "citation": "N.J.S.A. § 34:1B-265",
+          "rule": "Renders unenforceable any employment-agreement clause assigning inventions developed entirely on the employee's own time without employer resources, unless related to the employer's business/R&D or resulting from work for the employer."
+        },
+        {
+          "citation": "N.J.S.A. §§ 56:12-14 to 56:12-18",
+          "rule": "Truth-in-Consumer Contract, Warranty and Notice Act (TCCWNA) prohibits consumer contracts/notices containing unenforceable waivers and specifically bars generic savings clauses (§ 56:12-16) that fail to state which terms apply in New Jersey."
+        },
+        {
+          "citation": "N.J.S.A. §§ 56:15-1 to 56:15-9",
+          "rule": "New Jersey Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under TCCWNA (N.J.S.A. § 56:12-16), website Terms of Use must NOT rely on a generic 'some jurisdictions do not allow...' savings clause for warranty disclaimers or liability caps without specifying which limitations do not apply in New Jersey.",
+        "NJPA uniquely classifies financial information (account numbers plus security codes) as Sensitive Data requiring affirmative opt-in consent and mandates GPC signal compliance.",
+        "Include the N.J.S.A. § 34:1B-265 employee invention carve-out when executing IP assignments with New Jersey employees."
+      ]
+    },
+    "NM": {
+      "summary": "New Mexico protects commercial likeness rights through common-law invasion of privacy (appropriation of name or likeness) and enforces trade secrets under the New Mexico Uniform Trade Secrets Act (NMSA 1978, §§ 57-3A-1 to 57-3A-7). Deceptive creator endorsements and inaccurate website disclosures violate the New Mexico Unfair Practices Act (NMSA 1978, § 57-12-3), while data breaches trigger 45-day notification under the Data Breach Notification Act (§§ 57-12C-1 to 57-12C-12). New Mexico has neither a comprehensive consumer privacy law nor an employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "NMSA 1978, §§ 57-3A-1 to 57-3A-7",
+          "rule": "New Mexico Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss for willful and malicious misappropriation."
+        },
+        {
+          "citation": "NMSA 1978, § 57-12-3",
+          "rule": "New Mexico Unfair Practices Act prohibits unfair, deceptive, or unconscionable trade practices, with treble damages for willful violations (§ 57-12-10)."
+        },
+        {
+          "citation": "NMSA 1978, §§ 57-12C-1 to 57-12C-12",
+          "rule": "Data Breach Notification Act mandates reasonable security safeguards and resident notice within 45 calendar days of discovering a breach."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "New Mexico's 45-day breach notification deadline (NMSA 1978, § 57-12C-6) applies to all website operators holding New Mexico residents' personal identifying information.",
+        "Because New Mexico lacks a statutory Right of Publicity act, explicitly define synthetic-likeness, voice-cloning, and commercial-usage limits inside written model releases.",
+        "Schedule excluded Background IP carefully in founder and employee IP assignments, as New Mexico has no statutory employee invention carve-out."
+      ]
+    },
+    "NY": {
+      "summary": "New York recognizes NO common-law Right of Publicity—commercial persona claims are strictly statutory under N.Y. Civ. Rights Law §§ 50–51 (living persons, requiring prior written consent) and § 50-f (40-year post-mortem right and digital-replica protections for deceased performers). New York is also the sole state that has NOT enacted UTSA (relying on pure common-law trade-secret law), enforces a statutory employee invention carve-out (N.Y. Lab. Law § 203-f), mandates written contracts and 30-day payment under the Freelance Isn't Free Act (N.Y. Gen. Bus. Law § 1410 et seq.), and requires court approval to bind minor performers (N.Y. Arts & Cult. Aff. Law § 35.03).",
+      "keyStatutes": [
+        {
+          "citation": "N.Y. Civ. Rights Law §§ 50, 51 & 50-f",
+          "rule": "Requires prior written consent for commercial use of a living person's name, portrait, picture, or voice (§§ 50–51, with exemplary damages) and establishes a 40-year post-mortem right of publicity and digital-replica prohibition for deceased performers (§ 50-f)."
+        },
+        {
+          "citation": "N.Y. Lab. Law § 203-f",
+          "rule": "Renders unenforceable any employment-agreement clause assigning inventions developed entirely on the employee's own time without employer resources, unless related to the employer's business/R&D or resulting from work for the employer."
+        },
+        {
+          "citation": "N.Y. Gen. Bus. Law § 1410 et seq.",
+          "rule": "Freelance Isn't Free Act requires written contracts for freelance services valued at >=$800, timely payment within 30 days of completion if unspecified, and double damages plus attorney's fees for late payment or retaliation."
+        },
+        {
+          "citation": "N.Y. Arts & Cult. Aff. Law § 35.03",
+          "rule": "Establishes judicial approval procedures in Supreme Court or Surrogate's Court to prevent a minor performer or model from disaffirming an entertainment/modeling contract."
+        },
+        {
+          "citation": "N.Y. Gen. Bus. Law §§ 349, 899-aa & 899-bb",
+          "rule": "Prohibits deceptive consumer practices (§ 349) and enforces the SHIELD Act (§ 899-bb), requiring reasonable administrative, technical, and physical data-security safeguards for New York residents' private information."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Stephano v. News Group Publications, Inc.",
+          "citation": "64 N.Y.2d 174, 474 N.E.2d 580, 485 N.Y.S.2d 220 (1984)",
+          "holding": "Held that New York recognizes no independent common-law Right of Publicity; all commercial misappropriation of likeness claims are governed exclusively by N.Y. Civ. Rights Law §§ 50 and 51."
+        },
+        {
+          "caseName": "Meyer v. Uber Technologies, Inc.",
+          "citation": "868 F.3d 66 (2d Cir. 2017)",
+          "holding": "Held under California and New York contract principles that online Terms of Service are enforceable only when the interface gives reasonably conspicuous notice of the terms and the user unambiguously manifests assent."
+        }
+      ],
+      "draftingTraps": [
+        "Under N.Y. Civ. Rights Law § 51, oral consent is a defense to exemplary damages only—PRIOR WRITTEN CONSENT is strictly required to defeat liability for commercial use of a model's or creator's name, picture, or voice.",
+        "A parent's signature alone does NOT eliminate a minor's right to disaffirm a commercial modeling or influencer contract in New York; judicial approval under N.Y. Arts & Cult. Aff. Law § 35.03 is required for major minor engagements.",
+        "Under the Freelance Isn't Free Act (N.Y. Gen. Bus. Law § 1410 et seq.), late payment to a New York freelance creator (>= $800) triggers statutory double damages and attorney's fees."
+      ]
+    },
+    "NC": {
+      "summary": "North Carolina enforces a statutory employee invention-assignment carve-out (N.C.G.S. §§ 66-57.1 to 66-57.2), protects trade secrets under its non-UTSA Trade Secrets Protection Act (N.C.G.S. §§ 66-152 to 66-157), and statutorily invalidates pre-dispute contractual jury-trial waivers (N.C.G.S. § 22B-10). Commercial likeness rights are governed by common-law appropriation, while deceptive endorsements or privacy misstatements trigger mandatory treble damages under N.C.G.S. § 75-1.1. North Carolina has not enacted a comprehensive consumer privacy statute.",
+      "keyStatutes": [
+        {
+          "citation": "N.C.G.S. §§ 66-57.1 to 66-57.2",
+          "rule": "Renders unenforceable any employment-agreement clause requiring assignment of an invention developed entirely on the employee's own time without employer resources, unless it relates to the employer's business/R&D or results from work performed for the employer."
+        },
+        {
+          "citation": "N.C.G.S. §§ 66-152 to 66-157",
+          "rule": "North Carolina Trade Secrets Protection Act (a non-UTSA statute) establishes a 3-year limitations period, punitive damages for willful and malicious misappropriation, and attorney's fees."
+        },
+        {
+          "citation": "N.C.G.S. § 22B-10",
+          "rule": "Declares void and unenforceable any contractual provision waiving the right to a jury trial prior to a dispute."
+        },
+        {
+          "citation": "N.C.G.S. § 75-1.1 & § 75-16",
+          "rule": "Unfair and Deceptive Trade Practices Act (UDTPA) prohibits unfair or deceptive commercial acts in both B2B and B2C contexts, carrying automatic treble damages."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Pre-dispute jury-trial waivers in software licenses are void under N.C.G.S. § 22B-10; carve out North Carolina alongside California and Georgia, or use binding arbitration.",
+        "Always include the N.C.G.S. § 66-57.1 employee invention carve-out when drafting IP assignments for North Carolina employees (note that § 66-57.2 shifts the burden of proof onto the employee to prove an invention qualifies).",
+        "Deceptive privacy policies or undisclosed paid sponsorships risk automatic treble damages under N.C.G.S. §§ 75-1.1 and 75-16."
+      ]
+    },
+    "ND": {
+      "summary": "North Dakota has no statutory Right of Publicity act, relying on general common-law privacy/appropriation principles, and strictly prohibits post-engagement non-compete restraints under N.D.C.C. § 9-08-06. Trade secrets are governed by the North Dakota Uniform Trade Secrets Act (N.D.C.C. §§ 47-25.1-01 to 47-25.1-08), while deceptive endorsements and privacy misstatements fall under N.D.C.C. § 51-15-02. North Dakota has neither a comprehensive consumer privacy statute nor an employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "N.D.C.C. §§ 47-25.1-01 to 47-25.1-08",
+          "rule": "North Dakota Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss for willful misappropriation."
+        },
+        {
+          "citation": "N.D.C.C. § 9-08-06",
+          "rule": "Voids any contract restraining anyone from exercising a lawful profession, trade, or business (outside narrow sale-of-business and partnership-dissolution exceptions)."
+        },
+        {
+          "citation": "N.D.C.C. § 51-15-02 & § 51-30-02",
+          "rule": "Prohibits deceptive advertising and undisclosed material connections (§ 51-15-02) and mandates expeditious data breach notification (§ 51-30-02)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under N.D.C.C. § 9-08-06, post-campaign creator exclusivity extending beyond active deliverables risks invalidation as an unlawful restraint on trade; tie exclusivity strictly to the active campaign term.",
+        "Because North Dakota has no statutory publicity act, written model releases should explicitly specify AI/synthetic-likeness rules, consideration, and revocation limits.",
+        "Document excluded Background IP clearly in IP assignments since North Dakota lacks a statutory employee invention carve-out."
+      ]
+    },
+    "OH": {
+      "summary": "Ohio has a rich Right of Publicity foundation—having generated the U.S. Supreme Court's landmark Zacchini v. Scripps-Howard Broadcasting Co. decision—and codifies a transferable 60-year post-mortem right under Ohio Rev. Code §§ 2741.01 to 2741.09 alongside common-law protections. Trade secrets are governed by the Ohio Uniform Trade Secrets Act (Ohio Rev. Code §§ 1333.61–1333.69) with a 4-year limitations period, while Ohio lacks a comprehensive consumer privacy law and instead offers an affirmative cybersecurity safe harbor under the Ohio Data Protection Act (§ 1354.01 et seq.). Ohio has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "Ohio Rev. Code §§ 2741.01 to 2741.09",
+          "rule": "Ohio Right of Publicity Law creates a transferable property right in an individual's persona (name, voice, signature, photograph, image, likeness, or distinctive appearance) lasting 60 years after death, with statutory damages of $2,500–$10,000 or actual damages plus profits."
+        },
+        {
+          "citation": "Ohio Rev. Code §§ 1333.61–1333.69",
+          "rule": "Ohio Uniform Trade Secrets Act provides a 4-year limitations period (§ 1333.66) and punitive damages up to 3x actual damages for willful and malicious misappropriation."
+        },
+        {
+          "citation": "Ohio Rev. Code § 1345.02",
+          "rule": "Ohio Consumer Sales Practices Act prohibits unfair or deceptive consumer acts, including undisclosed paid endorsements and misleading privacy policies."
+        },
+        {
+          "citation": "Ohio Rev. Code § 1354.01 et seq.",
+          "rule": "Ohio Data Protection Act provides an affirmative defense against tort claims arising from a data breach if the business maintains a written cybersecurity program conforming to NIST or ISO frameworks."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "Zacchini v. Scripps-Howard Broadcasting Co.",
+          "citation": "433 U.S. 562 (1977)",
+          "holding": "In the only U.S. Supreme Court Right of Publicity decision, held that the First Amendment does not immunize a media broadcaster from liability under Ohio Right of Publicity law for broadcasting a performer's entire human-cannonball act without consent."
+        }
+      ],
+      "draftingTraps": [
+        "Ohio Rev. Code § 2741.02 requires written consent for commercial use of a persona and carries $2,500–$10,000 statutory damages plus punitive damages for willful violations; ensure voice and AI-replica terms are expressly addressed.",
+        "Ohio's UTSA permits treble (3x) exemplary damages (higher than the uniform 2x cap) and a 4-year limitations period.",
+        "Clearly schedule excluded Background IP in Ohio IP assignments since Ohio has no statutory employee invention carve-out."
+      ]
+    },
+    "OK": {
+      "summary": "Oklahoma enforces an expansive statutory Right of Publicity under the Oklahoma Personality Rights Act (Okla. Stat. tit. 12, §§ 1448–1449), protecting living individuals and establishing a 100-year post-mortem right in name, voice, signature, photograph, and likeness. Oklahoma strictly bans post-engagement non-competes (15 O.S. § 219A), protects trade secrets under the Oklahoma UTSA (78 O.S. §§ 85–94), and polices deceptive creator marketing under the Oklahoma Consumer Protection Act (15 O.S. § 753). Oklahoma has neither a comprehensive consumer privacy statute nor an employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "Okla. Stat. tit. 12, §§ 1448 & 1449",
+          "rule": "Prohibits knowing unauthorized commercial use of a living (§ 1449) or deceased (§ 1448, 100-year post-mortem) individual's name, voice, signature, photograph, or likeness, with minimum $750 statutory damages, profits, punitive damages, and mandatory attorney's fees."
+        },
+        {
+          "citation": "15 O.S. § 219A",
+          "rule": "Voids non-competition agreements restricting a former worker from engaging in the same business, permitting only narrow non-solicitation of established customers."
+        },
+        {
+          "citation": "78 O.S. §§ 85–94",
+          "rule": "Oklahoma Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "15 O.S. § 753",
+          "rule": "Oklahoma Consumer Protection Act prohibits false or misleading commercial advertising and deceptive endorsements."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "12 O.S. §§ 1448–1449 include mandatory prevailing-party attorney's fees and a 100-year post-mortem publicity term; obtain explicit written consent covering voice, AI replicas, and post-mortem survival.",
+        "Because 15 O.S. § 219A strictly bars post-engagement non-competes, do not draft influencer category exclusivity as a post-termination restraint.",
+        "Document excluded Background IP carefully in IP assignments since Oklahoma has no statutory employee invention carve-out."
+      ]
+    },
+    "OR": {
+      "summary": "Oregon enforces one of the country's most consumer-protective privacy laws under the Oregon Consumer Privacy Act (Or. Rev. Stat. § 646A.570 et seq.), which uniquely grants consumers the right to obtain a list of specific third parties receiving their data, mandates GPC opt-out signals, covers most nonprofits, and requires opt-in consent for targeted ads to teens aged 13–15. Commercial likeness rights are governed by common-law appropriation of name or likeness, while trade secrets fall under the Oregon UTSA (ORS §§ 646.461–646.475). Oregon has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "Or. Rev. Stat. § 646A.570 et seq.",
+          "rule": "Oregon Consumer Privacy Act (OCPA) grants access, correction, deletion, portability, and opt-out rights, mandates GPC signal recognition, allows consumers to request a list of specific third parties receiving their data, and covers nonprofits."
+        },
+        {
+          "citation": "Or. Rev. Stat. §§ 646.461–646.475",
+          "rule": "Oregon Uniform Trade Secrets Act provides a 3-year limitations period and punitive damages up to 2x actual loss."
+        },
+        {
+          "citation": "Or. Rev. Stat. § 646.608",
+          "rule": "Oregon Unlawful Trade Practices Act prohibits deceptive commercial representations, false sponsorship claims, and misleading privacy statements."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under OCPA (ORS § 646A.574), website operators must maintain a vendor/partner data-map capable of providing Oregon consumers a list of specific third parties (not just generic categories) to whom personal data was disclosed.",
+        "Oregon requires opt-in consent before selling or running targeted ads using data of consumers known to be 13–15 years old, exceeding federal COPPA's under-13 cutoff.",
+        "Oregon is an all-party recording-consent state for in-person conversations (ORS § 165.540); include express written audio/video recording consent in location and model releases."
+      ]
+    },
+    "PA": {
+      "summary": "Pennsylvania protects commercial persona rights under 42 Pa. Cons. Stat. § 8316 (covering living individuals and a 30-year post-mortem right for natural persons whose name or likeness has commercial value) alongside common-law privacy torts. Trade secrets are governed by the Pennsylvania Uniform Trade Secrets Act (12 Pa.C.S. §§ 5301–5308), and deceptive creator marketing triggers treble-damages exposure under the UTPCPL (73 P.S. § 201-2). Pennsylvania has neither a comprehensive consumer privacy statute nor an employee invention-assignment carve-out statute, though it strictly enforces all-party wiretap consent (18 Pa.C.S. § 5703).",
+      "keyStatutes": [
+        {
+          "citation": "42 Pa. Cons. Stat. § 8316",
+          "rule": "Imposes civil liability for unauthorized commercial or advertising use of any natural person's name or likeness having commercial value, surviving 30 years post-mortem."
+        },
+        {
+          "citation": "12 Pa.C.S. §§ 5301–5308",
+          "rule": "Pennsylvania Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss for willful and malicious misappropriation."
+        },
+        {
+          "citation": "73 P.S. § 201-2 & § 201-9.2",
+          "rule": "Unfair Trade Practices and Consumer Protection Law (UTPCPL) prohibits deceptive endorsements and misleading privacy policies, with up to treble damages and attorney's fees."
+        },
+        {
+          "citation": "18 Pa.C.S. § 5703",
+          "rule": "Pennsylvania Wiretapping and Electronic Surveillance Control Act makes recording an oral or electronic communication without all-party consent a felony and creates civil liability."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Pennsylvania is a strict all-party recording-consent state (18 Pa.C.S. § 5703), and plaintiffs have asserted wiretap claims against website session-replay and chat pixels; verify third-party SDK disclosures and obtain written recording consent on shoots.",
+        "42 Pa. Cons. Stat. § 8316 requires written consent for commercial use of a name or likeness with commercial value; explicitly address AI replicas and post-mortem survival.",
+        "Include a clear Background IP exclusion schedule in Pennsylvania IP assignments since Pennsylvania has no statutory employee invention carve-out."
+      ]
+    },
+    "RI": {
+      "summary": "Rhode Island codifies commercial likeness protection in R.I. Gen. Laws §§ 9-1-28 and 9-1-28.1 (authorizing treble damages for unauthorized commercial use of a living person's name, portrait, or picture) and enacted the Rhode Island Data Transparency and Privacy Protection Act (R.I. Gen. Laws § 6-48.1-1 et seq.), which uniquely requires ANY commercial website—regardless of size—to identify all third parties to whom it sells or may sell personal data. Trade secrets are governed by R.I. Gen. Laws §§ 6-41-1 to 6-41-11, and Rhode Island has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "R.I. Gen. Laws §§ 9-1-28 & 9-1-28.1",
+          "rule": "Prohibits unauthorized use of any person's name, portrait, or picture for advertising or trade purposes (authorizing treble damages under § 9-1-28) and codifies the tort of commercial appropriation of likeness (§ 9-1-28.1(a)(2))."
+        },
+        {
+          "citation": "R.I. Gen. Laws § 6-48.1-1 et seq.",
+          "rule": "Rhode Island Data Transparency and Privacy Protection Act mandates conspicuous privacy-policy disclosures (including naming third parties to whom personal data is or may be sold) for all commercial websites, plus comprehensive consumer rights at 35,000+ residents."
+        },
+        {
+          "citation": "R.I. Gen. Laws §§ 6-41-1 to 6-41-11",
+          "rule": "Rhode Island Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "R.I. Gen. Laws § 6-48.1-3 applies its privacy-notice disclosure duty—including identifying third parties to whom personal data is or may be sold—to ALL commercial websites collecting Rhode Island residents' data, with no small-business exemption.",
+        "R.I. Gen. Laws § 9-1-28 authorizes treble damages for unauthorized commercial use of a person's name, portrait, or picture without written consent.",
+        "Rhode Island's comprehensive privacy rights trigger at a low 35,000-consumer threshold (or 10,000+ with >20% revenue from data sales), catching mid-sized SaaS and creator sites."
+      ]
+    },
+    "SC": {
+      "summary": "South Carolina recognizes a common-law Right of Publicity (commercial appropriation of name or likeness) and enforces trade-secret protection under the South Carolina Trade Secrets Act (S.C. Code Ann. §§ 39-8-10 to 39-8-130). Deceptive creator marketing and inaccurate privacy policies are policed under SCUTPA (S.C. Code Ann. § 39-5-20), and S.C. Code Ann. § 15-3-140 strictly voids any contractual clause shortening statutory limitations periods. South Carolina has neither a comprehensive consumer privacy statute nor an employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "S.C. Code Ann. §§ 39-8-10 to 39-8-130",
+          "rule": "South Carolina Trade Secrets Act provides a 3-year limitations period, exemplary damages up to 2x actual loss for willful misappropriation, and robust trade-secret discovery protections."
+        },
+        {
+          "citation": "S.C. Code Ann. § 39-5-20 & § 39-5-140",
+          "rule": "South Carolina Unfair Trade Practices Act (SCUTPA) prohibits unfair or deceptive commercial acts, authorizing treble damages and attorney's fees for willful violations affecting the public interest."
+        },
+        {
+          "citation": "S.C. Code Ann. § 15-3-140",
+          "rule": "Declares void any contractual provision attempting to shorten South Carolina's statutory statutes of limitations."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Never include a 1-year contractual claim-filing bar in South Carolina-governed software licenses or website Terms of Use—it is void under S.C. Code Ann. § 15-3-140.",
+        "Because South Carolina lacks a statutory Right of Publicity act, explicitly spell out voice, digital-replica restrictions, and revocation limits inside written model releases.",
+        "Schedule excluded Background IP clearly in founder and employee IP assignments since South Carolina has no statutory employee invention carve-out."
+      ]
+    },
+    "SD": {
+      "summary": "South Dakota enacted a robust statutory Right of Publicity (S.D. Codified Laws §§ 21-64-1 to 21-64-12) creating a transferable property right in a personality's name, voice, signature, photograph, image, likeness, distinctive appearance, gesture, or mannerism lasting 70 years post-mortem. Trade secrets are governed by the South Dakota Uniform Trade Secrets Act (SDCL §§ 37-29-1 to 37-29-11), while deceptive sponsorships fall under SDCL § 37-24-6 and data breaches carry a 60-day notice limit (§ 22-40-20). South Dakota has neither a comprehensive consumer privacy law nor an employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "S.D. Codified Laws §§ 21-64-1 to 21-64-12",
+          "rule": "Protects a personality's name, voice, signature, photograph, likeness, gesture, and mannerism as a transferable property right enduring 70 years post-mortem, with $1,000 minimum statutory damages or actual damages plus profits and treble damages for knowing violations."
+        },
+        {
+          "citation": "S.D. Codified Laws §§ 37-29-1 to 37-29-11",
+          "rule": "South Dakota Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "S.D. Codified Laws § 37-24-6 & §§ 22-40-19 to 22-40-26",
+          "rule": "Prohibits deceptive trade practices and false advertising (§ 37-24-6) and mandates data breach notification within 60 days of discovery (§ 22-40-20)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "SDCL § 21-64-2 covers voice, gestures, and mannerisms for 70 years after death and authorizes treble damages for knowing violations; ensure written releases explicitly address AI voice cloning and post-mortem survival.",
+        "South Dakota's 60-day data breach notice rule (SDCL § 22-40-20) requires Attorney General notification whenever >250 South Dakota residents are affected.",
+        "Document excluded Background IP carefully in IP assignments since South Dakota has no statutory employee invention carve-out."
+      ]
+    },
+    "TN": {
+      "summary": "Tennessee leads the nation in AI voice and digital-replica legislation through the Ensuring Likeness, Voice, and Image Security (ELVIS) Act (Tenn. Code Ann. § 47-25-1101 et seq., updating the historic Personal Rights Protection Act), which protects every individual's voice and likeness against unauthorized AI cloning and imposes liability on providers of unauthorized cloning tools. Online consumer privacy is governed by the Tennessee Information Protection Act (TIPA, Tenn. Code Ann. § 47-18-3201 et seq.), which uniquely provides a NIST Privacy Framework affirmative defense, while trade secrets fall under §§ 47-25-1701 to 47-25-1709. Tennessee has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "Tenn. Code Ann. §§ 47-25-1101 to 47-25-1108",
+          "rule": "ELVIS Act (2024) expands Tennessee's Right of Publicity to explicitly protect an individual's voice (including AI-simulated voices), creates civil and criminal liability for unauthorized digital replicas and tools primarily designed to mimic a specific person's voice/likeness, and provides post-mortem rights (10 years minimum, continuing indefinitely with commercial use)."
+        },
+        {
+          "citation": "Tenn. Code Ann. § 47-18-3201 et seq.",
+          "rule": "Tennessee Information Protection Act (TIPA) grants consumer access, correction, deletion, portability, and opt-out rights (for businesses >$25M revenue meeting data thresholds) and establishes an affirmative defense for controllers conforming to the NIST Privacy Framework."
+        },
+        {
+          "citation": "Tenn. Code Ann. §§ 47-25-1701 to 47-25-1709",
+          "rule": "Tennessee Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        },
+        {
+          "citation": "Tenn. Code Ann. § 47-18-104",
+          "rule": "Tennessee Consumer Protection Act prohibits unfair or deceptive advertising practices, including undisclosed influencer endorsements."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "State ex rel. Elvis Presley International Memorial Foundation v. Crowell",
+          "citation": "733 S.W.2d 89 (Tenn. Ct. App. 1987)",
+          "holding": "Held that Tennessee recognizes a common-law Right of Publicity as an intangible property right that is descendible and survives the celebrity's death independently of statutory remedies."
+        }
+      ],
+      "draftingTraps": [
+        "Under the ELVIS Act (Tenn. Code Ann. § 47-25-1105), using AI to simulate or clone a talent's voice without express written authorization triggers civil damages, injunctions, and Class A misdemeanor penalties—never leave Section 4's AI scope toggle ambiguous.",
+        "Unlike most states, Tennessee's post-mortem publicity right can endure INDEFINITELY beyond the initial 10-year period so long as the estate continues commercial exploitation (with a 2-year non-use abandonment rule).",
+        "Under TIPA (Tenn. Code Ann. § 47-18-3213), documenting alignment with the NIST Privacy Framework creates a valuable statutory affirmative defense to Attorney General enforcement."
+      ]
+    },
+    "TX": {
+      "summary": "Texas protects post-mortem persona rights under Tex. Prop. Code Ann. §§ 26.001 to 26.015 (50-year post-mortem right in name, voice, signature, photograph, and likeness) alongside common-law commercial appropriation for living individuals. Online operators face two potent Texas privacy statutes: the Texas Data Privacy and Security Act (TDPSA, Tex. Bus. & Com. Code § 541.001 et seq., applying to non-small businesses with no consumer-count threshold and mandating GPC) and the Capture or Use of Biometric Identifier Act (CUBI, § 503.001, covering voiceprints and facial geometry with up to $25,000 per-violation AG civil penalties). Trade secrets are governed by TUTSA (Tex. Civ. Prac. & Rem. Code Ch. 134A), and Texas has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "Tex. Prop. Code Ann. §§ 26.001 to 26.015",
+          "rule": "Establishes a transferable 50-year post-mortem property right in a deceased individual's name, voice, signature, photograph, or likeness, with $2,500 minimum statutory damages or actual damages plus profits and exemplary damages."
+        },
+        {
+          "citation": "Tex. Bus. & Com. Code § 541.001 et seq.",
+          "rule": "Texas Data Privacy and Security Act (TDPSA) applies to all non-small businesses (per SBA definition) operating in Texas regardless of consumer volume, mandates universal opt-out (GPC) compliance, and requires specific conspicuous sale/biometric notices."
+        },
+        {
+          "citation": "Tex. Bus. & Com. Code § 503.001",
+          "rule": "Capture or Use of Biometric Identifier (CUBI) requires informed consent before capturing a voiceprint or face geometry for commercial purposes, mandates destruction within a reasonable time (<=1 year after purpose expires), and carries AG civil penalties up to $25,000 per violation."
+        },
+        {
+          "citation": "Tex. Civ. Prac. & Rem. Code §§ 134A.001–134A.008",
+          "rule": "Texas Uniform Trade Secrets Act (TUTSA) protects proprietary software, algorithms, and know-how with a 3-year limitations period and exemplary damages up to 2x actual loss."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "TDPSA (Tex. Bus. & Com. Code § 541.102) requires verbatim statutory bold-text disclosures ('NOTICE: We may sell your sensitive personal data' / 'NOTICE: We may sell your biometric personal data') if a website sells sensitive or biometric data, and applies to non-small businesses with zero consumer-count floor.",
+        "If a Texas model or creator release permits AI voice cloning or facial scanning, CUBI (§ 503.001) requires informed consent prior to biometric capture and prohibits selling or disclosing biometric identifiers without consent—aggressively enforced by the Texas AG.",
+        "Include an explicit Background IP exclusion schedule in Texas IP assignments since Texas has no statutory employee invention carve-out."
+      ]
+    },
+    "UT": {
+      "summary": "Utah features a comprehensive suite of IP, creator, and privacy statutes: the Abuse of Personal Identity Act (Utah Code Ann. §§ 45-3-1 to 45-3-6), the Employment Inventions Act (Utah Code §§ 34-39-1 to 34-39-3), the Minor Influencer Contracts Act (Utah Code §§ 34-23-501 to 34-23-504, enacted via HB 322), and the business-friendly Utah Consumer Privacy Act (UCPA, Utah Code Ann. § 13-61-101 et seq., with a $25M revenue threshold). Trade secrets are governed by the Utah Uniform Trade Secrets Act (Utah Code §§ 13-24-1 to 13-24-9).",
+      "keyStatutes": [
+        {
+          "citation": "Utah Code Ann. §§ 45-3-1 to 45-3-6",
+          "rule": "Abuse of Personal Identity Act imposes civil liability for publishing an advertisement using an individual's personal identity in a manner expressing or implying endorsement without written consent."
+        },
+        {
+          "citation": "Utah Code Ann. §§ 34-39-1 to 34-39-3",
+          "rule": "Employment Inventions Act prohibits employers from requiring assignment of inventions created entirely on the employee's own time without employer resources that do not relate to the employer's business or R&D."
+        },
+        {
+          "citation": "Utah Code Ann. §§ 34-23-501 to 34-23-504",
+          "rule": "Minor Influencer Contracts Act (HB 322) requires content creators earning >$150,000/year who feature minors in >=30% of average monthly content to place a proportionate earnings share in a blocked trust account, keep monthly records for 2 years, and honor adulthood content-removal rights."
+        },
+        {
+          "citation": "Utah Code Ann. § 13-61-101 et seq.",
+          "rule": "Utah Consumer Privacy Act (UCPA) grants access, deletion, portability, and targeted-advertising/sale opt-out rights for controllers with >=$25M annual revenue meeting data-volume thresholds, with a 30-day cure period."
+        },
+        {
+          "citation": "Utah Code Ann. §§ 13-24-1 to 13-24-9",
+          "rule": "Utah Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Utah's Minor Influencer Contracts Act (Utah Code §§ 34-23-501 to 34-23-504) imposes mandatory trust-account, recordkeeping, and adulthood content-deletion duties on high-earning Utah family vloggers—brands should obtain written compliance warranties in sponsorship contracts.",
+        "Ensure Utah employee IP assignments respect the statutory carve-out in Utah Code § 34-39-3 for unrelated, off-duty inventions.",
+        "Utah's Post-Employment Restrictions Act (Utah Code § 34-51-201) caps post-employment non-competes at 1 year; keep creator category exclusivity tied strictly to active campaign terms."
+      ]
+    },
+    "VT": {
+      "summary": "Vermont protects commercial likeness rights through common-law invasion of privacy (appropriation of name or likeness) and enforces trade-secret protection under the Vermont Uniform Trade Secrets Act (9 V.S.A. §§ 4601–4609). While Vermont has not enacted a general omnibus consumer privacy law, it regulates commercial data brokers through mandatory annual registration and security standards (9 V.S.A. §§ 2430–2447), requires 45-day breach notice (9 V.S.A. § 2435), and polices deceptive endorsements under the Vermont Consumer Protection Act (9 V.S.A. § 2453). Vermont has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "9 V.S.A. §§ 4601–4609",
+          "rule": "Vermont Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages for willful and malicious misappropriation."
+        },
+        {
+          "citation": "9 V.S.A. §§ 2430–2447",
+          "rule": "Vermont Data Broker Act mandates annual Secretary of State registration, disclosure of opt-out processes, and comprehensive information-security programs for businesses knowingly collecting and selling third-party personal data."
+        },
+        {
+          "citation": "9 V.S.A. § 2453 & § 2435",
+          "rule": "Vermont Consumer Protection Act prohibits unfair or deceptive commercial acts (§ 2453, with treble damages for malice); § 2435 mandates data breach notice within 45 days (and preliminary AG notice within 14 business days)."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Vermont's 14-business-day preliminary Attorney General breach-notice deadline (9 V.S.A. § 2435(b)(3)(B)) is one of the fastest in the U.S. for online platforms.",
+        "If an ad-tech or creator-analytics platform aggregates and sells third-party consumer profiles without a direct relationship, verify whether Vermont Data Broker registration (9 V.S.A. § 2446) applies.",
+        "Spell out AI voice/likeness boundaries explicitly in Vermont model releases because Vermont lacks a statutory publicity act."
+      ]
+    },
+    "VA": {
+      "summary": "Virginia is a pivotal jurisdiction for software licensing and online privacy: it is one of only two states enacting the Uniform Computer Information Transactions Act (UCITA, Va. Code Ann. § 59.1-501.1 et seq.), making an explicit UCITA opt-out critical in software licenses, and it enacted the influential Virginia Consumer Data Protection Act (VCDPA, Va. Code Ann. § 59.1-575 et seq.). Virginia also codifies commercial likeness protection in Va. Code Ann. § 8.01-40 (surviving 20 years post-mortem), protects trade secrets under Va. Code §§ 59.1-336 to 59.1-343, and has no statutory employee invention-assignment carve-out.",
+      "keyStatutes": [
+        {
+          "citation": "Va. Code Ann. § 59.1-501.1 et seq.",
+          "rule": "Virginia UCITA governs computer information and software licenses with specialized default warranty, transfer, and electronic-self-help rules unless the parties expressly opt out in writing (§ 59.1-501.4)."
+        },
+        {
+          "citation": "Va. Code Ann. § 59.1-575 et seq.",
+          "rule": "Virginia Consumer Data Protection Act (VCDPA) grants access, correction, deletion, portability, and targeted-advertising/sale opt-out rights, mandates opt-in consent for sensitive data, and requires a formal consumer-appeal process."
+        },
+        {
+          "citation": "Va. Code Ann. § 8.01-40",
+          "rule": "Prohibits unauthorized use of any person's name, portrait, or picture for advertising or trade purposes (surviving 20 years post-mortem), authorizing injunctive relief, actual damages, and exemplary damages for knowing violations."
+        },
+        {
+          "citation": "Va. Code Ann. §§ 59.1-336 to 59.1-343",
+          "rule": "Virginia Uniform Trade Secrets Act provides a 3-year limitations period and punitive damages up to the lesser of 2x actual damages or $350,000 (§ 59.1-338(B))."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Always include an explicit UCITA opt-out clause in Virginia-governed software licenses so Va. Code Ann. § 59.1-501.1 et seq. does not displace standard commercial contract law.",
+        "Under VCDPA (Va. Code Ann. § 59.1-577(C)), website Privacy Policies MUST provide a conspicuously available appeal process for denied privacy requests and notify consumers how to contact the Virginia Attorney General if an appeal is denied.",
+        "Virginia's UTSA caps punitive damages at the lesser of 2x actual loss or $350,000 (§ 59.1-338(B)), making federal DTSA 18 U.S.C. § 1833(b) compliance (which preserves federal exemplary damages and fees) especially valuable."
+      ]
+    },
+    "WA": {
+      "summary": "Washington enforces a formidable IP, privacy, and creator compliance matrix: the Washington Personality Rights Act (RCW §§ 63.60.010 to 63.60.910, 75-year post-mortem right for personalities), a mandatory employee invention-assignment carve-out with written notice (RCW 49.44.140 & 49.44.150), the Washington My Health My Data Act (MHMDA, RCW 19.373.001 et seq., backed by a private right of action via the CPA), and a biometric privacy statute (RCW 19.375). Trade secrets fall under RCW §§ 19.108.010–19.108.940, and Washington is a strict all-party recording-consent state (RCW 9.73.030).",
+      "keyStatutes": [
+        {
+          "citation": "RCW §§ 63.60.010 to 63.60.910",
+          "rule": "Washington Personality Rights Act establishes a transferable property right in name, voice, signature, photograph, or likeness lasting 75 years post-mortem for personalities (and 10 years for individuals), with minimum $1,500 statutory damages or actual damages plus profits."
+        },
+        {
+          "citation": "RCW 49.44.140 & 49.44.150",
+          "rule": "Voids employee invention assignment clauses covering off-duty, self-resourced inventions unrelated to the employer's business/R&D and requires mandatory written statutory notice at the time the agreement is made (RCW 49.44.140(3))."
+        },
+        {
+          "citation": "RCW 19.373.001 et seq.",
+          "rule": "My Health My Data Act (MHMDA) requires a separate, standalone Consumer Health Data Privacy Policy link, affirmative opt-in consent for collecting/sharing broadly defined consumer health data, and is enforceable via a private right of action under the Washington CPA (RCW 19.86)."
+        },
+        {
+          "citation": "RCW 19.375.010 et seq.",
+          "rule": "Prohibits enrolling a biometric identifier (including voiceprints or facial geometry) in a database for a commercial purpose without first providing notice and obtaining consent."
+        },
+        {
+          "citation": "RCW §§ 19.108.010–19.108.940",
+          "rule": "Washington Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under Washington's MHMDA (RCW 19.373), ANY website collecting wellness, fitness, biometric, or location-inferred consumer health data MUST publish a separate Consumer Health Data Privacy Policy (not merely a subsection of a general privacy policy) and faces private-right-of-action class litigation.",
+        "Omitting the mandatory written notice under RCW 49.44.140(3) renders Washington employee IP assignments defective as to off-duty inventions.",
+        "Washington is an all-party recording-consent state (RCW 9.73.030) and imposes strict statutory thresholds for non-competes against independent contractors (RCW 49.62.030); include written recording consent in releases and keep creator exclusivity within the active campaign term."
+      ]
+    },
+    "WV": {
+      "summary": "West Virginia protects commercial likeness rights through common-law invasion of privacy (appropriation of name or likeness) and enforces trade-secret protection under the West Virginia Uniform Trade Secrets Act (W. Va. Code §§ 47-22-1 to 47-22-10). Deceptive endorsements and misleading privacy policies are policed under the West Virginia Consumer Credit and Protection Act (W. Va. Code § 46A-6-104), which also strictly prohibits disclaiming implied warranties in consumer transactions (§ 46A-6-107). West Virginia has neither a comprehensive consumer privacy statute nor an employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "W. Va. Code §§ 47-22-1 to 47-22-10",
+          "rule": "West Virginia Uniform Trade Secrets Act provides a 3-year limitations period and exemplary damages up to 2x actual loss for willful and malicious misappropriation."
+        },
+        {
+          "citation": "W. Va. Code § 46A-6-104 & § 46A-6-107",
+          "rule": "Prohibits unfair or deceptive commercial practices (§ 46A-6-104) and voids any exclusion or limitation of implied warranties of merchantability/fitness or remedies in consumer transactions (§ 46A-6-107)."
+        },
+        {
+          "citation": "W. Va. Code §§ 46A-2A-101 to 46A-2A-105",
+          "rule": "Mandates data breach notification without unreasonable delay to affected West Virginia residents."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Under W. Va. Code § 46A-6-107, AS-IS implied warranty disclaimers and remedy caps are void in consumer transactions; ensure B2B software licenses clearly document commercial status and B2C website terms include appropriate statutory carve-outs.",
+        "Because West Virginia relies on common-law appropriation, model releases should explicitly define voice, synthetic-likeness restrictions, and irrevocability.",
+        "Document excluded Background IP clearly in West Virginia IP assignments since the state has no statutory employee invention carve-out."
+      ]
+    },
+    "WI": {
+      "summary": "Wisconsin codifies commercial likeness protection in Wis. Stat. § 995.50(2)(am)(2) (prohibiting unauthorized commercial use of a living person's name, portrait, or picture) and is the governing-law forum of the landmark software-licensing decision ProCD, Inc. v. Zeidenberg. Crucially for software licensors, Wis. Stat. § 134.49 voids B2B automatic-renewal clauses in business service/equipment contracts unless prescribed written disclosures, separate customer initials/signature, and advance reminders are delivered. Trade secrets are governed by Wis. Stat. § 134.90, and Wisconsin has neither a comprehensive consumer privacy statute nor an employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "Wis. Stat. § 995.50(2)(am)(2)",
+          "rule": "Codifies invasion of privacy by unauthorized use of the name, portrait, or picture of any living person for advertising or trade purposes, authorizing equitable relief, compensatory damages, and reasonable attorney's fees."
+        },
+        {
+          "citation": "Wis. Stat. § 134.49",
+          "rule": "Voids automatic-renewal clauses in covered B2B business-service and equipment contracts unless the provider delivers prescribed written disclosures with separate customer signature/initials at signing and 15–60 day advance reminders for >1-year terms renewing >1 year."
+        },
+        {
+          "citation": "Wis. Stat. § 134.90",
+          "rule": "Wisconsin Uniform Trade Secrets Act provides a 3-year discovery-based limitations period (§ 893.51(2)) and punitive damages up to 2x actual loss."
+        },
+        {
+          "citation": "Wis. Stat. § 100.18",
+          "rule": "Prohibits untrue, deceptive, or misleading representations made to the public in commercial advertising, including undisclosed sponsored endorsements."
+        }
+      ],
+      "landmarkCases": [
+        {
+          "caseName": "ProCD, Inc. v. Zeidenberg",
+          "citation": "86 F.3d 1447 (7th Cir. 1996)",
+          "holding": "Applying Wisconsin UCC Article 2, held that shrinkwrap software license terms presented after purchase are enforceable when the buyer has notice that terms apply and an opportunity to reject and return the software."
+        }
+      ],
+      "draftingTraps": [
+        "Wis. Stat. § 134.49 is a major B2B trap for auto-renewing software/IP service licenses with Wisconsin businesses: without the statutory disclosure + separate customer initials/signature + advance reminder, the renewal is void and triggers statutory damages.",
+        "Under Wis. Stat. § 103.465, overbroad restrictive covenants are entirely void without judicial blue-penciling; keep individual creator exclusivity and confidentiality clauses narrowly tailored.",
+        "Wis. Stat. § 995.50(2)(am)(2) applies to living persons only; obtain express written consent prior to commercial publication and explicitly address AI replicas."
+      ]
+    },
+    "WY": {
+      "summary": "Wyoming has no statutory Right of Publicity act, relying on common-law privacy and appropriation principles, and protects proprietary technology under the Wyoming Uniform Trade Secrets Act (Wyo. Stat. §§ 40-24-101 to 40-24-110) with a 4-year statute of limitations. Deceptive creator endorsements and inaccurate website disclosures are policed under the Wyoming Consumer Protection Act (Wyo. Stat. § 40-12-105), and Wyoming heavily restricts non-competes under Wyo. Stat. § 1-23-108 (enacted 2025). Wyoming has neither a comprehensive consumer data privacy law nor an employee invention-assignment carve-out statute.",
+      "keyStatutes": [
+        {
+          "citation": "Wyo. Stat. §§ 40-24-101 to 40-24-110",
+          "rule": "Wyoming Uniform Trade Secrets Act establishes a 4-year limitations period (§ 40-24-106) and exemplary damages up to 2x actual loss for willful and malicious misappropriation."
+        },
+        {
+          "citation": "Wyo. Stat. § 40-12-105",
+          "rule": "Wyoming Consumer Protection Act prohibits deceptive trade practices, false sponsorship claims, and misleading commercial advertising."
+        },
+        {
+          "citation": "Wyo. Stat. § 1-23-108",
+          "rule": "Significantly restricts non-competition covenants (enacted 2025) outside narrow executive, management, and sale-of-business exceptions."
+        },
+        {
+          "citation": "Wyo. Stat. §§ 40-12-501 to 40-12-509",
+          "rule": "Requires notification in the most expedient time possible to affected Wyoming residents following a security breach."
+        }
+      ],
+      "landmarkCases": [],
+      "draftingTraps": [
+        "Because Wyo. Stat. § 1-23-108 restricts non-competes, ensure individual creator exclusivity clauses are limited to active campaign deliverables rather than post-engagement competitive restraints.",
+        "Wyoming's Uniform Trade Secrets Act uses a 4-year limitations period (§ 40-24-106), longer than the standard 3-year uniform period.",
+        "Because Wyoming lacks a statutory Right of Publicity act, explicitly define commercial usage, AI/synthetic-likeness restrictions, and revocation limits inside written model releases."
+      ]
+    }
+  },
+  "templateSpotlights": {
+    "tpl-media-model-location-release": {
+      "CA": {
+        "summary": "California combines strict statutory Right of Publicity damages (Cal. Civ. Code §§ 3344, 3344.1), mandatory counsel/union representation for digital-replica clauses (Cal. Lab. Code § 927 / AB 2602), and judicial-approval rules to prevent minor disaffirmance (Cal. Fam. Code § 6751).",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code §§ 3344 & 3344.1",
+            "rule": "Awards minimum $750 statutory damages or actual damages plus profits, punitive damages, and mandatory prevailing-party attorney's fees for unauthorized commercial use of a living or deceased (70-year post-mortem) person's name, voice, signature, photograph, or likeness."
+          },
+          {
+            "citation": "Cal. Lab. Code § 927 (AB 2602)",
+            "rule": "Renders a contractual provision permitting a computer-generated digital replica to substitute for personal performance unenforceable unless it specifies intended uses AND the performer was represented by legal counsel or a union."
+          },
+          {
+            "citation": "Cal. Fam. Code §§ 6710 & 6751",
+            "rule": "Minors may disaffirm contracts unless approved by a Superior Court under the Coogan/entertainment contract approval statute—a parent's signature alone does not eliminate disaffirmance."
+          }
+        ],
+        "draftingTraps": [
+          "If Section 4's AI toggle is set to PERMITTED for a California performer, confirm the talent is represented by counsel or a union and specify exact replica uses, or the clause is void under Cal. Lab. Code § 927.",
+          "For major commercial shoots featuring minors, a guardian signature in Section 9 is necessary but does not cut off disaffirmance without California Superior Court approval under Cal. Fam. Code § 6751."
+        ]
+      },
+      "NY": {
+        "summary": "New York has NO common-law Right of Publicity—prior written consent is strictly required under N.Y. Civ. Rights Law §§ 50–51, post-mortem digital replicas are governed by § 50-f (40 years), and minor modeling contracts require court approval under N.Y. Arts & Cult. Aff. Law § 35.03 to bar disaffirmance.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Civ. Rights Law §§ 50, 51 & 50-f",
+            "rule": "Prohibits commercial use of a living person's name, portrait, picture, or voice without prior written consent (§§ 50–51) and creates a 40-year post-mortem right and digital-replica cause of action for deceased performers (§ 50-f)."
+          },
+          {
+            "citation": "N.Y. Arts & Cult. Aff. Law § 35.03",
+            "rule": "Provides judicial approval procedures in New York Supreme Court or Surrogate's Court to prevent minors from disaffirming commercial modeling or performance contracts."
+          }
+        ],
+        "draftingTraps": [
+          "Never rely on oral permission in New York: under N.Y. Civ. Rights Law § 51, oral consent only mitigates exemplary damages and does NOT defeat liability for unauthorized commercial publication.",
+          "Explicitly specify whether the release binds heirs and estates for post-mortem use under § 50-f, and seek § 35.03 court approval for high-budget campaigns featuring minors."
+        ]
+      },
+      "TN": {
+        "summary": "Tennessee's ELVIS Act (Tenn. Code Ann. § 47-25-1101 et seq.) imposes nation-leading civil and criminal liability for unauthorized AI voice cloning, synthetic digital replicas, and distribution of tools designed to mimic an individual's voice or likeness.",
+        "keyStatutes": [
+          {
+            "citation": "Tenn. Code Ann. §§ 47-25-1101 to 47-25-1108",
+            "rule": "ELVIS Act protects every individual's name, photograph, likeness, and voice (including AI-simulated voices) against unauthorized commercial exploitation and unauthorized AI cloning tools, with Class A misdemeanor penalties and potentially indefinite post-mortem duration with ongoing commercial use."
+          }
+        ],
+        "draftingTraps": [
+          "Never leave Section 4's AI & Synthetic Likeness Scope vague for Tennessee shoots or talent—explicitly prohibit or narrowly license AI voice synthesis and digital replicas to avoid ELVIS Act civil and criminal liability.",
+          "Verify whether a deceased personality's estate has maintained continuous commercial exploitation (avoiding 2-year non-use abandonment) before relying on public-domain assumptions."
+        ]
+      },
+      "FL": {
+        "summary": "Florida Statutes § 540.08 imposes statutory and punitive-damages liability for unauthorized commercial publication of a living or deceased (40-year post-mortem) individual's name or likeness, while Fla. Stat. § 934.03 mandates all-party consent for live audio recording.",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. § 540.08",
+            "rule": "Prohibits publishing or publicly using any person's name, portrait, photograph, or likeness for trade or advertising without express consent, surviving 40 years after death, with royalty-based actual damages and punitive damages."
+          },
+          {
+            "citation": "Fla. Stat. § 934.03",
+            "rule": "Florida Security of Communications Act requires all-party consent before recording private oral communications."
+          }
+        ],
+        "draftingTraps": [
+          "Obtain signed written consent in Section 2 prior to any paid advertising use in Florida, and explicitly address post-mortem survival for long-running campaigns.",
+          "Because Florida is an all-party recording state (Fla. Stat. § 934.03), confirm every person recorded on set signs the release before rolling audio."
+        ]
+      },
+      "IL": {
+        "summary": "Illinois enforces both the Illinois Right of Publicity Act (765 ILCS 1075, 50-year post-mortem right) and the Biometric Information Privacy Act (740 ILCS 14), creating private-right-of-action exposure if captured voice or video is used for AI voiceprints or facial geometry.",
+        "keyStatutes": [
+          {
+            "citation": "765 ILCS 1075/1 to 1075/60",
+            "rule": "Illinois Right of Publicity Act (IRPA) requires written consent for commercial use of an individual's identity (lasting 50 years post-mortem), with minimum $1,000 statutory damages or actual damages plus profits."
+          },
+          {
+            "citation": "740 ILCS 14/15",
+            "rule": "BIPA prohibits collecting voiceprints or facial-geometry scans without prior written notice, informed written release, and a publicly available retention/destruction schedule, and prohibits profiting from biometric identifiers."
+          }
+        ],
+        "draftingTraps": [
+          "If Section 4's AI toggle allows voice cloning or facial scanning of an Illinois resident, you MUST add a standalone BIPA-compliant biometric release and retention/destruction policy—and never sell or profit from the raw biometric data.",
+          "Ensure Section 2's written consent is signed prior to publication to satisfy IRPA's strict written-consent requirement."
+        ]
+      },
+      "TX": {
+        "summary": "Texas protects post-mortem persona rights for 50 years under Tex. Prop. Code Ann. §§ 26.001–26.015 (alongside common-law appropriation for living persons) and aggressively enforces biometric voiceprint/face-geometry consent under CUBI (Tex. Bus. & Com. Code § 503.001).",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Prop. Code Ann. §§ 26.001 to 26.015",
+            "rule": "Establishes a transferable 50-year post-mortem property right in a deceased individual's name, voice, signature, photograph, or likeness with minimum $2,500 statutory damages and exemplary damages."
+          },
+          {
+            "citation": "Tex. Bus. & Com. Code § 503.001",
+            "rule": "CUBI requires informed consent before capturing a voiceprint or facial geometry for commercial purposes and mandates destruction within a reasonable time (<=1 year after purpose ends), carrying up to $25,000 per-violation AG penalties."
+          }
+        ],
+        "draftingTraps": [
+          "Do not enable AI voice cloning or facial-geometry capture in Section 4 for Texas talent without explicit CUBI-compliant informed consent and a 1-year post-purpose destruction workflow.",
+          "Explicitly state whether the release survives the Releasor's death to avoid post-mortem estate disputes under Tex. Prop. Code § 26.012."
+        ]
+      }
+    },
+    "tpl-influencer-sponsorship": {
+      "CA": {
+        "summary": "California imposes strict child-influencer trust laws (AB 1880 Coogan expansion & SB 764 family-vlog trusts), bans post-campaign non-competes (Cal. Bus. & Prof. Code § 16600), enforces the Freelance Worker Protection Act (SB 988), and applies the strict ABC worker-classification test (AB 5).",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Fam. Code § 6750 et seq. (AB 1880) & SB 764",
+            "rule": "Mandates 15% Coogan blocked-trust deposits for contracted child influencers (AB 1880) and proportionate blocked-trust deposits (65% of minor's share) plus recordkeeping for monetized vlogs featuring minors >=30% of content (SB 764)."
+          },
+          {
+            "citation": "Cal. Bus. & Prof. Code § 16600 & §§ 18100–18107",
+            "rule": "Voids post-engagement non-competes (§ 16600) and requires written contracts and timely payment (<=30 days after completion if unspecified) for freelance creators under the Freelance Worker Protection Act (§§ 18100–18107)."
+          }
+        ],
+        "draftingTraps": [
+          "Do not let Section 6's category exclusivity extend after the final deliverable is completed as a standalone post-term restraint—frame it as an active-campaign commitment to avoid voiding under Cal. Bus. & Prof. Code § 16600.",
+          "Keep Section 3's final payment deadline within 30 days of completion to comply with California's Freelance Worker Protection Act (SB 988), and never insert 'work made for hire' into an individual California creator contract."
+        ]
+      },
+      "IL": {
+        "summary": "Illinois enacted the nation's first child-influencer earnings protection law (SB 1782 / 820 ILCS 205 & 206) and enforces the Illinois Freelance Worker Protection Act (820 ILCS 193), mandating written creator contracts and 30-day payment with double-damages penalties.",
+        "keyStatutes": [
+          {
+            "citation": "820 ILCS 205 & 820 ILCS 206 (SB 1782)",
+            "rule": "Requires vloggers featuring minors under 16 in >=30% of compensated content to deposit 50% of gross earnings from that content into a blocked trust account and grants former child influencers a right to demand deletion at age 18."
+          },
+          {
+            "citation": "820 ILCS 193/1 et seq.",
+            "rule": "Illinois Freelance Worker Protection Act mandates written agreements for freelance services >=$500 and payment within 30 days of completion (or contract date), with double damages and attorney's fees for late payment."
+          }
+        ],
+        "draftingTraps": [
+          "If sponsored content features minor children in Illinois, verify the contracting parent maintains the SB 1782 trust account and recognize that the minor can demand permanent content deletion upon turning 18.",
+          "Ensure Section 3 specifies an exact payment date within 30 days of deliverable publication to avoid double-damages exposure under 820 ILCS 193."
+        ]
+      },
+      "MN": {
+        "summary": "Minnesota enforces the strictest child-influencer law in the country (Minn. Stat. § 181A.13—banning children under 14 from monetized content creation and granting deletion rights at age 13+) and voids post-engagement non-competes for BOTH employees and independent contractors (Minn. Stat. § 181.988).",
+        "keyStatutes": [
+          {
+            "citation": "Minn. Stat. § 181A.13",
+            "rule": "Prohibits children under 14 from engaging in compensated content creation, mandates trust accounts when minors appear in >=30% of monetized content, and grants minors aged 13+ a statutory right to demand permanent deletion of childhood media."
+          },
+          {
+            "citation": "Minn. Stat. § 181.988",
+            "rule": "Declares void any post-engagement covenant not to compete entered into with an employee OR independent contractor."
+          }
+        ],
+        "draftingTraps": [
+          "Brands contracting with Minnesota family creators must verify that no child under 14 is featured in compensated deliverables and understand that Minn. Stat. § 181A.13's deletion right overrides Section 2's 90-day live-post covenant and Section 4's usage license.",
+          "Avoid post-campaign exclusivity windows extending after deliverables are complete, as Minn. Stat. § 181.988 voids independent-contractor non-competes."
+        ]
+      },
+      "UT": {
+        "summary": "Utah's Minor Influencer Contracts Act (Utah Code §§ 34-23-501 to 34-23-504, HB 322) regulates high-earning family vloggers (>$150,000/year) featuring minors in >=30% of monthly content, requiring proportionate trust-account deposits, 2-year recordkeeping, and adulthood content-removal rights.",
+        "keyStatutes": [
+          {
+            "citation": "Utah Code Ann. §§ 34-23-501 to 34-23-504",
+            "rule": "Requires Utah content creators earning >$150,000 annually who feature minors in >=30% of average monthly content to place a proportionate earnings share into a blocked trust account, retain monthly logs for 2 years, and honor removal requests upon adulthood."
+          },
+          {
+            "citation": "Utah Code Ann. §§ 45-3-1 to 45-3-6",
+            "rule": "Abuse of Personal Identity Act requires written consent before using an individual's personal identity in commercial advertising or endorsements."
+          }
+        ],
+        "draftingTraps": [
+          "Add an explicit reference to Utah's Minor Influencer Contracts Act (Utah Code §§ 34-23-501 to 34-23-504) alongside CA/IL/MN in Section 8 whenever contracting with Utah family creators.",
+          "Keep Section 6's category exclusivity narrowly tied to the active campaign term (and never exceeding Utah's 1-year statutory cap for restrictive covenants under Utah Code § 34-51-201)."
+        ]
+      }
+    },
+    "tpl-ip-assignment": {
+      "CA": {
+        "summary": "California Labor Code §§ 2870–2872 mandates a specific written employee invention-assignment carve-out notice, while Cal. Lab. Code § 3351.5(c) reclassifies individual independent contractors who sign 'work made for hire' clauses as statutory employees.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Lab. Code §§ 2870–2872",
+            "rule": "Voids any employee invention assignment covering off-duty, self-resourced inventions unrelated to the employer's business/R&D and requires written statutory notice at signing (§ 2872)."
+          },
+          {
+            "citation": "Cal. Lab. Code § 3351.5(c)",
+            "rule": "Classifies any individual who creates a specially ordered or commissioned work under a written 'work made for hire' agreement as a statutory employee for workers' compensation and unemployment insurance."
+          }
+        ],
+        "draftingTraps": [
+          "Retain Section 9's explicit citation to Cal. Lab. Code §§ 2870–2872 whenever Assignor is a California employee or founder receiving employment compensation.",
+          "Keep tpl-ip-assignment as a pure present-tense assignment ('hereby irrevocably assigns') and NEVER add 'work made for hire' language for a California individual contractor."
+        ]
+      },
+      "WA": {
+        "summary": "Washington RCW 49.44.140 and 49.44.150 void overbroad employee invention assignments and strictly require written statutory notification at the time the agreement is executed.",
+        "keyStatutes": [
+          {
+            "citation": "RCW 49.44.140 & 49.44.150",
+            "rule": "Invalidates employment-agreement clauses assigning inventions developed entirely on the employee's own time without employer resources unless directly related to the employer's business/R&D or resulting from work performed for the employer, and requires written notice at signing (RCW 49.44.140(3))."
+          }
+        ],
+        "draftingTraps": [
+          "Verify that Section 9's statutory notice citing RCW 49.44.140 is delivered in writing at the exact time the Washington employee executes the assignment.",
+          "Ensure Section 4's Excluded Background Technology schedule is filled out thoroughly before execution to establish a clean evidentiary record under RCW 49.44.150."
+        ]
+      },
+      "IL": {
+        "summary": "Illinois's Employee Patent Act (765 ILCS 1060/2) voids overbroad employee invention assignments and mandates simultaneous written statutory notice, while Illinois's Trade Secrets Act carries a 5-year limitations period.",
+        "keyStatutes": [
+          {
+            "citation": "765 ILCS 1060/2",
+            "rule": "Renders unenforceable any employment-agreement clause assigning inventions developed entirely on the employee's own time without employer resources that do not relate to the employer's business/R&D, and mandates written notice at the time the agreement is made (765 ILCS 1060/2(3))."
+          }
+        ],
+        "draftingTraps": [
+          "Do not delete or shorten Section 9's statutory carve-out notice for Illinois assignors—765 ILCS 1060/2(3) strictly requires written notification of the statutory exception.",
+          "Confirm Section 8's federal DTSA 18 U.S.C. § 1833(b) immunity notice remains intact to preserve federal exemplary damages and attorney's fees."
+        ]
+      },
+      "MN": {
+        "summary": "Minnesota Statutes § 181.78 voids employee invention assignments lacking the statutory carve-out and mandates written notification at signing, while Minn. Stat. § 181.988 voids any bundled non-compete.",
+        "keyStatutes": [
+          {
+            "citation": "Minn. Stat. § 181.78",
+            "rule": "Voids employment-agreement clauses assigning off-duty, self-resourced inventions unrelated to the employer's business/R&D and requires written statutory notice at the time the agreement is made (subd. 3)."
+          },
+          {
+            "citation": "Minn. Stat. § 181.988",
+            "rule": "Voids post-engagement non-compete covenants for employees and independent contractors."
+          }
+        ],
+        "draftingTraps": [
+          "Always preserve Section 9's written statutory notice referencing Minn. Stat. § 181.78 when executing IP assignments with Minnesota employees.",
+          "Never bundle a non-competition covenant into a Minnesota IP Assignment Agreement—keep confidentiality in Section 8 strictly tied to trade secrets and non-public Assigned Assets."
+        ]
+      },
+      "KS": {
+        "summary": "Kansas Statutes Annotated § 44-130 voids overbroad employee invention assignments and strictly mandates written statutory notice at the time the agreement is entered into.",
+        "keyStatutes": [
+          {
+            "citation": "Kan. Stat. Ann. § 44-130",
+            "rule": "Renders unenforceable any employment-agreement clause assigning an invention developed entirely on the employee's own time without employer equipment, supplies, facilities, or trade secrets (unless related to employer's business/R&D), and mandates written notice (§ 44-130(c))."
+          }
+        ],
+        "draftingTraps": [
+          "Retain Section 9's explicit written notice referencing K.S.A. § 44-130 whenever Assignor is a Kansas employee.",
+          "Complete Section 4's Excluded Background Technology schedule in detail so off-duty inventions are cleanly distinguished from Assigned Assets."
+        ]
+      }
+    },
+    "tpl-ip-software-license": {
+      "VA": {
+        "summary": "Virginia is one of only two states enacting UCITA (Va. Code Ann. § 59.1-501.1 et seq.); without Section 10's explicit UCITA opt-out, default UCITA warranties, transfer rules, and electronic-self-help restrictions automatically govern Virginia software licenses.",
+        "keyStatutes": [
+          {
+            "citation": "Va. Code Ann. § 59.1-501.1 et seq.",
+            "rule": "Virginia UCITA applies to computer information transactions (including commercial software licenses) unless the parties expressly opt out in writing under § 59.1-501.4."
+          },
+          {
+            "citation": "Va. Code Ann. § 59.1-508.16",
+            "rule": "Strictly prohibits or restricts electronic self-help (remote software disablement/kill switches) in UCITA-governed software licenses."
+          }
+        ],
+        "draftingTraps": [
+          "Never delete Section 10's explicit UCITA opt-out clause in Virginia-governed software licenses.",
+          "Note that Section 2(d)'s patent no-challenge clause may be unenforceable as to patents under federal patent policy (Lear, Inc. v. Adkins) even when trademark licensee estoppel applies."
+        ]
+      },
+      "MD": {
+        "summary": "Maryland is the second UCITA state (Md. Code Ann., Com. Law § 22-101 et seq.), making Section 10's explicit UCITA opt-out indispensable to avoid statutory default software warranties and electronic-self-help prohibitions.",
+        "keyStatutes": [
+          {
+            "citation": "Md. Code Ann., Com. Law § 22-101 et seq.",
+            "rule": "Maryland UCITA governs commercial software and computer-information licenses unless expressly excluded by written agreement (§ 22-104)."
+          },
+          {
+            "citation": "Md. Code Ann., Com. Law § 22-816",
+            "rule": "Prohibits electronic self-help remedies to disable licensed software upon breach if UCITA applies."
+          }
+        ],
+        "draftingTraps": [
+          "Retain Section 10's explicit UCITA opt-out for all Maryland-governed enterprise software licenses.",
+          "Ensure Section 8's warranty disclaimer remains conspicuous (ALL CAPS) and add an explicit 11 U.S.C. § 365(n) bankruptcy-protection clause if Licensee relies on mission-critical software."
+        ]
+      }
+    },
+    "tpl-website-terms-privacy": {
+      "CA": {
+        "summary": "California enforces CCPA/CPRA (Cal. Civ. Code § 1798.100 et seq.), CalOPPA (Cal. Bus. & Prof. Code §§ 22575–22579), and strict clickwrap assent rules under Berman v. Freedom Financial Network, LLC—invalidating passive browsewrap terms.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code § 1798.100 et seq.",
+            "rule": "CCPA/CPRA requires 12-month lookback data-category disclosures, Sensitive Personal Information ('Limit the Use') rights, authorized-agent procedures, and mandatory Global Privacy Control (GPC) recognition, enforced by the CPPA and AG."
+          },
+          {
+            "citation": "Cal. Bus. & Prof. Code §§ 22575–22579",
+            "rule": "CalOPPA requires any commercial website collecting California residents' PII to post a conspicuous privacy policy disclosing how it responds to browser 'Do Not Track' signals."
+          }
+        ],
+        "draftingTraps": [
+          "Under Berman v. Freedom Financial Network, LLC (30 F.4th 849 (9th Cir. 2022)), remove passive 'by browsing' reliance and deploy an affirmative clickwrap checkbox at account creation/checkout so Section 9's dispute-resolution terms are enforceable.",
+          "Add CCPA-specific Sensitive Personal Information disclosures, a 12-month collection/sharing table, and an authorized-agent request workflow to Section 5–6 if you meet CCPA thresholds."
+        ]
+      },
+      "VA": {
+        "summary": "Virginia's Consumer Data Protection Act (VCDPA, Va. Code Ann. § 59.1-575 et seq.) mandates opt-in consent for sensitive data, data protection assessments for targeted advertising, and a conspicuous consumer-appeal workflow.",
+        "keyStatutes": [
+          {
+            "citation": "Va. Code Ann. § 59.1-575 et seq.",
+            "rule": "VCDPA grants access, correction, deletion, portability, and targeted-advertising/sale opt-out rights, requires opt-in consent before processing sensitive data, and mandates an internal appeal process with AG contact instructions (§ 59.1-577(C))."
+          }
+        ],
+        "draftingTraps": [
+          "Ensure Section 6's appeal instructions clearly explain how a Virginia consumer can appeal a denied privacy request within a reasonable period and include a link to the Virginia Attorney General's complaint portal if the appeal is denied.",
+          "Obtain affirmative opt-in consent before collecting sensitive data (precise geolocation, biometrics, health, or data from known children under 13)."
+        ]
+      },
+      "CO": {
+        "summary": "The Colorado Privacy Act (Colo. Rev. Stat. § 6-1-1301 et seq.) and Attorney General rules impose strict Universal Opt-Out Mechanism (GPC) requirements, detailed dark-pattern prohibitions, and biological/neural data protections.",
+        "keyStatutes": [
+          {
+            "citation": "Colo. Rev. Stat. § 6-1-1301 et seq.",
+            "rule": "Colorado Privacy Act (CPA) mandates honoring browser-based Universal Opt-Out Mechanisms (GPC), bars dark patterns in consent banners, requires opt-in for sensitive/biological/neural data, and mandates a 45-day response and appeal workflow."
+          }
+        ],
+        "draftingTraps": [
+          "Verify that your website's cookie/SDK layer technically detects and honors the GPC browser signal—merely stating GPC compliance in Section 6 without technical enforcement violates both CPA and FTC Section 5.",
+          "Do not use manipulative 'dark pattern' consent banners (e.g., hiding 'Reject All' behind multiple clicks), which void consent under CPA regulations."
+        ]
+      },
+      "TX": {
+        "summary": "The Texas Data Privacy and Security Act (Tex. Bus. & Com. Code § 541.001 et seq.) applies to all non-small businesses with NO consumer-count floor, mandates verbatim bold-text sale notices for sensitive/biometric data, and enforces GPC signals alongside CUBI (§ 503.001).",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Bus. & Com. Code § 541.001 et seq.",
+            "rule": "TDPSA applies to non-small businesses (per SBA standards) operating in Texas regardless of data volume, mandates GPC recognition, and requires verbatim statutory notices ('NOTICE: We may sell your sensitive/biometric personal data') when applicable (§ 541.102)."
+          },
+          {
+            "citation": "Tex. Bus. & Com. Code § 503.001",
+            "rule": "CUBI requires informed consent before capturing commercial biometric identifiers (voiceprints, face geometry) and carries up to $25,000 per-violation AG penalties."
+          }
+        ],
+        "draftingTraps": [
+          "Do not assume low Texas web traffic exempts you from TDPSA: if your business exceeds SBA small-business size standards, TDPSA applies immediately.",
+          "If your site sells sensitive or biometric data, include the exact verbatim statutory notice language mandated by Tex. Bus. & Com. Code § 541.102."
+        ]
+      },
+      "WA": {
+        "summary": "Washington's My Health My Data Act (MHMDA, RCW 19.373.001 et seq.) is one of the highest-risk U.S. website privacy laws—requiring a separate Consumer Health Data Privacy Policy link, affirmative opt-in consent, and carrying a private right of action via the Washington CPA.",
+        "keyStatutes": [
+          {
+            "citation": "RCW 19.373.001 et seq.",
+            "rule": "MHMDA applies to any entity collecting broadly defined 'consumer health data' (including wellness, fitness, reproductive, or location-inferred health information) from Washington residents or persons whose data is processed in Washington, requiring a separate Consumer Health Data Privacy Policy and enforceable via private CPA class actions (RCW 19.86)."
+          },
+          {
+            "citation": "RCW 19.375.010 et seq.",
+            "rule": "Requires notice and consent before commercially enrolling biometric identifiers in a database."
+          }
+        ],
+        "draftingTraps": [
+          "NEVER bury Washington MHMDA disclosures inside Section 5–6 of a general Privacy Policy: MHMDA requires a distinct, standalone 'Consumer Health Data Privacy Policy' link on the website homepage if any health-related or wellness data is collected.",
+          "Because MHMDA is enforceable via a private right of action under RCW 19.86, audit third-party ad pixels (Meta/Google) on health, wellness, or symptom-related pages to prevent unauthorized sharing."
+        ]
+      }
+    }
+  }
+}

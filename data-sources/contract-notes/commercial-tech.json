@@ -8,7 +8,11 @@
     "tpl-saas-terms",
     "tpl-dpa-privacy-addendum",
     "tpl-equipment-lease",
-    "tpl-sale-of-goods-ucc"
+    "tpl-sale-of-goods-ucc",
+    "tpl-general-settlement-release",
+    "tpl-ucc9-security-agreement",
+    "tpl-reseller-distribution",
+    "tpl-event-services-contract"
   ],
   "states": {
     "AL": {
@@ -2029,6 +2033,366 @@
         "draftingTraps": [
           "Under Abry Partners, Section 7.3's fraud carve-out is mandatory for intentional intra-contractual fraud; pair it with an explicit anti-reliance clause in Section 9 to foreclose extra-contractual fraud claims.",
           "Add an explicit exclusive-venue clause and conflict-of-laws exclusion to Section 9 of tpl-msa, and either add or remove the mismatched auto_renewal/jury_waiver hooks."
+        ]
+      }
+    },
+    "tpl-general-settlement-release": {
+      "CA": {
+        "summary": "California requires an express, knowing waiver of Cal. Civ. Code § 1542 to release unknown claims, invalidates pre-dispute jury waivers under Grafton Partners, restricts confidentiality clauses covering unlawful harassment or discrimination under CCP § 1001, and offers summary settlement enforcement only if parties expressly stipulate to court-retained jurisdiction under CCP § 664.6 prior to dismissal.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code § 1542",
+            "rule": "Provides that a general release does not extend to claims the creditor or releasing party does not know or suspect to exist at execution that would have materially affected the settlement, unless expressly and knowingly waived."
+          },
+          {
+            "citation": "Cal. Code Civ. Proc. § 664.6",
+            "rule": "Allows a court to retain jurisdiction to enforce a written settlement agreement via motion after dismissal ONLY if the parties expressly request retained jurisdiction in a signed writing or on the record before dismissal."
+          },
+          {
+            "citation": "Cal. Code Civ. Proc. § 1001",
+            "rule": "Prohibits settlement provisions that prevent disclosure of factual information related to claims of sexual assault, sexual harassment, or workplace harassment/discrimination (with limited claimant-identity redaction exceptions)."
+          }
+        ],
+        "draftingTraps": [
+          "Section 11's pre-dispute jury trial waiver is unenforceable in California courts under Grafton Partners; substitute binding arbitration or judicial reference (Cal. Code Civ. Proc. § 638) if a non-jury enforcement forum is desired.",
+          "If settlement payments are made in installments while a California lawsuit is pending, add an express Cal. Code Civ. Proc. § 664.6 stipulation before filing Section 6's dismissal with prejudice so the court retains summary enforcement jurisdiction."
+        ]
+      },
+      "MT": {
+        "summary": "Montana codifies a California-style statutory shield against releasing unknown claims under Mont. Code Ann. § 28-1-1602, requiring an explicit, knowing waiver to discharge unsuspected claims that would have materially affected the settlement.",
+        "keyStatutes": [
+          {
+            "citation": "Mont. Code Ann. § 28-1-1602",
+            "rule": "A general release does not extend to claims which the creditor does not know or suspect to exist in the creditor's favor at the time of executing the release, which, if known, must have materially affected the settlement with the debtor."
+          }
+        ],
+        "draftingTraps": [
+          "When Montana law governs tpl-general-settlement-release, quote the exact text of Mont. Code Ann. § 28-1-1602 alongside Section 4's waiver (rather than quoting only California § 1542) to demonstrate clear, informed relinquishment of unknown claims.",
+          "Verify that any mutual fee-shifting or default remedy complies with Montana's reciprocal attorney-fee statute (Mont. Code Ann. § 28-3-704)."
+        ]
+      },
+      "ND": {
+        "summary": "North Dakota protects releasing parties from inadvertently discharging unknown material claims under N.D. Cent. Code § 9-13-02, requiring unambiguous statutory waiver language to achieve a complete general release.",
+        "keyStatutes": [
+          {
+            "citation": "N.D. Cent. Code § 9-13-02",
+            "rule": "Provides that a general release does not extend to claims the creditor does not know or suspect to exist at execution which, if known, must have materially affected the settlement with the debtor."
+          }
+        ],
+        "draftingTraps": [
+          "Quote N.D. Cent. Code § 9-13-02 verbatim in Section 4 when North Dakota law governs so the releasor's intent to assume the risk of unknown claims is unmistakable.",
+          "Ensure Section 3's carved-out obligations clearly distinguish any ongoing commercial contracts or warranty obligations not intended to be swept into the release."
+        ]
+      },
+      "SD": {
+        "summary": "South Dakota mirrors the Field Code unknown-claims protection under S.D. Codified Laws § 20-7-11, preventing standard general-release boilerplate from extinguishing unsuspected material claims absent an explicit, informed waiver.",
+        "keyStatutes": [
+          {
+            "citation": "S.D. Codified Laws § 20-7-11",
+            "rule": "Specifies that a general release does not extend to claims which the creditor does not know or suspect to exist in the creditor's favor at execution which, if known, must have materially affected the settlement with the debtor."
+          }
+        ],
+        "draftingTraps": [
+          "Include the verbatim text of S.D. Codified Laws § 20-7-11 in Section 4 for South Dakota settlements and verify that both parties acknowledge the opportunity to review the waiver with counsel.",
+          "Avoid burying the statutory waiver inside dense general-release prose; keep Section 4 visually distinct to defeat claims of surprise or lack of informed consent."
+        ]
+      },
+      "NY": {
+        "summary": "New York enforces written releases even without traditional consideration (N.Y. Gen. Oblig. Law § 15-303), imposes a strict 21-day payment clock for settled pending actions (CPLR § 5003-a), and strictly restricts nondisclosure and liquidated-damages clauses in discrimination, harassment, or retaliation settlements (GOL § 5-336 and CPLR § 5003-b).",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 15-303",
+            "rule": "A written instrument purporting to be a total or partial release of any claim, debt, or obligation is not invalid because of the absence of consideration or a seal."
+          },
+          {
+            "citation": "N.Y. CPLR § 5003-a",
+            "rule": "Requires a settling defendant in a pending action to pay all sums due within 21 days of tender of an executed release and stipulation of discontinuance, or face entry of judgment with statutory costs and interest."
+          },
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 5-336 & CPLR § 5003-b",
+            "rule": "Bars nondisclosure of underlying facts in discrimination, harassment, or retaliation settlements unless it is the complainant's documented preference (with 21-day review and 7-day revocation periods), and voids liquidated-damages or consideration-forfeiture penalties for NDA breaches."
+          }
+        ],
+        "draftingTraps": [
+          "Align Section 2's payment schedule with CPLR § 5003-a's 21-day prompt-payment deadline whenever settling a pending New York court action to avoid automatic judgment and statutory interest.",
+          "If the underlying dispute involves any workplace discrimination, harassment, or retaliation facts, do NOT rely on Section 7's standard confidentiality clause—execute a separate GOL § 5-336 complainant-preference addendum with no NDA liquidated-damages or clawback penalty."
+        ]
+      }
+    },
+    "tpl-ucc9-security-agreement": {
+      "LA": {
+        "summary": "Louisiana enacted a heavily non-uniform UCC Chapter 9 (La. R.S. 10:9-101 et seq.): UCC-1 financing statements are filed with any parish Clerk of Court rather than directly with the Secretary of State, and non-judicial self-help repossession is strictly prohibited outside narrow statutory exceptions such as the Additional Default Remedies Act.",
+        "keyStatutes": [
+          {
+            "citation": "La. R.S. 10:9-501(a)(4)",
+            "rule": "Directs that UCC-1 financing statements (including fixture filings) be filed with the Clerk of Court of any Louisiana parish, which transmits the record to the Secretary of State's statewide master index."
+          },
+          {
+            "citation": "La. R.S. 10:9-609",
+            "rule": "Prohibits non-judicial self-help repossession unless the debtor surrenders or abandons the collateral, consents after default, or another Louisiana statute expressly authorizes repossession."
+          },
+          {
+            "citation": "La. R.S. 6:965 to 6:967 (Additional Default Remedies Act)",
+            "rule": "Permits qualified lenders/dealers to repossess motor vehicles without judicial process only after mandatory pre-repossession statutory notice (§ 6:966) and filing a Notice of Repossession within 3 days (§ 6:966.1)."
+          }
+        ],
+        "draftingTraps": [
+          "Amend Section 4 of tpl-ucc9-security-agreement for Louisiana debtors: file UCC-1s with a Louisiana parish Clerk of Court (not directly with the Secretary of State), and perfect titled vehicles through the Office of Motor Vehicles.",
+          "Do not rely on Section 7.2's standard UCC § 9-609 self-help repossession clause for Louisiana equipment or inventory—plan for judicial executory or ordinary process unless the debtor consents post-default or ADRA strictly applies to a motor vehicle."
+        ]
+      },
+      "DE": {
+        "summary": "Delaware is the nation's primary UCC-1 central filing hub because under 6 Del. C. § 9-307(e) every Delaware corporation, LLC, or LP is located in Delaware regardless of where its physical collateral sits, and the Delaware Division of Corporations mandates electronic UCC filings.",
+        "keyStatutes": [
+          {
+            "citation": "6 Del. C. § 9-307(e) & § 9-501(a)(2)",
+            "rule": "Locates any Delaware-organized registered entity in Delaware for perfection purposes and designates the Delaware Secretary of State (Division of Corporations) as the central UCC-1 filing office (county recorders apply only to real-estate fixture/as-extracted filings)."
+          },
+          {
+            "citation": "6 Del. C. § 9-503(a)(1), (4)",
+            "rule": "Requires a registered organization's exact name from its most recent Delaware public organic record (Certificate of Incorporation/Formation) and adopts Alternative A ('only if' unexpired driver's license/ID) for individual debtors."
+          }
+        ],
+        "draftingTraps": [
+          "Verify the Debtor's exact punctuation and entity suffix against a certified Delaware Certificate of Formation/Incorporation before filing—even minor name discrepancies can render a Delaware UCC-1 seriously misleading under 6 Del. C. § 9-506.",
+          "Delaware does not accept standalone direct-mail paper UCC-1s; submit filings electronically via Delaware's e-UCC portal or an Authorized UCC Filer."
+        ]
+      },
+      "CA": {
+        "summary": "California codifies UCC Article 9 in Division 9 of the California Commercial Code (Cal. Com. Code § 9101 et seq.), enforces Alternative A's strict 'only if' driver's-license rule for individual debtor names, voids Section 9's pre-dispute jury waiver, and imposes strict constitutional usury limits on non-exempt lenders.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Com. Code § 9503(a)(4)",
+            "rule": "Adopts Alternative A ('only if'): for an individual debtor holding an unexpired California driver's license or DMV ID card, a UCC-1 is sufficient ONLY if it lists the exact name shown on that license or ID."
+          },
+          {
+            "citation": "Cal. Com. Code §§ 9108(c), 9610 & 9614",
+            "rule": "Bars supergeneric 'all assets' descriptions in security agreements, requires commercially reasonable disposition, and imposes strict mandatory consumer-goods notice disclosures."
+          },
+          {
+            "citation": "Cal. Const. art. XV, § 1",
+            "rule": "Caps non-exempt commercial/personal loan interest (generally 10% per annum for personal/consumer loans, or the greater of 10% or 5% over the Federal Reserve discount rate for non-consumer loans) unless the lender qualifies for a statutory exemption (e.g., licensed CFL lender or bank)."
+          }
+        ],
+        "draftingTraps": [
+          "Section 9's pre-dispute jury trial waiver is void in California courts under Grafton Partners; substitute arbitration or judicial reference (Cal. Code Civ. Proc. § 638) if needed.",
+          "Before funding a secured loan to a California individual, obtain a copy of their unexpired California driver's license/ID to satisfy Cal. Com. Code § 9503(a)(4) and verify whether the lender is exempt from California's constitutional usury ceiling."
+        ]
+      },
+      "TX": {
+        "summary": "Texas governs secured transactions under Tex. Bus. & Com. Code Ch. 9 (central filing with the Texas Secretary of State and Alternative A individual debtor-name rules), while Texas Finance Code Chs. 302–306 impose strict commercial usury ceilings calculated using the actuarial method.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Bus. & Com. Code §§ 9.501 & 9.503(a)(4)",
+            "rule": "Designates the Texas Secretary of State for central UCC-1 filings and mandates Alternative A ('only if' unexpired Texas driver's license or personal ID certificate) for individual debtor names."
+          },
+          {
+            "citation": "Tex. Fin. Code §§ 303.009 & 306.004",
+            "rule": "Establishes floating rate ceilings for commercial loans (18% floor scaling up to 28% based on Treasury auction rates) and requires usury testing under the actuarial method on declining principal balances."
+          }
+        ],
+        "draftingTraps": [
+          "Retain Section 9's usury savings clause and test all points, origination fees, and default interest on Texas secured loans using the actuarial method under Tex. Fin. Code § 306.004 to avoid severe Texas usury penalties (Tex. Fin. Code § 305.001).",
+          "For Texas motor vehicles not held as inventory, perfect the lien on the Texas Certificate of Title through TxDMV rather than via a UCC-1 filing."
+        ]
+      },
+      "NY": {
+        "summary": "New York UCC Article 9 (N.Y. U.C.C. § 9-101 et seq.) centralizes filings at the New York Department of State, while New York's layered usury statutes create sharp civil (16%) and criminal (25%) interest-rate cliffs depending on borrower entity status and loan principal.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. U.C.C. §§ 9-501 & 9-503(a)(4)",
+            "rule": "Designates the New York Department of State for central UCC-1 filings and enforces Alternative A ('only if' unexpired NY driver's license or non-driver ID) for individual debtors."
+          },
+          {
+            "citation": "N.Y. Gen. Oblig. Law §§ 5-501, 5-521 & N.Y. Penal Law § 190.40",
+            "rule": "Sets a 16% civil usury cap (exempt for loans ≥ $250,000 or corporate/LLC borrowers under § 5-521) and a 25% criminal usury cap (exempt only for loans ≥ $2,500,000); corporations may still assert criminal usury as a defense below $2.5M."
+          }
+        ],
+        "draftingTraps": [
+          "Do not assume a corporate or LLC debtor eliminates New York usury risk: under GOL § 5-521 and Penal Law § 190.40, any secured loan under $2,500,000 with effective interest (including fees/default rates) exceeding 25% can be voided as criminally usurious.",
+          "Include an explicit New York choice-of-law and forum clause under N.Y. Gen. Oblig. Law §§ 5-1401/5-1402 for commercial secured financings ≥ $250,000 ($1M for forum)."
+        ]
+      }
+    },
+    "tpl-reseller-distribution": {
+      "CA": {
+        "summary": "California enforces both pre-sale franchise registration (CFIL, Cal. Corp. Code § 31000 et seq.) and post-sale termination/good-cause protections (CFRA, Cal. Bus. & Prof. Code § 20000 et seq.), alongside aggressive Cartwright Act scrutiny of resale price maintenance and Grafton Partners' ban on pre-dispute jury waivers.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Corp. Code § 31000 et seq. (CFIL)",
+            "rule": "California Franchise Investment Law requires pre-sale registration and FDD disclosure whenever a channel deal combines a trademark license, a prescribed marketing plan, and a direct or indirect franchise fee (> bona fide wholesale goods)."
+          },
+          {
+            "citation": "Cal. Bus. & Prof. Code § 20000 et seq. (CFRA)",
+            "rule": "California Franchise Relations Act prohibits termination or non-renewal of covered franchises without good cause and statutory cure notice (e.g., 60 days under § 20020) and voids out-of-state forum waivers (§ 20040.5)."
+          },
+          {
+            "citation": "Cal. Bus. & Prof. Code § 16720 et seq. (Cartwright Act)",
+            "rule": "Treats vertical minimum resale price maintenance agreements strictly under California antitrust law despite federal rule-of-reason treatment."
+          }
+        ],
+        "draftingTraps": [
+          "Strictly maintain Section 2's independent resale price autonomy and Section 4's zero-fee bona fide wholesale structure—charging mandatory onboarding, training, or marketing-fund fees to a California reseller can trigger CFIL rescission and statutory penalties.",
+          "Remove Section 9's pre-dispute jury waiver (void under Grafton Partners) and carve out fraud and statutory violations from Section 8's liability cap under Cal. Civ. Code § 1668."
+        ]
+      },
+      "WI": {
+        "summary": "The Wisconsin Fair Dealership Law (Wis. Stat. Ch. 135) is the broadest state dealership-protection statute in the U.S.: if a reseller shares a 'community of interest' with a supplier, Ch. 135 overrides at-will termination, non-renewal, and out-of-state choice-of-law clauses—requiring good cause, 90 days' written notice, and a 60-day cure period.",
+        "keyStatutes": [
+          {
+            "citation": "Wis. Stat. §§ 135.02, 135.03 & 135.04 (WFDL)",
+            "rule": "Prohibits terminating, canceling, failing to renew, or substantially changing the competitive circumstances of a 'dealership' without good cause, at least 90 days' prior written notice, and a 60-day opportunity to cure."
+          },
+          {
+            "citation": "Wis. Stat. § 135.025(3)",
+            "rule": "Declares void any contractual waiver or out-of-state choice-of-law clause purporting to vary the effect of Chapter 135."
+          },
+          {
+            "citation": "Wis. Stat. § 134.49",
+            "rule": "Regulates B2B automatic-renewal contracts, requiring prescribed written disclosures with separate customer initials/signature at signing and 15–60 day written reminders."
+          }
+        ],
+        "draftingTraps": [
+          "Section 5's default 60-day convenience termination and 30-day cure period directly conflict with Wis. Stat. § 135.04 (90-day notice / 60-day cure) if a Wisconsin distributor derives substantial revenue or makes brand-specific investments creating a 'community of interest.'",
+          "If using an evergreen auto-renewal in Section 5 with a Wisconsin business partner, add the separate Wis. Stat. § 134.49 disclosure and initials block."
+        ]
+      },
+      "NJ": {
+        "summary": "The New Jersey Franchise Practices Act (N.J.S.A. 56:10-1 et seq.) protects New Jersey distributors and resellers—even without an upfront franchise fee—whenever they hold a trademark license, maintain a New Jersey place of business, exceed $35,000 in annual covered sales, and derive >20% of gross sales from the supplier.",
+        "keyStatutes": [
+          {
+            "citation": "N.J.S.A. 56:10-3 & 56:10-4 (NJFPA)",
+            "rule": "Applies to any trademark-licensed distribution relationship with a 'community of interest' where the partner maintains a New Jersey place of business, annual sales between the parties exceed $35,000, and >20% of the partner's gross sales come from the relationship."
+          },
+          {
+            "citation": "N.J.S.A. 56:10-5",
+            "rule": "Bars termination, cancellation, or failure to renew a covered relationship without 'good cause' (substantial failure to comply) and at least 60 days' advance written notice detailing all reasons."
+          }
+        ],
+        "draftingTraps": [
+          "Do not assume Section 4's 'no franchise fee' disclaimer insulates a New Jersey distributor from the NJFPA—unlike federal law, N.J.S.A. 56:10-3 does NOT require a franchise fee to trigger statutory good-cause termination protection.",
+          "Monitor whether a New Jersey partner's sales of Supplier Products approach 20% of its total gross sales; once crossed (with >$35,000 volume and a NJ place of business), Section 5's termination-without-cause clause becomes unenforceable."
+        ]
+      },
+      "NY": {
+        "summary": "New York's Franchise Sales Act (N.Y. Gen. Bus. Law § 680 et seq.) uses a uniquely broad two-element franchise test (franchise fee plus EITHER a trademark license OR a marketing plan), while N.Y. Gen. Bus. Law § 369-a renders minimum resale price maintenance provisions unenforceable.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Bus. Law §§ 681(3) & 683",
+            "rule": "Defines a franchise as a franchise fee combined with EITHER a prescribed marketing plan OR a substantially associated trademark—requiring pre-sale registration with the NY Attorney General unless an exemption applies."
+          },
+          {
+            "citation": "N.Y. Gen. Bus. Law § 369-a",
+            "rule": "Declares any contract provision restraining a buyer from reselling a commodity below a price stipulated by the vendor or producer unenforceable and not actionable at law."
+          }
+        ],
+        "draftingTraps": [
+          "Because Section 3 grants a trademark license, ANY hidden or indirect fee charged to a New York reseller (e.g., mandatory training, portal access, or excess inventory minimums) triggers NY Franchise Sales Act registration under GBL § 681(3) even without a prescribed marketing plan.",
+          "Retain Section 2's strict resale-price independence to avoid unenforceable RPM terms under GBL § 369-a, and comply with N.Y. Gen. Oblig. Law § 5-903 if the agreement includes auto-renewing B2B maintenance/service obligations."
+        ]
+      },
+      "IL": {
+        "summary": "The Illinois Franchise Disclosure Act of 1987 (815 ILCS 705/1 et seq.) combines strict pre-sale registration with mandatory 'good cause' termination protections and an explicit anti-waiver clause that overrides out-of-state choice-of-law and venue provisions.",
+        "keyStatutes": [
+          {
+            "citation": "815 ILCS 705/3 & 705/19",
+            "rule": "Requires registration for covered franchises (marketing plan + trademark + >$500 franchise fee) and prohibits terminating a franchise prior to expiration without 'good cause' and a reasonable opportunity to cure (generally 30 days)."
+          },
+          {
+            "citation": "815 ILCS 705/4 & 705/41",
+            "rule": "Voids any provision designating an out-of-state litigation forum for Illinois franchisees (§ 705/4) and invalidates any contractual waiver of Act compliance (§ 705/41)."
+          }
+        ],
+        "draftingTraps": [
+          "Keep all payments from Illinois resellers strictly limited to bona fide wholesale prices for reasonable inventory quantities—indirect fees exceeding $500 trigger 815 ILCS 705/3 registration and § 705/19 good-cause termination limits.",
+          "Note that Illinois's 10-year written-contract statute of limitations (735 ILCS 5/13-206) governs non-UCC distribution covenants, whereas UCC Article 2 goods orders carry a 4-year period (810 ILCS 5/2-725)."
+        ]
+      },
+      "WA": {
+        "summary": "Washington's Franchise Investment Protection Act (RCW Ch. 19.100) imposes pre-sale registration, a statutory franchisee 'Bill of Rights' requiring good faith and good cause for termination (RCW 19.100.180), and strict anti-waiver rules (RCW 19.100.220).",
+        "keyStatutes": [
+          {
+            "citation": "RCW §§ 19.100.010 & 19.100.180",
+            "rule": "Defines covered franchises (marketing plan + trademark + franchise fee) and mandates good faith, fair dealing, non-discriminatory pricing, and 'good cause' with cure notice before termination."
+          },
+          {
+            "citation": "RCW § 19.100.220",
+            "rule": "Voids any contractual stipulation purporting to waive compliance with FIPA or its statutory protections."
+          }
+        ],
+        "draftingTraps": [
+          "Ensure Washington channel partners pay zero upfront, territory, marketing, or mandatory-training fees so Section 4's anti-franchise structure holds up under RCW 19.100.010.",
+          "Keep Section 6's inventory buyback/wind-down terms fair and transparent, as RCW 19.100.180(2)(i) requires fair-market inventory repurchase upon non-renewal or termination of covered relationships."
+        ]
+      }
+    },
+    "tpl-event-services-contract": {
+      "CA": {
+        "summary": "California event vendor contracts face three strict consumer rules: liquidated damages in personal/consumer contracts are presumptively VOID under Cal. Civ. Code § 1671(c)–(d), SB 478 (Cal. Civ. Code § 1770(a)(29)) bans hidden mandatory 'drip' fees, and Cal. Civ. Code § 3344 requires prior affirmative consent before using any identifiable person's likeness in commercial marketing.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code § 1671(b)–(d)",
+            "rule": "While commercial liquidated damages are presumptively valid (§ 1671(b)), liquidated damages in consumer/personal event contracts are VOID unless it is impracticable or extremely difficult to fix actual damage and the fee is a reasonable pre-estimate."
+          },
+          {
+            "citation": "Cal. Civ. Code § 1770(a)(29) (SB 478 Honest Pricing Law)",
+            "rule": "Prohibits advertising, displaying, or quoting a consumer price that excludes mandatory fees or charges (only government taxes and actual shipping may be excluded)."
+          },
+          {
+            "citation": "Cal. Civ. Code § 3344",
+            "rule": "Imposes statutory damages ($750 minimum or actual damages plus profits and attorney's fees) for knowingly using any person's name, photograph, or likeness in advertising or solicitation without prior consent (and parental consent for minors)."
+          }
+        ],
+        "draftingTraps": [
+          "Fold all mandatory setup, travel, assistant, or service charges directly into Section 2's Total Fee upfront to comply with SB 478 (Cal. Civ. Code § 1770(a)(29)), and retain Section 3's rebooking-credit clause to defend cancellation fees under § 1671(d).",
+          "Replace Section 6's passive 'privacy opt-out' placeholder for guests/minors with affirmative written consent (and parental releases for minors) before displaying identifiable faces in commercial ads under Cal. Civ. Code § 3344, and carve out fraud/statutory violations from Section 7's liability cap under Cal. Civ. Code § 1668."
+        ]
+      },
+      "NY": {
+        "summary": "New York scrutinizes event cancellation clauses to ensure they are reasonable estimates of loss rather than unenforceable penalties, requires affirmative written consent under N.Y. Civ. Rights Law §§ 50–51 for commercial portfolio/advertising use of identifiable photographs, and polices deceptive pricing or refund terms under N.Y. Gen. Bus. Law § 349.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Civ. Rights Law §§ 50 & 51",
+            "rule": "Prohibits using any living person's name, portrait, picture, or voice for advertising or trade purposes without first obtaining their written consent (or parent/guardian written consent for minors), authorizing injunctive relief and exemplary damages."
+          },
+          {
+            "citation": "N.Y. Gen. Bus. Law § 349",
+            "rule": "Prohibits deceptive acts or practices in the conduct of any business or furnishing of any service in New York, with private enforcement, statutory damages, and discretionary attorney's fees."
+          }
+        ],
+        "draftingTraps": [
+          "Under New York law (Truck Rent-A-Center), retaining 100% of a fee without regard to timing or rebooking risks invalidation as a penalty—keep Section 3's graduated schedule and good-faith rebooking credit intact.",
+          "Section 6's client-signed 'opt-out' cannot bind third-party wedding or corporate guests under N.Y. Civ. Rights Law § 51; obtain affirmative written model releases before using identifiable guest images in paid advertising, and carve out gross negligence from Section 7's liability cap (Sommer v. Federal Signal Corp.)."
+        ]
+      },
+      "TX": {
+        "summary": "Texas event contracts are policed by the Texas Deceptive Trade Practices-Consumer Protection Act (DTPA, Tex. Bus. & Com. Code § 17.46 et seq.), which restricts consumer liability waivers and authorizes treble damages for knowing misrepresentations, alongside strict penalty scrutiny for disproportionate cancellation fees.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Bus. & Com. Code §§ 17.42, 17.46 & 17.50 (DTPA)",
+            "rule": "Prohibits false, misleading, or deceptive acts in consumer services (up to treble economic damages for knowing violations) and voids consumer DTPA waivers unless executed with independent counsel and conspicuous statutory language."
+          }
+        ],
+        "draftingTraps": [
+          "Under Texas liquidated-damages law (Atrium Medical Center), a cancellation fee that is disproportionate to actual anticipated loss—especially if the vendor successfully rebooks the date—is an unenforceable penalty; retain Section 3's graduated tiers and rebooking offset.",
+          "Do not rely on Section 7's liability cap to bar statutory DTPA claims by consumer event clients in Texas; clearly disclose all overtime rates, staffing details, and deliverable timelines upfront in Sections 1 and 5."
+        ]
+      },
+      "FL": {
+        "summary": "Florida regulates consumer event services through FDUTPA (Fla. Stat. § 501.201 et seq.), requires express consent before using any person's likeness in commercial advertising under Fla. Stat. § 540.08, and invalidates liquidated-damages clauses that operate as penalties or give the vendor an option to sue for actual damages instead.",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. §§ 501.204 & 501.2105 (FDUTPA)",
+            "rule": "Declares unfair or deceptive acts in trade or commerce unlawful and allows prevailing parties in consumer disputes to recover actual damages and discretionary attorney's fees."
+          },
+          {
+            "citation": "Fla. Stat. § 540.08",
+            "rule": "Prohibits publishing or publicly using any natural person's name, portrait, photograph, or likeness for trade, commercial, or advertising purposes without express written or oral consent, authorizing injunctions, reasonable royalties, and punitive damages."
+          }
+        ],
+        "draftingTraps": [
+          "Under Florida liquidated-damages precedent (Lefemine v. Baron), never draft a cancellation clause that lets the vendor choose between keeping the deposit OR suing for higher actual damages—that option invalidates the liquidated-damages clause as a penalty; keep Section 3's exclusive graduated schedule and rebooking credit.",
+          "Obtain express written consent before featuring identifiable clients or event guests in commercial ads under Fla. Stat. § 540.08, and ensure all pricing and refund terms are transparent under FDUTPA."
         ]
       }
     }

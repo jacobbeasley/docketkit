@@ -1,0 +1,554 @@
+[
+  {
+    "id": "tpl-ip-assignment",
+    "kind": "template",
+    "audience": "both",
+    "title": "Standalone Intellectual Property Assignment Agreement",
+    "category": "ip_media",
+    "aliases": [
+      "IP Assignment Agreement",
+      "Founder Intellectual Property Assignment",
+      "Patent, Copyright & Software Code Assignment",
+      "Pre-Incorporation IP Transfer Agreement",
+      "Standalone Technology Assignment"
+    ],
+    "summary": "Clean-room standalone agreement transferring ownership of patents, copyrights (compliant with 17 U.S.C. § 204(a)), trademarks, trade secrets, and software code from an individual or entity to a company or buyer. Includes a Background IP exclusion schedule, moral rights (VARA) waiver, further assurances and limited power of attorney for USPTO/Copyright Office recordation, federal DTSA 18 U.S.C. § 1833(b) immunity notice, and state employee invention carve-out notice.",
+    "stateClauseHooks": [
+      "governing_law",
+      "ip_publicity_privacy"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not strictly required for validity under federal copyright law (17 U.S.C. § 204(a)), but notarizing Assignor's signature is strongly recommended if the assignment will be recorded with the USPTO for patents or trademarks, as a notary acknowledgment serves as prima facie evidence of execution under 35 U.S.C. § 261.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date this Intellectual Property Assignment Agreement takes effect."
+      },
+      {
+        "key": "assignor_name",
+        "label": "Assignor Full Legal Name",
+        "placeholder": "Alex Rivera",
+        "required": true,
+        "helpText": "Full legal name of the individual founder, contractor, or entity transferring the IP."
+      },
+      {
+        "key": "assignor_address",
+        "label": "Assignor Mailing Address",
+        "placeholder": "742 Evergreen Terrace, Suite 2B, Seattle, WA 98101",
+        "required": true,
+        "helpText": "Official notice address for the Assignor."
+      },
+      {
+        "key": "assignee_name",
+        "label": "Assignee Full Legal Name",
+        "placeholder": "Northstar Robotics, Inc., a Delaware corporation",
+        "required": true,
+        "helpText": "Full legal name (and entity type, if applicable) of the party receiving ownership of the IP."
+      },
+      {
+        "key": "assignee_address",
+        "label": "Assignee Mailing Address",
+        "placeholder": "1200 First Avenue, Suite 500, Seattle, WA 98101",
+        "required": true,
+        "helpText": "Official notice address for the Assignee."
+      },
+      {
+        "key": "assigned_ip_description",
+        "label": "Description of Assigned IP",
+        "placeholder": "All source code, object code, algorithms, UI designs, domain names (northstarrobotics.io), trademarks, patent applications, and documentation created for the Northstar Navigation Platform prior to the Effective Date",
+        "required": true,
+        "helpText": "Specific description of the software, patents, copyrights, trademarks, domains, and trade secrets being transferred."
+      },
+      {
+        "key": "consideration_terms",
+        "label": "Consideration / Purchase Price",
+        "placeholder": "Issuance of 4,000,000 shares of Common Stock pursuant to the Founder Stock Purchase Agreement (or $10,000.00 paid upon execution)",
+        "required": true,
+        "helpText": "Cash payment, equity issuance, or other valuable consideration supporting the assignment."
+      },
+      {
+        "key": "background_ip_schedule",
+        "label": "Excluded Background IP Schedule",
+        "placeholder": "None (or list specific prior open-source libraries, patents, or tools excluded from assignment)",
+        "required": true,
+        "helpText": "List any pre-existing inventions, libraries, or works owned by Assignor that are expressly excluded from this transfer."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Washington",
+        "required": true,
+        "helpText": "State whose laws govern this Agreement (and whose employee invention carve-out statutes may apply)."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under 17 U.S.C. § 204(a), a transfer of copyright ownership (other than by operation of law) is invalid unless set forth in a signed writing using present-tense assignment language ('hereby assigns').",
+      "At least ten states—including California (Cal. Lab. Code §§ 2870–2872), Washington (RCW 49.44.140), Illinois (765 ILCS 1060/2), Minnesota (Minn. Stat. § 181.78), and Kansas (Kan. Stat. Ann. § 44-130)—restrict employee invention assignment agreements and require written statutory carve-out notices.",
+      "To preserve eligibility for exemplary damages and attorney's fees in federal trade secret litigation against an individual contractor or employee, the federal Defend Trade Secrets Act (18 U.S.C. § 1833(b)) requires inclusion of the whistleblower immunity notice."
+    ],
+    "templateMarkdown": "# STANDALONE INTELLECTUAL PROPERTY ASSIGNMENT AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Intellectual property transfers—particularly patent, trademark, and pre-incorporation software assignments—carry tax, securities, and federal recordation consequences. Have qualified IP counsel in **{{governing_state}}** review this instrument prior to execution.\n\n## 1. Parties & Purpose\nThis Standalone Intellectual Property Assignment Agreement (the \"**Agreement**\") is entered into as of **{{effective_date}}** (the \"**Effective Date**\") by and between:\n\n- **Assignor:** {{assignor_name}}, with an address at {{assignor_address}} (\"**Assignor**\"); and\n- **Assignee:** {{assignee_name}}, with an address at {{assignee_address}} (\"**Assignee**\").\n\nAssignor desires to irrevocably transfer and assign to Assignee all right, title, and interest in and to the intellectual property described in Section 2 (collectively, the \"**Assigned Assets**\"), and Assignee desires to accept such assignment on the terms set forth below.\n\n## 2. Irrevocable Assignment of Intellectual Property\nFor the consideration set forth in Section 3, Assignor hereby irrevocably assigns, transfers, and conveys to Assignee, effective as of the Effective Date, all of Assignor's worldwide right, title, and interest in and to the following **Assigned Assets**, free and clear of all liens and encumbrances:\n\n> **Assigned Assets Description:** {{assigned_ip_description}}\n\nThis present assignment includes, without limitation:\n\n1. **Patents & Inventions:** All inventions, discoveries, improvements, utility and design patents, provisional and non-provisional patent applications, continuations, divisionals, and foreign counterparts;\n2. **Copyrights & Software Code:** All copyrights, copyright registrations, and applications pursuant to 17 U.S.C. § 204(a), including all software source code, object code, architecture, documentation, user interfaces, audiovisual works, and derivative works;\n3. **Trademarks & Domain Names:** All trademarks, service marks, trade names, logos, and domain names included in the Assigned Assets, together with all associated goodwill symbolized thereby;\n4. **Trade Secrets & Know-How:** All proprietary algorithms, datasets, technical specifications, and know-how; and\n5. **Enforcement Rights:** All rights to sue, collect damages, and obtain injunctive relief for past, present, and future infringement or misappropriation of any Assigned Assets.\n\n## 3. Consideration\nIn full consideration for the assignment of the Assigned Assets and the covenants herein, Assignee shall provide to Assignor the following consideration: **{{consideration_terms}}**. Assignor acknowledges the adequacy and sufficiency of this consideration.\n\n## 4. Excluded Background Intellectual Property\nThe Assigned Assets expressly exclude all pre-existing inventions, works of authorship, software libraries, and tools listed below (collectively, the \"**Background Technology**\"), which remain the sole property of Assignor:\n\n> **Excluded Background Technology Schedule:** {{background_ip_schedule}}\n\nIf Assignor incorporates or embeds any Background Technology into any Assigned Assets delivered to Assignee, Assignor hereby grants Assignee a non-exclusive, perpetual, irrevocable, worldwide, royalty-free, transferable, and sublicensable license to use, reproduce, modify, distribute, and commercially exploit such Background Technology solely as part of or in connection with the Assigned Assets.\n\n## 5. Waiver of Moral Rights\nTo the fullest extent permitted by applicable law, including the Visual Artists Rights Act of 1990 (17 U.S.C. § 106A) and any analogous foreign or state laws, Assignor hereby irrevocably waives and agrees never to assert any rights of paternity, attribution, integrity, disclosure, or withdrawal (\"**Moral Rights**\") with respect to the Assigned Assets. If any Moral Rights cannot be waived under applicable law, Assignor consents to any modification, adaptation, or commercial use of the Assigned Assets by Assignee without attribution.\n\n## 6. Further Assurances & Limited Power of Attorney\nAt Assignee's reasonable expense, Assignor agrees to execute, verify, and deliver all patent, copyright, and trademark assignment forms, oaths, and recordation instruments reasonably requested by Assignee to register, perfect, or enforce Assignee's ownership of the Assigned Assets with the U.S. Patent and Trademark Office, the U.S. Copyright Office, or foreign registries. If Assignee is unable after fifteen (15) calendar days of reasonable written notice to secure Assignor's signature on any such filing, Assignor hereby appoints Assignee and its duly authorized officers as Assignor's limited agent and attorney-in-fact—which appointment is coupled with an interest and irrevocable—solely to execute and record such instruments on Assignor's behalf.\n\n## 7. Representations & Warranties\nAssignor represents and warrants to Assignee that, as of the Effective Date:\n\n1. Assignor is the sole and exclusive legal and beneficial owner of the Assigned Assets and has full right and authority to execute this Agreement;\n2. Assignor has not previously assigned, licensed, pledged, or encumbered any Assigned Assets in a manner that conflicts with this Agreement;\n3. To Assignor's knowledge, the Assigned Assets do not infringe or misappropriate the intellectual property rights of any third party; and\n4. Except as expressly disclosed in writing to Assignee, no Assigned Assets incorporate open-source software subject to copyleft licenses that would obligate Assignee to disclose proprietary source code.\n\n## 8. Confidentiality & Federal DTSA Immunity Notice\nAssignor shall hold in strict confidence all non-public technical, business, and trade secret information embodied in the Assigned Assets (\"**Confidential Information**\") and shall not use or disclose such Confidential Information except as authorized in writing by Assignee.\n\n**Federal Defend Trade Secrets Act (DTSA) Notice (18 U.S.C. § 1833(b)):** Assignor is hereby notified that an individual shall not be held criminally or civilly liable under any federal or state trade secret law for the disclosure of a trade secret that is made: (a) in confidence to a federal, state, or local government official, either directly or indirectly, or to an attorney, solely for the purpose of reporting or investigating a suspected violation of law; or (b) in a complaint or other document filed in a lawsuit or other proceeding, if such filing is made under seal. Furthermore, an individual who files a lawsuit for retaliation by an employer for reporting a suspected violation of law may disclose the trade secret to the attorney of the individual and use the trade secret information in the court proceeding, if the individual files any document containing the trade secret under seal and does not disclose the trade secret except pursuant to court order.\n\n## 9. Statutory Employee Invention Carve-Out Notice\nTo the extent Assignor is or becomes an employee subject to mandatory state employee-invention protection statutes—including California Labor Code §§ 2870–2872, Washington Revised Code § 49.44.140, Illinois 765 ILCS 1060/2, Minnesota Statutes § 181.78, Kansas Statutes Annotated § 44-130, or any similar statute of **{{governing_state}}**—this Agreement does **not** apply to any invention for which no equipment, supplies, facility, or trade secret information of Assignee was used and which was developed entirely on Assignor's own time, unless the invention relates directly to Assignee's business or actual or demonstrably anticipated research or development, or results from any work performed by Assignor for Assignee.\n\n## 10. Governing Law, Entire Agreement & Severability\nThis Agreement shall be governed by and construed in accordance with the laws of **{{governing_state}}**, without regard to conflict-of-law principles, except where federal patent, copyright, or trademark law governs. This Agreement constitutes the entire agreement between the parties regarding the assignment of the Assigned Assets and supersedes all prior oral or written understandings on this subject. No amendment or waiver shall be effective unless in writing and signed by both parties. If any provision of this Agreement is held invalid or unenforceable, the remaining provisions shall continue in full force and effect.\n\n## 11. Signatures\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.\n\n**ASSIGNOR:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{assignor_name}}\n\n**ASSIGNEE:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{assignee_name}}\nTitle (if entity): ______________________________\n"
+  },
+  {
+    "id": "tpl-ip-software-license",
+    "kind": "template",
+    "audience": "business",
+    "title": "Intellectual Property & Software License Agreement",
+    "category": "ip_media",
+    "aliases": [
+      "Software & IP License Agreement",
+      "Commercial Technology License",
+      "Patent & Trademark Licensing Agreement",
+      "Enterprise Software License Contract",
+      "Proprietary IP Licensing Agreement"
+    ],
+    "summary": "Clean-room commercial license agreement granting exclusive or non-exclusive rights to software, patents, copyrights, and trademarks within a defined territory and field of use. Covers royalty reporting and audit rights, trademark quality control (preventing naked licensing), warranty disclaimers, limitation of liability, UCITA opt-out for Virginia/Maryland, and post-termination wind-down.",
+    "stateClauseHooks": [
+      "governing_law",
+      "ip_publicity_privacy",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for commercial IP or software license agreements; signed electronic copies under the federal E-SIGN Act and state UETA laws are generally enforceable.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date the License Agreement becomes binding."
+      },
+      {
+        "key": "licensor_name",
+        "label": "Licensor Full Legal Name",
+        "placeholder": "Meridian Core Systems, LLC",
+        "required": true,
+        "helpText": "Owner of the IP/software granting the license."
+      },
+      {
+        "key": "licensor_address",
+        "label": "Licensor Notice Address",
+        "placeholder": "300 Spectrum Center Dr, Suite 900, Irvine, CA 92618",
+        "required": true,
+        "helpText": "Official notice address for the Licensor."
+      },
+      {
+        "key": "licensee_name",
+        "label": "Licensee Full Legal Name",
+        "placeholder": "Apex Fleet Logistics, Inc.",
+        "required": true,
+        "helpText": "Business entity receiving the license."
+      },
+      {
+        "key": "licensee_address",
+        "label": "Licensee Notice Address",
+        "placeholder": "8100 Boone Blvd, Suite 300, Vienna, VA 22182",
+        "required": true,
+        "helpText": "Official notice address for the Licensee."
+      },
+      {
+        "key": "licensed_property_description",
+        "label": "Licensed IP & Software Description",
+        "placeholder": "Meridian RouteOS v4.0 software (object code and APIs), U.S. Patent No. 11,402,881, and the MERIDIAN ROUTE trademark",
+        "required": true,
+        "helpText": "Exact software version, patents, copyrights, and/or trademarks covered by this license."
+      },
+      {
+        "key": "license_exclusivity",
+        "label": "License Grant Type (Exclusive vs. Non-Exclusive)",
+        "placeholder": "Non-exclusive, non-transferable, non-sublicensable license",
+        "required": true,
+        "helpText": "Specify whether the license is exclusive or non-exclusive and whether sublicensing is permitted."
+      },
+      {
+        "key": "territory_and_field",
+        "label": "Territory & Permitted Field of Use",
+        "placeholder": "United States and Canada; commercial freight dispatch and fleet telematics only",
+        "required": true,
+        "helpText": "Geographic scope and permitted industry or internal/commercial field of use."
+      },
+      {
+        "key": "license_term",
+        "label": "Initial Term & Renewal",
+        "placeholder": "Three (3) years from the Effective Date, renewing for successive one (1) year periods unless either party gives 60 days' written non-renewal notice",
+        "required": true,
+        "helpText": "Duration of the license and renewal mechanics."
+      },
+      {
+        "key": "royalty_and_fee_terms",
+        "label": "License Fees & Royalty Structure",
+        "placeholder": "$25,000.00 upfront license fee plus 4% of Net Revenue derived from commercial products incorporating the Licensed Property, payable quarterly within 30 days of quarter-end",
+        "required": true,
+        "helpText": "Fixed license fees, running royalties, payment timing, and late interest rate."
+      },
+      {
+        "key": "quality_standards",
+        "label": "Trademark Quality Control Standards",
+        "placeholder": "Licensor's Brand Guidelines (v2.1) and industry-standard software uptime (99.5%) and customer support standards",
+        "required": true,
+        "helpText": "Objective quality standards Licensee must meet when using Licensor's trademarks to prevent trademark abandonment ('naked licensing')."
+      },
+      {
+        "key": "liability_cap",
+        "label": "Aggregate Liability Cap",
+        "placeholder": "Total license fees and royalties actually paid by Licensee to Licensor during the twelve (12) months preceding the claim",
+        "required": true,
+        "helpText": "Maximum cumulative monetary liability of either party under the Agreement."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Virginia",
+        "required": true,
+        "helpText": "State whose laws govern this Agreement."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under the federal Lanham Act (15 U.S.C. § 1055 & § 1127), licensing a trademark without active quality control ('naked licensing') can result in involuntary abandonment and loss of trademark rights.",
+      "Virginia (Va. Code Ann. § 59.1-501.1 et seq.) and Maryland (Md. Code Ann., Com. Law § 22-101 et seq.) have enacted the Uniform Computer Information Transactions Act (UCITA); software licensors and licensees routinely include an explicit UCITA opt-out clause.",
+      "Pre-dispute jury trial waivers are unenforceable in California (Grafton Partners L.P. v. Superior Court) and Georgia; verify enforceability in your governing state before relying on a jury waiver."
+    ],
+    "templateMarkdown": "# INTELLECTUAL PROPERTY & SOFTWARE LICENSE AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Commercial IP and software licenses involve complex trademark quality-control obligations, antitrust limits on exclusivity, and state-specific commercial statutes. Have qualified IP counsel in **{{governing_state}}** review this Agreement before signing.\n\n## 1. Parties & Licensed Property\nThis Intellectual Property & Software License Agreement (the \"**Agreement**\") is entered into as of **{{effective_date}}** (the \"**Effective Date**\") by and between:\n\n- **Licensor:** {{licensor_name}}, with its principal address at {{licensor_address}} (\"**Licensor**\"); and\n- **Licensee:** {{licensee_name}}, with its principal address at {{licensee_address}} (\"**Licensee**\").\n\nLicensor owns or controls the software, patents, copyrights, and trademarks described below (collectively, the \"**Licensed Property**\"), including any trademarks, service marks, or logos included therein (the \"**Licensed Marks**\"):\n\n> **Licensed Property:** {{licensed_property_description}}\n\n## 2. Grant of License, Scope & Restrictions\nSubject to Licensee's timely payment of all fees and compliance with this Agreement, Licensor hereby grants Licensee a **{{license_exclusivity}}** to use and commercially exploit the Licensed Property strictly within the following geographic territory and field of use (the \"**Permitted Scope**\"): **{{territory_and_field}}**.\n\nExcept as expressly authorized in this Section 2, Licensee shall not: (a) reverse engineer, decompile, or attempt to derive source code from any object-code software in the Licensed Property; (b) distribute, sublicense, rent, or pledge the Licensed Property outside the Permitted Scope; (c) remove or obscure proprietary copyright, patent, or trademark notices; or (d) challenge the validity or Licensor's ownership of the Licensed Property. All rights not expressly granted to Licensee are reserved exclusively by Licensor.\n\n## 3. Term & Renewal\nThis Agreement commences on the Effective Date and continues for the following term (the \"**Term**\"): **{{license_term}}**, unless earlier terminated pursuant to Section 9.\n\n## 4. Fees, Royalties, Reporting & Audit Rights\nLicensee shall pay Licensor the fees and royalties specified below:\n\n> **Payment & Royalty Terms:** {{royalty_and_fee_terms}}\n\nWithin thirty (30) calendar days following the close of each calendar quarter during the Term, Licensee shall deliver a certified written royalty report detailing gross sales, permitted deductions, net revenue, and royalties due. Undisputed amounts past due by more than fifteen (15) days shall accrue interest at the lesser of 1.5% per month or the maximum rate permitted by **{{governing_state}}** law.\n\n**Audit Rights:** Licensee shall maintain accurate books and records relating to its use of the Licensed Property for at least three (3) years after each reporting period. Upon fifteen (15) days' advance written notice and no more than once per twelve-month period, Licensor may have an independent certified public accountant inspect such records during normal business hours. If an audit reveals an underpayment exceeding five percent (5%) for any audited period, Licensee shall promptly remit the shortfall plus accrued interest and reimburse Licensor's reasonable audit costs.\n\n## 5. Trademark Quality Control (Anti-Naked Licensing)\nTo protect the distinctiveness and goodwill of the Licensed Marks under the federal Lanham Act and applicable state law, Licensee agrees that all products, software interfaces, marketing materials, and services bearing any Licensed Marks shall strictly conform to the following quality standards (\"**Quality Standards**\"): **{{quality_standards}}**.\n\nUpon Licensor's reasonable written request, Licensee shall furnish representative specimens of its use of the Licensed Marks for quality inspection. If Licensor notifies Licensee in writing of any material failure to meet the Quality Standards, Licensee shall cure the deficiency within twenty (20) calendar days or immediately suspend use of the Licensed Marks until cured. All goodwill arising from Licensee's use of the Licensed Marks shall inure solely to the benefit of Licensor.\n\n## 6. Intellectual Property Ownership & Infringement Notice\nAs between the parties, Licensor retains sole and exclusive ownership of all right, title, and interest in and to the Licensed Property and all derivative works or improvements thereto created by Licensor. Licensee shall promptly notify Licensor in writing if Licensee becomes aware of any actual or threatened third-party infringement of the Licensed Property. Licensor retains the primary right, in its sole discretion, to enforce and defend the Licensed Property.\n\n## 7. Confidentiality\nEach party shall protect the other party's non-public technical, financial, and business information disclosed under this Agreement (\"**Confidential Information**\") using at least reasonable care and shall not use or disclose Confidential Information except to perform or enforce this Agreement. Confidentiality obligations survive termination for three (3) years (and indefinitely for trade secrets).\n\n## 8. Warranty Disclaimer & Limitation of Liability\nLicensor warrants that it has the legal authority to grant the license in Section 2. EXCEPT AS EXPRESSLY STATED IN THIS SECTION 8, THE LICENSED PROPERTY IS PROVIDED \"AS IS\" AND \"AS AVAILABLE,\" AND LICENSOR DISCLAIMS ALL IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.\n\nEXCEPT FOR BREACHES OF SECTION 2 (SCOPE RESTRICTIONS), SECTION 7 (CONFIDENTIALITY), OR WILLFUL MISCONDUCT, NEITHER PARTY SHALL BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR PUNITIVE DAMAGES, OR LOST PROFITS. EACH PARTY'S AGGREGATE CUMULATIVE LIABILITY ARISING OUT OF THIS AGREEMENT SHALL NOT EXCEED: **{{liability_cap}}**.\n\n## 9. Termination & Post-Termination Wind-Down\nEither party may terminate this Agreement upon written notice if the other party materially breaches this Agreement and fails to cure such breach within thirty (30) calendar days after receiving written notice specifying the breach (or ten (10) days for non-payment of undisputed fees). Either party may also terminate immediately if the other party becomes insolvent or enters bankruptcy proceedings.\n\n**Post-Termination Wind-Down:** Upon expiration or termination of this Agreement: (a) all licenses granted in Section 2 immediately terminate; (b) Licensee shall cease all use, distribution, and marketing of the Licensed Property and Licensed Marks within thirty (30) calendar days (except for any pre-approved sell-off of existing physical inventory expressly authorized in writing by Licensor); (c) Licensee shall destroy or return all copies of the Licensed Property and Licensor's Confidential Information and certify compliance in writing; and (d) all accrued payment obligations and Sections 4 (Audit Rights), 6, 7, 8, 9, and 10 shall survive.\n\n## 10. Governing Law, UCITA Opt-Out, Entire Agreement & Severability\nThis Agreement shall be governed by and construed in accordance with the laws of **{{governing_state}}**, without regard to conflict-of-law rules. The parties expressly opt out of and exclude the application of the Uniform Computer Information Transactions Act (UCITA) as enacted in Virginia, Maryland, or any other jurisdiction, as well as the United Nations Convention on Contracts for the International Sale of Goods (CISG). To the fullest extent permitted by **{{governing_state}}** law (excluding states such as California, Georgia, and North Carolina (N.C.G.S. § 22B-10) where pre-dispute jury waivers are unenforceable), each party knowingly waives its right to a trial by jury in any action arising out of this Agreement.\n\nThis Agreement constitutes the entire agreement between the parties regarding the Licensed Property and supersedes all prior negotiations or agreements. No modification is valid unless in writing and signed by both parties. If any provision is held unenforceable, the remaining provisions shall remain in full force and effect.\n\n## 11. Signatures\nIN WITNESS WHEREOF, the duly authorized representatives of the parties have executed this Agreement as of the Effective Date.\n\n**LICENSOR:** {{licensor_name}}\nSignature: ______________________________  Date: _______________\nPrinted Name & Title: ______________________________\n\n**LICENSEE:** {{licensee_name}}\nSignature: ______________________________  Date: _______________\nPrinted Name & Title: ______________________________\n"
+  },
+  {
+    "id": "tpl-media-model-location-release",
+    "kind": "template",
+    "audience": "both",
+    "title": "Photo / Video Model & Location Release",
+    "category": "ip_media",
+    "aliases": [
+      "Model and Talent Likeness Release",
+      "Photo and Video Appearance Release",
+      "Commercial NIL & Right of Publicity Release",
+      "Property & Location Filming Release",
+      "Media Production Consent Form"
+    ],
+    "summary": "Clean-room commercial likeness, voice, name, and property location release tailored for state Right of Publicity / NIL statutes (including CA Civ. Code § 3344, NY Civ. Rights Law §§ 50–51, TN ELVIS Act, FL Stat. § 540.08, and IL IRPA). Features an explicit AI and synthetic likeness scope toggle, consideration and revocation limits, and a dedicated Parent / Legal Guardian signature block for minors.",
+    "stateClauseHooks": [
+      "governing_law",
+      "ip_publicity_privacy",
+      "consumer_udap"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not legally required, but obtaining a signed written consent from the individual (or a Parent/Legal Guardian if the individual is under 18) prior to commercial publication is mandatory under state Right of Publicity statutes such as NY Civ. Rights Law §§ 50–51 and CA Civ. Code § 3344.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Release Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date this Model and Location Release is signed."
+      },
+      {
+        "key": "producer_name",
+        "label": "Producer / Photographer / Company Name",
+        "placeholder": "Lumen Visual Media, LLC",
+        "required": true,
+        "helpText": "Full legal name of the producer, brand, or photographer receiving the release."
+      },
+      {
+        "key": "producer_address",
+        "label": "Producer Mailing Address",
+        "placeholder": "6200 Wilshire Blvd, Suite 1400, Los Angeles, CA 90048",
+        "required": true,
+        "helpText": "Official contact address for the Producer."
+      },
+      {
+        "key": "releasor_name",
+        "label": "Model / Subject / Property Owner Full Legal Name",
+        "placeholder": "Jordan Taylor",
+        "required": true,
+        "helpText": "Full legal name of the person appearing in the media and/or granting property filming permission."
+      },
+      {
+        "key": "releasor_address",
+        "label": "Releasor Mailing Address",
+        "placeholder": "1840 Sunset Blvd, Apt 4C, Los Angeles, CA 90026",
+        "required": true,
+        "helpText": "Mailing address for the Releasor."
+      },
+      {
+        "key": "project_description",
+        "label": "Production / Campaign Description",
+        "placeholder": "Autumn 2026 Brand Documentary and Commercial Advertising Campaign across web, social media, print, and broadcast",
+        "required": true,
+        "helpText": "Description of the photo shoot, video project, or advertising campaign."
+      },
+      {
+        "key": "shoot_date_and_location",
+        "label": "Shoot Date(s) & Filming Location",
+        "placeholder": "May 18–19, 2026 at 450 Ocean View Drive, Santa Monica, CA",
+        "required": true,
+        "helpText": "Dates and physical location where filming or photography will occur."
+      },
+      {
+        "key": "location_property_scope",
+        "label": "Location / Property Release Scope",
+        "placeholder": "Interior living area, courtyard, and exterior facade of 450 Ocean View Drive (or 'N/A — Model Likeness Release Only')",
+        "required": true,
+        "helpText": "Specify the property areas authorized for filming, or enter 'N/A — Model Likeness Release Only' if no private property release is needed."
+      },
+      {
+        "key": "consideration_terms",
+        "label": "Compensation / Consideration",
+        "placeholder": "$750.00 flat session fee paid upon completion of shoot (or digital portfolio copies and promotional credit)",
+        "required": true,
+        "helpText": "Monetary fee or non-monetary consideration supporting the release."
+      },
+      {
+        "key": "ai_synthetic_likeness_scope",
+        "label": "AI & Synthetic Likeness Scope Toggle",
+        "placeholder": "PROHIBITED — Producer may NOT use Releasor's image, voice, or likeness to train generative AI models, create digital replicas, or synthesize new performances without separate written consent",
+        "required": true,
+        "helpText": "Explicitly state whether AI training, voice cloning, or digital replicas are PROHIBITED or PERMITTED with defined limits (critical under TN ELVIS Act, NY, and CA laws)."
+      },
+      {
+        "key": "minor_name_if_applicable",
+        "label": "Minor Subject Full Name (If Under 18)",
+        "placeholder": "N/A — Subject is 18 or older (or enter Minor's full name)",
+        "required": true,
+        "helpText": "If the photographed/filmed subject is under 18, enter the minor's full legal name; otherwise enter 'N/A — Subject is 18 or older'."
+      },
+      {
+        "key": "guardian_name_if_applicable",
+        "label": "Parent / Legal Guardian Full Name (If Minor)",
+        "placeholder": "N/A — Subject is 18 or older (or enter Parent / Legal Guardian name)",
+        "required": true,
+        "helpText": "Full legal name of the Parent or Legal Guardian consenting on behalf of a minor."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "California",
+        "required": true,
+        "helpText": "State whose laws govern this Release."
+      }
+    ],
+    "jurisdictionNotes": [
+      "State Right of Publicity / NIL statutes—including California Civil Code § 3344, New York Civil Rights Law §§ 50–51, Tennessee's ELVIS Act (Tenn. Code Ann. § 47-25-1101 et seq.), Florida Statutes § 540.08, and Illinois IRPA (765 ILCS 1075)—impose statutory damages for unauthorized commercial use of a person's name, image, voice, or likeness.",
+      "Tennessee's ELVIS Act (effective 2024) and New York's digital replica laws specifically regulate unauthorized AI voice cloning and digital replicas; an explicit AI scope toggle prevents ambiguity and statutory exposure.",
+      "In many jurisdictions (such as California and New York), contracts signed solely by a minor are voidable; a Parent or Legal Guardian must co-sign, and commercial child performer engagements may also require court approval or Coogan trust compliance."
+    ],
+    "templateMarkdown": "# PHOTO / VIDEO MODEL & LOCATION RELEASE\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. State Right of Publicity, digital replica, and child performer statutes vary significantly across jurisdictions. Have qualified media counsel in **{{governing_state}}** review this Release before commercial distribution.\n\n## 1. Parties & Production Scope\nThis Photo / Video Model & Location Release (the \"**Release**\") is executed on **{{effective_date}}** (the \"**Effective Date**\") by:\n\n- **Releasor (Model / Subject / Property Owner):** {{releasor_name}}, residing at {{releasor_address}} (\"**Releasor**\"); in favor of\n- **Producer:** {{producer_name}}, with an address at {{producer_address}} (\"**Producer**\").\n\nThis Release governs photographs, video recordings, audio recordings, and digital captures (collectively, the \"**Captured Materials**\") recorded on or about **{{shoot_date_and_location}}** in connection with the following project (the \"**Production**\"): **{{project_description}}**.\n\n## 2. Grant of Likeness, Voice & Publicity Rights\nSubject to the limitations in Section 4, Releasor hereby grants to Producer and Producer's licensees, assigns, and authorized distributors the worldwide, royalty-free right and permission to record, reproduce, edit, publish, distribute, publicly display, and commercially exploit Releasor's name, image, likeness, voice, performance, and biographical details as embodied in the Captured Materials across all media now known or hereafter devised (including digital, social media, print, and broadcast) in connection with the Production and its advertising or promotion.\n\nThis written consent is expressly intended to satisfy statutory written-consent requirements under applicable state Right of Publicity and Name, Image, and Likeness (NIL) laws, including California Civil Code § 3344, New York Civil Rights Law §§ 50–51, the Tennessee Ensuring Likeness Voice and Image Security (ELVIS) Act (Tenn. Code Ann. § 47-25-1101 et seq.), Florida Statutes § 540.08, the Illinois Right of Publicity Act (765 ILCS 1075), and analogous laws of **{{governing_state}}**.\n\n## 3. Property & Location Filming Release\nTo the extent this Release covers real or personal property owned or lawfully controlled by Releasor, Releasor grants Producer and its crew permission to enter, photograph, film, and record the following premises (the \"**Licensed Premises**\") during the scheduled shoot dates and to display the Licensed Premises in the Captured Materials:\n\n> **Location / Property Scope:** {{location_property_scope}}\n\nProducer agrees to exercise reasonable care while on the Licensed Premises and to leave the Licensed Premises in substantially the same condition as found, ordinary wear excepted. Releasor warrants that Releasor has full authority as owner or authorized agent to grant access to the Licensed Premises.\n\n## 4. Artificial Intelligence & Synthetic Likeness Scope\nThe parties expressly agree that the following rule governs the use of the Captured Materials or Releasor's voice, image, or likeness in connection with artificial intelligence, machine-learning training, voice cloning, or digital replicas:\n\n> **AI & Synthetic Likeness Scope:** {{ai_synthetic_likeness_scope}}\n\nStandard non-generative post-production edits (such as color grading, cropping, audio noise reduction, and formatting) are permitted unless they materially distort Releasor's appearance or statements in a defamatory or misleading manner.\n\n## 5. Consideration & No Additional Royalties\nIn full consideration for the rights granted in this Release, Producer shall provide Releasor with: **{{consideration_terms}}**. Releasor acknowledges that this consideration is fair and sufficient and waives any claim to additional royalties, residuals, or inspection/approval rights over the finished Production. Producer is under no obligation to publish or use any Captured Materials.\n\n## 6. Ownership of Captured Materials & Revocation Limits\nAs between Releasor and Producer, Producer owns all copyright and intellectual property rights in the Captured Materials. Because Producer is relying on this Release to incur production and distribution expenses, the rights granted herein are irrevocable once consideration is paid or Producer materially relies on this Release, subject only to any non-waivable statutory rights under **{{governing_state}}** law (including statutory disaffirmance rules for minors where applicable).\n\n## 7. Release of Claims & Representations\nReleasor represents that Releasor is at least eighteen (18) years of age (or that a parent or legal guardian has executed the guardian consent block in Section 9 below) and has full legal authority to sign this Release without violating any third-party agreement. Releasor releases Producer and its assigns from any claims for invasion of privacy, violation of the right of publicity, or copyright infringement arising out of authorized uses of the Captured Materials under this Release. Nothing in this Release waives claims arising from Producer's gross negligence, intentional misconduct, breach of Section 4, or unlawful defamatory manipulation.\n\n## 8. Governing Law, Entire Agreement & Severability\nThis Release shall be governed by and construed in accordance with the laws of **{{governing_state}}**, without regard to conflict-of-law principles. This Release constitutes the entire agreement between the parties regarding the Captured Materials and supersedes all prior oral or written understandings on this subject. Any amendment must be in writing and signed by both parties. If any provision of this Release is held unenforceable, the remaining provisions shall remain in full force and effect.\n\n## 9. Signatures\nIN WITNESS WHEREOF, the parties have executed this Photo / Video Model & Location Release as of the Effective Date.\n\n**RELEASOR (Adult Subject / Property Owner):**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{releasor_name}}\n\n**PRODUCER:** {{producer_name}}\nSignature: ______________________________  Date: _______________\nPrinted Name & Title: ______________________________\n\n---\n**PARENT / LEGAL GUARDIAN CONSENT & SIGNATURE (Required if Subject is Under 18):**\nMinor Subject Name: {{minor_name_if_applicable}}\nParent / Legal Guardian Name: {{guardian_name_if_applicable}}\n\nI hereby certify that I am the lawful parent or legal guardian of the minor named above, that I have read and understood this Release, and that I consent to and join in the execution of this Release on behalf of myself and the minor.\n\nParent / Legal Guardian Signature: ______________________________  Date: _______________\n"
+  },
+  {
+    "id": "tpl-influencer-sponsorship",
+    "kind": "template",
+    "audience": "both",
+    "title": "Influencer / Brand Sponsorship & Endorsement Agreement",
+    "category": "ip_media",
+    "aliases": [
+      "Brand Ambassador & Creator Sponsorship Contract",
+      "Social Media Endorsement Agreement",
+      "Creator Campaign & Whitelisting Agreement",
+      "Paid Partnership & Influencer Contract",
+      "Sponsored Content Agreement"
+    ],
+    "summary": "Clean-room creator sponsorship and endorsement agreement covering deliverables, posting schedule, content usage and paid whitelisting rights, mandatory FTC 16 CFR Part 255 disclosure covenants, exclusivity window, mutual morals clause and kill-fee structure, independent contractor status, and state child-influencer trust-account compliance notices (IL SB 1782, CA SB 764, MN).",
+    "stateClauseHooks": [
+      "governing_law",
+      "ip_publicity_privacy",
+      "worker_classification",
+      "consumer_udap"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required. If the creator is a minor or the sponsored content features minor children, confirm compliance with state child-influencer trust-account statutes (such as Illinois SB 1782, California SB 764, and Minnesota child content creator laws) prior to filming.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date this Sponsorship Agreement becomes effective."
+      },
+      {
+        "key": "brand_name",
+        "label": "Brand / Sponsor Full Legal Name",
+        "placeholder": "Solstice Outdoor Gear, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the sponsoring brand or agency."
+      },
+      {
+        "key": "brand_address",
+        "label": "Brand Mailing Address",
+        "placeholder": "1550 Wazee Street, Suite 400, Denver, CO 80202",
+        "required": true,
+        "helpText": "Official notice address for the Brand."
+      },
+      {
+        "key": "creator_name",
+        "label": "Creator / Influencer Full Legal Name",
+        "placeholder": "Maya Lin (d/b/a Trailside Maya)",
+        "required": true,
+        "helpText": "Full legal name (and loan-out LLC or channel handle) of the creator."
+      },
+      {
+        "key": "creator_address",
+        "label": "Creator Mailing Address",
+        "placeholder": "2400 N Clark St, Apt 5A, Chicago, IL 60614",
+        "required": true,
+        "helpText": "Official notice and tax reporting address for the Creator."
+      },
+      {
+        "key": "campaign_name",
+        "label": "Campaign Title",
+        "placeholder": "Summer 2026 Ultralight Tent Launch",
+        "required": true,
+        "helpText": "Name of the marketing campaign covered by this Agreement."
+      },
+      {
+        "key": "deliverables_and_schedule",
+        "label": "Deliverables & Posting Schedule",
+        "placeholder": "Two (2) Instagram Reels (30–60 sec), one (1) TikTok video, and three (3) Instagram Story frames with link sticker; draft due June 1, 2026; live posting between June 8 and June 15, 2026",
+        "required": true,
+        "helpText": "Exact social platforms, post formats, draft approval deadlines, and live posting dates."
+      },
+      {
+        "key": "compensation_and_payment_terms",
+        "label": "Compensation & Payment Schedule",
+        "placeholder": "$6,000.00 total fee (50% upon signing and 50% within 15 business days after final approved deliverables go live) plus complimentary product samples",
+        "required": true,
+        "helpText": "Total creator fee, payment milestones, and product gifting terms."
+      },
+      {
+        "key": "usage_and_whitelisting_rights",
+        "label": "Usage Rights & Paid Whitelisting Scope",
+        "placeholder": "Organic reposting on Brand's owned social channels and website for twelve (12) months; paid media whitelisting/spark-ad usage for ninety (90) days from initial post date",
+        "required": true,
+        "helpText": "Define duration and channels for organic reposting vs. paid ad amplification/whitelisting."
+      },
+      {
+        "key": "exclusivity_terms",
+        "label": "Category Exclusivity Window",
+        "placeholder": "Creator shall not promote competing camping tents or backpacking shelters from thirty (30) days before the first live post until sixty (60) days after the final live post",
+        "required": true,
+        "helpText": "Narrowly defined competing product category and exclusivity time window."
+      },
+      {
+        "key": "kill_fee_terms",
+        "label": "Cancellation & Kill Fee Structure",
+        "placeholder": "If Brand cancels without cause before draft submission, Brand pays 25% of the total fee; if canceled after draft submission, Brand pays 75% of the total fee (and 100% after final approval)",
+        "required": true,
+        "helpText": "Percentage of fee owed to Creator if Brand cancels the campaign for convenience."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Illinois",
+        "required": true,
+        "helpText": "State whose laws govern this Agreement."
+      }
+    ],
+    "jurisdictionNotes": [
+      "The Federal Trade Commission (FTC) Endorsement Guides (16 CFR Part 255) and Section 5 of the FTC Act hold both brands and influencers liable for undisclosed material connections; disclosures ('#ad', 'Paid Partnership') must be clear, conspicuous, and unavoidable.",
+      "Illinois (SB 1782 / 820 ILCS 206), California (SB 764 / Cal. Fam. Code § 6750 et seq.), and Minnesota have enacted child-influencer statutes requiring earnings set-aside trust accounts and recordkeeping when minor children appear in monetized content.",
+      "Independent contractor classification is subject to strict state tests (such as California's ABC test under AB 5) and federal DOL economic-realities standards; avoid exercising employee-level control over Creator's general business operations."
+    ],
+    "templateMarkdown": "# INFLUENCER / BRAND SPONSORSHIP & ENDORSEMENT AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Influencer campaigns are regulated by the FTC Endorsement Guides (16 CFR Part 255), state consumer protection statutes, and emerging state child-influencer trust laws. Have qualified legal counsel in **{{governing_state}}** review this Agreement prior to execution.\n\n## 1. Parties & Campaign Overview\nThis Influencer / Brand Sponsorship & Endorsement Agreement (the \"**Agreement**\") is entered into as of **{{effective_date}}** (the \"**Effective Date**\") by and between:\n\n- **Brand:** {{brand_name}}, with its principal address at {{brand_address}} (\"**Brand**\"); and\n- **Creator:** {{creator_name}}, with an address at {{creator_address}} (\"**Creator**\").\n\nBrand hereby engages Creator to create, publish, and license original sponsored content (the \"**Sponsored Content**\") in support of Brand's **{{campaign_name}}** marketing campaign (the \"**Campaign**\").\n\n## 2. Deliverables, Creative Approval & Posting Schedule\nCreator shall produce and publish the following deliverables on the schedule specified below:\n\n> **Deliverables & Schedule:** {{deliverables_and_schedule}}\n\nCreator shall submit concept drafts to Brand prior to publication. Brand shall have three (3) business days to review each draft and request up to two (2) rounds of reasonable factual or brand-alignment revisions; Brand shall not unreasonably withhold approval of Creator's authentic editorial voice. Once published, Creator agrees to keep each live post publicly accessible on the designated platform for at least ninety (90) calendar days (except ephemeral Stories).\n\n## 3. Compensation & Payment Schedule\nIn full consideration for the deliverables and licenses granted herein, Brand shall pay Creator as follows:\n\n> **Compensation Terms:** {{compensation_and_payment_terms}}\n\nCreator is solely responsible for all federal, state, and local income and self-employment taxes on compensation received under this Agreement and shall furnish a completed IRS Form W-9 (or W-8BEN) prior to payment.\n\n## 4. Intellectual Property, Usage Rights & Paid Whitelisting\nCreator retains sole ownership of Creator's social media accounts, persona, and all pre-existing intellectual property, as well as the underlying copyright in the Sponsored Content (excluding Brand's trademarks, logos, and product designs, which remain Brand's sole property). Subject to full payment of all fees due under Section 3, Creator hereby grants Brand a non-exclusive, worldwide, royalty-free license (the \"**Usage Rights**\") strictly limited to the following scope:\n\n> **Permitted Usage & Whitelisting Scope:** {{usage_and_whitelisting_rights}}\n\nAny paid amplification, whitelisting, or usage beyond the Usage Rights (including television, out-of-home print, or perpetual licensing) requires a separate written addendum and additional fee.\n\n## 5. Mandatory FTC Endorsement Disclosures & Authenticity\nCreator and Brand mutually covenant to comply with the Federal Trade Commission Guides Concerning the Use of Endorsements and Testimonials in Advertising (16 CFR Part 255) and all applicable state unfair or deceptive trade practice laws. Specifically, Creator agrees to:\n\n1. **Clear & Conspicuous Disclosure:** Include unambiguous material-connection disclosures—such as `#ad`, `#sponsored`, or the platform's built-in `Paid Partnership` label—at the beginning of every caption (above the \"more\" fold) and verbally or visually on-screen in video content;\n2. **Honest & Substantiated Opinions:** Express only Creator's honest, truthful opinions based on actual personal experience with Brand's product, and make no unsubstantiated health, medical, financial, or performance claims; and\n3. **Brand Compliance:** Promptly correct or add any missing FTC disclosure upon written notice from Brand.\n\n## 6. Exclusivity Window\nDuring the period specified below (the \"**Exclusivity Period**\"), Creator agrees to abide by the following category exclusivity commitment:\n\n> **Exclusivity Terms:** {{exclusivity_terms}}\n\nNothing in this Section 6 prevents Creator from creating unsponsored organic content or partnering with brands outside the narrowly defined competing category above.\n\n## 7. Morals Clause, Termination & Kill Fee\n**Termination for Breach:** Either party may terminate this Agreement upon written notice if the other party materially breaches this Agreement and fails to cure within five (5) business days of written notice.\n\n**Mutual Morals Clause:** Either party may terminate this Agreement immediately upon written notice if the other party engages in objectively verifiable public misconduct—including conviction of a felony, verified hate speech, or fraudulent commercial conduct—that brings the terminating party into severe public disrepute or materially impairs the Campaign. Upon termination for Creator's morals breach, Brand owes only pro-rata fees for compliant deliverables already published and approved.\n\n**Cancellation for Convenience & Kill Fee:** If Brand cancels the Campaign without cause (a \"**Kill Fee**\" event), Brand shall compensate Creator according to the following schedule:\n\n> **Kill Fee Schedule:** {{kill_fee_terms}}\n\n## 8. Independent Contractor Status & Minor Creator Compliance\nCreator is an independent contractor and not an employee, partner, joint venturer, or legal agent of Brand. Creator retains full control over the manner, tools, and scheduling of Creator's creative production, subject only to the agreed deliverables and deadlines in Section 2. Neither party may bind the other without written authority.\n\n**Child-Influencer Statutory Compliance Notice:** If Creator is under eighteen (18) years of age, or if any Sponsored Content features minor children in compensated content, the responsible parent, guardian, or contracting party warrants full compliance with applicable state child-influencer earnings trust-account and recordkeeping statutes—including Illinois SB 1782 (820 ILCS 206), California SB 764 (Cal. Fam. Code § 6750 et seq.), and Minnesota child content creator laws—and agrees to hold Brand harmless from any failure to maintain required minor trust accounts.\n\n## 9. Confidentiality, Indemnification & Limitation of Liability\nEach party shall keep confidential all non-public pricing, campaign launch dates, and unpublished product details disclosed by the other party (\"**Confidential Information**\") until publicly announced. Each party agrees to indemnify and hold the other harmless from third-party claims arising from the indemnifying party's breach of its warranties, intellectual property infringement (Creator as to original content; Brand as to Brand's products and trademarks), or violation of applicable law. Except for indemnification or willful misconduct, neither party's aggregate liability under this Agreement shall exceed the total fees payable under Section 3.\n\n## 10. Governing Law, Entire Agreement & Severability\nThis Agreement shall be governed by and construed in accordance with the laws of **{{governing_state}}**, without regard to conflict-of-law principles. This Agreement constitutes the entire agreement between the parties regarding the Campaign and supersedes all prior negotiations, emails, or media briefs. Any modification must be in writing and signed by both parties. If any provision is held invalid or unenforceable, the remaining provisions shall continue in full force and effect.\n\n## 11. Signatures\nIN WITNESS WHEREOF, the parties have executed this Influencer / Brand Sponsorship & Endorsement Agreement as of the Effective Date.\n\n**BRAND:** {{brand_name}}\nSignature: ______________________________  Date: _______________\nPrinted Name & Title: ______________________________\n\n**CREATOR:** {{creator_name}}\nSignature: ______________________________  Date: _______________\nPrinted Name: {{creator_name}}\n"
+  },
+  {
+    "id": "tpl-website-terms-privacy",
+    "kind": "template",
+    "audience": "business",
+    "title": "Website Terms of Use & Multi-State Privacy Policy",
+    "category": "ip_media",
+    "aliases": [
+      "Terms of Service & Privacy Policy",
+      "SaaS Website Terms & CCPA/CPRA Policy",
+      "Online Platform Terms of Use & DMCA Notice",
+      "Multi-State Consumer Privacy & Terms Pack",
+      "Website Legal Policies"
+    ],
+    "summary": "Clean-room combined Website Terms of Use and Multi-State Privacy Policy covering acceptable use, user-generated content licensing, DMCA 17 U.S.C. § 512 safe-harbor takedown agent notice, CCPA/CPRA and 19-state consumer privacy rights (including Global Privacy Control signals), COPPA under-13 notice, warranty disclaimers, limitation of liability, and dispute resolution.",
+    "stateClauseHooks": [
+      "governing_law",
+      "ip_publicity_privacy",
+      "privacy_recording",
+      "consumer_udap"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required. To ensure enforceability as a binding online contract, present these Terms via an affirmative clickwrap checkbox at account creation or checkout, and register your DMCA Designated Agent in the U.S. Copyright Office online directory (17 U.S.C. § 512(c)(2)).",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective / Last Updated Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Publication and effective date displayed at the top of the policy."
+      },
+      {
+        "key": "company_name",
+        "label": "Website Operator / Company Legal Name",
+        "placeholder": "Harborview Digital Labs, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the entity operating the website or online service."
+      },
+      {
+        "key": "company_address",
+        "label": "Company Principal Mailing Address",
+        "placeholder": "500 Boylston Street, Suite 1200, Boston, MA 02116",
+        "required": true,
+        "helpText": "Physical mailing address for legal notices and privacy requests."
+      },
+      {
+        "key": "website_url",
+        "label": "Website / Platform URL",
+        "placeholder": "https://www.harborviewlabs.com",
+        "required": true,
+        "helpText": "Primary domain name and subdomains covered by these Terms and Privacy Policy."
+      },
+      {
+        "key": "contact_email",
+        "label": "Legal & Privacy Contact Email",
+        "placeholder": "privacy@harborviewlabs.com",
+        "required": true,
+        "helpText": "Monitored email address for consumer privacy requests, COPPA deletion inquiries, and legal notices."
+      },
+      {
+        "key": "dmca_agent_details",
+        "label": "DMCA Designated Agent Name & Contact Info",
+        "placeholder": "DMCA Copyright Agent, Harborview Digital Labs, Inc., 500 Boylston St, Suite 1200, Boston, MA 02116; Email: dmca@harborviewlabs.com; Phone: (617) 555-0194",
+        "required": true,
+        "helpText": "Designated Agent details matching your U.S. Copyright Office DMCA registration under 17 U.S.C. § 512(c)(2)."
+      },
+      {
+        "key": "data_categories_collected",
+        "label": "Categories of Personal Information Collected",
+        "placeholder": "Identifiers (name, email, IP address), account credentials, commercial/order records, internet activity logs, and user-submitted content",
+        "required": true,
+        "helpText": "Accurate summary of personal data categories collected directly or automatically via cookies/analytics."
+      },
+      {
+        "key": "data_sale_sharing_practice",
+        "label": "Data Sale, Targeted Advertising & Sharing Practice",
+        "placeholder": "Company does not sell Personal Information for money, but uses third-party analytics/advertising cookies that may constitute 'sharing' or targeted advertising under state privacy laws; users may opt out via the 'Your Privacy Choices' link or Global Privacy Control (GPC) browser signal",
+        "required": true,
+        "helpText": "Disclose accurately whether you sell data or share data for cross-context behavioral / targeted advertising."
+      },
+      {
+        "key": "liability_cap",
+        "label": "Aggregate Limitation of Liability Cap",
+        "placeholder": "The greater of $100.00 or the total fees paid by User to Company during the twelve (12) months preceding the claim",
+        "required": true,
+        "helpText": "Maximum cumulative monetary liability cap for claims arising from use of the website."
+      },
+      {
+        "key": "dispute_resolution_terms",
+        "label": "Dispute Resolution & Venue Terms",
+        "placeholder": "30-day informal negotiation followed by exclusive jurisdiction in the state and federal courts located in Suffolk County, Massachusetts (or binding individual AAA arbitration with small-claims opt-out)",
+        "required": true,
+        "helpText": "Specify court venue or arbitration rules, including any mandatory informal notice period."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Massachusetts",
+        "required": true,
+        "helpText": "State whose laws govern these Terms of Use."
+      }
+    ],
+    "jurisdictionNotes": [
+      "To qualify for DMCA Online Copyright Infringement Liability Limitation Act safe harbor (17 U.S.C. § 512(c)), the operator must both publish the Designated Agent's contact info on the site AND register the agent with the U.S. Copyright Office (renewed every 3 years).",
+      "As of 2025–2026, California (CCPA/CPRA) and 19+ additional U.S. states (including VA, CO, CT, UT, TX, OR, MT, FL, DE, IA, NE, NH, NJ, TN, MN, MD, IN, KY, and RI) enforce comprehensive consumer privacy statutes, many of which legally mandate honoring browser-based Global Privacy Control (GPC) opt-out signals.",
+      "Under the Children's Online Privacy Protection Act (COPPA, 15 U.S.C. § 6501 et seq.) and FTC rules, services directed to children under 13—or operators with actual knowledge of under-13 users—must obtain verifiable parental consent before collecting personal information."
+    ],
+    "templateMarkdown": "# WEBSITE TERMS OF USE & MULTI-STATE PRIVACY POLICY\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Your published privacy policy must accurately match your actual data collection, cookie/SDK scripts, and third-party sharing practices—inaccurate statements can trigger FTC Section 5 or state attorney general enforcement. Have qualified privacy counsel in **{{governing_state}}** review before publishing.\n\n**Effective Date:** {{effective_date}}  \n**Website / Platform:** {{website_url}}  \n**Operator:** {{company_name}}, {{company_address}}\n\n## 1. Acceptance of Terms & Covered Services\nThese Website Terms of Use and Multi-State Privacy Policy (collectively, the \"**Terms**\") govern your access to and use of **{{website_url}}** and any related web applications, content, and online services (collectively, the \"**Service**\") operated by **{{company_name}}** (\"**Company**\"). By accessing, browsing, creating an account, or clicking \"I Agree,\" you (\"**User**\") agree to be bound by these Terms. If you do not agree, do not use the Service.\n\n## 2. Acceptable Use & Account Responsibilities\nUser agrees to use the Service only for lawful purposes and in compliance with these Terms. User shall not: (a) violate any applicable federal, state, or local law; (b) upload malware, attempt unauthorized access, or disrupt the integrity or security of the Service; (c) deploy automated bots, scrapers, or data-harvesting tools without Company's prior written authorization; (d) impersonate another person or misrepresent affiliation; or (e) reverse engineer or copy proprietary features of the Service. User is responsible for safeguarding account credentials and for all activity occurring under User's account.\n\n## 3. Intellectual Property & User-Generated Content License\nAll text, software, graphics, trademarks, and design elements of the Service (excluding User submissions) are owned by or licensed to Company and protected by U.S. and international intellectual property laws.\n\nIf the Service allows User to post, upload, or submit comments, reviews, files, or media (collectively, the \"**User Content**\"), User retains ownership of User Content. However, by submitting User Content, User grants Company a non-exclusive, worldwide, royalty-free, sublicensable license to host, store, reproduce, display, and format such User Content solely as necessary to operate, secure, and improve the Service. User represents and warrants that User owns or has all necessary rights to submit the User Content and that it does not infringe any third party's intellectual property, privacy, or publicity rights.\n\n## 4. DMCA Copyright Takedown Policy (17 U.S.C. § 512)\nCompany respects the intellectual property rights of others and complies with the Digital Millennium Copyright Act (17 U.S.C. § 512). Company maintains a policy of terminating, in appropriate circumstances, the accounts of Users who are repeat infringers. If you believe that material hosted on the Service infringes your copyright, please submit a written notice to Company's registered copyright agent (\"**Designated Agent**\") below:\n\n> **DMCA Designated Agent:** {{dmca_agent_details}}\n\nPursuant to 17 U.S.C. § 512(c)(3), a valid takedown notice must include: (1) a physical or electronic signature of the copyright owner or authorized representative; (2) identification of the copyrighted work claimed to be infringed; (3) identification of the allegedly infringing material and its exact URL on the Service; (4) your contact information (address, phone, and email); (5) a good-faith belief statement that the disputed use is not authorized by the copyright owner, its agent, or the law; and (6) a statement, under penalty of perjury, that the information is accurate and that you are authorized to act on behalf of the copyright owner. Users whose content is removed may submit a written counter-notification meeting the requirements of 17 U.S.C. § 512(g).\n\n## 5. Privacy Policy: Data Collection, Use & Disclosure\nCompany collects, uses, and safeguards information that identifies, relates to, or could reasonably be linked with an individual or household (\"**Personal Information**\").\n\n- **Categories Collected:** {{data_categories_collected}}\n- **Purposes of Processing:** Providing and maintaining the Service, processing transactions, communicating service updates, preventing fraud and security incidents, and complying with legal obligations.\n- **Sale, Sharing & Targeted Advertising:** {{data_sale_sharing_practice}}\n- **Retention & Security:** Company retains Personal Information only as long as reasonably necessary for the purposes described above or as required by law, and implements administrative, technical, and physical safeguards appropriate to the sensitivity of the data.\n\n## 6. Multi-State Consumer Privacy Rights (CCPA/CPRA & U.S. State Privacy Laws)\nDepending on your state of residence—including California (CCPA/CPRA, Cal. Civ. Code § 1798.100 et seq.) and other U.S. states with comprehensive consumer privacy laws (including Virginia, Colorado, Connecticut, Utah, Texas, Oregon, Montana, Florida, Delaware, Iowa, Nebraska, New Hampshire, New Jersey, Tennessee, Minnesota, Maryland, Indiana, Kentucky, and Rhode Island)—you may exercise the following statutory privacy rights (\"**Privacy Rights**\"):\n\n1. **Right to Know & Access:** Confirm whether Company processes your Personal Information and obtain a portable copy of the specific pieces and categories collected;\n2. **Right to Correct:** Request correction of inaccurate Personal Information maintained by Company;\n3. **Right to Delete:** Request deletion of Personal Information collected from you, subject to statutory exceptions (such as security, fraud prevention, and legal compliance);\n4. **Right to Opt Out:** Opt out of the \"sale\" of Personal Information, \"sharing\" for cross-context behavioral or targeted advertising, and profiling in furtherance of decisions producing legal or similarly significant effects;\n5. **Global Privacy Control (GPC) Signals:** Company treats valid browser-based universal opt-out preference signals (including GPC) as a valid request to opt out of data sales and targeted advertising for that browser/device; and\n6. **Non-Discrimination & Appeal:** Company will not discriminate against you for exercising your Privacy Rights. To submit a verifiable request or appeal a denied request, contact **{{contact_email}}** or write to **{{company_address}}**.\n\n## 7. Children's Privacy Notice (COPPA)\nIn compliance with the federal Children's Online Privacy Protection Act (15 U.S.C. § 6501 et seq., \"**COPPA**\"), the Service is not directed to children under thirteen (13) years of age, and Company does not knowingly collect Personal Information from children under 13 without verifiable parental consent. If you believe a child under 13 has provided Personal Information through the Service, please contact **{{contact_email}}** immediately so Company can promptly verify and delete the information.\n\n## 8. Disclaimers & Limitation of Liability\nTHE SERVICE IS PROVIDED \"AS IS\" AND \"AS AVAILABLE\" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, COMPANY SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR PUNITIVE DAMAGES ARISING FROM USE OF THE SERVICE, AND COMPANY'S TOTAL CUMULATIVE LIABILITY SHALL NOT EXCEED: **{{liability_cap}}**. Some jurisdictions do not allow certain warranty disclaimers or liability exclusions; in those states, Company's liability is limited to the maximum extent permitted by law.\n\n## 9. Dispute Resolution, Governing Law, Entire Agreement & Severability\n**Dispute Resolution:** {{dispute_resolution_terms}}\n\nThese Terms shall be governed by and construed in accordance with the laws of **{{governing_state}}**, without regard to conflict-of-law principles. Company may update these Terms prospectively by posting a revised version with an updated Effective Date (and providing advance notice of material changes where required by law). These Terms constitute the entire agreement between Company and User regarding the Service and supersede all prior terms or understandings. No waiver of any term shall be deemed a continuing waiver. If any provision is held invalid or unenforceable, the remaining provisions shall remain in full force and effect.\n\n## 10. Operator Adoption & User Acknowledgment\nPublished and adopted by **{{company_name}}** as of **{{effective_date}}**. Users acknowledge acceptance electronically via clickwrap or by executing below where used as a signed enterprise addendum.\n\n**OPERATOR / COMPANY:** {{company_name}}\nSignature (Authorized Officer): ______________________________  Date: _______________\nPrinted Name & Title: ______________________________\n\n**USER / CUSTOMER ACKNOWLEDGMENT (If Executed Offline):**\nSignature: ______________________________  Date: _______________\nPrinted Name: ______________________________\n"
+  }
+]

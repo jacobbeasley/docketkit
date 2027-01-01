@@ -101,7 +101,8 @@ export type StateContractHook =
   | 'consumer_udap'
   | 'real_estate_deed_recording'
   | 'real_estate_disclosure_closing'
-  | 'mechanics_lien_construction';
+  | 'mechanics_lien_construction'
+  | 'ip_publicity_privacy';
 
 export interface LegalTemplateEntry {
   id: string;
@@ -110,6 +111,7 @@ export interface LegalTemplateEntry {
   title: string;
   category:
     | 'contract'
+    | 'ip_media'
     | 'real_estate'
     | 'personal_finance'
     | 'family_estate'
@@ -169,6 +171,7 @@ export interface TemplatesClausesDataset {
 
 export type ContractPracticeDomain =
   | 'commercial_tech'
+  | 'ip_creator_media'
   | 'corporate_ma'
   | 'employment_hr'
   | 'residential_leasing'

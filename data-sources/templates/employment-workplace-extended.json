@@ -1,0 +1,502 @@
+[
+  {
+    "id": "tpl-employee-piia",
+    "kind": "template",
+    "audience": "business",
+    "title": "Employee Confidentiality & Invention Assignment Agreement (PIIA / CIIAA)",
+    "category": "employment",
+    "aliases": [
+      "Proprietary Information and Inventions Agreement",
+      "Confidential Information and Invention Assignment Agreement",
+      "PIIA",
+      "CIIAA",
+      "Employee IP Assignment Agreement",
+      "Employee NDA and IP Agreement"
+    ],
+    "summary": "Clean-room Proprietary Information and Inventions Agreement (PIIA / CIIAA) establishing employee confidentiality obligations, present assignment of work-related intellectual property, Prior Inventions exclusion schedule, federal DTSA whistleblower immunity notice, NLRA Section 7 and Silenced No More unlawful-acts carve-outs, mandatory statutory employee-invention carve-out notices across 11 states, property return, and at-will employment preservation.",
+    "stateClauseHooks": [
+      "governing_law",
+      "ip_publicity_privacy",
+      "non_compete",
+      "privacy_recording"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for an Employee Confidentiality and Invention Assignment Agreement; however, the Employee should sign and date both the main agreement and Exhibit A (Prior Inventions Disclosure) prior to or on the first day of employment, and receive a countersigned copy for their records.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Effective Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date this Agreement takes effect (typically the Employee's start date)."
+      },
+      {
+        "key": "company_name",
+        "label": "Company Legal Name",
+        "placeholder": "Northstar Robotics, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the employing entity."
+      },
+      {
+        "key": "company_address",
+        "label": "Company Principal Office Address",
+        "placeholder": "400 Mission Street, Suite 1200, San Francisco, CA 94105",
+        "required": true,
+        "helpText": "Official headquarters or HR notice address for the Company."
+      },
+      {
+        "key": "employee_name",
+        "label": "Employee Full Legal Name",
+        "placeholder": "Jordan Taylor",
+        "required": true,
+        "helpText": "Full legal name of the Employee executing this Agreement."
+      },
+      {
+        "key": "employee_title",
+        "label": "Employee Job Title / Role",
+        "placeholder": "Senior Embedded Systems Engineer",
+        "required": true,
+        "helpText": "Primary role or position for which the Employee is hired."
+      },
+      {
+        "key": "employee_address",
+        "label": "Employee Notice Address",
+        "placeholder": "742 Evergreen Terrace, Oakland, CA 94612",
+        "required": true,
+        "helpText": "Employee's residential or official notice address."
+      },
+      {
+        "key": "employee_work_state",
+        "label": "Employee Primary Work State",
+        "placeholder": "California",
+        "required": true,
+        "helpText": "State where the Employee physically performs work (triggers mandatory state invention carve-out statutes)."
+      },
+      {
+        "key": "consideration_description",
+        "label": "Consideration for Execution",
+        "placeholder": "Initial at-will employment and compensation set forth in the Offer Letter dated May 18, 2026 (or a $1,000.00 signing bonus for existing employees)",
+        "required": true,
+        "helpText": "Specify new employment or independent additional consideration if signed mid-employment (required in several states)."
+      },
+      {
+        "key": "prior_inventions_list",
+        "label": "Prior Inventions Excluded (Exhibit A)",
+        "placeholder": "None (or list title, date, and brief non-confidential description of each pre-existing invention)",
+        "required": true,
+        "helpText": "Pre-existing inventions, software, patents, or works owned by Employee prior to employment to be excluded from assignment."
+      },
+      {
+        "key": "return_property_deadline",
+        "label": "Property Return Deadline Upon Separation",
+        "placeholder": "Within three (3) business days of separation (or immediately upon request)",
+        "required": true,
+        "helpText": "Timeframe for returning Company devices, badges, files, and confidential materials."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "California",
+        "required": true,
+        "helpText": "State whose substantive laws govern this Agreement (note: CA Lab. Code § 925 restricts out-of-state choice-of-law for California-based employees)."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Eleven states (California, Delaware, Illinois, Kansas, Minnesota, Nevada, New Jersey, New York, North Carolina, Utah, and Washington) enact statutory carve-outs voiding invention assignment clauses that reach inventions developed entirely on the employee's own time without employer resources and unrelated to the employer's business. California, Illinois, Kansas, Minnesota, Washington, and others mandate written notice of this statutory exclusion inside the agreement.",
+      "The federal Defend Trade Secrets Act (18 U.S.C. § 1833(b)) requires employers to include the statutory whistleblower immunity notice in any contract governing trade secrets or confidentiality; omitting it forfeits exemplary damages and attorney's fees in federal trade secret litigation.",
+      "California's Silenced No More Act (Cal. Gov't Code § 12964.5), Washington's Silenced No More Act (RCW 49.44.211), and Section 7 of the National Labor Relations Act (NLRA) prohibit overly broad confidentiality clauses that bar employees from discussing wages, working conditions, harassment, discrimination, or unlawful workplace acts.",
+      "Montana is the sole U.S. state that does not follow default at-will employment after completion of the statutory probationary period under the Montana Wrongful Discharge from Employment Act (Mont. Code Ann. § 39-2-901 et seq.); employers with Montana employees must adapt at-will disclaimers accordingly."
+    ],
+    "templateMarkdown": "# EMPLOYEE CONFIDENTIALITY & INVENTION ASSIGNMENT AGREEMENT (PIIA / CIIAA)\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Employment IP assignment, confidentiality carve-outs, and restrictive covenants are strictly regulated by federal and state statutes (including the DTSA, NLRA, Silenced No More Acts, and state employee-invention statutes). Have qualified employment counsel in **{{governing_state}}** and **{{employee_work_state}}** review before deployment.\n\n## 1. Parties, Effective Date & Consideration\nThis Employee Confidentiality and Invention Assignment Agreement (\"Agreement\") is entered into as of **{{effective_date}}** by and between:\n\n- **Company:** {{company_name}}, with its principal office at {{company_address}} (\"Company\"); and\n- **Employee:** {{employee_name}}, residing at {{employee_address}}, employed in the role of **{{employee_title}}** with primary work location in **{{employee_work_state}}** (\"Employee\").\n\nIn exchange for **{{consideration_description}}**, access to Company's confidential information, and the mutual promises set forth herein, the parties agree as follows.\n\n## 2. Confidential Information & Nondisclosure Obligations\n**Definition:** \"Confidential Information\" means all non-public technical, business, financial, product, customer, pricing, source code, algorithm, personnel, and strategic information disclosed to or developed by Employee in connection with employment at Company, whether in oral, written, electronic, or visual form. Confidential Information excludes information that (a) becomes publicly available through no breach by Employee, (b) was lawfully known to Employee free of restriction prior to employment, or (c) is lawfully received from a third party without confidentiality obligations.\n\n**Obligations:** Both during and after employment, Employee shall hold Confidential Information in strict confidence, use it solely to perform authorized duties for Company, and refrain from copying, transmitting, or disclosing it to any unauthorized third party or personal device or cloud account. Employee shall also respect the valid confidentiality obligations of former employers and shall not bring onto Company premises or upload to Company systems any proprietary information belonging to a prior employer.\n\n## 3. Protected Disclosures: NLRA Section 7, Silenced No More & DTSA Immunity\nNothing in this Agreement prohibits, restricts, or interferes with Employee's legal rights to engage in protected activity:\n\n1. **NLRA Section 7 Rights:** Nothing herein restricts Employee from discussing wages, hours, benefits, or other terms and conditions of employment with coworkers or third parties, or from engaging in protected concerted activity under Section 7 of the National Labor Relations Act.\n2. **Unlawful Acts & Silenced No More Carve-Out:** Nothing in this Agreement prevents Employee from discussing, disclosing, or reporting information about unlawful acts in the workplace, including but not limited to harassment, discrimination, retaliation, wage-and-hour violations, workplace safety hazards, or any other conduct Employee has reason to believe is unlawful (consistent with California Gov't Code § 12964.5, Washington RCW 49.44.211, and similar state statutes), nor from communicating with, providing truthful testimony to, or filing a charge with any federal, state, or local government agency (including the EEOC, NLRB, SEC, DOL, or law enforcement) without prior notice to Company.\n3. **Federal Defend Trade Secrets Act (DTSA) Whistleblower Immunity Notice (18 U.S.C. § 1833(b)):** Employee is hereby notified that an individual shall not be held criminally or civilly liable under any federal or state trade secret law for the disclosure of a trade secret that (a) is made in confidence to a federal, state, or local government official, either directly or indirectly, or to an attorney, solely for the purpose of reporting or investigating a suspected violation of law, or (b) is made in a complaint or other document filed in a lawsuit or other proceeding, if such filing is made under seal. Further, an individual who files a lawsuit for retaliation by an employer for reporting a suspected violation of law may disclose the trade secret to the attorney of the individual and use the trade secret information in the court proceeding, if the individual files any document containing the trade secret under seal and does not disclose the trade secret, except pursuant to court order.\n\n## 4. Present Assignment of Inventions & Works Made for Hire\n**Company Inventions:** \"Inventions\" means all inventions, discoveries, designs, developments, improvements, software code, algorithms, trade secrets, works of authorship, mask works, formulas, and know-how, whether or not patentable or registrable under copyright or trademark law. Subject strictly to the Prior Inventions exclusion in Section 5 and the Statutory Carve-Out Notice in Section 6, Employee **hereby irrevocably assigns, transfers, and conveys** (and agrees to assign where future rights arise) to Company all right, title, and interest worldwide in and to all Inventions that Employee solely or jointly conceives, develops, authors, or reduces to practice during employment that (a) relate to Company's actual or demonstrably anticipated business, research, or development, (b) result from work performed by Employee for Company, or (c) are developed using Company equipment, supplies, facilities, or Confidential Information (\"Company Inventions\").\n\n**Works Made for Hire & Moral Rights:** All copyrightable Company Inventions created within the scope of employment shall be deemed \"works made for hire\" under the U.S. Copyright Act (17 U.S.C. § 101) to the fullest extent permitted by law; to the extent any such work does not qualify, Employee hereby irrevocably assigns all copyrights therein to Company. To the extent permitted by applicable law, Employee waives any moral rights in Company Inventions. Employee agrees to promptly disclose Company Inventions in writing and execute reasonable patent, copyright, or assignment instruments requested by Company at Company's expense.\n\n## 5. Exclusion of Prior Inventions (Exhibit A)\nEmployee has listed in **Exhibit A** below all Inventions conceived, developed, or owned by Employee prior to **{{effective_date}}** that Employee wishes to exclude from this Agreement (\"Prior Inventions\"). If no Prior Inventions are listed, Employee represents that none exist. Employee shall not incorporate any Prior Invention or third-party open-source or proprietary code into any Company product, codebase, or deliverable without Company's prior written approval. If Employee incorporates a Prior Invention into a Company product with or without authorization, Employee grants Company a non-exclusive, perpetual, irrevocable, royalty-free, worldwide license to use, modify, and distribute such Prior Invention solely as incorporated into Company's products and services.\n\n## 6. Mandatory Statutory Employee Invention Carve-Out Notice\n**THIS AGREEMENT DOES NOT APPLY TO ANY INVENTION THAT QUALIFIES FULLY FOR EXCLUSION UNDER APPLICABLE STATE LAW**, including California Labor Code §§ 2870–2872, Delaware Code Title 19 § 805, Illinois Employee Patent Act (765 ILCS 1060/2), Kansas Stat. Ann. § 44-130, Minnesota Stat. § 181.78, Nevada Rev. Stat. § 600.500, New Jersey Stat. Ann. § 34:1B-265, New York Labor Law § 203-f, North Carolina Gen. Stat. §§ 66-57.1 to 66-57.2, Utah Code Ann. §§ 34-39-1 to 34-39-3, and Washington Rev. Code §§ 49.44.140–49.44.150.\n\nSpecifically, Employee is hereby notified that this Agreement does **not** require Employee to assign any Invention that Employee developed **entirely on Employee's own time** without using Company's equipment, supplies, facilities, or trade secret information, **except** for those Inventions that either: (1) relate at the time of conception or reduction to practice to Company's business, or actual or demonstrably anticipated research or development of Company; or (2) result from any work performed by Employee for Company. Employee bears the burden of proving that an Invention qualifies for this statutory exclusion.\n\n## 7. Return of Company Property & Digital Access\nUpon separation from employment for any reason, or earlier upon Company's written request, Employee shall return all Company property, devices, access badges, keys, documents, storage media, and copies of Confidential Information **{{return_property_deadline}}**, and shall permanently delete any Company data stored on personal devices or accounts after confirming Company has retained archival copies.\n\n## 8. At-Will Employment Preservation & Non-Compete Notice\nNothing in this Agreement alters the **at-will** nature of Employee's employment, which may be terminated by either Company or Employee at any time, with or without cause or advance notice, except where restricted by applicable law (including the Montana Wrongful Discharge from Employment Act, Mont. Code Ann. § 39-2-901 et seq., after completion of any applicable probationary period for Montana-based employees). This Agreement does **not** impose a post-employment non-competition covenant; any restrictive covenants, if enforceable in {{employee_work_state}}, must be set forth in a separate legally compliant instrument.\n\n## 9. Governing Law, Severability & Entire Agreement\nThis Agreement shall be governed by the laws of **{{governing_state}}** without regard to conflict-of-law principles (subject to mandatory employee-protection statutes of **{{employee_work_state}}**, such as Cal. Lab. Code § 925 where applicable). If any provision is held invalid or overbroad, it shall be narrowed or severed to the minimum extent necessary so that the remaining provisions remain in full force. This Agreement, together with Exhibit A and any written Offer Letter or employment contract referenced in Section 1, constitutes the **Entire Agreement** between the parties regarding confidentiality and intellectual property assignment, and may be amended only in a writing signed by both parties.\n\n## 10. Signatures & Exhibit A (Prior Inventions Disclosure)\n**EXHIBIT A — LIST OF PRIOR INVENTIONS EXCLUDED FROM ASSIGNMENT:**\n> {{prior_inventions_list}}\n\nIN WITNESS WHEREOF, the parties have executed this Employee Confidentiality and Invention Assignment Agreement as of **{{effective_date}}**.\n\n**Employee:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{employee_name}}\n\n**Company ({{company_name}}):**\nAuthorized Signature: ______________________________  Date: _______________\nPrinted Name & Title: ______________________________\n"
+  },
+  {
+    "id": "tpl-sales-rep-commission",
+    "kind": "template",
+    "audience": "business",
+    "title": "Sales Representative & Commission Agreement",
+    "category": "employment",
+    "aliases": [
+      "Sales Commission Plan Agreement",
+      "Commissioned Sales Representative Contract",
+      "Independent Sales Rep Agreement",
+      "Written Commission Contract (CA Lab. Code 2751)",
+      "Wholesale Sales Representative Agreement"
+    ],
+    "summary": "Clean-room Sales Representative and Commission Agreement defining assigned territory and accounts, commission calculation rates, explicit 'earned' versus 'payable' triggers, chargeback and refund adjustments, draw/advance reconciliation, periodic accounting statements, and statutory post-termination payout timelines tailored for California Labor Code § 2751, New York Labor Law § 191-c, and state Wholesale Sales Representative Acts.",
+    "stateClauseHooks": [
+      "governing_law",
+      "worker_classification",
+      "non_compete"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required; however, California Labor Code § 2751 and New York Labor Law § 191-c strictly require a written commission contract signed by the Company with a signed receipt or copy retained for the Sales Representative.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Effective Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date this Sales Representative and Commission Agreement takes effect."
+      },
+      {
+        "key": "company_name",
+        "label": "Company Legal Name",
+        "placeholder": "Apex Industrial Supply, LLC",
+        "required": true,
+        "helpText": "Full legal name of the principal or employer paying commissions."
+      },
+      {
+        "key": "company_address",
+        "label": "Company Notice Address",
+        "placeholder": "250 Park Avenue, Suite 900, New York, NY 10177",
+        "required": true,
+        "helpText": "Official business address of the Company."
+      },
+      {
+        "key": "rep_name",
+        "label": "Sales Representative Full Legal Name",
+        "placeholder": "Alex Rivera",
+        "required": true,
+        "helpText": "Full legal name of the commissioned employee or independent sales representative."
+      },
+      {
+        "key": "rep_address",
+        "label": "Sales Representative Address",
+        "placeholder": "118 Maplewood Drive, Stamford, CT 06902",
+        "required": true,
+        "helpText": "Mailing address for notices and commission statements."
+      },
+      {
+        "key": "engagement_status",
+        "label": "Worker Classification Status",
+        "placeholder": "W-2 Commissioned Employee (or 1099 Independent Sales Representative)",
+        "required": true,
+        "helpText": "Specify whether the Representative is a W-2 employee or an independent 1099 wholesale sales representative."
+      },
+      {
+        "key": "assigned_territory_and_accounts",
+        "label": "Assigned Territory, Products & Accounts",
+        "placeholder": "Northeast Region (NY, NJ, CT, MA) commercial enterprise accounts for Company's SaaS and hardware catalog, excluding House Accounts listed in Schedule A",
+        "required": true,
+        "helpText": "Define geographic territory, vertical, product lines, and any excluded house accounts."
+      },
+      {
+        "key": "commission_rate_schedule",
+        "label": "Commission Rate & Calculation Formula",
+        "placeholder": "10% of Net Collected Revenue on new logos up to $500,000 annual quota; 12% accelerator above $500,000; 5% on customer renewals",
+        "required": true,
+        "helpText": "Exact mathematical formula, commissionable base (Net Collected Revenue vs. Gross Invoiced), and any tiered accelerators."
+      },
+      {
+        "key": "earned_and_payable_trigger",
+        "label": "Commission Earned & Payable Trigger",
+        "placeholder": "Earned upon Company's receipt of cleared customer payment for an accepted order; payable within fifteen (15) calendar days after the close of the calendar month in which payment is collected",
+        "required": true,
+        "helpText": "Unambiguously distinguish when a commission is 'earned' versus when it becomes 'payable'."
+      },
+      {
+        "key": "draw_or_advance_terms",
+        "label": "Base Salary / Draw & Advance Terms",
+        "placeholder": "No draw (base salary of $75,000/year paid semi-monthly) — or $4,000/month recoverable draw reconciled quarterly against earned commissions",
+        "required": true,
+        "helpText": "Specify base salary (if W-2) or whether any draw/advance is recoverable or non-recoverable."
+      },
+      {
+        "key": "chargeback_and_refund_terms",
+        "label": "Chargebacks, Refunds & Bad-Debt Adjustments",
+        "placeholder": "Commissions on customer orders refunded, canceled, or written off as uncollectible within 90 days of invoice shall be credited against future payable commissions (subject to state wage-deduction limits)",
+        "required": true,
+        "helpText": "Explain how customer cancellations, returns, or chargebacks adjust future commission calculations."
+      },
+      {
+        "key": "statement_dispute_days",
+        "label": "Commission Statement Dispute Window (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Number of calendar days Representative has to raise written objections to a periodic commission statement."
+      },
+      {
+        "key": "post_termination_payout_terms",
+        "label": "Post-Termination Commission Payout Timeline",
+        "placeholder": "All commissions earned as of separation paid within five (5) business days of termination (or sooner if required by state final-wage law); commissions on pre-termination accepted orders collected after separation paid within five (5) business days after Company's receipt of customer payment",
+        "required": true,
+        "helpText": "Timeline for paying earned and pipeline commissions after termination (verify NY Lab. Law § 191-c 5-business-day rule and state Wholesale Sales Rep Acts)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "New York",
+        "required": true,
+        "helpText": "State law governing this Agreement (note: mandatory commission statutes in the Representative's work state often cannot be waived)."
+      }
+    ],
+    "jurisdictionNotes": [
+      "California Labor Code § 2751 mandates that whenever an employer pays an employee commissions for services rendered in California, the contract must be in writing, set forth the method by which commissions are computed and paid, and the employer must give a signed copy to the employee and obtain a signed receipt.",
+      "New York Labor Law § 191-c (for independent wholesale sales representatives) and § 191(1)(c) (for commissioned employees) require written commission terms and prompt post-termination payment (within 5 business days of termination or of becoming due for independent reps); late payment triggers double damages plus reasonable attorney's fees.",
+      "Approximately 35 U.S. states (including IL, TX, OH, PA, GA, MI, NJ, and WA) have enacted Wholesale Sales Representative Acts imposing double or treble statutory damages and mandatory attorney's fees when a principal fails to pay earned post-termination commissions on time — and most prohibit contractual waivers of these rights.",
+      "Misclassifying a W-2 employee as an independent 1099 sales representative exposes the Company to back overtime, payroll taxes, and statutory penalties under the federal FLSA and state ABC tests (such as CA AB 5 and MA G.L. c. 149 § 148B)."
+    ],
+    "templateMarkdown": "# SALES REPRESENTATIVE & COMMISSION AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal or tax advice. Commission contracts are governed by strict state wage-payment and wholesale sales representative statutes (including Cal. Lab. Code § 2751, N.Y. Lab. Law § 191-c, and multi-state double/treble-damages acts). Have employment or commercial counsel in **{{governing_state}}** review before execution.\n\n## 1. Parties, Classification & Effective Date\nThis Sales Representative and Commission Agreement (\"Agreement\") is entered into as of **{{effective_date}}** by and between:\n\n- **Company:** {{company_name}}, located at {{company_address}} (\"Company\"); and\n- **Sales Representative:** {{rep_name}}, located at {{rep_address}} (\"Representative\").\n\n**Engagement Status:** Representative is engaged as a **{{engagement_status}}**. If engaged as an independent sales representative, Representative operates an independent business, controls the manner and means of solicitation, and is solely responsible for self-employment taxes and business expenses; if engaged as a W-2 employee, Representative is subject to Company employment policies, payroll withholding, and applicable federal and state wage-and-hour laws.\n\n## 2. Assigned Territory, Products & Accounts\nCompany assigns Representative the following territory, product scope, and customer accounts (\"Assigned Territory\"):\n\n> {{assigned_territory_and_accounts}}\n\nAll customer orders solicited by Representative are subject to Company's written credit approval, pricing guidelines, and formal acceptance. Company reserves the right to modify pricing, product offerings, or territory boundaries prospectively upon written notice, provided that no modification shall retroactively reduce commissions already earned on previously accepted orders.\n\n## 3. Commission Rate Schedule & Calculation Method\nRepresentative shall earn commissions calculated strictly according to the following formula:\n\n> **Commission Formula:** {{commission_rate_schedule}}\n\nUnless explicitly included in the Commission Formula above, \"Net Collected Revenue\" excludes sales taxes, value-added taxes, shipping and freight charges, insurance, duties, third-party pass-through fees, trade discounts, and credits.\n\n## 4. Explicit \"Earned\" vs. \"Payable\" Trigger\nTo prevent ambiguity under state wage and commission statutes, the parties expressly define when commissions are earned and payable as follows:\n\n> **Earned & Payable Rule:** {{earned_and_payable_trigger}}\n\nA commission is not deemed \"earned\" until every condition stated in the Earned & Payable Rule above has been satisfied. Where multiple representatives materially contribute to a single transaction, Company shall allocate split credit in writing prior to closing in accordance with Company's published split-credit policy.\n\n## 5. Base Compensation, Draws & Advance Reconciliation\n**Base / Draw Structure:** {{draw_or_advance_terms}}.\n\nIf a recoverable draw or commission advance is provided, such draw shall be offset against commissions subsequently earned in accordance with the reconciliation schedule above, subject to all applicable minimum-wage, overtime, and lawful wage-deduction limits under federal and **{{governing_state}}** law. No unearned draw balance shall be deducted from final wages in violation of applicable state wage-payment statutes.\n\n## 6. Chargebacks, Refunds & Customer Cancellations\n**Adjustments:** {{chargeback_and_refund_terms}}.\n\nWhere a customer receives a refund, credit memo, or chargeback after a commission has been paid, Company may adjust subsequent unearned or pending commission calculations only to the extent permitted by applicable state law and in proportion to the refunded revenue. Company shall itemize any adjustment on the corresponding Commission Statement.\n\n## 7. Periodic Commission Accounting Statements\nWith each commission payment cycle, Company shall furnish Representative with a written or electronic **Commission Statement** detailing: (a) customer name and invoice/order identifier, (b) gross and net commissionable revenue collected, (c) applicable commission rate or tier, (d) any draw offsets or Section 6 adjustments, and (e) net commission payable.\n\nRepresentative shall review each Commission Statement and notify Company in writing of any claimed calculation error within **{{statement_dispute_days}}** calendar days of receipt. Company shall investigate good-faith disputes and issue any verified adjustment within fifteen (15) business days. Nothing herein shortens any longer statutory limitation period mandated by state wage-and-hour law.\n\n## 8. Termination & Post-Termination Commission Payouts\nEither party may terminate this engagement in accordance with the underlying Offer Letter, independent contractor agreement, or at-will employment relationship. Upon termination for any reason, post-termination commissions shall be calculated and paid as follows:\n\n> **Post-Termination Payout Schedule:** {{post_termination_payout_terms}}\n\n**Statutory Compliance Preservation:** Notwithstanding any shorter or longer contractual period above, Company shall pay all earned post-termination commissions strictly within the maximum statutory deadlines required by applicable law — including **California Labor Code §§ 201–203 & 2751**, **New York Labor Law § 191-c** (requiring payment within five (5) business days after termination or within five (5) business days after commissions become due), and any applicable **State Wholesale Sales Representative Act** imposing statutory double or treble damages and attorney's fees for late payment.\n\n## 9. Confidentiality & Return of Property\nRepresentative shall keep Company's pricing, customer lists, pipelines, and trade secrets strictly confidential and return all Company records, CRM access, samples, and materials upon separation. Nothing herein restricts protected whistleblower disclosures under the Defend Trade Secrets Act (18 U.S.C. § 1833(b)), NLRA Section 7 wage discussions (if an employee), or lawful reports to government agencies.\n\n## 10. Governing Law, Entire Agreement & Signed Receipt\nThis Agreement is governed by the laws of **{{governing_state}}**, provided that mandatory statutory protections of the state where Representative regularly performs sales services shall apply where non-waivable. If any provision is held unenforceable, the remaining terms shall remain effective. This Agreement constitutes the **Entire Agreement** regarding commission computation and payment and supersedes all prior oral or written commission plans; it may be modified only in a signed writing delivered prospectively.\n\n**Signed Copy & Receipt Acknowledgment (Cal. Lab. Code § 2751 / N.Y. Lab. Law § 191-c):** By signing below, Representative acknowledges receipt of a fully executed copy of this written Sales Representative and Commission Agreement.\n\n**Company ({{company_name}}):**\nAuthorized Signature: ______________________________  Date: _______________\nPrinted Name & Title: ______________________________\n\n**Sales Representative:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{rep_name}}\n"
+  },
+  {
+    "id": "tpl-remote-work-byod",
+    "kind": "template",
+    "audience": "business",
+    "title": "Remote Work & BYOD Expense Reimbursement Agreement",
+    "category": "employment",
+    "aliases": [
+      "Telecommuting and Expense Reimbursement Agreement",
+      "Work From Home and BYOD Policy Agreement",
+      "Remote Employee Stipend Agreement",
+      "Home Office Reimbursement and Device Security Agreement",
+      "CA Lab. Code 2802 Remote Work Agreement"
+    ],
+    "summary": "Clean-room Remote Work and Bring-Your-Own-Device (BYOD) Agreement governing approved remote work location and multi-state tax/relocation approval, non-exempt timekeeping and meal/rest break compliance, mandatory business-expense stipends and itemized supplemental reimbursement (addressing CA Lab. Code § 2802, IL 820 ILCS 115/9.5, and 9 other reimbursement states), MDM security and personal-data privacy boundaries, and workers' compensation home-workspace safety.",
+    "stateClauseHooks": [
+      "governing_law",
+      "worker_classification",
+      "privacy_recording"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required; both the Company and the Remote Employee should execute and retain a signed copy in the Employee's personnel file alongside any home-office equipment inventory.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Effective Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date this Remote Work and BYOD Agreement takes effect."
+      },
+      {
+        "key": "company_name",
+        "label": "Company Legal Name",
+        "placeholder": "Beacon Cloud Systems, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the employer."
+      },
+      {
+        "key": "company_address",
+        "label": "Company Headquarters Address",
+        "placeholder": "1200 Western Avenue, Suite 500, Seattle, WA 98101",
+        "required": true,
+        "helpText": "Principal office address of the Company."
+      },
+      {
+        "key": "employee_name",
+        "label": "Employee Full Legal Name",
+        "placeholder": "Morgan Chen",
+        "required": true,
+        "helpText": "Full legal name of the remote employee."
+      },
+      {
+        "key": "employee_title",
+        "label": "Employee Job Title",
+        "placeholder": "Customer Success Manager",
+        "required": true,
+        "helpText": "Employee's position title."
+      },
+      {
+        "key": "flsa_classification",
+        "label": "FLSA Overtime Classification",
+        "placeholder": "Non-Exempt (hourly, eligible for overtime and statutory meal/rest breaks) — or Exempt (salaried)",
+        "required": true,
+        "helpText": "Specify whether the Employee is Exempt or Non-Exempt under federal FLSA and state wage-and-hour laws."
+      },
+      {
+        "key": "approved_remote_location",
+        "label": "Approved Remote Work Address & State",
+        "placeholder": "315 Pinecrest Way, San Diego, CA 92103 (California)",
+        "required": true,
+        "helpText": "Exact physical residence or remote workspace address approved for payroll tax, workers' comp, and employment law compliance."
+      },
+      {
+        "key": "relocation_notice_days",
+        "label": "Advance Notice Required Before Relocation (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Minimum calendar days of advance written notice and approval required before working from a different state or country."
+      },
+      {
+        "key": "work_schedule_and_breaks",
+        "label": "Core Work Hours & Timekeeping Rules",
+        "placeholder": "Monday–Friday, 8:30 AM to 5:00 PM Pacific Time; non-exempt employees must record all hours worked and take uninterrupted 30-minute meal and 10-minute rest breaks per state law",
+        "required": true,
+        "helpText": "Expected availability window, overtime pre-approval rule, and mandatory meal/rest break compliance."
+      },
+      {
+        "key": "monthly_expense_stipend",
+        "label": "Monthly Remote Work Expense Stipend",
+        "placeholder": "$125.00 per month ($75 internet + $50 mobile phone), plus up to $1,000.00 one-time ergonomic home-office setup allowance",
+        "required": true,
+        "helpText": "Recurring stipend and one-time equipment allowance for necessary remote-work expenses."
+      },
+      {
+        "key": "reimbursement_submission_window",
+        "label": "Supplemental Expense Claim Window & Payout",
+        "placeholder": "Submitted within 30 calendar days of incurring the expense via Company's expense portal; reimbursed on the next regular payroll cycle (within 30 days)",
+        "required": true,
+        "helpText": "Procedure for Employees whose actual necessary business expenses exceed the monthly stipend (critical for CA Lab. Code § 2802 / IL 820 ILCS 115/9.5 compliance)."
+      },
+      {
+        "key": "byod_security_requirements",
+        "label": "BYOD Security & Containerization Controls",
+        "placeholder": "Full-disk encryption, biometric/PIN screen lock (5-minute timeout), MFA, up-to-date OS patches, and work-profile MDM containerization (selective corporate-data wipe only)",
+        "required": true,
+        "helpText": "Minimum security standards and MDM scope for personally owned phones or laptops used for work."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "California",
+        "required": true,
+        "helpText": "State whose laws govern this Agreement (typically the Employee's approved remote work state)."
+      }
+    ],
+    "jurisdictionNotes": [
+      "California (Cal. Lab. Code § 2802), Illinois (820 ILCS 115/9.5), District of Columbia, Iowa, Massachusetts, Minnesota, Montana, New Hampshire, North Dakota, South Dakota, and Washington impose mandatory or enforceable business-expense reimbursement obligations on employers — including a reasonable percentage of personal home internet, cell phone, and necessary home-office equipment for remote workers.",
+      "Under California and Illinois precedent, paying a flat monthly stipend alone is insufficient unless the policy explicitly notifies employees of their right to submit itemized documentation for supplemental reimbursement whenever actual necessary business expenses exceed the stipend.",
+      "Unauthorized relocation by a remote employee to another state can immediately trigger corporate income tax nexus, state payroll withholding, unemployment insurance registration, workers' compensation coverage gaps, and stricter state employment laws.",
+      "BYOD Mobile Device Management (MDM) policies must distinguish corporate containers from personal photos, messages, and location data to avoid violations of the federal Stored Communications Act, Computer Fraud and Abuse Act, and state employee-privacy and electronic-monitoring statutes (such as NY, CT, and DE monitoring-notice laws)."
+    ],
+    "templateMarkdown": "# REMOTE WORK & BYOD EXPENSE REIMBURSEMENT AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal or tax advice. Remote employment triggers multi-state payroll tax, workers' compensation, wage-and-hour, employee-privacy, and mandatory expense-reimbursement statutes (including Cal. Lab. Code § 2802 and 820 ILCS 115/9.5). Have employment counsel in **{{governing_state}}** review before rollout.\n\n## 1. Parties, Role & Effective Date\nThis Remote Work and Bring-Your-Own-Device (\"BYOD\") Expense Reimbursement Agreement (\"Agreement\") is entered into as of **{{effective_date}}** between:\n\n- **Company:** {{company_name}}, with headquarters at {{company_address}} (\"Company\"); and\n- **Employee:** {{employee_name}}, serving as **{{employee_title}}** (\"Employee\"), classified as **{{flsa_classification}}**.\n\nThis Agreement supplements Employee's Offer Letter, Employee Handbook, and Confidentiality Agreement and does not alter Employee's at-will employment status (where applicable under state law).\n\n## 2. Approved Remote Work Location & Multi-State Relocation Covenant\n**Authorized Location:** Employee is authorized to perform remote work from the following primary physical location (\"Approved Remote Location\"):\n\n> **Approved Remote Location:** {{approved_remote_location}}\n\n**Mandatory Relocation Approval:** Because Employee's physical work location determines Company's state payroll tax withholding, unemployment insurance, workers' compensation coverage, and employment law compliance, Employee shall **not** relocate permanently or work temporarily from another state or country without providing at least **{{relocation_notice_days}}** calendar days' advance written notice to Human Resources and receiving prior written approval from Company. Company reserves the right to deny a relocation request or adjust compensation or remote eligibility where business, tax, or legal constraints require.\n\n## 3. Work Hours, Timekeeping & Meal/Rest Break Compliance\n**Schedule & Availability:** {{work_schedule_and_breaks}}.\n\n**Strict Non-Exempt Timekeeping Rule:** If Employee is classified as Non-Exempt, Employee must accurately record all time worked — including remote logins, emails, chats, and phone calls — using Company's timekeeping system. **Off-the-clock work is strictly prohibited.** Non-Exempt Employees must obtain prior written manager approval before working overtime (though all overtime actually worked will be paid as required by law) and must take all uninterrupted meal and rest periods mandated by the laws of the Approved Remote Location.\n\n## 4. Mandatory Business Expense Stipend & Itemized Reimbursement Workflow\nCompany reimburses all necessary and reasonable business expenses directly incurred by Employee in discharging remote job duties, in compliance with **California Labor Code § 2802**, **Illinois Wage Payment and Collection Act (820 ILCS 115/9.5)**, and comparable reimbursement mandates in **DC, IA, MA, MN, MT, NH, ND, SD, and WA**.\n\n1. **Standard Monthly Stipend & Setup Allowance:** Company shall pay Employee **{{monthly_expense_stipend}}** to cover reasonable home internet, business mobile phone usage, and standard home-office supplies.\n2. **Right to Supplemental Itemized Reimbursement:** If Employee's actual necessary business expenses (including internet, phone, postage, software, or required ergonomic equipment) exceed the standard stipend in any month, Employee has the **unrestricted right** to request supplemental reimbursement by submitting receipts or billing statements as follows: **{{reimbursement_submission_window}}**. Employee shall not absorb necessary work expenses out of pocket.\n3. **Company-Owned Equipment:** Any hardware purchased directly by Company remains Company property, must be used primarily for Company business, and must be returned promptly upon separation at Company's shipping expense.\n\n## 5. BYOD Security, MDM & Personal-Data Privacy Boundary\nIf Employee elects or is permitted to access Company email, messaging, or applications on a personally owned smartphone, tablet, or computer (\"BYOD Device\"):\n\n1. **Minimum Security Controls:** Employee shall maintain the following safeguards on any BYOD Device: **{{byod_security_requirements}}**. Employee shall immediately report any lost, stolen, or compromised BYOD Device to Company IT.\n2. **Corporate Container & Personal Privacy Boundary:** Company shall limit Mobile Device Management (\"MDM\") or security agents to an isolated corporate work profile/container wherever technically feasible. Company **shall not** intentionally access, inspect, monitor, or delete Employee's personal photos, personal text messages, personal email accounts, banking apps, or off-duty GPS location data.\n3. **Selective Wipe Upon Separation or Loss:** Upon separation from employment or reported device loss, Company may execute a **selective corporate wipe** removing only Company email, files, credentials, and corporate-managed apps from the BYOD Device. Employee understands that a full factory wipe will not be triggered unless Employee explicitly consents or a full-device security emergency makes selective container removal technically impossible, and Employee is advised to back up personal data independently.\n4. **Electronic Monitoring Notice:** Employee acknowledges that communications, files, and activity conducted within Company-owned systems, networks, VPNs, and corporate-managed containers may be logged and monitored by Company for security, compliance, and operational purposes (constituting written notice where required by state electronic-monitoring statutes).\n\n## 6. Home Workspace Safety & Workers' Compensation\nEmployee agrees to maintain a clean, safe, and ergonomically appropriate designated home workspace free of recognized hazards during working hours. Workers' compensation coverage applies to injuries arising out of and in the course of employment while performing authorized duties within the designated home workspace during scheduled work hours. Employee must report any work-related injury or illness occurring at the Approved Remote Location to Human Resources immediately (and no later than twenty-four (24) hours after the incident) so Company can timely file statutory workers' compensation notices.\n\n## 7. Confidentiality, Return of Property & Termination of Remote Arrangement\nEmployee shall protect Company Confidential Information at the Approved Remote Location by preventing unauthorized household members or visitors from viewing screens, overhearing confidential calls, or accessing Company documents. Company may modify or revoke remote work privileges prospectively upon reasonable written notice if operational needs change or performance standards are not met, subject to applicable disability-accommodation laws (such as the ADA).\n\n## 8. Governing Law, Entire Agreement & Acknowledgment\nThis Agreement shall be governed by the laws of **{{governing_state}}** and applicable federal law. If any provision is held invalid, the remaining provisions shall remain enforceable. This Agreement constitutes the **Entire Agreement** regarding remote work, BYOD usage, and remote business-expense reimbursement and may be amended only in writing.\n\n**Employee Acknowledgment:** I have read, understood, and agree to this Remote Work and BYOD Expense Reimbursement Agreement, including my right to submit itemized claims for any necessary business expenses exceeding my monthly stipend.\n\n**Employee:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{employee_name}}\n\n**Company ({{company_name}}):**\nAuthorized Signature: ______________________________  Date: _______________\nPrinted Name & Title: ______________________________\n"
+  },
+  {
+    "id": "tpl-employee-pip-termination",
+    "kind": "template",
+    "audience": "business",
+    "title": "Employee Performance Improvement Plan (PIP) & Termination Notice",
+    "category": "employment",
+    "aliases": [
+      "Performance Improvement Plan (PIP)",
+      "Employee Termination Letter and Final Pay Notice",
+      "Involuntary Separation Notice",
+      "30-60-90 Day Performance Plan",
+      "HR Disciplinary and Offboarding Notice"
+    ],
+    "summary": "Dual-use HR documentation template containing Part I (Performance Improvement Plan with objective deficiencies, measurable 30/60/90-day milestones, coaching check-ins, and company support) and Part II (Formal Separation & Termination Notice with final paycheck delivery date, accrued PTO/vacation payout disclosure flagging state no-forfeiture and same-day final-pay laws, COBRA/benefits notice, and property return).",
+    "stateClauseHooks": [
+      "governing_law",
+      "worker_classification",
+      "settlement_1542"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required; however, an HR representative or second manager should witness delivery where feasible, and the Employer should retain a dated copy noting whether the Employee signed to acknowledge receipt or declined to sign.",
+    "variables": [
+      {
+        "key": "notice_date",
+        "label": "Document Issuance Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date this PIP or Termination Notice is delivered to the Employee."
+      },
+      {
+        "key": "document_mode",
+        "label": "Active Document Mode",
+        "placeholder": "Part I — Performance Improvement Plan (PIP) Only (or Part II — Final Separation & Termination Notice)",
+        "required": true,
+        "helpText": "Specify whether this issuance activates Part I (PIP), Part II (Termination Notice), or documents transition from PIP to Termination."
+      },
+      {
+        "key": "company_name",
+        "label": "Company Legal Name",
+        "placeholder": "Summit Logistics Group, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the employer."
+      },
+      {
+        "key": "company_hr_contact",
+        "label": "HR Contact Name, Email & Phone",
+        "placeholder": "Dana Patel, HR Director (hr@summitlogistics.example | 555-019-2834)",
+        "required": true,
+        "helpText": "Designated HR contact for final pay, benefits, COBRA, and property return questions."
+      },
+      {
+        "key": "employee_name",
+        "label": "Employee Full Legal Name",
+        "placeholder": "Samira Brooks",
+        "required": true,
+        "helpText": "Full legal name of the Employee."
+      },
+      {
+        "key": "employee_title_and_dept",
+        "label": "Employee Title & Department",
+        "placeholder": "Operations Coordinator — Fulfillment Operations",
+        "required": true,
+        "helpText": "Current job title and department."
+      },
+      {
+        "key": "manager_name",
+        "label": "Supervising Manager Name & Title",
+        "placeholder": "Chris Alvarez, Operations Manager",
+        "required": true,
+        "helpText": "Name and title of the Employee's direct supervisor."
+      },
+      {
+        "key": "performance_deficiencies",
+        "label": "Objective Performance Deficiencies (Part I — PIP)",
+        "placeholder": "1. Weekly shipment reconciliation reports submitted 2–4 days late in 5 of the last 6 weeks; 2. Order-entry error rate averaged 8.4% vs. the 2.0% team standard (or 'N/A — Direct Separation')",
+        "required": true,
+        "helpText": "Fact-based, measurable performance or conduct gaps tied to job expectations (avoid subjective or protected-characteristic remarks)."
+      },
+      {
+        "key": "pip_milestones_and_timeline",
+        "label": "Measurable 30/60/90-Day Milestones & Duration (Part I — PIP)",
+        "placeholder": "60-day PIP (June 1 – July 31, 2026): Day 30 — 100% on-time weekly reports and error rate <= 3.5%; Day 60 — sustained 100% on-time delivery and error rate <= 2.0% (or 'N/A — Direct Separation')",
+        "required": true,
+        "helpText": "Concrete, objective benchmarks and target dates (e.g., 30, 60, or 90 days) required for successful PIP completion."
+      },
+      {
+        "key": "coaching_and_support_plan",
+        "label": "Coaching Check-Ins & Company Support (Part I — PIP)",
+        "placeholder": "Bi-weekly 30-minute 1:1 coaching meetings every other Tuesday at 10:00 AM with Manager; refresher training on ERP reconciliation module completed by Day 10",
+        "required": true,
+        "helpText": "Scheduled review check-ins, training, or resources the Company will provide during the PIP."
+      },
+      {
+        "key": "termination_effective_date",
+        "label": "Termination Effective Date (Part II — Separation)",
+        "placeholder": "August 3, 2026 at 5:00 PM (or 'N/A — Active PIP Only')",
+        "required": true,
+        "helpText": "Official final date and time of employment if issuing Part II."
+      },
+      {
+        "key": "final_paycheck_delivery",
+        "label": "Final Paycheck Amount, Timing & Delivery Method (Part II)",
+        "placeholder": "All earned wages through the Termination Effective Date delivered on the date of involuntary separation via live check / authorized direct deposit (compliant with state final-pay timing)",
+        "required": true,
+        "helpText": "Exact final paycheck delivery date and method (check same-day involuntary final-pay states such as CA, CO, MA, MT, and NV)."
+      },
+      {
+        "key": "pto_vacation_payout_terms",
+        "label": "Accrued Unused PTO / Vacation Payout (Part II)",
+        "placeholder": "42.5 hours of accrued, unused vacation/PTO paid out in full with final wages (or per state no-forfeiture law and Company handbook)",
+        "required": true,
+        "helpText": "Specify accrued unused vacation/PTO hours and payout amount; verify no-forfeiture states (CA, CO, IL, LA, MA, MT, NE, ND, RI)."
+      },
+      {
+        "key": "benefits_and_cobra_notice",
+        "label": "Benefits End Date & COBRA / State Continuation Info (Part II)",
+        "placeholder": "Group health coverage ends on the last day of the separation month; formal COBRA (or state mini-COBRA) election packet mailed within 14 days by Benefits Administrator",
+        "required": true,
+        "helpText": "Health/401(k)/equity termination dates and COBRA continuation election instructions."
+      },
+      {
+        "key": "property_return_instructions",
+        "label": "Company Property & Access Return Instructions (Part II)",
+        "placeholder": "Return laptop, badge, and corporate card by 5:00 PM on Termination Effective Date (or via prepaid FedEx box shipped to Employee's address); IT access revokes at separation",
+        "required": true,
+        "helpText": "Instructions for returning physical property, keys, devices, and revoking digital access."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "California",
+        "required": true,
+        "helpText": "State where the Employee works (controls final-pay deadlines, PTO payout rules, and mandatory separation notices)."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Final-paycheck timing on involuntary termination varies sharply by state: California (Cal. Lab. Code § 201), Colorado, Massachusetts, Montana (immediately unless written policy allows next payday), and Nevada generally require payment on the same day or immediately upon involuntary discharge, with steep waiting-time penalties (up to 30 days' wages in CA) for late payment.",
+      "California, Colorado, Illinois, Louisiana, Massachusetts, Montana, Nebraska, North Dakota, and Rhode Island generally prohibit 'use-it-or-lose-it' forfeiture of accrued, unused vacation or earned PTO upon separation and require full payout with final wages.",
+      "Several states require mandatory written separation notices upon termination — including California (EDD DE 2320 pamphlet + Notice to Employee as to Change in Relationship), New York (NY Lab. Law § 195(6) written notice of termination and benefits end date within 5 working days + Record of Employment), Georgia (DOL-800), Illinois, Massachusetts, Michigan, and New Jersey.",
+      "This notice is NOT a Severance Agreement or Release of Claims. If the Employer offers severance pay in exchange for a waiver of claims, a separate legally compliant Severance & Release Agreement (incorporating OWBPA 21/45-day review and 7-day revocation periods for employees age 40+, and Cal. Civ. Code § 1542 waiver language where applicable) must be used."
+    ],
+    "templateMarkdown": "# EMPLOYEE PERFORMANCE IMPROVEMENT PLAN (PIP) & TERMINATION NOTICE\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This dual-use HR template is provided for educational and documentation purposes only and does not constitute legal advice. Employee discipline, involuntary termination, final paycheck timing, PTO payout, and statutory separation notices are strictly governed by federal and **{{governing_state}}** law. Have qualified employment counsel review high-risk terminations prior to delivery. **This notice does not constitute a severance release or waiver of legal claims.**\n\n## 1. Employee Information & Active Document Mode\n- **Issuance Date:** {{notice_date}}\n- **Active Mode:** {{document_mode}}\n- **Company:** {{company_name}} (\"Company\")\n- **Employee:** {{employee_name}} (\"Employee\")\n- **Title & Department:** {{employee_title_and_dept}}\n- **Supervising Manager:** {{manager_name}}\n- **HR Contact:** {{company_hr_contact}}\n- **Work Jurisdiction:** {{governing_state}}\n\n## 2. Part I — Performance Improvement Plan (PIP): Objective Deficiencies\n*(Complete Sections 2–4 when issuing a Performance Improvement Plan; enter N/A if issuing Part II Direct Separation only.)*\n\nThe purpose of this Performance Improvement Plan (\"PIP\") is to identify specific, measurable gaps between Employee's recent performance and the established standards of the **{{employee_title_and_dept}}** role, and to provide a structured opportunity for sustained improvement.\n\n**Documented Performance Deficiencies:**\n> {{performance_deficiencies}}\n\n## 3. Part I — Measurable 30/60/90-Day Milestones & Coaching Support\nTo successfully complete this PIP, Employee must achieve and sustain the following objective benchmarks:\n\n- **Measurable Milestones & Review Timeline:** {{pip_milestones_and_timeline}}\n- **Coaching Check-Ins & Company Resources:** {{coaching_and_support_plan}}\n\n**Accommodation Notice:** If Employee believes any medical condition, disability, or pregnancy-related need is affecting performance and requires a reasonable accommodation under the Americans with Disabilities Act (ADA) or **{{governing_state}}** law, Employee should contact **{{company_hr_contact}}** promptly to initiate the confidential interactive process.\n\n## 4. Part I — PIP Outcomes & At-Will Preservation\nAt the conclusion of the PIP period (or earlier if performance deteriorates or serious misconduct occurs), Company will evaluate Employee's progress against the objective milestones above. Successful completion requires meeting and sustaining all benchmarks beyond the PIP period. Failure to demonstrate immediate and sustained improvement may result in further disciplinary action, up to and including termination of employment.\n\nNothing in this PIP creates a contract of employment for any fixed duration or alters the **at-will** nature of employment, which may be ended by either party at any time with or without cause or advance notice, except where modified by applicable law (including the Montana Wrongful Discharge from Employment Act, Mont. Code Ann. § 39-2-901 et seq., for post-probationary Montana employees).\n\n## 5. Part II — Formal Separation & Termination Notice\n*(Complete Sections 5–8 when delivering an involuntary termination or separation notice; enter N/A if issuing Part I PIP only.)*\n\nThis notice confirms that Employee's employment with **{{company_name}}** is terminated effective **{{termination_effective_date}}** (\"Termination Effective Date\"). Employee is relieved of all further work duties and authority to act on behalf of Company as of the Termination Effective Date.\n\n## 6. Part II — Final Paycheck & Accrued PTO / Vacation Payout\nCompany will process Employee's final wages and accrued paid time off in strict compliance with **{{governing_state}}** final-wage and no-forfeiture statutes:\n\n- **Final Paycheck Delivery:** {{final_paycheck_delivery}}\n- **Accrued Unused PTO / Vacation Payout:** {{pto_vacation_payout_terms}}\n- **Approved Business Expenses:** Any remaining reimbursable business expenses must be submitted with receipts to **{{company_hr_contact}}** within ten (10) business days for prompt reimbursement.\n\n> **Statutory Compliance Reminder:** Employers must verify **{{governing_state}}** mandatory final-pay deadlines (including same-day involuntary discharge rules in CA, CO, MA, MT, and NV) and state **no-forfeiture PTO/vacation payout laws** (including CA, CO, IL, LA, MA, MT, NE, ND, and RI). No unauthorized deductions may be withheld from final wages for unreturned Company property unless expressly permitted by state law.\n\n## 7. Part II — Benefits, COBRA & Unemployment Insurance Notice\n- **Group Benefits & COBRA Continuation:** {{benefits_and_cobra_notice}}\n- **Unemployment Insurance & State Notices:** Eligibility for unemployment insurance benefits is determined solely by the **{{governing_state}}** unemployment agency. Company will provide any mandatory state separation pamphlets or notices required by **{{governing_state}}** law (such as California EDD Form DE 2320 / Change-in-Relationship Notice or New York Labor Law § 195(6) written notice) concurrently with or within the statutory window following this notice.\n\n## 8. Part II — Return of Company Property & Continuing Obligations\n- **Property & System Access Return:** {{property_return_instructions}}\n- **Continuing Obligations:** Employee is reminded of ongoing post-employment obligations under any previously executed Confidentiality, Proprietary Information, or Invention Assignment Agreement (subject to all federal DTSA whistleblower immunity and state unlawful-acts disclosure carve-outs). Employee should confirm a current mailing address with **{{company_hr_contact}}** for delivery of Form W-2 and benefits correspondence.\n\n## 9. Entire Notice & Acknowledgment of Receipt\nThis document records the complete terms of the active **{{document_mode}}** issued on **{{notice_date}}** and shall be placed in Employee's personnel file. **Employee's signature below acknowledges only receipt of this document and does not necessarily indicate agreement with its contents or waive any legal rights or claims.**\n\n**Employee Acknowledgment of Receipt:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{employee_name}}\n*(If Employee declines to sign, Manager/HR notes date, time, and witness below.)*\n\n**Supervising Manager:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{manager_name}}\n\n**HR Representative / Witness:**\nSignature: ______________________________  Date: _______________\nPrinted Name & Title: ______________________________\n"
+  }
+]

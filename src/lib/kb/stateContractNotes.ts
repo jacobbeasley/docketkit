@@ -12,6 +12,7 @@ export const STATE_CONTRACT_NOTES_ATTRIBUTION =
 
 export const CONTRACT_DOMAIN_LABELS: Record<ContractPracticeDomain, string> = {
   commercial_tech: 'Commercial & Technology Contracts',
+  ip_creator_media: 'Intellectual Property, Creator & Media Law',
   corporate_ma: 'Corporate, LLC & M&A Governance',
   employment_hr: 'Employment, Contractors & HR',
   residential_leasing: 'Residential Leasing & Landlord-Tenant',

@@ -321,8 +321,9 @@ export function buildStateContractOverlay(
 
   if (hooks.includes('mechanics_lien_construction')) {
     const cq = state.realEstateQuirks?.constructionAndLiens;
+    const payIfPaidBanned = new Set(['CA', 'NY', 'NC', 'WI', 'SC', 'VA']).has(stCode);
     alerts.push(
-      `${state.stateName} Construction & Mechanics' Lien Law: ${cq ? `Preliminary Notice = ${cq.preliminaryNoticeRule}; Statutory Lien Waivers = ${cq.statutoryLienWaiverForms ? `REQUIRED (${cq.statutoryLienCitation})` : `Standard commercial forms (${cq.statutoryLienCitation})`}; Licensing/Deposit = ${cq.contractorLicenseAndDepositRule}` : 'Verify state contractor licensing, mechanics’ lien preliminary notice, and 3-day federal home-solicitation rescission (16 CFR Part 429)'}.`
+      `${state.stateName} Construction & Mechanics' Lien Law: ${cq ? `Preliminary Notice = ${cq.preliminaryNoticeRule}; Statutory Lien Waivers = ${cq.statutoryLienWaiverForms ? `REQUIRED (${cq.statutoryLienCitation})` : `Standard commercial forms (${cq.statutoryLienCitation})`}; Licensing/Deposit = ${cq.contractorLicenseAndDepositRule}` : 'Verify state contractor licensing, mechanics’ lien preliminary notice, and 3-day federal home-solicitation rescission (16 CFR Part 429)'}${payIfPaidBanned ? `; Pay-if-Paid Clauses = RESTRICTED/VOID in ${state.stateName}` : ''}.`
     );
     clauses.push(
       `### ${state.stateName} Construction, Contractor Licensing & Mechanics' Lien Disclosures\n` +
@@ -331,7 +332,27 @@ export function buildStateContractOverlay(
             `- **Statutory Lien Waiver Forms:** ${cq.statutoryLienWaiverForms ? `**${state.stateName} mandates statutory lien waiver forms**` : 'No single mandatory statutory form; use clear conditional/unconditional waivers'} (${cq.statutoryLienCitation}).\n` +
             `- **Contractor Licensing & Deposit Cap:** ${cq.contractorLicenseAndDepositRule}.\n`
           : '') +
+        (payIfPaidBanned
+          ? `- **Subcontract Payment & Anti-Indemnity Guardrail:** **${state.stateName}** voids or strictly restricts "pay-if-paid" contingent payment clauses and broad-form construction indemnity; payment timing shall be construed as a reasonable "pay-when-paid" period to preserve enforceability.\n`
+          : '') +
         `- **Federal 3-Business-Day Right of Rescission (16 CFR Part 429):** Where this contract qualifies as a covered home-solicitation sale, Owner has three (3) business days to cancel in writing.`
+    );
+  }
+
+  if (hooks.includes('ip_publicity_privacy')) {
+    const pe = state.privacyEvidenceAndConsumer;
+    const invNoticeStates = new Set(['CA', 'WA', 'IL', 'MN', 'KS', 'DE', 'NC', 'NJ', 'NY', 'UT']);
+    const hasInvCarveout = invNoticeStates.has(stCode);
+    alerts.push(
+      `${state.stateName} IP, Publicity & Privacy Rules: ${pe.comprehensivePrivacyLaw}${hasInvCarveout ? `; Mandatory Employee Invention-Assignment Carve-Out Notice applies in ${state.stateName}` : ''}; Verify ${state.stateName} Right of Publicity / NIL consent & FTC 16 CFR Part 255 endorsement disclosures.`
+    );
+    clauses.push(
+      `### ${state.stateName} Intellectual Property, Right of Publicity & Privacy Compliance\n` +
+        `- **State Privacy Framework:** ${pe.comprehensivePrivacyLaw}.\n` +
+        `- **Right of Publicity & Likeness Consent:** Any commercial use of an individual's name, image, voice, or likeness must comply with **${state.stateName}** statutory and common-law right-of-publicity rules (and parental/guardian consent for minors).\n` +
+        (hasInvCarveout
+          ? `- **Statutory Employee Invention Carve-Out (${state.stateName}):** No assignment herein applies to an invention developed entirely on an individual's own time without using employer equipment, supplies, facilities, or trade secrets, except as expressly permitted by **${state.stateName}** statute.`
+          : `- **Federal & State IP Formalities:** Ensure written signed assignments for copyrights (17 U.S.C. § 204(a)) and patents (35 U.S.C. § 261), and DTSA whistleblower notice (18 U.S.C. § 1833(b)) for individuals.`)
     );
   }
 

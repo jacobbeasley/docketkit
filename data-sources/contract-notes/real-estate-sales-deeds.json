@@ -13,7 +13,11 @@
     "tpl-seller-financing-land-contract",
     "tpl-co-ownership-tic-agreement",
     "tpl-easement-and-right-of-way",
-    "tpl-residential-construction-remodel"
+    "tpl-residential-construction-remodel",
+    "tpl-construction-subcontractor",
+    "tpl-lien-waiver-conditional",
+    "tpl-lien-waiver-unconditional",
+    "tpl-construction-change-order"
   ],
   "states": {
     "AK": {
@@ -2124,6 +2128,307 @@
         ],
         "draftingTraps": [
           "Omitting separate Buyer and Seller initial lines next to the liquidated-damages earnest-money clause renders the clause void under Cal. Civ. Code § 1677."
+        ]
+      }
+    },
+    "tpl-construction-subcontractor": {
+      "CA": {
+        "summary": "California strictly voids 'pay-if-paid' clauses as against public policy under Wm. R. Clarke Corp. v. Safeco Ins. Co., 15 Cal. 4th 882 (1997), and bars commercial and residential subcontracts from shifting active negligence, design defects, or out-of-scope liability onto subcontractors under Cal. Civ. Code §§ 2782 and 2782.05. General contractors must also remit progress payments to subcontractors within 7 days of receiving owner funds (Cal. Bus. & Prof. Code § 7108.5).",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code §§ 2782, 2782.05",
+            "rule": "Voids commercial (§ 2782.05) and residential (§ 2782(d)) subcontract clauses requiring indemnification, defense, or additional-insured coverage for an upstream party's active negligence, willful misconduct, or design defects, and enforces structured defense-tender allocation."
+          },
+          {
+            "citation": "Cal. Bus. & Prof. Code § 7108.5",
+            "rule": "Requires prime contractors to pay subcontractors within 7 days of receiving progress payments (absent a good-faith dispute), with a 2% monthly penalty plus attorneys' fees for wrongful withholding."
+          }
+        ],
+        "draftingTraps": [
+          "Drafting a 'pay-if-paid' condition precedent shifting owner-insolvency risk onto a subcontractor is void under Wm. R. Clarke Corp. v. Safeco Ins. Co., 15 Cal. 4th 882 (1997).",
+          "Including broad Type I indemnity or unqualified additional-insured language covering the general contractor's active negligence violates Cal. Civ. Code § 2782.05.",
+          "Setting a subcontractor payment window longer than 7 days after GC receipt of owner funds violates Cal. Bus. & Prof. Code § 7108.5, and pre-dispute jury waivers are unenforceable in California state courts."
+        ]
+      },
+      "NY": {
+        "summary": "Under West-Fair Electric Contractors v. Aetna Casualty & Surety Co., 87 N.Y.2d 148 (1995) and N.Y. Lien Law § 34, 'pay-if-paid' clauses are void as against public policy in New York. N.Y. Gen. Oblig. Law § 5-322.1 voids construction indemnity clauses covering an owner's or GC's own negligence (in whole or in part), though separate insurance-procurement obligations remain enforceable; private construction retainage is capped at 5% under N.Y. Gen. Bus. Law § 756-c.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Oblig. Law § 5-322.1; N.Y. Lien Law § 34",
+            "rule": "GOL § 5-322.1 voids indemnity clauses shifting liability for the promisee's own negligence (requiring 'to the fullest extent permitted by law' saving text for partial fault); Lien Law § 34 voids advance lien waivers and pay-if-paid forfeitures."
+          },
+          {
+            "citation": "N.Y. Gen. Bus. Law §§ 756-a, 756-c",
+            "rule": "Prompt Payment Act mandates subcontractor payment within 7 days after GC receipt of owner payment and caps private commercial construction retainage at 5%."
+          }
+        ],
+        "draftingTraps": [
+          "Including a 'pay-if-paid' condition precedent is void and unenforceable under West-Fair Electric Contractors v. Aetna Casualty & Surety Co., 87 N.Y.2d 148 (1995).",
+          "Omitting 'to the fullest extent permitted by law' saving language from an indemnification clause risks total invalidation under GOL § 5-322.1 if the GC or owner is even 1% negligent.",
+          "Withholding 10% retainage on a covered private New York construction project violates the 5% statutory cap in N.Y. Gen. Bus. Law § 756-c."
+        ]
+      },
+      "TX": {
+        "summary": "The Texas Construction Anti-Indemnity Act (Tex. Ins. Code Ch. 151) voids both indemnification clauses AND additional-insured endorsements requiring a subcontractor to cover a general contractor's or owner's own negligence (with a narrow employee-injury exception under § 151.103). Texas Bus. & Com. Code Ch. 56 regulates 'pay-if-paid' clauses on commercial projects, barring enforcement upon GC default, sham ownership, unconscionability, or timely subcontractor written objection.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Ins. Code §§ 151.102, 151.103, 151.104, 151.151",
+            "rule": "Voids non-waivable construction indemnity (§ 151.102) and additional-insured requirements (§ 151.104) covering the indemnitee's own negligence or fault, except for bodily injury/death of the indemnitor's own employee (§ 151.103)."
+          },
+          {
+            "citation": "Tex. Bus. & Com. Code Ch. 56 (§§ 56.002, 56.051–56.055)",
+            "rule": "Restricts commercial 'pay-if-paid' clauses (unenforceable if GC caused nonpayment, upon 45-day written objection under § 56.052, or if unconscionable); Ch. 56 excludes residential (1–4 unit), civil/heavy, and design-only contracts."
+          }
+        ],
+        "draftingTraps": [
+          "Requiring broad ISO CG 20 10 / CG 20 37 additional-insured coverage for the GC's concurrent negligence is void and non-waivable under Tex. Ins. Code §§ 151.104 and 151.151 (outside the § 151.103 employee-injury carve-out).",
+          "Relying on a commercial pay-if-paid clause without complying with Tex. Bus. & Com. Code Ch. 56—or ignoring the 7-day prompt-payment rule under Tex. Prop. Code § 28.002—exposes the GC to statutory interest and fee liability."
+        ]
+      },
+      "VA": {
+        "summary": "Effective January 1, 2023 (and clarified effective July 1, 2023), Va. Code § 11-4.6 abolished 'pay-if-paid' clauses in private Virginia construction contracts (save a narrow exception for owner insolvency or bankruptcy). Contractors must pay lower-tier subcontractors by the earlier of 60 days from invoice/satisfactory completion or 7 days after receiving upstream payment, and must issue timely specific written notice before withholding disputed funds.",
+        "keyStatutes": [
+          {
+            "citation": "Va. Code § 11-4.6 (eff. Jan. 1, 2023; amended July 1, 2023)",
+            "rule": "Voids 'pay-if-paid' clauses across all private construction tiers (subject to a narrow upstream insolvency/bankruptcy exception), mandates payment by the earlier of 60 days from invoice or 7 days after receipt of funds, and requires written notice with reasonable specificity for any withholding."
+          }
+        ],
+        "draftingTraps": [
+          "Inserting a 'pay-if-paid' condition precedent into a Virginia subcontract violates Va. Code § 11-4.6 and is void as against public policy.",
+          "Failing to send written notice specifying the exact contractual noncompliance and dollar amount withheld forfeits the GC's right to withhold payment under Va. Code § 11-4.6."
+        ]
+      },
+      "NC": {
+        "summary": "North Carolina explicitly outlaws 'pay-if-paid' clauses across all commercial subcontract tiers under N.C.G.S. § 22C-2 and requires payment to subcontractors within 7 days of receiving upstream funds under § 22C-3 (excluding residential projects of 12 or fewer units under § 22C-6). Pre-dispute contractual jury trial waivers are also unconscionable and void as a matter of law under N.C.G.S. § 22B-10.",
+        "keyStatutes": [
+          {
+            "citation": "N.C.G.S. §§ 22C-2, 22C-3, 22C-6",
+            "rule": "Declares owner or upstream payment is not a condition precedent to paying subcontractors (any contrary clause is unenforceable) and mandates 7-day downstream payment; excludes residential projects with <=12 units."
+          },
+          {
+            "citation": "N.C.G.S. § 22B-10",
+            "rule": "Renders pre-dispute contractual jury trial waivers unconscionable and unenforceable (while permitting binding arbitration agreements)."
+          }
+        ],
+        "draftingTraps": [
+          "Drafting a commercial 'pay-if-paid' clause in North Carolina is directly unenforceable under N.C.G.S. § 22C-2.",
+          "Relying on a pre-dispute contractual jury trial waiver in a North Carolina subcontract is void under N.C.G.S. § 22B-10."
+        ]
+      },
+      "WI": {
+        "summary": "Wisconsin Statute § 779.135 simultaneously voids three common subcontract traps on private Wisconsin improvement projects: 'pay-if-paid' conditions precedent (§ 779.135(3), while still permitting reasonable 'pay-when-paid' timing clauses), advance or pre-payment lien waivers (§ 779.135(1)), and out-of-state choice-of-law or forum-selection clauses (§ 779.135(2)).",
+        "keyStatutes": [
+          {
+            "citation": "Wis. Stat. § 779.135(1)–(3)",
+            "rule": "Voids (1) provisions requiring a lien waiver before actual payment, (2) clauses applying non-Wisconsin law or out-of-state litigation/arbitration forums, and (3) 'pay-if-paid' conditions precedent (while allowing 'pay-when-paid' timing delays)."
+          }
+        ],
+        "draftingTraps": [
+          "Drafting a 'pay-if-paid' clause or requiring a subcontractor to waive lien rights in advance of payment is void under Wis. Stat. § 779.135(1) and (3).",
+          "Designating the GC's home state for governing law or arbitration venue on a Wisconsin jobsite is void under Wis. Stat. § 779.135(2)."
+        ]
+      }
+    },
+    "tpl-lien-waiver-conditional": {
+      "CA": {
+        "summary": "California strictly mandates verbatim statutory conditional mechanics' lien waiver forms under Cal. Civ. Code § 8132 (Progress Payment) and § 8136 (Final Payment). Any generic or custom waiver that deviates from the statutory text is null and void, and claimants must explicitly list retention, pending change orders, and disputed extras in the statutory Exceptions block.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code §§ 8132, 8136",
+            "rule": "Prescribes exact mandatory statutory wording for Conditional Waiver and Release on Progress Payment (§ 8132) and Conditional Waiver and Release on Final Payment (§ 8136); non-statutory forms are unenforceable."
+          }
+        ],
+        "draftingTraps": [
+          "Using a generic conditional waiver form instead of the verbatim Cal. Civ. Code § 8132 or § 8136 statutory form renders the release invalid in California.",
+          "Leaving the statutory Exceptions section blank on a conditional waiver risks waiving unpaid extras or disputed claims once the check clears."
+        ]
+      },
+      "TX": {
+        "summary": "Texas mandates substantial compliance with exact statutory conditional waiver forms under Tex. Prop. Code § 53.284(b) (Progress Payment) and § 53.284(d) (Final Payment). Crucially, Texas HB 2237 (effective January 1, 2022) REPEALED the notarization requirement for mechanics' lien waivers on original contracts entered on or after January 1, 2022 (notarization remains required only for pre-2022 original contracts and formal county-recorded Releases of Lien).",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Prop. Code §§ 53.281, 53.284(b), 53.284(d)",
+            "rule": "Requires substantial compliance with statutory conditional progress (§ 53.284(b)) and final (§ 53.284(d)) forms signed by the claimant; HB 2237 (eff. Jan. 1, 2022) eliminated notarization for lien waivers under post-2021 original contracts."
+          }
+        ],
+        "draftingTraps": [
+          "Using a non-statutory conditional waiver form violates Tex. Prop. Code § 53.281 and is unenforceable.",
+          "Assuming notarization is still mandatory for post-2021 Texas lien waivers reflects outdated pre-HB 2237 law—though pre-January 1, 2022 original contracts and county-recorded Releases of Lien still require notarization."
+        ]
+      },
+      "FL": {
+        "summary": "Florida Statutes § 713.20 prescribes statutory progress (§ 713.20(4)) and final (§ 713.20(5)) lien waiver forms that are UNCONDITIONAL as written—to make a Florida statutory waiver conditional on check clearance, the claimant MUST add express conditioning language pursuant to Fla. Stat. § 713.20(7). No owner or contractor may compel a lienor to sign a non-statutory form.",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. § 713.20(4), (5), (7)",
+            "rule": "Provides statutory progress and final waiver text (no party may force a different form) and authorizes claimants under § 713.20(7) to expressly condition the waiver on actual check clearance."
+          }
+        ],
+        "draftingTraps": [
+          "Signing the bare statutory Fla. Stat. § 713.20(4) or (5) form before a check clears—without adding explicit § 713.20(7) check-clearance conditioning language—operates as an immediate unconditional waiver."
+        ]
+      },
+      "AZ": {
+        "summary": "Arizona mandates substantial compliance with exact statutory conditional waiver forms under A.R.S. § 33-1008(D)(1) (Progress Payment) and § 33-1008(D)(3) (Final Payment). Generic forms are unenforceable, advance contractual lien waivers are void, and notarization is not required.",
+        "keyStatutes": [
+          {
+            "citation": "A.R.S. § 33-1008(D)(1), (D)(3)",
+            "rule": "Prescribes verbatim statutory Conditional Waiver and Release on Progress Payment (§ 33-1008(D)(1)) and Final Payment (§ 33-1008(D)(3)), taking effect only when the check is properly endorsed and paid by the drawee bank."
+          }
+        ],
+        "draftingTraps": [
+          "Substituting a custom conditional waiver instead of the statutory A.R.S. § 33-1008(D)(1) or (D)(3) form renders the waiver unenforceable in Arizona."
+        ]
+      },
+      "GA": {
+        "summary": "Georgia statutory interim and final lien waivers (O.C.G.A. § 44-14-366) operate conditionally upon execution, BUT automatically convert into conclusive UNCONDITIONAL releases 90 days after signing even if payment is never received—unless the claimant records an Affidavit of Nonpayment in Superior Court within 90 days and serves the owner/GC within 7 days. Under SB 315 (eff. Jan. 1, 2021), statutory waivers release only lien and payment-bond rights, not breach-of-contract claims.",
+        "keyStatutes": [
+          {
+            "citation": "O.C.G.A. § 44-14-366 (as amended by SB 315, eff. Jan. 1, 2021)",
+            "rule": "Mandates verbatim statutory interim and final waivers that become conclusively paid after 90 days unless an Affidavit of Nonpayment is recorded and served; limits waiver strictly to lien and bond rights."
+          }
+        ],
+        "draftingTraps": [
+          "Relying on generic conditional-waiver language ('null and void if unpaid') in Georgia ignores O.C.G.A. § 44-14-366's automatic 90-day extinguishment trap if no Affidavit of Nonpayment is recorded."
+        ]
+      },
+      "MI": {
+        "summary": "Michigan's Construction Lien Act (MCL § 570.1115) voids advance lien waivers and mandates substantial compliance with statutory Partial Conditional and Full Conditional waiver forms (§ 570.1115(9)). Residential owners/lessees receiving a waiver from someone other than the claimant must verify its authenticity if a Notice of Furnishing was served.",
+        "keyStatutes": [
+          {
+            "citation": "MCL § 570.1115(1), (9)",
+            "rule": "Voids advance contract lien waivers (§ 570.1115(1)) and prescribes mandatory statutory Partial Conditional and Full Conditional waiver forms (§ 570.1115(9))."
+          }
+        ],
+        "draftingTraps": [
+          "Using a generic conditional waiver instead of the statutory MCL § 570.1115(9) Partial or Full Conditional form creates enforceability and residential-verification defects in Michigan."
+        ]
+      }
+    },
+    "tpl-lien-waiver-unconditional": {
+      "CA": {
+        "summary": "California mandates verbatim statutory unconditional waiver forms under Cal. Civ. Code § 8134 (Progress Payment) and § 8138 (Final Payment), each containing a mandatory boldface statutory warning notice. Once signed, an unconditional waiver immediately extinguishes mechanics' lien, stop-payment-notice, and payment-bond rights even if the claimant was never paid.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Civ. Code §§ 8134, 8138",
+            "rule": "Prescribes verbatim statutory Unconditional Waiver and Release on Progress Payment (§ 8134) and Final Payment (§ 8138) with mandatory prominent statutory warning text."
+          }
+        ],
+        "draftingTraps": [
+          "Signing a Cal. Civ. Code § 8134 or § 8138 unconditional waiver before funds clear—or omitting the exact statutory warning block—either permanently forfeits unpaid lien rights or voids the form."
+        ]
+      },
+      "TX": {
+        "summary": "Texas Property Code § 53.283 expressly prohibits requiring a claimant to sign an unconditional waiver before receiving payment in good and sufficient funds, and § 53.284(c)/(e) mandates verbatim statutory forms with a bold top-of-page warning. Under HB 2237 (eff. Jan. 1, 2022), notarization is NO LONGER required for lien waivers on original contracts entered on or after January 1, 2022 (only pre-2022 original contracts and county-recorded Releases of Lien require notarization).",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Prop. Code §§ 53.281, 53.283, 53.284(c), 53.284(e)",
+            "rule": "Bars demanding an unconditional waiver before receipt of good and sufficient funds (§ 53.283) and mandates statutory unconditional progress (§ 53.284(c)) and final (§ 53.284(e)) forms; HB 2237 repealed notarization for post-2021 contracts."
+          }
+        ],
+        "draftingTraps": [
+          "Demanding an unconditional waiver before cleared payment violates Tex. Prop. Code § 53.283.",
+          "Using non-statutory wording violates Tex. Prop. Code § 53.281, while asserting notarization is required on post-2021 Texas contracts reflects outdated pre-HB 2237 law."
+        ]
+      },
+      "FL": {
+        "summary": "Florida Statutes § 713.20(2) voids advance lien waivers signed before labor or materials are furnished, while § 713.20(4) and (5) provide the statutory Progress and Final waiver forms that take immediate unconditional effect upon signing unless check-clearance conditioning language is added under § 713.20(7).",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. § 713.20(2), (4), (5)",
+            "rule": "Voids advance lien waivers (§ 713.20(2)) and provides the statutory unconditional Progress (§ 713.20(4)) and Final (§ 713.20(5)) waiver forms that no party may force a lienor to alter."
+          }
+        ],
+        "draftingTraps": [
+          "Executing a Fla. Stat. § 713.20(4) or (5) form in exchange for an uncleared check immediately surrenders lien rights unless explicit § 713.20(7) conditioning text is inserted."
+        ]
+      },
+      "AZ": {
+        "summary": "Arizona mandates verbatim statutory unconditional waiver forms under A.R.S. § 33-1008(D)(2) (Progress Payment) and § 33-1008(D)(4) (Final Payment), featuring a mandatory warning notice printed in type at least as large as the largest text on the document and a lower-tier payment warranty. Notarization is not required.",
+        "keyStatutes": [
+          {
+            "citation": "A.R.S. § 33-1008(D)(2), (D)(4)",
+            "rule": "Mandates verbatim statutory Unconditional Progress and Final waiver forms with largest-type warning text and an express warranty that lower-tier laborers, subs, and suppliers have been or will be paid."
+          }
+        ],
+        "draftingTraps": [
+          "Using non-statutory text or failing to print the mandatory A.R.S. § 33-1008 warning notice in type at least as large as the largest text on the document renders the unconditional waiver defective."
+        ]
+      },
+      "GA": {
+        "summary": "Georgia does not publish separate 'unconditional' vs. 'conditional' statutory waiver forms—instead, every statutory interim or final waiver under O.C.G.A. § 44-14-366 automatically becomes conclusive and unconditional 90 days after execution unless an Affidavit of Nonpayment is recorded. Under SB 315 (eff. Jan. 1, 2021), even an unconditional/expired statutory waiver extinguishes only lien and payment-bond rights, preserving underlying breach-of-contract remedies.",
+        "keyStatutes": [
+          {
+            "citation": "O.C.G.A. § 44-14-366(c), (d)",
+            "rule": "Mandates verbatim statutory interim and final waiver text that becomes conclusively unconditional 90 days after signing absent a recorded Affidavit of Nonpayment, while preserving non-lien contract remedies."
+          }
+        ],
+        "draftingTraps": [
+          "Using a generic unconditional waiver form in Georgia instead of the verbatim O.C.G.A. § 44-14-366 statutory form risks invalidation or unintended broad release of contract claims beyond statutory lien/bond rights."
+        ]
+      },
+      "MI": {
+        "summary": "Under MCL § 570.1115(2)–(3) and (9), a Michigan lien claimant must provide a statutory Partial Unconditional or Full Unconditional Waiver upon actual receipt of partial or full payment. Under § 570.1115(6), a waiver is effective when relied upon unless the payer had written notice that consideration failed.",
+        "keyStatutes": [
+          {
+            "citation": "MCL § 570.1115(2), (3), (6), (9)",
+            "rule": "Requires statutory Partial Unconditional and Full Unconditional forms upon payment receipt (§ 570.1115(2)–(3), (9)) and binds the claimant upon payer reliance absent written notice of failed consideration (§ 570.1115(6))."
+          }
+        ],
+        "draftingTraps": [
+          "Signing a Michigan Partial or Full Unconditional Waiver before funds clear allows an owner or GC to rely on it under MCL § 570.1115(6) unless they receive written notice of dishonor prior to reliance."
+        ]
+      }
+    },
+    "tpl-construction-change-order": {
+      "CA": {
+        "summary": "California Business & Professions Code §§ 7159(c)(5) and 7159.6 strictly require residential home improvement change orders (on contracts >$500) to be in writing, signed by BOTH homeowner and contractor BEFORE changed work begins, and state the exact scope, dollar-and-cent price impact, and effect on progress payments or completion date. Change-order billing must also comply with § 7159.5's bar on collecting payments exceeding the value of work performed or materials delivered.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Bus. & Prof. Code §§ 7159(c)(5), 7159.5, 7159.6",
+            "rule": "Change orders become part of a residential HIC only if written and dual-signed prior to work commencement, specifying scope, exact dollar adjustment, and schedule/payment impact; advance billing cannot exceed work performed or materials delivered."
+          }
+        ],
+        "draftingTraps": [
+          "Proceeding with residential extra work on verbal or text-message approval violates Bus. & Prof. Code §§ 7159(c)(5) and 7159.6, exposing the contractor to unenforceability and CSLB discipline.",
+          "Demanding an upfront deposit on a California change order that exceeds the value of materials delivered or work performed violates Bus. & Prof. Code § 7159.5."
+        ]
+      },
+      "NY": {
+        "summary": "New York General Business Law § 771(1) explicitly mandates that every residential home improvement contract over $500 'and all amendments thereto' be evidenced by a writing signed by all parties. Any advance payment collected on a residential change order also remains subject to N.Y. Lien Law § 71-a(4) escrow or surety-bond requirements.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Bus. Law § 771(1); N.Y. Lien Law § 71-a(4)",
+            "rule": "Requires all home improvement contracts >$500 and all amendments/change orders to be in writing and signed by all parties; advance change-order deposits must be escrowed within 5 business days or bonded."
+          }
+        ],
+        "draftingTraps": [
+          "Performing extra residential work in New York without a written change order signed by both parties violates GBL § 771(1) and jeopardizes contract recovery.",
+          "Depositing an advance change-order payment into a general operating account without a surety bond violates N.Y. Lien Law § 71-a(4)."
+        ]
+      },
+      "PA": {
+        "summary": "Pennsylvania's Home Improvement Consumer Protection Act (HICPA, 73 P.S. § 517.7(a)(7)) mandates that residential home improvement contracts over $500 include specifications that CANNOT be changed without a written change order signed by both the owner and the contractor. Time-and-materials contracts also cannot exceed the initial estimate by more than 10% without a signed written change order.",
+        "keyStatutes": [
+          {
+            "citation": "73 P.S. § 517.7(a)(7) (HICPA)",
+            "rule": "Prohibits altering the work description, materials, or specifications of a residential home improvement contract >$500 without a written change order signed by both owner and contractor."
+          }
+        ],
+        "draftingTraps": [
+          "Deviating from plans or billing residential extras without a dual-signed written change order violates 73 P.S. § 517.7(a)(7) and exposes the contractor to HICPA unenforceability and UTPCPL liability."
+        ]
+      },
+      "NJ": {
+        "summary": "Under New Jersey's Home Improvement Practices regulations (N.J.A.C. 13:45A-16.2) and Contractors' Business Registration Act (N.J.S.A. 56:8-151), all change orders to residential home improvement contracts over $500—including any changes to completion dates or time periods under N.J.A.C. 13:45A-16.2(a)7.ii—must be in writing and signed by all parties. Non-compliance is a per se violation of the New Jersey Consumer Fraud Act, triggering strict liability for treble damages and mandatory attorneys' fees.",
+        "keyStatutes": [
+          {
+            "citation": "N.J.A.C. 13:45A-16.2; N.J.S.A. 56:8-151",
+            "rule": "Mandates written, dual-signed change orders for all modifications to scope, materials, price, or schedule/dates on residential contracts >$500; violations constitute per se NJ Consumer Fraud Act violations."
+          }
+        ],
+        "draftingTraps": [
+          "Relying on verbal approvals, text messages, or unsigned emails for residential extras or timeline extensions in New Jersey bars recovery and exposes the contractor to Consumer Fraud Act treble damages and mandatory attorneys' fees."
         ]
       }
     }

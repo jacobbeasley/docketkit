@@ -23,6 +23,7 @@ const ALL_STATES = [
 
 const EXPECTED_FILES = [
   'commercial-tech.json',
+  'ip-creator-media.json',
   'corporate-ma.json',
   'employment-hr.json',
   'residential-leasing.json',

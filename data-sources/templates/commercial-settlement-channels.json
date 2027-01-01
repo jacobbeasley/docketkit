@@ -1,0 +1,511 @@
+[
+  {
+    "id": "tpl-general-settlement-release",
+    "kind": "template",
+    "audience": "both",
+    "title": "General Civil / Commercial Settlement & Mutual Release Agreement",
+    "category": "contract",
+    "aliases": [
+      "Settlement Agreement and Mutual Release",
+      "Commercial Dispute Settlement Contract",
+      "Civil Compromise and Release Agreement",
+      "Mutual General Release of Claims",
+      "Pre-Litigation Settlement Agreement"
+    ],
+    "summary": "Clean-room civil and commercial settlement agreement providing for a binding settlement payment schedule, mutual general release of known and unknown claims (including statutory waiver disclosures for California Civil Code § 1542 and analogous Montana, North Dakota, and South Dakota statutes), Federal Rule of Evidence 408 non-admission of liability, optional dismissal of pending litigation with prejudice, confidentiality and mutual non-disparagement with lawful-reporting carve-outs, Form 1099 tax reporting, and enforcement remedies.",
+    "stateClauseHooks": [
+      "governing_law",
+      "settlement_1542",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is generally not required for a civil or commercial settlement agreement to be enforceable, though notarizing signatures can help authenticate execution in high-value disputes or when filing a related stipulation of dismissal. Note that specialized settlements involving employment discrimination (ADEA/OWBPA), workers' compensation, minors, or class actions require statutory waiting periods, court approval, or agency sign-off and should not rely on a general commercial template.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Effective Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date this Settlement and Mutual Release Agreement becomes effective."
+      },
+      {
+        "key": "party_a_name",
+        "label": "First Party (Claimant / Releasor) Full Legal Name",
+        "placeholder": "Summit Logistics, LLC",
+        "required": true,
+        "helpText": "Full legal name of the first party (typically the party receiving settlement funds)."
+      },
+      {
+        "key": "party_a_address",
+        "label": "First Party Notice Address",
+        "placeholder": "500 Harbor Blvd, Suite 300, San Diego, CA 92101",
+        "required": true,
+        "helpText": "Official mailing address for notices and tax forms to the First Party."
+      },
+      {
+        "key": "party_b_name",
+        "label": "Second Party (Payor / Releasee) Full Legal Name",
+        "placeholder": "Pacific Freight Partners, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the second party (typically the party making the settlement payment)."
+      },
+      {
+        "key": "party_b_address",
+        "label": "Second Party Notice Address",
+        "placeholder": "1200 Market Street, Suite 900, San Francisco, CA 94102",
+        "required": true,
+        "helpText": "Official mailing address for notices to the Second Party."
+      },
+      {
+        "key": "dispute_description",
+        "label": "Description of Disputed Claim / Matter",
+        "placeholder": "Invoice billing dispute and alleged freight delivery delays under the Master Carrier Agreement dated January 10, 2025",
+        "required": true,
+        "helpText": "Concise factual description of the disputed claim, contract, or incident being resolved."
+      },
+      {
+        "key": "pending_action_details",
+        "label": "Pending Lawsuit / Arbitration Caption (or None)",
+        "placeholder": "Summit Logistics, LLC v. Pacific Freight Partners, Inc., Case No. 37-2025-00041299, Superior Court of California, County of San Diego (or 'No formal action filed')",
+        "required": true,
+        "helpText": "Court, case number, and caption if litigation or arbitration is pending; otherwise state 'No formal action filed'."
+      },
+      {
+        "key": "settlement_amount",
+        "label": "Total Settlement Payment Amount",
+        "placeholder": "$45,000.00",
+        "required": true,
+        "helpText": "Total gross monetary consideration to be paid under this Agreement."
+      },
+      {
+        "key": "payment_schedule_and_method",
+        "label": "Payment Schedule & Delivery Method",
+        "placeholder": "Single lump-sum wire transfer within ten (10) business days after full execution and receipt of a completed IRS Form W-9",
+        "required": true,
+        "helpText": "Exact payment timing, installment schedule (if any), and wire/ACH/check instructions."
+      },
+      {
+        "key": "dismissal_deadline_days",
+        "label": "Dismissal Filing Deadline (Business Days)",
+        "placeholder": "5",
+        "required": true,
+        "helpText": "Number of business days after cleared settlement payment to file a Dismissal with Prejudice (if an action is pending)."
+      },
+      {
+        "key": "excluded_claims",
+        "label": "Carved-Out / Excluded Obligations (if any)",
+        "placeholder": "Ongoing obligations expressly created by this Agreement (or 'None beyond obligations under this Agreement')",
+        "required": true,
+        "helpText": "Any specific unrelated contracts, warranty obligations, or claims expressly excluded from the general release."
+      },
+      {
+        "key": "tax_reporting_allocation",
+        "label": "Tax Reporting & Form 1099 Treatment",
+        "placeholder": "Payor shall issue IRS Form 1099-MISC or 1099-NEC as required by applicable law; each Party bears its own tax liability",
+        "required": true,
+        "helpText": "Specify Form 1099 issuance and any agreed allocation; consult a CPA or tax attorney for personal-injury vs. commercial tax treatment."
+      },
+      {
+        "key": "default_cure_days",
+        "label": "Payment Default Cure Period (Calendar Days)",
+        "placeholder": "10",
+        "required": true,
+        "helpText": "Number of calendar days after written default notice to cure a missed settlement payment."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "California",
+        "required": true,
+        "helpText": "State whose substantive laws govern interpretation and enforcement of this Agreement."
+      }
+    ],
+    "jurisdictionNotes": [
+      "California (Cal. Civ. Code § 1542), Montana (Mont. Code Ann. § 28-1-1602), North Dakota (N.D. Cent. Code § 9-13-02), and South Dakota (S.D. Codified Laws § 20-7-11) provide that a general release does not extend to unknown claims unless the releasor expressly and knowingly waives that statutory protection.",
+      "Pre-dispute jury trial waivers are unenforceable in California (Grafton Partners v. Superior Court) and Georgia (Bank South, N.A. v. Howard), and require conspicuous drafting in other states; verify enforceability in the governing jurisdiction.",
+      "State 'Speak Out' / anti-secrecy laws (such as California Code of Civil Procedure § 1001, New York General Obligations Law § 5-336, and Washington's Silenced No More Act) restrict confidentiality and non-disparagement clauses covering harassment, discrimination, or unlawful conduct."
+    ],
+    "templateMarkdown": "# GENERAL CIVIL / COMMERCIAL SETTLEMENT & MUTUAL RELEASE AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal or tax advice. Settlements involving employment discrimination (ADEA/OWBPA), wage-and-hour claims, personal injury liens (Medicare/Medicaid), minors, or regulated industries carry mandatory statutory rules. Have qualified counsel in **{{governing_state}}** review this Agreement before execution.\n\n## 1. Parties & Recitals of Disputed Claim\nThis Settlement and Mutual Release Agreement (\"Agreement\") is entered into and effective as of **{{effective_date}}** (\"Effective Date\") by and between:\n\n- **{{party_a_name}}**, with a notice address of {{party_a_address}} (\"First Party\"); and\n- **{{party_b_name}}**, with a notice address of {{party_b_address}} (\"Second Party\").\n\nFirst Party and Second Party are each a \"Party\" and collectively the \"Parties.\"\n\n**WHEREAS**, a bona fide dispute has arisen between the Parties concerning **{{dispute_description}}** (the \"Dispute\");\n\n**WHEREAS**, the status of any formal legal proceeding relating to the Dispute is identified as: **{{pending_action_details}}** (the \"Pending Action,\" if any); and\n\n**WHEREAS**, without admitting fault or liability, the Parties desire to compromise, settle, and permanently resolve the Dispute and all related claims on the terms set forth in this Agreement.\n\n## 2. Settlement Payment & Schedule\nIn consideration of the mutual releases, covenants, and dismissals set forth herein, Second Party shall pay to First Party the total gross sum of **{{settlement_amount}}** (\"Settlement Payment\"), payable as follows:\n\n- **Payment Schedule & Method:** {{payment_schedule_and_method}}.\n\nFirst Party shall deliver a properly completed and signed IRS Form W-9 (or applicable IRS Form W-8) prior to the payment due date. Timely payment of the Settlement Payment in cleared funds is a material condition of this Agreement.\n\n## 3. Mutual General Release of Known & Unknown Claims\nEffective upon receipt of cleared funds for the full Settlement Payment (or upon execution if no monetary payment is due), each Party, on behalf of itself and its past, present, and future officers, directors, managers, members, partners, employees, agents, insurers, affiliates, predecessors, successors, and assigns (collectively, the \"Releasing Parties\"), hereby irrevocably and unconditionally releases, acquits, and forever discharges the other Party and its past, present, and future officers, directors, managers, members, partners, employees, attorneys, insurers, affiliates, predecessors, successors, and assigns (collectively, the \"Released Parties\") from any and all claims, demands, causes of action, damages, liabilities, costs, expenses, and attorneys' fees of every kind and nature, whether known or unknown, suspected or unsuspected, fixed or contingent, in law or in equity, arising out of or relating to the Dispute or any event occurring on or before the Effective Date (\"Released Claims\").\n\n**Carve-Outs / Excluded Obligations:** Notwithstanding the foregoing, this release does not waive or release: (a) any right or obligation expressly created by this Agreement; (b) any claim that cannot lawfully be waived by private contract; or (c) the following expressly excluded matters: **{{excluded_claims}}**.\n\n## 4. Express Waiver of Statutory Unknown-Claims Protections\nEach Party acknowledges that it may hereafter discover facts different from or in addition to those it now knows or believes to be true with respect to the Released Claims, and expressly agrees that this Agreement shall remain in full force and effect as a complete general release notwithstanding the discovery of any such additional or different facts.\n\nTo the fullest extent permitted by applicable law, each Party knowingly and voluntarily waives all rights and benefits conferred by **California Civil Code § 1542**, **Montana Code Annotated § 28-1-1602**, **North Dakota Century Code § 9-13-02**, **South Dakota Codified Laws § 20-7-11**, and any analogous statute or common-law doctrine of any jurisdiction. California Civil Code § 1542 provides:\n\n> *\"A general release does not extend to claims that the creditor or releasing party does not know or suspect to exist in his or her favor at the time of executing the release and that, if known by him or her, would have materially affected his or her settlement with the debtor or released party.\"*\n\nEach Party represents that it has read and understood the foregoing statutory language, has had the opportunity to consult independent legal counsel regarding its effect, and intends to assume the risk of releasing unknown claims.\n\n## 5. No Admission of Liability (FRE 408)\nThis Agreement represents a compromise of disputed claims. Neither the execution of this Agreement nor the payment of the Settlement Payment constitutes an admission of liability, fault, or wrongdoing by either Party, all of which are expressly denied. Pursuant to **Federal Rule of Evidence 408** and equivalent state evidentiary rules, this Agreement and all settlement negotiations are inadmissible to prove or disprove the validity or amount of a disputed claim, except in a proceeding to enforce this Agreement.\n\n## 6. Dismissal of Pending Action with Prejudice\nIf a Pending Action is identified in Section 1, then within **{{dismissal_deadline_days}}** business days after receipt of cleared funds for the Settlement Payment, the Party prosecuting the Pending Action (and any counterclaimant) shall file a Stipulation or Notice of Dismissal **with prejudice** of the entire Pending Action, with each Party bearing its own court costs, expenses, and attorneys' fees except as expressly provided in Section 9. If no formal action is pending, no court filing is required under this Section.\n\n## 7. Confidentiality & Mutual Non-Disparagement (With Lawful Carve-Outs)\n**Confidentiality:** Each Party agrees to keep the monetary amount and specific terms of this Agreement strictly confidential and not disclose them to third parties, except: (a) to its legal counsel, accountants, tax advisors, insurers, auditors, or immediate family members bound by confidentiality obligations; (b) as necessary to enforce this Agreement; or (c) as required by law, court order, or valid subpoena.\n\n**Mutual Non-Disparagement:** Neither Party shall intentionally make false or malicious statements intended to harm the business reputation or goodwill of the other Party with respect to the Dispute.\n\n**Mandatory Lawful-Reporting & Public-Policy Carve-Out:** Nothing in this Agreement prohibits, restricts, or penalizes either Party from: (i) responding truthfully to a subpoena, court order, or government inquiry; (ii) reporting possible violations of federal, state, or local law to any government agency, law enforcement body, or regulator; or (iii) making disclosures protected under applicable state anti-secrecy or whistleblower laws.\n\n## 8. Tax Reporting & Independent Tax Responsibility\n**Tax Reporting:** {{tax_reporting_allocation}}. Neither Party has made any representation to the other regarding the federal, state, or local tax consequences of the Settlement Payment. Each Party is solely responsible for reporting and paying any taxes, interest, or penalties assessed against it in connection with this Agreement.\n\n## 9. Default, Enforcement & Attorneys' Fees\nIf Second Party fails to deliver any portion of the Settlement Payment when due, First Party shall send written notice of default to Second Party at {{party_b_address}}. If Second Party fails to cure the payment default within **{{default_cure_days}}** calendar days after receipt of such written notice, the entire unpaid balance of the Settlement Payment shall become immediately due and payable, and the non-defaulting Party may pursue all available legal and equitable remedies. In any action or proceeding brought to enforce this Agreement or collect an unpaid Settlement Payment, the prevailing Party shall be entitled to recover its reasonable attorneys' fees and court costs from the non-prevailing Party.\n\n## 10. Representations of Authority & Non-Assignment\nEach Party represents and warrants that: (a) it has full legal authority to execute and perform this Agreement; (b) it is the sole owner of the Released Claims it is releasing and has not assigned, transferred, or hypothecated any interest therein to any third party; and (c) it has entered into this Agreement voluntarily after an opportunity to consult independent legal counsel.\n\n## 11. Governing Law, Jury Waiver, Entire Agreement & Severability\n**Governing Law:** This Agreement shall be governed by and construed in accordance with the internal laws of the State of **{{governing_state}}**, without regard to conflict-of-laws principles.\n\n**Waiver of Jury Trial:** TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW OF **{{governing_state}}**, EACH PARTY HEREBY KNOWINGLY, VOLUNTARILY, AND INTENTIONALLY WAIVES ANY RIGHT TO A TRIAL BY JURY IN ANY ACTION OR PROCEEDING ARISING OUT OF OR RELATING TO THIS AGREEMENT.\n\n**Entire Agreement & Amendments:** This Agreement constitutes the entire agreement between the Parties concerning the settlement of the Dispute and supersedes all prior negotiations, proposals, and understandings. No amendment or waiver shall be effective unless in writing and signed by both Parties.\n\n**Severability:** If any provision of this Agreement is held invalid or unenforceable by a court of competent jurisdiction, the remaining provisions shall remain in full force and effect, and the unenforceable provision shall be modified to the minimum extent necessary to make it enforceable.\n\n**Counterparts & Electronic Signatures:** This Agreement may be executed in counterparts and by electronic signature, each of which shall be deemed an original.\n\n## 12. Signatures\nIN WITNESS WHEREOF, the Parties have executed this Settlement and Mutual Release Agreement as of **{{effective_date}}**.\n\n**FIRST PARTY ({{party_a_name}}):**\nSignature: ____________________________________  Date: ___________________\nPrinted Name & Title: ____________________________________________________\n\n**SECOND PARTY ({{party_b_name}}):**\nSignature: ____________________________________  Date: ___________________\nPrinted Name & Title: ____________________________________________________\n"
+  },
+  {
+    "id": "tpl-ucc9-security-agreement",
+    "kind": "template",
+    "audience": "both",
+    "title": "UCC Article 9 Security Agreement",
+    "category": "personal_finance",
+    "aliases": [
+      "Personal Property Security Agreement",
+      "Commercial Collateral Security Agreement",
+      "UCC-1 Collateral Pledge Agreement",
+      "Equipment and Inventory Security Agreement",
+      "Secured Loan Collateral Agreement"
+    ],
+    "summary": "Clean-room Uniform Commercial Code (UCC) Article 9 Security Agreement granting a security interest in described personal-property collateral to secure a promissory note or commercial obligation. Includes express UCC-1 financing statement filing authorization under UCC §§ 9-307 and 9-509, debtor title/insurance/no-disposition covenants, events of default, secured party remedies (peaceful repossession under § 9-609, commercially reasonable disposition under § 9-610, and surplus/deficiency accounting), usury savings, and a Louisiana Chapter 9 notice.",
+    "stateClauseHooks": [
+      "governing_law",
+      "usury_promissory",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "A UCC Article 9 Security Agreement does not require notarization to attach between Debtor and Secured Party; however, perfection against third-party creditors generally requires filing a UCC-1 Financing Statement in the central filing office of Debtor's state of location (state of organization for registered entities, or principal residence for individuals under UCC § 9-307), or taking possession/control for certain collateral such as titled motor vehicles (certificate-of-title notation) or deposit accounts.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Security Agreement Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date this UCC Article 9 Security Agreement is executed."
+      },
+      {
+        "key": "debtor_name",
+        "label": "Debtor Exact Legal Name",
+        "placeholder": "Apex Fabrication Works, LLC",
+        "required": true,
+        "helpText": "Exact legal name matching Debtor's public organic record (for entities) or unexpired driver's license (for individuals under UCC § 9-503)."
+      },
+      {
+        "key": "debtor_entity_and_location",
+        "label": "Debtor Entity Type & State of Organization / Residence",
+        "placeholder": "a Delaware limited liability company (state of organization: Delaware)",
+        "required": true,
+        "helpText": "Determines the proper UCC-1 filing office under UCC § 9-307 (state of organization for LLCs/corps; state of principal residence for individuals)."
+      },
+      {
+        "key": "debtor_address",
+        "label": "Debtor Mailing & Chief Executive Office Address",
+        "placeholder": "740 Industrial Parkway, Suite 110, Columbus, OH 43228",
+        "required": true,
+        "helpText": "Official notice address and chief executive office (or primary residence) of Debtor."
+      },
+      {
+        "key": "secured_party_name",
+        "label": "Secured Party Full Legal Name",
+        "placeholder": "Midwest Private Credit Fund, LP",
+        "required": true,
+        "helpText": "Full legal name of the lender or creditor receiving the security interest."
+      },
+      {
+        "key": "secured_party_address",
+        "label": "Secured Party Notice Address",
+        "placeholder": "200 West Madison Street, Suite 1800, Chicago, IL 60606",
+        "required": true,
+        "helpText": "Official notice address for the Secured Party."
+      },
+      {
+        "key": "secured_obligation_description",
+        "label": "Underlying Secured Obligation / Promissory Note",
+        "placeholder": "Promissory Note dated May 15, 2026 in the original principal amount of $125,000.00 bearing interest at 9.5% per annum, maturing May 15, 2029",
+        "required": true,
+        "helpText": "Describe the Promissory Note, credit line, or payment obligation secured by this Agreement."
+      },
+      {
+        "key": "collateral_description",
+        "label": "Detailed Collateral Description",
+        "placeholder": "Two (2) Haas VF-2SS CNC Vertical Machining Centers (Serial Nos. 1184920 and 1184921), together with all attachments, tooling, replacement parts, accessories, insurance proceeds, and cash or non-cash proceeds thereof",
+        "required": true,
+        "helpText": "Reasonably identify the collateral under UCC § 9-108 (specific serial numbers, equipment, inventory, accounts, etc.; note that 'all assets' alone is insufficient in a security agreement even though allowed on a UCC-1)."
+      },
+      {
+        "key": "collateral_location",
+        "label": "Physical Location of Tangible Collateral",
+        "placeholder": "740 Industrial Parkway, Suite 110, Columbus, OH 43228",
+        "required": true,
+        "helpText": "Street address where tangible equipment or inventory collateral is kept."
+      },
+      {
+        "key": "permitted_prior_liens",
+        "label": "Disclosed Permitted Prior Liens (or None)",
+        "placeholder": "None (first-priority security interest)",
+        "required": true,
+        "helpText": "List any existing senior security interests or purchase-money liens consented to by Secured Party, or enter 'None'."
+      },
+      {
+        "key": "insurance_minimum_coverage",
+        "label": "Required Property / Casualty Insurance Coverage",
+        "placeholder": "Full replacement value of the Collateral (not less than $125,000.00), naming Secured Party as Lender's Loss Payee",
+        "required": true,
+        "helpText": "Minimum casualty insurance coverage and loss-payee designation required for tangible collateral."
+      },
+      {
+        "key": "default_cure_days",
+        "label": "Non-Monetary Default Cure Period (Calendar Days)",
+        "placeholder": "10",
+        "required": true,
+        "helpText": "Number of calendar days after written notice to cure a non-monetary covenant breach."
+      },
+      {
+        "key": "disposition_notice_days",
+        "label": "Advance Notice Before Collateral Sale (Calendar Days)",
+        "placeholder": "10",
+        "required": true,
+        "helpText": "Minimum advance written notice before disposition of collateral (10 days is the UCC § 9-612 safe harbor for non-consumer transactions)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Ohio",
+        "required": true,
+        "helpText": "State whose Uniform Commercial Code and contract laws govern this Agreement."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under UCC § 9-108(c), a supergeneric description such as 'all of Debtor's assets' does NOT reasonably identify collateral in a Security Agreement (even though UCC § 9-504 permits it on a UCC-1 financing statement); always specify UCC collateral categories (e.g., Equipment, Inventory, Accounts) or specific serial-numbered items.",
+      "Louisiana has enacted a non-uniform version of Article 9 (Louisiana Commercial Laws — Secured Transactions, La. R.S. 10:9-101 et seq.) with distinct filing rules (parish clerk filing into the statewide central registry) and strict prohibitions on self-help repossession outside narrow statutory exceptions (La. R.S. 10:9-609 / Additional Default Remedies Act).",
+      "Consumer-goods collateral triggers strict statutory protections under UCC §§ 9-614, 9-616, and 9-620 (mandatory consumer sale-notice disclosures, explanation of deficiency calculations, and the 60% rule for compulsory disposition); commercial and consumer secured loans should also be checked against state usury caps."
+    ],
+    "templateMarkdown": "# UCC ARTICLE 9 SECURITY AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal or lending advice. Creating, perfecting, and enforcing security interests under Article 9 of the Uniform Commercial Code involves strict statutory rules regarding exact debtor names, collateral descriptions, filing offices, titled vehicles, consumer-goods protections, and state usury limits. Consult a licensed commercial attorney in **{{governing_state}}** before relying on this Agreement.\n\n## 1. Parties & Definitions\nThis UCC Article 9 Security Agreement (\"Agreement\") is entered into as of **{{effective_date}}** by and between:\n\n- **Debtor:** {{debtor_name}}, {{debtor_entity_and_location}}, with a mailing and notice address of {{debtor_address}} (\"Debtor\"); and\n- **Secured Party:** {{secured_party_name}}, with a notice address of {{secured_party_address}} (\"Secured Party\").\n\nCapitalized terms not otherwise defined in this Agreement have the meanings assigned to them in Article 9 of the Uniform Commercial Code as enacted in the State of **{{governing_state}}** (\"UCC\").\n\n## 2. Grant of Security Interest & Collateral Description\nTo secure the punctual payment and performance of the Secured Obligations described in Section 3, Debtor hereby grants to Secured Party a continuing security interest in all of Debtor's right, title, and interest in and to the following personal property, whether now owned or hereafter acquired (collectively, the \"Collateral\"):\n\n> **Collateral:** {{collateral_description}}\n\nThe Collateral includes all accessions, attachments, upgrades, replacements, supporting obligations, books and records relating thereto, and all cash and non-cash proceeds (including insurance proceeds) of the foregoing. All tangible Collateral is and shall be maintained at **{{collateral_location}}** unless Debtor gives Secured Party at least fifteen (15) days' prior written notice of a relocation.\n\n## 3. Secured Obligations\nThis Agreement secures the full and timely payment and performance of the following obligations (collectively, the \"Secured Obligations\"):\n\n- **Underlying Obligation:** {{secured_obligation_description}};\n- All lawful renewals, extensions, modifications, and refinancings thereof; and\n- All reasonable costs and expenses incurred by Secured Party in perfecting, preserving, or enforcing this security interest upon an Event of Default, to the extent permitted by the UCC and applicable law.\n\n## 4. Authorization to File UCC-1 Financing Statements (UCC §§ 9-307 & 9-509)\nPursuant to **UCC § 9-509**, Debtor irrevocably authorizes Secured Party to file one or more UCC-1 Financing Statements, continuation statements, and amendments describing the Collateral in the central filing office of Debtor's state of location determined under **UCC § 9-307** (specifically, Debtor's state of organization if Debtor is a registered organization, or Debtor's state of principal residence if Debtor is an individual), and in any other jurisdiction required to perfect Secured Party's security interest. Debtor shall not change its exact legal name, entity structure, or state of organization/residence without giving Secured Party at least thirty (30) days' prior written notice. Debtor agrees to execute any title-lien applications, landlord waivers, or control agreements reasonably requested by Secured Party to perfect its lien.\n\n## 5. Debtor Representations & Covenants\nUntil the Secured Obligations are satisfied in full, Debtor represents, warrants, and covenants that:\n\n1. **Good Title & Priority:** Debtor holds good and marketable title to the Collateral, free and clear of all liens, encumbrances, and security interests except: **{{permitted_prior_liens}}**.\n2. **No Senior Liens or Unauthorized Disposition:** Debtor shall not grant any other security interest in, lease, transfer, or dispose of the Collateral (other than sales of inventory in the ordinary course of business, if inventory is part of the Collateral) without Secured Party's prior written consent.\n3. **Insurance:** Debtor shall maintain casualty and property insurance on all tangible Collateral with financially sound insurers providing **{{insurance_minimum_coverage}}**, with at least thirty (30) days' advance written notice to Secured Party before cancellation or material modification, and shall furnish proof of coverage upon request.\n4. **Maintenance, Taxes & Inspection:** Debtor shall keep the Collateral in good working order and repair (ordinary wear and tear excepted), pay all taxes and assessments on the Collateral when due, comply with applicable laws, and permit Secured Party to inspect the Collateral during normal business hours upon reasonable advance notice.\n\n## 6. Events of Default\nEach of the following constitutes an \"Event of Default\" under this Agreement:\n\n1. Debtor fails to pay any principal, interest, or other sum due under the Secured Obligations when due (after expiration of any applicable grace period stated in the underlying instrument);\n2. Debtor breaches any non-monetary covenant in Section 4 or Section 5 and fails to cure such breach within **{{default_cure_days}}** calendar days after written notice from Secured Party;\n3. Any material representation made by Debtor herein proves false or misleading in a material respect;\n4. Debtor sells, transfers, conceals, or encumbers any Collateral in violation of this Agreement, or any levy, attachment, or seizure is placed on the Collateral and not discharged within fifteen (15) days; or\n5. Debtor becomes insolvent, makes an assignment for the benefit of creditors, or becomes the subject of a bankruptcy or receivership proceeding.\n\n## 7. Secured Party Remedies Upon Default (UCC §§ 9-609 & 9-610)\nUpon the occurrence and during the continuance of an Event of Default, Secured Party may exercise any and all rights and remedies available to a secured party under Part 6 of UCC Article 9 and applicable law, including:\n\n1. **Acceleration:** Declaring all Secured Obligations immediately due and payable in accordance with the underlying instrument;\n2. **Assembly & Peaceful Repossession (UCC § 9-609):** Requiring Debtor to assemble the Collateral and make it available at a reasonably convenient place designated by Secured Party, or taking possession of the Collateral without judicial process **only if it can be done without breach of the peace**, or via judicial process;\n3. **Commercially Reasonable Disposition (UCC § 9-610):** Selling, leasing, licensing, or otherwise disposing of the Collateral at public or private sale in a commercially reasonable manner after giving Debtor at least **{{disposition_notice_days}}** calendar days' advance authenticated written notice (or any longer notice or consumer-specific disclosure required by UCC §§ 9-612 through 9-614); and\n4. **Application of Proceeds, Surplus & Deficiency (UCC § 9-615):** Applying disposition proceeds first to reasonable expenses of retaking, holding, preparing for disposition, and reasonable attorneys' fees permitted by law, and second to satisfaction of the Secured Obligations. Secured Party shall account to and pay Debtor for any **surplus**, and Debtor shall remain liable for any lawful **deficiency** (subject to any statutory anti-deficiency or consumer-notice defenses).\n\n**Louisiana Chapter 9 Notice:** If the Collateral is located in Louisiana or Louisiana law governs enforcement, secured transactions are governed by **Louisiana Commercial Laws — Secured Transactions (La. R.S. 10:9-101 et seq.)**, which restricts non-judicial self-help repossession outside specific statutory procedures (such as Louisiana's Additional Default Remedies Act) and requires judicial executory or ordinary process in most cases.\n\n## 8. Termination & Release of Financing Statement\nUpon full and indefeasible payment and performance of the Secured Obligations, this security interest shall terminate automatically, and Secured Party shall file a UCC-3 Termination Statement within twenty (20) days after receipt of an authenticated demand from Debtor (or within the shorter statutory period applicable to consumer goods under UCC § 9-513).\n\n## 9. Usury Savings, Governing Law, Jury Waiver, Entire Agreement & Severability\n**Usury Savings:** Nothing in this Agreement or the Secured Obligations shall require Debtor to pay interest or charges exceeding the maximum rate permitted under applicable usury laws of **{{governing_state}}**; any excess collected shall be credited to principal or refunded.\n\n**Governing Law:** Except to the extent the mandatory perfection and priority rules of UCC §§ 9-301 through 9-307 apply the law of another jurisdiction, this Agreement shall be governed by the laws of the State of **{{governing_state}}**.\n\n**Waiver of Jury Trial:** TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW OF **{{governing_state}}**, DEBTOR AND SECURED PARTY KNOWINGLY AND VOLUNTARILY WAIVE ANY RIGHT TO A JURY TRIAL IN ANY PROCEEDING ARISING OUT OF THIS AGREEMENT OR THE COLLATERAL.\n\n**Entire Agreement & Severability:** This Agreement, together with the underlying instrument evidencing the Secured Obligations, constitutes the entire agreement regarding the security interest in the Collateral and may be amended only in a signed writing. If any provision is held unenforceable, the remaining provisions shall remain in full force and effect.\n\n## 10. Signatures\nIN WITNESS WHEREOF, the Parties have executed this UCC Article 9 Security Agreement as of **{{effective_date}}**.\n\n**DEBTOR ({{debtor_name}}):**\nSignature: ____________________________________  Date: ___________________\nPrinted Name & Title: ____________________________________________________\n\n**SECURED PARTY ({{secured_party_name}}):**\nSignature: ____________________________________  Date: ___________________\nPrinted Name & Title: ____________________________________________________\n"
+  },
+  {
+    "id": "tpl-reseller-distribution",
+    "kind": "template",
+    "audience": "business",
+    "title": "Reseller, Distribution & Referral Partner Agreement",
+    "category": "contract",
+    "aliases": [
+      "Authorized Reseller Agreement",
+      "Commercial Distribution Agreement",
+      "Channel Partner Agreement",
+      "Wholesale Distributor Contract",
+      "B2B Referral and Reseller Agreement"
+    ],
+    "summary": "Clean-room B2B commercial channel agreement governing authorized resale, distribution, or referral of supplier products. Covers territory and exclusivity scope, ordering, wholesale pricing, and independent resale price autonomy (antitrust RPM guardrail), trademark usage guidelines, explicit independent-contractor and anti-franchise disclaimers (flagging California CFIL, NY, IL, WA, Wisconsin Fair Dealership Law Ch. 135, and New Jersey Franchise Practices Act traps), term/renewal and termination notice, post-termination inventory wind-down, indemnification, and limitation of liability.",
+    "stateClauseHooks": [
+      "governing_law",
+      "auto_renewal",
+      "jury_waiver",
+      "ip_publicity_privacy"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for commercial reseller or distribution agreements. However, suppliers should have channel counsel review any fee structure, brand-control requirements, or territory rules before signing to ensure the relationship does not inadvertently trigger federal FTC Franchise Rule or state franchise/dealership registration statutes.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Effective Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date this Reseller and Distribution Agreement takes effect."
+      },
+      {
+        "key": "supplier_name",
+        "label": "Supplier / Manufacturer Full Legal Name",
+        "placeholder": "Northstar Instrumentation, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the company supplying the products or services."
+      },
+      {
+        "key": "supplier_address",
+        "label": "Supplier Notice Address",
+        "placeholder": "3100 Innovation Way, Suite 400, Minneapolis, MN 55401",
+        "required": true,
+        "helpText": "Official notice address for the Supplier."
+      },
+      {
+        "key": "partner_name",
+        "label": "Reseller / Distributor Partner Full Legal Name",
+        "placeholder": "Great Lakes Technical Supply, LLC",
+        "required": true,
+        "helpText": "Full legal name of the reseller, distributor, or referral partner."
+      },
+      {
+        "key": "partner_address",
+        "label": "Partner Notice Address",
+        "placeholder": "900 East Wisconsin Avenue, Suite 600, Milwaukee, WI 53202",
+        "required": true,
+        "helpText": "Official notice address for the Partner."
+      },
+      {
+        "key": "products_description",
+        "label": "Authorized Products / Services",
+        "placeholder": "Northstar Series-400 Industrial Sensors, replacement calibration probes, and associated annual software maintenance plans listed in Supplier's current Wholesale Price List",
+        "required": true,
+        "helpText": "Identify the product lines, SKUs, or services Partner is authorized to resell or refer."
+      },
+      {
+        "key": "territory_and_exclusivity",
+        "label": "Territory & Exclusivity Scope",
+        "placeholder": "Non-exclusive right to market and resell to commercial end-users located in Illinois, Wisconsin, and Michigan",
+        "required": true,
+        "helpText": "Specify geographic territory, customer segment, and whether appointment is non-exclusive or exclusive."
+      },
+      {
+        "key": "pricing_and_payment_terms",
+        "label": "Wholesale Pricing, Referral Fees & Payment Terms",
+        "placeholder": "30% discount off Supplier's published MSRP (or 15% referral commission on Supplier-closed deals); invoices payable Net 30 days via ACH",
+        "required": true,
+        "helpText": "Wholesale discount, purchase order mechanics, referral commission rate (if applicable), and invoice payment terms."
+      },
+      {
+        "key": "initial_term",
+        "label": "Initial Term & Renewal Structure",
+        "placeholder": "One (1) year from the Effective Date, renewing for successive one-year terms unless either Party gives non-renewal notice",
+        "required": true,
+        "helpText": "Duration of the initial term and whether the agreement renews automatically or by written mutual consent."
+      },
+      {
+        "key": "termination_notice_days",
+        "label": "Non-Renewal / Convenience Termination Notice (Days)",
+        "placeholder": "60",
+        "required": true,
+        "helpText": "Number of calendar days' advance written notice required for non-renewal or termination without cause (check state dealership/franchise laws requiring good cause and longer notice)."
+      },
+      {
+        "key": "cure_period_days",
+        "label": "Material Breach Cure Period (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Number of calendar days after written breach notice to cure a material breach."
+      },
+      {
+        "key": "wind_down_days",
+        "label": "Post-Termination Inventory Sell-Off Period (Days)",
+        "placeholder": "90",
+        "required": true,
+        "helpText": "Number of calendar days after termination during which Partner may sell remaining paid inventory (unless repurchased by Supplier)."
+      },
+      {
+        "key": "liability_cap_terms",
+        "label": "Liability Cap Formula",
+        "placeholder": "Total net fees paid by Partner to Supplier for Products during the twelve (12) months preceding the claim",
+        "required": true,
+        "helpText": "Maximum aggregate liability cap (excluding carved-out obligations such as IP indemnity or confidentiality breach)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Minnesota",
+        "required": true,
+        "helpText": "State whose laws govern this Agreement."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Accidental franchise and dealership traps: Even with an anti-franchise disclaimer, combining (1) a trademark license, (2) a marketing plan or substantial brand control, and (3) a direct or indirect fee exceeding bona fide wholesale inventory purchases can trigger federal FTC Franchise Rule and state franchise statutes (including the California Franchise Investment Law, New York Franchise Sales Act, Illinois Franchise Disclosure Act, and Washington Franchise Investment Protection Act).",
+      "State dealership relationship laws — notably the Wisconsin Fair Dealership Law (Wis. Stat. Ch. 135) and New Jersey Franchise Practices Act (N.J.S.A. 56:10-1 et seq.) — restrict termination without 'good cause' and require statutory advance notice (e.g., 90 days in Wisconsin with a 60-day cure period) regardless of contrary choice-of-law clauses.",
+      "Antitrust resale price maintenance (RPM): While federal law evaluates vertical minimum resale price agreements under the rule of reason (Leegin), several states (including California and Maryland) treat minimum RPM agreements harshly or as per se unlawful; keeping resale pricing strictly independent avoids antitrust exposure."
+    ],
+    "templateMarkdown": "# RESELLER, DISTRIBUTION & REFERRAL PARTNER AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Channel distribution agreements implicate federal and state antitrust laws (resale price maintenance), state franchise registration statutes, and state dealership termination laws (such as Wisconsin Ch. 135 and New Jersey N.J.S.A. 56:10-1 et seq.). Have commercial channel counsel in **{{governing_state}}** review this Agreement prior to execution.\n\n## 1. Parties & Appointment\nThis Reseller, Distribution & Referral Partner Agreement (\"Agreement\") is entered into as of **{{effective_date}}** (\"Effective Date\") by and between:\n\n- **{{supplier_name}}**, with a principal address of {{supplier_address}} (\"Supplier\"); and\n- **{{partner_name}}**, with a principal address of {{partner_address}} (\"Partner\").\n\nSubject to the terms of this Agreement, Supplier hereby appoints Partner as an authorized commercial partner for the following products and/or services (\"Products\"): **{{products_description}}**.\n\n**Territory & Exclusivity:** {{territory_and_exclusivity}} (the \"Territory\"). Unless expressly stated as exclusive above, Supplier reserves the unrestricted right to market, sell, and license Products directly to end-users and to appoint other resellers or distributors within or outside the Territory.\n\n## 2. Ordering, Wholesale Pricing & Resale Price Autonomy\n**Orders & Payment:** Partner shall submit written purchase orders (or qualified referral registrations) in accordance with Supplier's standard order procedures. No purchase order is binding until accepted by Supplier in writing. **Pricing & Payment Terms:** {{pricing_and_payment_terms}}. Supplier may update its wholesale price list upon at least thirty (30) days' advance written notice, which shall not affect previously accepted orders. All amounts are exclusive of applicable sales, use, or excise taxes, which Partner shall pay or provide a valid resale exemption certificate.\n\n**Independent Resale Price Autonomy (Antitrust Guardrail):** Partner is an independent business and retains **sole and unrestricted discretion** to establish the resale prices and commercial terms at which Partner sells Products to its customers. Any suggested retail price (MSRP) published by Supplier is strictly informational and non-binding, and nothing in this Agreement constitutes an agreement fixing minimum or maximum resale prices.\n\n## 3. Trademark License & Brand Usage Guidelines\nDuring the Term, Supplier grants Partner a limited, revocable, non-exclusive, non-transferable, royalty-free right to display Supplier's designated product names and logos (\"Supplier Marks\") solely to advertise, market, and resell genuine Products within the Territory in compliance with Supplier's written brand guidelines. Partner shall not: (a) register or attempt to register any trademark, trade name, or domain name confusingly similar to the Supplier Marks; (b) alter or obscure copyright, serial-number, or trademark notices on Products; or (c) represent itself as the manufacturer or exclusive owner of the Products. All goodwill generated by Partner's use of the Supplier Marks inures exclusively to Supplier.\n\n## 4. Independent Contractor & Anti-Franchise Disclaimer\n**Independent Contractors:** The relationship between Supplier and Partner is solely that of independent contractors. Neither Party is an agent, partner, joint venturer, fiduciary, or legal representative of the other, and neither has authority to bind the other without prior written consent.\n\n**Anti-Franchise & Bona Fide Wholesale Structure:** The Parties expressly intend that this Agreement shall **not** create a franchise, business opportunity, or regulated dealership under the Federal Trade Commission Franchise Rule (16 C.F.R. Part 436) or any state franchise or dealership statute (including, without limitation, the California Franchise Investment Law, New York Franchise Sales Act, Illinois Franchise Disclosure Act, Washington Franchise Investment Protection Act, Wisconsin Fair Dealership Law (Wis. Stat. Ch. 135), or New Jersey Franchise Practices Act). Accordingly: (a) Partner pays **no** upfront franchise fee, territory fee, or royalty, and all payments consist solely of bona fide wholesale prices for Products purchased for resale; (b) Partner operates under its own independent trade name and business system; and (c) Supplier does not prescribe Partner's general business operations, hours, accounting systems, or marketing plan.\n\n## 5. Term, Renewal & Termination\n**Term & Renewal:** This Agreement commences on the Effective Date and continues for **{{initial_term}}** (the \"Term\"). Either Party may prevent renewal or terminate this Agreement without cause upon at least **{{termination_notice_days}}** calendar days' advance written notice to the other Party, subject to any mandatory good-cause or statutory notice rules applicable under governing law. Where automatic renewal applies in jurisdictions regulating commercial auto-renewal notices, Supplier shall provide clear advance written reminder notice prior to the non-renewal cutoff.\n\n**Termination for Cause:** Either Party may terminate this Agreement upon written notice if the other Party commits a material breach and fails to cure such breach within **{{cure_period_days}}** calendar days after receiving written notice specifying the breach, or immediately upon the other Party's insolvency, bankruptcy filing, or unauthorized infringement of intellectual property.\n\n## 6. Post-Termination Inventory & Wind-Down\nUpon expiration or termination of this Agreement for any reason: (a) Partner shall immediately cease holding itself out as an authorized reseller and discontinue all use of Supplier Marks except as strictly necessary to sell off remaining paid inventory; (b) Partner shall pay all undisputed invoices when due; and (c) for a wind-down period of **{{wind_down_days}}** calendar days following termination (unless terminated for Partner's IP infringement or uncured payment default), Partner may sell off its existing, fully paid, unopened inventory of Products in the ordinary course, or Supplier may elect at its option to repurchase unopened, current-model inventory at Partner's net wholesale purchase price. All earned referral commissions on qualifying deals closed prior to termination remain payable on normal payment terms.\n\n## 7. Confidentiality\nEach Party agrees to protect the other Party's non-public technical, pricing, customer, and business information (\"Confidential Information\") using at least reasonable care and to use it solely to perform this Agreement. Confidentiality obligations survive termination for three (3) years (and indefinitely for trade secrets), subject to standard exclusions for publicly available information, independently developed information, or legally compelled disclosures.\n\n## 8. Indemnification & Limitation of Liability\n**Mutual Indemnification:** Supplier shall defend and indemnify Partner against third-party claims alleging that unmodified Products infringe a valid U.S. patent, copyright, or trademark, or alleging manufacturing defects in the Products. Partner shall defend and indemnify Supplier against third-party claims arising from Partner's unauthorized representations or warranties, unlawful marketing practices, or material breach of this Agreement.\n\n**Limitation of Liability:** EXCEPT FOR INDEMNIFICATION OBLIGATIONS, CONFIDENTIALITY BREACHES, IP INFRINGEMENT, OR GROSS NEGLIGENCE/WILLFUL MISCONDUCT, NEITHER PARTY SHALL BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR LOST-PROFIT DAMAGES, AND EACH PARTY'S AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED **{{liability_cap_terms}}**.\n\n## 9. Governing Law, Jury Waiver, Entire Agreement & Severability\n**Governing Law:** This Agreement shall be governed by the laws of the State of **{{governing_state}}**, excluding conflict-of-laws rules and the UN Convention on Contracts for the International Sale of Goods (CISG).\n\n**Waiver of Jury Trial:** TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW OF **{{governing_state}}**, EACH PARTY KNOWINGLY AND VOLUNTARILY WAIVES ANY RIGHT TO A TRIAL BY JURY IN ANY DISPUTE ARISING OUT OF THIS AGREEMENT.\n\n**Entire Agreement & Severability:** This Agreement constitutes the entire understanding between the Parties regarding the subject matter hereof and supersedes all prior discussions or purchase-order boilerplate. Amendments require a writing signed by both Parties. If any clause is held unenforceable, the remaining clauses shall remain in full force and effect.\n\n## 10. Signatures\nIN WITNESS WHEREOF, the Parties have executed this Reseller, Distribution & Referral Partner Agreement as of **{{effective_date}}**.\n\n**SUPPLIER ({{supplier_name}}):**\nSignature: ____________________________________  Date: ___________________\nPrinted Name & Title: ____________________________________________________\n\n**PARTNER ({{partner_name}}):**\nSignature: ____________________________________  Date: ___________________\nPrinted Name & Title: ____________________________________________________\n"
+  },
+  {
+    "id": "tpl-event-services-contract",
+    "kind": "template",
+    "audience": "both",
+    "title": "Event, Photography & Professional Services Vendor Contract",
+    "category": "contract",
+    "aliases": [
+      "Event Vendor Services Agreement",
+      "Wedding and Event Photography Contract",
+      "Catering and Event Production Contract",
+      "Creative Event Services Agreement",
+      "Professional Event Vendor Contract"
+    ],
+    "summary": "Clean-room vendor services contract for event photography, videography, catering, DJ/entertainment, floral, or event-planning services. Covers event date, venue, and detailed scope of services, retainer and milestone payment schedule, cancellation and rescheduling terms drafted as a genuine pre-estimate of liquidated damages (avoiding unenforceable penalty invalidation under California Civil Code § 1671, New York, and Texas law), force majeure and impossibility allocation, venue access and overtime fees, copyright/usage licensing and portfolio display consent, liability cap, and independent-contractor status.",
+    "stateClauseHooks": [
+      "governing_law",
+      "consumer_udap",
+      "ip_publicity_privacy"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for event or creative services vendor contracts. For consumer events (such as weddings or private celebrations), ensure all total prices, mandatory fees, overtime rates, and cancellation schedules are disclosed clearly and conspicuously prior to booking to comply with state consumer-protection (UDAP) statutes.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Contract Booking Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date this Event Services Vendor Contract is signed."
+      },
+      {
+        "key": "vendor_name",
+        "label": "Vendor / Service Provider Legal Name",
+        "placeholder": "Lumen Frame Photography, LLC",
+        "required": true,
+        "helpText": "Full legal name of the photographer, caterer, planner, or event vendor."
+      },
+      {
+        "key": "vendor_address",
+        "label": "Vendor Notice Address",
+        "placeholder": "215 South Lamar Blvd, Suite 204, Austin, TX 78704",
+        "required": true,
+        "helpText": "Official business address for notices to the Vendor."
+      },
+      {
+        "key": "client_name",
+        "label": "Client Full Legal Name(s)",
+        "placeholder": "Alex Rivera and Jordan Chen",
+        "required": true,
+        "helpText": "Full legal name(s) of the individual or business client booking the event."
+      },
+      {
+        "key": "client_address",
+        "label": "Client Notice Address",
+        "placeholder": "1408 Barton Springs Road, Apt 4B, Austin, TX 78704",
+        "required": true,
+        "helpText": "Official mailing address for notices to the Client."
+      },
+      {
+        "key": "event_date_and_hours",
+        "label": "Event Date & Coverage Hours",
+        "placeholder": "Saturday, October 17, 2026, from 2:00 PM to 10:00 PM (8 consecutive hours)",
+        "required": true,
+        "helpText": "Scheduled event date and exact start/end times of Vendor services."
+      },
+      {
+        "key": "event_venue",
+        "label": "Event Venue Name & Address",
+        "placeholder": "Laguna Gloria Pavilion, 3809 West 35th Street, Austin, TX 78703",
+        "required": true,
+        "helpText": "Full name and street address of the event venue."
+      },
+      {
+        "key": "services_scope_and_deliverables",
+        "label": "Services Scope & Final Deliverables",
+        "placeholder": "Lead photographer and second shooter for 8 hours of wedding coverage; online high-resolution edited gallery of at least 500 JPEG images delivered within 45 calendar days after the Event",
+        "required": true,
+        "helpText": "Clear description of event services, staffing, equipment, and post-event deliverables with delivery timeline."
+      },
+      {
+        "key": "total_fee",
+        "label": "Total Contract Fee",
+        "placeholder": "$4,800.00",
+        "required": true,
+        "helpText": "Total all-in fee for the contracted scope (excluding optional overtime or client-requested add-ons)."
+      },
+      {
+        "key": "retainer_and_milestones",
+        "label": "Booking Retainer & Milestone Payment Schedule",
+        "placeholder": "$1,440.00 (30%) booking retainer due upon signing to reserve the Event Date; $1,680.00 (35%) due 90 days prior to Event; $1,680.00 (35%) final balance due 14 days prior to Event",
+        "required": true,
+        "helpText": "Deposit/retainer amount and remaining milestone payment dates."
+      },
+      {
+        "key": "cancellation_and_reschedule_terms",
+        "label": "Cancellation & Rescheduling Schedule (Liquidated Damages)",
+        "placeholder": "Cancellation >90 days before Event: 30% booking retainer retained; 31–90 days before Event: 50% of Total Fee retained; 30 days or fewer before Event: 80% of Total Fee retained (less any net fees earned if Vendor rebooks the same date). One (1) mutually agreed reschedule within 12 months permitted without new retainer if requested >60 days in advance",
+        "required": true,
+        "helpText": "Graduated cancellation schedule reflecting reasonable pre-estimated lost booking opportunity and preparation costs."
+      },
+      {
+        "key": "overtime_and_venue_terms",
+        "label": "Overtime Rate & Venue Access Requirements",
+        "placeholder": "$300.00 per additional hour (or partial hour) approved in writing by Client on-site; Client shall provide venue load-in access 60 minutes prior to start time, parking pass, and vendor meals for coverage exceeding 6 hours",
+        "required": true,
+        "helpText": "Hourly overtime rate and practical venue logistics (load-in, power, parking, vendor meals)."
+      },
+      {
+        "key": "ip_license_and_portfolio_terms",
+        "label": "Copyright, Usage License & Portfolio Display Consent",
+        "placeholder": "Vendor retains copyright in all photographs/creative works and grants Client a perpetual, worldwide, non-exclusive license for personal display, printing, and social sharing; Client grants Vendor permission to display non-sensitive highlights in Vendor's portfolio and website (subject to Client's written privacy opt-out for specific guests or minors)",
+        "required": true,
+        "helpText": "Specify copyright ownership, client usage license, and whether Vendor may display event media in marketing portfolios."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Texas",
+        "required": true,
+        "helpText": "State whose laws govern this Event Services Vendor Contract."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Liquidated damages vs. unenforceable penalties: Under California Civil Code § 1671 (especially § 1671(c)-(d) for consumer contracts), New York law (Truck Rent-A-Center), and Texas law (Atrium Medical Center), a flat '100% non-refundable deposit' can be struck down as an unlawful penalty if it bears no reasonable relation to anticipated actual loss. A graduated cancellation schedule coupled with a good-faith rebooking credit strengthens enforceability.",
+      "State consumer protection (UDAP) and right-of-publicity statutes (such as California Civil Code § 3344, New York Civil Rights Law §§ 50–51, and Illinois Right of Publicity Act) require clear advance disclosure of all mandatory fees and affirmative written consent before using identifiable client or guest images for commercial advertising.",
+      "Force majeure clauses should clearly distinguish between true legal impossibility/venue closure and mere economic inconvenience, and specify whether prepaid funds are credited toward a rescheduled date or refunded net of documented out-of-pocket costs."
+    ],
+    "templateMarkdown": "# EVENT, PHOTOGRAPHY & PROFESSIONAL SERVICES VENDOR CONTRACT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Consumer event contracts are subject to state unfair/deceptive trade practices (UDAP) laws, liquidated-damages enforceability rules (including California Civil Code § 1671), and state right-of-publicity statutes. Have qualified counsel in **{{governing_state}}** review this Contract if needed.\n\n## 1. Parties, Event Details & Scope of Services\nThis Event Services Vendor Contract (\"Contract\") is entered into as of **{{effective_date}}** by and between:\n\n- **Vendor:** {{vendor_name}}, with a business address of {{vendor_address}} (\"Vendor\"); and\n- **Client:** {{client_name}}, with a notice address of {{client_address}} (\"Client\").\n\nVendor agrees to provide professional event services for Client's event (\"Event\") as follows:\n\n- **Event Date & Coverage Hours:** {{event_date_and_hours}}\n- **Event Venue:** {{event_venue}}\n- **Services Scope & Deliverables:** {{services_scope_and_deliverables}}\n\nAny material change to the Event Date, Event Venue, or Services Scope requires a written amendment signed by both Parties.\n\n## 2. Fees, Booking Retainer & Milestone Payment Schedule\nIn consideration for reserving the Event Date and performing the Services Scope, Client agrees to pay Vendor the total fee of **{{total_fee}}** (\"Total Fee\"), payable according to the following schedule:\n\n- **Retainer & Payment Milestones:** {{retainer_and_milestones}}.\n\nVendor's obligation to reserve the Event Date becomes binding upon receipt of this signed Contract and the initial booking retainer. If Client fails to pay the final balance by its due date after five (5) calendar days' written reminder notice, Vendor may suspend performance without liability.\n\n## 3. Cancellation & Rescheduling (Genuine Pre-Estimate of Liquidated Damages)\nClient acknowledges that upon reserving the Event Date, Vendor declines other commercial bookings for that date and incurs immediate administrative, planning, and scheduling costs whose exact dollar value is difficult or impracticable to calculate precisely in advance. Accordingly, the Parties agree that the following cancellation and rescheduling terms represent a reasonable, genuine pre-estimate of Vendor's anticipated damages (and **not** a penalty) consistent with applicable law (including California Civil Code § 1671, New York, and Texas liquidated-damages standards):\n\n- **Cancellation & Rescheduling Terms:** {{cancellation_and_reschedule_terms}}.\n\nAll cancellation or rescheduling requests must be delivered in writing. If Client cancels, Vendor shall use commercially reasonable efforts to rebook the Event Date for comparable services; if Vendor successfully rebooks the date, Vendor shall credit the net replacement revenue (less reasonable rebooking costs) against any unpaid cancellation balance or refund any resulting surplus above Vendor's actual loss. If Vendor cancels due to Vendor's unexcused fault or inability to perform (and cannot provide a qualified substitute approved by Client), Vendor shall refund 100% of all fees paid by Client within fourteen (14) calendar days.\n\n## 4. Force Majeure & Impossibility Allocation\nNeither Party shall be liable for failure or delay in performing this Contract to the extent prevented by an unforeseeable event beyond the affected Party's reasonable control that renders performance illegal or objectively impossible, including severe natural disaster, fire, declared public-health emergency, government shutdown order, or destruction of the Event Venue (\"Force Majeure Event\"). Financial hardship or personal change of plans does not constitute a Force Majeure Event. Upon a Force Majeure Event:\n\n1. The Parties shall first cooperate in good faith to reschedule the Event to a mutually available date within twelve (12) months, applying 100% of Client's paid fees to the rescheduled date without a new booking retainer; or\n2. If rescheduling is impossible or the Parties cannot agree on a new date within sixty (60) days, either Party may terminate this Contract in writing, and Vendor shall refund all unearned fees paid by Client, retaining only documented, non-recoverable out-of-pocket expenses and reasonable compensation for pre-event services already performed.\n\n## 5. Venue Access, Cooperation & Overtime Fees\n**Venue Access & Overtime:** {{overtime_and_venue_terms}}. Client is responsible for obtaining any venue permits, access clearances, or house-rule approvals required for Vendor to perform safely. Vendor shall comply with reasonable venue rules and maintain a safe, professional work area. Vendor is not responsible for compromised deliverables caused by venue lighting restrictions, uncooperative guests, or late schedule changes outside Vendor's control.\n\n## 6. Copyright, Usage License & Portfolio Display Consent\n**Intellectual Property & Portfolio Rights:** {{ip_license_and_portfolio_terms}}. Where Vendor creates original creative works (such as photographs, video, or custom designs), Client's usage license becomes fully effective upon payment of the Total Fee in full. Nothing in this Contract authorizes Vendor to sell or license identifiable images of Client or guests to third-party stock agencies or unrelated commercial advertisers without separate written model releases.\n\n## 7. Independent Contractor Status & Limitation of Liability\n**Independent Contractor:** Vendor performs all services as an independent contractor and not as an employee, agent, or partner of Client. Vendor is solely responsible for its own taxes, assistants, equipment, and business insurance.\n\n**Limitation of Liability:** Vendor shall exercise professional care and maintain redundant backups for digital deliverables where applicable. EXCEPT FOR PERSONAL INJURY, PROPERTY DAMAGE CAUSED BY VENDOR'S NEGLIGENCE, OR WILLFUL MISCONDUCT, VENDOR'S MAXIMUM AGGREGATE LIABILITY ARISING OUT OF THIS CONTRACT (INCLUDING EQUIPMENT FAILURE OR LOST MEDIA) SHALL NOT EXCEED THE TOTAL FEES ACTUALLY PAID BY CLIENT TO VENDOR UNDER THIS CONTRACT, AND NEITHER PARTY SHALL BE LIABLE FOR INDIRECT OR CONSEQUENTIAL DAMAGES.\n\n## 8. Governing Law, Entire Agreement & Severability\n**Governing Law:** This Contract shall be governed by and construed in accordance with the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws principles.\n\n**Entire Agreement & Amendments:** This Contract constitutes the entire agreement between Vendor and Client regarding the Event and supersedes all prior quotes, emails, or verbal discussions. Any modification must be in writing and signed (including electronically) by both Parties.\n\n**Severability:** If any provision of this Contract is held invalid or unenforceable, the remaining provisions shall remain in full force and effect.\n\n## 9. Signatures\nIN WITNESS WHEREOF, Vendor and Client have executed this Event, Photography & Professional Services Vendor Contract as of **{{effective_date}}**.\n\n**VENDOR ({{vendor_name}}):**\nSignature: ____________________________________  Date: ___________________\nPrinted Name & Title: ____________________________________________________\n\n**CLIENT ({{client_name}}):**\nSignature: ____________________________________  Date: ___________________\nPrinted Name: ___________________________________________________________\n"
+  }
+]

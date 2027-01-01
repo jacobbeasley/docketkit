@@ -5,7 +5,12 @@
     "tpl-general-partnership-agreement",
     "tpl-founders-shareholder-agreement",
     "tpl-corporate-bylaws",
-    "tpl-business-asset-purchase"
+    "tpl-business-asset-purchase",
+    "tpl-startup-safe",
+    "tpl-convertible-promissory-note",
+    "tpl-startup-advisor-agreement",
+    "tpl-board-shareholder-consent",
+    "tpl-equity-interest-purchase"
   ],
   "states": {
     "AL": {
@@ -1926,6 +1931,380 @@
         "draftingTraps": [
           "The template's placeholder ('3 years within a 50-mile radius') is VOID in Louisiana—limit Section 7.1 to ≤ 2 years and enumerate every covered parish and municipality by name.",
           "Add individual signature lines for Seller's controlling principals and require both state and parish sales-tax clearance certificates at Closing."
+        ]
+      }
+    },
+    "tpl-startup-safe": {
+      "DE": {
+        "summary": "Delaware is the standard jurisdiction for venture-backed C-corporations issuing Post-Money SAFEs. Board authorization of the SAFE and underlying conversion rights is governed by 8 Del. C. §§ 152, 157, and 161, while Delaware's Blue Sky notice filing under 6 Del. C. § 73-208 (Rule 406) applies only if a SAFE is offered or sold to an investor resident in Delaware (not merely because the issuer is incorporated in Delaware).",
+        "keyStatutes": [
+          {
+            "citation": "8 Del. C. §§ 152, 157 & 161",
+            "rule": "Requires Board of Directors authorization for issuing stock, rights, or options to purchase stock, and governs consideration and reservation of authorized shares upon conversion."
+          },
+          {
+            "citation": "6 Del. C. § 73-208",
+            "rule": "Requires issuers selling Rule 506 federal covered securities to Delaware-resident investors to submit a Form D notice via NASAA EFD within 15 calendar days of the first Delaware sale (fee: 0.5% of Delaware offering amount, $200 min / $1,000 max)."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Always adopt a formal DGCL § 141(f) Board written consent authorizing the SAFE offering and aggregate cap BEFORE executing SAFEs or accepting investor wires.",
+          "Incorporating in Delaware does NOT trigger a Delaware Form D notice filing unless an investor resides in Delaware; file Blue Sky notices in each state where an investor is domiciled."
+        ]
+      },
+      "CA": {
+        "summary": "California requires strict Blue Sky compliance for SAFEs sold to California-resident investors: Rule 506 offerings must file a copy of SEC Form D and a $300 fee with the DFPI within 15 calendar days under Cal. Corp. Code § 25102.1(d), while non-Rule 506 intrastate/private offerings rely on the Limited Offering Exemption Notice (LOEN) under Cal. Corp. Code § 25102(f). In addition, Section 10's pre-dispute jury trial waiver is unenforceable in California courts under Grafton Partners.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Corp. Code § 25102.1(d)",
+            "rule": "Requires issuers relying on federal Regulation D Rule 506 to file SEC Form D and a $300 notice fee with California DFPI (via NASAA EFD) within 15 calendar days after the first sale in California."
+          },
+          {
+            "citation": "Cal. Corp. Code § 25102(f)",
+            "rule": "California's private limited-offering exemption (for non-Rule 506 sales to ≤35 counted purchasers with preexisting relationship or financial sophistication) requiring an electronic LOEN filing within 15 calendar days."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Grafton Partners L.P. v. Superior Court",
+            "citation": "36 Cal. 4th 944 (2005)",
+            "holding": "Pre-dispute contractual jury trial waivers are void in California courts."
+          }
+        ],
+        "draftingTraps": [
+          "Section 10's pre-dispute jury trial waiver is unenforceable in California—replace with arbitration or Cal. Code Civ. Proc. § 638 judicial reference if California courts may hear disputes.",
+          "Do not confuse federal Rule 506 notice filings (§ 25102.1(d), $300 fee) with California's standalone § 25102(f) LOEN filing; missing the 15-day window does not destroy the federal exemption under NSMIA but exposes the issuer to late fees and administrative enforcement."
+        ]
+      },
+      "NY": {
+        "summary": "Under New York's Martin Act (N.Y. Gen. Bus. Law Art. 23-A) and 13 NYCRR Part 10 (§ 10.8), issuers selling Rule 506 SAFEs to New York investors must file SEC Form D electronically through NASAA EFD within 15 calendar days of the first sale in New York, paying $300 (offerings ≤$500,000) or $1,200 (offerings >$500,000), valid for four years.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Bus. Law §§ 352-e, 359-e (Martin Act) & 13 NYCRR Part 10 (§ 10.8)",
+            "rule": "Requires electronic Form D notice filing via NASAA EFD within 15 calendar days of the first Rule 506 sale in New York ($300 fee for offerings ≤$500,000; $1,200 fee for offerings >$500,000; 4-year renewal cycle)."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "New York no longer accepts legacy paper Form 99 filings for standard Rule 506 SAFE offerings—submit Form D electronically via NASAA EFD within 15 days of the first New York sale.",
+          "Because the Martin Act grants the New York Attorney General broad anti-fraud enforcement powers without requiring proof of scienter in civil actions, ensure Section 7 representations and cap-table disclosures are strictly accurate."
+        ]
+      },
+      "TX": {
+        "summary": "Following recodification of the Texas Securities Act into Title 12 of the Texas Government Code (effective Jan. 1, 2022), issuers selling Rule 506 SAFEs to Texas investors must submit Form D via NASAA EFD within 15 calendar days under 7 TAC § 114.4 and pay a fee of 0.1% of the offering amount capped at $500 (Tex. Gov't Code § 4006.052). Texas also enforces pre-dispute jury waivers only if conspicuous.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Gov't Code Title 12 (§ 4006.052) & 7 TAC § 114.4",
+            "rule": "Mandates electronic Form D notice filing via NASAA EFD within 15 calendar days of the first Rule 506 sale to a Texas resident, accompanied by a filing fee of 0.1% of the aggregate offering amount (capped at $500)."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Retain Section 10's bold, all-caps formatting for the jury trial waiver so it satisfies Texas's conspicuousness requirement for contractual jury waivers.",
+          "Update any legacy references to repealed Tex. Rev. Civ. Stat. art. 581 to the recodified Texas Securities Act in Tex. Gov't Code Title 12 (Chapters 4001–4008)."
+        ]
+      }
+    },
+    "tpl-convertible-promissory-note": {
+      "CA": {
+        "summary": "California's constitutional usury ceiling is 10% per annum for non-consumer loans (Cal. Const. art. XV, § 1) unless an exemption applies. Startups issuing convertible notes in California commonly rely on Cal. Corp. Code § 25118 (exempting commercial evidences of indebtedness issued by entities with ≥$2,000,000 in GAAP assets or debt aggregating ≥$300,000 where parties have a preexisting relationship or financial sophistication). Section 9's jury waiver is also void in California.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Const. art. XV, § 1 & Cal. Corp. Code § 25118",
+            "rule": "Sets a 10% default usury cap for non-consumer loans, but exempts commercial entity debt if the issuer has ≥$2,000,000 in GAAP assets (within 90 days) OR the debt aggregates ≥$300,000, provided the parties have a preexisting relationship or sophistication to protect their interests."
+          },
+          {
+            "citation": "Cal. Corp. Code § 25102.1(d)",
+            "rule": "Requires Rule 506 Form D notice filing and $300 fee with California DFPI within 15 calendar days of the first sale of convertible notes to a California investor."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Grafton Partners L.P. v. Superior Court",
+            "citation": "36 Cal. 4th 944 (2005)",
+            "holding": "Pre-dispute contractual jury trial waivers are unenforceable in California courts."
+          }
+        ],
+        "draftingTraps": [
+          "Early-stage startups with under $2,000,000 in GAAP assets raising under $300,000 do NOT qualify for Cal. Corp. Code § 25118—keep stated interest ≤10% (and evaluate whether conversion discounts or Change of Control multiples could be challenged as disguised interest).",
+          "Replace Section 9's pre-dispute jury trial waiver with arbitration or judicial reference if California law or forum applies."
+        ]
+      },
+      "NY": {
+        "summary": "Under N.Y. Gen. Oblig. Law §§ 5-501 and 5-521, corporations generally cannot assert New York's 16% civil usury defense, but New York's 25% criminal usury cap (N.Y. Penal Law § 190.40) STILL applies to corporate loans below $2,500,000. Under Adar Bays, LLC v. GeneSYS ID, Inc., floating-price conversion discounts can be valued as interest—rendering a criminally usurious convertible note completely void ab initio (forfeiting both principal and interest).",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Gen. Oblig. Law §§ 5-501, 5-511 & 5-521; N.Y. Penal Law § 190.40",
+            "rule": "Bars corporations from raising the 16% civil usury defense (§ 5-521), but voids loans under $2,500,000 that exceed the 25% criminal usury rate (§ 190.40 & § 5-501(6)(b))."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Adar Bays, LLC v. GeneSYS ID, Inc.",
+            "citation": "37 N.Y.3d 320 (2021)",
+            "holding": "A floating-price stock conversion discount in a convertible note counts as interest under New York's 25% criminal usury statute, and a criminally usurious loan is void ab initio even when the borrower is a corporation."
+          }
+        ],
+        "draftingTraps": [
+          "Do NOT assume Section 7's generic usury savings clause rescues a criminally usurious New York convertible note under Adar Bays—New York courts have repeatedly held that savings clauses cannot cure criminal usury.",
+          "Evaluate whether combining a 20% conversion discount, stated interest, and a 1.5x–2x Change of Control repayment multiple on a short-term note under $2,500,000 could push the effective annualized yield above 25% under New York law."
+        ]
+      },
+      "FL": {
+        "summary": "Florida imposes two critical traps on convertible promissory notes: (1) civil usury is capped at 18% simple interest for loans ≤$500,000 and 25% for loans >$500,000 (Fla. Stat. §§ 687.03, 687.071), with loans >25% criminally usurious and completely unenforceable; and (2) Fla. Stat. § 201.08(1)(a) levies a documentary stamp tax of $0.35 per $100 of principal (capped at $2,450) on any promissory note executed or delivered in Florida.",
+        "keyStatutes": [
+          {
+            "citation": "Fla. Stat. §§ 687.03, 687.04 & 687.071",
+            "rule": "Caps interest at 18% per annum for loans ≤$500,000 and 25% for loans >$500,000; rates >25% constitute criminal usury (felony above 45%) and render the entire debt unenforceable (§ 687.071(7))."
+          },
+          {
+            "citation": "Fla. Stat. § 201.08(1)(a)",
+            "rule": "Imposes a documentary stamp tax of $0.35 per $100 of principal (capped at $2,450) on unsecured promissory notes made, executed, or delivered in Florida, with joint and several liability and enforcement bars until paid."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "If either the issuing startup or the holder executes or delivers the convertible note in Florida, remit Florida documentary stamp tax ($0.35 per $100, capped at $2,450) to the Florida Department of Revenue—unpaid doc stamps can bar judicial enforcement in Florida courts.",
+          "Include a clear allocation of who pays Florida documentary stamp taxes in Section 1 or Section 7 and ensure the effective rate stays well below 18% (for notes ≤$500,000) or 25% (for notes >$500,000)."
+        ]
+      },
+      "TX": {
+        "summary": "Texas sets a 10% baseline interest ceiling (Tex. Fin. Code § 302.001) unless parties contract under Chapter 303's optional rate ceilings, which provide an 18% floor and up to a 28% maximum cap for commercial/business loans (Tex. Fin. Code § 303.009(a), (c)). Chapter 306 authorizes actuarial spreading of interest over the full loan term (§ 306.004) and excludes certain bona fide commercial fees.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Fin. Code §§ 302.001, 303.009(a), (c) & 306.004",
+            "rule": "Establishes a 10% default ceiling, raises the written optional ceiling floor to 18% and commercial-loan cap to 28% (§ 303.009(c)), and permits spreading interest over the stated term via the actuarial method (§ 306.004)."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Texas imposes severe statutory usury penalties (up to 3x excess interest and forfeiture of principal for rates exceeding double the lawful limit), making Section 7's usury savings clause essential in Texas-governed notes.",
+          "Retain bold/all-caps formatting on Section 9's jury trial waiver to satisfy Texas's conspicuousness rule."
+        ]
+      }
+    },
+    "tpl-startup-advisor-agreement": {
+      "CA": {
+        "summary": "California startup advisor engagements face strict worker-classification scrutiny under AB 5 (Cal. Lab. Code § 2775's three-prong ABC test), mandatory written notice of personal-invention carve-outs if an advisor is ever deemed an employee (Cal. Lab. Code §§ 2870–2872), and an absolute ban on post-engagement non-competes and non-solicitation clauses (Cal. Bus. & Prof. Code §§ 16600–16600.5).",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Lab. Code §§ 2775 & 2776 (AB 5)",
+            "rule": "Presumes workers are employees unless the hiring entity proves all three ABC prongs (control, outside usual course of business, independently established trade) or satisfies the § 2776 business-to-business exemption."
+          },
+          {
+            "citation": "Cal. Lab. Code §§ 2870–2872",
+            "rule": "Voids employee invention assignments covering off-duty personal inventions unrelated to the company's business and mandates written statutory notice (§ 2872) at execution."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "To survive Prong B of AB 5 in California, keep the advisor strictly in a high-level strategic/advisory role (NOT writing production code or running day-to-day sales), or contract with the advisor's bona fide business entity under Cal. Lab. Code § 2776.",
+          "If an equity-only advisor is reclassified as a California employee, paying zero cash wages violates California minimum-wage laws (Cal. Lab. Code § 1194); also attach verbatim Cal. Lab. Code § 2870 notice as a precaution alongside Section 5.2."
+        ]
+      },
+      "MA": {
+        "summary": "Massachusetts enforces one of the strictest independent contractor statutes in the nation (M.G.L. c. 149, § 148B). Failing any single prong of the ABC test—especially Prong B ('outside the usual course of the business')—reclassifies an equity-only advisor as an employee, triggering mandatory treble damages, attorney's fees, and personal liability for corporate officers under the Massachusetts Wage Act (M.G.L. c. 149, § 150).",
+        "keyStatutes": [
+          {
+            "citation": "M.G.L. c. 149, §§ 148B & 150",
+            "rule": "Strict three-prong ABC independent contractor test; misclassification triggers strict-liability mandatory treble damages, attorney's fees, and personal officer liability under § 150."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Never use an equity-only Startup Advisor Agreement in Massachusetts for a technical or operational contributor performing work within the startup's core business—Prong B failure exposes the company and its President/Treasurer personally to treble minimum-wage damages.",
+          "Document in Section 1 that the advisor holds an independently established advisory or executive practice (Prong C) and exercises full autonomy (Prong A)."
+        ]
+      },
+      "DE": {
+        "summary": "For Delaware corporations granting advisor equity, DGCL §§ 152 and 157 require formal Board of Directors approval of every stock option or restricted stock grant (and its consideration/exercise price), while Delaware applies a flexible common-law right-of-control test for independent contractors and enforces 19 Del. C. § 805's personal-invention carve-out if an advisor is classified as an employee.",
+        "keyStatutes": [
+          {
+            "citation": "8 Del. C. §§ 152 & 157",
+            "rule": "Requires formal Board of Directors authorization (or properly delegated committee/officer authority under § 157(c)) to issue stock options or restricted stock awards."
+          },
+          {
+            "citation": "19 Del. C. § 805",
+            "rule": "Invalidates employee invention assignment provisions covering inventions developed entirely on personal time without employer resources that do not relate to the employer's business."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Section 2 correctly conditions the equity grant on Board approval—never promise vested equity in an advisor agreement without a contemporaneous Board written consent and valid IRC § 409A fair-market-value valuation for options.",
+          "Remember that worker-classification and wage-and-hour laws follow the state where the advisor physically performs services, not Delaware's governing-law clause."
+        ]
+      },
+      "NY": {
+        "summary": "New York's statewide Freelance Isn't Free Act (N.Y. Lab. Law § 191-d, effective Aug. 28, 2024, alongside NYC Admin. Code § 20-927 et seq.) mandates a written contract specifying itemized services, compensation value/rate, and payment/grant date for individual or single-person entity contractors providing services worth ≥$800, with double damages for non-payment or retaliation. N.Y. Lab. Law § 203-f also voids overbroad personal-invention assignments for employees.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Lab. Law § 191-d",
+            "rule": "Statewide Freelance Isn't Free Act requiring written contracts with itemized services, value/rate of compensation, and payment date for engagements ≥$800 (single or aggregated over 120 days), with double damages and attorney's fees for violations."
+          },
+          {
+            "citation": "N.Y. Lab. Law § 203-f",
+            "rule": "Voids employee invention-assignment clauses covering inventions developed entirely on personal time without employer equipment, facilities, or trade secrets that do not relate to the employer's business."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "For New York advisors, specify a concrete target date in Section 2 for Board approval and issuance of the equity grant (or cash/expense reimbursement) to comply with N.Y. Lab. Law § 191-d's payment-date requirement.",
+          "Retain a signed copy of the Advisor Agreement for at least 6 years as required by N.Y. Lab. Law § 191-d."
+        ]
+      }
+    },
+    "tpl-board-shareholder-consent": {
+      "DE": {
+        "summary": "Delaware strictly separates Board and Stockholder written consents: under 8 Del. C. § 141(f), Board written consent MUST be unanimous by all directors then in office (electronic transmission permitted; future effective date up to 60 days), whereas 8 Del. C. § 228 permits Stockholders to act by less-than-unanimous written consent (minimum votes needed at a meeting) unless restricted in the Certificate of Incorporation, subject to a 60-day delivery window and prompt notice to non-consenting stockholders under § 228(e).",
+        "keyStatutes": [
+          {
+            "citation": "8 Del. C. § 141(f)",
+            "rule": "Authorizes Board of Directors action without a meeting ONLY by unanimous consent of all sitting directors in writing or by electronic transmission; consents may specify a future effective time up to 60 days out."
+          },
+          {
+            "citation": "8 Del. C. § 228",
+            "rule": "Permits Stockholder action by non-unanimous written consent (minimum required votes) unless barred by the Certificate of Incorporation, provided sufficient consents are delivered within 60 days and prompt notice is given to non-consenting stockholders (§ 228(e))."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Never use a majority Board written consent in Delaware—if even one sitting director fails to sign under DGCL § 141(f), the entire Board resolution is legally invalid; convene a noticed Board meeting instead.",
+          "If adapting this template for a non-unanimous Stockholder consent under DGCL § 228, remove 'UNANIMOUS' from the title/recitals, record execution dates to verify the 60-day delivery rule, and send prompt § 228(e) notice to all non-consenting stockholders."
+        ]
+      },
+      "NY": {
+        "summary": "New York's Business Corporation Law reverses Delaware's default for shareholders: under N.Y. BCL § 615(a), shareholder action by written consent MUST be unanimous UNLESS the Certificate of Incorporation expressly authorizes less-than-unanimous written consent. Board action without a meeting under N.Y. BCL § 708(b) always requires unanimous written consent of all board members unless restricted by the certificate or bylaws.",
+        "keyStatutes": [
+          {
+            "citation": "N.Y. Bus. Corp. Law § 615",
+            "rule": "Requires UNANIMOUS written consent of all voting shareholders unless the Certificate of Incorporation expressly permits less-than-unanimous written consent (with prompt notice required to non-consenting shareholders)."
+          },
+          {
+            "citation": "N.Y. Bus. Corp. Law § 708(b)",
+            "rule": "Permits Board or committee action without a meeting ONLY by unanimous written consent of all members of the Board or committee (unless restricted by the Certificate of Incorporation or Bylaws)."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Do not assume a majority shareholder written consent is valid for a New York corporation—verify that the Certificate of Incorporation expressly opts into N.Y. BCL § 615 non-unanimous consent, or obtain 100% unanimous signatures.",
+          "Check the Bylaws and Certificate of Incorporation before using electronic Board consents to confirm neither document restricts § 708(b) action without a meeting."
+        ]
+      },
+      "TX": {
+        "summary": "Under the Texas Business Organizations Code, Board written consent must be unanimous by default (TBOC § 21.415), and shareholder/owner written consent is unanimous by default (TBOC § 6.201). Less-than-unanimous shareholder written consent under TBOC § 6.202 is valid ONLY if expressly authorized in the Certificate of Formation and followed by prompt notice to non-consenting owners.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Bus. Orgs. Code §§ 6.201 & 6.202",
+            "rule": "Authorizes unanimous owner/shareholder written consent by default (§ 6.201, with up to 60-day future effective date), while restricting less-than-unanimous written consent (§ 6.202) to entities whose Certificate of Formation expressly permits it."
+          },
+          {
+            "citation": "Tex. Bus. Orgs. Code § 21.415",
+            "rule": "Requires unanimous written consent of all directors for corporate Board action without a meeting unless the Certificate of Formation or Bylaws provide otherwise."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Before relying on a majority shareholder consent for a Texas corporation, verify the Certificate of Formation includes an explicit TBOC § 6.202 less-than-unanimous consent clause—Bylaws alone cannot grant this power.",
+          "Ensure each signer dates their signature if using a future effective date so the 60-day window under TBOC § 6.201(b-1) is documented in the minute book."
+        ]
+      },
+      "CA": {
+        "summary": "California Corporations Code § 307(b) requires unanimous written consent of all directors for Board action without a meeting (excluding interested directors where permitted). For shareholders, Cal. Corp. Code § 603 permits non-unanimous written consent by default unless restricted by the Articles, BUT § 603(d) generally requires UNANIMOUS written consent to elect directors (except filling non-removal vacancies) and § 603(b)(1) mandates 10 days' advance notice before consummating major actions like mergers or interested-party approvals.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Corp. Code § 307(b)",
+            "rule": "Authorizes Board of Directors action without a meeting by unanimous written consent of all members of the Board."
+          },
+          {
+            "citation": "Cal. Corp. Code § 603(b)(1) & (d)",
+            "rule": "Permits shareholder written consent by minimum required votes unless restricted by the Articles, but requires 10 days' advance notice before consummating specified major actions (§ 603(b)(1)) and requires UNANIMOUS written consent to elect directors except filling non-removal vacancies (§ 603(d))."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Never use a less-than-unanimous shareholder written consent to elect California corporate directors—Cal. Corp. Code § 603(d) renders non-unanimous director elections void (unless filling a non-removal vacancy).",
+          "For non-unanimous California shareholder approvals of reorganizations, interested-director contracts (§ 310), or indemnification (§ 317), wait at least 10 days after sending § 603(b)(1) notice to non-consenting shareholders before closing."
+        ]
+      }
+    },
+    "tpl-equity-interest-purchase": {
+      "CA": {
+        "summary": "Private equity transfers involving California sellers require three key checks: (1) Section 10's Spousal Consent is essential for married sellers under Cal. Fam. Code §§ 760 and 1100; (2) secondary resales by a bona fide owner for their own account without public advertising rely on Cal. Corp. Code § 25104(a); and (3) Section 7.2's pre-dispute jury trial waiver is void in California courts under Grafton Partners.",
+        "keyStatutes": [
+          {
+            "citation": "Cal. Fam. Code §§ 760 & 1100",
+            "rule": "Presumes equity acquired during marriage is community property and restricts unilateral disposition of community business interests without spousal consent."
+          },
+          {
+            "citation": "Cal. Corp. Code § 25104(a)",
+            "rule": "Exempts isolated secondary (non-issuer) sales by a bona fide owner for their own account from California securities qualification, provided no public advertising or broker-dealer public offering is used."
+          }
+        ],
+        "landmarkCases": [
+          {
+            "caseName": "Grafton Partners L.P. v. Superior Court",
+            "citation": "36 Cal. 4th 944 (2005)",
+            "holding": "Pre-dispute contractual jury trial waivers are unenforceable in California courts."
+          }
+        ],
+        "draftingTraps": [
+          "Always obtain the signed Section 10 Spousal Consent from a married California seller to convey clear title free of community-property claims.",
+          "Replace Section 7.2's pre-dispute jury trial waiver with arbitration or judicial reference if disputes will be litigated in California."
+        ]
+      },
+      "TX": {
+        "summary": "In Texas, married individual sellers must execute Section 10's Spousal Consent because equity acquired during marriage is community property (Tex. Fam. Code § 3.002). For Texas corporations, transfer restrictions and ROFRs are enforceable against transferees only if conspicuously noted on the share certificate or notice (TBOC §§ 21.210–21.213), while under TBOC §§ 101.108–101.109 an LLC membership assignment transfers economic rights only unless Buyer is admitted as a substituted member.",
+        "keyStatutes": [
+          {
+            "citation": "Tex. Fam. Code §§ 3.002 & 3.102",
+            "rule": "Classifies corporate shares and LLC membership interests acquired during marriage as community property, making written Spousal Consent essential to convey unencumbered title."
+          },
+          {
+            "citation": "Tex. Bus. Orgs. Code §§ 21.210–21.213 & §§ 101.108–101.109",
+            "rule": "Enforces corporate share transfer restrictions when conspicuously legended (§ 21.213) and provides that an LLC interest assignment conveys economic rights only unless Buyer is admitted as a member per the Company Agreement (§ 101.109)."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "For a Texas LLC transfer, ensure the Company Acknowledgment in Section 9 (and any required Member consent under the Company Agreement) explicitly admits Buyer as a 'Substituted Member'—otherwise Buyer receives economic rights only without voting or inspection rights under TBOC § 101.109.",
+          "Retain bold/all-caps formatting on Section 7.2's jury trial waiver to satisfy Texas's conspicuousness requirement."
+        ]
+      },
+      "WA": {
+        "summary": "Washington private equity transfers trigger three distinct state-law rules: (1) community-property Spousal Consent is essential for married sellers (RCW 26.16.030); (2) under RCW 25.15.251, transferring a Washington LLC interest conveys economic rights only unless the transferee is admitted as a member; and (3) transferring a ≥50% 'controlling interest' (aggregated over 36 months) in an entity owning Washington real estate triggers Washington Real Estate Excise Tax (REET) under RCW 82.45.010.",
+        "keyStatutes": [
+          {
+            "citation": "RCW 26.16.030 & RCW 25.15.251",
+            "rule": "Establishes community property for marital equity (RCW 26.16.030) and provides that transferring a Washington LLC interest conveys only economic/transferable rights unless Buyer is admitted as a member (RCW 25.15.251)."
+          },
+          {
+            "citation": "RCW 82.45.010(2) & WAC 458-61A-101",
+            "rule": "Triggers Washington Real Estate Excise Tax (REET) on the full fair market value of Washington real property owned by an entity when ≥50% of its controlling interest is transferred within any 36-month period."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "If the target corporation or LLC owns ANY real property in Washington and this transfer (alone or aggregated with other transfers over 36 months) reaches ≥50%, allocate Washington REET liability in Section 7.3 and file a Controlling Interest Transfer Return with the Washington Department of Revenue.",
+          "Always obtain Section 10 Spousal Consent for married Washington sellers and explicit member admission for Washington LLC transfers."
+        ]
+      },
+      "DE": {
+        "summary": "Under Delaware corporate law (8 Del. C. § 202), share transfer restrictions and ROFRs are enforceable against a buyer only if conspicuously noted on the stock certificate (or notice for uncertificated shares) or if the buyer had actual knowledge. For Delaware LLCs, 6 Del. C. §§ 18-702 and 18-704 strictly separate economic assignees from admitted members—Buyer obtains voting and governance rights only upon formal admission in accordance with the LLC Agreement.",
+        "keyStatutes": [
+          {
+            "citation": "8 Del. C. § 202",
+            "rule": "Governs enforceability of corporate stock transfer restrictions and ROFRs, requiring conspicuous legend notation (or actual knowledge by the transferee)."
+          },
+          {
+            "citation": "6 Del. C. §§ 18-702 & 18-704",
+            "rule": "Provides that an assignment of a Delaware LLC interest entitles the assignee only to economic distributions unless the assignee is formally admitted as a member pursuant to the LLC Agreement or unanimous member approval."
+          }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "For Delaware LLC transfers, confirm Section 9's Company Acknowledgment is signed by the person or body authorized under the LLC Agreement to admit a substituted member under 6 Del. C. § 18-704 (not merely an officer acknowledging notice).",
+          "For Delaware corporations, ensure Section 11's Assignment Separate from Certificate is accompanied by cancellation/reissuance of the stock certificate (or uncertificated book-entry notice under DGCL § 158) bearing Section 202 transfer-restriction legends."
         ]
       }
     }

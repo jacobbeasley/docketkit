@@ -1,0 +1,535 @@
+[
+  {
+    "id": "tpl-construction-subcontractor",
+    "kind": "template",
+    "audience": "business",
+    "title": "Construction Subcontractor Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Subcontract Agreement",
+      "Construction Trade Subcontract",
+      "General Contractor Subcontractor Agreement",
+      "Commercial / Residential Subcontract",
+      "Prime-to-Subcontractor Construction Contract"
+    ],
+    "summary": "Clean-room construction subcontract between a general contractor and trade subcontractor. Covers prime-contract flow-down scope and schedule, progress billing, retainage, pay-when-paid timing (avoiding void pay-if-paid forfeitures), written change order authorization, CGL/Additional Insured and Workers' Compensation insurance, proportional anti-indemnity-compliant indemnification, mechanics' lien waiver conditions, OSHA safety, and workmanship warranty.",
+    "stateClauseHooks": [
+      "governing_law",
+      "mechanics_lien_construction",
+      "worker_classification",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is generally not required for a Construction Subcontractor Agreement, though both parties must sign before mobilization and exchange current Certificates of Insurance (COIs), license verifications, and W-9 forms.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Subcontract Effective Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date this Construction Subcontractor Agreement takes effect."
+      },
+      {
+        "key": "contractor_name",
+        "label": "General Contractor Legal Name",
+        "placeholder": "Summit Ridge Builders, LLC",
+        "required": true,
+        "helpText": "Full legal name of the prime or general contractor hiring the subcontractor."
+      },
+      {
+        "key": "contractor_license_number",
+        "label": "General Contractor License Number",
+        "placeholder": "GC-482910 (or 'N/A — Licensing Not Required in Jurisdiction')",
+        "required": true,
+        "helpText": "State or municipal contractor license number, where required by law."
+      },
+      {
+        "key": "contractor_address",
+        "label": "General Contractor Business Address",
+        "placeholder": "1200 Commerce Parkway, Suite 300, Austin, TX 78701",
+        "required": true,
+        "helpText": "Official notice and billing address for the General Contractor."
+      },
+      {
+        "key": "subcontractor_name",
+        "label": "Subcontractor Legal Name",
+        "placeholder": "Apex Mechanical & Electrical Corp.",
+        "required": true,
+        "helpText": "Full legal business name of the trade subcontractor."
+      },
+      {
+        "key": "subcontractor_license_number",
+        "label": "Subcontractor Trade License Number",
+        "placeholder": "MECH-903412 (or 'N/A — Licensing Not Required')",
+        "required": true,
+        "helpText": "Active state or local trade license number required to perform the subcontracted work."
+      },
+      {
+        "key": "subcontractor_address",
+        "label": "Subcontractor Business Address",
+        "placeholder": "455 Industrial Way, Unit B, Round Rock, TX 78664",
+        "required": true,
+        "helpText": "Official notice and payment address for the Subcontractor."
+      },
+      {
+        "key": "project_name_and_address",
+        "label": "Project Name & Jobsite Address",
+        "placeholder": "Oak Creek Medical Office Tenant Build-Out, 740 Oak Creek Dr, Austin, TX 78704",
+        "required": true,
+        "helpText": "Common name and physical street address of the construction jobsite."
+      },
+      {
+        "key": "owner_name",
+        "label": "Project Owner Legal Name",
+        "placeholder": "Oak Creek Properties, LP",
+        "required": true,
+        "helpText": "Full legal name of the property owner or developer under the Prime Contract."
+      },
+      {
+        "key": "prime_contract_date",
+        "label": "Prime Contract Date",
+        "placeholder": "April 20, 2026",
+        "required": true,
+        "helpText": "Date of the underlying Prime Contract between Owner and General Contractor."
+      },
+      {
+        "key": "scope_of_work",
+        "label": "Subcontract Scope of Work & Specifications",
+        "placeholder": "Furnish all labor, materials, equipment, permits, and supervision for Division 23 HVAC rough-in, ductwork, equipment installation, and commissioning per Architectural Drawings Sheets M-101 through M-205 dated April 10, 2026",
+        "required": true,
+        "helpText": "Detailed description of the trade scope, drawing sheets, specifications, and exclusions."
+      },
+      {
+        "key": "commencement_date",
+        "label": "Scheduled Start Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Target mobilization and commencement date for the Subcontract Work."
+      },
+      {
+        "key": "substantial_completion_date",
+        "label": "Substantial Completion Date",
+        "placeholder": "September 15, 2026",
+        "required": true,
+        "helpText": "Target date by which the Subcontract Work must achieve substantial completion."
+      },
+      {
+        "key": "subcontract_sum",
+        "label": "Subcontract Sum (Total Price)",
+        "placeholder": "$185,000.00 (lump sum, including applicable sales taxes)",
+        "required": true,
+        "helpText": "Total agreed contract price for the Subcontract Work, subject to written Change Orders."
+      },
+      {
+        "key": "billing_and_payment_schedule",
+        "label": "Progress Billing & Payment Timing",
+        "placeholder": "Monthly progress applications due by the 25th of each month; payment within 7 business days after Contractor receives Owner payment, and in no event later than 45 calendar days after approved invoice",
+        "required": true,
+        "helpText": "Application cutoff dates and pay-when-paid timing window compliant with state prompt-payment statutes."
+      },
+      {
+        "key": "retainage_percent",
+        "label": "Retainage Percentage",
+        "placeholder": "5% (subject to state statutory cap; released within 30 days after final completion)",
+        "required": true,
+        "helpText": "Percentage withheld from progress payments until completion (verify state caps, e.g., 5% in CA/NY/MN/WA or 10% in TX)."
+      },
+      {
+        "key": "cgl_coverage_limit",
+        "label": "Commercial General Liability (CGL) Coverage Limit",
+        "placeholder": "$1,000,000 per occurrence / $2,000,000 general aggregate",
+        "required": true,
+        "helpText": "Minimum CGL insurance limits required before Subcontractor mobilizes to the jobsite."
+      },
+      {
+        "key": "warranty_period",
+        "label": "Workmanship Warranty Period",
+        "placeholder": "One (1) year from the date of Substantial Completion of the Project",
+        "required": true,
+        "helpText": "Duration of Subcontractor's express repair/replacement warranty (longer periods may apply by statute)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State (Project Location)",
+        "placeholder": "Texas",
+        "required": true,
+        "helpText": "State where the construction project is located; most states void out-of-state choice-of-law clauses in construction contracts."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Anti-Indemnity Statutes: Most states (including Texas Ins. Code Ch. 151, California Civ. Code § 2782, New York GOL § 5-322.1, Illinois 740 ILCS 35/1, and Florida Stat. § 725.06) void construction indemnity clauses that require a subcontractor to indemnify a general contractor for the general contractor's own negligence. This template uses proportional comparative-fault indemnity.",
+      "Pay-If-Paid Bans & Prompt Payment: California, New York, North Carolina, Wisconsin, South Carolina, and Virginia prohibit or strictly void 'pay-if-paid' risk-shifting clauses. This template is drafted as a 'pay-when-paid' timing clause with an outside reasonable-time backstop.",
+      "Home-State Forum & Governing Law: Over 30 states invalidate clauses requiring construction disputes to be litigated or governed by the law of a state other than where the project is located. Always set Governing State to the jobsite state.",
+      "Jury Waiver Enforceability: Pre-dispute contractual jury trial waivers are unenforceable in California, Georgia, and North Carolina (N.C.G.S. § 22B-10); verify state-specific enforceability before relying on jury waiver terms."
+    ],
+    "templateMarkdown": "# CONSTRUCTION SUBCONTRACTOR AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Construction subcontracts are heavily regulated by state prompt-payment acts, retainage caps, anti-indemnity statutes, licensing rules, and mechanics' lien laws. Have a licensed construction attorney in **{{governing_state}}** review this Agreement before execution.\n\n## 1. Parties & Project Identification\nThis Construction Subcontractor Agreement (\"Agreement\") is entered into as of **{{effective_date}}** by and between:\n\n- **General Contractor:** {{contractor_name}}, License No. {{contractor_license_number}}, with a principal business address at {{contractor_address}} (\"Contractor\"); and\n- **Subcontractor:** {{subcontractor_name}}, License No. {{subcontractor_license_number}}, with a principal business address at {{subcontractor_address}} (\"Subcontractor\").\n\nContractor has entered into a prime construction contract dated **{{prime_contract_date}}** (the \"Prime Contract\") with **{{owner_name}}** (\"Owner\") for the construction project identified as **{{project_name_and_address}}** (the \"Project\"). Contractor desires to subcontract a portion of the Project to Subcontractor on the terms set forth below.\n\n## 2. Scope of Work & Prime Contract Flow-Down\nSubcontractor shall furnish all labor, supervision, tools, equipment, materials, layout, testing, and incidentals necessary to perform and complete the following work (the \"Subcontract Work\") in a good, workmanlike manner and in strict accordance with applicable building codes:\n\n> **Subcontract Work:** {{scope_of_work}}\n\n**Flow-Down of Prime Contract Terms:** The plans, drawings, technical specifications, and general conditions of the Prime Contract relevant to the Subcontract Work are incorporated by reference into this Agreement. Subcontractor assumes toward Contractor the applicable technical, scheduling, quality, and administrative obligations that Contractor assumes toward Owner under the Prime Contract with respect to the Subcontract Work, and Contractor shall extend to Subcontractor the corresponding rights and remedies Contractor holds against Owner. In the event of any conflict between the Prime Contract and this Agreement regarding payment timing, indemnification, or dispute resolution, the express terms of this Agreement shall control.\n\n## 3. Schedule, Coordination & Delays\nSubcontractor shall mobilize and commence the Subcontract Work on or about **{{commencement_date}}** and achieve Substantial Completion on or before **{{substantial_completion_date}}**, in coordination with Contractor's master Project schedule and other trades. Time is of the essence for all milestone dates.\n\nIf Subcontractor is delayed by acts or omissions of Owner, Contractor, design professionals, differing site conditions, or force majeure events beyond Subcontractor's reasonable control, Subcontractor shall submit written notice to Contractor within five (5) business days of discovering the delay and shall be entitled to an equitable extension of the Subcontract schedule.\n\n## 4. Subcontract Sum, Progress Billing, Retainage & Pay-When-Paid Timing\nContractor shall pay Subcontractor the total sum of **{{subcontract_sum}}** (the \"Subcontract Sum\") for full performance of the Subcontract Work, subject to additions and deductions authorized by written Change Order.\n\n- **Progress Billing & Payment Timing:** {{billing_and_payment_schedule}}.\n- **Pay-When-Paid Timing Mechanism (Not Risk-Shifting Forfeiture):** The parties expressly intend that Contractor's receipt of payment from Owner establishes a reasonable timing mechanism (\"pay-when-paid\") and **not** a permanent condition precedent (\"pay-if-paid\") shifting the risk of Owner insolvency onto Subcontractor. If Owner fails to pay Contractor for reasons not attributable to Subcontractor's fault or defective work, Contractor shall nevertheless pay Subcontractor all undisputed amounts due within a reasonable time, not to exceed the outside payment deadline specified above or the maximum period permitted by **{{governing_state}}** prompt-payment law, whichever is shorter.\n- **Retainage:** Contractor may withhold retainage of **{{retainage_percent}}** from each progress payment, strictly subject to any lower statutory cap mandated by **{{governing_state}}** law. Retainage shall be released upon Substantial or Final Completion of the Subcontract Work in accordance with applicable prompt-payment statutes.\n\n## 5. Mechanics' Lien Waivers as Condition of Payment\nAs a condition to processing each progress payment, Subcontractor shall submit a **Conditional** Mechanics' Lien Waiver and Release covering the current progress billing through the application cutoff date (using any statutory form mandated by **{{governing_state}}** law), together with **Unconditional** Lien Waivers from Subcontractor and its lower-tier subcontractors and material suppliers covering all prior periods for which payment has actually been received and cleared. Contractor shall not require Subcontractor to sign an unconditional lien waiver prior to actual receipt and bank clearance of the corresponding payment.\n\n## 6. Change Orders & Written Authorization Rule\nContractor may order additions, deletions, or modifications to the Subcontract Work without invalidating this Agreement. **No extra work, scope change, or adjustment to the Subcontract Sum or schedule shall be binding or compensable unless authorized in a written Change Order signed by both Contractor and Subcontractor prior to performing the changed work**, except where an immediate written field directive is issued by Contractor to address an urgent life-safety or critical-path condition, in which case pricing shall be submitted within five (5) business days and reconciled promptly in writing.\n\n## 7. Insurance Requirements\nPrior to mobilizing to the Project and throughout the performance of the Subcontract Work, Subcontractor shall maintain at its sole expense the following insurance coverages with carriers rated A- or better by A.M. Best:\n\n1. **Commercial General Liability (CGL):** Occurrence-based coverage including premises-operations, products-completed operations, and contractual liability with minimum limits of **{{cgl_coverage_limit}}**. Contractor and Owner shall be named as **Additional Insureds** on a primary and non-contributory basis via endorsement (such as ISO CG 20 10 and CG 20 37 or equivalent), strictly limited to liability caused in whole or in part by Subcontractor's acts or omissions.\n2. **Workers' Compensation & Employers' Liability:** Statutory Workers' Compensation coverage as required by **{{governing_state}}** law, together with Employers' Liability limits of at least $1,000,000 per accident/disease, including a Waiver of Subrogation in favor of Contractor and Owner where permitted by law.\n3. **Commercial Automobile Liability:** Combined single limit of at least $1,000,000 covering owned, hired, and non-owned vehicles used in connection with the Project.\n\nSubcontractor shall furnish Certificates of Insurance (COIs) and required endorsements prior to starting work and provide at least thirty (30) days' advance written notice of cancellation.\n\n## 8. Proportional Indemnification (Anti-Indemnity Compliant)\nTo the fullest extent permitted by **{{governing_state}}** law, Subcontractor shall defend, indemnify, and hold harmless Contractor, Owner, and their respective officers, directors, and employees from and against third-party claims, damages, bodily injury, property damage, losses, and reasonable attorneys' fees **to the extent caused by the negligent acts, errors, omissions, or willful misconduct of Subcontractor, its employees, agents, or lower-tier subcontractors** in performing the Subcontract Work.\n\n**Statutory Carve-Out:** Notwithstanding anything to the contrary in this Agreement or the Prime Contract, Subcontractor shall have **no obligation** to indemnify, hold harmless, or defend Contractor, Owner, or any other indemnitee for liability, claims, or damages caused by the sole negligence, concurrent negligence, or willful misconduct of Contractor, Owner, or their agents or employees, to the extent such indemnification is prohibited by applicable anti-indemnity statutes (including, where applicable, Texas Insurance Code Chapter 151, California Civil Code § 2782, New York General Obligations Law § 5-322.1, Illinois 740 ILCS 35/1, Florida Statutes § 725.06, or analogous laws of **{{governing_state}}**).\n\n## 9. Jobsite Safety, OSHA Compliance & Clean-Up\nSubcontractor shall maintain a safe workplace and comply with all federal Occupational Safety and Health Administration (OSHA) standards, state safety plans, and Contractor's written site safety program. Subcontractor shall designate a competent safety representative on site, maintain required Safety Data Sheets (SDS) for hazardous materials, promptly report any injury or safety incident to Contractor, and keep its work areas broom-clean and free of debris daily.\n\n## 10. Workmanship Warranty & Correction of Defective Work\nSubcontractor warrants that all materials furnished shall be new (unless otherwise specified) and that all Subcontract Work shall be free from defects in materials and workmanship for **{{warranty_period}}** (or any longer period required by the Prime Contract or **{{governing_state}}** law). Upon written notice from Contractor within the warranty period, Subcontractor shall promptly repair or replace defective work at Subcontractor's sole expense. Subcontractor shall also assign and deliver all manufacturer warranties for installed equipment to Contractor and Owner.\n\n## 11. Independent Contractor Status & Licensing\nSubcontractor is an independent business entity and not an employee, partner, or joint venturer of Contractor. Subcontractor retains full control over the means, methods, sequencing, and personnel used to accomplish the Subcontract Work, and is solely responsible for all payroll taxes, unemployment insurance, workers' compensation, and wage-and-hour compliance for its personnel. Subcontractor represents that it holds and will maintain all active contractor and trade licenses required by **{{governing_state}}** and local authorities.\n\n## 12. Default, Cure & Termination\nIf Subcontractor materially breaches this Agreement—including persistent failure to supply sufficient skilled labor, defective work, failure to pay lower-tier suppliers, or safety violations—Contractor may issue written notice specifying the default. If Subcontractor fails to cure or diligently commence curing the default within five (5) business days (or forty-eight (48) hours for urgent safety hazards), Contractor may supplement the work or terminate this Agreement for cause and deduct reasonable completion costs from unpaid balances. Contractor may also terminate for convenience if Owner terminates the Prime Contract, in which case Subcontractor shall be paid for all conforming work performed, non-cancelable materials ordered, and reasonable demobilization costs through the termination date.\n\n## 13. Governing Law, Dispute Resolution & Severability\nThis Agreement shall be governed by and construed in accordance with the laws of **{{governing_state}}**, without regard to conflict-of-law principles. Before initiating formal litigation or arbitration, senior executives of both parties shall meet in good faith within ten (10) business days of a written dispute notice to attempt resolution, followed by non-binding mediation in the county where the Project is located.\n\n**Waiver of Jury Trial (Where Permitted):** To the fullest extent permitted by **{{governing_state}}** law, each party knowingly and voluntarily waives its right to a trial by jury in any judicial action arising out of this Agreement; provided, however, that this waiver shall be severable and of no effect in any jurisdiction (such as California or Georgia) where pre-dispute contractual jury waivers are unenforceable.\n\nIf any provision of this Agreement is held invalid or unenforceable, the remaining provisions shall continue in full force and effect. This Agreement, together with incorporated Prime Contract technical documents and signed Change Orders, constitutes the entire agreement between the parties.\n\n## 14. Signatures\nIN WITNESS WHEREOF, the parties have executed this Construction Subcontractor Agreement by their duly authorized representatives as of **{{effective_date}}**.\n\n**General Contractor: {{contractor_name}}**\nSignature: ______________________________  Date: _______________\nPrinted Name & Title: ___________________________________________\nLicense No.: {{contractor_license_number}}\n\n**Subcontractor: {{subcontractor_name}}**\nSignature: ______________________________  Date: _______________\nPrinted Name & Title: ___________________________________________\nLicense No.: {{subcontractor_license_number}}\n"
+  },
+  {
+    "id": "tpl-lien-waiver-conditional",
+    "kind": "template",
+    "audience": "both",
+    "title": "Conditional Progress / Final Mechanics' Lien Waiver & Release",
+    "category": "real_estate",
+    "aliases": [
+      "Conditional Waiver and Release on Progress Payment",
+      "Conditional Waiver and Release on Final Payment",
+      "Conditional Mechanics' Lien Release",
+      "Conditional Construction Lien Waiver"
+    ],
+    "summary": "Clean-room conditional mechanics' lien, stop payment notice, and payment bond waiver and release. Expressly conditioned upon actual receipt and bank clearance of the stated payment amount through the through-date, preserves carve-outs for retainage, pending change orders, and disputed extras, warns about the 12 mandatory statutory-form states, and includes a notary acknowledgment block for states requiring notarization.",
+    "stateClauseHooks": [
+      "governing_law",
+      "mechanics_lien_construction"
+    ],
+    "notarizationOrWitnessNote": "Wyoming and Mississippi (and pre-2022 Texas contracts) require mechanics' lien waivers to be notarized (and Texas mandates exact statutory language under Tex. Prop. Code § 53.284). Always check whether your state requires notarization or a mandatory statutory form before execution.",
+    "variables": [
+      {
+        "key": "waiver_type",
+        "label": "Waiver Type (Progress or Final)",
+        "placeholder": "Progress Payment (or Final Payment)",
+        "required": true,
+        "helpText": "Specify whether this waiver applies to an interim Progress Payment or a Final Payment closing out the project."
+      },
+      {
+        "key": "execution_date",
+        "label": "Date of Execution",
+        "placeholder": "May 25, 2026",
+        "required": true,
+        "helpText": "Date the Claimant signs this Conditional Lien Waiver."
+      },
+      {
+        "key": "claimant_name",
+        "label": "Claimant (Contractor / Subcontractor / Supplier) Legal Name",
+        "placeholder": "Apex Mechanical & Electrical Corp.",
+        "required": true,
+        "helpText": "Full legal name of the party releasing lien rights upon payment clearance."
+      },
+      {
+        "key": "claimant_address",
+        "label": "Claimant Business Address",
+        "placeholder": "455 Industrial Way, Unit B, Round Rock, TX 78664",
+        "required": true,
+        "helpText": "Mailing address of the Claimant."
+      },
+      {
+        "key": "customer_name",
+        "label": "Customer Name (Party Who Hired Claimant)",
+        "placeholder": "Summit Ridge Builders, LLC",
+        "required": true,
+        "helpText": "Legal name of the general contractor, subcontractor, or owner who contracted with Claimant."
+      },
+      {
+        "key": "owner_name",
+        "label": "Property Owner Legal Name",
+        "placeholder": "Oak Creek Properties, LP",
+        "required": true,
+        "helpText": "Full legal name of the owner of the real property being improved."
+      },
+      {
+        "key": "project_name_and_address",
+        "label": "Jobsite / Project Name & Street Address",
+        "placeholder": "Oak Creek Medical Office Tenant Build-Out, 740 Oak Creek Dr, Austin, TX 78704",
+        "required": true,
+        "helpText": "Project name and physical address of the real property where labor or materials were furnished."
+      },
+      {
+        "key": "payment_maker_name",
+        "label": "Maker of Check / Payment Sender",
+        "placeholder": "Summit Ridge Builders, LLC (or Owner / Construction Escrow Agent)",
+        "required": true,
+        "helpText": "Legal name of the entity issuing the check, ACH, or wire payment."
+      },
+      {
+        "key": "payment_amount",
+        "label": "Conditional Payment Amount",
+        "placeholder": "$42,750.00",
+        "required": true,
+        "helpText": "Exact dollar amount that must be received and cleared for this waiver to take effect."
+      },
+      {
+        "key": "through_date",
+        "label": "Through Date (Billing Cutoff Date)",
+        "placeholder": "May 25, 2026",
+        "required": true,
+        "helpText": "Cutoff date through which furnished labor, services, equipment, or materials are covered by this waiver."
+      },
+      {
+        "key": "excluded_claims_and_retention",
+        "label": "Carved-Out Exceptions (Retention, Pending Change Orders & Disputed Extras)",
+        "placeholder": "Contract retention of $9,250.00; unapproved Change Order #4 ($6,400.00); and any work performed after May 25, 2026",
+        "required": true,
+        "helpText": "List all withheld retainage, pending/unapproved change orders, disputed claims, and prior unpaid progress payments excluded from this waiver (enter 'None' only if all amounts are settled)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State (Project Location)",
+        "placeholder": "Colorado",
+        "required": true,
+        "helpText": "State where the construction project is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "12 Mandatory Statutory-Form States: Arizona, California, Florida, Georgia, Massachusetts, Michigan, Missouri, Mississippi, Nevada, Texas, Utah, and Wyoming prescribe mandatory statutory mechanics' lien waiver forms by statute. In those 12 states, a non-statutory waiver form may be void or unenforceable—use the exact statutory form prescribed for that state.",
+      "Notarization Requirement: Texas (Tex. Prop. Code § 53.281), Wyoming, and Mississippi require lien waivers to be notarized to be valid and enforceable.",
+      "Conditional vs. Unconditional Protection: Always use a Conditional Waiver when submitting a billing application or exchanging a waiver before funds have actually cleared your bank account. Never sign an Unconditional Waiver until payment is irreversibly collected."
+    ],
+    "templateMarkdown": "# CONDITIONAL WAIVER AND RELEASE ON {{waiver_type}}\n\n> **STATUTORY FORM WARNING (12 MANDATORY-FORM STATES):** Twelve (12) U.S. states—**Arizona, California, Florida, Georgia, Massachusetts, Michigan, Missouri, Mississippi, Nevada, Texas (must be notarized), Utah, and Wyoming**—mandate specific statutory mechanics' lien waiver wording by law. If the Project is located in any of those twelve states, **do not rely on a generic form alone**; substitute or attach the exact statutory form required by **{{governing_state}}** statutes. This template is for educational and drafting use only and is not legal advice.\n\n## 1. Project & Identifying Information\n- **Waiver Category:** Conditional Waiver and Release on **{{waiver_type}}**\n- **Claimant (Releasing Party):** {{claimant_name}} (\"Claimant\"), {{claimant_address}}\n- **Name of Customer:** {{customer_name}} (\"Customer\")\n- **Project Owner:** {{owner_name}} (\"Owner\")\n- **Job Location / Project:** {{project_name_and_address}} (the \"Project\")\n- **Maker of Check / Payment Sender:** {{payment_maker_name}}\n- **Payment Amount Conditioned Upon:** **{{payment_amount}}**\n- **Through Date:** **{{through_date}}**\n- **Governing State:** **{{governing_state}}**\n\n## 2. Conditional Waiver and Release\nUpon **actual receipt and final bank clearance** of a check, ACH transfer, or wire transfer from **{{payment_maker_name}}** payable to **{{claimant_name}}** in the sum of **{{payment_amount}}** (the \"Conditioned Payment\"), this document shall become effective to waive and release any mechanics' lien, stop payment notice, or payment bond right that Claimant has on the Project of **{{owner_name}}** located at **{{project_name_and_address}}** for labor, services, equipment, or materials furnished by Claimant to **{{customer_name}}** through **{{through_date}}**.\n\n**Express Condition Precedent:** This Waiver and Release is **strictly conditioned** upon Claimant's actual receipt of the Conditioned Payment in good, collected funds. If payment is made by check, this waiver is ineffective unless and until the check has been properly endorsed and paid by the bank on which it is drawn. If the Conditioned Payment is dishonored, reversed, returned for insufficient funds, or never received, this document is null, void, and of no legal effect, and all of Claimant's lien, bond, and contract rights remain fully intact.\n\n## 3. Express Exceptions & Carve-Outs\nThis Conditional Waiver and Release **does not** waive, release, or affect any of the following:\n\n1. Any labor, services, equipment, or materials furnished to the Project **after {{through_date}}**;\n2. Contract rights, including rights based on rescission, abandonment, or breach of contract, or the right to recover compensation for work not compensated by the Conditioned Payment;\n3. Previously issued conditional progress waivers for which payment has not yet actually been received and cleared; and\n4. **Specifically Excluded Retention, Pending Change Orders & Disputed Extras:**\n\n> **Carved-Out Exceptions:** {{excluded_claims_and_retention}}\n\n## 4. Claimant Certification & Authorized Signature\nClaimant certifies that the undersigned is duly authorized to execute this Conditional Waiver and Release on behalf of **{{claimant_name}}** and that, upon receipt and clearance of the Conditioned Payment, Claimant will have been paid for all non-excluded work through **{{through_date}}**.\n\n**Claimant:** {{claimant_name}}\nSignature: ______________________________  Date: **{{execution_date}}**\nPrinted Name: ___________________________________________\nTitle: __________________________________________________\n\n## 5. Notary Public Acknowledgment (Required in Texas, Wyoming & Mississippi)\nState of ________________________  )  ss.\nCounty of _______________________  )\n\nBefore me, the undersigned Notary Public, on this ____ day of ______________, 20____, personally appeared ___________________________________________, known to me (or proved to me on the basis of satisfactory evidence) to be the authorized representative of **{{claimant_name}}**, whose name is subscribed to the foregoing instrument, and acknowledged that they executed the same for the purposes and consideration therein expressed.\n\nNotary Public Signature: ______________________________\nPrinted Name of Notary: _______________________________\nMy Commission Expires: ______________________________  (Official Seal)\n"
+  },
+  {
+    "id": "tpl-lien-waiver-unconditional",
+    "kind": "template",
+    "audience": "both",
+    "title": "Unconditional Progress / Final Mechanics' Lien Waiver & Release",
+    "category": "real_estate",
+    "aliases": [
+      "Unconditional Waiver and Release on Progress Payment",
+      "Unconditional Waiver and Release on Final Payment",
+      "Unconditional Mechanics' Lien Release",
+      "Unconditional Construction Lien Waiver"
+    ],
+    "summary": "Clean-room unconditional mechanics' lien, stop payment notice, and payment bond waiver and release for use ONLY after funds have been actually received and cleared. Features a prominent statutory-style uppercase warning banner, explicit payment receipt acknowledgment, carve-out box for retention and pending extras, 12-state statutory-form warning, and a notary acknowledgment block.",
+    "stateClauseHooks": [
+      "governing_law",
+      "mechanics_lien_construction"
+    ],
+    "notarizationOrWitnessNote": "Wyoming and Mississippi (and pre-2022 Texas contracts) require mechanics' lien waivers to be notarized. Never sign an Unconditional Lien Waiver before payment has cleared your bank account; use a Conditional Lien Waiver instead.",
+    "variables": [
+      {
+        "key": "waiver_type",
+        "label": "Waiver Type (Progress or Final)",
+        "placeholder": "Progress Payment (or Final Payment)",
+        "required": true,
+        "helpText": "Specify whether this unconditional release applies to a Progress Payment or a Final Payment."
+      },
+      {
+        "key": "execution_date",
+        "label": "Date of Execution",
+        "placeholder": "June 5, 2026",
+        "required": true,
+        "helpText": "Date Claimant signs this Unconditional Waiver after confirming cleared funds."
+      },
+      {
+        "key": "claimant_name",
+        "label": "Claimant (Contractor / Subcontractor / Supplier) Legal Name",
+        "placeholder": "Apex Mechanical & Electrical Corp.",
+        "required": true,
+        "helpText": "Full legal name of the party unconditionally releasing lien rights."
+      },
+      {
+        "key": "claimant_address",
+        "label": "Claimant Business Address",
+        "placeholder": "455 Industrial Way, Unit B, Round Rock, TX 78664",
+        "required": true,
+        "helpText": "Mailing address of the Claimant."
+      },
+      {
+        "key": "customer_name",
+        "label": "Customer Name (Party Who Hired Claimant)",
+        "placeholder": "Summit Ridge Builders, LLC",
+        "required": true,
+        "helpText": "Legal name of the general contractor, subcontractor, or owner who contracted with Claimant."
+      },
+      {
+        "key": "owner_name",
+        "label": "Property Owner Legal Name",
+        "placeholder": "Oak Creek Properties, LP",
+        "required": true,
+        "helpText": "Full legal name of the property owner."
+      },
+      {
+        "key": "project_name_and_address",
+        "label": "Jobsite / Project Name & Street Address",
+        "placeholder": "Oak Creek Medical Office Tenant Build-Out, 740 Oak Creek Dr, Austin, TX 78704",
+        "required": true,
+        "helpText": "Project name and street address where labor or materials were furnished."
+      },
+      {
+        "key": "payment_amount",
+        "label": "Cleared Payment Amount Received",
+        "placeholder": "$42,750.00",
+        "required": true,
+        "helpText": "Exact dollar amount actually received in collected, cleared funds."
+      },
+      {
+        "key": "through_date",
+        "label": "Through Date (Billing Cutoff Date)",
+        "placeholder": "May 25, 2026",
+        "required": true,
+        "helpText": "Cutoff date through which furnished labor, services, equipment, or materials are unconditionally released."
+      },
+      {
+        "key": "excluded_claims_and_retention",
+        "label": "Carved-Out Exceptions (Retention, Pending Change Orders & Disputed Extras)",
+        "placeholder": "Contract retention of $9,250.00; unapproved Change Order #4 ($6,400.00); and any work performed after May 25, 2026",
+        "required": true,
+        "helpText": "List all withheld retainage, pending change orders, and disputed claims preserved from this release (enter 'None' only on a true Final Payment with zero open items)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State (Project Location)",
+        "placeholder": "Colorado",
+        "required": true,
+        "helpText": "State where the construction project is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Immediate Legal Effect: An Unconditional Lien Waiver takes effect the moment it is signed, even if a check later bounces or funds were never actually received. Only sign after confirming cleared funds in your bank account.",
+      "12 Mandatory Statutory-Form States: Arizona, California, Florida, Georgia, Massachusetts, Michigan, Missouri, Mississippi, Nevada, Texas (must be notarized), Utah, and Wyoming require specific statutory waiver language. In those states, replace this template with the exact statutory form required by state law.",
+      "Notarization Requirement: Wyoming and Mississippi (and pre-2022 Texas contracts) mandate notarization for enforceable mechanics' lien waivers."
+    ],
+    "templateMarkdown": "# UNCONDITIONAL WAIVER AND RELEASE ON {{waiver_type}}\n\n> **NOTICE: THIS DOCUMENT WAIVES AND RELEASES LIEN, STOP PAYMENT NOTICE, AND PAYMENT BOND RIGHTS UNCONDITIONALLY AND STATES THAT YOU HAVE BEEN PAID FOR GIVING UP THOSE RIGHTS. THIS DOCUMENT IS ENFORCEABLE AGAINST YOU IF YOU SIGN IT, EVEN IF YOU HAVE NOT BEEN PAID. IF YOU HAVE NOT BEEN PAID, USE A CONDITIONAL WAIVER AND RELEASE FORM.**\n\n> **STATUTORY FORM WARNING (12 MANDATORY-FORM STATES):** Twelve (12) U.S. states—**Arizona, California, Florida, Georgia, Massachusetts, Michigan, Missouri, Mississippi, Nevada, Texas (must be notarized), Utah, and Wyoming**—mandate specific statutory mechanics' lien waiver forms by law. If the Project is located in any of those twelve states, use the exact statutory form mandated by **{{governing_state}}** law. This template is for educational and drafting purposes only and does not constitute legal advice.\n\n## 1. Project & Identifying Information\n- **Waiver Category:** Unconditional Waiver and Release on **{{waiver_type}}**\n- **Claimant (Releasing Party):** {{claimant_name}} (\"Claimant\"), {{claimant_address}}\n- **Name of Customer:** {{customer_name}} (\"Customer\")\n- **Project Owner:** {{owner_name}} (\"Owner\")\n- **Job Location / Project:** {{project_name_and_address}} (the \"Project\")\n- **Payment Amount Received:** **{{payment_amount}}**\n- **Through Date:** **{{through_date}}**\n- **Governing State:** **{{governing_state}}**\n\n## 2. Unconditional Waiver and Release\nClaimant acknowledges that Claimant has actually received and has been paid in full, in good and collected funds, the sum of **{{payment_amount}}** for labor, services, equipment, or materials furnished to **{{customer_name}}** on the Project of **{{owner_name}}** located at **{{project_name_and_address}}** through **{{through_date}}**.\n\nAccordingly, Claimant hereby **unconditionally waives and releases** any mechanics' lien, stop payment notice, or payment bond right that Claimant has on the Project for all labor, services, equipment, or materials furnished through **{{through_date}}**, except for the items expressly carved out in Section 3 below.\n\n## 3. Express Exceptions & Carve-Out Box\nThis Unconditional Waiver and Release **does not** cover or release:\n\n1. Any labor, services, equipment, or materials furnished to the Project **after {{through_date}}**; or\n2. The following expressly retained claims, withheld retainage, pending change orders, and disputed extras:\n\n> **Carved-Out Exceptions (Preserved Rights):** {{excluded_claims_and_retention}}\n\n## 4. Claimant Certification & Authorized Signature\nClaimant warrants that all lower-tier laborers, subcontractors, and material suppliers who furnished work or materials through **{{through_date}}** under Claimant's scope have been paid in full (or will be paid promptly from the received funds) and that the undersigned is duly authorized to bind **{{claimant_name}}** to this Unconditional Waiver and Release.\n\n**Claimant:** {{claimant_name}}\nSignature: ______________________________  Date: **{{execution_date}}**\nPrinted Name: ___________________________________________\nTitle: __________________________________________________\n\n## 5. Notary Public Acknowledgment (Required in Texas, Wyoming & Mississippi)\nState of ________________________  )  ss.\nCounty of _______________________  )\n\nBefore me, the undersigned Notary Public, on this ____ day of ______________, 20____, personally appeared ___________________________________________, known to me (or proved to me on the basis of satisfactory evidence) to be the authorized representative of **{{claimant_name}}**, whose name is subscribed to the foregoing instrument, and acknowledged that they executed the same for the purposes and consideration therein expressed.\n\nNotary Public Signature: ______________________________\nPrinted Name of Notary: _______________________________\nMy Commission Expires: ______________________________  (Official Seal)\n"
+  },
+  {
+    "id": "tpl-construction-change-order",
+    "kind": "template",
+    "audience": "both",
+    "title": "Construction Change Order & Scope Modification Form",
+    "category": "real_estate",
+    "aliases": [
+      "Construction Change Order",
+      "Contract Change Order Form",
+      "Scope Modification Addendum",
+      "Home Improvement Change Order",
+      "Construction Extras & Credit Order"
+    ],
+    "summary": "Clean-room construction change order documenting scope additions, deductions, or substitutions, a full running price reconciliation table, calendar-day schedule extensions, revised completion date, mandatory pre-work written signature rule aligned with residential Home Improvement Contract (HIC) statutes, and preservation of all unchanged original contract terms.",
+    "stateClauseHooks": [
+      "governing_law",
+      "mechanics_lien_construction"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for a Construction Change Order, but both parties MUST sign in writing BEFORE the extra or modified work begins—especially on residential projects governed by state Home Improvement Contract statutes.",
+    "variables": [
+      {
+        "key": "change_order_number",
+        "label": "Change Order Number",
+        "placeholder": "CO-002",
+        "required": true,
+        "helpText": "Sequential tracking identifier for this Change Order."
+      },
+      {
+        "key": "change_order_date",
+        "label": "Change Order Date",
+        "placeholder": "June 12, 2026",
+        "required": true,
+        "helpText": "Date this Change Order is issued and executed."
+      },
+      {
+        "key": "original_contract_date",
+        "label": "Original Contract Date",
+        "placeholder": "April 20, 2026",
+        "required": true,
+        "helpText": "Date of the underlying Construction Contract or Subcontract being modified."
+      },
+      {
+        "key": "project_name_and_address",
+        "label": "Project Name & Property Address",
+        "placeholder": "Kitchen & Primary Bath Remodel, 318 Maple Street, Pasadena, CA 91101",
+        "required": true,
+        "helpText": "Project title and physical jobsite street address."
+      },
+      {
+        "key": "owner_or_gc_name",
+        "label": "Owner (or General Contractor) Legal Name",
+        "placeholder": "Jordan Avery and Morgan Avery",
+        "required": true,
+        "helpText": "Legal name of the property owner (for prime contracts) or general contractor (for subcontracts)."
+      },
+      {
+        "key": "owner_or_gc_address",
+        "label": "Owner (or General Contractor) Mailing Address",
+        "placeholder": "318 Maple Street, Pasadena, CA 91101",
+        "required": true,
+        "helpText": "Official notice address for the Owner or General Contractor."
+      },
+      {
+        "key": "contractor_name",
+        "label": "Contractor (or Subcontractor) Legal Name",
+        "placeholder": "Pacific Crest Remodeling, Inc.",
+        "required": true,
+        "helpText": "Legal name of the contractor performing the modified work."
+      },
+      {
+        "key": "contractor_license_number",
+        "label": "Contractor License Number",
+        "placeholder": "CA CSLB #1048291 (or 'N/A — Not Required')",
+        "required": true,
+        "helpText": "State contractor or home improvement registration number."
+      },
+      {
+        "key": "contractor_address",
+        "label": "Contractor Business Address",
+        "placeholder": "900 E. Colorado Blvd, Suite 120, Pasadena, CA 91106",
+        "required": true,
+        "helpText": "Business address of the Contractor."
+      },
+      {
+        "key": "change_description",
+        "label": "Itemized Description of Added, Deducted, or Modified Work",
+        "placeholder": "1. Upgrade kitchen countertops from standard quartz to Calacatta Gold slab (+$4,200.00); 2. Add two recessed under-cabinet LED task lights with dimmer switch (+$950.00); 3. Credit for deleting pantry pocket door (-$650.00).",
+        "required": true,
+        "helpText": "Specific itemized description of scope additions, deletions, material upgrades, and unit/lump-sum pricing."
+      },
+      {
+        "key": "original_contract_price",
+        "label": "Original Contract Price",
+        "placeholder": "$95,000.00",
+        "required": true,
+        "helpText": "Initial agreed contract sum from the Original Contract."
+      },
+      {
+        "key": "prior_change_orders_total",
+        "label": "Net Total of Prior Approved Change Orders",
+        "placeholder": "+$2,800.00 (CO-001)",
+        "required": true,
+        "helpText": "Cumulative net additions or deductions from all previously signed Change Orders (enter '$0.00' if none)."
+      },
+      {
+        "key": "net_change_amount",
+        "label": "Net Change by This Change Order",
+        "placeholder": "+$4,500.00",
+        "required": true,
+        "helpText": "Net dollar increase (+) or credit/decrease (-) resulting from this Change Order."
+      },
+      {
+        "key": "revised_contract_price",
+        "label": "New Revised Total Contract Price",
+        "placeholder": "$102,300.00",
+        "required": true,
+        "helpText": "Updated total contract price equal to Original Contract Price + Prior Change Orders + Net Change."
+      },
+      {
+        "key": "schedule_extension_days",
+        "label": "Schedule Adjustment (Calendar Days)",
+        "placeholder": "+7 calendar days (or '0 calendar days — no schedule change')",
+        "required": true,
+        "helpText": "Number of calendar days added to or deducted from the contract schedule due to this change."
+      },
+      {
+        "key": "revised_completion_date",
+        "label": "Revised Target Completion Date",
+        "placeholder": "August 22, 2026",
+        "required": true,
+        "helpText": "New substantial completion date reflecting the schedule adjustment."
+      },
+      {
+        "key": "payment_terms_for_change",
+        "label": "Payment Schedule for This Change Order",
+        "placeholder": "50% ($2,250.00) upon slab delivery to jobsite; 50% ($2,250.00) upon installation and inspection sign-off",
+        "required": true,
+        "helpText": "Specify when the net change amount is billed or credited (observe state residential down-payment caps)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State (Project Location)",
+        "placeholder": "California",
+        "required": true,
+        "helpText": "State where the construction project is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Strict Residential Home Improvement Contract (HIC) Rules: States including California (Bus. & Prof. Code § 7159), New York (GBL § 771), Pennsylvania (HICPA, 73 P.S. § 517.7), Maryland (Bus. Reg. § 8-501), Massachusetts (G.L. c. 142A), and New Jersey (N.J.A.C. 13:45A-16.2) strictly require residential change orders to be in writing and signed by the homeowner BEFORE extra work is performed. Oral change orders on residential jobs are frequently unenforceable.",
+      "Mechanics' Lien Rights: Properly executed written Change Orders establish clear documentation of agreed contract price adjustments for progress billing, retainage calculation, and mechanics' lien enforcement.",
+      "Down-Payment Caps: On residential projects, ensure the Change Order payment schedule complies with state statutory progress-payment and deposit limits (for example, California's cap on advance deposits)."
+    ],
+    "templateMarkdown": "# CONSTRUCTION CHANGE ORDER & SCOPE MODIFICATION FORM\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This Change Order template is provided for educational and drafting purposes only and does not constitute legal advice. Residential home improvement statutes in **{{governing_state}}** and other states strictly require written, mutually signed change orders before modified work begins. Consult a licensed construction attorney in **{{governing_state}}** for state-specific statutory disclosures.\n\n## 1. Change Order & Original Contract Identification\n- **Change Order Number:** **{{change_order_number}}**\n- **Change Order Date:** **{{change_order_date}}**\n- **Original Contract Date:** **{{original_contract_date}}** (the \"Original Contract\")\n- **Project Name & Address:** **{{project_name_and_address}}** (the \"Project\")\n- **Owner / General Contractor:** {{owner_or_gc_name}}, {{owner_or_gc_address}} (\"Client\")\n- **Contractor / Subcontractor:** {{contractor_name}}, License No. {{contractor_license_number}}, {{contractor_address}} (\"Contractor\")\n\n## 2. Itemized Description of Modified Work\nThe Original Contract is hereby modified to add, deduct, or revise the scope of work as itemized below (the \"Changed Work\"):\n\n> **Scope Modification Details:** {{change_description}}\n\nAll materials, workmanship, permitting, and code-compliance requirements of the Original Contract apply fully to the Changed Work unless expressly stated otherwise above.\n\n## 3. Contract Price Reconciliation Summary\nThe Contract Price under the Original Contract is adjusted as follows:\n\n| Pricing Component | Amount |\n|---|---|\n| **Original Contract Price** | {{original_contract_price}} |\n| **Net Change by Prior Approved Change Orders** | {{prior_change_orders_total}} |\n| **Net Change by This Change Order ({{change_order_number}})** | **{{net_change_amount}}** |\n| **New Revised Total Contract Price** | **{{revised_contract_price}}** |\n\n**Payment Terms for Changed Work:** {{payment_terms_for_change}}.\n\n## 4. Contract Schedule & Completion Date Adjustment\n- **Schedule Adjustment:** **{{schedule_extension_days}}**\n- **Revised Target Substantial Completion Date:** **{{revised_completion_date}}**\n\nThis schedule adjustment represents the complete agreed time impact associated with the Changed Work described in Section 2, unless unforeseen concealed conditions or subsequent owner-directed changes arise.\n\n## 5. Mandatory Written Authorization Before Work Proceeds\n**No Work Without Dual Signatures:** This Change Order is **not valid or binding** until signed by both Client and Contractor. In compliance with residential Home Improvement Contract statutes (including, where applicable, California Business & Professions Code § 7159, New York General Business Law § 771, Pennsylvania Home Improvement Consumer Protection Act, Maryland Business Regulation § 8-501, Massachusetts G.L. c. 142A, New Jersey Consumer Fraud Act regulations, and analogous laws of **{{governing_state}}**), Contractor shall not proceed with the Changed Work and Client shall not be obligated to pay for extra work unless both parties have executed this written Change Order prior to commencement of the Changed Work.\n\n## 6. Preservation of Original Contract Terms & Governing Law\nExcept as expressly modified in writing by this Change Order **{{change_order_number}}**, all terms, conditions, warranties, insurance obligations, lien-waiver procedures, and dispute-resolution clauses of the Original Contract dated **{{original_contract_date}}** remain unchanged and in full force and effect. This Change Order shall be governed by the laws of **{{governing_state}}**.\n\n## 7. Authorization & Signatures\nBy signing below, Client and Contractor approve the Changed Work, the Revised Total Contract Price of **{{revised_contract_price}}**, and the Revised Target Completion Date of **{{revised_completion_date}}**.\n\n**Owner / General Contractor (Client): {{owner_or_gc_name}}**\nSignature: ______________________________  Date: _______________\nPrinted Name & Title: ___________________________________________\n\n**Contractor / Subcontractor: {{contractor_name}}**\nSignature: ______________________________  Date: _______________\nPrinted Name & Title: ___________________________________________\nLicense No.: {{contractor_license_number}}\n"
+  }
+]

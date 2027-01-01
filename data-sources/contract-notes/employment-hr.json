@@ -3,7 +3,11 @@
   "templateIds": [
     "tpl-independent-contractor",
     "tpl-employment-offer",
-    "tpl-severance-checklist"
+    "tpl-severance-checklist",
+    "tpl-employee-piia",
+    "tpl-sales-rep-commission",
+    "tpl-remote-work-byod",
+    "tpl-employee-pip-termination"
   ],
   "states": {
     "AL": {
@@ -1074,6 +1078,289 @@
         "draftingTraps": [
           "Omitting the POWR Act mutual-applicability language and signed statutory addendum in a Colorado severance agreement triggers $5,000 per-violation statutory penalties plus actual damages and attorney's fees.",
           "Withholding earned vacation pay or delaying final wages after involuntary termination violates C.R.S. § 8-4-109 and Nieto."
+        ]
+      }
+    },
+    "tpl-employee-piia": {
+      "CA": {
+        "summary": "California strictly limits employee invention assignments under Cal. Lab. Code §§ 2870–2872: any clause purporting to assign an invention developed entirely on the employee's own time without employer equipment, supplies, facilities, or trade secrets (and unrelated to the employer's business or R&D) is void, and § 2872 mandates explicit written statutory notice inside the agreement. PIIAs for California-resident employees must also omit non-competes/customer non-solicits (Bus. & Prof. Code §§ 16600, 16600.1), apply California law and venue (Lab. Code § 925), and include Silenced No More unlawful-acts carve-outs (Gov't Code § 12964.5).",
+        "keyStatutes": [
+          { "citation": "Cal. Lab. Code §§ 2870–2872", "rule": "Voids invention assignments reaching off-duty inventions made without employer resources that do not relate to the employer's business/R&D or result from work performed; § 2872 mandates written statutory notice at the time of agreement." },
+          { "citation": "Cal. Gov't Code § 12964.5", "rule": "Silenced No More Act: prohibits confidentiality or non-disparagement terms in employment agreements that restrict employees from disclosing unlawful workplace acts." },
+          { "citation": "Cal. Lab. Code § 925", "rule": "Allows California-resident employees to void out-of-state choice-of-law or forum clauses unless represented by independent counsel." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Cubic Corp. v. Marty", "citation": "185 Cal. App. 3d 438, 229 Cal. Rptr. 828 (1986)", "holding": "Upheld an employer's assignment right under Cal. Lab. Code § 2870 where the employee's off-duty invention fell within the scope of the employer's business, while confirming the statutory boundary protecting wholly unrelated inventions." }
+        ],
+        "draftingTraps": [
+          "Omitting the mandatory written Cal. Lab. Code § 2872 statutory carve-out notice in a California PIIA violates the statute and jeopardizes enforcement of the assignment clause.",
+          "Including an out-of-state governing law clause (such as Delaware) or a customer non-solicitation covenant inside a California PIIA violates Lab. Code § 925 and Bus. & Prof. Code § 16600.1."
+        ]
+      },
+      "WA": {
+        "summary": "Washington voids invention-assignment clauses covering off-duty inventions made without employer resources that do not relate directly to the employer's business or R&D (RCW 49.44.140), mandates written statutory notification at the time of execution (RCW 49.44.140(3)), and pairs this with an employee disclosure duty for prior/concurrent inventions (RCW 49.44.150). Any confidentiality clause in a Washington PIIA must also comply with Washington's Silenced No More Act (RCW 49.44.211), which imposes $10,000 statutory penalties per violation.",
+        "keyStatutes": [
+          { "citation": "Wash. Rev. Code § 49.44.140", "rule": "Voids overbroad off-duty invention assignments and requires explicit written notification to the employee at the time the agreement is made (RCW 49.44.140(3))." },
+          { "citation": "Wash. Rev. Code § 49.44.150", "rule": "Requires employees to disclose all inventions being developed during employment so ownership rights can be evaluated against the statutory carve-out." },
+          { "citation": "Wash. Rev. Code § 49.44.211", "rule": "Silenced No More Act: voids confidentiality provisions restricting disclosure of reasonably believed illegal discrimination, harassment, retaliation, sexual assault, or wage-and-hour violations ($10,000 penalty per violation)." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Waterjet Technology, Inc. v. Flow International Corp.", "citation": "140 Wash. 2d 313, 996 P.2d 598 (2000)", "holding": "Confirmed that under RCW 49.44.140, invention assignment agreements must provide written statutory notice and cannot reach protected off-duty employee inventions." }
+        ],
+        "draftingTraps": [
+          "Omitting the written RCW 49.44.140(3) notification or omitting the 'relates directly to the business of the employer' phrasing risks invalidating the assignment clause.",
+          "Using an un-carved-out general confidentiality clause in a Washington PIIA exposes the employer to automatic $10,000 statutory penalties and attorney's fees under RCW 49.44.211."
+        ]
+      },
+      "IL": {
+        "summary": "Under the Illinois Employee Patent Act (765 ILCS 1060/2), any employment agreement provision requiring assignment of an invention developed entirely on the employee's own time without employer equipment, supplies, facilities, or trade secrets (and not relating to the employer's business/R&D or resulting from work performed) is void as against public policy—and 765 ILCS 1060/2(3) strictly requires written statutory notification to the employee at the time the agreement is made.",
+        "keyStatutes": [
+          { "citation": "765 ILCS 1060/2", "rule": "Illinois Employee Patent Act: voids overbroad off-duty invention assignments and mandates written notification to the employee at the time the agreement is executed (765 ILCS 1060/2(3))." },
+          { "citation": "820 ILCS 96/1-25", "rule": "Illinois Workplace Transparency Act: voids unilateral confidentiality terms in employment agreements that prohibit employees from reporting or making truthful statements about alleged unlawful employment practices." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Omitting the written 765 ILCS 1060/2(3) carve-out notice at the time of signing violates the Illinois Employee Patent Act and renders overreaching assignment terms void.",
+          "Burying a non-compete or customer non-solicit inside an Illinois PIIA without meeting Illinois Freedom to Work Act earnings thresholds and 14-day review/counsel-advisement rules (820 ILCS 90/20) voids the restrictive covenant."
+        ]
+      },
+      "MN": {
+        "summary": "Minnesota Statutes § 181.78 voids employment-agreement provisions requiring assignment of off-duty inventions developed without employer equipment, supplies, facilities, or trade secrets that do not relate directly to the employer's business/R&D or result from work performed—and Subdivision 3 mandates explicit written notification of this statutory exclusion at the time the agreement is made.",
+        "keyStatutes": [
+          { "citation": "Minn. Stat. § 181.78", "rule": "Subd. 1 voids overbroad off-duty invention assignments; Subd. 3 requires the employer to provide written notification of the statutory exclusion to the employee at the time the agreement is made." },
+          { "citation": "Minn. Stat. § 181.988", "rule": "Bans post-employment covenants not to compete in Minnesota (eff. July 1, 2023), while explicitly preserving lawful nondisclosure, confidentiality, and trade-secret protection agreements." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Omitting the mandatory Minn. Stat. § 181.78, subd. 3 written notice from a Minnesota PIIA violates state statutory requirements.",
+          "Slipping a disguised non-compete or overbroad customer-restraint clause into a Minnesota PIIA violates Minn. Stat. § 181.988 and exposes the employer to employee attorney's fees."
+        ]
+      },
+      "KS": {
+        "summary": "Kansas Statutes Annotated § 44-130 voids any employment-agreement clause purporting to assign inventions developed entirely on the employee's own time without employer equipment, supplies, facilities, or trade secrets (unless relating directly to the employer's business/R&D or resulting from work performed) and mandates explicit written notification to the employee at the time the agreement is made.",
+        "keyStatutes": [
+          { "citation": "K.S.A. § 44-130", "rule": "Voids overbroad off-duty employee invention assignments as against public policy and requires written statutory notification to the employee at the time of agreement." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Failing to provide the explicit written K.S.A. § 44-130 carve-out notice at the time a Kansas employee executes a PIIA risks invalidating the assignment provision.",
+          "Overlooking the distinction between Kansas's mandatory written notice under K.S.A. § 44-130 and states without notice mandates can create compliance gaps for Kansas remote hires."
+        ]
+      },
+      "DE": {
+        "summary": "Delaware Code Title 19 § 805 declares void and unenforceable any employment-agreement provision requiring assignment of an invention developed entirely on the employee's own time without employer equipment, supplies, facilities, or trade secrets, unless it relates to the employer's business/R&D or results from work performed. While 19 Del. C. § 805 does not require verbatim written notice text, Delaware courts routinely refuse to blue-pencil overbroad employment covenants, making an express carve-out essential.",
+        "keyStatutes": [
+          { "citation": "19 Del. C. § 805", "rule": "Voids employment provisions requiring assignment of off-duty inventions made without employer resources that do not relate to the employer's business/R&D or result from work performed." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Drafting an unqualified 'all inventions conceived during employment' clause under Delaware law risks complete invalidation of the assignment clause under 19 Del. C. § 805 without judicial blue-penciling.",
+          "Using a Delaware governing-law clause in a PIIA for a California, Washington, or Illinois remote employee will not override those states' mandatory employee-invention notice statutes."
+        ]
+      },
+      "NY": {
+        "summary": "Effective September 15, 2023, New York Labor Law § 203-f renders unenforceable any employment-agreement provision requiring assignment of inventions developed entirely on the employee's own time without using employer equipment, supplies, facilities, or trade secrets (except those relating to the employer's business/R&D or resulting from work performed). Although § 203-f does not mandate specific written notice text like CA or IL, overbroad legacy PIIA clauses are automatically void as against public policy.",
+        "keyStatutes": [
+          { "citation": "N.Y. Lab. Law § 203-f", "rule": "Effective Sept. 15, 2023: declares unenforceable any employment provision requiring assignment of qualifying off-duty inventions developed without employer resources." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Deploying pre-2023 PIIA forms in New York without an express N.Y. Lab. Law § 203-f carve-out leaves overbroad assignment clauses automatically unenforceable as against public policy.",
+          "Failing to carve out lawful workplace disclosures and agency reporting in a New York PIIA's confidentiality clause can conflict with N.Y. Gen. Oblig. Law § 5-336 and federal NLRA Section 7."
+        ]
+      }
+    },
+    "tpl-sales-rep-commission": {
+      "CA": {
+        "summary": "California Labor Code § 2751 strictly requires a written commission contract whenever a California employee's compensation involves commissions—detailing exact computation and payment methods, delivering a signed copy to the employee, and obtaining a signed receipt. Commissions are 'wages' under California law, meaning earned, calculable commissions must be paid immediately upon involuntary discharge (Lab. Code § 201) with up to 30 days' waiting-time penalties (§ 203), and expired plans are presumed to continue in effect until replaced.",
+        "keyStatutes": [
+          { "citation": "Cal. Lab. Code § 2751", "rule": "Requires a written commission contract specifying computation and payment methods, delivery of a signed copy to the employee, and a signed employee receipt; expired plans are presumed to continue if work continues." },
+          { "citation": "Cal. Lab. Code §§ 201–203 & 204.1", "rule": "Treats commissions as wages; requires immediate payment of earned, calculable commissions upon involuntary discharge (or within 72 hours of resignation without notice), with up to 30 days' waiting-time penalties for willful delay." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Failing to obtain and retain the employee's signed receipt of the written commission plan violates Cal. Lab. Code § 2751(b).",
+          "Drafting ambiguous 'earned' triggers or imposing forfeiture of already-earned commissions upon separation violates California wage statutes and triggers waiting-time penalties under Lab. Code § 203."
+        ]
+      },
+      "NY": {
+        "summary": "New York imposes dual statutory regimes depending on worker classification: for independent wholesale sales representatives, N.Y. Lab. Law § 191-c requires a written contract and mandates payout of all earned commissions within 5 business days of termination (or within 5 business days after becoming due), with mandatory double damages and prevailing-party attorney's fees; for W-2 commissioned employees, N.Y. Lab. Law § 191(1)(c) requires signed written commission terms and triggers 100% liquidated damages and a 6-year limitations period under § 198.",
+        "keyStatutes": [
+          { "citation": "N.Y. Lab. Law § 191-c", "rule": "Governs independent wholesale sales representatives: requires written contract terms and payment of earned commissions within 5 business days of termination (or of becoming due), imposing double damages plus reasonable attorney's fees and costs." },
+          { "citation": "N.Y. Lab. Law §§ 191(1)(c) & 198", "rule": "Governs W-2 commissioned salespersons: requires written terms signed by both parties describing calculation, payment frequency, and termination payouts, with 100% liquidated damages and attorney's fees for unpaid commissions." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Delaying an independent rep's earned post-termination commission beyond 5 business days triggers automatic double damages and attorney's fees under N.Y. Lab. Law § 191-c(3).",
+          "Failing to maintain a signed written commission agreement for a W-2 New York salesperson creates a statutory presumption in favor of the employee's version of the commission terms under N.Y. Lab. Law § 191(1)(c)."
+        ]
+      },
+      "IL": {
+        "summary": "The Illinois Sales Representative Act (820 ILCS 120/) imposes severe statutory remedies for independent sales representatives: all commissions due at termination must be paid within 13 days, and commissions becoming due post-termination must be paid within 13 days of becoming due. Non-compliance exposes the principal to exemplary (treble) damages up to 3 times the unpaid commissions plus mandatory reasonable attorney's fees and court costs, and contractual waivers of the Act are void.",
+        "keyStatutes": [
+          { "citation": "820 ILCS 120/2 & 120/3", "rule": "Illinois Sales Representative Act: mandates payment of independent sales reps' earned commissions within 13 days of termination (or of becoming due), imposing exemplary damages up to 3x unpaid commissions plus mandatory attorney's fees and costs; voids waivers." },
+          { "citation": "820 ILCS 115/5", "rule": "Illinois Wage Payment and Collection Act: governs W-2 commissioned employees, requiring payment of earned final commissions by the next regular payday with statutory monthly penalties." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Attempting to contract around the 13-day payout rule or waive the Illinois Sales Representative Act via an out-of-state choice-of-law clause is void under 820 ILCS 120/2.",
+          "Holding back an independent rep's post-termination commissions beyond 13 days over a minor accounting dispute exposes the company to 3x treble damages and mandatory legal fees."
+        ]
+      },
+      "TX": {
+        "summary": "Under the Texas Sales Representative Act (Tex. Bus. & Com. Code Ch. 54), a principal who fails to comply with contractual commission payment provisions or fails to timely pay earned commissions upon termination of an independent wholesale product representative is liable for treble (3x) the unpaid commission due plus reasonable attorney's fees and court costs. In JCB, Inc. v. Horsburgh & Scott Co., the Texas Supreme Court clarified that 'unpaid commission due' for treble damages is measured at the time of liability determination, though attorney's fees remain recoverable even if paid late prior to judgment.",
+        "keyStatutes": [
+          { "citation": "Tex. Bus. & Com. Code §§ 54.001–54.006", "rule": "Texas Sales Representative Act: requires written contract terms (or 30-day post-termination payout if unwritten) for independent wholesale product reps, imposing 3x treble damages on unpaid commissions due plus reasonable attorney's fees and costs (§ 54.004); voids waivers (§ 54.005)." }
+        ],
+        "landmarkCases": [
+          { "caseName": "JCB, Inc. v. Horsburgh & Scott Co.", "citation": "597 S.W.3d 481 (Tex. 2019)", "holding": "Held that 'unpaid commission due' for treble damages under Tex. Bus. & Com. Code § 54.004(1) is measured at the time liability is determined, while confirming the sales representative may still recover reasonable attorney's fees and costs even if late-paid before judgment." }
+        ],
+        "draftingTraps": [
+          "Omitting an express written payment timeline in a Texas wholesale sales rep agreement triggers Chapter 54's statutory 30-day post-termination payout default and treble-damages exposure.",
+          "Assuming a contractual waiver or out-of-state governing-law clause neutralizes Texas Chapter 54 fails under Tex. Bus. & Com. Code § 54.005."
+        ]
+      },
+      "FL": {
+        "summary": "Critical statutory alert: Florida REPEALED its Wholesale Sales Representative Act (Fla. Stat. § 686.201—which previously imposed a 30-day post-termination payout rule and treble damages for unwritten rep contracts) effective July 1, 2011 via HB 4023. Independent 1099 sales representatives in Florida now have no statutory treble-damages commission remedy and must rely strictly on clear written contract terms; W-2 commissioned employees, however, may recover unpaid earned commissions as 'wages' with discretionary prevailing-party attorney's fees under Fla. Stat. § 448.08.",
+        "keyStatutes": [
+          { "citation": "Fla. Stat. § 686.201 (Repealed eff. July 1, 2011)", "rule": "Formerly imposed 30-day post-termination commission payouts and treble damages on principals; repealed by HB 4023 (2011), leaving independent sales rep disputes governed solely by contract law." },
+          { "citation": "Fla. Stat. § 448.08", "rule": "Authorizes courts to award reasonable attorney's fees and costs to the prevailing party in an action for unpaid wages, which Florida courts apply to earned W-2 employee commissions." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Citing repealed Fla. Stat. § 686.201 as active statutory authority for treble damages in a Florida sales rep contract is a legal error.",
+          "Because Florida provides no statutory backstop for independent 1099 sales reps, leaving 'earned vs. payable' triggers, pipeline tail commissions, or attorney-fee shifting undefined in the written contract creates severe enforcement risk."
+        ]
+      },
+      "OH": {
+        "summary": "Ohio Revised Code § 1335.11 strictly regulates post-termination commission payouts for independent sales representatives: commissions due at termination must be paid within 30 days, and commissions becoming due after termination must be paid within 13 days of becoming due. Bad-faith, willful, wanton, or reckless non-payment triggers exemplary damages up to 3 times (treble) the unpaid commissions plus prevailing-party attorney's fees—and failing to respond in writing within 20 days to a rep's certified-mail demand creates a statutory presumption of bad faith.",
+        "keyStatutes": [
+          { "citation": "Ohio Rev. Code § 1335.11", "rule": "Requires payout of independent sales rep commissions within 30 days of termination (or 13 days after becoming due post-termination), imposing up to 3x treble damages for bad-faith/willful non-payment, a 20-day certified-mail demand presumption, and prevailing-party attorney's fees." },
+          { "citation": "Ohio Rev. Code § 4113.15", "rule": "Ohio Prompt Pay Act: governs W-2 commissioned employees, imposing liquidated damages (6% or $200) for wages/commissions unpaid more than 30 days past regular payday." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Ignoring a terminated Ohio sales rep's certified-mail written commission demand for more than 20 days triggers a statutory presumption of bad faith supporting treble damages under O.R.C. § 1335.11(D).",
+          "Attempting to waive O.R.C. § 1335.11's statutory deadlines in a contract is void under O.R.C. § 1335.11(F)."
+        ]
+      }
+    },
+    "tpl-remote-work-byod": {
+      "CA": {
+        "summary": "California Labor Code § 2802 strictly requires employers to indemnify employees for all necessary expenditures or losses incurred in direct consequence of discharging their duties—including a reasonable percentage of personal home internet, cell phone plans, and necessary remote-work equipment—and any waiver is void under § 2804. Under Cochran v. Schwan's Home Service, employers must reimburse a reasonable percentage of personal cell phone bills even when employees have unlimited data/voice plans and incur zero incremental out-of-pocket cost.",
+        "keyStatutes": [
+          { "citation": "Cal. Lab. Code §§ 2802 & 2804", "rule": "Mandates reimbursement of all necessary business expenses plus statutory interest and attorney's fees; § 2804 declares any employee waiver of § 2802 rights null and void." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Cochran v. Schwan's Home Service, Inc.", "citation": "228 Cal. App. 4th 1137 (2014)", "holding": "Held that Cal. Lab. Code § 2802 requires employers to reimburse a reasonable percentage of an employee's personal cell phone bill whenever work use is required, regardless of whether the employee has an unlimited plan." }
+        ],
+        "draftingTraps": [
+          "Paying a flat monthly remote stipend without explicitly notifying California employees of their right to submit itemized documentation for supplemental reimbursement when actual expenses exceed the stipend risks class-action liability under § 2802.",
+          "Claiming remote work is 'voluntary' may not shield an employer from § 2802 reimbursement if the company provides no accessible physical office or expects BYOD availability."
+        ]
+      },
+      "IL": {
+        "summary": "Under the Illinois Wage Payment and Collection Act (820 ILCS 115/9.5), employers must reimburse employees for all necessary expenditures directly related to services performed that inure to the primary benefit of the employer—including required home internet and BYOD phone use. Employees must be given at least 30 calendar days to submit expense claims (policies may extend but never shorten this window), and if a receipt is lost or nonexistent, the employee may submit a signed statement.",
+        "keyStatutes": [
+          { "citation": "820 ILCS 115/9.5", "rule": "Mandates reimbursement of necessary expenditures inuring to the employer's primary benefit; grants employees at least 30 calendar days to submit claims (with a signed-statement fallback if receipts are unavailable); allows reasonable written caps but prohibits zero or de minimis reimbursement." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Setting a reimbursement submission deadline shorter than 30 calendar days—or rejecting claims solely for a missing receipt without honoring the statutory signed-statement alternative—violates 820 ILCS 115/9.5(a).",
+          "Setting an artificially low or de minimis monthly remote-work stipend cap that fails to cover actual necessary expenses violates 820 ILCS 115/9.5(c)."
+        ]
+      },
+      "MA": {
+        "summary": "Although Massachusetts lacks a standalone statute identical to California Lab. Code § 2802, the Massachusetts Wage Act (M.G.L. c. 149, §§ 148 & 150) prohibits employers from shifting unavoidable business expenses onto employees in a manner that reduces earned wages or constitutes an unlawful special-contract deduction. In Awuah v. Coverall North America, Inc., the SJC confirmed that cost-shifting arrangements violating the Wage Act trigger strict-liability mandatory treble damages and attorney's fees.",
+        "keyStatutes": [
+          { "citation": "M.G.L. c. 149, §§ 148 & 150", "rule": "Prohibits 'special contracts' that shift necessary employer business costs onto employees or deduct them from earned wages, backed by mandatory strict-liability treble damages and attorney's fees." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Awuah v. Coverall North America, Inc.", "citation": "460 Mass. 484, 952 N.E.2d 890 (2011)", "holding": "Held that employers cannot shift core business costs or insurance fees onto employees via wage deductions or cost-shifting arrangements without violating the Massachusetts Wage Act." }
+        ],
+        "draftingTraps": [
+          "Requiring Massachusetts remote employees to absorb mandatory software, hardware, or dedicated connectivity costs out of pocket risks Wage Act treble-damages claims.",
+          "Withholding unreturned company laptop value from a departing Massachusetts remote employee's final paycheck violates M.G.L. c. 149, § 148 and § 150."
+        ]
+      },
+      "DC": {
+        "summary": "Under District of Columbia Municipal Regulations (7 DCMR § 910.1), employers must pay the cost of purchasing and maintaining any tools or equipment required of an employee in performing the employer's business—strictly in addition to the employee's wages. Unlike federal FLSA rules that only intervene when expenses pull pay below minimum wage, D.C. treats required business equipment costs as a separate employer obligation enforced through the Wage Payment and Collection Law.",
+        "keyStatutes": [
+          { "citation": "D.C. Mun. Regs. tit. 7, § 910.1", "rule": "Requires employers to pay the cost of purchasing and maintaining any tools or equipment required of the employee in the performance of the employer's business, in addition to wages." },
+          { "citation": "D.C. Code § 32-1303", "rule": "D.C. Wage Payment and Collection Law: enforces timely payment of wages and statutory liquidated damages for unlawful withholdings." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Relying on the federal FLSA minimum-wage cushion to justify not reimbursing required remote-work hardware or BYOD equipment violates 7 DCMR § 910.1 in the District of Columbia.",
+          "Failing to reimburse required equipment maintenance or replacement costs exposes D.C. employers to wage-collection claims and attorney's fees."
+        ]
+      },
+      "MN": {
+        "summary": "Minnesota Statutes § 177.24, Subdivisions 4 and 5 strictly regulate employee expenses for required tools, equipment, consumable supplies, and work-related travel: while limited deductions are regulated during employment, Subdivision 5 mandates that upon termination of employment, the employer MUST reimburse the full amount deducted (directly or indirectly) for any covered Subdivision 4 items, though the employer may require surrender of the items upon reimbursement.",
+        "keyStatutes": [
+          { "citation": "Minn. Stat. § 177.24, subds. 4–5", "rule": "Covers required uniforms, tools, equipment, consumable supplies, and work travel; Subd. 5 requires the employer, at termination, to reimburse the full amount deducted directly or indirectly for any covered item (with right to require surrender of existing items)." }
+        ],
+        "landmarkCases": [],
+        "draftingTraps": [
+          "Requiring a Minnesota remote employee to purchase required work equipment or consumables without reimbursing those costs in full upon separation violates Minn. Stat. § 177.24, subd. 5.",
+          "Deducting the cost of lost or unreturned company remote equipment from final wages without a signed post-loss written authorization violates Minn. Stat. § 181.79."
+        ]
+      }
+    },
+    "tpl-employee-pip-termination": {
+      "CA": {
+        "summary": "California imposes strict involuntary-termination compliance mandates: under Cal. Lab. Code § 201, all earned wages PLUS all accrued, unused vacation/PTO (non-forfeitable vested wages under Lab. Code § 227.3 and Suastez v. Plastic Dress-Up Co.) must be paid IMMEDIATELY on the day of discharge, with up to 30 calendar days of waiting-time penalties under § 203 for willful delay. Employers must also deliver a written Change-in-Relationship Notice (Cal. Unemp. Ins. Code § 1089) and the EDD Form DE 2320 pamphlet.",
+        "keyStatutes": [
+          { "citation": "Cal. Lab. Code §§ 201 & 203", "rule": "Requires immediate same-day payment of all earned wages upon involuntary discharge; willful failure triggers waiting-time penalties of a full day's wages for up to 30 calendar days." },
+          { "citation": "Cal. Lab. Code § 227.3", "rule": "Prohibits forfeiture of vested vacation/PTO and mandates full pro-rata payout at the employee's final rate of pay upon termination." },
+          { "citation": "Cal. Unemp. Ins. Code § 1089", "rule": "Mandates written Notice to Employee as to Change in Relationship and delivery of EDD Form DE 2320 ('For Your Benefit') upon involuntary discharge." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Suastez v. Plastic Dress-Up Co.", "citation": "31 Cal. 3d 774, 183 Cal. Rptr. 846, 647 P.2d 122 (1982)", "holding": "Held that paid vacation is deferred wages that vest proportionally as labor is performed and cannot be forfeited upon termination under Cal. Lab. Code § 227.3." }
+        ],
+        "draftingTraps": [
+          "Delivering a California termination notice on Friday afternoon and paying final wages or accrued PTO on the next regular payroll cycle violates Lab. Code § 201 and triggers up to 30 days' waiting-time penalties.",
+          "Omitting the mandatory written Change-in-Relationship Notice and EDD DE 2320 pamphlet upon involuntary termination violates Cal. Unemp. Ins. Code § 1089."
+        ]
+      },
+      "MA": {
+        "summary": "Massachusetts enforces the nation's most unforgiving final-paycheck penalty: under the Massachusetts Wage Act (M.G.L. c. 149, §§ 148 & 150), an involuntarily discharged employee MUST be paid all earned wages and accrued unused vacation IN FULL on the exact day of termination. In Reuter v. City of Methuen, the Supreme Judicial Court held that employers are strictly liable for mandatory TREBLE DAMAGES on the entire amount of late final wages—even if the employer cures the late payment in full before any lawsuit is filed.",
+        "keyStatutes": [
+          { "citation": "M.G.L. c. 149, §§ 148 & 150", "rule": "Requires payment in full of all earned wages and accrued unused vacation on the day of involuntary discharge; imposes strict-liability mandatory treble damages and reasonable attorney's fees for any late payment." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Reuter v. City of Methuen", "citation": "489 Mass. 465 (2022)", "holding": "Held that under the Massachusetts Wage Act, any late payment of final wages (including accrued vacation) upon involuntary termination triggers mandatory treble damages on the full amount of the late wages, with no pre-suit cure safe harbor." }
+        ],
+        "draftingTraps": [
+          "Terminating a Massachusetts employee before final wages and accrued vacation checks are ready for same-day delivery—even a one-day payroll delay—triggers automatic 3x treble damages on the entire final paycheck under Reuter.",
+          "If payroll cannot process final wages on the intended termination day, Massachusetts employers typically place the employee on brief paid administrative suspension until the exact day final pay is in hand."
+        ]
+      },
+      "CO": {
+        "summary": "Colorado mandates immediate payment of all earned, vested, and determinable wages upon involuntary discharge under C.R.S. § 8-4-109 (or within 6 hours of the next workday if the payroll/accounting unit is closed, or 24 hours if off-site). Under Nieto v. Clark's Market, Inc., any policy forfeiting earned, unused vacation pay upon separation is void as a matter of law, requiring unconditional payout with final wages.",
+        "keyStatutes": [
+          { "citation": "C.R.S. § 8-4-109", "rule": "Requires immediate final wage payment upon involuntary termination (with narrow 6-hour/24-hour accounting-unit exceptions) and forbids forfeiture of earned vacation pay; imposes steep statutory penalties for unpaid wages after written demand." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Nieto v. Clark's Market, Inc.", "citation": "2021 CO 48, 488 P.3d 1140 (Colo. 2021)", "holding": "Held that under the Colorado Wage Claim Act, all earned and determinable vacation pay must be paid upon separation and any 'use-it-or-lose-it' or forfeiture-upon-termination clause is void." }
+        ],
+        "draftingTraps": [
+          "Applying a handbook 'forfeit PTO if terminated for cause/PIP failure' rule in Colorado is void under Nieto and exposes the employer to Wage Claim Act penalties and attorney's fees.",
+          "Failing to pay a discharged Colorado employee immediately (or within the narrow 6-hour/24-hour accounting window) violates C.R.S. § 8-4-109(1)(a)."
+        ]
+      },
+      "MT": {
+        "summary": "Montana is the sole U.S. state that abolishes at-will termination after the probationary period: under the Montana Wrongful Discharge from Employment Act (MCA §§ 39-2-901 to -915), terminating a post-probationary employee (default 12 months, extendable up to 18 months in writing) requires documented 'good cause'—making objective, measurable PIP documentation legally vital—and violating the employer's own written personnel/PIP policies is independently actionable (§ 39-2-904(1)(c)). Final wages (including earned vacation under Langager) are due immediately upon involuntary discharge unless a written policy specifies the next payday or 15 days (MCA § 39-3-205).",
+        "keyStatutes": [
+          { "citation": "Mont. Code Ann. §§ 39-2-904 & 39-2-910", "rule": "Wrongful Discharge from Employment Act: requires 'good cause' for discharge after the probationary period (default 12 months) and prohibits discharges violating express provisions of the employer's own written personnel policy." },
+          { "citation": "Mont. Code Ann. § 39-3-205", "rule": "Requires immediate payment of final wages upon involuntary discharge unless the employer has a written policy extending payment to the next regular payday or within 15 days (whichever occurs first)." }
+        ],
+        "landmarkCases": [
+          { "caseName": "Langager v. Crazy Creek Products, Inc.", "citation": "287 Mont. 445, 954 P.2d 1169 (1998)", "holding": "Held that once vacation pay is earned under an employment agreement, it constitutes wages under Montana law and cannot be stripped away via forfeiture conditions upon separation." }
+        ],
+        "draftingTraps": [
+          "Relying on generic 'at-will' boilerplate to terminate a post-probationary Montana employee without documented 'good cause' violates the WDEA and exposes the employer to up to 4 years of lost wages and benefits.",
+          "Issuing a 60-day PIP in Montana and then firing the employee mid-PIP without following the PIP's own written review procedures can create independent wrongful-discharge liability under MCA § 39-2-904(1)(c)."
         ]
       }
     }

@@ -225,6 +225,7 @@
       <option value="personal_finance">Personal Finance &amp; Sales</option>
       <option value="family_estate">Family, Estate &amp; POA</option>
       <option value="contract">Business &amp; Commercial</option>
+      <option value="ip_media">IP, Creator &amp; Media</option>
       <option value="employment">Employment &amp; HR</option>
       <option value="compliance">Privacy &amp; Compliance</option>
       <option value="litigation_brief">Litigation &amp; Briefs</option>

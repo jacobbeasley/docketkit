@@ -24,9 +24,9 @@ const notesDs = JSON.parse(
 ) as StateContractNotesDataset;
 
 describe('51-State Contract Practice Notes & Case Law Appendix', () => {
-  it('covers all 9 practice domains × all 51 U.S. jurisdictions with zero placeholders', () => {
+  it('covers all 10 practice domains × all 51 U.S. jurisdictions with zero placeholders', () => {
     const domains = Object.keys(notesDs.domainStateNotes);
-    expect(domains.length).toBe(9);
+    expect(domains.length).toBe(10);
     expect(notesDs.stateCount).toBe(51);
 
     const badPlaceholderRe = /(?:\b(?:TBD|TODO)\b|\[(?:INSERT|PLACEHOLDER|CITATION|TBD|TODO)[^\]]*\]|\bv\.\s*Doe\b)/i;
@@ -45,7 +45,7 @@ describe('51-State Contract Practice Notes & Case Law Appendix', () => {
     }
   });
 
-  it('resolves a non-empty secondary appendix for all 68 templates × 51 states (3,468 pairs) and NEVER leaks it into renderedMarkdown', () => {
+  it('resolves a non-empty secondary appendix for all 96 templates × 51 states (4,896 pairs) and NEVER leaks it into renderedMarkdown', () => {
     let checked = 0;
     for (const tpl of templatesDs.templates) {
       for (const st of stateLawDs.states) {
@@ -65,7 +65,12 @@ describe('51-State Contract Practice Notes & Case Law Appendix', () => {
       ['tpl-release-liability-waiver', 'VA'],
       ['tpl-residential-construction-remodel', 'CA'],
       ['tpl-mutual-nda', 'LA'],
-      ['tpl-llc-operating-agreement', 'DE']
+      ['tpl-llc-operating-agreement', 'DE'],
+      ['tpl-media-model-location-release', 'TN'],
+      ['tpl-startup-safe', 'DE'],
+      ['tpl-employee-piia', 'CA'],
+      ['tpl-lien-waiver-conditional', 'TX'],
+      ['tpl-postnuptial-agreement', 'OH']
     ];
     for (const [tid, stCode] of spotPairs) {
       const tpl = templatesDs.templates.find((t) => t.id === tid)!;

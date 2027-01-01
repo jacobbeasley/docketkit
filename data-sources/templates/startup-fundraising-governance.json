@@ -1,0 +1,655 @@
+[
+  {
+    "id": "tpl-startup-safe",
+    "kind": "template",
+    "audience": "business",
+    "title": "Post-Money SAFE (Simple Agreement for Future Equity)",
+    "category": "contract",
+    "aliases": [
+      "Post-Money SAFE Agreement",
+      "Simple Agreement for Future Equity",
+      "Valuation Cap and Discount SAFE",
+      "Startup Seed Financing SAFE",
+      "Pre-Seed Equity Financing Instrument"
+    ],
+    "summary": "Clean-room post-money Simple Agreement for Future Equity (SAFE) for early-stage startup fundraising. Establishes the Investor's purchase amount, post-money valuation cap, discount rate, automatic conversion upon an Equity Financing, payout or conversion mechanics on a Liquidity Event or Dissolution Event, Accredited Investor representations under Regulation D, Securities Act transfer restrictions, and federal Form D and state Blue Sky filing reminders.",
+    "stateClauseHooks": [
+      "governing_law",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization and witnesses are not required for a SAFE. Both the Company (acting through an officer duly authorized by Board resolution) and the Investor should execute and retain complete signed copies, and the Company should file SEC Form D and applicable state Blue Sky notices within 15 calendar days of the first sale.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "SAFE Execution Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date on which the Company and Investor execute this SAFE."
+      },
+      {
+        "key": "company_name",
+        "label": "Company Legal Name",
+        "placeholder": "Horizon Robotics, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the issuing corporation as filed with the Secretary of State."
+      },
+      {
+        "key": "incorporation_state",
+        "label": "State of Incorporation",
+        "placeholder": "Delaware",
+        "required": true,
+        "helpText": "State under whose laws the Company is incorporated (typically Delaware for venture-backed C-corporations)."
+      },
+      {
+        "key": "company_address",
+        "label": "Company Principal Office Address",
+        "placeholder": "548 Market Street, Suite 42100, San Francisco, CA 94104",
+        "required": true,
+        "helpText": "Official notice address for the Company."
+      },
+      {
+        "key": "investor_name",
+        "label": "Investor Full Legal Name",
+        "placeholder": "Cedar Creek Ventures Fund I, LP",
+        "required": true,
+        "helpText": "Full legal name of the individual or entity purchasing the SAFE."
+      },
+      {
+        "key": "investor_address",
+        "label": "Investor Notice Address",
+        "placeholder": "100 Congress Avenue, Suite 1800, Austin, TX 78701",
+        "required": true,
+        "helpText": "Official mailing and notice address for the Investor."
+      },
+      {
+        "key": "purchase_amount",
+        "label": "Purchase Amount",
+        "placeholder": "$250,000.00",
+        "required": true,
+        "helpText": "Total cash amount invested by the Investor in exchange for this SAFE."
+      },
+      {
+        "key": "post_money_valuation_cap",
+        "label": "Post-Money Valuation Cap",
+        "placeholder": "$10,000,000.00",
+        "required": true,
+        "helpText": "Maximum post-money valuation used to calculate the Investor's conversion price (enter 'No Valuation Cap' if using a discount-only SAFE)."
+      },
+      {
+        "key": "discount_rate",
+        "label": "Discount Rate",
+        "placeholder": "20% (meaning an 80% Conversion Discount Factor)",
+        "required": true,
+        "helpText": "Percentage discount applied to the price per share in a future Equity Financing (enter '0% (No Discount)' if using a cap-only SAFE)."
+      },
+      {
+        "key": "reg_d_exemption",
+        "label": "Federal Securities Exemption",
+        "placeholder": "Regulation D Rule 506(b) (private offering, no general solicitation)",
+        "required": true,
+        "helpText": "Specify Regulation D Rule 506(b) or Rule 506(c) (which requires independent accreditation verification)."
+      },
+      {
+        "key": "company_signatory_name",
+        "label": "Company Authorized Signatory Name & Title",
+        "placeholder": "Jordan Patel, Chief Executive Officer",
+        "required": true,
+        "helpText": "Name and corporate title of the officer signing on behalf of the Company."
+      },
+      {
+        "key": "investor_signatory_name",
+        "label": "Investor Signatory Name & Title",
+        "placeholder": "Morgan Lee, Managing Partner",
+        "required": true,
+        "helpText": "Name (and title, if signing for an entity) of the person signing for the Investor."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Delaware",
+        "required": true,
+        "helpText": "State whose substantive laws govern this SAFE (typically the Company's state of incorporation)."
+      }
+    ],
+    "jurisdictionNotes": [
+      "A SAFE is an unregistered security under federal and state securities laws; issuers relying on Regulation D Rule 506(b) or 506(c) must file SEC Form D on EDGAR within 15 calendar days after the first sale and submit state Blue Sky notice filings and fees in each state where an investor resides.",
+      "Under a post-money SAFE, all SAFEs and convertible notes issued prior to the priced Equity Financing dilute the founders rather than each other, so founders should model cumulative post-money cap percentages carefully before issuing multiple SAFEs.",
+      "SAFEs are structured for C-corporations issuing preferred stock; LLCs taxed as partnerships face significant Subchapter K capital-account and tax-allocation complexities if they issue SAFE-style instruments without specialized tax counsel."
+    ],
+    "templateMarkdown": "# POST-MONEY SIMPLE AGREEMENT FOR FUTURE EQUITY (SAFE)\n\n> **DRAFTING NOTICE (NOT LEGAL OR SECURITIES ADVICE):** This clean-room Post-Money SAFE template is provided for educational and drafting purposes only and does not constitute legal, tax, or securities advice. Issuing a SAFE is a securities offering regulated by the Securities Act of 1933 and state Blue Sky laws. Consult qualified startup and securities counsel in **{{governing_state}}** before accepting funds or executing this instrument.\n\n**SECURITIES ACT RESTRICTIVE LEGEND:** THIS INSTRUMENT AND ANY SECURITIES ISSUABLE PURSUANT HERETO HAVE NOT BEEN REGISTERED UNDER THE SECURITIES ACT OF 1933, AS AMENDED (THE \"SECURITIES ACT\"), OR UNDER THE SECURITIES LAWS OF ANY STATE. THESE SECURITIES MAY NOT BE OFFERED, SOLD, PLEDGED, OR OTHERWISE TRANSFERRED EXCEPT PURSUANT TO AN EFFECTIVE REGISTRATION STATEMENT OR AN APPLICABLE EXEMPTION FROM REGISTRATION UNDER THE SECURITIES ACT AND APPLICABLE STATE SECURITIES LAWS, SUPPORTED BY AN OPINION OF COUNSEL REASONABLY SATISFACTORY TO THE COMPANY IF REQUESTED.\n\n## 1. Parties, Purchase Amount & Key Economic Terms\nThis **Post-Money Simple Agreement for Future Equity** (this \"Safe\") is entered into as of **{{effective_date}}** by and between **{{company_name}}**, a **{{incorporation_state}}** corporation with its principal office at {{company_address}} (the \"Company\"), and **{{investor_name}}**, with a notice address at {{investor_address}} (the \"Investor\").\n\nIn exchange for payment by the Investor of **{{purchase_amount}}** (the \"Purchase Amount\") on or about {{effective_date}}, the Company hereby grants to the Investor the right to receive certain shares of the Company's capital stock, subject to the terms and conditions set forth below:\n\n- **Purchase Amount:** {{purchase_amount}}\n- **Post-Money Valuation Cap:** {{post_money_valuation_cap}}\n- **Discount Rate:** {{discount_rate}}\n- **Relied-Upon Exemption:** {{reg_d_exemption}}\n\n## 2. Key Definitions\nFor purposes of this Safe, the following capitalized terms have the meanings set forth below:\n\n1. **\"Company Capitalization\"** means, calculated immediately prior to an Equity Financing on a post-money basis, the sum of all shares of capital stock issued and outstanding, all Converting Securities (including this Safe and all other SAFEs or convertible notes converting in the Equity Financing), all issued and outstanding options and warrants, and all shares reserved and available for future grant under the Company's equity incentive plan, excluding any increase to the option pool created solely in connection with the Equity Financing.\n2. **\"Conversion Price\"** means the lesser of: (a) the **Safe Price**, equal to the Post-Money Valuation Cap ({{post_money_valuation_cap}}) divided by the Company Capitalization (if a Post-Money Valuation Cap applies); and (b) the **Discount Price**, equal to the price per share of the Standard Preferred Stock sold in the Equity Financing multiplied by one hundred percent (100%) minus the applicable Discount Rate ({{discount_rate}}).\n3. **\"Equity Financing\"** means a bona fide transaction or series of transactions with the principal purpose of raising capital, pursuant to which the Company issues and sells Preferred Stock at a fixed valuation.\n4. **\"Liquidity Event\"** means a Change of Control (merger, consolidation, sale of voting control exceeding 50%, or sale of all or substantially all assets), a Direct Listing, or an Initial Public Offering (\"IPO\").\n5. **\"Dissolution Event\"** means a voluntary termination of operations, a general assignment for the benefit of creditors, or any other liquidation, dissolution, or winding up of the Company (excluding a Liquidity Event).\n6. **\"Safe Preferred Stock\"** means a shadow series of Preferred Stock having the identical rights, privileges, preferences, and restrictions as the Standard Preferred Stock sold in the Equity Financing, except that the per-share liquidation preference, initial conversion price, and dividend calculations shall be based on the Conversion Price rather than the Standard Preferred Stock price.\n\n## 3. Conversion Upon an Equity Financing\nIf an Equity Financing closes before the termination of this Safe, this Safe shall automatically convert into a number of shares of Safe Preferred Stock equal to the Purchase Amount ({{purchase_amount}}) divided by the Conversion Price. In connection with such conversion, the Investor shall execute and deliver all customary transaction documents executed by the purchasers of Standard Preferred Stock in the Equity Financing (including any investors' rights, voting, and right-of-first-refusal agreements), provided that such documents do not impose materially more burdensome obligations on the Investor than on other holders of Safe Preferred Stock.\n\n## 4. Liquidity Event Mechanics\nIf a Liquidity Event occurs before the termination of this Safe, the Investor shall automatically be entitled to receive a portion of the proceeds legally available for distribution equal to the greater of:\n\n1. **Cash-Out Amount:** An amount in cash equal to the Purchase Amount ({{purchase_amount}}); or\n2. **Conversion Amount:** The amount payable on the number of shares of Common Stock equal to the Purchase Amount divided by the **Liquidity Price** (calculated as the Post-Money Valuation Cap divided by the Liquidity Capitalization, which includes all issued and outstanding stock, options, and converting securities immediately prior to the Liquidity Event, excluding unissued option pool reserves).\n\nPayment of the Cash-Out Amount or Conversion Amount shall be made on the same priority basis as other SAFEs and junior to bona fide indebtedness of the Company, and senior to payments to holders of Common Stock. If the Liquidity Event is intended to qualify as a tax-free reorganization, the Company may structure the Investor's payout in the same mix of cash and acquirer securities received by other stockholders.\n\n## 5. Dissolution Event & Termination\nIf a Dissolution Event occurs before the termination of this Safe, the Company shall pay the Investor an amount equal to the Purchase Amount ({{purchase_amount}}), immediately prior to or concurrently with the consummation of the Dissolution Event, out of assets legally available for distribution after satisfaction of all creditor claims and debt obligations, and on a pari passu (pro rata) basis with all other outstanding SAFEs and Preferred Stock, and senior to Common Stock. If available assets are insufficient to pay the full Purchase Amount to all holders on parity, available assets shall be distributed pro rata in proportion to each holder's respective claim.\n\nThis Safe shall automatically terminate and be of no further force or effect immediately following: (a) the issuance of Safe Preferred Stock to the Investor under Section 3; or (b) the full payment or setting aside of amounts due to the Investor under Section 4 or Section 5.\n\n## 6. No Debt, No Interest & No Stockholder Rights Prior to Conversion\nThis Safe is an equity-linked contract and is **not a debt instrument or promissory note**. It does not accrue interest, has no maturity date, and grants no security interest in Company assets. Prior to conversion into capital stock, the Investor shall have no voting rights, dividend rights, or other rights as a stockholder of the Company solely by virtue of holding this Safe, nor shall this Safe restrict the Company from issuing additional securities or incurring indebtedness.\n\n## 7. Company Representations\nThe Company represents and warrants to the Investor as of {{effective_date}} that:\n\n1. The Company is a corporation duly organized, validly existing, and in good standing under the laws of **{{incorporation_state}}** and has full corporate power and authority to execute, deliver, and perform this Safe.\n2. The execution and delivery of this Safe have been duly authorized by all necessary corporate action of the Company's Board of Directors.\n3. Assuming the accuracy of the Investor's representations in Section 8, the offer and sale of this Safe is exempt from registration under the Securities Act pursuant to **{{reg_d_exemption}}**.\n\n## 8. Investor Representations & Accredited Investor Status\nThe Investor represents and warrants to the Company as of {{effective_date}} that:\n\n1. **Accredited Investor Status:** The Investor is an **\"accredited investor\"** within the meaning of Rule 501(a) of Regulation D promulgated under the Securities Act of 1933, as amended. If the Company relies on Rule 506(c), the Investor agrees to provide reasonable documentation required to verify accredited status.\n2. **Investment Intent & Restricted Securities:** The Investor is acquiring this Safe and any underlying shares solely for the Investor's own account for investment, not with a view to resale or distribution in violation of securities laws, and understands that these securities are restricted and illiquid.\n3. **Risk & Information Access:** The Investor has sufficient financial and business sophistication to evaluate the merits and substantial risks of an early-stage investment, can bear the complete loss of the Purchase Amount ({{purchase_amount}}), and has had the opportunity to ask questions and review information concerning the Company.\n4. **No Bad Actor Disqualification:** Neither the Investor nor any person controlling the Investor is subject to any \"Bad Actor\" disqualification event described in Rule 506(d)(1) of Regulation D.\n\n## 9. Federal Form D & State Blue Sky Compliance Reminder\nThe Company acknowledges its statutory obligation to file **SEC Form D** via the EDGAR system within fifteen (15) calendar days after the first sale of securities in this offering, and to make all required state \"Blue Sky\" notice filings and pay applicable filing fees in the state of residence of the Investor and each other purchaser in the offering.\n\n## 10. Governing Law, Jury Trial Waiver & Dispute Resolution\nThis Safe and all claims arising out of or relating to it shall be governed by and construed in accordance with the internal substantive laws of the State of **{{governing_state}}**, without giving effect to conflict-of-laws principles.\n\n**WAIVER OF JURY TRIAL:** TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, EACH OF THE COMPANY AND THE INVESTOR HEREBY IRREVOCABLY AND UNCONDITIONALLY WAIVES ANY RIGHT TO A TRIAL BY JURY IN ANY LEGAL ACTION, PROCEEDING, OR COUNTERCLAIM ARISING OUT OF OR RELATING TO THIS SAFE.\n\n## 11. Amendments, Notices, Severability & Entire Agreement\n1. **Amendments:** Any provision of this Safe may be amended, waived, or modified only upon the written consent of the Company and the Investor (or, with respect to provisions affecting a series of identical SAFEs uniformly, the Company and holders representing a majority of the aggregate Purchase Amounts of such series, excluding amendments that reduce the Purchase Amount without the Investor's consent).\n2. **Notices:** All notices shall be in writing and delivered personally, by certified mail, by nationally recognized overnight courier, or by confirmed email to the addresses set forth in Section 1.\n3. **Severability:** If any provision of this Safe is held invalid or unenforceable by a court of competent jurisdiction, such provision shall be reformed to the minimum extent necessary to render it enforceable, and the remaining provisions shall remain in full force and effect.\n4. **Entire Agreement:** This Safe constitutes the entire agreement between the Company and the Investor with respect to the subject matter hereof and supersedes all prior term sheets, discussions, and understandings, whether written or oral.\n5. **Counterparts & Electronic Execution:** This Safe may be executed in counterparts and via electronic signature, each of which shall be deemed an original.\n\n## 12. Signatures\nIN WITNESS WHEREOF, the Company and the Investor have executed this Post-Money SAFE as of **{{effective_date}}**.\n\n**COMPANY: {{company_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: {{company_signatory_name}}\nAddress: {{company_address}}\n\n**INVESTOR: {{investor_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: {{investor_signatory_name}}\nAddress: {{investor_address}}\n"
+  },
+  {
+    "id": "tpl-convertible-promissory-note",
+    "kind": "template",
+    "audience": "business",
+    "title": "Convertible Promissory Note (Seed Financing)",
+    "category": "contract",
+    "aliases": [
+      "Seed Convertible Note",
+      "Convertible Debt Instrument",
+      "Bridge Loan Convertible Note",
+      "Startup Convertible Promissory Note",
+      "Unsecured Convertible Note"
+    ],
+    "summary": "Clean-room unsecured Convertible Promissory Note for seed or bridge startup financing. Defines principal, simple annual interest, maturity date, automatic conversion upon a Qualified Financing using a valuation cap and discount rate, Change of Control repayment or conversion election, Events of Default, subordination to senior institutional debt, state usury savings and commercial-loan exemption disclosures (including California and New York), and Accredited Investor representations.",
+    "stateClauseHooks": [
+      "governing_law",
+      "usury_promissory",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for a corporate convertible promissory note. Ensure the Company's Board of Directors adopts a formal written consent authorizing the note offering, and file SEC Form D and applicable state Blue Sky notices within 15 days of the first sale.",
+    "variables": [
+      {
+        "key": "issue_date",
+        "label": "Note Issue Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date the Convertible Promissory Note is issued and funded."
+      },
+      {
+        "key": "company_name",
+        "label": "Issuing Company Legal Name",
+        "placeholder": "Vanguard BioLabs, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the borrowing corporation."
+      },
+      {
+        "key": "incorporation_state",
+        "label": "Company State of Incorporation",
+        "placeholder": "Delaware",
+        "required": true,
+        "helpText": "State under whose laws the Company is incorporated."
+      },
+      {
+        "key": "company_address",
+        "label": "Company Notice Address",
+        "placeholder": "250 Brannan Street, Suite 300, San Francisco, CA 94107",
+        "required": true,
+        "helpText": "Principal office address of the Company."
+      },
+      {
+        "key": "holder_name",
+        "label": "Holder (Investor) Full Legal Name",
+        "placeholder": "Northstar Seed Partners, LLC",
+        "required": true,
+        "helpText": "Full legal name of the individual or fund purchasing the Note."
+      },
+      {
+        "key": "holder_address",
+        "label": "Holder Notice Address",
+        "placeholder": "400 Park Avenue, 14th Floor, New York, NY 10022",
+        "required": true,
+        "helpText": "Official notice and payment address for the Holder."
+      },
+      {
+        "key": "principal_amount",
+        "label": "Principal Amount",
+        "placeholder": "$150,000.00",
+        "required": true,
+        "helpText": "Original face principal amount loaned by the Holder."
+      },
+      {
+        "key": "annual_interest_rate",
+        "label": "Simple Annual Interest Rate",
+        "placeholder": "6.0% per annum (simple interest, 365-day year)",
+        "required": true,
+        "helpText": "Simple annual interest rate (must comply with state usury limits and IRS Applicable Federal Rate minimums)."
+      },
+      {
+        "key": "maturity_date",
+        "label": "Maturity Date",
+        "placeholder": "May 15, 2028",
+        "required": true,
+        "helpText": "Date on which unpaid principal and accrued interest become due if not previously converted (typically 18 to 24 months)."
+      },
+      {
+        "key": "qualified_financing_threshold",
+        "label": "Qualified Financing Minimum Threshold",
+        "placeholder": "$1,500,000.00 (excluding conversion of this Note and similar convertible instruments)",
+        "required": true,
+        "helpText": "Minimum new gross equity proceeds required to trigger automatic conversion."
+      },
+      {
+        "key": "valuation_cap",
+        "label": "Conversion Valuation Cap",
+        "placeholder": "$8,000,000.00 (pre-money)",
+        "required": true,
+        "helpText": "Valuation cap used to compute the Cap Price upon conversion."
+      },
+      {
+        "key": "discount_rate",
+        "label": "Conversion Discount Rate",
+        "placeholder": "20%",
+        "required": true,
+        "helpText": "Percentage discount off the Qualified Financing per-share price."
+      },
+      {
+        "key": "change_of_control_multiple",
+        "label": "Change of Control Repayment Multiple",
+        "placeholder": "1.5x (150% of Principal plus all accrued unpaid interest)",
+        "required": true,
+        "helpText": "Cash repayment multiple payable upon an acquisition prior to conversion if Holder elects cash payout instead of conversion."
+      },
+      {
+        "key": "company_signatory_name",
+        "label": "Company Signatory Name & Title",
+        "placeholder": "Avery Kim, Chief Executive Officer",
+        "required": true,
+        "helpText": "Authorized corporate officer executing this Note."
+      },
+      {
+        "key": "holder_signatory_name",
+        "label": "Holder Signatory Name & Title",
+        "placeholder": "Devon Brooks, Managing Director",
+        "required": true,
+        "helpText": "Person signing on behalf of the Holder."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Delaware",
+        "required": true,
+        "helpText": "State whose laws govern this Convertible Promissory Note."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Interest rates on convertible notes must satisfy both IRS Applicable Federal Rate (AFR) minimums (to avoid imputed interest issues) and state usury statutes. California Corporations Code § 25118 exempts certain commercial evidences of indebtedness issued by entities with $2,000,000+ in assets or meeting qualified-purchaser criteria; New York General Obligations Law § 5-501 sets a 16% civil usury cap while § 5-521 generally bars corporations from asserting civil usury (though the 25% criminal usury cap under NY Penal Law § 190.40 still applies below $2,500,000).",
+      "Convertible promissory notes are both debt instruments and securities under federal and state law; issuers must comply with Regulation D (Rule 506(b) or 506(c)), file SEC Form D within 15 days of first sale, and submit state Blue Sky notice filings.",
+      "Because this Note carries a fixed Maturity Date, founders should confirm whether conversion or extension at maturity requires individual Holder consent or a majority-in-interest vote of a series of notes."
+    ],
+    "templateMarkdown": "# CONVERTIBLE PROMISSORY NOTE (SEED FINANCING)\n\n> **DRAFTING NOTICE (NOT LEGAL OR TAX ADVICE):** This clean-room Convertible Promissory Note is provided for educational and drafting purposes only and does not constitute legal, tax, or securities advice. Convertible notes are regulated debt securities subject to federal Regulation D, state Blue Sky laws, state usury statutes, and IRS tax rules. Have qualified corporate counsel in **{{governing_state}}** review this Note before issuance.\n\n**SECURITIES ACT RESTRICTIVE LEGEND:** THIS CONVERTIBLE PROMISSORY NOTE AND THE SECURITIES ISSUABLE UPON CONVERSION HEREOF HAVE NOT BEEN REGISTERED UNDER THE SECURITIES ACT OF 1933, AS AMENDED (THE \"SECURITIES ACT\"), OR APPLICABLE STATE SECURITIES LAWS, AND MAY NOT BE OFFERED, SOLD, OR TRANSFERRED ABSENT AN EFFECTIVE REGISTRATION STATEMENT OR AN AVAILABLE EXEMPTION FROM REGISTRATION.\n\n## 1. Promise to Pay, Principal, Interest & Maturity Date\nFOR VALUE RECEIVED, **{{company_name}}**, a **{{incorporation_state}}** corporation with its principal office at {{company_address}} (the \"Company\"), hereby promises to pay to the order of **{{holder_name}}**, with an address at {{holder_address}}, or its permitted assigns (the \"Holder\"), the principal sum of **{{principal_amount}}** (the \"Principal\"), together with simple interest on the unpaid Principal balance from **{{issue_date}}** (the \"Issue Date\") until paid in full or converted pursuant to this Convertible Promissory Note (this \"Note\").\n\n- **Principal Amount:** {{principal_amount}}\n- **Interest Rate:** {{annual_interest_rate}}\n- **Maturity Date:** {{maturity_date}}\n\nInterest shall accrue on a simple, non-compounding basis calculated on the actual number of days elapsed over a 365-day year. Unless earlier converted pursuant to Section 3 or Section 4, all unpaid Principal and accrued, unpaid interest (collectively, the \"Outstanding Balance\") shall be due and payable in lawful money of the United States upon written demand by the Holder on or after the **Maturity Date ({{maturity_date}})**.\n\n## 2. Prepayment Restrictions\nThe Company may not prepay any portion of the Principal or accrued interest under this Note prior to the Maturity Date without the prior written consent of the Holder (or, if this Note is issued as part of a series of substantially identical notes, the holders of a majority of the aggregate unpaid principal of such series, referred to as the \"Requisite Holders\").\n\n## 3. Automatic Conversion Upon a Qualified Financing\n1. **Qualified Financing Trigger:** If, prior to repayment or earlier conversion of this Note, the Company consummates a bona fide equity financing in which it issues and sells shares of Preferred Stock with aggregate gross proceeds of at least **{{qualified_financing_threshold}}** (a \"Qualified Financing\"), then the entire Outstanding Balance of this Note shall automatically convert into shares of the Preferred Stock issued in such Qualified Financing (or a shadow series of Preferred Stock with liquidation preference and conversion price adjusted to match the Conversion Price).\n2. **Conversion Price:** The number of shares issued upon conversion shall equal the Outstanding Balance divided by the **Conversion Price**, which is the lesser of:\n   - **Discount Price:** The cash price per share paid by new-money investors in the Qualified Financing, multiplied by one hundred percent (100%) minus the **Discount Rate ({{discount_rate}})**; or\n   - **Cap Price:** The **Valuation Cap ({{valuation_cap}})** divided by the Company's fully diluted capitalization immediately prior to the Qualified Financing (including all issued and outstanding stock, options, warrants, and reserved option pool shares, but excluding the conversion of this Note and other convertible instruments).\n3. **Optional Conversion at Maturity or Non-Qualified Financing:** If no Qualified Financing has closed on or before the Maturity Date ({{maturity_date}}), the Holder (or Requisite Holders) may elect in writing either to demand repayment in cash or to convert the Outstanding Balance into shares of the Company's Common Stock (or most senior existing series of Preferred Stock) at a price per share equal to the Valuation Cap ({{valuation_cap}}) divided by the fully diluted capitalization.\n4. **Fractional Shares & Transaction Documents:** No fractional shares shall be issued; any fractional balance shall be paid in cash. Upon conversion, the Holder shall execute the customary financing agreements signed by investors in the Qualified Financing.\n\n## 4. Change of Control Payout or Conversion\nIf a **Change of Control** (defined as a merger, consolidation, sale of more than fifty percent (50%) of the Company's voting power, or sale of all or substantially all of the Company's assets, excluding a bona fide equity financing) occurs before this Note is converted or repaid, then immediately prior to the closing of the Change of Control, the Holder shall be entitled to receive, at the Holder's written election (or the election of Requisite Holders), the greater of:\n\n1. **Cash Repayment Multiple:** A cash payment equal to **{{change_of_control_multiple}}**; or\n2. **As-Converted Value:** The consideration payable on the number of shares of Common Stock into which the Outstanding Balance would convert at a per-share price equal to the Valuation Cap ({{valuation_cap}}) divided by the Company's fully diluted capitalization immediately prior to the Change of Control.\n\n## 5. Events of Default & Remedies\nEach of the following constitutes an **\"Event of Default\"** under this Note:\n\n1. **Payment Default:** The Company fails to pay any Principal or accrued interest when due on or after the Maturity Date and such failure continues uncured for ten (10) business days after written notice from the Holder;\n2. **Material Covenant Breach:** The Company breaches any material covenant or representation in this Note and fails to cure such breach within thirty (30) calendar days after written notice from the Holder;\n3. **Insolvency or Bankruptcy:** The Company makes a general assignment for the benefit of creditors, files a voluntary petition in bankruptcy, or has an involuntary bankruptcy or receivership petition filed against it that is not dismissed within sixty (60) calendar days; or\n4. **Dissolution:** The Company adopts a resolution for dissolution, liquidation, or winding up of its business.\n\nUpon the occurrence and continuance of an Event of Default, the Holder (or Requisite Holders) may declare the entire Outstanding Balance immediately due and payable by written notice (and acceleration shall occur automatically upon an insolvency or bankruptcy event under clause 3), and may pursue all lawful collection remedies.\n\n## 6. Subordination to Senior Indebtedness\nThis Note is an unsecured general obligation of the Company. The Holder agrees that the payment of Principal and interest under this Note is and shall remain expressly subordinated in right of payment to the prior payment in full of all **Senior Indebtedness**, defined as bona fide principal, interest, and fees owed by the Company to commercial banks, venture-debt lenders, or institutional financial institutions pursuant to a credit facility or equipment financing approved by the Company's Board of Directors. Upon reasonable request by a Senior Indebtedness lender, the Holder agrees to execute a customary subordination agreement reflecting this Section 6.\n\n## 7. State Usury Savings Clause & Commercial-Loan Exemption Notice\nIt is the strict intention of the Company and the Holder to comply with all applicable usury laws of **{{governing_state}}** and any other applicable jurisdiction. Notwithstanding anything to the contrary in this Note, in no event shall the interest or other charges contracted for, charged, or collected exceed the maximum non-usurious rate permitted by applicable law. If any payment or charge is ever determined to exceed the lawful maximum, the excess shall automatically be credited against unpaid Principal or, if Principal has been paid in full, refunded to the Company.\n\n**Commercial & Business-Loan Statutory Reference:** This Note evidences a commercial business financing transaction between sophisticated parties and not a personal, family, or household loan. Where applicable, the parties note that commercial debt exemptions may apply under state statutes—including, by way of example, **California Corporations Code § 25118** (exempting qualifying commercial evidences of indebtedness meeting statutory asset or sophistication criteria) and **New York General Obligations Law §§ 5-501 and 5-521** (generally precluding corporations from interposing a civil usury defense, while remaining mindful of criminal usury ceilings where applicable).\n\n## 8. Accredited Investor Representation & Transfer Restrictions\nBy accepting this Note, the Holder represents and warrants to the Company that:\n\n1. The Holder is an **\"accredited investor\"** within the meaning of Rule 501(a) of Regulation D under the Securities Act of 1933, as amended;\n2. The Holder is acquiring this Note and any conversion securities solely for investment for the Holder's own account and not with a view toward unlawful distribution;\n3. The Holder has the financial sophistication and capacity to evaluate and bear the risk of total loss of the Principal ({{principal_amount}}); and\n4. Neither this Note nor any conversion shares may be transferred without compliance with federal and state securities laws and prior written notice to the Company.\n\n## 9. Governing Law, Jury Trial Waiver & Notices\nThis Note shall be governed by and construed in accordance with the internal substantive laws of the State of **{{governing_state}}**, without regard to conflict-of-laws rules.\n\n**WAIVER OF JURY TRIAL:** TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COMPANY AND THE HOLDER EACH IRREVOCABLY WAIVE ANY RIGHT TO A TRIAL BY JURY IN ANY ACTION OR PROCEEDING ARISING OUT OF OR RELATING TO THIS NOTE.\n\nAll notices under this Note shall be in writing and delivered by certified mail, tracked overnight courier, or confirmed electronic mail to the addresses in Section 1.\n\n## 10. Severability, Amendments & Entire Agreement\n1. **Severability:** If any term of this Note is held invalid or unenforceable, the remaining terms shall remain valid and enforceable to the fullest extent permitted by law.\n2. **Amendments & Waivers:** Any term of this Note may be amended or waived only in a writing signed by the Company and the Holder (or Requisite Holders, if part of a series of notes, provided no amendment reduces Principal or interest rate disproportionately without Holder's consent).\n3. **Entire Agreement:** This Note constitutes the entire agreement between the Company and the Holder concerning the loan and conversion terms described herein and supersedes all prior term sheets, proposals, and oral or written discussions.\n\n## 11. Signatures\nIN WITNESS WHEREOF, the Company has caused this Convertible Promissory Note to be executed by its duly authorized officer, and the Holder has acknowledged and accepted its terms, as of **{{issue_date}}**.\n\n**COMPANY: {{company_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: {{company_signatory_name}}\nAddress: {{company_address}}\n\n**ACKNOWLEDGED AND AGREED — HOLDER: {{holder_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: {{holder_signatory_name}}\nAddress: {{holder_address}}\n"
+  },
+  {
+    "id": "tpl-startup-advisor-agreement",
+    "kind": "template",
+    "audience": "business",
+    "title": "Startup Advisor Agreement (Equity Vesting & IP)",
+    "category": "contract",
+    "aliases": [
+      "FAST-Style Startup Advisor Agreement",
+      "Advisory Board Equity Agreement",
+      "Startup Mentor Agreement",
+      "Equity-Only Advisor Contract",
+      "Technical Advisor Agreement"
+    ],
+    "summary": "Clean-room Startup Advisor Agreement covering advisory scope and monthly hour commitments, FAST-style equity compensation with monthly vesting, cliff, and single- or double-trigger Change of Control acceleration options, an explicit IRC § 83(b) 30-day election notice, Confidentiality with DTSA 18 U.S.C. § 1833(b) whistleblower immunity language, IP Assignment for advisory deliverables, and independent contractor classification guardrails.",
+    "stateClauseHooks": [
+      "governing_law",
+      "worker_classification",
+      "ip_publicity_privacy"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for a Startup Advisor Agreement. However, the Company's Board of Directors must formally approve any stock option or restricted stock grant (with a valid IRC § 409A fair-market-value determination for options), and any Advisor receiving restricted stock or early-exercised shares must mail an IRS § 83(b) election within 30 calendar days of the grant/purchase date.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Effective Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date the advisory relationship begins."
+      },
+      {
+        "key": "company_name",
+        "label": "Company Legal Name",
+        "placeholder": "Lumina Cloud Systems, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the startup company."
+      },
+      {
+        "key": "company_address",
+        "label": "Company Notice Address",
+        "placeholder": "1200 Westlake Ave N, Suite 600, Seattle, WA 98109",
+        "required": true,
+        "helpText": "Official notice address for the Company."
+      },
+      {
+        "key": "advisor_name",
+        "label": "Advisor Full Legal Name",
+        "placeholder": "Dr. Priya Nair",
+        "required": true,
+        "helpText": "Full legal name of the individual (or advisory entity) serving as Advisor."
+      },
+      {
+        "key": "advisor_address",
+        "label": "Advisor Notice Address",
+        "placeholder": "742 Evergreen Terrace, Bellevue, WA 98004",
+        "required": true,
+        "helpText": "Official mailing address for the Advisor."
+      },
+      {
+        "key": "advisory_scope",
+        "label": "Advisory Services & Scope",
+        "placeholder": "Strategic product roadmap guidance, enterprise go-to-market introductions, and quarterly advisory board meetings",
+        "required": true,
+        "helpText": "Clear description of the strategic, technical, or commercial advice Advisor will provide."
+      },
+      {
+        "key": "monthly_hours_commitment",
+        "label": "Expected Monthly Time Commitment",
+        "placeholder": "Up to 4 hours per month (including one monthly check-in call and asynchronous email feedback)",
+        "required": true,
+        "helpText": "Expected advisory cadence and maximum monthly hours."
+      },
+      {
+        "key": "agreement_term",
+        "label": "Advisory Term",
+        "placeholder": "24 months from the Effective Date, unless earlier terminated under Section 9",
+        "required": true,
+        "helpText": "Duration of the advisory engagement (commonly 24 months under FAST-style norms)."
+      },
+      {
+        "key": "equity_grant_details",
+        "label": "Equity Grant Type & Amount",
+        "placeholder": "Non-statutory Stock Option to purchase 25,000 shares of Common Stock (representing approximately 0.25% of fully diluted capitalization at grant), subject to Board approval and 409A exercise price",
+        "required": true,
+        "helpText": "Specify whether the grant is a stock option or restricted stock purchase, exact share count or target percentage, and Board approval condition."
+      },
+      {
+        "key": "vesting_schedule",
+        "label": "Vesting Schedule",
+        "placeholder": "1/24th of the shares vesting in equal monthly installments over 24 months of continuous advisory service",
+        "required": true,
+        "helpText": "Monthly vesting cadence (typically 24 months for startup advisors)."
+      },
+      {
+        "key": "vesting_cliff",
+        "label": "Vesting Cliff",
+        "placeholder": "3-month cliff (12.5% vests after 3 full months of service; zero vesting if terminated earlier)",
+        "required": true,
+        "helpText": "Initial cliff period before the first tranche of equity vests (commonly 3 months for advisors)."
+      },
+      {
+        "key": "acceleration_terms",
+        "label": "Change of Control Acceleration Option",
+        "placeholder": "Single-trigger: 100% of remaining unvested shares accelerate immediately upon closing of a Change of Control while Advisor remains in active service",
+        "required": true,
+        "helpText": "Specify single-trigger acceleration, double-trigger acceleration (Change of Control plus termination without Cause), or no acceleration."
+      },
+      {
+        "key": "expense_reimbursement",
+        "label": "Expense Reimbursement Policy",
+        "placeholder": "Pre-approved reasonable travel and out-of-pocket expenses reimbursed within 30 days of itemized receipt submission",
+        "required": true,
+        "helpText": "Rules governing reimbursement of advisor expenses."
+      },
+      {
+        "key": "company_signatory_name",
+        "label": "Company Signatory Name & Title",
+        "placeholder": "Marcus Vance, Chief Executive Officer",
+        "required": true,
+        "helpText": "Authorized Company officer executing this Agreement."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Washington",
+        "required": true,
+        "helpText": "State whose laws govern this Advisor Agreement."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under Internal Revenue Code § 83(b), an advisor who receives restricted stock (or early-exercises an unvested stock option) must file a signed IRC § 83(b) election with the IRS within a strict, non-extendable 30 calendar days of the transfer date or risk ordinary income tax as each monthly tranche vests.",
+      "Stock options granted to U.S. advisors must have an exercise price at or above Fair Market Value on the Board approval date under IRC § 409A to avoid severe deferred-compensation tax penalties.",
+      "In states applying strict ABC independent contractor tests (such as California under Labor Code § 2775 / AB 5, Massachusetts, and New Jersey), genuine startup advisors should remain outside core operational day-to-day employee roles, set their own schedule, and avoid exclusive full-time engagement."
+    ],
+    "templateMarkdown": "# STARTUP ADVISOR AGREEMENT (EQUITY VESTING & IP)\n\n> **DRAFTING NOTICE (NOT LEGAL OR TAX ADVICE):** This clean-room Startup Advisor Agreement is provided for educational and drafting purposes only and does not constitute legal or tax advice. Equity grants require formal Board of Directors approval, compliance with IRC § 409A and federal/state securities exemptions (such as SEC Rule 701), and careful worker-classification review under **{{governing_state}}** law.\n\n## 1. Parties, Advisory Scope & Time Commitment\nThis **Startup Advisor Agreement** (this \"Agreement\") is entered into as of **{{effective_date}}** (the \"Effective Date\") by and between **{{company_name}}**, with its principal office at {{company_address}} (the \"Company\"), and **{{advisor_name}}**, with an address at {{advisor_address}} (the \"Advisor\").\n\n1. **Advisory Services:** During the Term, Advisor agrees to provide strategic, non-executive advisory services to the Company consisting of: **{{advisory_scope}}** (collectively, the \"Services\").\n2. **Expected Commitment:** Advisor shall make themselves reasonably available for **{{monthly_hours_commitment}}**, scheduled at mutually convenient times.\n3. **Term:** The term of this Agreement shall be **{{agreement_term}}** (the \"Term\"), unless earlier terminated in accordance with Section 9.\n4. **Publicity & Name Use:** During the Term, the Company may list Advisor's name, title, and brief biographical summary as an advisor on the Company's website and investor pitch materials, subject to Advisor's prior approval of the biographical text; Advisor may withdraw such permission upon termination.\n\n## 2. Equity Compensation, Vesting Schedule & Acceleration\nAs sole compensation for the Services (unless otherwise agreed in writing), the Company's management will recommend to the Company's Board of Directors (the \"Board\") that the Company grant Advisor the following equity award under the Company's Equity Incentive Plan (the \"Plan\"):\n\n- **Equity Grant:** {{equity_grant_details}}\n- **Vesting Schedule:** {{vesting_schedule}}\n- **Vesting Cliff:** {{vesting_cliff}}\n- **Change of Control Acceleration:** {{acceleration_terms}}\n\nAll equity grants are strictly conditioned upon: (a) formal approval by the Board; (b) determination of fair market value in compliance with Internal Revenue Code Section 409A (for options); (c) compliance with applicable federal and state securities laws (including Rule 701 or Regulation D); and (d) Advisor's execution of the Company's standard Equity Award Agreement and Plan documents. In the event of any conflict between this summary and the executed Equity Award Agreement, the Equity Award Agreement shall control. **Expenses:** {{expense_reimbursement}}.\n\n## 3. IRC § 83(b) Election & Tax Responsibility Notice\n**IMPORTANT TAX NOTICE (30-DAY DEADLINE):** If Advisor receives restricted stock subject to a vesting schedule or early-exercises unvested stock options, Advisor may be eligible to file an election under **IRC § 83(b) of the Internal Revenue Code of 1986, as amended**, with the Internal Revenue Service within **thirty (30) calendar days** after the date the shares are transferred to Advisor. **This 30-day statutory deadline is absolute and cannot be extended by the Company or the IRS.** Advisor acknowledges that:\n\n1. Advisor is solely responsible for consulting Advisor's own tax advisor and deciding whether to file a IRC § 83(b) election;\n2. The Company makes no tax representations and assumes no responsibility for filing any IRC § 83(b) election on Advisor's behalf; and\n3. Advisor is solely responsible for all federal, state, and local income, self-employment, and capital gains taxes arising from the Services or any equity award.\n\n## 4. Confidentiality & DTSA Whistleblower Immunity Notice\n1. **Confidential Information:** \"Confidential Information\" means all non-public technical, business, product, financial, customer, roadmap, and investor information disclosed by or on behalf of the Company to Advisor in any form. Advisor shall hold all Confidential Information in strict confidence, use it solely to perform the Services, and not disclose it to any third party without the Company's prior written consent. Confidentiality obligations exclude information that is or becomes publicly available through no breach by Advisor, was lawfully known to Advisor without restriction prior to disclosure, or is independently developed without reference to Confidential Information.\n2. **Defend Trade Secrets Act (DTSA) Notice — 18 U.S.C. § 1833(b):** Pursuant to the federal Defend Trade Secrets Act of 2016, Advisor is hereby notified that an individual shall not be held criminally or civilly liable under any federal or state trade secret law for the disclosure of a trade secret that is made: (a) in confidence to a federal, state, or local government official, either directly or indirectly, or to an attorney, solely for the purpose of reporting or investigating a suspected violation of law; or (b) in a complaint or other document filed in a lawsuit or other proceeding, if such filing is made under seal. Furthermore, an individual who files a lawsuit for retaliation for reporting a suspected violation of law may disclose the trade secret to their attorney and use the trade secret information in the court proceeding if the individual files any document containing the trade secret under seal and does not disclose the trade secret except pursuant to court order.\n\n## 5. Intellectual Property Assignment for Advisory Deliverables\n1. **Present Assignment:** Advisor hereby irrevocably assigns, transfers, and conveys to the Company all right, title, and interest worldwide in and to any inventions, concepts, software, documentation, designs, trade secrets, and other deliverables conceived, developed, or reduced to practice by Advisor specifically in the performance of the Services or using Company Confidential Information (collectively, \"Advisory Inventions\").\n2. **Exclusions & Pre-Existing IP:** Advisory Inventions expressly exclude: (a) any pre-existing intellectual property owned or controlled by Advisor prior to the Effective Date; (b) any inventions developed by Advisor entirely on Advisor's own time without using Company equipment, supplies, facilities, or Confidential Information that do not relate to the Services; and (c) any inventions protected from mandatory assignment by applicable state law (including, where applicable, California Labor Code § 2870 and equivalent statutes in other states).\n3. **Further Assurances & Moral Rights:** Advisor agrees to execute reasonable assignment documents at the Company's expense to perfect the Company's rights in Advisory Inventions and, to the extent permitted by law, waives any moral rights therein.\n\n## 6. Independent Contractor Status & ABC-Test Guardrails\nAdvisor is engaged strictly as an **independent contractor** and not as an employee, partner, joint venturer, or agent of the Company. To preserve lawful independent contractor status under federal law and applicable state worker-classification standards (including state \"ABC\" tests where applicable):\n\n1. **Autonomy & Control:** Advisor retains complete control over the manner, methods, schedule, and location of performing the Services and is not subject to day-to-day operational supervision or mandatory core business hours;\n2. **Non-Exclusivity:** Advisor is free to serve as an advisor, consultant, employee, or investor for other businesses, provided Advisor complies with Section 4 (Confidentiality) and avoids direct undisclosed conflicts of interest;\n3. **No Authority to Bind & No Benefits:** Advisor has no authority to enter into contracts, incur liabilities, or make binding commitments on behalf of the Company, and is not eligible for employee wages, overtime, health insurance, unemployment insurance, or workers' compensation benefits.\n\n## 7. No Conflict With Existing Obligations\nAdvisor represents that entering into this Agreement and performing the Services does not violate any employment agreement, university IP policy, consulting contract, or non-disclosure obligation owed to any third party. Advisor shall not disclose or use any third party's confidential information or trade secrets in performing the Services.\n\n## 8. Limitation of Liability\nExcept for breaches of Section 4 (Confidentiality), Section 5 (Intellectual Property), or willful misconduct, neither party shall be liable to the other for any indirect, incidental, consequential, or punitive damages arising out of this Agreement.\n\n## 9. Termination & Effect on Vesting\nEither party may terminate this Agreement at any time, with or without cause, upon ten (10) calendar days' advance written notice to the other party. Upon the effective date of termination: (a) all vesting of unvested equity shall immediately cease; (b) any vested shares or options shall remain governed by the Plan and Equity Award Agreement (including post-termination exercise windows); (c) Advisor shall promptly return or destroy all Company Confidential Information; and (d) Sections 3, 4, 5, 6, 8, 9, and 10 shall survive termination.\n\n## 10. Governing Law, Severability & Entire Agreement\n1. **Governing Law:** This Agreement shall be governed by and construed in accordance with the internal laws of the State of **{{governing_state}}**, without regard to conflict-of-laws principles.\n2. **Severability:** If any provision of this Agreement is held invalid or unenforceable, the remaining provisions shall continue in full force and effect.\n3. **Amendments & Waivers:** No modification or waiver of this Agreement is valid unless made in writing and signed by both parties.\n4. **Entire Agreement:** This Agreement, together with the Company's Plan and executed Equity Award Agreement, constitutes the entire agreement between the Company and Advisor regarding the subject matter hereof and supersedes all prior discussions and understandings.\n5. **Counterparts & Electronic Signatures:** This Agreement may be signed in counterparts and by electronic signature, each of which is deemed an original.\n\n## 11. Signatures\nIN WITNESS WHEREOF, the parties have executed this Startup Advisor Agreement as of **{{effective_date}}**.\n\n**COMPANY: {{company_name}}**\nSignature: ______________________________  Date: _______________\nName & Title: {{company_signatory_name}}\nAddress: {{company_address}}\n\n**ADVISOR: {{advisor_name}}**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{advisor_name}}\nAddress: {{advisor_address}}\n"
+  },
+  {
+    "id": "tpl-board-shareholder-consent",
+    "kind": "template",
+    "audience": "business",
+    "title": "Board / Shareholder Unanimous Written Consent",
+    "category": "contract",
+    "aliases": [
+      "Unanimous Written Consent of the Board of Directors",
+      "Action by Written Consent of Stockholders",
+      "Corporate Resolution Without a Meeting",
+      "DGCL 141(f) Board Consent",
+      "DGCL 228 Stockholder Written Consent"
+    ],
+    "summary": "Clean-room formal corporate Action by Unanimous Written Consent without a meeting for a Board of Directors or Stockholders/Shareholders. Features structured WHEREAS recitals, RESOLVED corporate action clauses, omnibus officer authorization, ratification of prior acts, electronic transmission and counterpart execution, statutory citations to DGCL §§ 141(f) and 228, and state-specific compliance notes for non-unanimous consent rules in New York, Texas, and California.",
+    "stateClauseHooks": [
+      "governing_law"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for a corporate Board or Shareholder Written Consent. File the fully signed consent (including all counterparts and electronic transmission confirmations) permanently in the Company's official corporate minute book.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Consent Effective Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date on which the written consent becomes effective (for Board consents, effective when the last director executes unless a later date is stated)."
+      },
+      {
+        "key": "company_name",
+        "label": "Corporation Legal Name",
+        "placeholder": "Apex Quantum Technologies, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the corporation taking action."
+      },
+      {
+        "key": "incorporation_state",
+        "label": "State of Incorporation",
+        "placeholder": "Delaware",
+        "required": true,
+        "helpText": "State under whose corporate statute the corporation is organized."
+      },
+      {
+        "key": "consenting_body",
+        "label": "Consenting Corporate Body",
+        "placeholder": "Board of Directors (or: Stockholders / Shareholders)",
+        "required": true,
+        "helpText": "Specify whether this action is taken by the Board of Directors or by the Stockholders/Shareholders."
+      },
+      {
+        "key": "statutory_authority",
+        "label": "Applicable Corporate Statute Citation",
+        "placeholder": "Section 141(f) of the Delaware General Corporation Law (DGCL) (or DGCL § 228 for Stockholder Consent)",
+        "required": true,
+        "helpText": "Cite the governing corporate statute authorizing action by written consent without a meeting."
+      },
+      {
+        "key": "action_purpose_recitals",
+        "label": "Background & Purpose Recitals (WHEREAS Context)",
+        "placeholder": "the Company desires to authorize a seed SAFE financing of up to $1,000,000, approve the Company's 2026 Equity Incentive Plan, and appoint initial corporate officers",
+        "required": true,
+        "helpText": "Factual background explaining why the Board or Stockholders are adopting these resolutions."
+      },
+      {
+        "key": "primary_resolution_text",
+        "label": "Primary Resolution(s)",
+        "placeholder": "that the Company is hereby authorized to issue and sell Post-Money SAFEs in an aggregate purchase amount not to exceed $1,000,000.00 on substantially the terms presented to the Board, and that the form of SAFE presented is hereby approved",
+        "required": true,
+        "helpText": "Substantive corporate action being approved (phrase so it follows 'RESOLVED, ...')."
+      },
+      {
+        "key": "additional_resolutions",
+        "label": "Additional / Ancillary Resolutions",
+        "placeholder": "that the Company's 2026 Equity Incentive Plan reserving 1,500,000 shares of Common Stock is hereby adopted and recommended to the Stockholders for approval; and that the Secretary is directed to file SEC Form D as required",
+        "required": true,
+        "helpText": "Any secondary approvals (enter 'that no additional resolutions are adopted hereunder' if only one resolution is needed)."
+      },
+      {
+        "key": "authorized_officers",
+        "label": "Authorized Officers for Omnibus Execution",
+        "placeholder": "the Chief Executive Officer, President, Chief Financial Officer, and Secretary of the Company (each, an 'Authorized Officer')",
+        "required": true,
+        "helpText": "Corporate officers empowered to sign instruments, make filings, and carry out the resolutions."
+      },
+      {
+        "key": "signer_one_name",
+        "label": "Signatory 1 Name & Capacity",
+        "placeholder": "Elena Rostova, Director (or Stockholder — 5,000,000 shares of Common Stock)",
+        "required": true,
+        "helpText": "Full legal name and director/stockholder capacity of the first consenting signer."
+      },
+      {
+        "key": "signer_two_name",
+        "label": "Signatory 2 Name & Capacity",
+        "placeholder": "David Chen, Director (or Stockholder — 5,000,000 shares of Common Stock)",
+        "required": true,
+        "helpText": "Full legal name and capacity of the second consenting signer (or enter 'N/A — Sole Director / Sole Stockholder' if only one signer)."
+      },
+      {
+        "key": "signer_three_name",
+        "label": "Signatory 3 Name & Capacity",
+        "placeholder": "N/A (or additional Director / Stockholder name and share count)",
+        "required": true,
+        "helpText": "Full legal name and capacity of a third signer, or 'N/A' if fewer than three."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Delaware",
+        "required": true,
+        "helpText": "State whose corporate law governs the internal affairs of the corporation (must match the State of Incorporation)."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under Delaware General Corporation Law (DGCL) § 141(f), Board action by written consent without a meeting MUST be unanimous by all directors then in office; under DGCL § 228, Stockholder written consent may be taken by holders of the minimum voting power required at a meeting unless the Certificate of Incorporation restricts it, and prompt notice must be sent to non-consenting stockholders.",
+      "State rules on non-unanimous shareholder written consent vary sharply: New York Business Corporation Law (NY BCL) § 615 requires unanimous shareholder consent UNLESS the Certificate of Incorporation expressly permits less-than-unanimous consent; Texas Business Organizations Code (TX TBOC) § 6.202 similarly requires unanimous consent unless expressly authorized in the Certificate of Formation.",
+      "California Corporations Code § 603 permits shareholder action by written consent of the minimum required shares (unless restricted by the Articles), but imposes special advance-notice and election-of-directors unanimity rules (unanimous consent is generally required to elect directors by written consent, with narrow vacancy exceptions)."
+    ],
+    "templateMarkdown": "# ACTION BY UNANIMOUS WRITTEN CONSENT OF THE {{consenting_body}} OF {{company_name}}\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This clean-room corporate Written Consent template is provided for educational and governance-drafting purposes only and does not constitute legal advice. Verify your corporation's Certificate/Articles of Incorporation, Bylaws, and the corporate statutes of **{{governing_state}}** before executing corporate resolutions without a meeting.\n\n## 1. Statutory Authority & Consenting Body\nThe undersigned, constituting all of the members of the **{{consenting_body}}** of **{{company_name}}**, a **{{incorporation_state}}** corporation (the \"Company\"), acting pursuant to **{{statutory_authority}}** and the Company's Certificate or Articles of Incorporation and Bylaws, hereby consent to, adopt, and approve the following recitals and resolutions by unanimous written consent in lieu of a formal meeting, effective as of **{{effective_date}}** (the \"Effective Date\").\n\n**State Statutory Compliance Note (Non-Unanimous Consent Rules):** Under **DGCL § 141(f)**, Board of Directors action without a meeting requires unanimous consent of all sitting directors, whereas **DGCL § 228** permits stockholder action by majority (or required voting threshold) written consent unless prohibited by the charter, with prompt notice to non-consenting stockholders. Outside Delaware, non-unanimous shareholder written consent is strictly governed by charter and statute—for example, **New York Business Corporation Law § 615** and **Texas Business Organizations Code § 6.202** require unanimous shareholder consent unless the charter expressly authorizes non-unanimous consent, and **California Corporations Code § 603** imposes specific statutory notice rules and generally requires unanimous consent to elect directors. Executing this consent unanimously satisfies the baseline requirement across all jurisdictions.\n\n## 2. Recitals\n**WHEREAS**, {{action_purpose_recitals}}; and\n\n**WHEREAS**, the undersigned **{{consenting_body}}** have reviewed the relevant materials and determined that adopting the resolutions set forth below is advisable and in the best interests of the Company and its stockholders.\n\n## 3. Substantive Corporate Resolutions\n**NOW, THEREFORE, BE IT RESOLVED**, {{primary_resolution_text}}.\n\n**RESOLVED FURTHER**, {{additional_resolutions}}.\n\n## 4. Omnibus Officer Authorization\n**RESOLVED FURTHER**, that {{authorized_officers}} are, and each of them acting individually is, hereby authorized, empowered, and directed, in the name and on behalf of the Company, to execute, deliver, file, and perform any and all agreements, certificates, instruments, government filings, and other documents, to pay all necessary fees and expenses, and to take all such further actions as such Authorized Officer deems necessary, advisable, or incidental to carry out the full intent and purposes of the foregoing resolutions, the execution of any such document or taking of any such action to be conclusive evidence of such approval.\n\n## 5. Ratification of Prior Acts\n**RESOLVED FURTHER**, that any and all lawful actions heretofore taken by any officer, director, or authorized representative of the Company in connection with or in furtherance of the transactions and matters contemplated by the foregoing resolutions are hereby ratified, confirmed, approved, and adopted in all respects as valid and binding acts of the Company.\n\n## 6. Counterparts, Electronic Transmission & Corporate Minute Book Filing\n**RESOLVED FURTHER**, that this Written Consent may be executed in one or more counterparts, each of which shall be deemed an original and all of which together shall constitute one single instrument. Delivery of an executed signature page by electronic transmission (including PDF via email or recognized electronic signature platform) shall be effective to the same extent as manual delivery of an original signed counterpart under **{{governing_state}}** corporate law. The Secretary of the Company is hereby directed to file this Written Consent, together with all executed counterparts and electronic transmission records, in the official corporate minute book of the Company.\n\n## 7. Governing Law, Severability & Entire Consent\n1. **Governing Law:** This Written Consent and the internal corporate actions approved herein shall be governed by the corporate laws of the State of **{{governing_state}}**.\n2. **Severability:** If any resolution or clause contained herein is determined to be invalid or unenforceable, all remaining resolutions and clauses shall remain in full force and effect.\n3. **Entire Agreement & Scope:** This Written Consent sets forth the entire action of the **{{consenting_body}}** with respect to the specific matters resolved herein as of {{effective_date}} and supersedes any prior informal discussions on these specific resolutions, without limiting other duly adopted corporate resolutions in the Company's minute book.\n\n## 8. Execution & Signatures\nIN WITNESS WHEREOF, the undersigned have executed this Unanimous Written Consent of the **{{consenting_body}}** of **{{company_name}}** as of **{{effective_date}}**.\n\n**Signatory 1:**\nSignature: ______________________________  Date: _______________\nName & Capacity: {{signer_one_name}}\n\n**Signatory 2:**\nSignature: ______________________________  Date: _______________\nName & Capacity: {{signer_two_name}}\n\n**Signatory 3:**\nSignature: ______________________________  Date: _______________\nName & Capacity: {{signer_three_name}}\n"
+  },
+  {
+    "id": "tpl-equity-interest-purchase",
+    "kind": "template",
+    "audience": "business",
+    "title": "Stock / LLC Membership Interest Purchase & Transfer Agreement",
+    "category": "contract",
+    "aliases": [
+      "Secondary Stock Purchase Agreement",
+      "LLC Membership Interest Transfer Agreement",
+      "Equity Purchase and Assignment Agreement",
+      "Private Share Transfer Contract",
+      "Member Buyout Purchase Agreement"
+    ],
+    "summary": "Clean-room private secondary Purchase and Transfer Agreement for corporate shares or LLC membership units. Covers purchase price, payment and closing deliverables, Seller title and no-lien representations, Buyer restricted-securities and Accredited Investor representations, Right of First Refusal (ROFR) and transfer-restriction waiver recitals, a Spousal Consent signature block for the nine U.S. community-property states, and an integrated Assignment Separate from Certificate.",
+    "stateClauseHooks": [
+      "governing_law",
+      "community_property",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is generally not required for private stock or LLC membership interest transfers unless specified in the Company's Operating Agreement or Bylaws. However, a signed Spousal Consent is strongly recommended whenever the Seller is married and resides in any of the nine U.S. community-property states (AZ, CA, ID, LA, NV, NM, TX, WA, WI).",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Execution Date",
+        "placeholder": "May 15, 2026",
+        "required": true,
+        "helpText": "Date the Purchase & Transfer Agreement is signed."
+      },
+      {
+        "key": "closing_date",
+        "label": "Closing Date",
+        "placeholder": "May 22, 2026",
+        "required": true,
+        "helpText": "Date on which payment is wired and legal title to the equity transfers."
+      },
+      {
+        "key": "seller_name",
+        "label": "Seller Full Legal Name",
+        "placeholder": "Jordan Alvarez",
+        "required": true,
+        "helpText": "Full legal name of the current stockholder or LLC member selling the equity."
+      },
+      {
+        "key": "seller_address",
+        "label": "Seller Notice Address",
+        "placeholder": "905 Congress Avenue, Apt 12B, Austin, TX 78701",
+        "required": true,
+        "helpText": "Official notice address for the Seller."
+      },
+      {
+        "key": "buyer_name",
+        "label": "Buyer Full Legal Name",
+        "placeholder": "Cascade Growth Holdings, LLC",
+        "required": true,
+        "helpText": "Full legal name of the individual or entity purchasing the equity."
+      },
+      {
+        "key": "buyer_address",
+        "label": "Buyer Notice Address",
+        "placeholder": "1500 Market Street, Suite 2200, Philadelphia, PA 19102",
+        "required": true,
+        "helpText": "Official notice address for the Buyer."
+      },
+      {
+        "key": "entity_name",
+        "label": "Company (Issuer) Legal Name",
+        "placeholder": "Redwood Logistics Systems, LLC",
+        "required": true,
+        "helpText": "Full legal name of the corporation or LLC whose equity is being transferred."
+      },
+      {
+        "key": "entity_type",
+        "label": "Entity Type & Formation State",
+        "placeholder": "Delaware limited liability company (or: Delaware corporation)",
+        "required": true,
+        "helpText": "Specify whether the Company is a corporation or LLC and its state of formation."
+      },
+      {
+        "key": "equity_description",
+        "label": "Transferred Shares or LLC Units Description",
+        "placeholder": "150,000 Class A Common Units (or: 150,000 shares of Common Stock, Certificate No. C-04)",
+        "required": true,
+        "helpText": "Exact class, series, unit/share count, and certificate number (if certificated) of the equity being sold."
+      },
+      {
+        "key": "ownership_percentage",
+        "label": "Approximate Ownership Percentage",
+        "placeholder": "15.0% of the issued and outstanding Membership Interests",
+        "required": true,
+        "helpText": "Approximate percentage ownership represented by the transferred equity."
+      },
+      {
+        "key": "purchase_price",
+        "label": "Total Purchase Price",
+        "placeholder": "$375,000.00",
+        "required": true,
+        "helpText": "Total consideration payable by Buyer to Seller for the Transferred Equity."
+      },
+      {
+        "key": "payment_terms",
+        "label": "Payment Method & Schedule",
+        "placeholder": "100% payable in immediately available funds by wire transfer to Seller's designated bank account at Closing",
+        "required": true,
+        "helpText": "How and when the Purchase Price will be paid (wire transfer, cashier's check, or installment note)."
+      },
+      {
+        "key": "governing_agreements_reference",
+        "label": "Company Governance Agreements & ROFR Reference",
+        "placeholder": "Amended and Restated Operating Agreement dated January 10, 2024 (including Section 8 Right of First Refusal and Manager Consent requirements)",
+        "required": true,
+        "helpText": "Identify the Company's Bylaws, Stockholders' Agreement, or LLC Operating Agreement governing transfers and ROFR."
+      },
+      {
+        "key": "spouse_name",
+        "label": "Seller's Spouse Legal Name (If Married)",
+        "placeholder": "Taylor Alvarez (or 'N/A — Unmarried / Entity Seller')",
+        "required": true,
+        "helpText": "Full legal name of Seller's spouse for the Spousal Consent block (critical in the 9 community-property states)."
+      },
+      {
+        "key": "company_acknowledgment_signatory",
+        "label": "Company Acknowledgment Signatory Name & Title",
+        "placeholder": "Casey Morgan, Managing Member (or Corporate Secretary)",
+        "required": true,
+        "helpText": "Authorized officer or manager acknowledging the transfer and ROFR waiver on behalf of the Company."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Delaware",
+        "required": true,
+        "helpText": "State whose laws govern this Purchase & Transfer Agreement."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Private resales of corporate stock or LLC membership interests must comply with a valid federal securities resale exemption (such as Section 4(a)(1-1/2) or Section 4(a)(7) of the Securities Act of 1933) and applicable state Blue Sky laws; transfer agents and companies typically require investment representations and restricted legends.",
+      "Under most corporate Bylaws, Stockholders' Agreements, and LLC Operating Agreements, any transfer made without complying with Right of First Refusal (ROFR), Co-Sale, and Board/Manager approval provisions is legally void ab initio; obtaining written Company acknowledgment and ROFR waiver before Closing is essential.",
+      "In the nine U.S. community-property states (Arizona, California, Idaho, Louisiana, Nevada, New Mexico, Texas, Washington, and Wisconsin), a married individual's equity interest may constitute community property requiring written Spousal Consent to convey clear, unencumbered title."
+    ],
+    "templateMarkdown": "# STOCK / LLC MEMBERSHIP INTEREST PURCHASE & TRANSFER AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL OR TAX ADVICE):** This clean-room Equity Purchase & Transfer Agreement is provided for educational and drafting purposes only and does not constitute legal, tax, or securities advice. Private secondary transfers of stock or LLC membership interests trigger securities-law resale rules, corporate/LLC transfer restrictions, tax reporting (including partnership IRC § 754 / K-1 allocations for LLCs), and spousal property rights. Consult qualified counsel in **{{governing_state}}** before closing.\n\n**RESTRICTED SECURITIES NOTICE:** THE EQUITY INTERESTS TRANSFERRED HEREUNDER HAVE NOT BEEN REGISTERED UNDER THE SECURITIES ACT OF 1933, AS AMENDED (THE \"SECURITIES ACT\"), OR ANY STATE SECURITIES LAWS, AND REMAIN SUBJECT TO TRANSFER RESTRICTIONS UNDER APPLICABLE SECURITIES LAWS AND THE COMPANY'S GOVERNING DOCUMENTS.\n\n## 1. Parties & Recitals\nThis **Stock / LLC Membership Interest Purchase & Transfer Agreement** (this \"Agreement\") is entered into as of **{{effective_date}}** by and between **{{seller_name}}**, with an address at {{seller_address}} (\"Seller\"), and **{{buyer_name}}**, with an address at {{buyer_address}} (\"Buyer\").\n\n**WHEREAS**, Seller is the sole legal and beneficial owner of **{{equity_description}}** (representing approximately **{{ownership_percentage}}**) of **{{entity_name}}**, a **{{entity_type}}** (the \"Company\"), together with all associated economic, voting, capital-account, and governance rights appurtenant thereto (collectively, the \"Transferred Equity\");\n\n**WHEREAS**, transfers of equity in the Company are subject to **{{governing_agreements_reference}}** (the \"Company Governance Agreements\"); and\n\n**WHEREAS**, Seller desires to sell, assign, and transfer the Transferred Equity to Buyer, and Buyer desires to purchase and acquire the Transferred Equity from Seller, on the terms set forth herein.\n\n## 2. Purchase, Sale & Purchase Price\nSubject to the terms and conditions of this Agreement, at the Closing on **{{closing_date}}** (the \"Closing Date\"), Seller hereby sells, assigns, transfers, and delivers to Buyer, and Buyer hereby purchases and accepts from Seller, all of Seller's right, title, and interest in and to the **Transferred Equity ({{equity_description}})**, free and clear of all liens, security interests, pledges, and encumbrances (other than transfer restrictions under the Company Governance Agreements and applicable securities laws).\n\nIn full consideration for the Transferred Equity, Buyer shall pay Seller the aggregate purchase price of **{{purchase_price}}** (the \"Purchase Price\"), payable as follows: **{{payment_terms}}**.\n\n## 3. Closing & Closing Deliverables\nThe consummation of the purchase and transfer (the \"Closing\") shall occur remotely via electronic exchange of signatures and funds on **{{closing_date}}**, or such other date as Seller and Buyer mutually agree in writing. At or prior to the Closing:\n\n1. **Seller Deliverables:** Seller shall deliver to Buyer (with copies to the Company): (a) this executed Agreement; (b) the executed **Assignment Separate from Certificate** attached as Section 11 (and any original physical stock or unit certificate, if certificated); (c) the executed **Spousal Consent** in Section 10 if Seller is a married individual; and (d) an IRS Form W-9 (or applicable Form W-8) and any tax forms reasonably requested by Buyer or the Company.\n2. **Buyer Deliverables:** Buyer shall deliver: (a) payment of the Purchase Price ({{purchase_price}}) in accordance with Section 2; (b) this executed Agreement; and (c) an executed Joinder Agreement agreeing to be bound by the Company Governance Agreements as a stockholder or substituted member.\n3. **Company Deliverables:** The Company shall confirm waiver or satisfaction of all transfer restrictions under Section 4 and update its official capitalization table, stock ledger, or LLC Schedule of Members to record Buyer as the holder of the Transferred Equity.\n\n## 4. ROFR & Transfer-Restriction Waiver Recital\nSeller and Buyer acknowledge that the transfer of the Transferred Equity is conditioned upon full compliance with, or express written waiver of, all Rights of First Refusal (\"ROFR\"), co-sale rights, and Board of Directors, Manager, or Member consent requirements contained in **{{governing_agreements_reference}}**. By executing the Company Acknowledgment in Section 9, the Company confirms that all applicable ROFR periods have expired or been duly waived in writing, that all required corporate or LLC approvals have been obtained, and that upon receipt of Buyer's executed Joinder Agreement, Buyer shall be admitted and recorded as the lawful owner of the Transferred Equity.\n\n## 5. Seller Representations & Warranties\nSeller represents and warrants to Buyer as of {{effective_date}} and as of the Closing Date ({{closing_date}}) that:\n\n1. **Good Title & No Liens:** Seller is the sole record and beneficial owner of the Transferred Equity ({{equity_description}}) and holds good, valid, and marketable title thereto, free and clear of any mortgage, pledge, lien, community-property claim (except as waived by the Spousal Consent in Section 10), option, or encumbrance other than the Company Governance Agreements.\n2. **Authority & Enforceability:** Seller has full legal capacity, power, and authority to execute and perform this Agreement, and this Agreement constitutes a valid and binding obligation of Seller.\n3. **No Conflicts:** Subject to the ROFR waiver and Company acknowledgment in Section 4, Seller's execution and performance of this Agreement will not violate any judgment, law, or contract binding upon Seller.\n4. **Independent Valuation & Sophistication:** Seller has independently evaluated the value of the Transferred Equity and the Purchase Price ({{purchase_price}}), has had access to Company information, and is not relying on any representation by Buyer regarding the Company's future value or prospects.\n\n## 6. Buyer Representations & Warranties\nBuyer represents and warrants to Seller and the Company as of {{effective_date}} and as of the Closing Date ({{closing_date}}) that:\n\n1. **Authority:** Buyer has full power and authority to execute, deliver, and perform this Agreement and pay the Purchase Price.\n2. **Accredited / Sophisticated Investor Status:** Buyer is an \"accredited investor\" within the meaning of Rule 501(a) of Regulation D under the Securities Act (or otherwise possesses sufficient financial and business sophistication to evaluate the merits and substantial risks of acquiring private, illiquid securities).\n3. **Investment Intent & Restricted Securities:** Buyer is acquiring the Transferred Equity solely for Buyer's own account for long-term investment and not with a view to any distribution in violation of the Securities Act or state Blue Sky laws. Buyer understands that the Transferred Equity is restricted, illiquid, and bears no public market.\n4. **Assumption of Governance Obligations:** Buyer has reviewed the Company Governance Agreements ({{governing_agreements_reference}}) and agrees to be bound thereby upon Closing.\n5. **No Reliance Outside Agreement:** Buyer has conducted its own independent due diligence regarding the Company and is not relying on any unwritten representations by Seller beyond Section 5.\n\n## 7. Governing Law, Jury Trial Waiver & Tax Matters\n1. **Governing Law:** This Agreement shall be governed by and construed in accordance with the internal substantive laws of the State of **{{governing_state}}**, without regard to conflict-of-laws principles.\n2. **WAIVER OF JURY TRIAL:** TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, SELLER AND BUYER EACH IRREVOCABLY WAIVE ANY RIGHT TO A TRIAL BY JURY IN ANY LEGAL ACTION OR PROCEEDING ARISING OUT OF OR RELATING TO THIS AGREEMENT OR THE TRANSFER OF THE TRANSFERRED EQUITY.\n3. **Taxes & Further Assurances:** Each party shall bear its own legal, accounting, and tax costs and shall execute such further instruments as are reasonably necessary to carry out this transfer. If the Company is an LLC taxed as a partnership, income, loss, and Schedule K-1 items shall be allocated between Seller and Buyer as of the Closing Date in accordance with the Operating Agreement and IRC § 706.\n\n## 8. Severability, Amendments & Entire Agreement\n1. **Severability:** If any provision of this Agreement is held invalid or unenforceable, the remaining provisions shall continue in full force and effect.\n2. **Amendments & Notices:** This Agreement may be amended only in a writing signed by Seller and Buyer. All notices shall be delivered in writing to the addresses stated in Section 1.\n3. **Entire Agreement:** This Agreement, together with the Assignment Separate from Certificate, Spousal Consent, and any required Joinder Agreement, constitutes the entire agreement between Seller and Buyer concerning the Transferred Equity and supersedes all prior negotiations and term sheets.\n4. **Counterparts & Electronic Execution:** This Agreement may be executed in counterparts and via electronic signature.\n\n## 9. Signatures & Company Acknowledgment\nIN WITNESS WHEREOF, Seller and Buyer have executed this Stock / LLC Membership Interest Purchase & Transfer Agreement as of **{{effective_date}}**.\n\n**SELLER: {{seller_name}}**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{seller_name}}\nAddress: {{seller_address}}\n\n**BUYER: {{buyer_name}}**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{buyer_name}}\nAddress: {{buyer_address}}\n\n**COMPANY ACKNOWLEDGMENT & ROFR WAIVER — {{entity_name}}**\nThe Company hereby acknowledges this Agreement, confirms that all applicable Right of First Refusal and transfer-approval conditions under {{governing_agreements_reference}} have been satisfied or waived, and agrees to record the transfer on the Company's books upon Closing and receipt of Buyer's Joinder.\nSignature: ______________________________  Date: _______________\nName & Title: {{company_acknowledgment_signatory}}\n\n## 10. Spousal Consent (Community-Property States Compliance)\n*(Required if Seller is a married individual residing in any of the nine U.S. community-property states: Arizona, California, Idaho, Louisiana, Nevada, New Mexico, Texas, Washington, or Wisconsin.)*\n\nI, **{{spouse_name}}**, spouse of **{{seller_name}}**, acknowledge that I have read the foregoing Stock / LLC Membership Interest Purchase & Transfer Agreement and understand its contents. I hereby consent to the sale, assignment, and transfer of the **Transferred Equity ({{equity_description}})** of **{{entity_name}}** for the Purchase Price of **{{purchase_price}}**, and I agree that any community-property or marital interest I may have in the Transferred Equity is irrevocably transferred and bound by this Agreement.\n\n**Spouse Signature:** ______________________________  Date: _______________\n**Printed Name:** {{spouse_name}}\n\n## 11. Assignment Separate from Certificate (Stock / Unit Transfer Power)\nFOR VALUE RECEIVED, **{{seller_name}}** hereby irrevocably sells, assigns, and transfers unto **{{buyer_name}}** all right, title, and interest in and to **{{equity_description}}** of **{{entity_name}}**, a **{{entity_type}}**, standing in Seller's name on the books of the Company, and hereby irrevocably constitutes and appoints the Corporate Secretary, Manager, or Transfer Agent of the Company as attorney-in-fact to transfer said shares or membership interests on the books of the Company with full power of substitution, effective as of **{{closing_date}}**.\n\n**Seller Signature:** ______________________________  Date: _______________\n**Printed Name:** {{seller_name}}\n"
+  }
+]
