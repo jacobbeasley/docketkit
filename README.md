@@ -1,24 +1,33 @@
 # DocketKit ⚖️
 
-**100% client-side, zero-backend BYOK legal analysis workspace, Bates-numbered Discovery Vault, 14-Tool Matter Suite, 51-Jurisdiction Contract Library (2,346 state-tailored contracts), Work Product Studio, and Browser MCP Search Client.**
+**A free, private, in-browser AI workspace for legal research, document discovery, and contract drafting — running 100% on your device with zero backend servers.**
 
 [![Launch DocketKit Live](https://img.shields.io/badge/Launch%20App-GitHub%20Pages-1e3a5f?style=for-the-badge&logo=github)](https://jacobbeasley.github.io/docketkit/)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue?style=for-the-badge)](LICENSE)
 
-👉 **Launch Live in Browser (Zero Install, Zero Backend):** **[https://jacobbeasley.github.io/docketkit/](https://jacobbeasley.github.io/docketkit/)**
+👉 **Try It Now in Your Browser (Zero Install, Zero Account):** **[https://jacobbeasley.github.io/docketkit/](https://jacobbeasley.github.io/docketkit/)**
+
+DocketKit is built for **educational and research purposes** — it is **not a lawyer** and never replaces licensed legal counsel. It is also a live demonstration that **a small local AI model, paired with the right grounded legal harness, can perform right in line with frontier cloud models** while keeping every document 100% private on your computer.
+
+### What You Can Do With DocketKit
+
+- **🤖 Private In-Browser Local AI Agent:** Chat, plan, and draft with an AI agent running locally in your browser (WebGPU) or via local Ollama — or plug in your own Gemini, Claude, OpenAI, or OpenRouter key. Switch between **Ask** (read-only Q&A), **Agent** (plans and executes multi-step tasks autonomously), and **Plan** (drafts a step-by-step plan for your approval first), with automatic before/after version history and 1-click revert on every AI document edit.
+- **📂 Legal Discovery & Matter Tools:** Drop in PDFs, Word `.docx` contracts, emails, or audio recordings to automatically Bates-number exhibits, transcribe audio, detect privilege/PII, extract side-by-side diligence tables, and surface cross-document contradictions — without a single file ever leaving your browser.
+- **📄 Contract Drafting & 51-State Templates:** Assemble **46 personal and business legal templates tailored to all 50 U.S. states + D.C. (2,346 state-specific contracts)** — from leases, wills, and prenups to NDAs, MSAs, and LLC Operating Agreements — with automatic state statutory alerts, visual redlines, and Microsoft Word `.docx` Track Changes export.
+- **📚 Built-In Legal Knowledge Base & Calculators:** Search **44 practice playbooks**, **51 U.S. state statutory directories**, **64 Federal Rules & statutes**, and **11 deterministic legal calculators** (exact holiday court deadlines, comparative fault math, contract risk scoring, and diversity jurisdiction) completely offline.
 
 <p align="center">
-  <img src="docs/demo.gif" alt="DocketKit live demo showing 51-State Contract Template Library, Statutory Compliance Alerts, and Matter Tool Suite" width="760" />
+  <img src="docs/demo.gif" alt="DocketKit live demo showing Workspace AI Agent, 51-State Contract Templates, and Legal Knowledge Base" width="760" />
 </p>
 
-> **DISCLAIMER (EDUCATIONAL & RESEARCH USE ONLY — NOT LEGAL ADVICE):**
-> DocketKit is an experimental open-source toolkit — **NOT a law firm, attorney, or substitute for licensed counsel**, and using it creates no attorney-client relationship or privilege. All AI outputs are unverified work product that must be independently Shepardized/KeyCited and reviewed by licensed counsel in the governing jurisdiction before relying on them or filing in court.
+> **IMPORTANT DISCLAIMER (EDUCATIONAL & RESEARCH USE ONLY — NOT LEGAL ADVICE):**
+> DocketKit is an experimental open-source software toolkit — **NOT a law firm, NOT an attorney, and NOT a substitute for licensed legal counsel.** Using DocketKit does not create an attorney-client relationship or attorney-client privilege. Every AI-generated draft, redline, or statutory summary is unverified work product that must be independently verified and reviewed by a licensed attorney in the governing jurisdiction before relying on it or filing in court.
 
 ---
 
-## Performance Benchmarks: Raw Model vs. DocketKit Harness
+## Performance: Small Local Models + Harness vs. Frontier Cloud Models
 
-Evaluated locally on Ollama (`qwen3.5:4b` & `qwen3.5:9b`, \$0.00 cloud spend) and compared side-by-side against cloud `gemini-4-hydrogen`. On lookup-mandatory legal questions (50-state 2023–2026 reforms, holiday court calendars, cross-state fault math, and federal rules traps), DocketKit lifts a tiny 4B model by **+73.3 percentage points** (`16.7% → 90.0%`). See the [full benchmark tables & side-by-side comparison](#benchmarks--model-comparison) below.
+Even a small local 4B or 9B model (running at **\$0.00 API cost**) performs on par with — and on grounded discovery/deadline tasks outperforms — a frontier cloud model (`gemini-4-hydrogen`) when equipped with DocketKit's statutory lookup, vault search, and deterministic calculators. On lookup-mandatory legal questions, the harness lifts a tiny 4B model by **+73.3 percentage points** (`16.7% → 90.0%`). See the [full benchmark tables & 4-column comparison](#benchmarks--model-comparison) below.
 
 ![Raw Model vs. DocketKit Harness Pass Rate Comparison](docs/charts/raw-vs-harness.svg)
 
