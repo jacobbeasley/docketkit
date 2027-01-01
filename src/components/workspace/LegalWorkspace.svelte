@@ -18,6 +18,7 @@
   } from '../../lib/utils/attachments';
   import MatterWorkbenchPanel from './MatterWorkbenchPanel.svelte';
   import MessageBubble from './MessageBubble.svelte';
+  import ProjectQuickModal from './ProjectQuickModal.svelte';
   import RiskAlertBanner from './RiskAlertBanner.svelte';
   import ScenarioStarters from './ScenarioStarters.svelte';
 
@@ -43,6 +44,19 @@
   let session = $derived(sessionsStore.activeSession);
   let activeProject = $derived(projectsStore.getProjectById(session.projectId) ?? projectsStore.activeProject);
   let projectDocs = $derived(activeProject ? (projectsStore.documentSummaries[activeProject.id] ?? []) : []);
+  let projectArtifacts = $derived(activeProject ? (projectsStore.artifactSummaries[activeProject.id] ?? []) : []);
+
+  // Quick Project Files / Settings modal right inside Legal Workspace
+  let quickModalTab = $state<'files' | 'settings' | null>(null);
+
+  function toggleThreadsSidebar() {
+    if (typeof window !== 'undefined' && window.innerWidth <= 1120) {
+      appState.mobileWorkbenchOpen = false;
+      appState.mobileThreadsOpen = !appState.mobileThreadsOpen;
+    } else {
+      appState.threadsDocked = !appState.threadsDocked;
+    }
+  }
 
   // Automatically pick up prompts launched from State Law Library or Templates!
   $effect(() => {
@@ -400,28 +414,95 @@
   }}
 />
 
-<!-- Mobile Toggle Bar -->
-<div class="mobile-bar no-print">
-  <button
-    type="button"
-    class="btn btn-sm"
-    onclick={() => {
-      appState.mobileWorkbenchOpen = false;
-      appState.mobileThreadsOpen = !appState.mobileThreadsOpen;
-    }}
-  >
-    📁 Matters &amp; Threads
-  </button>
-  <button
-    type="button"
-    class="btn btn-sm"
-    onclick={() => {
-      appState.mobileThreadsOpen = false;
-      appState.mobileWorkbenchOpen = !appState.mobileWorkbenchOpen;
-    }}
-  >
-    ⚖️ Workbench
-  </button>
+<!-- Workspace Top Bar: Left Threads Dock Toggle + Right Project Picker, Files, Contracts & Settings -->
+<div class="workspace-topbar card no-print">
+  <div class="topbar-left">
+    <button
+      type="button"
+      class={['btn btn-sm', appState.threadsDocked && 'btn-primary']}
+      onclick={toggleThreadsSidebar}
+      aria-pressed={appState.threadsDocked}
+      title={appState.threadsDocked ? 'Undock / hide Threads sidebar' : 'Dock / show Threads sidebar on left'}
+    >
+      ☰ Threads ({sessionsStore.sessions.length})
+    </button>
+    <button
+      type="button"
+      class="btn btn-sm"
+      onclick={() => sessionsStore.createSession(projectsStore.activeProject.id, true)}
+      title="Start a new conversation thread in this matter"
+    >
+      + New Thread
+    </button>
+    <button
+      type="button"
+      class="btn btn-sm mobile-wb-btn"
+      onclick={() => {
+        appState.mobileThreadsOpen = false;
+        appState.mobileWorkbenchOpen = !appState.mobileWorkbenchOpen;
+      }}
+    >
+      ⚖️ Workbench
+    </button>
+  </div>
+
+  <div class="topbar-right">
+    <label class="proj-picker-wrap">
+      <span class="proj-picker-label">Project:</span>
+      <select
+        class="field-select top-proj-sel"
+        aria-label="Select active legal project"
+        value={projectsStore.activeProjectId}
+        onchange={(e) => {
+          const nextId = (e.target as HTMLSelectElement).value;
+          projectsStore.selectProject(nextId);
+          sessionsStore.assignSessionProject(session.id, nextId);
+        }}
+      >
+        {#each projectsStore.projects as p}
+          <option value={p.id}>{p.name} ({p.jurisdictionStateCode || p.jurisdiction.slice(0, 14)})</option>
+        {/each}
+      </select>
+    </label>
+
+    <label
+      class="ctx-pill"
+      title="Toggle whether AI includes this project's Discovery Vault & matter facts (Ethical Wall)"
+    >
+      <input
+        type="checkbox"
+        checked={session.includeProjectContext}
+        onchange={() => sessionsStore.toggleIncludeProjectContext(session.id)}
+      />
+      <span>Context</span>
+    </label>
+
+    <button
+      type="button"
+      class="btn btn-sm"
+      onclick={() => (quickModalTab = 'files')}
+      title="Browse Matter Files, Discovery Vault exhibits, and Work Product drafts"
+    >
+      📁 Files ({projectDocs.length + projectArtifacts.length})
+    </button>
+    <button
+      type="button"
+      class="btn btn-sm"
+      onclick={() => appState.openTemplateOrClause()}
+      title="Browse 46 × 51-State Personal & Business Contract Templates"
+    >
+      📜 Contracts
+    </button>
+    <button
+      type="button"
+      class="btn btn-sm"
+      onclick={() => (quickModalTab = 'settings')}
+      aria-label="Open Project Settings"
+      title="Edit active Project / Matter settings"
+    >
+      ⚙️ Project
+    </button>
+  </div>
 </div>
 
 {#if appState.mobileThreadsOpen || appState.mobileWorkbenchOpen}
@@ -438,23 +519,32 @@
 
 <!-- svelte-ignore a11y_no_static_element_interactions -->
 <div
-  class={['workspace-grid', dragActive && 'drag-active']}
+  class={['workspace-grid', !appState.threadsDocked && 'threads-undocked', dragActive && 'drag-active']}
   ondragover={(e) => { e.preventDefault(); dragActive = true; }}
   ondragleave={(e) => { if (e.currentTarget === e.target) dragActive = false; }}
   ondrop={async (e) => { e.preventDefault(); dragActive = false; if (e.dataTransfer?.files?.length) await addFiles(e.dataTransfer.files); }}
 >
-  <!-- LEFT PANE: Active Project Switcher, Ethical Wall Toggle & Matter Threads -->
-  <aside class={['pane conversations-pane card no-print', appState.mobileThreadsOpen && 'mobile-open']}>
+  <!-- LEFT DOCKED SIDEBAR: Conversation Threads -->
+  <aside class={['pane conversations-pane card no-print', !appState.threadsDocked && 'desktop-undocked', appState.mobileThreadsOpen && 'mobile-open']}>
     <div class="pane-head">
-      <strong>Active Matter</strong>
+      <strong>Threads ({sessionsStore.sessions.length})</strong>
       <div class="pane-head-actions">
         <button type="button" class="btn btn-sm btn-primary" onclick={() => sessionsStore.createSession(projectsStore.activeProject.id, true)}>
-          + New Thread
+          + New
+        </button>
+        <button
+          type="button"
+          class="btn-close desktop-undock-btn"
+          aria-label="Undock Threads sidebar"
+          title="Undock / collapse Threads sidebar"
+          onclick={() => (appState.threadsDocked = false)}
+        >
+          «
         </button>
         <button
           type="button"
           class="btn-close mobile-close-btn"
-          aria-label="Close Matters & Threads drawer"
+          aria-label="Close Threads drawer"
           onclick={() => (appState.mobileThreadsOpen = false)}
         >
           ✕
@@ -462,46 +552,6 @@
       </div>
     </div>
 
-    <select
-      class="field-select proj-sel"
-      aria-label="Select active legal project"
-      value={projectsStore.activeProjectId}
-      onchange={(e) => {
-        const nextId = (e.target as HTMLSelectElement).value;
-        projectsStore.selectProject(nextId);
-        sessionsStore.assignSessionProject(session.id, nextId);
-      }}
-    >
-      {#each projectsStore.projects as p}
-        <option value={p.id}>{p.name} ({p.jurisdictionStateCode || p.jurisdiction.slice(0, 14)})</option>
-      {/each}
-    </select>
-
-    <label class="wall-toggle">
-      <input
-        type="checkbox"
-        checked={session.includeProjectContext}
-        onchange={() => sessionsStore.toggleIncludeProjectContext(session.id)}
-      />
-      <span>Include Project Context &amp; Vault</span>
-    </label>
-
-    {#if projectDocs.length > 0}
-      <div class="mini-vault">
-        <div class="mini-label">Vault Exhibits ({projectDocs.length})</div>
-        {#each projectDocs.slice(0, 4) as doc}
-          <button
-            type="button"
-            class="mini-doc-btn"
-            onclick={() => appState.openProjectVaultDoc(doc.id, 1)}
-          >
-            📄 {doc.name} <span class="bates-mini">{doc.batesStart}</span>
-          </button>
-        {/each}
-      </div>
-    {/if}
-
-    <div class="threads-head">Threads ({sessionsStore.sessions.length})</div>
     <div class="threads-list">
       {#each sessionsStore.sessions as s (s.id)}
         <div class={['thread-item', s.id === session.id && 'active']}>
@@ -687,19 +737,83 @@
   </aside>
 </div>
 
+{#if quickModalTab && activeProject}
+  <ProjectQuickModal
+    project={activeProject}
+    initialTab={quickModalTab}
+    onClose={() => (quickModalTab = null)}
+  />
+{/if}
+
 <style>
-  .mobile-bar {
-    display: none;
-    gap: 8px;
+  .workspace-topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 12px;
+    padding: 8px 12px;
     margin-bottom: 10px;
+  }
+
+  .topbar-left,
+  .topbar-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+  }
+
+  .proj-picker-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .proj-picker-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-muted);
+  }
+
+  .top-proj-sel {
+    font-size: 0.82rem;
+    min-height: 34px;
+    max-width: 260px;
+    padding: 4px 10px;
+  }
+
+  .ctx-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    padding: 4px 8px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-subtle);
+    cursor: pointer;
+  }
+
+  .mobile-wb-btn {
+    display: none;
   }
 
   .workspace-grid {
     display: grid;
-    grid-template-columns: 260px minmax(0, 1fr) 330px;
+    grid-template-columns: 250px minmax(0, 1fr) 330px;
     gap: 12px;
-    height: calc(100dvh - 134px);
-    min-height: 540px;
+    height: calc(100dvh - 190px);
+    min-height: 520px;
+  }
+
+  .workspace-grid.threads-undocked {
+    grid-template-columns: minmax(0, 1fr) 330px;
+  }
+
+  .conversations-pane.desktop-undocked {
+    display: none;
   }
 
   .workspace-grid.drag-active {
@@ -726,61 +840,6 @@
     align-items: center;
     gap: 6px;
     margin-bottom: 8px;
-  }
-
-  .proj-sel {
-    font-size: 0.82rem;
-    min-height: 36px;
-    margin-bottom: 8px;
-  }
-
-  .wall-toggle {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 0.78rem;
-    color: var(--text-secondary);
-    margin-bottom: 10px;
-    cursor: pointer;
-  }
-
-  .mini-vault {
-    padding: 8px;
-    border-radius: var(--radius-md);
-    background: var(--bg-subtle);
-    margin-bottom: 10px;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-
-  .mini-label,
-  .threads-head {
-    font-size: 0.72rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--text-muted);
-    margin-bottom: 4px;
-  }
-
-  .mini-doc-btn {
-    display: flex;
-    justify-content: space-between;
-    gap: 6px;
-    border: none;
-    background: var(--bg-surface);
-    padding: 5px 7px;
-    border-radius: 5px;
-    font-size: 0.75rem;
-    cursor: pointer;
-    text-align: left;
-  }
-
-  .bates-mini {
-    font-family: var(--font-mono);
-    font-size: 0.68rem;
-    color: var(--text-muted);
   }
 
   .threads-list {
@@ -952,8 +1011,16 @@
   }
 
   @media (max-width: 1120px) {
-    .mobile-bar {
-      display: flex;
+    .mobile-wb-btn {
+      display: inline-flex;
+    }
+
+    .desktop-undock-btn {
+      display: none;
+    }
+
+    .top-proj-sel {
+      max-width: 180px;
     }
 
     .mobile-close-btn {
@@ -975,9 +1042,10 @@
       cursor: pointer;
     }
 
-    .workspace-grid {
+    .workspace-grid,
+    .workspace-grid.threads-undocked {
       grid-template-columns: 1fr;
-      height: calc(100dvh - 185px);
+      height: calc(100dvh - 215px);
     }
 
     .conversations-pane,

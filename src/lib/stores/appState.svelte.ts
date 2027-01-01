@@ -36,12 +36,6 @@ function detectInitialTheme(): ThemeMode {
   if (saved?.mode === 'light' || saved?.mode === 'dark') {
     return saved.mode;
   }
-  if (
-    typeof window !== 'undefined' &&
-    window.matchMedia?.('(prefers-color-scheme: dark)').matches
-  ) {
-    return 'dark';
-  }
   return 'light';
 }
 
@@ -95,6 +89,7 @@ class AppStateStore {
   consentModalOpen = $state<boolean>(false);
   quickStartOpen = $state<boolean>(false);
   onboardingDismissed = $state<boolean>(loadOnboardingDismissed());
+  threadsDocked = $state<boolean>(true);
   mobileThreadsOpen = $state<boolean>(false);
   mobileWorkbenchOpen = $state<boolean>(false);
 
