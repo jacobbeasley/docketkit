@@ -84,12 +84,32 @@ export interface FederalRulesDataset {
   rules: FederalRuleEntry[];
 }
 
+export type TemplateAudience = 'personal' | 'business' | 'both';
+
+export type StateContractHook =
+  | 'governing_law'
+  | 'residential_lease'
+  | 'non_compete'
+  | 'worker_classification'
+  | 'auto_renewal'
+  | 'privacy_recording'
+  | 'community_property'
+  | 'estate_witness_notary'
+  | 'jury_waiver'
+  | 'settlement_1542'
+  | 'usury_promissory'
+  | 'consumer_udap';
+
 export interface LegalTemplateEntry {
   id: string;
   kind: 'template';
+  audience?: TemplateAudience;
   title: string;
   category:
     | 'contract'
+    | 'real_estate'
+    | 'personal_finance'
+    | 'family_estate'
     | 'litigation_brief'
     | 'discovery'
     | 'employment'
@@ -97,7 +117,15 @@ export interface LegalTemplateEntry {
     | 'compliance';
   aliases: string[];
   summary: string;
-  variables: Array<{ key: string; label: string; placeholder: string; required?: boolean }>;
+  stateClauseHooks?: StateContractHook[];
+  notarizationOrWitnessNote?: string;
+  variables: Array<{
+    key: string;
+    label: string;
+    placeholder: string;
+    required?: boolean;
+    helpText?: string;
+  }>;
   jurisdictionNotes: string[];
   templateMarkdown: string;
 }
@@ -233,6 +261,7 @@ export type LegalSkillId =
   | 'contract-review-and-redlining'
   | 'brief-and-motion-writing'
   | 'contract-and-template-drafting'
+  | 'contract-template-assembly-by-state'
   | 'deposition-and-discovery-requests'
   | 'legal-ethics-and-anti-hallucination-audit';
 

@@ -1,0 +1,718 @@
+[
+  {
+    "id": "tpl-personal-loan-agreement",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Personal Loan Agreement",
+    "category": "personal_finance",
+    "aliases": [
+      "Family Loan Agreement",
+      "Friend Loan Contract",
+      "Private Loan Agreement",
+      "Installment Loan Agreement"
+    ],
+    "summary": "A comprehensive written contract documenting a personal loan between a private lender and borrower, including principal amount, interest rate, installment repayment schedule, late fees, prepayment rights, and default acceleration. Designed to establish clear expectations, avoid IRS below-market gift-tax issues, and create an enforceable record.",
+    "stateClauseHooks": [
+      "governing_law",
+      "usury_promissory"
+    ],
+    "notarizationOrWitnessNote": "Notarization is generally not required for validity, but signing before a notary public or two disinterested witnesses helps authenticate signatures if enforcement is ever needed.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "January 15, 2026",
+        "required": true,
+        "helpText": "The date the Personal Loan Agreement is executed and becomes binding."
+      },
+      {
+        "key": "lender_name",
+        "label": "Lender Full Legal Name",
+        "placeholder": "Jordan A. Rivera",
+        "required": true,
+        "helpText": "Full legal name of the individual or entity lending the money."
+      },
+      {
+        "key": "lender_address",
+        "label": "Lender Mailing Address",
+        "placeholder": "412 Oakwood Lane, Austin, TX 78704",
+        "required": true,
+        "helpText": "Current street address for notices and payments to the Lender."
+      },
+      {
+        "key": "borrower_name",
+        "label": "Borrower Full Legal Name",
+        "placeholder": "Taylor M. Chen",
+        "required": true,
+        "helpText": "Full legal name of the individual receiving and repaying the loan."
+      },
+      {
+        "key": "borrower_address",
+        "label": "Borrower Mailing Address",
+        "placeholder": "889 Cedar Street, Apt 4B, Austin, TX 78701",
+        "required": true,
+        "helpText": "Current street address for legal notices to the Borrower."
+      },
+      {
+        "key": "principal_amount",
+        "label": "Principal Loan Amount",
+        "placeholder": "$10,000.00",
+        "required": true,
+        "helpText": "Total dollar amount borrowed before interest."
+      },
+      {
+        "key": "disbursement_date",
+        "label": "Disbursement Date",
+        "placeholder": "January 18, 2026",
+        "required": true,
+        "helpText": "Date on which the Lender will deliver the loan funds to the Borrower."
+      },
+      {
+        "key": "disbursement_method",
+        "label": "Disbursement Method",
+        "placeholder": "bank wire transfer or cashier's check",
+        "required": true,
+        "helpText": "How the loan funds will be transferred (e.g., ACH, wire, check)."
+      },
+      {
+        "key": "interest_rate",
+        "label": "Annual Interest Rate (%)",
+        "placeholder": "5.0%",
+        "required": true,
+        "helpText": "Annual simple interest rate; check state usury caps and IRS Applicable Federal Rates (AFR) for family loans."
+      },
+      {
+        "key": "repayment_schedule",
+        "label": "Repayment Schedule",
+        "placeholder": "24 equal monthly installments of $438.71 due on the 1st of each month",
+        "required": true,
+        "helpText": "Frequency, installment amount, and due date for each payment."
+      },
+      {
+        "key": "first_payment_date",
+        "label": "First Payment Due Date",
+        "placeholder": "March 1, 2026",
+        "required": true,
+        "helpText": "Calendar date when the first scheduled repayment is due."
+      },
+      {
+        "key": "maturity_date",
+        "label": "Final Maturity Date",
+        "placeholder": "February 1, 2028",
+        "required": true,
+        "helpText": "Final date by which all remaining principal and accrued interest must be paid in full."
+      },
+      {
+        "key": "payment_method",
+        "label": "Accepted Payment Method",
+        "placeholder": "ACH bank transfer, Zelle, or personal check",
+        "required": true,
+        "helpText": "Approved methods by which the Borrower will submit repayments."
+      },
+      {
+        "key": "grace_period_days",
+        "label": "Late Payment Grace Period (Days)",
+        "placeholder": "10",
+        "required": true,
+        "helpText": "Number of calendar days after a due date before a late fee is assessed."
+      },
+      {
+        "key": "late_fee_amount",
+        "label": "Late Fee Amount or Percentage",
+        "placeholder": "$25.00 or 5% of the overdue installment, whichever is less",
+        "required": true,
+        "helpText": "Late charge applied after the grace period expires; must comply with state statutory caps."
+      },
+      {
+        "key": "default_cure_days",
+        "label": "Default Cure Period (Days)",
+        "placeholder": "15",
+        "required": true,
+        "helpText": "Number of days the Borrower has to cure a missed payment or breach after written notice."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Texas",
+        "required": true,
+        "helpText": "U.S. state whose laws govern this agreement and determine usury limits."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Every U.S. state enforces civil and/or criminal usury statutes capping the maximum interest rate on private non-commercial loans (for example, California caps non-exempt personal loans at 10% per annum under Cal. Const. art. XV, § 1, while New York caps civil usury at 16% under N.Y. Gen. Oblig. Law § 5-501). Charging above the statutory limit can forfeit interest or the entire principal.",
+      "Under Internal Revenue Code § 7872, private or family loans exceeding $10,000 with 0% or below-market interest may trigger imputed interest income for the Lender and gift-tax reporting unless the rate meets or exceeds the IRS Applicable Federal Rate (AFR) for the month of origination.",
+      "Some states restrict late fee percentages, require statutory notice-to-cure periods before acceleration, or limit the recovery of unilateral attorney's fees (for example, California Civil Code § 1717 makes any one-sided attorney's fee clause automatically reciprocal)."
+    ],
+    "templateMarkdown": "# PERSONAL LOAN AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and informational purposes only and does not constitute legal, tax, or financial advice. Verify that the interest rate, late fees, and default remedies comply with applicable state usury and consumer lending laws, and consult a licensed attorney in {{governing_state}} before executing.\n\nThis Personal Loan Agreement (the \"**Agreement**\") is entered into as of **{{effective_date}}** (the \"**Effective Date**\"), by and between:\n\n- **Lender:** {{lender_name}}, residing at {{lender_address}} (\"**Lender**\"); and\n- **Borrower:** {{borrower_name}}, residing at {{borrower_address}} (\"**Borrower**\").\n\nLender and Borrower are collectively referred to as the \"**Parties**\" and individually as a \"**Party**.\"\n\n## 1. Loan Amount and Disbursement\n\nSubject to the terms and conditions of this Agreement, Lender agrees to lend to Borrower, and Borrower agrees to borrow from Lender, the principal sum of **{{principal_amount}}** (the \"**Principal**\"). Lender shall disburse the Principal to Borrower on or before **{{disbursement_date}}** via **{{disbursement_method}}**. Borrower's receipt of the disbursed funds constitutes conclusive evidence of Borrower's unconditional obligation to repay the Principal and accrued interest in accordance with this Agreement.\n\n## 2. Interest Rate and Calculation\n\nThe unpaid Principal balance shall accrue simple interest at the fixed annual rate of **{{interest_rate}}** per annum, calculated on the basis of a 365-day year and the actual number of days elapsed from the Disbursement Date until the Principal is paid in full. Notwithstanding any provision to the contrary in this Agreement, Lender does not intend to charge, and Borrower shall not be required to pay, interest in excess of the maximum lawful rate permitted under the usury laws of the State of {{governing_state}}. Any excess interest inadvertently collected shall be credited first to unpaid Principal and any remainder refunded to Borrower.\n\n## 3. Repayment Schedule and Application of Payments\n\nBorrower shall repay the Principal together with all accrued interest according to the following schedule: **{{repayment_schedule}}**, commencing on **{{first_payment_date}}**. All remaining unpaid Principal, accrued interest, and any lawful fees shall be due and payable in full on **{{maturity_date}}** (the \"**Maturity Date**\").\n\nAll payments shall be made in lawful currency of the United States via **{{payment_method}}** to Lender at {{lender_address}} or to such other account or address as Lender designates in writing. Unless otherwise required by applicable law, each payment shall be applied in the following order: (a) first, to any accrued and unpaid late fees or lawful collection costs; (b) second, to accrued and unpaid interest; and (c) third, to the reduction of unpaid Principal.\n\n## 4. Late Payments and Grace Period\n\nIf any scheduled payment is not received by Lender within **{{grace_period_days}}** calendar days after its due date, Borrower shall pay a late charge equal to **{{late_fee_amount}}** to compensate Lender for administrative inconvenience, provided such charge does not exceed the maximum permitted under {{governing_state}} law. Acceptance of a late payment or late fee does not waive Lender's rights with respect to any subsequent default.\n\n## 5. Right of Prepayment Without Penalty\n\nBorrower may prepay the Principal in whole or in part at any time prior to the Maturity Date without any prepayment fee, penalty, or premium. Any partial prepayment shall be applied first to accrued interest through the date of payment and then to reduce the outstanding Principal balance, and shall not postpone the due date or reduce the amount of any subsequent scheduled installment unless agreed in writing by both Parties.\n\n## 6. Events of Default and Acceleration\n\nEach of the following constitutes an \"**Event of Default**\" under this Agreement:\n\n1. Borrower fails to pay any installment of Principal, interest, or other sum when due and fails to cure such nonpayment within **{{default_cure_days}}** calendar days after receiving written notice of nonpayment from Lender;\n2. Borrower breaches any other material term of this Agreement and fails to cure such breach within **{{default_cure_days}}** calendar days after written notice from Lender;\n3. Borrower becomes insolvent, makes a general assignment for the benefit of creditors, or becomes the subject of a voluntary or involuntary bankruptcy or receivership proceeding that is not dismissed within sixty (60) days; or\n4. Borrower dies or is adjudicated legally incapacitated, in which event the unpaid balance shall become a valid claim against Borrower's estate.\n\nUpon the occurrence and continuation of an Event of Default beyond the applicable cure period, Lender may, by written notice to Borrower, declare the entire unpaid Principal balance, all accrued and unpaid interest, and all other lawful amounts due under this Agreement to be immediately due and payable in full (\"**Acceleration**\"), and may exercise any and all remedies available at law or in equity.\n\n## 7. Collection Costs and Attorney's Fees\n\nIf an Event of Default occurs and Lender initiates formal collection proceedings or litigation to enforce this Agreement, the prevailing Party in any such action shall be entitled to recover reasonable attorney's fees, court costs, and documented collection expenses from the non-prevailing Party, to the fullest extent permitted by the laws of {{governing_state}}.\n\n## 8. Representations, Waivers, and Notices\n\nBorrower represents that this loan is obtained for personal, family, or household purposes and that Borrower has full legal capacity to enter into this Agreement. No delay or omission by Lender in exercising any right or remedy under this Agreement shall operate as a waiver of that or any other right. All notices required under this Agreement shall be in writing and delivered personally, by certified mail (return receipt requested), or by nationally recognized overnight courier to the addresses set forth above, or to an updated address provided in writing.\n\n## 9. Governing Law, Severability, and Entire Agreement\n\nThis Agreement shall be governed by and construed in accordance with the laws of the State of **{{governing_state}}**, without regard to its conflict-of-laws principles. If any provision of this Agreement is held invalid or unenforceable by a court of competent jurisdiction, the remaining provisions shall continue in full force and effect. This Agreement constitutes the entire understanding between the Parties regarding the loan described in Section 1 and supersedes all prior oral or written negotiations. No amendment or modification shall be valid unless signed in writing by both Parties.\n\n## 10. Execution and Signatures\n\nIN WITNESS WHEREOF, the Parties have executed this Personal Loan Agreement as of the Effective Date written above.\n\n**LENDER:**\n\nSignature: ___________________________________  Date: ___________________\nPrinted Name: {{lender_name}}\n\n**BORROWER:**\n\nSignature: ___________________________________  Date: ___________________\nPrinted Name: {{borrower_name}}\n"
+  },
+  {
+    "id": "tpl-promissory-note",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Promissory Note (Secured / Unsecured)",
+    "category": "personal_finance",
+    "aliases": [
+      "IOU Note",
+      "Secured Promissory Note",
+      "Unsecured Promissory Note",
+      "Demand Note"
+    ],
+    "summary": "A standalone negotiable-style written promise by a Maker (borrower) to pay a fixed principal sum with interest to a Payee (lender) by a specified maturity date. Supports either unsecured status or a security interest in described collateral, with default, acceleration, and collection provisions.",
+    "stateClauseHooks": [
+      "governing_law",
+      "usury_promissory"
+    ],
+    "notarizationOrWitnessNote": "Notarization is optional for an unsecured note, but if the note is secured by real estate or titled personal property, state recording laws typically require notarization and a separate Deed of Trust, Mortgage, or UCC-1 Financing Statement to perfect the lien.",
+    "variables": [
+      {
+        "key": "execution_date",
+        "label": "Date of Execution",
+        "placeholder": "February 1, 2026",
+        "required": true,
+        "helpText": "The calendar date the Maker signs this Promissory Note."
+      },
+      {
+        "key": "execution_city_state",
+        "label": "City and State of Execution",
+        "placeholder": "Denver, Colorado",
+        "required": true,
+        "helpText": "The city and state where the Promissory Note is executed."
+      },
+      {
+        "key": "maker_name",
+        "label": "Maker (Borrower) Full Legal Name",
+        "placeholder": "Morgan E. Patel",
+        "required": true,
+        "helpText": "Full legal name of the person promising to pay the debt."
+      },
+      {
+        "key": "maker_address",
+        "label": "Maker Mailing Address",
+        "placeholder": "2040 Blake Street, Unit 305, Denver, CO 80205",
+        "required": true,
+        "helpText": "Street address of the Maker for formal notices."
+      },
+      {
+        "key": "payee_name",
+        "label": "Payee (Lender) Full Legal Name",
+        "placeholder": "Casey L. Morales",
+        "required": true,
+        "helpText": "Full legal name of the person or entity entitled to receive payment."
+      },
+      {
+        "key": "payee_address",
+        "label": "Payee Mailing Address",
+        "placeholder": "745 Sherman Street, Denver, CO 80203",
+        "required": true,
+        "helpText": "Street address where payments and notices to the Payee must be sent."
+      },
+      {
+        "key": "principal_amount",
+        "label": "Principal Sum",
+        "placeholder": "$15,000.00",
+        "required": true,
+        "helpText": "Face value of the debt promised under this Note."
+      },
+      {
+        "key": "interest_rate",
+        "label": "Annual Interest Rate (%)",
+        "placeholder": "6.0%",
+        "required": true,
+        "helpText": "Annual simple interest rate charged on the unpaid principal."
+      },
+      {
+        "key": "payment_terms",
+        "label": "Payment Structure",
+        "placeholder": "monthly installments of $456.33 beginning March 1, 2026, or a single lump sum of principal and accrued interest on the Maturity Date",
+        "required": true,
+        "helpText": "Specify installment payments or lump-sum balloon payment at maturity."
+      },
+      {
+        "key": "maturity_date",
+        "label": "Maturity Date",
+        "placeholder": "February 1, 2029",
+        "required": true,
+        "helpText": "Final date by which all remaining principal and interest must be paid in full."
+      },
+      {
+        "key": "security_status",
+        "label": "Security Status (Secured or Unsecured)",
+        "placeholder": "Secured",
+        "required": true,
+        "helpText": "Enter 'Secured' if collateral backs this Note, or 'Unsecured' if no collateral is pledged."
+      },
+      {
+        "key": "collateral_description",
+        "label": "Collateral Description (or 'None — Unsecured')",
+        "placeholder": "2022 Honda Civic EX, VIN 2HGFE2F59NH512345 (or enter 'None — Unsecured Note')",
+        "required": true,
+        "helpText": "Specific description (including serial number or VIN) of any pledged collateral, or state 'None — Unsecured Note'."
+      },
+      {
+        "key": "default_interest_rate",
+        "label": "Default Interest Rate (%)",
+        "placeholder": "10.0%",
+        "required": true,
+        "helpText": "Higher annual rate that applies to overdue balances after default, subject to state usury limits."
+      },
+      {
+        "key": "cure_period_days",
+        "label": "Default Cure Period (Days)",
+        "placeholder": "10",
+        "required": true,
+        "helpText": "Number of calendar days after written notice during which Maker may cure a payment default."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Colorado",
+        "required": true,
+        "helpText": "U.S. state whose laws govern enforcement and interpretation of this Note."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under UCC Article 9 (adopted in all 50 states), creating an enforceable security interest in personal property collateral generally requires a written security agreement describing the collateral, and perfection against third-party creditors typically requires filing a UCC-1 Financing Statement or recording a lien on a vehicle's certificate of title.",
+      "Florida requires documentary stamp tax ($0.35 per $100 of principal, capped at $2,450 for unsecured notes) to be paid on promissory notes executed or delivered in Florida under Fla. Stat. § 201.08; failure to pay the stamp tax can render the note unenforceable in Florida courts.",
+      "Confession-of-judgment ('cognovit') clauses in consumer or personal promissory notes are prohibited by the FTC Credit Practices Rule (16 C.F.R. § 444.2) and void under most state laws, so this template intentionally omits them."
+    ],
+    "templateMarkdown": "# PROMISSORY NOTE ({{security_status}})\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and informational purposes only and does not constitute legal or financial advice. Confirm that interest rates, default rates, documentary stamp taxes (if applicable), and collateral perfection rules comply with the laws of {{governing_state}} before signing.\n\n**Principal Amount:** {{principal_amount}}  \n**Date:** {{execution_date}}  \n**Place of Execution:** {{execution_city_state}}\n\n## 1. Promise to Pay\n\nFOR VALUE RECEIVED, **{{maker_name}}**, residing at {{maker_address}} (\"**Maker**\"), unconditionally promises to pay to the order of **{{payee_name}}**, residing at {{payee_address}} (\"**Payee**\"), the principal sum of **{{principal_amount}}** (the \"**Principal**\"), together with interest on the unpaid Principal balance from the date of this Promissory Note (this \"**Note**\") until paid in full, in accordance with the terms set forth below.\n\n## 2. Interest Rate and Usury Savings\n\nInterest shall accrue on the unpaid Principal balance at a fixed rate of **{{interest_rate}}** per annum, computed on a simple-interest basis using a 365-day year. Upon the occurrence of an Event of Default under Section 6 and expiration of any applicable cure period, the unpaid balance shall accrue default interest at the rate of **{{default_interest_rate}}** per annum, or the maximum rate permitted by the laws of {{governing_state}}, whichever is lower. Nothing in this Note shall require Maker to pay interest exceeding the maximum lawful rate under {{governing_state}} usury statutes, and any excess payment shall be applied to Principal or refunded.\n\n## 3. Payment Terms and Maturity Date\n\nMaker shall repay Principal and accrued interest as follows: **{{payment_terms}}**. All unpaid Principal, accrued interest, and any lawful charges remaining unpaid shall be due and payable in full on **{{maturity_date}}** (the \"**Maturity Date**\"). All payments shall be made in U.S. dollars to Payee at {{payee_address}} or such other location as Payee designates in writing. Payments shall be credited first to lawful collection costs, second to accrued interest, and third to Principal.\n\n## 4. Prepayment\n\nMaker reserves the right to prepay this Note in whole or in part at any time prior to the Maturity Date without penalty, fee, or premium. Partial prepayments shall reduce Principal after satisfying accrued interest to the date of payment and shall not excuse or defer subsequent scheduled payments unless Payee agrees in writing.\n\n## 5. Security and Collateral\n\nThis Note is designated as **{{security_status}}**. The collateral securing this Note, if any, is described as follows: **{{collateral_description}}**.\n\nIf this Note is designated as **Secured**, Maker hereby grants to Payee a continuing security interest in the collateral described above to secure the prompt payment and performance of all obligations under this Note. Maker agrees to execute any financing statements, title lien forms, or separate security instruments reasonably requested by Payee to perfect and maintain Payee's security interest under the Uniform Commercial Code or state motor vehicle titling laws. Maker shall keep any pledged collateral in good repair, adequately insured, and free of unauthorized transfers or senior liens until this Note is paid in full. If this Note is designated as **Unsecured**, no collateral is pledged and this Note is backed solely by Maker's personal promise to pay.\n\n## 6. Default and Acceleration\n\nAn \"**Event of Default**\" occurs if: (a) Maker fails to make any payment when due and fails to cure such nonpayment within **{{cure_period_days}}** calendar days after Payee delivers written notice of default; (b) Maker breaches any material covenant in Section 5 regarding collateral and fails to cure within **{{cure_period_days}}** calendar days after written notice; or (c) Maker initiates or becomes subject to a bankruptcy, insolvency, or receivership proceeding. Upon an Event of Default, Payee may declare the entire unpaid Principal and all accrued interest immediately due and payable, and if this Note is Secured, exercise all rights of a secured party under the Uniform Commercial Code of {{governing_state}}.\n\n## 7. Waivers and Collection Expenses\n\nTo the extent permitted by applicable law, Maker waives presentment for payment, demand, notice of dishonor, and protest. No failure or delay by Payee in enforcing any right under this Note shall constitute a waiver. If this Note is referred to an attorney for collection or enforcement following an Event of Default, Maker agrees to pay Payee's reasonable attorney's fees, court costs, and documented collection expenses to the extent permitted by {{governing_state}} law (and subject to any statutory reciprocity rules).\n\n## 8. Assignment, Governing Law, and Severability\n\nPayee may assign or transfer this Note upon written notice to Maker; Maker may not assign or delegate Maker's obligations without Payee's prior written consent. This Note shall be governed by and construed under the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws principles. If any provision of this Note is held unenforceable, the remainder of this Note shall remain valid and enforceable. Upon full payment of all sums due, Payee shall mark this Note \"PAID IN FULL\" and return the original to Maker.\n\n## 9. Execution\n\nIN WITNESS WHEREOF, Maker has executed and delivered this Promissory Note on **{{execution_date}}**.\n\n**MAKER:**\n\nSignature: ___________________________________  Date: ___________________\nPrinted Name: {{maker_name}}\n\n**ACKNOWLEDGED BY PAYEE (OPTIONAL):**\n\nSignature: ___________________________________  Date: ___________________\nPrinted Name: {{payee_name}}\n"
+  },
+  {
+    "id": "tpl-vehicle-bill-of-sale",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Motor Vehicle Bill of Sale",
+    "category": "personal_finance",
+    "aliases": [
+      "Car Bill of Sale",
+      "Auto Bill of Sale",
+      "Private Party Vehicle Sale Contract",
+      "DMV Bill of Sale"
+    ],
+    "summary": "A private-party motor vehicle bill of sale transferring ownership of a car, truck, or motorcycle from Seller to Buyer. Includes full vehicle identification details (year, make, model, VIN), a federal 49 U.S.C. § 32705 odometer disclosure statement, an 'As-Is' warranty disclaimer, and a Seller warranty of clear, lien-free title.",
+    "stateClauseHooks": [
+      "governing_law",
+      "consumer_udap"
+    ],
+    "notarizationOrWitnessNote": "Several states (including Louisiana, Montana, Nebraska, Ohio, Oklahoma, and West Virginia) require notarization on a vehicle bill of sale or title assignment for DMV registration; check your local DMV requirements before signing.",
+    "variables": [
+      {
+        "key": "sale_date",
+        "label": "Date of Sale",
+        "placeholder": "March 10, 2026",
+        "required": true,
+        "helpText": "The calendar date ownership and payment are exchanged."
+      },
+      {
+        "key": "seller_name",
+        "label": "Seller Full Legal Name",
+        "placeholder": "Devon K. Brooks",
+        "required": true,
+        "helpText": "Full legal name of the vehicle's titled owner(s) as shown on the certificate of title."
+      },
+      {
+        "key": "seller_address",
+        "label": "Seller Mailing Address",
+        "placeholder": "1520 Elm Street, Columbus, OH 43215",
+        "required": true,
+        "helpText": "Seller's current residential or mailing address."
+      },
+      {
+        "key": "buyer_name",
+        "label": "Buyer Full Legal Name",
+        "placeholder": "Riley S. Nguyen",
+        "required": true,
+        "helpText": "Full legal name of the individual purchasing the vehicle."
+      },
+      {
+        "key": "buyer_address",
+        "label": "Buyer Mailing Address",
+        "placeholder": "3104 Maple Avenue, Columbus, OH 43202",
+        "required": true,
+        "helpText": "Buyer's current residential or mailing address for title transfer."
+      },
+      {
+        "key": "vehicle_year",
+        "label": "Vehicle Model Year",
+        "placeholder": "2019",
+        "required": true,
+        "helpText": "Four-digit model year of the motor vehicle."
+      },
+      {
+        "key": "vehicle_make",
+        "label": "Vehicle Make",
+        "placeholder": "Toyota",
+        "required": true,
+        "helpText": "Manufacturer name (e.g., Toyota, Ford, Honda)."
+      },
+      {
+        "key": "vehicle_model",
+        "label": "Vehicle Model & Trim",
+        "placeholder": "RAV4 XLE AWD",
+        "required": true,
+        "helpText": "Model name and trim level of the vehicle."
+      },
+      {
+        "key": "vehicle_body_color",
+        "label": "Body Style and Exterior Color",
+        "placeholder": "4-Door SUV, Silver",
+        "required": true,
+        "helpText": "Body type (sedan, SUV, pickup, motorcycle) and primary exterior color."
+      },
+      {
+        "key": "vehicle_vin",
+        "label": "Vehicle Identification Number (VIN)",
+        "placeholder": "2T3P1RFV4KW012345",
+        "required": true,
+        "helpText": "Exact 17-character VIN verified against both the dashboard plate and certificate of title."
+      },
+      {
+        "key": "odometer_reading",
+        "label": "Exact Odometer Reading (Miles, No Tenths)",
+        "placeholder": "64,218",
+        "required": true,
+        "helpText": "Exact whole-mile reading displayed on the odometer at the time of transfer."
+      },
+      {
+        "key": "odometer_certification",
+        "label": "Odometer Accuracy Certification",
+        "placeholder": "reflects the actual mileage of the vehicle",
+        "required": true,
+        "helpText": "Enter one of: 'reflects the actual mileage of the vehicle', 'is in excess of its mechanical limits', or 'is NOT the actual mileage (WARNING - ODOMETER DISCREPANCY)'."
+      },
+      {
+        "key": "purchase_price",
+        "label": "Total Purchase Price",
+        "placeholder": "$18,500.00",
+        "required": true,
+        "helpText": "Full agreed purchase price paid for the vehicle."
+      },
+      {
+        "key": "payment_method",
+        "label": "Payment Method",
+        "placeholder": "cashier's check verified at Buyer's bank",
+        "required": true,
+        "helpText": "How the purchase price is paid (e.g., cash, cashier's check, bank wire)."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Ohio",
+        "required": true,
+        "helpText": "U.S. state where the sale takes place and whose DMV and commercial laws apply."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Federal law (49 U.S.C. § 32705 and 49 C.F.R. Part 580) mandates written odometer disclosure for motor vehicles less than 20 model years old (model year 2011 and newer); knowingly making a false odometer statement carries federal civil and criminal penalties.",
+      "Many states require a mandatory state-specific DMV form in addition to or in place of a general bill of sale, and some states (such as California under Cal. Veh. Code § 24007) require the Seller to provide a valid smog/emissions inspection certificate prior to a private-party sale.",
+      "An 'As-Is' clause disclaims implied warranties of merchantability and fitness under UCC § 2-316, but it does NOT shield a Seller from liability for intentional fraud, odometer tampering, or concealing a salvage/flood brand under state UDAP and motor vehicle statutes."
+    ],
+    "templateMarkdown": "# MOTOR VEHICLE BILL OF SALE\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and informational purposes only and does not constitute legal advice. Verify your state DMV's title-transfer, emissions/safety inspection, notarization, and release-of-liability filing requirements in {{governing_state}} prior to completing the transaction.\n\nThis Motor Vehicle Bill of Sale (this \"**Bill of Sale**\") is executed on **{{sale_date}}**, by and between:\n\n- **Seller:** {{seller_name}}, residing at {{seller_address}} (\"**Seller**\"); and\n- **Buyer:** {{buyer_name}}, residing at {{buyer_address}} (\"**Buyer**\").\n\n## 1. Sale and Transfer of Motor Vehicle\n\nIn consideration of the Purchase Price set forth in Section 3, Seller hereby sells, transfers, assigns, and conveys to Buyer all of Seller's right, title, and interest in and to the following described motor vehicle (the \"**Vehicle**\"), together with all keys, owner's manuals, and standard accessories currently accompanying the Vehicle:\n\n- **Year:** {{vehicle_year}}\n- **Make:** {{vehicle_make}}\n- **Model & Trim:** {{vehicle_model}}\n- **Body Style & Color:** {{vehicle_body_color}}\n- **Vehicle Identification Number (VIN):** {{vehicle_vin}}\n\n## 2. Federal Odometer Disclosure Statement (49 U.S.C. § 32705)\n\nFederal law (and state law, if applicable) requires that Seller state the mileage upon transfer of ownership. Failure to complete or providing a false statement may result in fines and/or imprisonment.\n\nSeller hereby certifies that the odometer of the Vehicle described in Section 1 now reads **{{odometer_reading}}** miles (no tenths), and to the best of Seller's knowledge the odometer reading **{{odometer_certification}}**. Buyer acknowledges receipt of this odometer disclosure statement and has verified the displayed reading on the Vehicle.\n\n## 3. Purchase Price and Payment\n\nBuyer agrees to pay Seller the total purchase price of **{{purchase_price}}** (the \"**Purchase Price**\") in full on **{{sale_date}}** via **{{payment_method}}**. Seller's signature on this Bill of Sale acknowledges receipt of the Purchase Price in full (subject to final bank clearance if paid by negotiable instrument). Buyer is solely responsible for all applicable state and local sales taxes, title transfer fees, registration fees, and inspection fees after transfer.\n\n## 4. Seller's Warranty of Clear Title and No Liens\n\nSeller represents and warrants to Buyer that: (a) Seller is the sole lawful owner of the Vehicle and holds full legal authority to sell and transfer it; (b) the Vehicle is sold free and clear of all security interests, loans, liens, tax levies, and encumbrances of any kind; (c) Seller has delivered or is simultaneously delivering the properly endorsed original Certificate of Title to Buyer; and (d) Seller will defend Buyer's title to the Vehicle against any lawful claims arising prior to the date of sale.\n\n## 5. \"AS-IS\" Condition and Disclaimer of Warranties\n\nEXCEPT FOR THE EXPRESS WARRANTY OF CLEAR TITLE IN SECTION 4 AND THE ODOMETER CERTIFICATION IN SECTION 2, THE VEHICLE IS SOLD STRICTLY **\"AS-IS, WHERE-IS, AND WITH ALL FAULTS.\"** SELLER MAKES NO EXPRESS OR IMPLIED WARRANTIES OF ANY KIND REGARDING THE MECHANICAL CONDITION, SAFETY, FITNESS FOR A PARTICULAR PURPOSE, OR MERCHANTABILITY OF THE VEHICLE, ALL OF WHICH ARE EXPRESSLY DISCLAIMED TO THE MAXIMUM EXTENT PERMITTED BY THE LAWS OF {{governing_state}}.\n\nBuyer acknowledges that Buyer has had a full and fair opportunity to inspect, test-drive, and obtain an independent mechanical inspection and vehicle history report for the Vehicle prior to purchase, and accepts the Vehicle in its present physical and mechanical condition.\n\n## 6. Risk of Loss, Insurance, and Post-Sale Liability\n\nUpon delivery of the Vehicle and execution of this Bill of Sale, all risk of loss, theft, or damage passes immediately to Buyer. Buyer shall obtain mandatory motor vehicle liability insurance before operating the Vehicle on public roadways and shall complete title transfer and registration within the statutory timeframe required by {{governing_state}}. Seller may submit a Notice of Transfer and Release of Liability to the state motor vehicle agency immediately after sale. Buyer agrees to indemnify and hold Seller harmless from any traffic citations, tolls, accidents, or liabilities arising from the operation or ownership of the Vehicle after delivery.\n\n## 7. Governing Law and Entire Agreement\n\nThis Bill of Sale shall be governed by and construed in accordance with the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws rules. This document, together with the endorsed Certificate of Title, represents the entire agreement between Seller and Buyer regarding the Vehicle and supersedes all prior oral statements or advertisements.\n\n## 8. Execution and Signatures\n\nIN WITNESS WHEREOF, Seller and Buyer have executed this Motor Vehicle Bill of Sale on **{{sale_date}}**, and each Party acknowledges receiving a signed copy.\n\n**SELLER:**\n\nSignature: ___________________________________  Date: ___________________\nPrinted Name: {{seller_name}}\n\n**BUYER:**\n\nSignature: ___________________________________  Date: ___________________\nPrinted Name: {{buyer_name}}\n"
+  },
+  {
+    "id": "tpl-general-bill-of-sale",
+    "kind": "template",
+    "audience": "personal",
+    "title": "General Personal Property Bill of Sale",
+    "category": "personal_finance",
+    "aliases": [
+      "Personal Property Bill of Sale",
+      "Equipment Bill of Sale",
+      "As-Is Bill of Sale",
+      "Sales Receipt Contract"
+    ],
+    "summary": "A versatile bill of sale transferring title of tangible personal property—such as furniture, electronics, tools, bicycles, or equipment—from a private Seller to a Buyer. Covers item description and serial numbers, purchase price, payment method, As-Is vs. express warranty selection, and clear title transfer.",
+    "stateClauseHooks": [
+      "governing_law",
+      "consumer_udap"
+    ],
+    "notarizationOrWitnessNote": "Notarization is generally unnecessary for ordinary personal property sales, though a witness or notary may be helpful for high-value items such as fine art, jewelry, or heavy machinery.",
+    "variables": [
+      {
+        "key": "sale_date",
+        "label": "Date of Sale",
+        "placeholder": "April 5, 2026",
+        "required": true,
+        "helpText": "The calendar date the sale and transfer of ownership take place."
+      },
+      {
+        "key": "seller_name",
+        "label": "Seller Full Legal Name",
+        "placeholder": "Avery R. Thompson",
+        "required": true,
+        "helpText": "Full legal name of the individual selling the personal property."
+      },
+      {
+        "key": "seller_address",
+        "label": "Seller Mailing Address",
+        "placeholder": "618 Pine Street, Seattle, WA 98101",
+        "required": true,
+        "helpText": "Seller's current mailing address."
+      },
+      {
+        "key": "buyer_name",
+        "label": "Buyer Full Legal Name",
+        "placeholder": "Samira H. Al-Mansoor",
+        "required": true,
+        "helpText": "Full legal name of the individual purchasing the property."
+      },
+      {
+        "key": "buyer_address",
+        "label": "Buyer Mailing Address",
+        "placeholder": "1922 Ballard Way NW, Seattle, WA 98107",
+        "required": true,
+        "helpText": "Buyer's current mailing address."
+      },
+      {
+        "key": "item_description",
+        "label": "Detailed Item Description",
+        "placeholder": "1x 2024 SawStop PCS175 1.75HP Professional Cabinet Table Saw with 36-inch T-Glide Fence and mobile base",
+        "required": true,
+        "helpText": "Clear description including brand, model, quantity, color, and included accessories."
+      },
+      {
+        "key": "serial_or_id_number",
+        "label": "Serial Number / Identifying Marks",
+        "placeholder": "SN-PCS-2024-088412 (or enter 'None')",
+        "required": true,
+        "helpText": "Manufacturer serial number, model ID, or unique markings; enter 'None' if unserialized."
+      },
+      {
+        "key": "purchase_price",
+        "label": "Total Purchase Price",
+        "placeholder": "$2,400.00",
+        "required": true,
+        "helpText": "Total price agreed upon for the personal property."
+      },
+      {
+        "key": "payment_method",
+        "label": "Payment Method",
+        "placeholder": "cash in hand",
+        "required": true,
+        "helpText": "Method of payment (e.g., cash, Zelle, cashier's check, Venmo)."
+      },
+      {
+        "key": "warranty_terms",
+        "label": "Warranty Selection (As-Is or Limited Express Warranty)",
+        "placeholder": "AS-IS, WHERE-IS, with all faults and no express or implied warranties",
+        "required": true,
+        "helpText": "Specify 'AS-IS, WHERE-IS, with all faults and no express or implied warranties' OR describe any limited express warranty agreed by Seller."
+      },
+      {
+        "key": "delivery_location",
+        "label": "Delivery / Pickup Location",
+        "placeholder": "Seller's residence at 618 Pine Street, Seattle, WA 98101",
+        "required": true,
+        "helpText": "Physical location where Buyer takes possession of the item."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Washington",
+        "required": true,
+        "helpText": "U.S. state whose commercial and contract laws govern this Bill of Sale."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under UCC § 2-201 (Statute of Frauds, adopted across U.S. states), contracts for the sale of goods priced at $500 or more generally require a signed writing to be enforceable in court.",
+      "Under UCC § 2-316, to effectively disclaim implied warranties of merchantability or fitness, 'AS-IS' or similar disclaimer language must be conspicuous (such as bold or all-caps text); however, a few states (e.g., Massachusetts, Maryland, Maine, and Kansas) restrict 'As-Is' disclaimers in consumer sales by commercial merchants.",
+      "Do not use a general personal property bill of sale for titled assets such as motor vehicles, watercraft, aircraft, firearms, or real estate, which are subject to specialized federal or state statutory transfer rules."
+    ],
+    "templateMarkdown": "# GENERAL PERSONAL PROPERTY BILL OF SALE\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and informational purposes only and does not constitute legal advice. It is intended for private-party sales of ordinary tangible personal property and should not be used for motor vehicles, real estate, firearms, or regulated assets. Consult a licensed attorney in {{governing_state}} if you have questions about your transaction.\n\nThis General Personal Property Bill of Sale (this \"**Bill of Sale**\") is entered into on **{{sale_date}}**, by and between:\n\n- **Seller:** {{seller_name}}, residing at {{seller_address}} (\"**Seller**\"); and\n- **Buyer:** {{buyer_name}}, residing at {{buyer_address}} (\"**Buyer**\").\n\n## 1. Description of Personal Property\n\nIn consideration of the Purchase Price specified in Section 2, Seller hereby sells, transfers, and conveys to Buyer all of Seller's right, title, and interest in and to the following tangible personal property (the \"**Property**\"): \n\n- **Item Description:** {{item_description}}\n- **Serial Number / Identifying Marks:** {{serial_or_id_number}}\n\n## 2. Purchase Price and Receipt of Payment\n\nBuyer agrees to pay Seller the total purchase price of **{{purchase_price}}** (the \"**Purchase Price**\") via **{{payment_method}}** on **{{sale_date}}**. By signing below, Seller acknowledges receipt of the Purchase Price in full (conditioned upon final settlement if paid by electronic transfer or check). Buyer shall be responsible for any applicable use taxes or transport costs.\n\n## 3. Transfer of Title and Warranty of Ownership\n\nSeller represents and warrants that: (a) Seller is the lawful owner of the Property and has full legal right and authority to sell it; (b) the Property is transferred free and clear of all liens, security interests, unpaid financing balances, and third-party claims; and (c) Seller will defend Buyer's ownership of the Property against lawful claims originating prior to the date of sale. Title to the Property passes to Buyer upon Seller's receipt of the Purchase Price and delivery of the Property.\n\n## 4. Condition of Property and Warranty Terms\n\nThe Property is sold under the following warranty terms: **{{warranty_terms}}**.\n\nUNLESS AN EXPRESS LIMITED WARRANTY IS SPECIFICALLY STATED ABOVE, THE PROPERTY IS SOLD **\"AS-IS, WHERE-IS, AND WITH ALL FAULTS,\"** AND SELLER EXPRESSLY DISCLAIMS ALL IMPLIED WARRANTIES, INCLUDING ANY IMPLIED WARRANTY OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE, TO THE FULLEST EXTENT PERMITTED UNDER {{governing_state}} LAW. Buyer acknowledges having inspected the Property prior to purchase and accepts it in its current condition.\n\n## 5. Delivery and Risk of Loss\n\nDelivery of the Property shall occur at **{{delivery_location}}** on **{{sale_date}}**. All risk of loss, damage, or destruction to the Property transfers to Buyer immediately upon Buyer taking physical possession of the Property. Buyer is solely responsible for safe loading, transport, installation, and subsequent use of the Property.\n\n## 6. Limitation of Liability and No Returns\n\nAll sales are final. Except for a breach of Seller's warranty of clear title in Section 3 or intentional misrepresentation, Seller shall not be liable for any indirect, incidental, or consequential damages arising from Buyer's possession or use of the Property, and Seller's total aggregate liability under this Bill of Sale shall not exceed the Purchase Price actually paid by Buyer.\n\n## 7. Governing Law and Entire Agreement\n\nThis Bill of Sale shall be governed by and interpreted under the laws of the State of **{{governing_state}}**, without regard to its conflict-of-laws provisions. This Bill of Sale constitutes the complete and exclusive agreement between the Parties concerning the sale of the Property and supersedes all prior oral or written discussions. Any modification must be in writing and signed by both Parties.\n\n## 8. Execution and Signatures\n\nIN WITNESS WHEREOF, Seller and Buyer have executed this General Personal Property Bill of Sale as of **{{sale_date}}**.\n\n**SELLER:**\n\nSignature: ___________________________________  Date: ___________________\nPrinted Name: {{seller_name}}\n\n**BUYER:**\n\nSignature: ___________________________________  Date: ___________________\nPrinted Name: {{buyer_name}}\n"
+  },
+  {
+    "id": "tpl-personal-guaranty",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Personal Guaranty Agreement",
+    "category": "personal_finance",
+    "aliases": [
+      "Personal Guarantee",
+      "Co-Signer Guaranty",
+      "Unconditional Guaranty",
+      "Surety Agreement"
+    ],
+    "summary": "A binding guaranty in which an individual Guarantor promises to pay or perform a Primary Debtor's financial obligations to a Creditor if the Primary Debtor defaults. Addresses absolute vs. capped liability, waivers of notice and surety defenses, subrogation deferral, and enforcement remedies.",
+    "stateClauseHooks": [
+      "governing_law",
+      "usury_promissory",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is strongly recommended to prevent future signature disputes and is required by some lenders or landlords when guaranteeing high-value leases or loans.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "May 1, 2026",
+        "required": true,
+        "helpText": "The calendar date the Personal Guaranty Agreement is signed."
+      },
+      {
+        "key": "guarantor_name",
+        "label": "Guarantor Full Legal Name",
+        "placeholder": "Patricia N. Gallagher",
+        "required": true,
+        "helpText": "Full legal name of the individual personally guaranteeing the debt."
+      },
+      {
+        "key": "guarantor_address",
+        "label": "Guarantor Mailing Address",
+        "placeholder": "904 Maplewood Drive, Chicago, IL 60614",
+        "required": true,
+        "helpText": "Guarantor's current residential address for legal notices."
+      },
+      {
+        "key": "creditor_name",
+        "label": "Creditor / Lender / Landlord Name",
+        "placeholder": "Lakeside Residential Holdings, LLC",
+        "required": true,
+        "helpText": "Full legal name of the person or business extending credit, a loan, or a lease."
+      },
+      {
+        "key": "creditor_address",
+        "label": "Creditor Mailing Address",
+        "placeholder": "200 N. Michigan Avenue, Suite 1200, Chicago, IL 60601",
+        "required": true,
+        "helpText": "Creditor's mailing address for notices and payments."
+      },
+      {
+        "key": "primary_debtor_name",
+        "label": "Primary Debtor Full Legal Name",
+        "placeholder": "Lucas J. Gallagher",
+        "required": true,
+        "helpText": "Full legal name of the borrower, tenant, or obligor whose obligation is being guaranteed."
+      },
+      {
+        "key": "underlying_obligation",
+        "label": "Description of Underlying Obligation",
+        "placeholder": "the Residential Lease Agreement dated May 1, 2026 for 1420 W. Fullerton Ave, Apt 2F, Chicago, IL (or Promissory Note dated May 1, 2026 in the principal amount of $25,000)",
+        "required": true,
+        "helpText": "Identify the specific contract, loan, or lease being guaranteed, including its date and subject matter."
+      },
+      {
+        "key": "guaranty_cap",
+        "label": "Maximum Liability Cap (or 'Unlimited')",
+        "placeholder": "$24,000.00 (or enter 'Unlimited — full amount of all Guaranteed Obligations')",
+        "required": true,
+        "helpText": "Enter a dollar cap on the Guarantor's liability or specify 'Unlimited — full amount of all Guaranteed Obligations'."
+      },
+      {
+        "key": "payment_demand_days",
+        "label": "Payment Deadline After Demand (Days)",
+        "placeholder": "10",
+        "required": true,
+        "helpText": "Number of calendar days Guarantor has to pay after receiving Creditor's written demand following a Debtor default."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Illinois",
+        "required": true,
+        "helpText": "U.S. state whose laws govern this Personal Guaranty Agreement."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under the Statute of Frauds in all 50 states, a promise to answer for the debt or default of another person is unenforceable unless it is in writing and signed by the Guarantor.",
+      "Pre-dispute jury trial waivers are unenforceable in California (Grafton Partners L.P. v. Superior Court) and Georgia, and require prominent, knowing, and voluntary execution in most other states.",
+      "In community-property states (such as Arizona, California, Texas, and Washington), a spousal signature may be required to bind marital community assets under a personal guaranty; furthermore, consumer credit co-signers may be entitled to the federal FTC Notice to Cosigner (16 C.F.R. § 444.3) when a commercial lender is involved."
+    ],
+    "templateMarkdown": "# PERSONAL GUARANTY AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and informational purposes only and does not constitute legal advice. Signing a personal guaranty exposes your personal assets to direct collection if the Primary Debtor defaults. Consult a licensed attorney in {{governing_state}} before executing this document.\n\nThis Personal Guaranty Agreement (this \"**Guaranty**\") is made and entered into as of **{{effective_date}}**, by **{{guarantor_name}}**, residing at {{guarantor_address}} (\"**Guarantor**\"), in favor of **{{creditor_name}}**, having an address at {{creditor_address}} (\"**Creditor**\").\n\n## 1. Recitals and Consideration\n\nCreditor has entered into, or is about to enter into, **{{underlying_obligation}}** (the \"**Underlying Agreement**\") with **{{primary_debtor_name}}** (\"**Primary Debtor**\"). As a material condition and inducement for Creditor to extend credit, lease property, or otherwise enter into the Underlying Agreement with Primary Debtor, Guarantor has agreed to execute and deliver this Guaranty. Guarantor acknowledges that Guarantor derives a direct or indirect benefit from Creditor's transaction with Primary Debtor, constituting legally sufficient consideration for this Guaranty.\n\n## 2. Guaranty of Payment and Liability Cap\n\nGuarantor hereby unconditionally and irrevocably guarantees to Creditor the punctual payment when due—whether at stated maturity, by acceleration, or otherwise—of all principal, rent, interest, fees, and other monetary sums owed by Primary Debtor to Creditor under the Underlying Agreement (collectively, the \"**Guaranteed Obligations**\").\n\nNotwithstanding the foregoing, Guarantor's maximum aggregate financial liability under this Guaranty is limited as follows: **{{guaranty_cap}}** (plus reasonable enforcement costs permitted under Section 7). This is a **guaranty of payment and not merely of collection**, meaning Creditor may demand payment directly from Guarantor upon Primary Debtor's default without first exhausting remedies against Primary Debtor or any collateral.\n\n## 3. Payment Upon Demand\n\nIf Primary Debtor fails to pay any Guaranteed Obligation when due (after expiration of any grace period in the Underlying Agreement), Guarantor shall pay the overdue amount in U.S. dollars within **{{payment_demand_days}}** calendar days after receiving written demand from Creditor at {{guarantor_address}}.\n\n## 4. Continuing Nature and Modifications\n\nThis Guaranty is a continuing guaranty and shall remain in full force and effect until all Guaranteed Obligations have been indefeasibly paid in full and the Underlying Agreement has terminated. Creditor may, without releasing or discharging Guarantor (except that Guarantor's liability shall not exceed any cap set forth in Section 2), grant extensions of time for payment, waive defaults, release or substitute collateral, or modify non-monetary terms of the Underlying Agreement; provided, however, that any written amendment increasing the principal sum or base payment rate beyond the original Underlying Agreement shall not increase Guarantor's liability without Guarantor's signed written consent.\n\n## 5. Waivers of Notice and Suretyship Defenses\n\nTo the fullest extent permitted by the laws of {{governing_state}}, Guarantor waives: (a) notice of acceptance of this Guaranty and notice of creation of the Guaranteed Obligations; (b) presentment, demand for payment (except the written demand required in Section 3), protest, and notice of dishonor; (c) any right to require Creditor to proceed first against Primary Debtor, join Primary Debtor in a lawsuit, or foreclose upon any security before enforcing this Guaranty; and (d) any suretyship defense arising from Creditor's delay or election of remedies, except defenses of actual payment, fraud, or statutory protections that cannot be waived under {{governing_state}} law.\n\n## 6. Subrogation and Reimbursement\n\nIf Guarantor makes any payment under this Guaranty, Guarantor shall be entitled to reimbursement from Primary Debtor; however, Guarantor hereby agrees not to exercise any right of subrogation, reimbursement, indemnity, or contribution against Primary Debtor until all Guaranteed Obligations owed to Creditor have been paid in full. If any payment received by Creditor from Primary Debtor is later avoided or recovered as a preferential transfer in bankruptcy, Guarantor's obligations under this Guaranty shall be reinstated with respect to that amount.\n\n## 7. Collection Costs, Attorney's Fees, and Jury Waiver\n\nIn any legal action to enforce this Guaranty, the prevailing Party shall be entitled to recover reasonable attorney's fees and court costs from the non-prevailing Party to the extent permitted by {{governing_state}} law.\n\nTO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW IN {{governing_state}}, GUARANTOR AND CREDITOR EACH KNOWINGLY, VOLUNTARILY, AND INTENTIONALLY WAIVE ANY RIGHT TO A TRIAL BY JURY IN ANY ACTION OR PROCEEDING ARISING OUT OF OR RELATING TO THIS GUARANTY. (If pre-dispute jury waivers are unenforceable under the law of {{governing_state}}, this jury waiver sentence shall be severed without affecting the remainder of this Guaranty.)\n\n## 8. Governing Law, Severability, and Entire Agreement\n\nThis Guaranty shall be governed by and construed under the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws principles. This Guaranty binds Guarantor and Guarantor's heirs, executors, and personal representatives, and inures to the benefit of Creditor and Creditor's successors and assigns. If any provision is held invalid, the remaining provisions shall remain enforceable. This Guaranty constitutes the entire agreement regarding Guarantor's obligations and may be amended only in writing signed by Guarantor and Creditor.\n\n## 9. Execution and Signatures\n\nIN WITNESS WHEREOF, Guarantor has executed this Personal Guaranty Agreement as of **{{effective_date}}**.\n\n**GUARANTOR:**\n\nSignature: ___________________________________  Date: ___________________\nPrinted Name: {{guarantor_name}}\n\n**ACCEPTED BY CREDITOR:**\n\nSignature: ___________________________________  Date: ___________________\nPrinted Name & Title: {{creditor_name}}\n"
+  },
+  {
+    "id": "tpl-release-liability-waiver",
+    "kind": "template",
+    "audience": "personal",
+    "title": "General Release of Liability & Activity Waiver",
+    "category": "personal_finance",
+    "aliases": [
+      "Liability Waiver",
+      "Hold Harmless Agreement",
+      "Activity Release Form",
+      "Assumption of Risk Waiver"
+    ],
+    "summary": "A release of liability, assumption-of-risk, and emergency medical consent waiver signed by an adult participant prior to engaging in a recreational, fitness, volunteer, or community event. Waives claims for ordinary negligence while explicitly carving out gross negligence, reckless conduct, and intentional harm.",
+    "stateClauseHooks": [
+      "governing_law",
+      "consumer_udap"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not typically required, but organizers should collect a clearly dated signature before the activity begins and retain signed copies for at least the duration of the state's personal-injury statute of limitations.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Date of Execution",
+        "placeholder": "June 14, 2026",
+        "required": true,
+        "helpText": "Date the participant signs this waiver prior to starting the activity."
+      },
+      {
+        "key": "participant_name",
+        "label": "Participant Full Legal Name",
+        "placeholder": "Alex D. Kowalski",
+        "required": true,
+        "helpText": "Full legal name of the adult individual participating in the activity."
+      },
+      {
+        "key": "participant_address",
+        "label": "Participant Mailing Address",
+        "placeholder": "782 Birchwood Lane, Portland, OR 97205",
+        "required": true,
+        "helpText": "Participant's current street address."
+      },
+      {
+        "key": "emergency_contact_name",
+        "label": "Emergency Contact Name",
+        "placeholder": "Jamie Kowalski (Spouse)",
+        "required": true,
+        "helpText": "Name and relationship of the person to contact in case of injury or emergency."
+      },
+      {
+        "key": "emergency_contact_phone",
+        "label": "Emergency Contact Phone Number",
+        "placeholder": "(503) 555-0194",
+        "required": true,
+        "helpText": "Active telephone number for the emergency contact."
+      },
+      {
+        "key": "organizer_name",
+        "label": "Organizer / Releasee Full Name",
+        "placeholder": "Cascadia Community Trail Runners Club",
+        "required": true,
+        "helpText": "Full legal name of the individual, club, host, or organization operating the activity."
+      },
+      {
+        "key": "activity_description",
+        "label": "Description of Activity / Event",
+        "placeholder": "the 2026 Forest Park 10K Guided Trail Run and post-run outdoor gathering",
+        "required": true,
+        "helpText": "Specific description of the recreational, athletic, volunteer, or educational activity."
+      },
+      {
+        "key": "activity_date_and_location",
+        "label": "Activity Date(s) and Location",
+        "placeholder": "June 14, 2026 at Forest Park Lower Macleay Trailhead, Portland, OR",
+        "required": true,
+        "helpText": "When and where the activity will take place."
+      },
+      {
+        "key": "specific_risks",
+        "label": "Specific Inherent Risks",
+        "placeholder": "uneven terrain, slips, trips, falls, collisions, weather exposure, dehydration, muscle strains, and physical exertion",
+        "required": true,
+        "helpText": "List the concrete foreseeable hazards associated with this activity so the assumption of risk is informed."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Oregon",
+        "required": true,
+        "helpText": "U.S. state where the activity occurs and whose tort and contract laws govern this waiver."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Pre-injury liability waivers for ordinary negligence are strictly construed and are unenforceable or heavily restricted in certain states—for example, Virginia generally voids pre-injury personal injury waivers (Hiett v. Lake Barcroft), Louisiana voids clauses excluding liability for physical injury (La. Civ. Code art. 2004), and New York voids waivers for fee-charging gyms, pools, and places of recreation (N.Y. Gen. Oblig. Law § 5-326).",
+      "Virtually every U.S. jurisdiction voids waivers purporting to release gross negligence, willful or wanton misconduct, or intentional torts; this template explicitly carves out those claims so the remainder of the waiver stays severable.",
+      "Parents' pre-injury waivers signed on behalf of minor children are unenforceable in many states (including Illinois, Washington, and Pennsylvania) and strictly regulated in others; this template is drafted for adult participants (18+) only."
+    ],
+    "templateMarkdown": "# GENERAL RELEASE OF LIABILITY & ACTIVITY WAIVER\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and informational purposes only and does not constitute legal advice. Liability waivers are strictly scrutinized by courts and are unenforceable for certain fee-based venues, minors, or in states that bar pre-injury releases. Consult a licensed attorney in {{governing_state}} before relying on this waiver.\n\n**IMPORTANT — PLEASE READ CAREFULLY BEFORE SIGNING. THIS DOCUMENT AFFECTS YOUR LEGAL RIGHTS, INCLUDING YOUR RIGHT TO SUE FOR ORDINARY NEGLIGENCE.**\n\nThis General Release of Liability and Activity Waiver (this \"**Waiver**\") is executed on **{{effective_date}}** by **{{participant_name}}**, residing at {{participant_address}} (\"**Participant**\"), in favor of **{{organizer_name}}** and its officers, directors, employees, volunteers, agents, and property hosts (collectively, the \"**Released Parties**\").\n\n## 1. Activity Description and Voluntary Participation\n\nParticipant wishes to voluntarily participate in **{{activity_description}}**, scheduled to take place on **{{activity_date_and_location}}** (the \"**Activity**\"). Participant affirms that Participant is at least eighteen (18) years of age, is participating entirely of Participant's own free will, and is under no obligation to take part in the Activity. Participant agrees to follow all safety instructions, posted rules, and reasonable directions given by the Released Parties during the Activity.\n\n## 2. Acknowledgment and Express Assumption of Risk\n\nParticipant understands and acknowledges that participation in the Activity involves inherent and foreseeable physical risks, dangers, and hazards, including without limitation: **{{specific_risks}}**, as well as the potential for minor or serious bodily injury, permanent disability, property damage, or death. Participant represents that Participant is physically and medically fit to participate in the Activity without undue risk to Participant or others. **Participant knowingly and freely assumes all such inherent risks**, both known and unknown, arising from or connected with participation in the Activity.\n\n## 3. Release and Waiver of Ordinary Negligence\n\nIn consideration of being permitted to participate in the Activity, Participant, on behalf of Participant and Participant's heirs, executors, administrators, and assigns, hereby voluntarily releases, waives, discharges, and covenants not to sue the Released Parties from any and all claims, demands, causes of action, damages, or liabilities of any kind—whether for personal injury, property damage, or wrongful death—arising out of or related to Participant's participation in the Activity, **INCLUDING CLAIMS CAUSED IN WHOLE OR IN PART BY THE ORDINARY NEGLIGENCE OF ANY RELEASED PARTY**, to the fullest extent permitted by the laws of {{governing_state}}.\n\n## 4. Carve-Out for Gross Negligence and Intentional Misconduct\n\nNotwithstanding anything to the contrary in Section 3 or elsewhere in this Waiver, **nothing in this Waiver shall release, waive, or limit any claim or liability arising from the gross negligence, reckless disregard, willful or wanton misconduct, fraud, or intentional wrongful act of any Released Party**, nor any liability that cannot lawfully be waived under the statutes or public policy of the State of {{governing_state}}.\n\n## 5. Indemnification and Hold Harmless\n\nTo the extent permitted by {{governing_state}} law, Participant agrees to indemnify, defend, and hold harmless the Released Parties from and against any third-party claims, losses, damages, or reasonable expenses (including reasonable attorney's fees) caused by Participant's own negligent, reckless, or willful acts or omissions, or Participant's violation of safety rules during the Activity. This obligation does not require Participant to indemnify any Released Party for that Released Party's own gross negligence or intentional misconduct.\n\n## 6. Emergency Medical Treatment Consent\n\nIn the event of an injury, illness, or medical emergency during the Activity in which Participant is unable to communicate, Participant authorizes the Released Parties to summon emergency medical services, first aid, ambulance transport, or hospital care on Participant's behalf, and to contact Participant's designated emergency contact: **{{emergency_contact_name}}** at **{{emergency_contact_phone}}**. Participant understands that the Released Parties do not provide health or accident insurance for participants and that Participant is solely responsible for all medical, ambulance, and hospital expenses incurred.\n\n## 7. Governing Law, Severability, and Entire Agreement\n\nThis Waiver shall be governed by and construed in accordance with the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws rules. This Waiver is intended to be as broad and inclusive as permitted by the laws of {{governing_state}}; if any portion is held invalid or unenforceable by a court of competent jurisdiction, the invalid portion shall be modified or severed and the remaining provisions shall continue in full legal force and effect. This Waiver constitutes the entire agreement regarding Participant's release of liability for the Activity.\n\n## 8. Knowing and Voluntary Execution\n\nI HAVE READ THIS GENERAL RELEASE OF LIABILITY AND ACTIVITY WAIVER IN ITS ENTIRETY, FULLY UNDERSTAND ITS TERMS, UNDERSTAND THAT I AM GIVING UP SUBSTANTIAL LEGAL RIGHTS BY SIGNING IT, AND SIGN IT FREELY AND VOLUNTARILY WITHOUT ANY INDUCEMENT OR COERCION.\n\n**PARTICIPANT:**\n\nSignature: ___________________________________  Date: ___________________\nPrinted Name: {{participant_name}}\n\n**EMERGENCY CONTACT:** {{emergency_contact_name}} — {{emergency_contact_phone}}\n"
+  }
+]

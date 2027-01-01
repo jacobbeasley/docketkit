@@ -1,0 +1,965 @@
+[
+  {
+    "id": "tpl-residential-lease",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Residential Lease Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Apartment Lease",
+      "House Rental Agreement",
+      "Residential Rental Contract",
+      "Landlord-Tenant Lease"
+    ],
+    "summary": "Comprehensive residential lease agreement supporting fixed-term or month-to-month tenancies. Covers rent, late fees, security deposit handling, utilities, habitability, maintenance, landlord right of entry, guest and pet rules, default remedies, and statutory disclosures.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease"
+    ],
+    "notarizationOrWitnessNote": "Most states do not require notarization for residential leases of one year or less; however, leases exceeding one year (or three years in some jurisdictions) may require witnesses or notarization to be recorded or fully enforceable under local statute of frauds rules.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "May 1, 2026",
+        "required": true,
+        "helpText": "Date this Residential Lease Agreement is executed."
+      },
+      {
+        "key": "landlord_name",
+        "label": "Landlord Legal Name",
+        "placeholder": "Jordan Ellis",
+        "required": true,
+        "helpText": "Full legal name of the property owner or authorized property manager."
+      },
+      {
+        "key": "landlord_address",
+        "label": "Landlord Notice Address",
+        "placeholder": "410 Oakridge Blvd, Suite 200, Austin, TX 78701",
+        "required": true,
+        "helpText": "Mailing address for official notices and rent delivery."
+      },
+      {
+        "key": "tenant_name",
+        "label": "Tenant Full Legal Name(s)",
+        "placeholder": "Taylor Morgan and Casey Rivera",
+        "required": true,
+        "helpText": "Full legal names of all adult tenants who will be jointly and severally liable."
+      },
+      {
+        "key": "property_address",
+        "label": "Leased Premises Address",
+        "placeholder": "1245 Maple Street, Unit 4B, Austin, TX 78704",
+        "required": true,
+        "helpText": "Full street address and unit number of the residential property."
+      },
+      {
+        "key": "lease_type",
+        "label": "Tenancy Type",
+        "placeholder": "Fixed-Term Lease (12 months)",
+        "required": true,
+        "helpText": "Specify whether this is a Fixed-Term Lease or a Month-to-Month Tenancy."
+      },
+      {
+        "key": "lease_start_date",
+        "label": "Lease Start Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date the tenant is entitled to take possession of the premises."
+      },
+      {
+        "key": "lease_end_date",
+        "label": "Lease End Date",
+        "placeholder": "May 31, 2027 (or 'Ongoing Month-to-Month')",
+        "required": true,
+        "helpText": "End date for a fixed term, or specify ongoing month-to-month."
+      },
+      {
+        "key": "monthly_rent",
+        "label": "Monthly Rent Amount",
+        "placeholder": "$2,250.00",
+        "required": true,
+        "helpText": "Base monthly rent due each rental period."
+      },
+      {
+        "key": "rent_due_day",
+        "label": "Rent Due Day of Month",
+        "placeholder": "1st",
+        "required": true,
+        "helpText": "Day of each calendar month on which rent is due."
+      },
+      {
+        "key": "grace_period_days",
+        "label": "Late Fee Grace Period (Days)",
+        "placeholder": "5",
+        "required": true,
+        "helpText": "Number of calendar days after the due date before a late fee applies."
+      },
+      {
+        "key": "late_fee_amount",
+        "label": "Late Fee Amount or Rate",
+        "placeholder": "$75.00 (or 5% of monthly rent, subject to state cap)",
+        "required": true,
+        "helpText": "Late charge applied after the grace period expires."
+      },
+      {
+        "key": "payment_methods",
+        "label": "Accepted Payment Methods",
+        "placeholder": "ACH bank transfer, online portal, or personal check",
+        "required": true,
+        "helpText": "Acceptable methods for paying monthly rent."
+      },
+      {
+        "key": "security_deposit",
+        "label": "Security Deposit Amount",
+        "placeholder": "$2,250.00",
+        "required": true,
+        "helpText": "Refundable security deposit held by the landlord (verify state statutory cap)."
+      },
+      {
+        "key": "deposit_return_days",
+        "label": "Security Deposit Return Deadline (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Days after move-out to return the deposit or itemized deductions (must comply with state law)."
+      },
+      {
+        "key": "landlord_utilities",
+        "label": "Utilities Paid by Landlord",
+        "placeholder": "Water, sewer, and trash collection",
+        "required": true,
+        "helpText": "Utilities and services included in rent and paid by the landlord."
+      },
+      {
+        "key": "tenant_utilities",
+        "label": "Utilities Paid by Tenant",
+        "placeholder": "Electricity, natural gas, internet, and cable",
+        "required": true,
+        "helpText": "Utilities the tenant must establish and pay directly."
+      },
+      {
+        "key": "max_occupants",
+        "label": "Maximum Occupants",
+        "placeholder": "2 adults",
+        "required": true,
+        "helpText": "Maximum number of residents permitted to occupy the premises."
+      },
+      {
+        "key": "pet_policy",
+        "label": "Pet Policy",
+        "placeholder": "No pets without prior written consent (service and assistance animals exempt)",
+        "required": true,
+        "helpText": "Rules regarding pets, pet deposits, or pet rent."
+      },
+      {
+        "key": "entry_notice_hours",
+        "label": "Advance Entry Notice (Hours)",
+        "placeholder": "24",
+        "required": true,
+        "helpText": "Minimum advance notice required for non-emergency landlord entry."
+      },
+      {
+        "key": "renewal_notice_days",
+        "label": "Non-Renewal / Termination Notice (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Advance written notice required to terminate a month-to-month tenancy or decline renewal."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Texas",
+        "required": true,
+        "helpText": "State where the leased residential property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Security deposit caps, mandatory interest-bearing escrow accounts, and statutory return deadlines (often 14 to 45 days) vary significantly by state and municipality.",
+      "Federal law requires a Lead-Based Paint Disclosure and EPA pamphlet for housing built before 1978, and many states mandate additional disclosures (mold, flood zone, bedbugs, radon, or rent-control ordinances).",
+      "Local just-cause eviction ordinances, statutory grace periods, and maximum late-fee limits supersede conflicting lease provisions."
+    ],
+    "templateMarkdown": "# RESIDENTIAL LEASE AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. Residential tenancies are heavily regulated by state statutes and local ordinances (including rent control, just-cause eviction rules, and mandatory disclosures). Consult a qualified attorney licensed in {{governing_state}} before signing.\n\nThis Residential Lease Agreement (\"Agreement\") is entered into on {{effective_date}} by and between:\n\n- **Landlord:** {{landlord_name}}, with a notice address of {{landlord_address}} (\"Landlord\"); and\n- **Tenant:** {{tenant_name}} (collectively, \"Tenant\").\n\n## 1. Leased Premises & Occupancy\nLandlord hereby leases to Tenant, and Tenant hereby leases from Landlord, the residential property located at **{{property_address}}** (the \"Premises\"). The Premises shall be used solely as a private residential dwelling and shall be occupied by no more than **{{max_occupants}}**. If more than one adult signs as Tenant, each Tenant is jointly and severally liable for all rent, damages, and obligations under this Agreement.\n\n## 2. Lease Term & Renewal\nThis Agreement establishes a **{{lease_type}}** commencing on **{{lease_start_date}}** and ending on **{{lease_end_date}}** (the \"Term\"). Unless either party provides at least **{{renewal_notice_days}} days'** prior written notice of non-renewal or termination before the end of the Term (or as otherwise required by {{governing_state}} law), a fixed-term lease that continues with Landlord's acceptance of rent shall convert to a month-to-month tenancy under the same terms and conditions.\n\n## 3. Rent, Payment Methods & Late Fees\nTenant agrees to pay Landlord monthly rent of **{{monthly_rent}}**, due in advance on the **{{rent_due_day}}** day of each calendar month, via **{{payment_methods}}**. If rent is not received within **{{grace_period_days}} calendar days** after the due date, Tenant shall pay a late charge of **{{late_fee_amount}}**, provided such charge does not exceed the maximum permitted under {{governing_state}} law. Any dishonored payment may incur a returned-item fee as permitted by applicable law.\n\n## 4. Security Deposit\nUpon execution of this Agreement, Tenant shall pay a refundable security deposit of **{{security_deposit}}** (the \"Security Deposit\"). Landlord shall hold the Security Deposit in compliance with {{governing_state}} statutes. Within **{{deposit_return_days}} days** after Tenant vacates and returns possession and keys (or within any shorter period mandated by {{governing_state}} law), Landlord shall return the Security Deposit less lawful, itemized deductions for unpaid rent, cleaning necessary to restore the Premises to move-in condition (normal wear and tear excluded), or repair of tenant-caused damage.\n\n## 5. Utilities & Services\nLandlord shall be responsible for arranging and paying for the following utilities and services: **{{landlord_utilities}}**. Tenant shall establish accounts in Tenant's name prior to move-in and timely pay for all other utilities and services, including: **{{tenant_utilities}}**. Neither party shall intentionally disrupt essential utility services.\n\n## 6. Habitability, Maintenance & Alterations\nLandlord warrants that the Premises shall be delivered and maintained in a safe, clean, and habitable condition in accordance with the implied warranty of habitability and all applicable housing codes of {{governing_state}}. Tenant shall keep the Premises clean and sanitary, promptly report any leaks, hazards, or needed repairs in writing, and avoid causing damage beyond ordinary wear and tear. Tenant shall not make structural alterations, paint, or install permanent fixtures without Landlord's prior written consent.\n\n## 7. House Rules, Guests, Pets & Subleasing\nTenant shall comply with all reasonable building rules and shall not disturb the quiet enjoyment of neighbors. Guests staying more than fourteen (14) consecutive days require Landlord's prior written notice. **Pet Policy:** {{pet_policy}}. Assistance and service animals are accommodated in accordance with the Fair Housing Act and {{governing_state}} law. Tenant shall not assign this Agreement or sublease any portion of the Premises without Landlord's prior written consent, which shall not be unreasonably withheld where required by law.\n\n## 8. Landlord Right of Entry\nExcept in the event of an emergency threatening life, health, or property, Landlord shall provide Tenant with at least **{{entry_notice_hours}} hours'** advance notice (or any longer statutory notice required in {{governing_state}}) before entering the Premises at reasonable daytime hours for necessary repairs, inspections, or to show the Premises to prospective tenants, purchasers, or lenders.\n\n## 9. Default, Remedies & Mandatory Disclosures\nFailure to pay rent when due or material breach of this Agreement constitutes a default, entitling the non-breaching party to pursue remedies provided under {{governing_state}} law after delivering any required statutory notice and cure period. Landlord shall provide all disclosures required by federal and {{governing_state}} law (including Lead-Based Paint disclosures for pre-1978 dwellings) as addenda hereto. If any provision is held unenforceable, the remaining provisions shall remain in full force. This Agreement is governed by the laws of the State of **{{governing_state}}**.\n\n## 10. Execution & Signatures\nIN WITNESS WHEREOF, the parties have executed this Residential Lease Agreement as of {{effective_date}}.\n\n**Landlord:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{landlord_name}}\n\n**Tenant(s):**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{tenant_name}}\n"
+  },
+  {
+    "id": "tpl-residential-sublease",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Residential Sublease Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Sublet Agreement",
+      "Apartment Sublease",
+      "Subtenancy Contract"
+    ],
+    "summary": "Agreement allowing an existing residential tenant (Sublandlord) to sublet all or part of a leased dwelling to a Subtenant for a defined period. Incorporates the Master Lease terms, documents Master Landlord consent, allocates rent and utilities, and governs the subtenant security deposit and move-out condition.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease"
+    ],
+    "notarizationOrWitnessNote": "Notarization is generally not required for residential subleases, but obtaining the Master Landlord's signed written consent is critical to avoid triggering a default under the Master Lease.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "May 10, 2026",
+        "required": true,
+        "helpText": "Date this Sublease Agreement is signed."
+      },
+      {
+        "key": "sublandlord_name",
+        "label": "Sublandlord (Original Tenant) Name",
+        "placeholder": "Alex Chen",
+        "required": true,
+        "helpText": "Full legal name of the current tenant under the Master Lease."
+      },
+      {
+        "key": "subtenant_name",
+        "label": "Subtenant Full Legal Name",
+        "placeholder": "Samira Patel",
+        "required": true,
+        "helpText": "Full legal name of the incoming subtenant."
+      },
+      {
+        "key": "master_landlord_name",
+        "label": "Master Landlord Name",
+        "placeholder": "Harborview Properties LLC",
+        "required": true,
+        "helpText": "Name of the property owner or landlord listed on the Master Lease."
+      },
+      {
+        "key": "master_lease_date",
+        "label": "Master Lease Date",
+        "placeholder": "September 1, 2025",
+        "required": true,
+        "helpText": "Execution date of the underlying Master Lease."
+      },
+      {
+        "key": "property_address",
+        "label": "Premises Address",
+        "placeholder": "880 Beacon Street, Apt 3A, Boston, MA 02215",
+        "required": true,
+        "helpText": "Full address of the leased residential unit."
+      },
+      {
+        "key": "subleased_portion",
+        "label": "Subleased Space Description",
+        "placeholder": "Entire 2-bedroom apartment, furnished (or Private Bedroom #2 plus shared kitchen/bath)",
+        "required": true,
+        "helpText": "Specify whether the entire unit or a specific room is being subleased, and whether it is furnished."
+      },
+      {
+        "key": "sublease_start_date",
+        "label": "Sublease Start Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date the Subtenant takes possession."
+      },
+      {
+        "key": "sublease_end_date",
+        "label": "Sublease End Date",
+        "placeholder": "August 31, 2026",
+        "required": true,
+        "helpText": "Date the Subtenant must vacate (must not exceed the Master Lease term)."
+      },
+      {
+        "key": "monthly_subrent",
+        "label": "Monthly Sublease Rent",
+        "placeholder": "$1,900.00",
+        "required": true,
+        "helpText": "Monthly rent paid by the Subtenant."
+      },
+      {
+        "key": "rent_due_day",
+        "label": "Rent Due Day",
+        "placeholder": "1st",
+        "required": true,
+        "helpText": "Day of each month rent is due."
+      },
+      {
+        "key": "payment_recipient_method",
+        "label": "Rent Payment Instructions",
+        "placeholder": "Zelle or ACH transfer to Sublandlord",
+        "required": true,
+        "helpText": "Who receives the subrent and via what method."
+      },
+      {
+        "key": "sublease_deposit",
+        "label": "Subtenant Security Deposit",
+        "placeholder": "$1,900.00",
+        "required": true,
+        "helpText": "Refundable security deposit paid by the Subtenant."
+      },
+      {
+        "key": "deposit_return_days",
+        "label": "Deposit Return Deadline (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Days after move-out for Sublandlord to return the security deposit or itemized deductions."
+      },
+      {
+        "key": "utilities_arrangement",
+        "label": "Utilities & Internet Allocation",
+        "placeholder": "Subtenant pays 100% of electricity and internet; water/heat included in rent",
+        "required": true,
+        "helpText": "How utilities are split or reimbursed during the sublease."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Massachusetts",
+        "required": true,
+        "helpText": "State where the subleased property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Many states and rent-stabilized cities prohibit charging a subtenant more than the pro-rata legal rent under the Master Lease.",
+      "Sublandlord remains legally liable to the Master Landlord for rent and property damage unless the Master Landlord signs an express novation releasing the Sublandlord.",
+      "In some jurisdictions (such as New York), tenants in multi-unit buildings have a statutory right to sublease subject to reasonable landlord consent procedures."
+    ],
+    "templateMarkdown": "# RESIDENTIAL SUBLEASE AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is for informational and drafting purposes only and is not legal advice. Verify your Master Lease's subletting clause and local ordinances in {{governing_state}} before executing this document.\n\nThis Residential Sublease Agreement (\"Sublease\") is made on {{effective_date}} between **{{sublandlord_name}}** (\"Sublandlord\") and **{{subtenant_name}}** (\"Subtenant\").\n\n## 1. Master Lease & Subleased Premises\nSublandlord is the current tenant of the residential property located at **{{property_address}}** (the \"Premises\") under a written lease dated **{{master_lease_date}}** (the \"Master Lease\") with **{{master_landlord_name}}** (\"Master Landlord\"). Subject to the terms of this Sublease and Master Landlord's consent, Sublandlord subleases to Subtenant the following space: **{{subleased_portion}}** (the \"Subleased Premises\").\n\n## 2. Sublease Term\nThe term of this Sublease shall begin on **{{sublease_start_date}}** and end on **{{sublease_end_date}}** (the \"Sublease Term\"). Subtenant acknowledges that this Sublease is strictly subordinate to the Master Lease and shall automatically terminate if the Master Lease expires or terminates earlier for any reason.\n\n## 3. Rent & Payment Instructions\nSubtenant shall pay monthly rent of **{{monthly_subrent}}**, due in advance on the **{{rent_due_day}}** day of each calendar month, paid via **{{payment_recipient_method}}**. Rent for any partial month at the start or end of the Sublease Term shall be prorated on a daily basis. Sublandlord remains responsible for timely remitting full rent to Master Landlord under the Master Lease.\n\n## 4. Security Deposit\nUpon signing this Sublease, Subtenant shall pay Sublandlord a refundable security deposit of **{{sublease_deposit}}**. Sublandlord shall hold and return the deposit (less lawful, itemized deductions for unpaid rent, cleaning, or damage beyond normal wear and tear) within **{{deposit_return_days}} days** after Subtenant vacates and returns all keys, or within any shorter period required by {{governing_state}} law.\n\n## 5. Utilities & Condition of Premises\nUtilities and services during the Sublease Term shall be handled as follows: **{{utilities_arrangement}}**. Prior to move-in, Sublandlord and Subtenant shall inspect the Subleased Premises and document any pre-existing wear or damage (and any included furnishings) in writing or photographs. Subtenant agrees to surrender the Subleased Premises in substantially the same clean condition, ordinary wear and tear excepted.\n\n## 6. Incorporation of Master Lease\nA true and complete copy of the Master Lease is attached to or delivered with this Sublease. Subtenant agrees to assume and comply with all rules, occupancy limits, maintenance duties, and restrictions applicable to the tenant under the Master Lease as they relate to the Subleased Premises. Subtenant shall not further sublease or assign this Sublease without the prior written consent of both Sublandlord and Master Landlord.\n\n## 7. Master Landlord Consent & Continuing Liability\nThis Sublease is expressly conditioned upon obtaining the written consent of Master Landlord below (unless such consent is not required under the Master Lease or {{governing_state}} law). Master Landlord's consent to this Sublease does not release Sublandlord from primary liability under the Master Lease unless explicitly stated in writing.\n\n## 8. Default, Indemnity & Governing Law\nIf Subtenant fails to pay rent or breaches this Sublease or the Master Lease, Sublandlord may exercise all remedies available to a landlord under {{governing_state}} law after giving required statutory notice. Each party agrees to indemnify the other against damages or claims arising from that party's own breach or negligence. This Sublease shall be governed by the laws of the State of **{{governing_state}}**.\n\n## 9. Execution & Master Landlord Consent\nIN WITNESS WHEREOF, the parties execute this Residential Sublease Agreement as of {{effective_date}}.\n\n**Sublandlord:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{sublandlord_name}}\n\n**Subtenant:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{subtenant_name}}\n\n**Master Landlord Consent:**\nMaster Landlord, {{master_landlord_name}}, hereby consents to this Sublease subject to the terms of the Master Lease.\nSignature: ______________________________  Date: _______________\nPrinted Name / Authorized Representative: {{master_landlord_name}}\n"
+  },
+  {
+    "id": "tpl-roommate-agreement",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Roommate & Shared Housing Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Co-Tenant Agreement",
+      "Housemate Agreement",
+      "Shared Apartment Agreement"
+    ],
+    "summary": "Internal agreement among co-tenants sharing a residential rental unit. Establishes exact rent and utility splits, bedroom assignments, security deposit contributions, guest and quiet-hour standards, cleaning duties, and procedures if a roommate leaves early.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required. Note that a Roommate Agreement binds the roommates to each other but does not alter any co-tenant's joint and several liability to the landlord under the primary lease.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "August 1, 2026",
+        "required": true,
+        "helpText": "Date the roommates sign this agreement."
+      },
+      {
+        "key": "roommates_names",
+        "label": "All Roommates' Full Names",
+        "placeholder": "Devon Brooks, Priya Nair, and Lucas Morales",
+        "required": true,
+        "helpText": "Full legal names of all roommates party to this agreement."
+      },
+      {
+        "key": "property_address",
+        "label": "Shared Residence Address",
+        "placeholder": "742 Evergreen Terrace, Apt 2C, Chicago, IL 60614",
+        "required": true,
+        "helpText": "Street address and unit number of the shared dwelling."
+      },
+      {
+        "key": "landlord_name",
+        "label": "Landlord Name",
+        "placeholder": "Lincoln Park Realty LLC",
+        "required": true,
+        "helpText": "Name of the landlord on the underlying lease."
+      },
+      {
+        "key": "term_start_date",
+        "label": "Agreement Start Date",
+        "placeholder": "August 1, 2026",
+        "required": true,
+        "helpText": "Date shared occupancy begins."
+      },
+      {
+        "key": "term_end_date",
+        "label": "Agreement End Date",
+        "placeholder": "July 31, 2027",
+        "required": true,
+        "helpText": "Date the current lease term expires."
+      },
+      {
+        "key": "total_monthly_rent",
+        "label": "Total Monthly Rent",
+        "placeholder": "$3,300.00",
+        "required": true,
+        "helpText": "Total combined rent payable to the landlord each month."
+      },
+      {
+        "key": "rent_split_details",
+        "label": "Roommate Rent & Bedroom Allocation",
+        "placeholder": "Devon Brooks (Primary Bedroom): $1,250; Priya Nair (Bedroom 2): $1,050; Lucas Morales (Bedroom 3): $1,000",
+        "required": true,
+        "helpText": "Itemized monthly rent share and private bedroom assignment for each roommate."
+      },
+      {
+        "key": "rent_collection_process",
+        "label": "Rent Collection & Payment Process",
+        "placeholder": "Each roommate transfers their share to Devon Brooks by the 28th of the prior month, who pays the landlord on the 1st",
+        "required": true,
+        "helpText": "How and when individual rent shares are collected and paid to the landlord."
+      },
+      {
+        "key": "security_deposit_split",
+        "label": "Security Deposit Contributions",
+        "placeholder": "Total $3,300.00 ($1,100.00 paid equally by each roommate)",
+        "required": true,
+        "helpText": "Exact amount each roommate contributed toward the landlord's security deposit."
+      },
+      {
+        "key": "utility_split_details",
+        "label": "Utilities & Shared Expenses Split",
+        "placeholder": "Electricity, gas, and gigabit internet split equally (1/3 each) within 5 days of bill receipt",
+        "required": true,
+        "helpText": "How utilities and shared household supplies are divided and reimbursed."
+      },
+      {
+        "key": "quiet_hours",
+        "label": "Quiet Hours",
+        "placeholder": "10:30 PM to 7:30 AM Sunday–Thursday; 12:00 AM to 9:00 AM Friday–Saturday",
+        "required": true,
+        "helpText": "Agreed quiet hours for noise, music, and guests."
+      },
+      {
+        "key": "guest_policy",
+        "label": "Overnight Guest Policy",
+        "placeholder": "Up to 3 consecutive nights or 7 nights per month per roommate without prior group consent",
+        "required": true,
+        "helpText": "Limits and notice rules for overnight visitors."
+      },
+      {
+        "key": "cleaning_and_chores",
+        "label": "Cleaning & Common Area Standards",
+        "placeholder": "Dishes washed within 24 hours; weekly rotating schedule for kitchen, bathrooms, and trash",
+        "required": true,
+        "helpText": "Expectations for keeping shared spaces clean."
+      },
+      {
+        "key": "early_departure_notice_days",
+        "label": "Early Departure Notice (Days)",
+        "placeholder": "45",
+        "required": true,
+        "helpText": "Minimum advance written notice a roommate must give before moving out early."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Illinois",
+        "required": true,
+        "helpText": "State where the shared residence is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "A Roommate Agreement is enforceable between co-tenants (for example, in small claims court for unpaid rent shares), but it does not stop the landlord from holding any remaining roommate liable for 100% of the lease rent.",
+      "Replacing a departing roommate almost always requires the landlord's written approval and a formal lease addendum or sublease.",
+      "In rent-controlled cities, local rules may cap what a master tenant can charge an incoming roommate relative to total unit rent."
+    ],
+    "templateMarkdown": "# ROOMMATE & SHARED HOUSING AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting purposes only and does not constitute legal advice. It governs the rights and obligations among roommates and does not modify the primary lease with the landlord. Consult an attorney licensed in {{governing_state}} if disputes arise.\n\nThis Roommate & Shared Housing Agreement (\"Agreement\") is entered into on {{effective_date}} by and among **{{roommates_names}}** (each a \"Roommate\" and collectively the \"Roommates\"), who share the residential premises located at **{{property_address}}** (the \"Premises\") leased from **{{landlord_name}}** (\"Landlord\").\n\n## 1. Term & Relationship to Primary Lease\nThis Agreement covers the shared occupancy period from **{{term_start_date}}** through **{{term_end_date}}**, and continues on a month-to-month basis if the Roommates hold over together. Each Roommate acknowledges that all co-tenants on the primary lease remain jointly and severally liable to the Landlord, and each Roommate agrees to indemnify the others against any loss caused by that Roommate's breach of this Agreement or the primary lease.\n\n## 2. Rent Allocation & Private Spaces\nThe total monthly rent for the Premises is **{{total_monthly_rent}}**. The Roommates agree to the following bedroom assignments and monthly rent shares: **{{rent_split_details}}**. Rent shall be collected and remitted as follows: **{{rent_collection_process}}**. Any late fee incurred by the Landlord shall be paid solely by the Roommate(s) whose late payment caused the fee.\n\n## 3. Security Deposit Contributions & Deductions\nThe Roommates' respective contributions to the Landlord's security deposit are as follows: **{{security_deposit_split}}**. Upon termination of the lease, the returned security deposit shall be refunded to each Roommate in proportion to their contribution. However, any lawful deduction made by the Landlord for damage or unpaid charges attributable to a specific Roommate (or their guests or pets) shall be borne exclusively by that Roommate.\n\n## 4. Utilities & Shared Household Expenses\nUtilities and shared household costs shall be divided as follows: **{{utility_split_details}}**. Any Roommate who places a utility account in their individual name shall provide copies of monthly statements upon request, and the other Roommates shall reimburse their shares promptly.\n\n## 5. Quiet Hours, Guests & Personal Property\nTo respect each other's privacy and comfort, the Roommates agree to observe quiet hours during **{{quiet_hours}}**. Overnight guests are governed by the following rule: **{{guest_policy}}**. Roommates shall not enter another Roommate's private bedroom without permission (except in an emergency) and shall respect personal food and belongings unless expressly shared.\n\n## 6. Cleanliness, Chores & Smoking/Pets\nAll common areas (kitchen, living room, hallways, and shared bathrooms) shall be maintained according to the following standard: **{{cleaning_and_chores}}**. No Roommate shall smoke indoors, keep unauthorized pets, or engage in illegal activity on the Premises in violation of the primary lease.\n\n## 7. Early Departure & Replacement Roommate\nIf a Roommate wishes to vacate before **{{term_end_date}}**, the departing Roommate must give at least **{{early_departure_notice_days}} days'** prior written notice to all other Roommates. The departing Roommate remains legally responsible for their full share of rent and utilities through the end of the lease term unless: (a) a qualified replacement roommate acceptable to both the remaining Roommates (approval not unreasonably withheld) and the Landlord executes a lease addendum or approved sublease; or (b) all Roommates agree in writing to an alternative buyout.\n\n## 8. Dispute Resolution & Governing Law\nThe Roommates agree to attempt in good faith to resolve any disagreement through direct discussion or community mediation before pursuing legal remedies. This Agreement may only be amended in writing signed by all Roommates and shall be governed by the laws of the State of **{{governing_state}}**.\n\n## 9. Execution & Signatures\nIN WITNESS WHEREOF, the Roommates have signed this Roommate & Shared Housing Agreement as of {{effective_date}}.\n\n**Roommate Signatures ({{roommates_names}}):**\n\nSignature: ______________________________  Date: _______________\nPrinted Name: ___________________________\n\nSignature: ______________________________  Date: _______________\nPrinted Name: ___________________________\n\nSignature: ______________________________  Date: _______________\nPrinted Name: ___________________________\n"
+  },
+  {
+    "id": "tpl-lease-termination",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Mutual Lease Termination & Release Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Early Lease Termination Agreement",
+      "Lease Surrender Agreement",
+      "Lease Cancellation and Release"
+    ],
+    "summary": "Bilateral agreement between landlord and tenant to terminate an existing residential lease prior to its scheduled expiration date. Documents the exact surrender date, key return, move-out inspection, any early termination fee or prorated rent, security deposit disposition, and a mutual release of future lease claims.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease",
+      "settlement_1542"
+    ],
+    "notarizationOrWitnessNote": "Notarization is generally not required unless the original lease was recorded in county land records. Both landlord and all adult tenants on the lease should sign.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Date",
+        "placeholder": "September 15, 2026",
+        "required": true,
+        "helpText": "Date this Mutual Lease Termination Agreement is executed."
+      },
+      {
+        "key": "landlord_name",
+        "label": "Landlord Legal Name",
+        "placeholder": "Pacific Crest Residential LLC",
+        "required": true,
+        "helpText": "Full legal name of the landlord."
+      },
+      {
+        "key": "tenant_name",
+        "label": "Tenant Full Legal Name(s)",
+        "placeholder": "Elena Vance",
+        "required": true,
+        "helpText": "Full legal names of all tenants signing the release."
+      },
+      {
+        "key": "property_address",
+        "label": "Leased Premises Address",
+        "placeholder": "2100 Mission Street, Unit 504, San Francisco, CA 94110",
+        "required": true,
+        "helpText": "Full street address of the rental property."
+      },
+      {
+        "key": "original_lease_date",
+        "label": "Original Lease Execution Date",
+        "placeholder": "March 1, 2026",
+        "required": true,
+        "helpText": "Date the lease being terminated was signed."
+      },
+      {
+        "key": "original_end_date",
+        "label": "Original Lease Expiration Date",
+        "placeholder": "February 28, 2027",
+        "required": true,
+        "helpText": "Scheduled expiration date of the original lease."
+      },
+      {
+        "key": "termination_date",
+        "label": "Early Surrender / Termination Date",
+        "placeholder": "October 31, 2026 at 5:00 PM",
+        "required": true,
+        "helpText": "Exact date and time by which Tenant must vacate and surrender possession."
+      },
+      {
+        "key": "final_payment_terms",
+        "label": "Final Rent & Early Termination Fee Terms",
+        "placeholder": "Tenant pays October rent of $2,800.00 plus a one-time early termination fee of $1,400.00 due by October 1, 2026 (or $0 fee if mutually waived)",
+        "required": true,
+        "helpText": "Any remaining prorated rent, arrears, or agreed buyout/termination fee."
+      },
+      {
+        "key": "security_deposit_amount",
+        "label": "Current Security Deposit Held",
+        "placeholder": "$2,800.00",
+        "required": true,
+        "helpText": "Total security deposit currently held by the landlord."
+      },
+      {
+        "key": "deposit_disposition_terms",
+        "label": "Security Deposit Return Terms",
+        "placeholder": "Returned within 21 days of surrender less lawful itemized deductions under state law (not applied to termination fee)",
+        "required": true,
+        "helpText": "How and when the security deposit will be accounted for and refunded."
+      },
+      {
+        "key": "tenant_forwarding_address",
+        "label": "Tenant Forwarding Address",
+        "placeholder": "505 Pine Street, Apt 12, Seattle, WA 98101",
+        "required": true,
+        "helpText": "Mailing address for security deposit refund and final accounting."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "California",
+        "required": true,
+        "helpText": "State where the rental property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "In California and several other states, a general release of unknown claims requires an express statutory waiver (such as California Civil Code § 1542) to be enforceable.",
+      "Municipalities with tenant buyout ordinances (such as San Francisco, Los Angeles, and Seattle) may impose mandatory disclosures, cooling-off periods, and city filing requirements before a landlord-initiated buyout is valid.",
+      "Statutory security deposit return deadlines still apply following an agreed early surrender."
+    ],
+    "templateMarkdown": "# MUTUAL LEASE TERMINATION & RELEASE AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is for educational and drafting purposes only and is not legal advice. Certain cities regulate landlord-initiated lease buyouts and require statutory disclosures. Consult a licensed attorney in {{governing_state}} before signing.\n\nThis Mutual Lease Termination & Release Agreement (\"Agreement\") is entered into on {{effective_date}} by and between **{{landlord_name}}** (\"Landlord\") and **{{tenant_name}}** (\"Tenant\").\n\n## 1. Recitals & Termination of Lease\nLandlord and Tenant are parties to a Residential Lease Agreement dated **{{original_lease_date}}** (the \"Lease\") for the residential property located at **{{property_address}}** (the \"Premises\"), which was originally scheduled to expire on **{{original_end_date}}**. The parties now mutually agree to terminate the Lease early, effective as of **{{termination_date}}** (the \"Termination Date\"), subject to strict compliance with the terms of this Agreement.\n\n## 2. Surrender of Possession, Keys & Inspection\nOn or before the Termination Date, Tenant shall completely vacate the Premises, remove all personal property and refuse, leave the Premises broom-clean and in good condition (ordinary wear and tear excepted), and deliver all keys, fobs, garage openers, and access devices to Landlord. At either party's request, the parties shall conduct a joint move-out walkthrough inspection on or before the Termination Date. Any personal property left behind after the Termination Date shall be handled in accordance with {{governing_state}} abandoned-property statutes.\n\n## 3. Final Payments & Early Termination Consideration\nThe parties agree to the following financial settlement in connection with early termination: **{{final_payment_terms}}**. Provided Tenant timely completes all payments and vacates by the Termination Date, Tenant shall have no obligation to pay rent for any period after the Termination Date.\n\n## 4. Security Deposit Disposition\nLandlord acknowledges holding Tenant's security deposit in the amount of **{{security_deposit_amount}}**. The security deposit shall be processed as follows: **{{deposit_disposition_terms}}**. Landlord shall mail the deposit refund and any legally required itemized statement to Tenant's forwarding address: **{{tenant_forwarding_address}}**.\n\n## 5. Holdover Consequences\nTime is of the essence regarding the Termination Date. If Tenant fails to vacate and surrender full possession of the Premises by the Termination Date, this Agreement may, at Landlord's written election, be declared void or Landlord may pursue immediate holdover and unlawful detainer remedies permitted under {{governing_state}} law.\n\n## 6. Mutual Release of Claims\nEffective upon (a) Tenant's timely surrender of the Premises and (b) completion of the payments set forth in Section 3, Landlord and Tenant each hereby release and forever discharge the other from all claims, demands, obligations, and liabilities arising out of or relating to the Lease or occupancy of the Premises, **EXCEPT** for: (i) obligations expressly created by this Agreement (including Section 4 security deposit accounting); (ii) undisclosed physical damage beyond ordinary wear and tear discovered upon surrender; and (iii) any claims that cannot be waived as a matter of {{governing_state}} public policy. Where applicable under {{governing_state}} law (such as California Civil Code § 1542), each party acknowledges that this release is intended to cover known and unknown lease-related claims within the scope above, subject to statutory exceptions.\n\n## 7. Entire Agreement & Governing Law\nThis Agreement constitutes the complete understanding of the parties regarding termination of the Lease and supersedes all prior oral or written negotiations on this subject. This Agreement may be executed in counterparts or electronically and is governed by the laws of the State of **{{governing_state}}**.\n\n## 8. Execution & Signatures\nIN WITNESS WHEREOF, Landlord and Tenant have executed this Mutual Lease Termination & Release Agreement as of {{effective_date}}.\n\n**Landlord:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{landlord_name}}\n\n**Tenant(s):**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{tenant_name}}\n"
+  },
+  {
+    "id": "tpl-eviction-notice-pay-or-quit",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Notice to Pay Rent or Quit / Cure Lease Violation",
+    "category": "real_estate",
+    "aliases": [
+      "3-Day Notice to Pay or Quit",
+      "Notice to Cure or Quit",
+      "Past-Due Rent Notice",
+      "Pre-Eviction Demand Notice"
+    ],
+    "summary": "Formal written pre-eviction notice demanding that a residential tenant pay past-due rent or cure a specified lease violation within the statutory cure period, or surrender possession of the premises. Includes itemized arrears/violation details, payment/cure instructions, statutory warning language, and a Certificate of Service.",
+    "stateClauseHooks": [
+      "governing_law",
+      "residential_lease"
+    ],
+    "notarizationOrWitnessNote": "Notarization is generally not required, but strict compliance with state-mandated service methods (personal delivery, substituted service, certified mail, or posting) and accurate completion of the Certificate of Service is legally essential.",
+    "variables": [
+      {
+        "key": "notice_date",
+        "label": "Notice Date",
+        "placeholder": "November 6, 2026",
+        "required": true,
+        "helpText": "Date this notice is issued and served."
+      },
+      {
+        "key": "tenant_name",
+        "label": "Tenant Name(s) & All Occupants",
+        "placeholder": "Jordan Taylor and all other occupants in possession",
+        "required": true,
+        "helpText": "Full legal names of all adult tenants on the lease."
+      },
+      {
+        "key": "property_address",
+        "label": "Leased Premises Address",
+        "placeholder": "320 Cedar Lane, Apt 102, Phoenix, AZ 85004",
+        "required": true,
+        "helpText": "Complete street address and unit number of the premises."
+      },
+      {
+        "key": "lease_date",
+        "label": "Lease Date",
+        "placeholder": "January 1, 2026",
+        "required": true,
+        "helpText": "Date of the residential lease agreement."
+      },
+      {
+        "key": "notice_type",
+        "label": "Type of Default",
+        "placeholder": "Nonpayment of Rent (or Material Lease Violation)",
+        "required": true,
+        "helpText": "Indicate whether this notice is for unpaid rent, a lease violation, or both (check if your state requires separate notices)."
+      },
+      {
+        "key": "past_due_amount",
+        "label": "Total Past-Due Rent Amount",
+        "placeholder": "$1,850.00 (November 2026 base rent)",
+        "required": true,
+        "helpText": "Exact unpaid rent amount and period covered (many states prohibit including late fees or utilities in a Pay or Quit notice)."
+      },
+      {
+        "key": "violation_description",
+        "label": "Lease Violation Details (if applicable)",
+        "placeholder": "None — rent nonpayment only (or describe specific lease section and conduct to cure)",
+        "required": true,
+        "helpText": "Specific description of any non-monetary breach and what action is needed to cure it."
+      },
+      {
+        "key": "cure_period_days",
+        "label": "Statutory Cure Period (Days)",
+        "placeholder": "5 calendar days (verify state rule on business days vs. calendar days)",
+        "required": true,
+        "helpText": "Minimum statutory period required by state and local law before filing for eviction."
+      },
+      {
+        "key": "cure_deadline_date",
+        "label": "Exact Cure / Vacate Deadline",
+        "placeholder": "November 11, 2026 at 5:00 PM",
+        "required": true,
+        "helpText": "Exact date and time by which payment or cure must be completed."
+      },
+      {
+        "key": "payment_and_cure_instructions",
+        "label": "Payment / Cure Delivery Instructions",
+        "placeholder": "Payable to Desert Sun Properties LLC at 100 N Central Ave, Suite 400, Phoenix, AZ 85004 (Mon–Fri 9 AM–5 PM) or via online tenant portal",
+        "required": true,
+        "helpText": "Name, address, hours, phone number, and accepted methods for tendering payment or proving cure."
+      },
+      {
+        "key": "landlord_name",
+        "label": "Landlord / Agent Name",
+        "placeholder": "Desert Sun Properties LLC",
+        "required": true,
+        "helpText": "Name of the landlord or authorized property manager."
+      },
+      {
+        "key": "landlord_contact",
+        "label": "Landlord Phone & Email",
+        "placeholder": "(602) 555-0194 | manager@desertsunproperties.example",
+        "required": true,
+        "helpText": "Contact details for the tenant to arrange payment or discuss cure."
+      },
+      {
+        "key": "service_method",
+        "label": "Method of Service",
+        "placeholder": "Personal delivery to Tenant (or certified mail / posting as authorized by state statute)",
+        "required": true,
+        "helpText": "How this notice was legally delivered to the tenant."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Arizona",
+        "required": true,
+        "helpText": "State where the rental property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Statutory notice periods vary widely (e.g., 3 business days in California, 5 days in Arizona/Illinois, 14 days in New York/Washington/Massachusetts, and 30 days for federally covered CARES Act properties).",
+      "Many states strictly prohibit combining unpaid rent with late fees, utilities, or non-monetary lease violations in a single Pay or Quit notice—an overstatement of even $1 can invalidate the entire eviction filing.",
+      "Self-help evictions (changing locks, shutting off utilities, or removing tenant belongings without a court order) are illegal in every U.S. state."
+    ],
+    "templateMarkdown": "# NOTICE TO PAY RENT OR QUIT / CURE LEASE VIOLATION\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Eviction notices are subject to strict statutory formatting, wording, cure-period, and service rules in {{governing_state}} and under local ordinances. Any technical error can result in dismissal of an eviction action. Verify exact statutory notice requirements with an attorney licensed in {{governing_state}} before serving.\n\n**Date of Notice:** {{notice_date}}\n**TO:** {{tenant_name}}\n**PREMISES:** {{property_address}}\n\n## 1. Notice of Default\nPLEASE TAKE NOTICE that you are in default of your Residential Lease Agreement dated **{{lease_date}}** for the residential premises located at **{{property_address}}** based on: **{{notice_type}}**.\n\n## 2. Statement of Unpaid Rent &/or Lease Violation\n- **Past-Due Rent Claimed:** {{past_due_amount}}\n- **Specified Lease Violation (if applicable):** {{violation_description}}\n\n## 3. Demand to Cure or Surrender Possession\nWITHIN **{{cure_period_days}}** from the date of proper service of this Notice—specifically on or before **{{cure_deadline_date}}**—you are hereby required to either:\n1. **Pay in full** the past-due rent stated in Section 2 and/or **fully cure** the lease violation described in Section 2; **OR**\n2. **Vacate and surrender possession** of the Premises to Landlord.\n\n## 4. How to Pay or Communicate Cure\nPayment or written verification of cure may be delivered as follows: **{{payment_and_cure_instructions}}**. For questions or to arrange delivery, contact **{{landlord_name}}** at **{{landlord_contact}}**.\n\n## 5. Statutory Warning & Legal Proceedings\nIf you fail to timely pay the past-due rent, cure the specified violation, or surrender possession of the Premises by **{{cure_deadline_date}}**, Landlord reserves the right to terminate your tenancy and commence formal judicial eviction (unlawful detainer / forcible entry and detainer) proceedings against you in accordance with the laws of the State of **{{governing_state}}** to recover possession of the Premises, unpaid rent, and any court costs or damages permitted by law. Landlord will NOT engage in any unlawful lockouts or utility shutoffs; only a court order can compel eviction.\n\n## 6. Reservation of Rights & Governing Law\nNothing in this Notice waives any rights or remedies available to Landlord or Tenant under the Lease, federal law, or the laws of the State of **{{governing_state}}**. Tenant may have additional rights under state or local tenant-protection laws, including right-to-counsel or rental assistance programs.\n\n## 7. Landlord Signature & Certificate of Service\n**Issued By:**\nSignature: ______________________________  Date: {{notice_date}}\nPrinted Name: {{landlord_name}}\nContact: {{landlord_contact}}\n\n**Certificate of Service:**\nI certify that on **{{notice_date}}**, I served a true and correct copy of this Notice upon **{{tenant_name}}** at **{{property_address}}** via: **{{service_method}}**.\n\nServer Signature: ________________________  Date: _______________\nServer Printed Name: _____________________\n"
+  },
+  {
+    "id": "tpl-real-estate-purchase-offer",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Residential Real Estate Purchase & Sale Agreement",
+    "category": "real_estate",
+    "aliases": [
+      "Home Purchase Offer",
+      "Real Estate Purchase Contract",
+      "FSBO Purchase Agreement",
+      "Offer to Purchase Real Estate"
+    ],
+    "summary": "Comprehensive residential real estate purchase and sale agreement for buyer-seller transactions (including For Sale By Owner deals). Covers property and legal description, purchase price, earnest money escrow, financing/inspection/appraisal contingencies, marketable title, closing costs, prorations, and default remedies.",
+    "stateClauseHooks": [
+      "governing_law",
+      "consumer_udap"
+    ],
+    "notarizationOrWitnessNote": "Purchase agreements generally do not require notarization to be binding, though the resulting deed at closing must be notarized and recorded. Many states require specific attorney-review periods or state-promulgated disclosure addenda.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Offer / Agreement Date",
+        "placeholder": "April 12, 2026",
+        "required": true,
+        "helpText": "Date the offer is prepared and signed by Buyer."
+      },
+      {
+        "key": "buyer_name",
+        "label": "Buyer Full Legal Name(s)",
+        "placeholder": "Morgan Avery and Riley Brooks",
+        "required": true,
+        "helpText": "Full legal names of the purchasing party(ies)."
+      },
+      {
+        "key": "seller_name",
+        "label": "Seller Full Legal Name(s)",
+        "placeholder": "Patricia and Robert Sterling",
+        "required": true,
+        "helpText": "Full legal names of the current property owner(s) of record."
+      },
+      {
+        "key": "property_address",
+        "label": "Property Street Address",
+        "placeholder": "415 Sycamore Drive, Raleigh, NC 27608",
+        "required": true,
+        "helpText": "Common street address of the residential property."
+      },
+      {
+        "key": "legal_description",
+        "label": "Legal Description & Parcel ID (APN)",
+        "placeholder": "Lot 14, Block B, Oakwood Heights Subdivision, Wake County, NC; Parcel ID 1704-55-8291",
+        "required": true,
+        "helpText": "Official legal description and tax parcel number from the current deed or county assessor."
+      },
+      {
+        "key": "included_personal_property",
+        "label": "Included Fixtures & Personal Property",
+        "placeholder": "All built-in appliances, refrigerator, washer, dryer, window blinds, and garage door openers",
+        "required": true,
+        "helpText": "Appliances and non-permanent items included in the purchase price."
+      },
+      {
+        "key": "purchase_price",
+        "label": "Total Purchase Price",
+        "placeholder": "$485,000.00",
+        "required": true,
+        "helpText": "Agreed total price for the real property."
+      },
+      {
+        "key": "earnest_money_amount",
+        "label": "Earnest Money Deposit",
+        "placeholder": "$5,000.00",
+        "required": true,
+        "helpText": "Good-faith deposit held in escrow pending closing."
+      },
+      {
+        "key": "escrow_agent_name",
+        "label": "Escrow / Title Company Name",
+        "placeholder": "Piedmont Title & Escrow Services LLC",
+        "required": true,
+        "helpText": "Independent title company, closing attorney, or escrow holder."
+      },
+      {
+        "key": "earnest_money_deadline_days",
+        "label": "Earnest Money Delivery Deadline (Business Days)",
+        "placeholder": "3",
+        "required": true,
+        "helpText": "Business days after mutual acceptance to deposit earnest money."
+      },
+      {
+        "key": "financing_terms",
+        "label": "Financing Contingency Terms",
+        "placeholder": "Conventional 30-year fixed mortgage for 80% of purchase price at not more than 6.75% APR; commitment due within 25 days (or All-Cash Purchase)",
+        "required": true,
+        "helpText": "Loan type, LTV/amount, interest cap, and deadline (or specify Cash Purchase)."
+      },
+      {
+        "key": "inspection_period_days",
+        "label": "Inspection Contingency Period (Days)",
+        "placeholder": "10",
+        "required": true,
+        "helpText": "Calendar days after acceptance for Buyer to complete home inspections and request repairs or cancel."
+      },
+      {
+        "key": "appraisal_contingency",
+        "label": "Appraisal Contingency",
+        "placeholder": "Contingent upon property appraising at or above the Purchase Price by a licensed appraiser",
+        "required": true,
+        "helpText": "Whether closing is conditioned on the property appraising for at least the purchase price."
+      },
+      {
+        "key": "closing_date",
+        "label": "Scheduled Closing Date",
+        "placeholder": "May 29, 2026",
+        "required": true,
+        "helpText": "Target date for closing and transfer of deed."
+      },
+      {
+        "key": "deed_type",
+        "label": "Type of Deed to Be Delivered",
+        "placeholder": "General Warranty Deed (or Special Warranty Deed)",
+        "required": true,
+        "helpText": "Form of deed Seller will execute at closing."
+      },
+      {
+        "key": "offer_expiration",
+        "label": "Offer Expiration Date & Time",
+        "placeholder": "April 14, 2026 at 5:00 PM local time",
+        "required": true,
+        "helpText": "Deadline by which Seller must sign and return this offer."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "North Carolina",
+        "required": true,
+        "helpText": "State where the real property is located."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Nearly all states require Seller Property Condition Disclosures, HOA/condo resale packages, and federal Lead-Based Paint Disclosures (for pre-1978 homes), with statutory buyer cancellation windows if delivered late.",
+      "Several states (including New York, New Jersey, North Carolina, South Carolina, Georgia, and Massachusetts) require or customarily use licensed real estate attorneys to conduct closings or review contracts.",
+      "Transfer taxes, recording fees, and title insurance allocation vary by state and county custom."
+    ],
+    "templateMarkdown": "# RESIDENTIAL REAL ESTATE PURCHASE & SALE AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Real estate transfers involve substantial legal and financial risk and state-mandated disclosures. This template is provided for educational and drafting purposes only and does not constitute legal advice. Have a real estate attorney licensed in {{governing_state}} review this contract before signing.\n\nThis Residential Real Estate Purchase & Sale Agreement (\"Agreement\") is made as of {{effective_date}} by and between **{{buyer_name}}** (\"Buyer\") and **{{seller_name}}** (\"Seller\").\n\n## 1. Property & Included Fixtures\nSeller agrees to sell and convey to Buyer, and Buyer agrees to purchase from Seller, the residential real property commonly known as **{{property_address}}**, legally described as: **{{legal_description}}**, together with all permanent improvements, fixtures, and appurtenances (the \"Property\"). The sale also includes the following personal property at no additional cost, conveyed free of liens: **{{included_personal_property}}**.\n\n## 2. Purchase Price & Earnest Money\nThe total purchase price for the Property is **{{purchase_price}}** (the \"Purchase Price\"), payable in good funds at Closing. Within **{{earnest_money_deadline_days}} business days** after mutual execution of this Agreement, Buyer shall deposit **{{earnest_money_amount}}** as earnest money (\"Earnest Money\") with **{{escrow_agent_name}}** (\"Escrow Agent\"), to be held in a trust/escrow account and credited toward the Purchase Price at Closing or disbursed in accordance with this Agreement.\n\n## 3. Financing Contingency\nBuyer's obligation to close is subject to the following financing terms: **{{financing_terms}}**. Buyer agrees to apply in good faith and provide prompt documentation to the lender. If Buyer is unable to obtain loan commitment despite diligent effort and delivers written notice prior to the financing deadline, this Agreement shall terminate and the Earnest Money shall be refunded to Buyer.\n\n## 4. Inspection & Due Diligence Contingency\nBuyer shall have **{{inspection_period_days}} calendar days** following mutual execution (the \"Inspection Period\") to conduct, at Buyer's expense, physical, structural, roof, pest, radon, environmental, and title inspections. Seller shall provide reasonable access and keep utilities active. Prior to expiration of the Inspection Period, Buyer may deliver written notice either: (a) terminating this Agreement for a full refund of the Earnest Money; or (b) requesting specified repairs or closing credits. If the parties do not reach written agreement on requested repairs, Buyer may terminate and receive a refund of the Earnest Money.\n\n## 5. Appraisal Contingency\n**Appraisal Terms:** {{appraisal_contingency}}. If the Property fails to appraise for at least the Purchase Price and Seller declines to reduce the Purchase Price to the appraised value, Buyer may terminate this Agreement by written notice and receive a full refund of the Earnest Money.\n\n## 6. Marketable Title, Disclosures & Closing\nClosing shall occur on or before **{{closing_date}}** (\"Closing\") through **{{escrow_agent_name}}**. At Closing, Seller shall convey good, marketable, and insurable fee simple title via a **{{deed_type}}**, free and clear of all monetary liens and encumbrances except customary utility easements and current-year taxes not yet due. Seller shall timely deliver all property condition disclosures required by {{governing_state}} law and federal Lead-Based Paint disclosures (if built before 1978). Property taxes, HOA dues, and municipal assessments shall be prorated as of the Closing date. Possession shall be delivered at Closing, broom-clean and free of tenants unless otherwise agreed in writing.\n\n## 7. Risk of Loss & Default Remedies\nRisk of fire or casualty loss remains with Seller until Closing. If material damage occurs prior to Closing, Buyer may elect to terminate this Agreement and receive a refund of the Earnest Money or proceed to Closing with an assignment of insurance proceeds. If Buyer defaults without legal excuse, Seller may elect to retain the Earnest Money as liquidated damages or pursue remedies permitted under {{governing_state}} law. If Seller defaults, Buyer may seek return of the Earnest Money or pursue specific performance and damages permitted by law.\n\n## 8. Offer Expiration & Governing Law\nThis offer expires if not signed by Seller and delivered back to Buyer by **{{offer_expiration}}**. Time is of the essence. This Agreement constitutes the entire agreement of the parties, may be modified only in writing signed by both parties, and is governed by the laws of the State of **{{governing_state}}**.\n\n## 9. Execution & Acceptance\n**Buyer(s):**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{buyer_name}}\n\n**Seller(s) Acceptance:**\nSignature: ______________________________  Date: _______________\nPrinted Name: {{seller_name}}\n"
+  },
+  {
+    "id": "tpl-quitclaim-deed",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Quitclaim Deed",
+    "category": "real_estate",
+    "aliases": [
+      "Quit Claim Deed",
+      "Non-Warranty Property Deed",
+      "Family Real Estate Transfer Deed"
+    ],
+    "summary": "Conveyance instrument transferring whatever ownership interest the Grantor currently holds in a parcel of real property to the Grantee, without any warranties or covenants of title. Includes parcel APN, legal description, consideration recital, no-warranty disclaimer, preparer/tax-billing block, and a Notary Acknowledgment for county recording.",
+    "stateClauseHooks": [
+      "governing_law",
+      "estate_witness_notary"
+    ],
+    "notarizationOrWitnessNote": "REQUIRED FOR RECORDING: A Quitclaim Deed must be signed by the Grantor before a licensed Notary Public (and in states such as Florida, Georgia, Connecticut, Louisiana, and South Carolina, also before two subscribing witnesses) and recorded with the County Recorder / Register of Deeds. Verify county margin, font-size, and transfer-tax declaration rules before recording.",
+    "variables": [
+      {
+        "key": "execution_date",
+        "label": "Execution Date",
+        "placeholder": "July 20, 2026",
+        "required": true,
+        "helpText": "Date the Grantor signs this Quitclaim Deed."
+      },
+      {
+        "key": "preparer_name_address",
+        "label": "Prepared By & Return To",
+        "placeholder": "Jamie Lindholm, 900 Westlake Ave N, Seattle, WA 98109",
+        "required": true,
+        "helpText": "Name and address of the person preparing the deed and where the recorded deed should be mailed back."
+      },
+      {
+        "key": "tax_billing_address",
+        "label": "Property Tax Statement Mailing Address",
+        "placeholder": "Jamie Lindholm, 900 Westlake Ave N, Seattle, WA 98109",
+        "required": true,
+        "helpText": "Name and address where the county assessor should send future property tax bills."
+      },
+      {
+        "key": "grantor_name",
+        "label": "Grantor Full Legal Name(s) & Marital Status",
+        "placeholder": "Dana K. Mercer, an unmarried person",
+        "required": true,
+        "helpText": "Exact name(s) of the transferring owner(s) as shown on the prior recorded deed, plus marital status."
+      },
+      {
+        "key": "grantor_address",
+        "label": "Grantor Mailing Address",
+        "placeholder": "1420 Birchwood Ave, Portland, OR 97205",
+        "required": true,
+        "helpText": "Current mailing address of the Grantor."
+      },
+      {
+        "key": "grantee_name",
+        "label": "Grantee Full Legal Name(s) & Vesting",
+        "placeholder": "Jamie Lindholm, as sole and separate property (or Joint Tenants with Right of Survivorship)",
+        "required": true,
+        "helpText": "Exact legal name(s) of the recipient(s) and how title will be held."
+      },
+      {
+        "key": "grantee_address",
+        "label": "Grantee Mailing Address",
+        "placeholder": "900 Westlake Ave N, Seattle, WA 98109",
+        "required": true,
+        "helpText": "Current mailing address of the Grantee."
+      },
+      {
+        "key": "consideration_amount",
+        "label": "Consideration",
+        "placeholder": "Ten Dollars ($10.00) and other good and valuable consideration (or Love and Affection / $0 inter-family gift)",
+        "required": true,
+        "helpText": "Monetary or nominal consideration recited for the transfer (check state transfer tax rules)."
+      },
+      {
+        "key": "county_name",
+        "label": "County Name",
+        "placeholder": "King",
+        "required": true,
+        "helpText": "County where the real property is located."
+      },
+      {
+        "key": "property_address",
+        "label": "Property Common Street Address",
+        "placeholder": "900 Westlake Ave N, Seattle, WA 98109",
+        "required": true,
+        "helpText": "Street address of the real property."
+      },
+      {
+        "key": "parcel_apn",
+        "label": "Assessor's Parcel Number (APN / Tax ID)",
+        "placeholder": "242604-9012-08",
+        "required": true,
+        "helpText": "Official county tax parcel identification number."
+      },
+      {
+        "key": "legal_description",
+        "label": "Full Legal Description",
+        "placeholder": "Lot 7, Block 3, Westlake Addition to the City of Seattle, according to the plat recorded in Volume 12 of Plats, Page 45, records of King County, Washington",
+        "required": true,
+        "helpText": "Exact metes-and-bounds or lot/block/plat legal description copied verbatim from the prior recorded deed."
+      },
+      {
+        "key": "prior_deed_reference",
+        "label": "Prior Recorded Deed Reference",
+        "placeholder": "Recording No. 20190514000842, recorded May 14, 2019, King County Records",
+        "required": true,
+        "helpText": "Book/page or instrument number of the deed by which Grantor acquired title."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing State",
+        "placeholder": "Washington",
+        "required": true,
+        "helpText": "State where the real property is situated."
+      }
+    ],
+    "jurisdictionNotes": [
+      "A Quitclaim Deed does NOT remove the Grantor from an existing mortgage and may trigger a lender's 'due-on-sale' clause unless protected by federal Garn-St. Germain Act exemptions (e.g., certain spouse, child, or revocable trust transfers).",
+      "Transferring property by Quitclaim Deed can affect existing title insurance coverage, homestead exemptions, property tax reassessment (e.g., California Proposition 13/19), and Medicaid look-back eligibility.",
+      "Counties enforce strict formatting rules (such as a 3-inch top margin on page 1 for recording stamps) and require accompanying state real estate excise or transfer tax affidavits."
+    ],
+    "templateMarkdown": "# QUITCLAIM DEED\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Recording a defective deed can cloud title to real estate, trigger mortgage due-on-sale clauses, or create unintended tax consequences. This template is for educational and drafting purposes only. Consult a real estate attorney or title officer in {{governing_state}} before signing or recording.\n\n**Prepared By / Return Recorded Deed To:** {{preparer_name_address}}\n**Send Property Tax Statements To:** {{tax_billing_address}}\n**Assessor's Parcel Number (APN):** {{parcel_apn}}\n\n## 1. Parties & Consideration\nTHIS QUITCLAIM DEED is executed on **{{execution_date}}** by **{{grantor_name}}**, whose mailing address is **{{grantor_address}}** (\"Grantor\"), in favor of **{{grantee_name}}**, whose mailing address is **{{grantee_address}}** (\"Grantee\").\n\nFOR AND IN CONSIDERATION of **{{consideration_amount}}**, the receipt and sufficiency of which are hereby acknowledged, Grantor does hereby remise, release, convey, and forever quitclaim unto Grantee, and Grantee's heirs, successors, and assigns forever, all right, title, interest, claim, and demand which Grantor now has in and to the real property described in Section 2.\n\n## 2. Property & Legal Description\nThe real property conveyed by this Quitclaim Deed is situated in the County of **{{county_name}}**, State of **{{governing_state}}**, commonly known as **{{property_address}}**, Assessor's Parcel Number **{{parcel_apn}}**, and more particularly described as follows:\n\n> **{{legal_description}}**\n\n**Derivation of Title:** Being the same property acquired by Grantor pursuant to **{{prior_deed_reference}}**.\n\n## 3. No Warranties of Title\nTHIS CONVEYANCE IS MADE STRICTLY ON AN \"AS-IS\" QUITCLAIM BASIS. Grantor makes **no representations, covenants, or warranties of title**—express, implied, or statutory—including no warranty that Grantor holds valid or marketable title, no warranty against encumbrances, liens, mortgages, or unpaid taxes, and no obligation to defend title against third-party claims.\n\n## 4. Subject to Existing Encumbrances\nThis conveyance is made subject to all existing easements, covenants, conditions, restrictions, reservations, zoning ordinances, real property taxes, assessments, mortgages, and deeds of trust of record. Grantee acknowledges that execution of this Quitclaim Deed does not release Grantor from any existing mortgage note unless the lender consents in writing.\n\n## 5. Habendum Clause\nTO HAVE AND TO HOLD all of Grantor's right, title, and interest in the above-described real property, together with all improvements and appurtenances thereunto belonging, unto Grantee and Grantee's heirs, successors, and assigns forever, so that neither Grantor nor Grantor's heirs or assigns shall hereafter claim any right or title to said premises.\n\n## 6. Governing Law & Recording\nThis Quitclaim Deed shall be construed and governed in accordance with the real property laws of the State of **{{governing_state}}** and is intended for recording in the official land records of **{{county_name}} County**, {{governing_state}}.\n\n## 7. Execution, Witnesses & Notary Acknowledgment\nIN WITNESS WHEREOF, Grantor has executed this Quitclaim Deed on **{{execution_date}}**.\n\n**Grantor:**\nSignature: ______________________________  Date: {{execution_date}}\nPrinted Name: {{grantor_name}}\n\n**Witnesses (complete if required by {{governing_state}} law):**\nWitness 1 Signature: _____________________  Printed Name: _____________________\nWitness 2 Signature: _____________________  Printed Name: _____________________\n\n---\n\n### STATE OF {{governing_state}} ) ss.\n### COUNTY OF {{county_name}} )\n\nOn this ______ day of ________________________, 20____, before me, the undersigned Notary Public, personally appeared **{{grantor_name}}**, personally known to me (or proved to me on the basis of satisfactory evidence) to be the person(s) whose name(s) is/are subscribed to this Quitclaim Deed, and acknowledged that they executed the same as their free and voluntary act and deed for the uses and purposes therein mentioned.\n\nWITNESS my hand and official seal.\n\nNotary Public Signature: _____________________________________\nPrinted Name: _______________________________________________\nMy Commission Expires: ______________________________________\n*(Affix Official Notarial Seal)*\n"
+  }
+]

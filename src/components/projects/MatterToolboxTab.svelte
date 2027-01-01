@@ -15,6 +15,7 @@
     type ConflictMatch,
     type ContractLintReport
   } from '../../lib/utils/legalLinters';
+  import StateContractGeneratorView from '../library/StateContractGeneratorView.svelte';
   import AudioEvidencePanel from './AudioEvidencePanel.svelte';
   import RedlineStudioPanel from './RedlineStudioPanel.svelte';
 
@@ -30,6 +31,7 @@
 
   type ActiveToolId =
     | 'hub'
+    | 'contracts'
     | 'audio'
     | 'deadlines'
     | 'redline'
@@ -170,6 +172,15 @@
     </div>
 
     <div class="tool-grid">
+      <button type="button" class="tool-card featured" onclick={() => (activeTool = 'contracts')}>
+        <div class="tc-top">
+          <span class="tc-icon">📜</span>
+          <span class="badge badge-brand">51 States · Personal &amp; Biz</span>
+        </div>
+        <h4>State Contract Template Library</h4>
+        <p>Assemble 46+ personal &amp; business contracts tailored to {project.jurisdictionStateCode || 'any U.S. state'} with required-field checklists and statutory compliance alerts.</p>
+      </button>
+
       <button type="button" class="tool-card featured" onclick={() => (activeTool = 'audio')}>
         <div class="tc-top">
           <span class="tc-icon">🎙️</span>
@@ -250,7 +261,15 @@
       <span class="muted">Active Matter: <strong>{project.name}</strong> ({project.jurisdiction})</span>
     </div>
 
-    {#if activeTool === 'audio'}
+    {#if activeTool === 'contracts'}
+      <div class="focused-card">
+        <StateContractGeneratorView
+          initialStateCode={project.jurisdictionStateCode}
+          compactHeader={true}
+          onSavedDraft={onRefreshVault}
+        />
+      </div>
+    {:else if activeTool === 'audio'}
       <AudioEvidencePanel {project} onSavedToVault={onRefreshVault} />
     {:else if activeTool === 'deadlines'}
       <div class="focused-card">

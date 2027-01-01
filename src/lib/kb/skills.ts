@@ -264,6 +264,33 @@ export const LEGAL_SKILLS: LegalSkill[] = [
     ],
     exitCriteria:
       'All citations audited, math verified, disclaimers present, and Matter Workbench synced at phase "verify".'
+  },
+  {
+    id: 'contract-template-assembly-by-state',
+    title: 'State-Specific Personal & Business Contract Template Assembly',
+    phase: 'draft',
+    standardRef: '50-State + D.C. Statutory Contract Compliance & Field-Guided Drafting',
+    whenToLoad:
+      'Load whenever the user asks for a personal or business contract template tailored to a specific U.S. state (e.g., Residential Lease, Prenuptial Agreement, Will/Trust/POA, Bill of Sale, Personal Loan, LLC Operating Agreement, MSA, NDA, Independent Contractor, Non-Compete, Employment Offer, Severance, or Settlement).',
+    summary:
+      'Guides the agent to select the exact clean-room template, retrieve the governing state statutory profile, call out every required template field to gather from the user, inject state-specific compliance clauses/traps, and save the assembled contract to Work Product Studio.',
+    checklist: [
+      '1. Classify Audience & Contract Type: Determine whether the user needs a Personal (Real Estate, Finance/Sales, Family/Estate/POA) or Business (Formation, Commercial/SaaS, Employment/HR, IP/Privacy, Settlement) template, and call search_templates_and_clauses to locate the exact template ID.',
+      '2. Identify Governing State: Confirm the 2-letter U.S. state code (defaulting to active project jurisdiction if attached). Call assemble_state_contract_template with template_id, state_code, and any field_values already provided by the user.',
+      '3. Call Out Required Template Fields Clearly: Present a clean, scannable checklist of EVERY required field (`fieldsChecklist` / `missingRequiredFields`) with plain-English labels and examples so the user knows exactly what to supply or verify before signing.',
+      '4. Highlight State-Specific Statutory Traps: Explicitly surface every item in `stateComplianceAlerts` (e.g., CA/MN/ND/OK non-compete bans, CA/GA pre-dispute jury waiver bans, CA Civ. Code § 1542 unknown-claims waiver, Community Property rules in AZ/CA/ID/LA/NV/NM/TX/WA/WI, state residential security deposit caps & return deadlines, ABC worker classification tests, or witness/notary/recording formalities).',
+      '5. Save & Lint Draft: When the user provides values (or asks for a ready-to-fill draft), pass `save_to_project: true` or call `save_work_product_draft` and remind the user to run the deterministic Contract Linter and have licensed local counsel review before execution.'
+    ],
+    keyQuestions: [
+      'Which U.S. state governs this contract (or where is the property/worker located)?',
+      'Do you have the party legal names, addresses, dollar amounts, and key dates ready to populate the template fields now, or would you like a clean template with all required fields clearly listed?'
+    ],
+    pitfallsToAvoid: [
+      'Never silently omit state statutory traps (such as drafting an enforceable-looking employee non-compete in California or omitting Cal. Civ. Code § 1542 in a California general release).',
+      'Never invent missing personal details (names, VINs, parcel numbers, dollar amounts) — leave unfilled required fields clearly called out in the checklist.'
+    ],
+    exitCriteria:
+      'Correct state-tailored template assembled via assemble_state_contract_template, all required template fields called out, state compliance alerts highlighted, and draft saved to Work Product Studio when requested.'
   }
 ];
 

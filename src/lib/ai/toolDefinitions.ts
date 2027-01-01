@@ -406,5 +406,34 @@ export const LEGAL_TOOLS: ToolDefinition[] = [
       },
       required: ['kind', 'title', 'content_markdown']
     }
+  },
+  {
+    name: 'assemble_state_contract_template',
+    description:
+      'Deterministically assemble ANY of DocketKit’s 46 Personal & Business clean-room contract templates tailored to ANY of the 51 U.S. jurisdictions (50 States + D.C.). Returns the full state-tailored contract Markdown with state statutory addendum, a complete checklist of every required template field (filled vs. missing), state compliance alerts (non-compete bans, jury waiver bans, deposit caps, community property, § 1542, witness/notary rules), and deterministic lint score. Optionally saves directly to Work Product Studio.',
+    parameters: {
+      type: 'object',
+      properties: {
+        template_id: {
+          type: 'string',
+          description:
+            'Template ID from search_templates_and_clauses (e.g., "tpl-residential-lease", "tpl-prenuptial-agreement", "tpl-vehicle-bill-of-sale", "tpl-llc-operating-agreement", "tpl-mutual-nda", "tpl-independent-contractor", "tpl-last-will-testament").'
+        },
+        state_code: {
+          type: 'string',
+          description: '2-letter U.S. state or DC code (e.g., "CA", "TX", "NY", "FL", "DE", "DC").'
+        },
+        field_values: {
+          type: 'object',
+          description:
+            'Optional key-value map of template variable keys to user-supplied strings (e.g., {"landlord_name": "Jane Doe", "monthly_rent": "$2,400"}).'
+        },
+        save_to_project: {
+          type: 'boolean',
+          description: 'If true and an active project is attached, saves the assembled state-tailored contract into Work Product Studio.'
+        }
+      },
+      required: ['template_id', 'state_code']
+    }
   }
 ];

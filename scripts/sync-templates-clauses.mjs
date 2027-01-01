@@ -850,14 +850,49 @@ const CLAUSES = [
   }
 ];
 
+// Load modular personal & business contract template batches from data-sources/templates/*.json
+const MODULAR_DIR = path.resolve(__dirname, '..', 'data-sources', 'templates');
+const allTemplates = TEMPLATES.map((t) => ({
+  audience: t.category === 'litigation_brief' || t.category === 'discovery' ? 'both' : 'business',
+  ...t
+}));
+const existingIds = new Set(allTemplates.map((t) => t.id));
+
+if (fs.existsSync(MODULAR_DIR)) {
+  const files = fs
+    .readdirSync(MODULAR_DIR)
+    .filter((f) => f.endsWith('.json'))
+    .sort();
+  for (const file of files) {
+    const raw = fs.readFileSync(path.join(MODULAR_DIR, file), 'utf8');
+    const batch = JSON.parse(raw);
+    if (!Array.isArray(batch)) {
+      throw new Error(`Expected JSON array in ${file}`);
+    }
+    for (const tpl of batch) {
+      if (!tpl.id || !tpl.title || !tpl.templateMarkdown || !Array.isArray(tpl.variables)) {
+        throw new Error(`Invalid template entry in ${file}: ${tpl?.id || 'unknown'}`);
+      }
+      if (existingIds.has(tpl.id)) {
+        // Modular file overrides legacy stub if same ID
+        const idx = allTemplates.findIndex((x) => x.id === tpl.id);
+        if (idx >= 0) allTemplates[idx] = tpl;
+      } else {
+        allTemplates.push(tpl);
+        existingIds.add(tpl.id);
+      }
+    }
+  }
+}
+
 const dataset = {
-  source: 'DocketKit Open Legal Templates & Commercial Clause Playbook',
+  source: 'DocketKit Open Legal Templates & Commercial Clause Playbook (Personal + Business, 51-Jurisdiction Ready)',
   attribution:
     'Apache-2.0 clean-room educational templates and clause fallback playbooks authored for DocketKit. Not legal advice; customize with licensed counsel for governing jurisdiction.',
   dateGenerated: new Date().toISOString().slice(0, 10),
-  templateCount: TEMPLATES.length,
+  templateCount: allTemplates.length,
   clauseCount: CLAUSES.length,
-  templates: TEMPLATES,
+  templates: allTemplates,
   clauses: CLAUSES
 };
 

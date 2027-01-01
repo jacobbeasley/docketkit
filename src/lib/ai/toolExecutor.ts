@@ -5,8 +5,13 @@ import { lookupLegalGlossary } from '../kb/legalGlossary';
 import { applyPreScreenSafetyFloor, evaluateLegalRiskFlags } from '../kb/riskFlags';
 import { searchLegalKB } from '../kb/search';
 import { getSkillById } from '../kb/skills';
+import { assembleStateSpecificContract } from '../kb/stateContractEngine';
 import { getStateLawByCode, lookupStateLaw, STATE_LAW_ATTRIBUTION } from '../kb/stateLaw';
-import { getTemplateOrClauseById, searchTemplatesAndClauses } from '../kb/templatesAndClauses';
+import {
+  getTemplateOrClauseById,
+  loadTemplatesClausesDataset,
+  searchTemplatesAndClauses
+} from '../kb/templatesAndClauses';
 import { searchProjectVaultDocuments } from '../kb/vaultSearch';
 import {
   buildVaultExtractionMatrix,
@@ -592,6 +597,74 @@ export async function executeLegalTool(
         kind: saved.kind,
         revisionNumber: (saved.revisions?.length ?? 0) + 1,
         note: 'Draft saved in Project Work Product Studio & available for side-by-side preview/export. Do NOT call save_work_product_draft again for this same draft.'
+      };
+    }
+
+    case 'assemble_state_contract_template': {
+      const templateId = String(args.template_id ?? '').trim();
+      const rawState = String(args.state_code ?? ctx.project?.jurisdictionStateCode ?? '').trim();
+      if (!templateId || !rawState) {
+        return { error: 'Both template_id and state_code (e.g. "CA", "TX", "NY") are required.' };
+      }
+      const [tplDs, stateRes] = await Promise.all([
+        loadTemplatesClausesDataset(),
+        lookupStateLaw(rawState)
+      ]);
+      const tpl =
+        tplDs.templates.find((t) => t.id === templateId) ??
+        tplDs.templates.find((t) => t.title.toLowerCase().includes(templateId.toLowerCase()));
+      if (!tpl) {
+        return {
+          error: `Template "${templateId}" not found. Call search_templates_and_clauses first to inspect available template IDs.`
+        };
+      }
+      const stateProfile = stateRes.matches[0];
+      if (!stateProfile) {
+        return { error: `State "${rawState}" not recognized. Provide a valid U.S. state name or 2-letter code.` };
+      }
+      const rawVals =
+        args.field_values && typeof args.field_values === 'object'
+          ? (args.field_values as Record<string, unknown>)
+          : {};
+      const stringVals: Record<string, string> = {};
+      for (const [k, v] of Object.entries(rawVals)) {
+        if (v !== undefined && v !== null) stringVals[k] = String(v);
+      }
+
+      const assembled = assembleStateSpecificContract(tpl, stateProfile, stringVals);
+      ctx.onCitation?.('tpl', tpl.id);
+      ctx.onCitation?.('state', stateProfile.stateCode);
+
+      let savedArtifactId: string | undefined;
+      if (args.save_to_project && ctx.includeProjectContext && ctx.project) {
+        const saved = await ctx.saveWorkProductDraft({
+          kind: 'contract_draft',
+          title: `${tpl.title} (${stateProfile.stateCode})`,
+          contentMarkdown: assembled.renderedMarkdown,
+          templateId: tpl.id,
+          revisionNote: `Assembled for ${stateProfile.stateName} (${stateProfile.stateCode})`
+        });
+        if (saved) {
+          ctx.onDraftArtifactSaved?.(saved);
+          savedArtifactId = saved.id;
+        }
+      }
+
+      return {
+        templateId: assembled.templateId,
+        templateTitle: assembled.templateTitle,
+        audience: assembled.audience,
+        stateCode: assembled.stateCode,
+        stateName: assembled.stateName,
+        citationTokens: [`[[tpl:${tpl.id}]]`, `[[state:${stateProfile.stateCode}]]`],
+        stateComplianceAlerts: assembled.stateComplianceAlerts,
+        fieldsChecklist: assembled.fieldsChecklist,
+        missingRequiredFields: assembled.missingRequiredFields,
+        lintScore: assembled.lintReport.score,
+        savedArtifactId,
+        renderedMarkdown: ctx.compactMode
+          ? assembled.renderedMarkdown.slice(0, 4200)
+          : assembled.renderedMarkdown
       };
     }
 

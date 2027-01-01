@@ -124,6 +124,12 @@ export function lintContractDraft(markdown: string): ContractLintReport {
     for (const m of refMatches) {
       const ref = m[1];
       const major = ref.split('.')[0];
+      const majorNum = Number(major);
+      const before = text.slice(Math.max(0, (m.index ?? 0) - 24), m.index ?? 0);
+      // Skip statutory citations like "Civil Code Section 1542", "U.S.C. Section 1983", "IRC Section 83"
+      if (majorNum >= 100 || /(?:Code|Stat\.?|Act|U\.S\.C\.?|C\.F\.R\.?|IRC|Title)\s+$/i.test(before)) {
+        continue;
+      }
       if (!sectionNums.has(ref) && !sectionNums.has(major) && !reportedRefs.has(ref)) {
         reportedRefs.add(ref);
         issues.push({

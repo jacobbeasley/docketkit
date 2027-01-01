@@ -1,0 +1,979 @@
+[
+  {
+    "id": "tpl-prenuptial-agreement",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Prenuptial (Antenuptial) Agreement",
+    "category": "family_estate",
+    "aliases": [
+      "prenup",
+      "antenuptial agreement",
+      "premarital agreement",
+      "pre-marriage contract"
+    ],
+    "summary": "A comprehensive premarital agreement establishing separate versus marital or community property classifications, debt allocation, spousal support terms, and estate rights prior to marriage. Includes mandatory financial disclosure schedules, voluntariness recitals, and independent legal counsel acknowledgments designed for enforceability under state premarital agreement statutes.",
+    "stateClauseHooks": [
+      "governing_law",
+      "community_property",
+      "estate_witness_notary"
+    ],
+    "notarizationOrWitnessNote": "Both parties should sign before a notary public well in advance of the wedding date (commonly at least 30 days prior, and at least 7 days after receiving the final draft in states such as California). Some states also require two witnesses or recordation if real property titles are affected.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Execution Date",
+        "placeholder": "January 15, 2026",
+        "required": true,
+        "helpText": "Date on which both parties execute this Prenuptial Agreement prior to marriage."
+      },
+      {
+        "key": "party_a_name",
+        "label": "First Party Full Legal Name",
+        "placeholder": "Jordan M. Ellis",
+        "required": true,
+        "helpText": "Full legal name of the first prospective spouse."
+      },
+      {
+        "key": "party_a_address",
+        "label": "First Party Current Address",
+        "placeholder": "410 Oakridge Lane, Austin, TX 78704",
+        "required": true,
+        "helpText": "Primary residential address of the first prospective spouse."
+      },
+      {
+        "key": "party_b_name",
+        "label": "Second Party Full Legal Name",
+        "placeholder": "Taylor R. Chen",
+        "required": true,
+        "helpText": "Full legal name of the second prospective spouse."
+      },
+      {
+        "key": "party_b_address",
+        "label": "Second Party Current Address",
+        "placeholder": "825 Cedar Park Drive, Austin, TX 78702",
+        "required": true,
+        "helpText": "Primary residential address of the second prospective spouse."
+      },
+      {
+        "key": "planned_marriage_date",
+        "label": "Planned Marriage Date",
+        "placeholder": "June 20, 2026",
+        "required": true,
+        "helpText": "Expected date of the parties' legal marriage ceremony."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Texas",
+        "required": true,
+        "helpText": "U.S. state whose premarital agreement and family laws govern this Agreement."
+      },
+      {
+        "key": "party_a_separate_assets",
+        "label": "First Party Separate Assets Summary (Schedule A)",
+        "placeholder": "Primary residence at 410 Oakridge Lane (est. value $420,000); brokerage account ending in 4412 ($135,000); 401(k) account ($98,000); 2023 Honda CR-V.",
+        "required": true,
+        "helpText": "Detailed disclosure of all real estate, financial accounts, business interests, retirement assets, and major personal property owned by the first party."
+      },
+      {
+        "key": "party_b_separate_assets",
+        "label": "Second Party Separate Assets Summary (Schedule B)",
+        "placeholder": "Savings and investment accounts ($160,000); 100% membership interest in Chen Design Studio LLC (est. value $210,000); IRA ($74,000).",
+        "required": true,
+        "helpText": "Detailed disclosure of all real estate, financial accounts, business interests, retirement assets, and major personal property owned by the second party."
+      },
+      {
+        "key": "party_a_debts",
+        "label": "First Party Pre-Marital Debts (Schedule A)",
+        "placeholder": "Mortgage on 410 Oakridge Lane ($240,000); federal student loans ($18,500).",
+        "required": true,
+        "helpText": "Complete list of existing mortgages, loans, credit balances, tax liabilities, or contingent obligations of the first party (or state 'None')."
+      },
+      {
+        "key": "party_b_debts",
+        "label": "Second Party Pre-Marital Debts (Schedule B)",
+        "placeholder": "Auto loan ($14,200); business line of credit ($9,000).",
+        "required": true,
+        "helpText": "Complete list of existing mortgages, loans, credit balances, tax liabilities, or contingent obligations of the second party (or state 'None')."
+      },
+      {
+        "key": "marital_property_terms",
+        "label": "Marital / Joint Property Treatment",
+        "placeholder": "Only assets expressly titled in both parties' joint names or deposited into designated joint accounts shall be treated as marital or community property; earnings deposited into individual accounts remain separate property.",
+        "required": true,
+        "helpText": "Specify how income and property acquired during the marriage will be classified and divided."
+      },
+      {
+        "key": "spousal_support_terms",
+        "label": "Spousal Support / Alimony Terms",
+        "placeholder": "Each party waives any claim to temporary or permanent spousal support or alimony upon dissolution, provided such waiver is enforceable under applicable law and does not render either party eligible for public assistance.",
+        "required": true,
+        "helpText": "Describe any waiver, cap, duration formula, or reservation of spousal support/alimony rights."
+      },
+      {
+        "key": "party_a_counsel",
+        "label": "First Party Legal Counsel (or Waiver Statement)",
+        "placeholder": "Morgan Vance, Esq., Vance Family Law PLLC (or 'Party A was advised of the right to retain independent legal counsel and voluntarily elected to proceed without counsel').",
+        "required": true,
+        "helpText": "Name and firm of the first party's independent attorney, or an express written acknowledgment of opportunity to retain counsel."
+      },
+      {
+        "key": "party_b_counsel",
+        "label": "Second Party Legal Counsel (or Waiver Statement)",
+        "placeholder": "Elena Morales, Esq., Morales & Partners LLP (or 'Party B was advised of the right to retain independent legal counsel and voluntarily elected to proceed without counsel').",
+        "required": true,
+        "helpText": "Name and firm of the second party's independent attorney, or an express written acknowledgment of opportunity to retain counsel."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Most U.S. states follow either the Uniform Premarital Agreement Act (UPAA) or the Uniform Premarital and Marital Agreements Act (UPMAA), under which an agreement may be invalidated if executed involuntarily, without fair and reasonable financial disclosure, or if unconscionable when executed.",
+      "Several jurisdictions—most notably California (Cal. Fam. Code § 1612(c) and § 1615)—impose strict procedural safeguards, including a mandatory 7-calendar-day waiting period between presentation of the final agreement and signing, and require independent legal counsel for any enforceable waiver of spousal support.",
+      "No U.S. jurisdiction permits a prenuptial agreement to predetermine child custody or adversely restrict child support; courts always retain authority to decide child-related matters based on the best interests of the child."
+    ],
+    "templateMarkdown": "# PRENUPTIAL (ANTENUPTIAL) AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting-assistance purposes only and does not constitute legal advice. Premarital agreements are strictly scrutinized by courts and carry state-specific formal requirements (including waiting periods, notarization, and independent counsel rules). Each party should have this Agreement reviewed by separate, independent family law counsel licensed in {{governing_state}} before signing.\n\n## 1. Parties, Recitals, and Effective Date\n\nThis Prenuptial Agreement (the \"Agreement\") is entered into on {{effective_date}} by and between **{{party_a_name}}**, residing at {{party_a_address}} (\"Party A\"), and **{{party_b_name}}**, residing at {{party_b_address}} (\"Party B\"). Party A and Party B are collectively referred to as the \"Parties.\"\n\nThe Parties contemplate entering into a legal marriage on or about {{planned_marriage_date}}. This Agreement shall become effective only upon the solemnization of the Parties' legal marriage. If the Parties do not marry, this Agreement shall be null and void and of no legal force or effect.\n\n## 2. Full and Fair Financial Disclosure\n\nEach Party acknowledges that prior to executing this Agreement, the other Party provided a full, fair, and reasonable disclosure of all material assets, income, liabilities, and financial obligations. The Parties incorporate the following disclosure schedules into this Agreement:\n\n- **Schedule A — Party A Assets:** {{party_a_separate_assets}}\n- **Schedule A — Party A Liabilities:** {{party_a_debts}}\n- **Schedule B — Party B Assets:** {{party_b_separate_assets}}\n- **Schedule B — Party B Liabilities:** {{party_b_debts}}\n\nEach Party confirms that they have had adequate time and opportunity to review the other Party's financial disclosures, ask questions, and request supporting documentation (such as tax returns, account statements, or valuations), and voluntarily waives any further disclosure beyond that set forth herein.\n\n## 3. Separate Property\n\nAll property, real or personal, tangible or intangible, owned by either Party prior to the marriage—including all assets listed in Section 2—together with all appreciation, income, dividends, rents, profits, substitutions, exchanges, and proceeds derived therefrom, shall remain the sole and separate property of the owning Party. In addition, any property acquired by either Party during the marriage by gift, bequest, devise, descent, or inheritance shall remain the sole and separate property of the recipient Party.\n\nEach Party retains the sole right to manage, control, encumber, sell, transfer, or dispose of their separate property without the consent or joinder of the other Party, and each Party agrees to execute any deeds, releases, or instruments reasonably required to confirm the separate character of such property.\n\n## 4. Marital or Community Property\n\nWith respect to property, earnings, and assets acquired during the marriage, the Parties agree as follows: {{marital_property_terms}}\n\nUnless expressly provided otherwise in a written instrument signed by both Parties, the commingling of separate property with joint funds shall not convert the traceable separate portion into marital or community property. Upon any dissolution of marriage or legal separation, jointly titled or marital/community property shall be divided equitably or in proportion to the Parties' documented ownership shares.\n\n## 5. Pre-Marital and Marital Debts\n\nEach Party shall remain solely responsible for all debts, loans, tax obligations, and liabilities incurred by that Party prior to the marriage (including those listed in Section 2) as well as any debt incurred solely in that Party's individual name during the marriage without the other Party's written consent. Each Party agrees to indemnify and hold the other Party harmless from any claims, judgments, or collection actions arising out of such separate debts. Joint debts expressly co-signed by both Parties shall be shared equally unless otherwise agreed in writing.\n\n## 6. Spousal Support and Alimony\n\nIn the event of legal separation, divorce, or dissolution of marriage, the Parties agree to the following terms regarding spousal support, maintenance, or alimony: {{spousal_support_terms}}\n\nNothing in this Agreement shall limit or adversely affect the right of any child of the Parties to receive child support, nor shall this Agreement predetermine child custody or parenting time, which remain subject to applicable law and the best interests of the child.\n\n## 7. Estate Rights and Death of a Party\n\nSubject to any contrary provisions in a valid Last Will and Testament, Revocable Trust, or beneficiary designation executed after the marriage, each Party waives any statutory elective share, forced share, dower, curtesy, homestead allowance, or intestate succession right in the separate property of the other Party upon death. Nothing in this Section 7 prevents either Party from voluntarily making testamentary gifts, trust provisions, or beneficiary designations in favor of the other Party.\n\n## 8. Voluntariness and Independent Legal Counsel\n\nEach Party represents and warrants that they have entered into this Agreement freely, voluntarily, and without fraud, duress, coercion, or undue influence. The Parties acknowledge their legal representation status as follows:\n\n- **Party A Counsel Acknowledgment:** {{party_a_counsel}}\n- **Party B Counsel Acknowledgment:** {{party_b_counsel}}\n\nEach Party acknowledges that they have read this Agreement in full, understand its legal and financial consequences, and have had ample time prior to {{planned_marriage_date}} to consider its terms.\n\n## 9. General Provisions and Governing Law\n\nThis Agreement shall be governed by and construed in accordance with the laws of the State of {{governing_state}}, without regard to conflict-of-law principles. This Agreement constitutes the entire understanding between the Parties concerning the subject matter hereof and may be amended or revoked only by a written instrument signed and notarized by both Parties. If any provision of this Agreement is held invalid or unenforceable by a court of competent jurisdiction, the remaining provisions shall remain in full force and effect.\n\n## 10. Execution and Notarization\n\nIN WITNESS WHEREOF, the Parties have executed this Prenuptial Agreement on {{effective_date}}.\n\n**Party A Signature:** ______________________________________  Date: _________________\nPrinted Name: {{party_a_name}}\n\n**Party B Signature:** ______________________________________  Date: _________________\nPrinted Name: {{party_b_name}}\n\n### Notarial Acknowledgment\n\nState of {{governing_state}} )\nCounty of _____________________ )\n\nOn this _____ day of _____________________, 20_____, before me, the undersigned Notary Public, personally appeared **{{party_a_name}}** and **{{party_b_name}}**, known to me (or satisfactorily proven) to be the persons whose names are subscribed to the foregoing Prenuptial Agreement, and acknowledged that they executed the same voluntarily for the purposes therein contained.\n\nNotary Public Signature: ______________________________________\nMy Commission Expires: __________________  (Notarial Seal)"
+  },
+  {
+    "id": "tpl-cohabitation-agreement",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Cohabitation / Domestic Partnership Property Agreement",
+    "category": "family_estate",
+    "aliases": [
+      "cohabitation agreement",
+      "domestic partnership agreement",
+      "unmarried couple property agreement",
+      "living together agreement"
+    ],
+    "summary": "A property and financial sharing agreement for unmarried cohabiting partners governing a shared residence, household expenses, separate versus jointly acquired property, debt responsibility, and an orderly division process if the relationship ends. Helps prevent costly equitable-claim disputes by documenting ownership expectations clearly in writing.",
+    "stateClauseHooks": [
+      "governing_law",
+      "community_property"
+    ],
+    "notarizationOrWitnessNote": "While most states do not strictly require notarization for a cohabitation contract, having both partners sign before a notary public is strongly recommended—especially if the agreement addresses real estate equity, buyouts, or title transfers.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "February 1, 2026",
+        "required": true,
+        "helpText": "Date the Cohabitation Agreement takes effect."
+      },
+      {
+        "key": "partner_a_name",
+        "label": "Partner A Full Legal Name",
+        "placeholder": "Alex K. Rivera",
+        "required": true,
+        "helpText": "Full legal name of the first cohabiting partner."
+      },
+      {
+        "key": "partner_b_name",
+        "label": "Partner B Full Legal Name",
+        "placeholder": "Samira N. Patel",
+        "required": true,
+        "helpText": "Full legal name of the second cohabiting partner."
+      },
+      {
+        "key": "shared_residence_address",
+        "label": "Shared Residence Address",
+        "placeholder": "1140 Maplewood Avenue, Apt 3B, Portland, OR 97205",
+        "required": true,
+        "helpText": "Street address of the home or apartment the partners share."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Oregon",
+        "required": true,
+        "helpText": "State where the partners reside and whose contract laws govern this Agreement."
+      },
+      {
+        "key": "residence_ownership_terms",
+        "label": "Residence Lease / Ownership Terms",
+        "placeholder": "The residence is owned solely by Partner A; Partner B's monthly contributions constitute shared housing expense payments and do not create an ownership or equity interest unless expressly amended in writing.",
+        "required": true,
+        "helpText": "State whether the home is rented or owned, who holds title or the lease, and whether payments build equity."
+      },
+      {
+        "key": "shared_expenses_split",
+        "label": "Household Expense Split",
+        "placeholder": "Rent/mortgage, utilities, internet, and groceries shall be split 50/50 through a shared household checking account funded on the 1st of each month.",
+        "required": true,
+        "helpText": "Explain how housing costs, utilities, groceries, and recurring household bills are divided."
+      },
+      {
+        "key": "partner_a_separate_property",
+        "label": "Partner A Separate Property",
+        "placeholder": "Personal bank and retirement accounts, 2022 Subaru Outback, personal electronics, and furniture owned prior to cohabitation.",
+        "required": true,
+        "helpText": "Summary of assets owned individually by Partner A."
+      },
+      {
+        "key": "partner_b_separate_property",
+        "label": "Partner B Separate Property",
+        "placeholder": "Personal savings and investment accounts, freelance business equipment, jewelry, and heirloom furniture owned prior to cohabitation.",
+        "required": true,
+        "helpText": "Summary of assets owned individually by Partner B."
+      },
+      {
+        "key": "joint_property_terms",
+        "label": "Jointly Acquired Property Terms",
+        "placeholder": "Major items purchased together with joint funds (value over $500) shall be recorded in a shared inventory and owned in proportion to each partner's documented financial contribution (or 50/50 if paid from the joint account).",
+        "required": true,
+        "helpText": "Rule for determining ownership of furniture, vehicles, or accounts acquired during cohabitation."
+      },
+      {
+        "key": "debt_responsibility_terms",
+        "label": "Debt Responsibility Terms",
+        "placeholder": "Each partner is solely responsible for pre-existing debts and any credit cards, loans, or obligations held in their individual name; only written co-signed obligations are shared jointly.",
+        "required": true,
+        "helpText": "Clarify responsibility for individual versus co-signed debts."
+      },
+      {
+        "key": "separation_notice_days",
+        "label": "Move-Out / Vacate Notice Period (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Number of calendar days' notice allowed for a non-owning partner to vacate the shared residence upon separation."
+      },
+      {
+        "key": "separation_buyout_terms",
+        "label": "Division & Buyout Terms Upon Separation",
+        "placeholder": "Jointly owned items shall be divided by mutual agreement; for any disputed joint asset, one partner may buy out the other's share at fair market value within 45 days, or the item shall be sold and net proceeds split proportionally.",
+        "required": true,
+        "helpText": "Mechanism for dividing or buying out jointly owned property if the relationship ends."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Most U.S. states enforce written cohabitation agreements regarding property and expenses under general contract principles, provided the consideration is not based solely on sexual services (following the widely adopted Marvin v. Marvin framework).",
+      "A small number of states recognize common-law marriage (e.g., Colorado, Iowa, Kansas, Montana, Texas) or committed intimate relationship / meretricious relationship doctrines (e.g., Washington), which can create property rights if partners do not clearly document their intent in writing.",
+      "Unmarried partners do not automatically inherit from one another or hold medical/financial decision-making authority; couples should pair this agreement with a Will, Durable Financial Power of Attorney, and Healthcare Advance Directive."
+    ],
+    "templateMarkdown": "# COHABITATION / DOMESTIC PARTNERSHIP PROPERTY AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting-assistance purposes only and does not constitute legal advice. Property rights between unmarried cohabiting partners vary significantly across U.S. states. Consult a licensed attorney in {{governing_state}} if you own real estate together or have complex shared investments.\n\n## 1. Parties and Purpose\n\nThis Cohabitation Property Agreement (the \"Agreement\") is entered into on {{effective_date}} by and between **{{partner_a_name}}** (\"Partner A\") and **{{partner_b_name}}** (\"Partner B\"), collectively referred to as the \"Partners.\" The Partners currently reside or intend to reside together at {{shared_residence_address}} (the \"Shared Residence\"). The purpose of this Agreement is to establish clear, binding rights and obligations concerning housing, living expenses, separate and joint property, debts, and property division in the event the Partners cease living together.\n\n## 2. Shared Residence and Occupancy\n\nThe Partners agree that ownership, leasing, and equity rights in the Shared Residence are governed as follows: {{residence_ownership_terms}}\n\nNeither Partner shall sublease, assign, or materially alter the Shared Residence without the prior written consent of the other Partner (and the landlord, if applicable).\n\n## 3. Living Expenses and Financial Contributions\n\nDuring the period of cohabitation, shared household expenses shall be allocated as follows: {{shared_expenses_split}}\n\nEach Partner remains responsible for their own personal expenses, including individual health insurance, personal clothing, individual travel, and personal vehicle costs, unless expressly shared by mutual agreement.\n\n## 4. Separate Property\n\nAll assets owned by either Partner prior to {{effective_date}}, together with all appreciation, income, replacements, and proceeds thereof, as well as any individual gifts or inheritances received during cohabitation, shall remain the sole and separate property of the owning Partner. For clarity, the Partners acknowledge their primary separate property as follows:\n\n- **Partner A Separate Property:** {{partner_a_separate_property}}\n- **Partner B Separate Property:** {{partner_b_separate_property}}\n\nNeither Partner acquires any ownership interest in the other Partner's separate property merely by living together or contributing toward routine living expenses under Section 3.\n\n## 5. Jointly Acquired Property\n\nProperty acquired by the Partners together during cohabitation shall be governed as follows: {{joint_property_terms}}\n\nAny real estate or titled vehicle intended to be jointly owned must expressly reflect both Partners' names and ownership form (such as tenants in common with specified percentages or joint tenants with right of survivorship) on the recorded deed or title.\n\n## 6. Debts and Financial Obligations\n\nResponsibility for existing and future liabilities shall be governed as follows: {{debt_responsibility_terms}}\n\nEach Partner agrees to indemnify and hold the other Partner harmless from any claim, judgment, or collection effort arising from that Partner's sole debts.\n\n## 7. Separation, Notice, and Property Division\n\nEither Partner may terminate cohabitation by providing written notice to the other Partner. If one Partner solely owns or leases the Shared Residence, the non-owning Partner shall have at least {{separation_notice_days}} calendar days from written notice to vacate the Shared Residence, during which time both Partners shall continue to honor their expense obligations under Section 3 on a prorated basis.\n\nUpon separation, each Partner shall retain 100% of their separate property described in Section 4. Jointly owned property described in Section 5 shall be divided as follows: {{separation_buyout_terms}}\n\n## 8. No Common-Law Marriage or Implied Support\n\nThe Partners expressly agree that their cohabitation does not create a common-law marriage, partnership, or fiduciary business relationship. Upon separation, neither Partner shall have any obligation to pay ongoing financial support, alimony, or maintenance to the other Partner, and each Partner waives any equitable claim for \"palimony\" or implied-in-fact support.\n\n## 9. Governing Law, Amendment, and Execution\n\nThis Agreement shall be governed by and construed under the laws of the State of {{governing_state}}. This Agreement may be modified or terminated only by a written document signed by both Partners. If the Partners subsequently marry each other, this Agreement shall automatically terminate upon marriage unless expressly incorporated into a valid prenuptial agreement.\n\nIN WITNESS WHEREOF, the Partners have signed this Cohabitation Property Agreement on {{effective_date}}.\n\n**Partner A Signature:** ______________________________________  Date: _________________\nPrinted Name: {{partner_a_name}}\n\n**Partner B Signature:** ______________________________________  Date: _________________\nPrinted Name: {{partner_b_name}}\n\n### Optional Notarial Acknowledgment\n\nState of {{governing_state}} ) County of _____________________ )\n\nSubscribed and sworn to (or affirmed) before me on this _____ day of _____________________, 20_____, by **{{partner_a_name}}** and **{{partner_b_name}}**.\n\nNotary Public Signature: ______________________________________  My Commission Expires: __________________"
+  },
+  {
+    "id": "tpl-divorce-marital-settlement",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Marital Settlement & Separation Agreement",
+    "category": "family_estate",
+    "aliases": [
+      "marital settlement agreement",
+      "divorce settlement agreement",
+      "separation agreement",
+      "MSA",
+      "property settlement agreement"
+    ],
+    "summary": "A comprehensive marital settlement and separation agreement resolving the division of real property, bank and retirement accounts, marital debts, spousal support, tax filing responsibilities, and parenting framework references for uncontested divorce or legal separation. Structured for submission to and incorporation into a final family court decree.",
+    "stateClauseHooks": [
+      "governing_law",
+      "community_property",
+      "estate_witness_notary"
+    ],
+    "notarizationOrWitnessNote": "Both spouses must sign before a notary public (many family courts reject unnotarized settlement agreements). Dividing employer-sponsored retirement plans (such as a 401(k) or pension) typically requires a separate court-approved Qualified Domestic Relations Order (QDRO).",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Date",
+        "placeholder": "March 10, 2026",
+        "required": true,
+        "helpText": "Date on which both spouses sign the Marital Settlement Agreement."
+      },
+      {
+        "key": "spouse_a_name",
+        "label": "Spouse A Full Legal Name",
+        "placeholder": "Casey L. Morgan",
+        "required": true,
+        "helpText": "Full legal name of the first spouse (Petitioner/Plaintiff)."
+      },
+      {
+        "key": "spouse_a_address",
+        "label": "Spouse A Current Address",
+        "placeholder": "204 Birchwood Court, Columbus, OH 43215",
+        "required": true,
+        "helpText": "Current residential address of Spouse A."
+      },
+      {
+        "key": "spouse_b_name",
+        "label": "Spouse B Full Legal Name",
+        "placeholder": "Devon P. Morgan",
+        "required": true,
+        "helpText": "Full legal name of the second spouse (Respondent/Defendant)."
+      },
+      {
+        "key": "spouse_b_address",
+        "label": "Spouse B Current Address",
+        "placeholder": "918 High Street, Apt 402, Columbus, OH 43201",
+        "required": true,
+        "helpText": "Current residential address of Spouse B."
+      },
+      {
+        "key": "marriage_date",
+        "label": "Date of Marriage",
+        "placeholder": "August 14, 2016",
+        "required": true,
+        "helpText": "Date on which the spouses were legally married."
+      },
+      {
+        "key": "separation_date",
+        "label": "Date of Separation",
+        "placeholder": "October 1, 2025",
+        "required": true,
+        "helpText": "Date on which the spouses began living separate and apart with intent to end the marriage."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Ohio",
+        "required": true,
+        "helpText": "State where the dissolution or separation action is filed."
+      },
+      {
+        "key": "court_county",
+        "label": "Filing County / Court Jurisdiction",
+        "placeholder": "Franklin County",
+        "required": true,
+        "helpText": "County in which the divorce or separation decree will be submitted for approval."
+      },
+      {
+        "key": "real_property_division",
+        "label": "Real Property Division Terms",
+        "placeholder": "The marital home at 204 Birchwood Court shall be listed for sale within 60 days; net proceeds after mortgage payoff and closing costs shall be divided 50% to Spouse A and 50% to Spouse B (or state 'The Parties own no marital real property').",
+        "required": true,
+        "helpText": "Specify whether marital real estate will be sold, refinanced, or transferred by quitclaim deed."
+      },
+      {
+        "key": "personal_financial_division",
+        "label": "Personal Property, Bank & Retirement Division",
+        "placeholder": "Joint checking and savings accounts shall be divided equally as of the Effective Date; each spouse retains their own vehicle and personal effects; Spouse A's 401(k) marital portion shall be equalized via QDRO.",
+        "required": true,
+        "helpText": "Detail allocation of bank accounts, vehicles, household goods, investments, and retirement plans."
+      },
+      {
+        "key": "debt_allocation",
+        "label": "Marital & Separate Debt Allocation",
+        "placeholder": "Joint credit card balance ($6,400) shall be paid 50/50 from joint savings prior to closing the account; each spouse assumes all debts solely in their individual name incurred after the separation date.",
+        "required": true,
+        "helpText": "Specify which spouse pays each marital and post-separation debt."
+      },
+      {
+        "key": "spousal_support_terms",
+        "label": "Spousal Support / Alimony Terms",
+        "placeholder": "Both Parties permanently waive spousal support / alimony, OR Spouse A shall pay Spouse B $1,200/month for 24 months terminating upon death or remarriage.",
+        "required": true,
+        "helpText": "State amount, duration, payment method, and termination triggers—or an express mutual waiver."
+      },
+      {
+        "key": "parenting_custody_summary",
+        "label": "Parenting, Custody & Child Support Framework",
+        "placeholder": "The Parties have no minor children together (OR: The Parties have one minor child and are concurrently executing a separate Court-Approved Parenting Plan and Child Support Worksheet addressing legal custody, physical placement, and guideline child support).",
+        "required": true,
+        "helpText": "Confirm whether minor children exist and reference any separate Parenting Plan / Child Support Order required by the court."
+      },
+      {
+        "key": "tax_filing_terms",
+        "label": "Tax Filing & Indemnification Terms",
+        "placeholder": "For tax year 2025, the Parties shall file Married Filing Separately; any prior joint tax liability or refund shall be shared 50/50.",
+        "required": true,
+        "helpText": "Specify tax filing status for the separation year, refund splits, and prior joint-return liability handling."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Family courts in every U.S. state must review and approve a Marital Settlement Agreement before incorporating it into a final divorce decree; judges may reject terms that are unconscionable, lack full financial disclosure, or fail to meet state child support guidelines.",
+      "Community property states (AZ, CA, ID, LA, NV, NM, TX, WA, WI) generally presume a 50/50 split of community assets and debts, while equitable distribution states divide marital property fairly based on statutory factors.",
+      "Creditors are not bound by a divorce agreement between spouses: if a spouse fails to pay an allocated joint debt, the creditor may still pursue the other co-signer, making refinance deadlines and indemnification clauses essential."
+    ],
+    "templateMarkdown": "# MARITAL SETTLEMENT & SEPARATION AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting-assistance purposes only and does not constitute legal advice. Divorce and legal separation agreements require court approval, mandatory state financial disclosure affidavits, and—when minor children or retirement plans are involved—specialized statutory Parenting Plans and Qualified Domestic Relations Orders (QDROs). Consult a licensed family law attorney in {{governing_state}} before signing or filing.\n\n## 1. Parties, Marriage, and Separation\n\nThis Marital Settlement and Separation Agreement (the \"Agreement\") is entered into on {{effective_date}} by and between **{{spouse_a_name}}**, residing at {{spouse_a_address}} (\"Spouse A\"), and **{{spouse_b_name}}**, residing at {{spouse_b_address}} (\"Spouse B\"), collectively referred to as the \"Parties.\"\n\nThe Parties were legally married on {{marriage_date}} and have lived separate and apart since {{separation_date}}. Irreconcilable differences have arisen causing the irretrievable breakdown of the marriage. The Parties intend this Agreement to serve as a full and final settlement of all property, debt, support, and financial rights between them.\n\n## 2. Full Financial Disclosure\n\nEach Party represents and warrants that they have made a full, accurate, and complete disclosure of all marital and separate assets, income, retirement accounts, business interests, and liabilities in accordance with the disclosure rules of {{governing_state}}. Each Party acknowledges that they are entering into this Agreement in reliance upon the accuracy of the other Party's disclosures. Any undisclosed marital asset intentionally concealed by either Party shall remain subject to subsequent court division.\n\n## 3. Division of Real Property\n\nThe Parties' rights, title, and obligations regarding all marital real property shall be resolved as follows: {{real_property_division}}\n\nEach Party agrees to execute and deliver within thirty (30) days of request any quitclaim deeds, listing agreements, closing documents, or refinance authorizations reasonably necessary to carry out this Section 3.\n\n## 4. Division of Personal Property, Bank Accounts, and Retirement Assets\n\nAll bank accounts, investment accounts, vehicles, household furnishings, personal belongings, and retirement benefits shall be divided as follows: {{personal_financial_division}}\n\nWhere division of a qualified retirement plan requires a Qualified Domestic Relations Order (QDRO) or equivalent domestic relations order, both Parties agree to cooperate promptly in preparing, signing, and submitting the order to the court and plan administrator.\n\n## 5. Allocation of Marital and Separate Debts\n\nAll marital and post-separation debts shall be allocated and paid as follows: {{debt_allocation}}\n\nEach Party shall indemnify, defend, and hold the other Party harmless from any liability, claim, collection cost, or attorney's fees arising from any debt assigned to that Party under this Section 5. Neither Party shall incur any new debt in the other Party's name or on any joint credit account after {{effective_date}}.\n\n## 6. Spousal Support (Alimony / Maintenance)\n\nSpousal support, alimony, or maintenance between the Parties shall be governed as follows: {{spousal_support_terms}}\n\nUnless expressly stated otherwise above or required by {{governing_state}} law, any waiver of spousal support is permanent and non-modifiable once approved by the court.\n\n## 7. Parenting, Custody, and Child Support Framework\n\nWith respect to minor children of the marriage, the Parties state as follows: {{parenting_custody_summary}}\n\nThe Parties acknowledge that all matters concerning child custody, parenting time, and child support remain subject to the continuing jurisdiction and approval of the court in accordance with the best interests of the child and applicable {{governing_state}} child support guidelines.\n\n## 8. Tax Filing and Exemptions\n\nTax filing obligations, refunds, and liabilities shall be handled as follows: {{tax_filing_terms}}\n\nEach Party agrees to cooperate in providing necessary tax records (such as W-2s, 1099s, and mortgage interest statements) and to indemnify the other Party for any tax assessment, penalty, or interest resulting from that Party's unreported income or improper deductions.\n\n## 9. Court Incorporation, Governing Law, and General Provisions\n\nThis Agreement shall be submitted to the appropriate family court in {{court_county}}, State of {{governing_state}}, for approval and incorporation into any final Decree of Dissolution of Marriage or Legal Separation. Upon court approval, this Agreement shall be enforceable both as a contract and as an order of the court. This Agreement is governed by the laws of the State of {{governing_state}}, represents the entire agreement of the Parties, and may be modified only by a written instrument signed by both Parties and, where required, approved by the court.\n\n## 10. Execution and Notarial Acknowledgment\n\nEach Party acknowledges that they have read this Agreement carefully, had the opportunity to consult independent legal counsel, and sign this Agreement freely and voluntarily on {{effective_date}}.\n\n**Spouse A Signature:** ______________________________________  Date: _________________\nPrinted Name: {{spouse_a_name}}\n\n**Spouse B Signature:** ______________________________________  Date: _________________\nPrinted Name: {{spouse_b_name}}\n\n### Notarial Acknowledgment\n\nState of {{governing_state}} )\nCounty of {{court_county}} )\n\nOn this _____ day of _____________________, 20_____, before me, the undersigned Notary Public, personally appeared **{{spouse_a_name}}** and **{{spouse_b_name}}**, known to me or proven to be the individuals who executed the foregoing Marital Settlement and Separation Agreement, and acknowledged that they executed the same as their free and voluntary act.\n\nNotary Public Signature: ______________________________________\nMy Commission Expires: __________________  (Notarial Seal)"
+  },
+  {
+    "id": "tpl-last-will-testament",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Last Will and Testament (Simple Will)",
+    "category": "family_estate",
+    "aliases": [
+      "last will and testament",
+      "simple will",
+      "will template",
+      "personal will"
+    ],
+    "summary": "A clear, formal Last Will and Testament enabling a testator to revoke prior wills, direct payment of final debts and expenses, make specific and residuary bequests, appoint an executor and alternate executor, and nominate guardians for minor children. Includes a formal two-witness attestation clause and a self-proving notary affidavit block.",
+    "stateClauseHooks": [
+      "governing_law",
+      "estate_witness_notary"
+    ],
+    "notarizationOrWitnessNote": "Almost all U.S. states require the testator to sign the Will in the physical presence of at least TWO disinterested adult witnesses (persons who are NOT beneficiaries under the Will) who also sign in the testator's presence. Completing the attached Self-Proving Affidavit before a notary public allows the probate court to accept the Will without locating witnesses later (Louisiana has unique notarial-will formalities requiring two witnesses AND a notary for the Will itself).",
+    "variables": [
+      {
+        "key": "execution_date",
+        "label": "Date of Execution",
+        "placeholder": "April 5, 2026",
+        "required": true,
+        "helpText": "Date on which the Testator signs this Will in the presence of witnesses."
+      },
+      {
+        "key": "testator_name",
+        "label": "Testator Full Legal Name",
+        "placeholder": "Margaret E. Alvarez",
+        "required": true,
+        "helpText": "Full legal name of the person making the Will."
+      },
+      {
+        "key": "testator_city_county",
+        "label": "Testator City and County of Residence",
+        "placeholder": "Denver, Denver County",
+        "required": true,
+        "helpText": "City and county where the Testator is domiciled."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Colorado",
+        "required": true,
+        "helpText": "State of the Testator's primary domicile."
+      },
+      {
+        "key": "family_status_statement",
+        "label": "Family Identification Statement",
+        "placeholder": "I am married to Carlos A. Alvarez, and I have two children: Sofia Alvarez (born 2018) and Mateo Alvarez (born 2021).",
+        "required": true,
+        "helpText": "Identify your spouse (if married) and all living children (including adopted children) to avoid unintentional omission claims."
+      },
+      {
+        "key": "executor_name",
+        "label": "Primary Executor (Personal Representative)",
+        "placeholder": "Carlos A. Alvarez",
+        "required": true,
+        "helpText": "Full name of the trusted adult appointed to administer your estate."
+      },
+      {
+        "key": "alternate_executor_name",
+        "label": "Alternate Executor",
+        "placeholder": "Elena Alvarez-Cruz",
+        "required": true,
+        "helpText": "Backup executor if the primary executor is unable or unwilling to serve."
+      },
+      {
+        "key": "specific_bequests",
+        "label": "Specific Bequests (or 'None')",
+        "placeholder": "I give my grandmother's gold locket to my daughter, Sofia Alvarez, and $5,000 to my sister, Elena Alvarez-Cruz.",
+        "required": true,
+        "helpText": "List specific items or cash amounts given to named individuals or charities, or state 'None — all property shall pass under the Residuary Estate clause.'"
+      },
+      {
+        "key": "residuary_beneficiaries",
+        "label": "Residuary Estate Beneficiaries",
+        "placeholder": "I give 100% of my residuary estate to my spouse, Carlos A. Alvarez; if my spouse does not survive me, then in equal shares to my living children, per stirpes.",
+        "required": true,
+        "helpText": "Specify who receives the remainder of your estate after debts, expenses, and specific bequests."
+      },
+      {
+        "key": "minor_guardian_name",
+        "label": "Primary Guardian for Minor Children (or 'Not Applicable')",
+        "placeholder": "Elena Alvarez-Cruz",
+        "required": true,
+        "helpText": "Person nominated to care for minor children if both parents are deceased (or state 'Not Applicable — I have no minor children')."
+      },
+      {
+        "key": "alternate_guardian_name",
+        "label": "Alternate Guardian for Minor Children (or 'Not Applicable')",
+        "placeholder": "David R. Cruz",
+        "required": true,
+        "helpText": "Backup guardian if the primary guardian cannot serve (or state 'Not Applicable')."
+      },
+      {
+        "key": "survivorship_days",
+        "label": "Survivorship Period (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Number of days a beneficiary must survive the Testator to inherit (commonly 30 days)."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Witness execution formalities are strictly enforced by probate courts: in nearly all states, two disinterested adult witnesses must witness the testator's signature (and never use a named beneficiary or their spouse as a witness).",
+      "Assets with direct beneficiary designations (such as life insurance, 401(k)s, IRAs, and payable-on-death bank accounts) and property held in joint tenancy with right of survivorship pass outside of a Will.",
+      "Most states grant a surviving spouse a statutory elective share or community property rights that cannot be completely disinherited by a Will alone, and Louisiana enforces forced heirship rules for certain children."
+    ],
+    "templateMarkdown": "# LAST WILL AND TESTAMENT OF {{testator_name}}\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting-assistance purposes only and does not constitute legal advice. Wills must strictly comply with state execution formalities (including disinterested witness signatures) to be admitted to probate. Consult an estate planning attorney licensed in {{governing_state}} if you have a taxable estate, blended family, special-needs beneficiary, or out-of-state real property.\n\n## 1. Declaration of Testator and Revocation of Prior Wills\n\nI, **{{testator_name}}**, a resident of {{testator_city_county}}, State of {{governing_state}}, being of sound mind, memory, and understanding, and acting freely without duress or undue influence, hereby declare this instrument to be my Last Will and Testament (this \"Will\"). I hereby revoke all prior wills and codicils previously made by me.\n\n## 2. Family Identification\n\nFor purposes of identifying my family members under this Will, I state as follows: {{family_status_statement}}\n\n## 3. Payment of Debts, Expenses, and Taxes\n\nI direct my Personal Representative (Executor) to pay from my residuary estate all of my legally enforceable debts, funeral and burial or cremation expenses, expenses of administering my estate, and any estate or inheritance taxes properly payable by my estate, as soon as practicable after my death. My Personal Representative is not required to pay off any mortgage or lien encumbering real property passing under this Will unless otherwise directed.\n\n## 4. Specific Bequests\n\nI make the following specific gifts of personal property or cash: {{specific_bequests}}\n\nIf any item specifically bequeathed in this Section 4 is no longer owned by me at the time of my death, that specific bequest shall lapse without substitution.\n\n## 5. Residuary Estate\n\nI give, devise, and bequeath all the rest, residue, and remainder of my estate, real and personal, of every kind and nature, wherever situated, remaining after satisfaction of Sections 3 and 4 (my \"Residuary Estate\"), as follows: {{residuary_beneficiaries}}\n\n## 6. Survivorship Requirement\n\nAny beneficiary under this Will must survive me by at least {{survivorship_days}} calendar days in order to take under this Will. Any beneficiary who fails to survive me by {{survivorship_days}} days shall be deemed to have predeceased me for all purposes of this Will.\n\n## 7. Appointment of Personal Representative (Executor)\n\nI appoint **{{executor_name}}** as Personal Representative (Executor) of this Will. If {{executor_name}} is unable, unwilling, or ceases to serve, I appoint **{{alternate_executor_name}}** as Alternate Personal Representative. I request that no bond or surety be required of any Personal Representative serving hereunder, to the fullest extent permitted by the laws of {{governing_state}}. My Personal Representative shall have full statutory authority to administer, invest, sell, lease, settle claims, and distribute my estate without prior court order where permitted by law.\n\n## 8. Nomination of Guardian for Minor Children\n\nIf at the time of my death I have any minor child and no surviving parent able to assume custody, I nominate **{{minor_guardian_name}}** as guardian of the person and property of my minor child(ren). If {{minor_guardian_name}} is unable or unwilling to serve, I nominate **{{alternate_guardian_name}}** as alternate guardian. I request that no bond be required of any guardian nominated in this Section 8 to the extent permitted by law.\n\n## 9. Governing Law and General Provisions\n\nThis Will shall be construed and administered in accordance with the laws of the State of {{governing_state}}. If any provision of this Will is held invalid or unenforceable, all remaining provisions shall remain in full force and effect. Any property passing to a beneficiary under the age of majority may be distributed to a custodian under the applicable Uniform Transfers to Minors Act (UTMA) selected by my Personal Representative.\n\n## 10. Execution, Two-Witness Attestation, and Self-Proving Affidavit\n\nIN WITNESS WHEREOF, I have signed this Last Will and Testament on {{execution_date}}.\n\n**Testator Signature:** ______________________________________\nPrinted Name: {{testator_name}}\n\n### Attestation of Disinterested Witnesses\n\nWe, the undersigned witnesses, each declare that on {{execution_date}}, **{{testator_name}}** declared this instrument to be their Last Will and Testament and signed it in our joint presence, and that we, at the Testator's request and in the Testator's presence and in the presence of each other, have signed our names below as subscribing witnesses. To the best of our knowledge, the Testator is of legal age, of sound mind, and under no constraint or undue influence.\n\n**Witness 1 Signature:** ______________________________________  Date: _________________\nPrinted Name: __________________________________  Address: __________________________________\n\n**Witness 2 Signature:** ______________________________________  Date: _________________\nPrinted Name: __________________________________  Address: __________________________________\n\n### Self-Proving Affidavit (Notarized)\n\nState of {{governing_state}} )\nCounty of _____________________ )\n\nBefore me, the undersigned Notary Public, on this _____ day of _____________________, 20_____, personally appeared **{{testator_name}}** (Testator), and the two subscribing witnesses above, who, being duly sworn, each deposed and said that the Testator signed and declared the foregoing instrument as their Last Will and Testament freely and voluntarily, and that each witness signed in the presence of the Testator and of each other.\n\nTestator: ______________________________________\nWitness 1: ______________________________________\nWitness 2: ______________________________________\n\nSubscribed, sworn to, and acknowledged before me on the date written above.\nNotary Public Signature: ______________________________________\nMy Commission Expires: __________________  (Notarial Seal)"
+  },
+  {
+    "id": "tpl-revocable-living-trust",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Revocable Living Trust Agreement",
+    "category": "family_estate",
+    "aliases": [
+      "revocable living trust",
+      "living trust",
+      "inter vivos trust",
+      "family trust"
+    ],
+    "summary": "A comprehensive individual Revocable Living Trust Agreement establishing a grantor trust designed to manage assets during lifetime, provide seamless incapacity management through successor trustees, and distribute trust property upon death without probate. Includes Schedule A property listing, lifetime and death distribution terms, revocation/amendment rights, and notarial acknowledgment.",
+    "stateClauseHooks": [
+      "governing_law",
+      "estate_witness_notary"
+    ],
+    "notarizationOrWitnessNote": "Have the Grantor's signature notarized (required for recording real estate transfers and accepted by financial institutions nationwide). Note that a living trust only avoids probate for assets actually retitled into the trust ('funding the trust') via deeds, account retitling, or assignments; pair this trust with a Pour-Over Will.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Trust Execution Date",
+        "placeholder": "April 12, 2026",
+        "required": true,
+        "helpText": "Date on which the Grantor establishes and signs this Trust Agreement."
+      },
+      {
+        "key": "trust_name",
+        "label": "Official Name of the Trust",
+        "placeholder": "The Evelyn R. Sato Revocable Living Trust",
+        "required": true,
+        "helpText": "Formal name used to title real estate and financial accounts into the trust."
+      },
+      {
+        "key": "grantor_name",
+        "label": "Grantor (Settlor) Full Legal Name",
+        "placeholder": "Evelyn R. Sato",
+        "required": true,
+        "helpText": "Full legal name of the person creating and funding the trust."
+      },
+      {
+        "key": "grantor_address",
+        "label": "Grantor Address",
+        "placeholder": "742 Evergreen Terrace, Seattle, WA 98109",
+        "required": true,
+        "helpText": "Primary residential address of the Grantor."
+      },
+      {
+        "key": "initial_trustee_name",
+        "label": "Initial Trustee Name",
+        "placeholder": "Evelyn R. Sato",
+        "required": true,
+        "helpText": "Usually the Grantor themselves during their lifetime while competent."
+      },
+      {
+        "key": "successor_trustee_name",
+        "label": "First Successor Trustee Name",
+        "placeholder": "Kenji M. Sato",
+        "required": true,
+        "helpText": "Trusted person or institution who takes over if the Initial Trustee becomes incapacitated or dies."
+      },
+      {
+        "key": "second_successor_trustee_name",
+        "label": "Second Successor Trustee Name",
+        "placeholder": "Hannah L. Sato-Kim",
+        "required": true,
+        "helpText": "Backup successor trustee if the first successor trustee cannot serve."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Washington",
+        "required": true,
+        "helpText": "State whose trust code governs the validity and administration of this Trust."
+      },
+      {
+        "key": "initial_trust_property",
+        "label": "Initial Trust Property (Schedule A)",
+        "placeholder": "Primary residence at 742 Evergreen Terrace, Seattle, WA 98109; Vanguard individual brokerage account ending in 8821; Chase savings account ending in 3014; tangible personal property.",
+        "required": true,
+        "helpText": "List of real estate, accounts, and personal assets being transferred into the trust (remember to formally retitle deeds and accounts)."
+      },
+      {
+        "key": "lifetime_distribution_terms",
+        "label": "Lifetime Distribution Terms",
+        "placeholder": "During the Grantor's lifetime, the Trustee shall pay or apply as much of the net income and principal of the Trust as the Grantor directs, or—during any period of Grantor incapacity—as needed for the Grantor's health, education, maintenance, and support.",
+        "required": true,
+        "helpText": "How trust income and principal are used while the Grantor is living."
+      },
+      {
+        "key": "death_distribution_terms",
+        "label": "Distribution Upon Death of Grantor",
+        "placeholder": "After payment of final debts, expenses, and taxes, the remaining Trust estate shall be distributed in equal 50% shares to Kenji M. Sato and Hannah L. Sato-Kim, per stirpes.",
+        "required": true,
+        "helpText": "Specify exact beneficiaries, percentages or specific gifts, and contingent distribution upon the Grantor's death."
+      },
+      {
+        "key": "incapacity_determination_standard",
+        "label": "Incapacity Determination Standard",
+        "placeholder": "Written certification by two licensed physicians (or one attending physician plus written agreement of the Successor Trustee) that the Grantor is unable to manage financial affairs due to illness, injury, or cognitive impairment.",
+        "required": true,
+        "helpText": "Clear standard triggering transfer of control to the Successor Trustee if the Grantor becomes incapacitated."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Merely signing a Revocable Living Trust does NOT avoid probate unless assets are properly titled into the trust (e.g., recording a new deed for real estate and retitling non-retirement financial accounts).",
+      "Under the Uniform Trust Code (adopted in over 35 states), a revocable trust is generally treated as the Grantor's own assets during lifetime for income tax purposes (using the Grantor's SSN) and does NOT shield assets from the Grantor's personal creditors.",
+      "Florida (Fla. Stat. § 736.0403) requires a revocable trust with testamentary provisions to be executed with the same witness formalities as a Will (two witnesses in addition to notarization); check local state execution rules."
+    ],
+    "templateMarkdown": "# REVOCABLE LIVING TRUST AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting-assistance purposes only and does not constitute legal advice. Creating and properly funding a living trust involves real estate deed transfers, beneficiary coordination, and state-specific trust statutes (for example, Florida requires two witnesses for testamentary trust provisions). Consult a licensed estate planning attorney in {{governing_state}} before executing or transferring titled assets.\n\n## 1. Creation and Name of Trust\n\nThis Revocable Living Trust Agreement (the \"Agreement\") is made on {{effective_date}} by **{{grantor_name}}**, residing at {{grantor_address}}, as Grantor (also referred to as \"Settlor\"), and **{{initial_trustee_name}}**, as Initial Trustee. The Trust created by this Agreement shall be known as **{{trust_name}}** (the \"Trust\").\n\n## 2. Trust Property and Schedule A\n\nThe Grantor hereby transfers, assigns, and conveys to the Trustee the property described in **Schedule A** below, together with any additional property subsequently transferred, deeded, or designated to the Trust:\n\n- **Schedule A — Initial Trust Property:** {{initial_trust_property}}\n\nAll property held in the Trust shall be administered, managed, and distributed strictly in accordance with the terms of this Agreement. The Grantor acknowledges that real property and financial accounts must be formally retitled into the name of the Trust to ensure non-probate administration.\n\n## 3. Revocation and Amendment\n\nAt any time during the Grantor's lifetime while the Grantor has legal capacity, the Grantor reserves the absolute right to amend, modify, restate, or revoke this Trust, in whole or in part, or to withdraw any asset from the Trust, by a written instrument signed by the Grantor and delivered to the Trustee. Upon the death of the Grantor, this Trust shall become irrevocable.\n\n## 4. Lifetime Administration and Distributions\n\nDuring the Grantor's lifetime, the Trustee shall manage the Trust estate and make distributions as follows: {{lifetime_distribution_terms}}\n\nWhile the Grantor serves as Trustee, the Grantor may freely use, occupy, invest, and withdraw any Trust assets without accounting to any remainder beneficiary.\n\n## 5. Incapacity of Grantor\n\nIf the Grantor becomes incapacitated, the Initial Trustee (if the Grantor) shall cease to serve, and the Successor Trustee named in Section 7 shall immediately assume administration of the Trust for the Grantor's benefit. For purposes of this Agreement, incapacity shall be established as follows: {{incapacity_determination_standard}}\n\nIf the Grantor subsequently regains capacity, evidenced by comparable written medical certification, the Grantor may resume serving as Trustee upon written notice to the Successor Trustee.\n\n## 6. Distribution Upon Death of Grantor\n\nUpon the death of the Grantor, the Trustee shall pay from the Trust estate all legally enforceable debts, funeral expenses, administration costs, and estate or inheritance taxes attributable to the Trust (to the extent not paid by the Grantor's probate estate). Thereafter, the Trustee shall distribute the remaining Trust principal and accrued income as follows: {{death_distribution_terms}}\n\n## 7. Trustees, Successor Trustees, and Trustee Powers\n\nThe Initial Trustee is **{{initial_trustee_name}}**. If the Initial Trustee resigns, dies, becomes incapacitated under Section 5, or is otherwise unable or unwilling to serve, **{{successor_trustee_name}}** shall serve as First Successor Trustee. If {{successor_trustee_name}} is unable or unwilling to serve, **{{second_successor_trustee_name}}** shall serve as Second Successor Trustee.\n\nNo bond shall be required of any Trustee named herein. Every Trustee shall have all powers conferred by the trust laws of {{governing_state}}, including the power to hold, invest, reinvest, sell, lease, mortgage, insure, open accounts, file tax returns, employ professionals, and distribute assets in cash or in kind. Any Trustee shall be entitled to reasonable reimbursement of out-of-pocket expenses and reasonable compensation unless waived.\n\n## 8. Spendthrift Protection and General Provisions\n\nAfter this Trust becomes irrevocable upon the Grantor's death, no beneficiary (other than the Grantor during lifetime) may anticipate, assign, pledge, or encumber their interest in the Trust, and no beneficiary's interest shall be subject to creditors' claims or legal process prior to actual distribution, to the maximum extent permitted by {{governing_state}} law. If any provision of this Agreement is held invalid, the remaining provisions shall remain in full force and effect.\n\n## 9. Governing Law, Execution, and Notarial Acknowledgment\n\nThis Agreement and the Trust created hereunder shall be governed by and construed in accordance with the laws of the State of {{governing_state}}.\n\nIN WITNESS WHEREOF, the Grantor and Initial Trustee have executed this Revocable Living Trust Agreement on {{effective_date}}.\n\n**Grantor Signature:** ______________________________________  Date: _________________\nPrinted Name: {{grantor_name}}\n\n**Initial Trustee Signature:** ______________________________________  Date: _________________\nPrinted Name: {{initial_trustee_name}}\n\n### Optional Witnesses (Required in Certain States Such as Florida)\n\nWitness 1 Signature: ______________________________________  Printed Name: ______________________________\nWitness 2 Signature: ______________________________________  Printed Name: ______________________________\n\n### Notarial Acknowledgment\n\nState of {{governing_state}} )\nCounty of _____________________ )\n\nOn this _____ day of _____________________, 20_____, before me, the undersigned Notary Public, personally appeared **{{grantor_name}}** (and **{{initial_trustee_name}}**, if different), known to me or proven to be the person(s) whose name(s) are subscribed to the foregoing Revocable Living Trust Agreement, and acknowledged executing the same freely and voluntarily.\n\nNotary Public Signature: ______________________________________\nMy Commission Expires: __________________  (Notarial Seal)"
+  },
+  {
+    "id": "tpl-durable-financial-poa",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Durable Financial Power of Attorney",
+    "category": "family_estate",
+    "aliases": [
+      "durable power of attorney",
+      "financial power of attorney",
+      "DPOA",
+      "financial POA"
+    ],
+    "summary": "A Durable Financial Power of Attorney authorizing a trusted agent (and successor agent) to manage banking, real estate, tax, investment, insurance, and benefit matters on the principal's behalf, expressly remaining effective despite the principal's subsequent incapacity. Supports immediate or springing effectiveness and includes fiduciary safeguards, revocation terms, and witness/notary blocks.",
+    "stateClauseHooks": [
+      "governing_law",
+      "estate_witness_notary"
+    ],
+    "notarizationOrWitnessNote": "Notarization is required in nearly all U.S. states (including under the Uniform Power of Attorney Act) and is mandatory if the agent will execute real estate documents. Several states (such as Florida, New York, Pennsylvania, and South Carolina) also require two adult witnesses—completing both witnesses and notarization maximizes nationwide bank acceptance.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Execution Date",
+        "placeholder": "April 20, 2026",
+        "required": true,
+        "helpText": "Date on which the Principal signs this Power of Attorney."
+      },
+      {
+        "key": "principal_name",
+        "label": "Principal Full Legal Name",
+        "placeholder": "Robert J. Vance",
+        "required": true,
+        "helpText": "Full legal name of the person granting financial authority."
+      },
+      {
+        "key": "principal_address",
+        "label": "Principal Address",
+        "placeholder": "512 Sycamore Lane, Charlotte, NC 28203",
+        "required": true,
+        "helpText": "Current residential address of the Principal."
+      },
+      {
+        "key": "agent_name",
+        "label": "Primary Agent (Attorney-in-Fact) Name",
+        "placeholder": "Patricia M. Vance",
+        "required": true,
+        "helpText": "Trusted individual authorized to act on the Principal's behalf."
+      },
+      {
+        "key": "agent_address",
+        "label": "Primary Agent Address & Phone",
+        "placeholder": "512 Sycamore Lane, Charlotte, NC 28203 | (704) 555-0192",
+        "required": true,
+        "helpText": "Address and contact number of the primary Agent."
+      },
+      {
+        "key": "successor_agent_name",
+        "label": "Successor Agent Name",
+        "placeholder": "Daniel R. Vance",
+        "required": true,
+        "helpText": "Backup agent if the primary Agent is unable or unwilling to serve."
+      },
+      {
+        "key": "successor_agent_address",
+        "label": "Successor Agent Address & Phone",
+        "placeholder": "880 Parkview Drive, Raleigh, NC 27609 | (919) 555-0148",
+        "required": true,
+        "helpText": "Address and contact number of the Successor Agent."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "North Carolina",
+        "required": true,
+        "helpText": "State whose Power of Attorney statute governs this instrument."
+      },
+      {
+        "key": "effectiveness_trigger",
+        "label": "Effectiveness Option (Immediate vs. Springing)",
+        "placeholder": "Immediate — This Power of Attorney takes effect immediately upon execution (OR: Springing — Takes effect only upon written certification by a licensed physician that the Principal is incapacitated).",
+        "required": true,
+        "helpText": "Specify whether authority begins immediately upon signing or 'springs' into effect only upon physician-certified incapacity."
+      },
+      {
+        "key": "enumerated_powers",
+        "label": "Enumerated Financial Powers Granted",
+        "placeholder": "Real property transactions; banking and financial institutions; stocks, bonds, and investments; retirement plans; taxes and IRS matters; insurance and annuities; government benefits (Social Security/Medicare); operation of business; and digital assets.",
+        "required": true,
+        "helpText": "List the specific financial categories the Agent is authorized to handle."
+      },
+      {
+        "key": "special_instructions",
+        "label": "Special Instructions or Limitations",
+        "placeholder": "The Agent shall NOT make gifts of the Principal's property, change beneficiary designations, or create/revoke trusts unless expressly authorized by separate written instrument.",
+        "required": true,
+        "helpText": "Specify any restrictions (such as prohibiting self-dealing or gifting) or special 'hot powers' if intended."
+      },
+      {
+        "key": "agent_compensation_terms",
+        "label": "Agent Compensation & Reimbursement",
+        "placeholder": "The Agent is entitled to reimbursement of reasonable out-of-pocket expenses incurred on the Principal's behalf and shall serve without additional fee (or 'reasonable compensation').",
+        "required": true,
+        "helpText": "State whether the Agent receives reimbursement only or reasonable compensation."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Over 30 states have adopted the Uniform Power of Attorney Act (UPOAA), which provides statutory short-form language and penalties against banks that unreasonably refuse a properly notarized statutory POA; New York and California maintain strict statutory notice/warning text requirements.",
+      "Florida abolished 'springing' financial powers of attorney executed on or after October 1, 2011 (Fla. Stat. § 709.2108); in Florida, a financial POA must be effective immediately upon execution.",
+      "A Power of Attorney automatically terminates upon the Principal's death—an Agent cannot use a POA to manage estate assets after death (authority passes to the Executor or Successor Trustee)."
+    ],
+    "templateMarkdown": "# DURABLE FINANCIAL POWER OF ATTORNEY\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting-assistance purposes only and does not constitute legal advice. A Durable Financial Power of Attorney grants broad legal authority over your finances. Several states (including California, New York, Florida, and Texas) prescribe mandatory statutory warning notices or execution formalities (such as two witnesses plus notarization). Consult a licensed attorney in {{governing_state}} before executing.\n\n## 1. Designation of Principal, Agent, and Successor Agent\n\nI, **{{principal_name}}**, residing at {{principal_address}} (the \"Principal\"), being of sound mind, hereby appoint **{{agent_name}}**, of {{agent_address}}, as my true and lawful Agent (Attorney-in-Fact) to act in my name, place, and stead for financial and property matters.\n\nIf **{{agent_name}}** resigns, dies, becomes incapacitated, or is otherwise unable or unwilling to serve, I appoint **{{successor_agent_name}}**, of {{successor_agent_address}}, as my Successor Agent with the same authority granted to the Primary Agent.\n\n## 2. Durability Clause (Surviving Incapacity)\n\n**THIS POWER OF ATTORNEY IS DURABLE.** The authority granted to my Agent under this instrument shall **not** be affected by my subsequent disability, incapacity, or lapse of time, and shall remain in full force and effect during any period in which I am unable to manage my own property or financial affairs.\n\n## 3. Effective Date and Springing Option\n\nThis Durable Financial Power of Attorney is executed on {{effective_date}} and shall become effective as follows: {{effectiveness_trigger}}\n\n## 4. Grant of Enumerated Financial Powers\n\nSubject to the limitations in Section 5, I grant my Agent full authority to act on my behalf with respect to the following enumerated financial subjects: {{enumerated_powers}}\n\nIn exercising these powers, my Agent may sign checks, contracts, deeds, tax returns, and account forms, access safe deposit boxes, pay bills, collect funds due to me, settle claims, and engage accountants, attorneys, or financial advisors on my behalf.\n\n## 5. Special Instructions and Limitations\n\nThe Agent's authority is subject to the following special instructions and express limitations: {{special_instructions}}\n\nThis instrument grants financial authority only and does **not** authorize my Agent to make medical or healthcare decisions on my behalf.\n\n## 6. Fiduciary Duties, Recordkeeping, and Compensation\n\nMy Agent is a fiduciary and shall act in good faith, within the scope of authority granted herein, loyally for my benefit, and in accordance with my reasonable expectations and best interests. My Agent shall avoid conflicts of interest, keep my funds strictly separate from the Agent's own assets, and maintain accurate written receipts and records of all transactions conducted on my behalf. Regarding compensation: {{agent_compensation_terms}}\n\n## 7. Third-Party Reliance and Indemnification\n\nAny bank, brokerage, title company, government agency, or other third party who relies in good faith upon a photocopy or electronically transmitted copy of this signed and notarized Power of Attorney without actual knowledge of its revocation or termination shall be fully protected and held harmless from liability for honoring the Agent's instructions.\n\n## 8. Revocation and Termination\n\nI hereby revoke all prior financial powers of attorney previously executed by me (excluding any healthcare power of attorney). I may revoke this Power of Attorney at any time while I have capacity by executing a written revocation and delivering notice to my Agent and relevant financial institutions. This Power of Attorney automatically terminates upon my death.\n\n## 9. Governing Law, Execution, Witness Attestation, and Notarial Acknowledgment\n\nThis Durable Financial Power of Attorney shall be governed by and construed under the laws of the State of {{governing_state}}.\n\nIN WITNESS WHEREOF, I have signed this Durable Financial Power of Attorney on {{effective_date}}.\n\n**Principal Signature:** ______________________________________  Date: _________________\nPrinted Name: {{principal_name}}\n\n### Witness Attestation (Required in Certain States; Recommended Nationwide)\n\nWe declare that the Principal signed or acknowledged this Durable Financial Power of Attorney in our presence and appeared to be of sound mind and acting voluntarily.\n\n**Witness 1 Signature:** ______________________________________  Printed Name: ______________________________\n**Witness 2 Signature:** ______________________________________  Printed Name: ______________________________\n\n### Notarial Acknowledgment\n\nState of {{governing_state}} )\nCounty of _____________________ )\n\nOn this _____ day of _____________________, 20_____, before me, the undersigned Notary Public, personally appeared **{{principal_name}}**, known to me (or satisfactorily proven) to be the Principal who executed the foregoing Durable Financial Power of Attorney, and acknowledged that they executed the same freely and voluntarily.\n\nNotary Public Signature: ______________________________________\nMy Commission Expires: __________________  (Notarial Seal)"
+  },
+  {
+    "id": "tpl-healthcare-poa-living-will",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Healthcare Power of Attorney & Living Will (Advance Directive)",
+    "category": "family_estate",
+    "aliases": [
+      "advance directive",
+      "healthcare power of attorney",
+      "medical power of attorney",
+      "living will",
+      "healthcare proxy"
+    ],
+    "summary": "A combined Advance Healthcare Directive appointing a primary and alternate healthcare agent (medical proxy), granting an explicit HIPAA 45 C.F.R. § 164.502(g) medical records release, and stating the principal's living will instructions for life-sustaining treatment, artificial nutrition and hydration, comfort care, and organ donation. Includes two-witness attestation and notarial acknowledgment blocks.",
+    "stateClauseHooks": [
+      "governing_law",
+      "estate_witness_notary"
+    ],
+    "notarizationOrWitnessNote": "Most states require EITHER two qualified adult witnesses OR notarization (some states, such as North Carolina and South Carolina, require BOTH). Witnesses generally must not be your healthcare agent, your treating physician, or employees of your healthcare facility. Provide copies to your agent, alternate agent, and primary care doctor.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Execution Date",
+        "placeholder": "May 1, 2026",
+        "required": true,
+        "helpText": "Date on which the Principal signs this Advance Directive."
+      },
+      {
+        "key": "principal_name",
+        "label": "Principal Full Legal Name",
+        "placeholder": "Diana S. Kowalski",
+        "required": true,
+        "helpText": "Full legal name of the person creating this Advance Directive."
+      },
+      {
+        "key": "principal_dob",
+        "label": "Principal Date of Birth",
+        "placeholder": "March 18, 1974",
+        "required": true,
+        "helpText": "Date of birth used by hospitals and providers to verify patient identity."
+      },
+      {
+        "key": "principal_address",
+        "label": "Principal Address",
+        "placeholder": "330 Lakeview Terrace, Madison, WI 53703",
+        "required": true,
+        "helpText": "Primary residential address of the Principal."
+      },
+      {
+        "key": "healthcare_agent_name",
+        "label": "Primary Healthcare Agent Name",
+        "placeholder": "Michael T. Kowalski",
+        "required": true,
+        "helpText": "Trusted adult authorized to make medical decisions if you cannot."
+      },
+      {
+        "key": "healthcare_agent_contact",
+        "label": "Primary Healthcare Agent Contact Info",
+        "placeholder": "330 Lakeview Terrace, Madison, WI 53703 | (608) 555-0134",
+        "required": true,
+        "helpText": "Phone number and address so hospitals can reach your agent immediately."
+      },
+      {
+        "key": "alternate_agent_name",
+        "label": "Alternate Healthcare Agent Name",
+        "placeholder": "Rachel K. Novak",
+        "required": true,
+        "helpText": "Backup healthcare agent if the primary agent is unavailable or unable to act."
+      },
+      {
+        "key": "alternate_agent_contact",
+        "label": "Alternate Healthcare Agent Contact Info",
+        "placeholder": "1200 University Ave, Madison, WI 53705 | (608) 555-0177",
+        "required": true,
+        "helpText": "Phone number and address of the alternate healthcare agent."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Wisconsin",
+        "required": true,
+        "helpText": "State where you reside and whose advance directive statute applies."
+      },
+      {
+        "key": "life_sustaining_treatment_preferences",
+        "label": "Life-Sustaining Treatment Preferences",
+        "placeholder": "If I have an incurable terminal condition or am in a permanent vegetative state with no reasonable medical expectation of recovery, I direct that life-sustaining procedures (including mechanical ventilation and CPR) be withheld or withdrawn so that I may die naturally.",
+        "required": true,
+        "helpText": "Clear instructions on whether to withhold/withdraw or prolong life-sustaining treatment in terminal or permanently unconscious states."
+      },
+      {
+        "key": "artificial_nutrition_hydration_preferences",
+        "label": "Artificial Nutrition & Hydration (Tube Feeding) Preferences",
+        "placeholder": "In a terminal condition or permanent vegetative state, I do NOT want artificial nutrition or hydration (feeding tubes or IV fluids) continued solely to prolong the dying process.",
+        "required": true,
+        "helpText": "Many state statutes require an explicit statement regarding artificial nutrition and hydration."
+      },
+      {
+        "key": "pain_relief_and_comfort_care",
+        "label": "Pain Relief & Palliative / Comfort Care Preferences",
+        "placeholder": "I direct that I receive all appropriate palliative care, hospice support, and pain-relieving medication necessary to keep me comfortable and free of pain, even if such medication may unintentionally hasten death.",
+        "required": true,
+        "helpText": "Your wishes regarding pain management, hospice, and dignity/comfort care."
+      },
+      {
+        "key": "organ_donation_preferences",
+        "label": "Organ & Tissue Donation Preferences",
+        "placeholder": "Upon my death, I authorize the donation of any needed organs, tissues, or eyes for transplantation or medical education (or 'I do not wish to make an anatomical gift').",
+        "required": true,
+        "helpText": "State your preference regarding organ, eye, or tissue donation."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Every U.S. state recognizes advance directives, though several states (including Oregon, New York, Texas, and Wisconsin) publish state-specific statutory forms with mandatory disclosure language or special pregnancy-related provisions.",
+      "Under federal HIPAA regulations (45 C.F.R. § 164.502(g)), a designated healthcare agent treated as a personal representative has the right to access protected health information; including an explicit HIPAA release ensures immediate access even before formal incapacity certification.",
+      "Emergency Medical Services (EMS) paramedics generally cannot honor a Living Will in the field unless you also hold a separate physician-signed DNR or POLST/MOLST order."
+    ],
+    "templateMarkdown": "# HEALTHCARE POWER OF ATTORNEY & LIVING WILL (ADVANCE DIRECTIVE)\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting-assistance purposes only and does not constitute legal or medical advice. Advance directives are governed by state-specific statutes, including strict witness eligibility rules. Review your state's statutory Advance Directive form and discuss your wishes with your healthcare agent, your physician, and a licensed attorney in {{governing_state}}.\n\n## 1. Principal Identification and Revocation of Prior Directives\n\nI, **{{principal_name}}** (Date of Birth: {{principal_dob}}), residing at {{principal_address}} (the \"Principal\"), being an adult of sound mind, execute this Healthcare Power of Attorney and Living Will (this \"Advance Directive\") on {{effective_date}}. I hereby revoke all prior healthcare powers of attorney, medical proxies, and living wills previously executed by me.\n\n## 2. Designation of Healthcare Agent and Alternate Agent\n\nIf I am determined by my attending physician to lack capacity to make or communicate my own healthcare decisions, I appoint **{{healthcare_agent_name}}** (Contact: {{healthcare_agent_contact}}) as my Healthcare Agent to make medical decisions on my behalf.\n\nIf {{healthcare_agent_name}} is unavailable, unable, or unwilling to act, I appoint **{{alternate_agent_name}}** (Contact: {{alternate_agent_contact}}) as my Alternate Healthcare Agent with the same full authority.\n\n## 3. Scope of Healthcare Agent Authority\n\nWhile I retain decision-making capacity, I retain full authority to make all of my own healthcare decisions. Whenever I lack capacity, my Healthcare Agent shall make healthcare decisions in accordance with my known wishes stated in Sections 5 and 6, or—if my wishes are unknown—in my best interests. My Agent's authority includes consenting to, refusing, or withdrawing medical treatments, surgeries, medications, diagnostic tests, hospital or hospice admissions, and selecting or discharging healthcare providers.\n\n## 4. HIPAA Authorization and Medical Records Release\n\nI designate my Healthcare Agent (and Alternate Agent when acting) as my \"personal representative\" under the Health Insurance Portability and Accountability Act of 1996 (HIPAA), specifically **45 C.F.R. § 164.502(g)**, and any comparable {{governing_state}} medical privacy law. This HIPAA release takes effect **immediately upon execution** so that my Agent may consult with my physicians, inspect and obtain copies of all protected health information (PHI), medical records, imaging, and billing records, and discuss my diagnosis and prognosis with any covered entity.\n\n## 5. Living Will — End-of-Life and Life-Sustaining Treatment Preferences\n\nIf I am unable to make or communicate my own healthcare decisions, I direct my physicians and my Healthcare Agent to follow these end-of-life instructions:\n\n- **Life-Sustaining Treatment:** {{life_sustaining_treatment_preferences}}\n- **Artificial Nutrition and Hydration:** {{artificial_nutrition_hydration_preferences}}\n\n## 6. Pain Management, Comfort Care, and Organ Donation\n\n- **Pain Relief and Comfort Care:** {{pain_relief_and_comfort_care}}\n- **Organ and Tissue Donation:** {{organ_donation_preferences}}\n\n## 7. Durability, Revocation, and Copies\n\nThis Advance Directive is durable and remains effective during any period of my incapacity. I may revoke or modify this Advance Directive at any time while I have capacity by a signed writing, physical destruction of the original, or clear oral statement to my attending physician. A photocopy or electronic scan of this executed Advance Directive shall have the same legal force and effect as the original.\n\n## 8. Governing Law, Execution, Two-Witness Attestation, and Notarial Acknowledgment\n\nThis Advance Directive is executed pursuant to the laws of the State of {{governing_state}}, and it is my intent that it be honored in any jurisdiction in which I may require medical care.\n\n**Principal Signature:** ______________________________________  Date: {{effective_date}}\nPrinted Name: {{principal_name}}\n\n### Attestation of Two Qualified Adult Witnesses\n\nWe declare that **{{principal_name}}** signed or acknowledged this Advance Directive in our presence, appeared to be of sound mind and acting voluntarily, and that neither of us is the designated Healthcare Agent, Alternate Agent, the Principal's attending physician, or an employee of a healthcare facility in which the Principal is a patient.\n\n**Witness 1 Signature:** ______________________________________  Date: _________________\nPrinted Name: __________________________________  Address: __________________________________\n\n**Witness 2 Signature:** ______________________________________  Date: _________________\nPrinted Name: __________________________________  Address: __________________________________\n\n### Notarial Acknowledgment\n\nState of {{governing_state}} )\nCounty of _____________________ )\n\nOn this _____ day of _____________________, 20_____, before me, the undersigned Notary Public, personally appeared **{{principal_name}}**, known to me (or satisfactorily proven) to be the individual who executed the foregoing Healthcare Power of Attorney and Living Will, and acknowledged signing the same freely and voluntarily.\n\nNotary Public Signature: ______________________________________\nMy Commission Expires: __________________  (Notarial Seal)"
+  },
+  {
+    "id": "tpl-child-medical-travel-consent",
+    "kind": "template",
+    "audience": "personal",
+    "title": "Childcare, Minor Medical Treatment & Travel Consent",
+    "category": "family_estate",
+    "aliases": [
+      "child medical consent",
+      "minor travel consent",
+      "childcare authorization",
+      "temporary guardianship consent",
+      "parental consent form"
+    ],
+    "summary": "A temporary parental authorization empowering a designated caregiver, relative, or trip chaperone to consent to routine and emergency medical or dental care and accompany a minor child during domestic or international travel. Includes child health details, insurance information, emergency contacts, revocation terms, and a notarial acknowledgment block.",
+    "stateClauseHooks": [
+      "governing_law",
+      "estate_witness_notary"
+    ],
+    "notarizationOrWitnessNote": "Notarization is strongly recommended—and routinely requested by U.S. Customs and Border Protection (CBP), foreign border officials, airlines, and hospital emergency departments—especially for international travel or travel with a non-parent caregiver. When two parents share legal custody, BOTH parents should sign.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Execution Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date on which the Parent/Legal Guardian signs this Consent."
+      },
+      {
+        "key": "parent_guardian_name",
+        "label": "Parent(s) / Legal Guardian Full Name(s)",
+        "placeholder": "Hannah M. Brooks and David L. Brooks",
+        "required": true,
+        "helpText": "Full legal name(s) of the authorizing parent(s) or legal guardian(s)."
+      },
+      {
+        "key": "parent_guardian_contact",
+        "label": "Parent / Guardian Phone & Email",
+        "placeholder": "(312) 555-0181 | (312) 555-0182 | hannah.brooks@example.com",
+        "required": true,
+        "helpText": "Direct mobile numbers and email where parents can be reached in an emergency."
+      },
+      {
+        "key": "parent_guardian_address",
+        "label": "Parent / Guardian Home Address",
+        "placeholder": "1420 W. Webster Ave, Chicago, IL 60614",
+        "required": true,
+        "helpText": "Primary residential address of the parent(s) or legal guardian."
+      },
+      {
+        "key": "minor_child_name",
+        "label": "Minor Child Full Legal Name",
+        "placeholder": "Lucas J. Brooks",
+        "required": true,
+        "helpText": "Full legal name of the minor child (matching passport/birth certificate if traveling)."
+      },
+      {
+        "key": "minor_child_dob",
+        "label": "Minor Child Date of Birth",
+        "placeholder": "September 12, 2015",
+        "required": true,
+        "helpText": "Date of birth of the minor child."
+      },
+      {
+        "key": "caregiver_name",
+        "label": "Authorized Caregiver / Chaperone Name",
+        "placeholder": "Susan K. Brooks",
+        "required": true,
+        "helpText": "Full legal name of the adult temporarily caring for or traveling with the child."
+      },
+      {
+        "key": "caregiver_relationship",
+        "label": "Caregiver Relationship to Child",
+        "placeholder": "Paternal Grandmother",
+        "required": true,
+        "helpText": "Relationship to the minor (e.g., Grandparent, Aunt, Family Friend, Coach)."
+      },
+      {
+        "key": "caregiver_contact",
+        "label": "Caregiver Phone & Address",
+        "placeholder": "880 Oak Street, Evanston, IL 60201 | (847) 555-0166",
+        "required": true,
+        "helpText": "Contact phone number and address of the authorized caregiver."
+      },
+      {
+        "key": "authorization_start_date",
+        "label": "Authorization Start Date",
+        "placeholder": "June 15, 2026",
+        "required": true,
+        "helpText": "First date the caregiver's medical and travel authorization is active."
+      },
+      {
+        "key": "authorization_end_date",
+        "label": "Authorization End Date",
+        "placeholder": "July 5, 2026",
+        "required": true,
+        "helpText": "Date on which this temporary authorization automatically expires."
+      },
+      {
+        "key": "travel_destination_details",
+        "label": "Travel Destination & Itinerary Details",
+        "placeholder": "Domestic round-trip travel between Chicago, IL and Traverse City, MI (or specify international destinations, flight numbers, and lodging).",
+        "required": true,
+        "helpText": "Destinations, states/countries, and dates covered by travel consent (or state 'Local childcare only — no out-of-state travel')."
+      },
+      {
+        "key": "medical_insurance_details",
+        "label": "Health Insurance Carrier & Policy Info",
+        "placeholder": "Blue Cross Blue Shield of Illinois | Member ID: XYG99201451 | Group #: 77412 | Attach copy of front/back of insurance card.",
+        "required": true,
+        "helpText": "Health insurance provider, policy/member ID, and group number."
+      },
+      {
+        "key": "child_medical_info",
+        "label": "Allergies, Medications & Primary Pediatrician",
+        "placeholder": "Allergies: Peanuts (carries EpiPen Jr.). Medications: None daily. Pediatrician: Dr. Priya Nair, Lincoln Park Pediatrics, (312) 555-0119.",
+        "required": true,
+        "helpText": "Known allergies, current prescriptions, medical conditions, and primary pediatrician contact."
+      },
+      {
+        "key": "emergency_contact_info",
+        "label": "Secondary Emergency Contact",
+        "placeholder": "Mark T. Miller (Uncle) | (312) 555-0199",
+        "required": true,
+        "helpText": "Backup adult to contact if parents cannot be reached immediately."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Illinois",
+        "required": true,
+        "helpText": "State where the parent(s) and minor child reside."
+      }
+    ],
+    "jurisdictionNotes": [
+      "For international travel without both parents, U.S. Customs and Border Protection (CBP) and many foreign governments (including Canada and Mexico) strongly advise carrying a notarized consent letter signed by any non-accompanying legal parent, along with a copy of the child's birth certificate.",
+      "Many states limit the maximum duration of an informal parental power of attorney or caregiver authorization affidavit (commonly 6 to 12 months); longer arrangements generally require a formal court-appointed guardianship.",
+      "This consent does not override an existing family court custody order; if parents are divorced or separated, verify that out-of-state or international travel complies with the parenting plan."
+    ],
+    "templateMarkdown": "# CHILDCARE, MINOR MEDICAL TREATMENT & TRAVEL CONSENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** This template is provided for educational and drafting-assistance purposes only and does not constitute legal advice. International travel and extended temporary guardianship may carry additional country-specific border requirements or state statutory duration limits. If both parents share legal custody, both should sign and have their signatures notarized.\n\n## 1. Parent / Legal Guardian and Minor Child Information\n\nI/We, **{{parent_guardian_name}}**, residing at {{parent_guardian_address}} (Contact: {{parent_guardian_contact}}), affirm that I/we am/are the lawful parent(s) or court-appointed legal guardian(s) of the following minor child:\n\n- **Minor Child Full Legal Name:** {{minor_child_name}}\n- **Date of Birth:** {{minor_child_dob}}\n\n## 2. Authorized Caregiver and Effective Period\n\nI/We hereby authorize **{{caregiver_name}}** (Relationship: {{caregiver_relationship}}; Contact: {{caregiver_contact}}) (the \"Authorized Caregiver\") to have temporary physical care, supervision, and custody of **{{minor_child_name}}** from **{{authorization_start_date}}** through **{{authorization_end_date}}** (the \"Effective Period\"), unless earlier revoked in writing.\n\n## 3. Authorization for Medical, Dental, and Emergency Treatment\n\nDuring the Effective Period, I/we grant the Authorized Caregiver full authority to consent to any routine, urgent, or emergency medical, surgical, dental, hospital, diagnostic, or mental health examination, X-ray, anesthetic, medication, or treatment recommended by a licensed physician, dentist, or hospital for **{{minor_child_name}}**.\n\nI/We further authorize healthcare providers to share protected health information with the Authorized Caregiver as reasonably necessary for the child's care during the Effective Period. Except in a life-threatening emergency, the Authorized Caregiver shall make reasonable efforts to contact the Parent(s)/Guardian(s) listed in Section 1 prior to authorizing major or non-emergency surgical procedures.\n\n## 4. Travel Authorization and Itinerary\n\nI/We hereby grant full consent for **{{minor_child_name}}** to travel in the care and custody of the Authorized Caregiver during the Effective Period in accordance with the following itinerary: {{travel_destination_details}}\n\nThe Authorized Caregiver is authorized to present this Consent to airlines, transportation carriers, hotels, border and customs officials, and law enforcement authorities as proof of parental permission.\n\n## 5. Health Insurance, Medical History, and Emergency Contacts\n\nFor reference by any treating provider or emergency responder, the child's key medical and contact details are as follows:\n\n- **Health Insurance Information:** {{medical_insurance_details}}\n- **Allergies, Medications & Pediatrician:** {{child_medical_info}}\n- **Secondary Emergency Contact:** {{emergency_contact_info}}\n\n## 6. Financial Responsibility and Revocation\n\nI/We accept full financial responsibility for all medical, dental, hospital, and emergency expenses incurred on behalf of **{{minor_child_name}}** pursuant to this Consent and agree to indemnify and hold harmless any healthcare provider or the Authorized Caregiver acting in good faith reliance on this document. This Consent may be revoked at any time by written notice signed by the Parent(s)/Guardian(s), and automatically expires on **{{authorization_end_date}}**.\n\n## 7. Governing Law, Execution, and Notarial Acknowledgment\n\nThis Consent is executed on {{effective_date}} under the laws of the State of {{governing_state}} and is intended to be honored in any state or jurisdiction where **{{minor_child_name}}** may travel or require care.\n\n**Parent / Legal Guardian Signature:** ______________________________________  Date: _________________\nPrinted Name(s): {{parent_guardian_name}}\n\n**Co-Parent Signature (if applicable):** ______________________________________  Date: _________________\nPrinted Name: __________________________________\n\n### Notarial Acknowledgment\n\nState of {{governing_state}} )\nCounty of _____________________ )\n\nOn this _____ day of _____________________, 20_____, before me, the undersigned Notary Public, personally appeared **{{parent_guardian_name}}**, known to me (or satisfactorily proven) to be the person(s) whose name(s) are subscribed to the foregoing Childcare, Minor Medical Treatment & Travel Consent, and acknowledged executing the same freely and voluntarily.\n\nNotary Public Signature: ______________________________________\nMy Commission Expires: __________________  (Notarial Seal)"
+  }
+]

@@ -16,6 +16,7 @@
     LegalTemplateEntry
   } from '../../lib/types/legal';
   import CalculatorsView from './CalculatorsView.svelte';
+  import StateContractGeneratorView from './StateContractGeneratorView.svelte';
   import StateLawView from './StateLawView.svelte';
 
   let pbSearch = $state('');
@@ -283,23 +284,10 @@
         {/each}
       </div>
     {:else if appState.librarySubView === 'templates'}
-      <input class="field-input mb-12" placeholder="Search 16 open legal templates & commercial clause playbooks..." bind:value={tplSearch} />
-      <h3>Open Legal Templates ({filteredTemplates.length})</h3>
-      <div class="cards-grid mb-16">
-        {#each filteredTemplates as t (t.id)}
-          <div class="ref-card">
-            <div class="ref-top">
-              <span class="badge badge-gold">{t.category.replace('_', ' ')}</span>
-              <button type="button" class="btn btn-sm btn-primary" onclick={() => void sendTemplateToDraftStudio(t)}>
-                Send to Draft Studio →
-              </button>
-            </div>
-            <h3>{t.title}</h3>
-            <p>{t.summary}</p>
-          </div>
-        {/each}
-      </div>
+      <StateContractGeneratorView />
 
+      <hr class="lib-divider" />
+      <input class="field-input mb-12" placeholder="Search Commercial Clause Risk & Fallback Playbooks..." bind:value={tplSearch} />
       <h3>Commercial Clause Risk &amp; Fallback Playbook ({filteredClauses.length})</h3>
       <div class="cards-grid">
         {#each filteredClauses as c (c.id)}
@@ -349,6 +337,12 @@
 <style>
   .lib-shell {
     padding: 16px;
+  }
+
+  .lib-divider {
+    border: none;
+    border-top: 1px solid var(--border-subtle);
+    margin: 20px 0 14px;
   }
 
   .lib-top {
@@ -564,7 +558,6 @@
 
   .mt-6 { margin-top: 6px; }
   .mb-12 { margin-bottom: 12px; }
-  .mb-16 { margin-bottom: 16px; }
 
   @media (max-width: 900px) {
     .pb-grid,

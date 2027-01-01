@@ -65,7 +65,7 @@ describe('5-Tier Public-Domain Legal Knowledge Base Integrity & Retrieval', () =
         expect(calcIds.has(cId), `Broken calculator '${cId}' in '${pb.id}'`).toBe(true);
       }
     }
-    expect(LEGAL_SKILLS.length).toBe(10);
+    expect(LEGAL_SKILLS.length).toBe(11);
   });
 
   it('retrieves accurate Tier 1 playbooks via BM25 + legal synonyms', () => {

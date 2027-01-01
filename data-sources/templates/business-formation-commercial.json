@@ -1,0 +1,781 @@
+[
+  {
+    "id": "tpl-llc-operating-agreement",
+    "kind": "template",
+    "audience": "business",
+    "title": "LLC Operating Agreement (Single & Multi-Member)",
+    "category": "contract",
+    "aliases": [
+      "operating agreement",
+      "LLC agreement",
+      "limited liability company operating agreement",
+      "single-member LLC agreement",
+      "multi-member LLC agreement"
+    ],
+    "summary": "Comprehensive governance and ownership agreement for a single-member or multi-member Limited Liability Company (LLC). Establishes formation details, capital contributions, membership percentages, management structure (member-managed or manager-managed), profit/loss allocations, voting thresholds, transfer restrictions with a Right of First Refusal (ROFR), and dissolution procedures.",
+    "stateClauseHooks": [
+      "governing_law",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not legally required for an LLC Operating Agreement in most U.S. states, though banks and title companies occasionally request a notarized Manager/Member Certificate of Authority. Retain the fully signed agreement in the Company's permanent records.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "January 15, 2026",
+        "required": true,
+        "helpText": "Date the Operating Agreement takes effect (typically on or shortly after filing the Articles of Organization)."
+      },
+      {
+        "key": "llc_name",
+        "label": "LLC Legal Name",
+        "placeholder": "Horizon Ventures, LLC",
+        "required": true,
+        "helpText": "Exact legal name of the LLC as registered with the Secretary of State."
+      },
+      {
+        "key": "governing_state",
+        "label": "State of Formation & Governing Law",
+        "placeholder": "Delaware",
+        "required": true,
+        "helpText": "State where the LLC's Articles/Certificate of Organization were filed and whose LLC Act governs this Agreement."
+      },
+      {
+        "key": "formation_date",
+        "label": "Date of Formation",
+        "placeholder": "January 10, 2026",
+        "required": true,
+        "helpText": "Date the Articles or Certificate of Organization were filed with the formation state."
+      },
+      {
+        "key": "registered_office",
+        "label": "Registered Office & Principal Address",
+        "placeholder": "1209 Orange Street, Wilmington, DE 19801",
+        "required": true,
+        "helpText": "Street address of the LLC's principal place of business or registered office."
+      },
+      {
+        "key": "business_purpose",
+        "label": "Primary Business Purpose",
+        "placeholder": "software development, commercial consulting, and any lawful business activity",
+        "required": true,
+        "helpText": "Description of the LLC's primary business activities (broad lawful-purpose language is standard)."
+      },
+      {
+        "key": "management_structure",
+        "label": "Management Structure",
+        "placeholder": "Member-Managed (or Manager-Managed by designated Managers)",
+        "required": true,
+        "helpText": "Specify whether the LLC is Member-Managed or Manager-Managed, and name initial Manager(s) if applicable."
+      },
+      {
+        "key": "members_schedule",
+        "label": "Members, Capital Contributions & Ownership %",
+        "placeholder": "Alice Rivera ($50,000 cash, 60%); Jordan Chen ($33,333 cash, 40%)",
+        "required": true,
+        "helpText": "List each Member's legal name, initial capital contribution (cash/property), and Membership Interest percentage totaling 100%."
+      },
+      {
+        "key": "tax_classification",
+        "label": "Federal Tax Classification",
+        "placeholder": "Partnership (or Disregarded Entity for Single-Member LLC)",
+        "required": true,
+        "helpText": "Default is Disregarded Entity (single-member) or Partnership (multi-member), unless electing S-Corp (Form 2553) or C-Corp (Form 8832)."
+      },
+      {
+        "key": "major_decision_threshold",
+        "label": "Major Decision Voting Threshold (%)",
+        "placeholder": "66.7",
+        "required": true,
+        "helpText": "Supermajority percentage of Membership Interests required for major actions (e.g., 66.7% or 75%)."
+      },
+      {
+        "key": "rofr_notice_days",
+        "label": "ROFR Option Window (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Number of calendar days the Company and non-transferring Members have to match a bona fide third-party offer."
+      },
+      {
+        "key": "venue_county",
+        "label": "Venue County or Judicial District",
+        "placeholder": "New Castle County",
+        "required": true,
+        "helpText": "County or federal judicial district within the governing state for dispute resolution."
+      }
+    ],
+    "jurisdictionNotes": [
+      "States that have adopted the Revised Uniform Limited Liability Company Act (RULLCA) — such as California, Florida, Illinois, and New Jersey — restrict waiving the implied covenant of good faith and fair dealing or eliminating liability for bad-faith conduct, whereas Delaware (6 Del. C. § 18-1101) allows broad modification or elimination of fiduciary duties.",
+      "Community property states (AZ, CA, ID, LA, NV, NM, TX, WA, WI) generally require a Spousal Consent addendum for married individual members so that a spouse's community property interest is bound by the transfer and buyout restrictions.",
+      "Multi-member LLCs taxed as partnerships should designate a Partnership Representative under the Bipartisan Budget Act (IRC § 6223) and consult a CPA before including special tax allocations under IRC § 704(b)."
+    ],
+    "templateMarkdown": "# LIMITED LIABILITY COMPANY OPERATING AGREEMENT OF {{llc_name}}\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Educational clean-room Apache-2.0 template generated via DocketKit. Review and customize with licensed counsel and a tax advisor for **{{governing_state}}** law before execution.\n\nThis Limited Liability Company Operating Agreement (this \"**Agreement**\") of **{{llc_name}}**, a **{{governing_state}}** limited liability company (the \"**Company**\"), is entered into and made effective as of **{{effective_date}}** (the \"**Effective Date**\") by and among the Member(s) listed in Section 2 (each a \"**Member**\" and collectively, the \"**Members**\").\n\n## 1. Formation, Name, Office & Purpose\n**1.1 Formation.** The Company was formed as a limited liability company on **{{formation_date}}** by filing Articles or a Certificate of Organization with the Secretary of State of **{{governing_state}}** pursuant to the applicable Limited Liability Company Act of **{{governing_state}}** (the \"**Act**\").\n\n**1.2 Principal & Registered Office.** The principal place of business and registered office of the Company is located at **{{registered_office}}**, or such other address as the Members or Managers may designate from time to time.\n\n**1.3 Purpose & Term.** The Company is formed to engage in **{{business_purpose}}**, and any other lawful act or activity for which limited liability companies may be organized under the Act. The Company's existence is perpetual unless dissolved in accordance with Section 8.\n\n## 2. Members, Capital Contributions & Ownership\n**2.1 Initial Members & Capital Schedule.** The initial Members, their agreed initial Capital Contributions, and their respective Membership Interest percentages (\"**Percentage Interests**\") are as follows:\n\n> **Member Schedule:** {{members_schedule}}\n\n**2.2 Capital Accounts & Additional Contributions.** A separate capital account shall be maintained for each Member in accordance with Treasury Regulations § 1.704-1(b)(2)(iv) (for multi-member entities). No Member is required to make additional capital contributions without that Member's express written consent. No Member is entitled to interest on capital contributions or to withdraw capital except as expressly provided herein.\n\n**2.3 Limited Liability.** Except as expressly required by the Act, no Member or Manager shall be personally liable for any debt, obligation, or liability of the Company solely by reason of being a Member or acting as a Manager.\n\n## 3. Management Structure & Authority\n**3.1 Governance Model.** The Company shall be governed under the following management structure: **{{management_structure}}**.\n\n**3.2 Ordinary Course Authority.** Subject to the voting thresholds in Section 4, the managing Member(s) or designated Manager(s) have full authority to conduct the ordinary business and affairs of the Company, open bank accounts, execute routine commercial agreements, hire personnel, and maintain books and records.\n\n**3.3 Single-Member Applicability.** If the Company has only one (1) Member, all references in this Agreement to multiple Members, voting thresholds, or ROFR procedures shall be construed to vest sole decision-making authority and 100% of economic rights in the sole Member without requiring formal meetings.\n\n## 4. Voting Thresholds & Major Decisions\n**4.1 Ordinary Decisions.** Unless otherwise stated in this Agreement or required by the Act, actions requiring Member approval shall be decided by a majority (>50%) of the Percentage Interests.\n\n**4.2 Major Decisions (Supermajority).** The following major actions require the affirmative written approval of Members holding at least **{{major_decision_threshold}}%** of the aggregate Percentage Interests:\n- (a) Amending this Agreement or the Articles/Certificate of Organization;\n- (b) Admitting a new Member or issuing additional Membership Interests;\n- (c) Merging, converting, or selling all or substantially all of the Company's assets;\n- (d) Incurring debt or granting liens outside the ordinary course of business; and\n- (e) Voluntarily dissolving or filing for bankruptcy protection.\n\n**4.3 Meetings & Written Consent.** Any action required or permitted at a Member meeting may be taken without a meeting via written consent (including electronic signature) signed by Members holding the requisite Percentage Interests.\n\n## 5. Tax Classification, Allocations & Distributions\n**5.1 Tax Classification.** For federal and applicable state income tax purposes, the Company intends to be classified as a **{{tax_classification}}**. The Company shall maintain accurate books of account and deliver annual financial and tax statements (including Schedule K-1, if applicable) to each Member within 90 days after fiscal year-end.\n\n**5.2 Allocations of Profits & Losses.** Net profits and net losses of the Company for each fiscal year shall be allocated among the Members in strict proportion to their respective Percentage Interests, subject to regulatory minimum gain chargeback and qualified income offset rules if taxed as a partnership.\n\n**5.3 Distributions & Tax Distributions.** Available cash may be distributed to the Members in proportion to their Percentage Interests at such times as determined under Section 3, provided no distribution violates the insolvency limitations of the Act. To the extent cash is available, the Company shall use reasonable efforts to make quarterly or annual tax distributions sufficient to cover each Member's estimated federal and state income tax liability attributable to Company taxable income.\n\n## 6. Transfer Restrictions & Right of First Refusal (ROFR)\n**6.1 Restriction on Transfers.** No Member may sell, assign, pledge, hypothecate, or otherwise transfer (\"**Transfer**\") all or any portion of its Membership Interest without complying with this Section 6, except for permitted estate-planning transfers to a revocable living trust controlled by the Member.\n\n**6.2 Right of First Refusal.** Before completing a bona fide Transfer to a third party, the transferring Member shall deliver written notice to the Company and all other Members detailing the identity of the proposed transferee, the Percentage Interest to be transferred, the purchase price, and material payment terms. The Company (first) and the non-transferring Members pro rata (second) shall have **{{rofr_notice_days}} calendar days** from receipt of notice to elect to purchase all (but not less than all) of the offered interest on the same price and terms.\n\n**6.3 Admission of Transferee.** Any transferee who acquires a Membership Interest without obtaining approval under Section 4.2 shall hold only an economic (transferable) interest and shall have no voting or management rights until formally admitted as a substituted Member and executing a joinder to this Agreement.\n\n## 7. Fiduciary Duties, Indemnification & Confidentiality\n**7.1 Standard of Care.** Each managing Member and Manager shall discharge their duties in good faith, with the care an ordinarily prudent person in a like position would exercise, and in a manner reasonably believed to be in the best interests of the Company, to the extent required by the Act.\n\n**7.2 Indemnification.** To the fullest extent permitted by **{{governing_state}}** law, the Company shall indemnify and hold harmless each Member and Manager from and against any loss, claim, damage, or reasonable legal expense arising out of actions taken in good faith on behalf of the Company, excluding fraud, willful misconduct, knowing violation of law, or gross negligence.\n\n**7.3 Confidentiality.** Each Member shall keep confidential all non-public financial, technical, customer, and strategic information of the Company and use such information solely for Company purposes.\n\n## 8. Dissolution, Winding Up & Liquidation\n**8.1 Dissolution Events.** The Company shall dissolve upon: (a) Supermajority approval under Section 4.2; (b) the entry of a decree of judicial dissolution under the Act; or (c) any other event requiring dissolution under non-waivable provisions of the Act.\n\n**8.2 Winding Up Waterfall.** Upon dissolution, the Company's assets shall be liquidated and applied in the following statutory order: (1) payment of debts and liabilities to third-party creditors; (2) establishment of reasonable reserves for contingent liabilities; (3) repayment of Member loans; and (4) distribution of remaining assets to the Members in accordance with their positive capital account balances and Percentage Interests.\n\n## 9. Governing Law, Dispute Resolution & General Provisions\n**9.1 Governing Law & Venue.** This Agreement is governed by and construed in accordance with the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws principles. Exclusive venue for any legal proceeding arising out of this Agreement lies in the state or federal courts located in **{{venue_county}}, {{governing_state}}**.\n\n**9.2 Jury Trial Waiver.** TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, EACH PARTY IRREVOCABLY WAIVES ANY RIGHT TO A TRIAL BY JURY IN ANY ACTION OR PROCEEDING ARISING OUT OF OR RELATING TO THIS AGREEMENT.\n\n**9.3 Entire Agreement & Severability.** This Agreement constitutes the entire agreement among the Members regarding the Company and supersedes all prior oral or written understandings. If any provision is held invalid, the remaining provisions continue in full force and effect. This Agreement may be executed in counterparts and by electronic signature.\n\n---\n**IN WITNESS WHEREOF**, the undersigned Member(s) have executed this Operating Agreement as of **{{effective_date}}**.\n\n| Member / Authorized Signatory 1 | Member / Authorized Signatory 2 (if Multi-Member) |\n|---|---|\n| Signature: _______________________ | Signature: _______________________ |\n| Printed Name: ____________________ | Printed Name: ____________________ |\n| Title / Capacity: ________________ | Title / Capacity: ________________ |\n| Date: ____________________________ | Date: ____________________________ |"
+  },
+  {
+    "id": "tpl-general-partnership-agreement",
+    "kind": "template",
+    "audience": "business",
+    "title": "General Partnership Agreement",
+    "category": "contract",
+    "aliases": [
+      "partnership agreement",
+      "general partnership",
+      "business partnership contract",
+      "UPA partnership agreement",
+      "RUPA partnership agreement"
+    ],
+    "summary": "Structured General Partnership Agreement governing two or more co-owners operating a for-profit business without forming a corporation or LLC. Defines capital contributions, profit/loss sharing, management and spending authority limits, statutory fiduciary duties, partner withdrawal and buyout valuation, and dissolution procedures.",
+    "stateClauseHooks": [
+      "governing_law",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is generally not required for validity, though a DBA / Fictitious Business Name certificate or optional Statement of Partnership Authority filed with the state may require notarized signatures.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "February 1, 2026",
+        "required": true,
+        "helpText": "Date the General Partnership Agreement becomes legally effective."
+      },
+      {
+        "key": "partnership_name",
+        "label": "Partnership Business Name",
+        "placeholder": "Oak & Pine Design Partners",
+        "required": true,
+        "helpText": "Trade name or registered DBA under which the partnership conducts business."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Texas",
+        "required": true,
+        "helpText": "State whose Uniform Partnership Act (UPA/RUPA) governs this Partnership Agreement."
+      },
+      {
+        "key": "principal_address",
+        "label": "Principal Place of Business",
+        "placeholder": "400 Congress Ave, Suite 500, Austin, TX 78701",
+        "required": true,
+        "helpText": "Primary street address of the partnership."
+      },
+      {
+        "key": "business_purpose",
+        "label": "Partnership Business Purpose",
+        "placeholder": "commercial interior architecture and project management services",
+        "required": true,
+        "helpText": "Scope of business activities conducted by the partnership."
+      },
+      {
+        "key": "partners_and_contributions",
+        "label": "Partners, Capital Contributions & Ownership %",
+        "placeholder": "Maya Patel ($25,000 cash, 50%); Liam O'Connor ($25,000 cash, 50%)",
+        "required": true,
+        "helpText": "Full legal names of all general partners, their initial capital contributions, and ownership percentages."
+      },
+      {
+        "key": "profit_loss_split",
+        "label": "Profit & Loss Allocation Formula",
+        "placeholder": "In proportion to each Partner's Ownership Percentage (50% / 50%)",
+        "required": true,
+        "helpText": "How net profits, net losses, and draws are shared among the Partners."
+      },
+      {
+        "key": "spending_limit_usd",
+        "label": "Single-Partner Spending Cap ($)",
+        "placeholder": "5,000",
+        "required": true,
+        "helpText": "Maximum dollar amount one Partner may commit without prior written approval from the other Partner(s)."
+      },
+      {
+        "key": "withdrawal_notice_days",
+        "label": "Withdrawal Notice Period (Days)",
+        "placeholder": "60",
+        "required": true,
+        "helpText": "Advance written notice required before a Partner voluntarily dissociates/withdraws."
+      },
+      {
+        "key": "buyout_payment_months",
+        "label": "Buyout Installment Period (Months)",
+        "placeholder": "24",
+        "required": true,
+        "helpText": "Number of months over which the remaining Partner(s) may pay a departing Partner's buyout price."
+      },
+      {
+        "key": "venue_county",
+        "label": "Venue County or Judicial District",
+        "placeholder": "Travis County",
+        "required": true,
+        "helpText": "County or judicial district in the governing state for litigation."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under the Revised Uniform Partnership Act (RUPA), adopted in over 40 U.S. jurisdictions, general partners face joint and several personal liability for all partnership obligations — unlike LLC members or corporate shareholders. Consider an LLC or LLP if liability protection is desired.",
+      "RUPA § 103 prohibits a partnership agreement from completely eliminating the duty of loyalty, unreasonably reducing the duty of care, or eliminating the obligation of good faith and fair dealing.",
+      "In most states, conducting business under a name that does not include every partner's surname requires filing a Fictitious Business Name (DBA) certificate with the county clerk or Secretary of State."
+    ],
+    "templateMarkdown": "# GENERAL PARTNERSHIP AGREEMENT OF {{partnership_name}}\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Educational clean-room Apache-2.0 template generated via DocketKit. General partners bear personal joint-and-several liability for partnership debts; review with licensed **{{governing_state}}** counsel before signing.\n\nThis General Partnership Agreement (this \"**Agreement**\") is entered into as of **{{effective_date}}** (the \"**Effective Date**\") by and among the Partners identified in Section 2 (each a \"**Partner**\" and collectively, the \"**Partners**\").\n\n## 1. Formation, Name, Office & Purpose\n**1.1 Formation.** The Partners hereby form a general partnership (the \"**Partnership**\") pursuant to the partnership statutes of the State of **{{governing_state}}** (the \"**Partnership Act**\").\n\n**1.2 Name & Principal Office.** The Partnership shall conduct business under the name **{{partnership_name}}** (and shall register any required fictitious business name or DBA filings). The principal office of the Partnership is **{{principal_address}}**.\n\n**1.3 Business Purpose & Term.** The purpose of the Partnership is to engage in **{{business_purpose}}** and activities reasonably incidental thereto. The Partnership commences on the Effective Date and continues until dissolved pursuant to Section 8.\n\n## 2. Partners & Capital Contributions\n**2.1 Initial Contributions & Ownership.** The Partners, their initial capital contributions, and their ownership percentages are:\n\n> **Partner Schedule:** {{partners_and_contributions}}\n\n**2.2 Capital Accounts & Additional Capital.** The Partnership shall maintain an individual capital account for each Partner in accordance with sound accounting principles and IRC § 704(b). Additional capital contributions require the unanimous written consent of all Partners. No Partner shall receive interest on capital contributions.\n\n**2.3 Partnership Property.** All property originally contributed to or subsequently acquired by the Partnership belongs to the Partnership as an entity, and no individual Partner has a transferable interest in specific Partnership assets.\n\n## 3. Profits, Losses, Draws & Accounting\n**3.1 Allocation of Profits & Losses.** Net profits and net losses of the Partnership shall be allocated among the Partners as follows: **{{profit_loss_split}}**.\n\n**3.2 Draws & Distributions.** Periodic cash draws or distributions shall be made only from available net cash flow after reserving for operating expenses, debt service, and taxes, as approved by a majority of the Partners.\n\n**3.3 Books, Records & Banking.** Complete financial books and records shall be maintained at the principal office and open to inspection by every Partner at reasonable times. All Partnership funds shall be deposited in dedicated Partnership bank accounts, and no Partner shall commingle personal funds with Partnership funds.\n\n## 4. Management & Authority Limits\n**4.1 Equal Management Rights.** Except as otherwise agreed in writing, each Partner has equal rights in the management and conduct of the Partnership's ordinary business.\n\n**4.2 Spending Cap & Restricted Actions.** No individual Partner may bind the Partnership to any single contract, expenditure, or financial commitment exceeding **${{spending_limit_usd}}** without the prior written consent of the other Partner(s). In addition, unanimous written consent of all Partners is required to:\n- (a) Borrow money, issue promissory notes, or pledge Partnership assets as collateral;\n- (b) Admit a new Partner or assign a Partner's transferable interest;\n- (c) Sell, lease, or dispose of all or substantially all Partnership assets;\n- (d) Confess a judgment, file for bankruptcy, or settle litigation exceeding **${{spending_limit_usd}}**; or\n- (e) Amend this Agreement.\n\n## 5. Fiduciary Duties & Confidentiality\n**5.1 Duties of Loyalty & Care.** Each Partner owes the Partnership and the other Partners the statutory fiduciary duties of loyalty and care under the Partnership Act, as well as the obligation of good faith and fair dealing. Each Partner shall account to the Partnership for any benefit or opportunity derived from the use of Partnership property or confidential information and refrain from competing with the Partnership while a Partner.\n\n**5.2 Confidentiality.** Each Partner shall maintain in strict confidence all non-public client lists, pricing, trade secrets, and financial records of the Partnership both during and after membership in the Partnership.\n\n## 6. Joint Liability & Indemnification\n**6.1 Contribution Among Partners.** Because general partners are jointly and severally liable to third parties under the Partnership Act, if any Partner is required to pay a Partnership obligation out of personal assets, the other Partners shall contribute their proportionate share based on the loss allocation in Section 3.1.\n\n**6.2 Indemnification.** The Partnership shall indemnify any Partner for liabilities reasonably incurred in the ordinary and proper conduct of Partnership business, except for liabilities resulting from a Partner's breach of Section 4.2, breach of fiduciary duty, fraud, or gross negligence.\n\n## 7. Partner Withdrawal, Dissociation & Buyout\n**7.1 Voluntary Withdrawal.** A Partner may voluntarily withdraw (dissociate) from the Partnership upon delivering at least **{{withdrawal_notice_days}} calendar days'** prior written notice to all other Partners.\n\n**7.2 Involuntary Dissociation.** A Partner is automatically dissociated upon death, legal incapacity, personal bankruptcy, or unanimous expulsion by the other Partners for material breach of this Agreement or willful misconduct.\n\n**7.3 Continuation & Buyout Valuation.** Dissociation of a Partner does not automatically dissolve the Partnership if the remaining Partner(s) elect in writing within 30 days to continue the business. The buyout price for the departing Partner's interest shall equal its fair market value as of the dissociation date (determined by mutual agreement or, failing agreement within 30 days, by an independent certified business appraiser), less any damages caused by wrongful dissociation. The buyout price may be paid in equal monthly installments over **{{buyout_payment_months}} months** pursuant to a promissory note bearing the applicable federal rate (AFR).\n\n## 8. Dissolution & Winding Up\n**8.1 Dissolution Triggers.** The Partnership shall dissolve upon: (a) unanimous written agreement of the Partners; (b) the expiration of any election period under Section 7.3 without continuation; or (c) judicial decree under the Partnership Act.\n\n**8.2 Winding Up & Liquidation.** Upon dissolution, the Partners shall wind up Partnership affairs, collect receivables, satisfy all third-party creditors (and notify known creditors in writing), repay Partner loans, and distribute remaining surplus in accordance with positive capital accounts and Section 3.1.\n\n## 9. Governing Law, Dispute Resolution & Miscellaneous\n**9.1 Governing Law & Venue.** This Agreement is governed by the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws principles. Exclusive venue for any dispute lies in the state or federal courts located in **{{venue_county}}, {{governing_state}}**.\n\n**9.2 Jury Trial Waiver.** TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, EACH PARTNER WAIVES ANY RIGHT TO A TRIAL BY JURY IN ANY LEGAL ACTION ARISING OUT OF OR RELATING TO THIS AGREEMENT.\n\n**9.3 Entire Agreement & Amendments.** This Agreement is the complete agreement among the Partners and may be amended only in a writing signed by all Partners. If any clause is held unenforceable, the remainder remains in full effect.\n\n---\n**IN WITNESS WHEREOF**, the Partners have executed this General Partnership Agreement as of **{{effective_date}}**.\n\n| Partner 1 | Partner 2 |\n|---|---|\n| Signature: _______________________ | Signature: _______________________ |\n| Printed Name: ____________________ | Printed Name: ____________________ |\n| Date: ____________________________ | Date: ____________________________ |"
+  },
+  {
+    "id": "tpl-founders-shareholder-agreement",
+    "kind": "template",
+    "audience": "business",
+    "title": "Founders & Equity Vesting Agreement",
+    "category": "contract",
+    "aliases": [
+      "founders agreement",
+      "founder equity vesting agreement",
+      "restricted stock purchase agreement",
+      "co-founder agreement",
+      "shareholder vesting agreement"
+    ],
+    "summary": "Startup Founders and Equity Vesting Agreement establishing initial founder share allocations, standard 4-year vesting with a 1-year cliff, present intellectual property (IP) assignment, mandatory 26 U.S.C. § 83(b) 30-day tax election notice, Right of First Refusal (ROFR), and Company repurchase rights upon a founder's departure.",
+    "stateClauseHooks": [
+      "governing_law",
+      "non_compete",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for execution, but each Founder receiving restricted stock subject to vesting MUST evaluate filing an IRS Section 83(b) election (26 U.S.C. § 83(b)) by certified mail within exactly 30 calendar days after the stock issuance date — this deadline cannot be extended.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "March 1, 2026",
+        "required": true,
+        "helpText": "Date the Founders Agreement and stock purchase/vesting terms take effect."
+      },
+      {
+        "key": "company_name",
+        "label": "Company Legal Name",
+        "placeholder": "NovaLabs, Inc.",
+        "required": true,
+        "helpText": "Exact legal name of the corporation (typically a Delaware C-Corp)."
+      },
+      {
+        "key": "governing_state",
+        "label": "State of Incorporation & Governing Law",
+        "placeholder": "Delaware",
+        "required": true,
+        "helpText": "State where the Company is incorporated and whose corporate law governs stock issuance and vesting."
+      },
+      {
+        "key": "founders_equity_schedule",
+        "label": "Founders, Roles & Share Allocations",
+        "placeholder": "Elena Vance (CEO, 5,000,000 shares, 50%); Marcus Reed (CTO, 5,000,000 shares, 50%)",
+        "required": true,
+        "helpText": "Each Founder's full name, initial officer role, number of shares of Common Stock, and ownership percentage."
+      },
+      {
+        "key": "price_per_share",
+        "label": "Original Purchase Price Per Share ($)",
+        "placeholder": "0.0001",
+        "required": true,
+        "helpText": "Par value or fair market value per share paid by the Founders upon issuance (used for unvested repurchase price)."
+      },
+      {
+        "key": "vesting_start_date",
+        "label": "Vesting Commencement Date",
+        "placeholder": "March 1, 2026",
+        "required": true,
+        "helpText": "Date from which the 4-year vesting schedule and 1-year cliff are measured."
+      },
+      {
+        "key": "vesting_months",
+        "label": "Total Vesting Period (Months)",
+        "placeholder": "48",
+        "required": true,
+        "helpText": "Standard venture vesting period is 48 months (4 years)."
+      },
+      {
+        "key": "cliff_months",
+        "label": "Vesting Cliff Period (Months)",
+        "placeholder": "12",
+        "required": true,
+        "helpText": "Standard cliff is 12 months (25% vests at month 12; remaining 75% vests monthly thereafter)."
+      },
+      {
+        "key": "acceleration_terms",
+        "label": "Change-of-Control Acceleration Terms",
+        "placeholder": "Double-trigger acceleration of 100% of unvested shares upon involuntary termination without Cause within 12 months following a Change of Control",
+        "required": true,
+        "helpText": "Specify double-trigger (standard), single-trigger, or no acceleration upon acquisition."
+      },
+      {
+        "key": "rofr_days",
+        "label": "Company ROFR Election Window (Days)",
+        "placeholder": "30",
+        "required": true,
+        "helpText": "Number of calendar days the Company has to exercise its Right of First Refusal on proposed share transfers."
+      },
+      {
+        "key": "venue_county",
+        "label": "Venue County or Judicial District",
+        "placeholder": "New Castle County",
+        "required": true,
+        "helpText": "County or federal judicial district within the governing state for dispute resolution."
+      }
+    ],
+    "jurisdictionNotes": [
+      "The 26 U.S.C. § 83(b) election must be postmarked to the IRS within 30 calendar days of the restricted stock transfer date (no extensions exist). Failing to file an 83(b) election can trigger ordinary income tax on the fair market value of shares as they vest over 4 years.",
+      "California (Lab. Code § 2870), Delaware (19 Del. C. § 805), Illinois, Minnesota, New York, North Carolina, Washington, and several other states carve out employee inventions developed entirely on personal time without company equipment that do not relate to the company's business.",
+      "Post-departure non-competition clauses are void in California (Bus. & Prof. Code § 16600), Minnesota, North Dakota, and Oklahoma unless tied to a bona fide sale of business goodwill, and are heavily restricted in Colorado, Illinois, Massachusetts, and Washington."
+    ],
+    "templateMarkdown": "# FOUNDERS & EQUITY VESTING AGREEMENT OF {{company_name}}\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Educational clean-room Apache-2.0 template generated via DocketKit. Review with startup counsel and a CPA for **{{governing_state}}** law and IRS § 83(b) compliance before issuing shares.\n\nThis Founders & Equity Vesting Agreement (this \"**Agreement**\") is entered into as of **{{effective_date}}** (the \"**Effective Date**\") by and among **{{company_name}}**, a **{{governing_state}}** corporation (the \"**Company**\"), and each of the Founders listed in Section 1 (each a \"**Founder**\" and collectively, the \"**Founders**\").\n\n## 1. Founders, Roles & Initial Share Allocation\n**1.1 Equity Allocation.** Subject to Board authorization and execution of applicable subscription documents, the Company issues to each Founder the shares of Common Stock (the \"**Shares**\") at an original purchase price of **${{price_per_share}}** per share as set forth below:\n\n> **Founders Equity Schedule:** {{founders_equity_schedule}}\n\n**1.2 Full-Time Commitment.** Each Founder agrees to devote substantially all of their professional business time, skill, and efforts to the Company's business unless a part-time or advisory arrangement is expressly approved in writing by the Board of Directors.\n\n## 2. Vesting Schedule & Acceleration\n**2.1 Time-Based Vesting.** Commencing on **{{vesting_start_date}}** (the \"**Vesting Start Date**\"), each Founder's Shares shall vest over **{{vesting_months}} months** of continuous service to the Company, subject to a **{{cliff_months}}-month cliff**:\n- (a) **Cliff Vesting:** Zero Shares vest prior to the completion of **{{cliff_months}} months** of continuous service from the Vesting Start Date. Upon completion of the cliff, a proportionate fraction (`cliff_months / vesting_months`, typically 25%) of the Founder's Shares vests immediately.\n- (b) **Monthly Vesting:** Thereafter, the remaining unvested Shares vest in equal monthly installments on the same day of each subsequent month of continuous service until 100% vested.\n\n**2.2 Change-of-Control Acceleration.** Vesting acceleration upon a merger, acquisition, or sale of substantially all assets of the Company is governed as follows: **{{acceleration_terms}}**.\n\n## 3. Company Repurchase Option on Departure\n**3.1 Unvested Shares Repurchase.** If a Founder's continuous service with the Company terminates for any reason (voluntary resignation, termination with or without Cause, death, or disability), vesting ceases immediately on the termination date. The Company shall have an irrevocable option for **90 calendar days** following the termination date to repurchase all or any portion of the Founder's **Unvested Shares** at the original purchase price of **${{price_per_share}}** per share.\n\n**3.2 Vested Shares.** Upon departure, a Founder retains all **Vested Shares** subject to the transfer restrictions and Right of First Refusal in Section 6, provided that if a Founder is terminated for Cause (fraud, felony conviction, embezzlement, or material uncured breach of Section 5), the Company may exercise any remedies available under applicable law.\n\n## 4. Mandatory 26 U.S.C. § 83(b) Tax Election Notice\n**4.1 Tax Election Responsibility.** EACH FOUNDER ACKNOWLEDGES THAT UNDER SECTION 83(b) OF THE INTERNAL REVENUE CODE (**26 U.S.C. § 83(b)**), THE FOUNDER MAY ELECT TO INCLUDE IN GROSS INCOME IN THE YEAR OF ISSUANCE THE EXCESS (IF ANY) OF THE FAIR MARKET VALUE OF THE UNVESTED SHARES OVER THE PURCHASE PRICE PAID (**${{price_per_share}}** PER SHARE).\n\n**4.2 Strict 30-Day Statutory Deadline.** TO BE VALID, AN IRS SECTION 83(b) ELECTION MUST BE FILED WITH THE INTERNAL REVENUE SERVICE **WITHIN THIRTY (30) CALENDAR DAYS** AFTER THE DATE THE SHARES ARE ISSUED TO THE FOUNDER. THIS DEADLINE IS STATUTORY AND CANNOT BE EXTENDED BY THE COMPANY OR THE IRS. EACH FOUNDER IS SOLELY RESPONSIBLE FOR CONSULTING PERSONAL TAX COUNSEL AND TIMELY FILING THE ELECTION (AND PROVIDING A COPY TO THE COMPANY).\n\n## 5. Intellectual Property Assignment & Confidentiality\n**5.1 Present Assignment of IP.** Each Founder hereby irrevocably assigns, transfers, and conveys to the Company all right, title, and interest worldwide in and to all inventions, software code, designs, trade secrets, copyrights, domain names, trademarks, and work product conceived, developed, or reduced to practice by the Founder (alone or jointly) prior to or during service with the Company that relate to the Company's actual or demonstrably anticipated business (\"**Company IP**\").\n\n**5.2 Statutory Employee Invention Carve-Out.** This assignment does not apply to any invention that qualifies fully for exclusion under mandatory state employee-invention statutes (such as Cal. Lab. Code § 2870, 19 Del. C. § 805, or equivalent statutes in the Founder's state of residence) where the invention is developed entirely on the Founder's own time without Company equipment or trade secrets and does not relate to the Company's business.\n\n**5.3 Moral Rights & Further Assurances.** To the extent permitted by law, each Founder waives moral rights in Company IP and agrees to execute patent, copyright, or trademark filings reasonably requested by the Company. Each Founder shall maintain all Company Confidential Information in strict confidence.\n\n## 6. Transfer Restrictions, ROFR & Drag-Along\n**6.1 Restriction on Unvested Shares.** No Founder may sell, assign, pledge, or transfer any Unvested Shares under any circumstances.\n\n**6.2 Right of First Refusal on Vested Shares.** Before selling or transferring any Vested Shares to a third party (other than permitted estate-planning transfers), the Founder must deliver written notice of the bona fide offer to the Company. The Company (and its assignees) shall have **{{rofr_days}} calendar days** to elect to purchase all offered Vested Shares on the same price and terms.\n\n**6.3 Market Stand-Off & Legends.** Each Founder agrees to standard 180-day IPO lock-up restrictions if requested by managing underwriters. Stock certificates (or electronic book-entry notices) shall bear legends referencing this Agreement's vesting, repurchase, and securities-law transfer restrictions.\n\n## 7. Non-Solicitation & Enforceability Carve-Out\n**7.1 Non-Solicitation.** During service with the Company and for twelve (12) months thereafter, to the maximum extent permitted by applicable law, no Founder shall directly solicit or induce any employee or key contractor of the Company to terminate their relationship with the Company.\n\n**7.2 State-Law Savings Clause.** Any restrictive covenant in this Agreement shall be enforced only to the extent permitted by the mandatory public policy and statutory limits of **{{governing_state}}** and the state where the Founder primarily resides and works.\n\n## 8. Governing Law, Dispute Resolution & General Provisions\n**8.1 Governing Law & Venue.** This Agreement is governed by the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws rules. Exclusive venue for any dispute lies in the state or federal courts located in **{{venue_county}}, {{governing_state}}**.\n\n**8.2 Jury Trial Waiver.** TO THE FULLEST EXTENT PERMITTED BY LAW, EACH PARTY WAIVES ANY RIGHT TO A TRIAL BY JURY IN ANY PROCEEDING ARISING OUT OF THIS AGREEMENT.\n\n**8.3 Entire Agreement & Severability.** This Agreement constitutes the entire agreement regarding Founder equity vesting and IP assignment and supersedes all prior term sheets or oral promises. If any provision is held invalid, the remaining provisions remain enforceable.\n\n---\n**IN WITNESS WHEREOF**, the Company and the Founders have executed this Founders & Equity Vesting Agreement as of **{{effective_date}}**.\n\n| {{company_name}} (Company) | Founder 1 | Founder 2 |\n|---|---|---|\n| Signature: ____________________ | Signature: ____________________ | Signature: ____________________ |\n| Name / Title: _________________ | Printed Name: _________________ | Printed Name: _________________ |\n| Date: _________________________ | Date: _________________________ | Date: _________________________ |"
+  },
+  {
+    "id": "tpl-corporate-bylaws",
+    "kind": "template",
+    "audience": "business",
+    "title": "Corporate Bylaws (C-Corp / S-Corp)",
+    "category": "contract",
+    "aliases": [
+      "corporate bylaws",
+      "bylaws",
+      "C-Corp bylaws",
+      "S-Corp bylaws",
+      "company bylaws"
+    ],
+    "summary": "Comprehensive Corporate Bylaws for a for-profit C-Corporation or S-Corporation establishing internal governance procedures. Covers principal and registered offices, shareholder meetings and quorum, Board of Directors elections and committees, corporate officers, stock certificates and uncertificated shares, director/officer indemnification, and amendment procedures.",
+    "stateClauseHooks": [
+      "governing_law"
+    ],
+    "notarizationOrWitnessNote": "Corporate Bylaws are not filed with the Secretary of State and do not require notarization. They are formally adopted by the Incorporator or initial Board of Directors and certified by the Corporate Secretary in the corporate minute book.",
+    "variables": [
+      {
+        "key": "adoption_date",
+        "label": "Date of Adoption",
+        "placeholder": "January 20, 2026",
+        "required": true,
+        "helpText": "Date the Board of Directors or Incorporator formally adopted these Bylaws."
+      },
+      {
+        "key": "corporation_name",
+        "label": "Corporation Legal Name",
+        "placeholder": "Apex Robotics, Inc.",
+        "required": true,
+        "helpText": "Exact legal name of the corporation as stated in its Certificate/Articles of Incorporation."
+      },
+      {
+        "key": "governing_state",
+        "label": "State of Incorporation",
+        "placeholder": "Delaware",
+        "required": true,
+        "helpText": "State under whose corporate statute (e.g., DGCL or MBCA) the corporation is incorporated."
+      },
+      {
+        "key": "principal_office",
+        "label": "Principal Executive Office",
+        "placeholder": "500 Howard Street, Suite 300, San Francisco, CA 94105",
+        "required": true,
+        "helpText": "Street address of the corporation's primary headquarters."
+      },
+      {
+        "key": "annual_meeting_timing",
+        "label": "Annual Shareholder Meeting Timing",
+        "placeholder": "Second Tuesday of May each year, or such date fixed by the Board",
+        "required": true,
+        "helpText": "Target date or Board-determined schedule for the annual meeting of shareholders."
+      },
+      {
+        "key": "shareholder_quorum_pct",
+        "label": "Shareholder Quorum Requirement (%)",
+        "placeholder": "50.1",
+        "required": true,
+        "helpText": "Percentage of outstanding voting shares required to constitute a quorum (typically a majority, >50%)."
+      },
+      {
+        "key": "board_size_range",
+        "label": "Authorized Board of Directors Size",
+        "placeholder": "Between 1 and 7 directors, initially fixed at 3 directors",
+        "required": true,
+        "helpText": "Minimum and maximum number of directors authorized to serve on the Board."
+      },
+      {
+        "key": "fiscal_year_end",
+        "label": "Fiscal Year End",
+        "placeholder": "December 31",
+        "required": true,
+        "helpText": "Annual accounting period end date (S-Corporations generally must use December 31)."
+      },
+      {
+        "key": "secretary_name",
+        "label": "Certifying Corporate Secretary Name",
+        "placeholder": "Taylor Morgan",
+        "required": true,
+        "helpText": "Name of the Corporate Secretary signing the Certificate of Adoption."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under the Delaware General Corporation Law (DGCL § 109) and Model Business Corporation Act (MBCA), Bylaws cannot conflict with the Certificate/Articles of Incorporation or mandatory state statutory rules.",
+      "S-Corporations (IRC § 1361) must maintain only one class of stock (voting and non-voting shares with identical economic rights are permitted), have no more than 100 eligible shareholders, and avoid non-resident alien or corporate shareholders — transfer restrictions in a companion Shareholders' Agreement are recommended to protect S-Corp status.",
+      "Many states (including Delaware under DGCL § 211(a)(2) and California under Corp. Code § 600) authorize remote/virtual shareholder and Board meetings provided shareholders have a reasonable opportunity to participate and vote concurrently."
+    ],
+    "templateMarkdown": "# BYLAWS OF {{corporation_name}}\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Educational clean-room Apache-2.0 corporate governance template generated via DocketKit. Confirm compliance with your Certificate/Articles of Incorporation and **{{governing_state}}** corporate statutes with licensed counsel before adoption.\n\n*A **{{governing_state}}** For-Profit Corporation — Adopted as of **{{adoption_date}}***\n\n## 1. Corporate Offices\n**1.1 Principal Office.** The principal executive office of **{{corporation_name}}** (the \"**Corporation**\") shall be located at **{{principal_office}}**, or at such other location within or outside the State of **{{governing_state}}** as the Board of Directors (the \"**Board**\") may designate.\n\n**1.2 Registered Office & Agent.** The Corporation shall continuously maintain a registered office and registered agent within the State of **{{governing_state}}** as required by the corporate statutes of **{{governing_state}}** (the \"**Corporate Code**\").\n\n## 2. Meetings of Shareholders\n**2.1 Annual Meeting.** An annual meeting of shareholders for the election of directors and transaction of other proper business shall be held on **{{annual_meeting_timing}}**, at a physical location or via remote electronic communication as authorized by the Board and the Corporate Code.\n\n**2.2 Special Meetings.** Special meetings of shareholders may be called by the Board, the Chairperson, the Chief Executive Officer/President, or shareholders holding at least 20% of the outstanding voting shares (or such other threshold required by the Corporate Code).\n\n**2.3 Notice of Meetings.** Written or electronic notice stating the place (or remote access link), date, hour, and (for special meetings) purpose(s) shall be delivered not less than ten (10) nor more than sixty (60) days before the meeting date to each shareholder of record entitled to vote.\n\n**2.4 Quorum & Voting.** Holders of at least **{{shareholder_quorum_pct}}%** of the outstanding shares entitled to vote, represented in person, by remote participation, or by valid proxy, constitute a quorum. Except as otherwise required by the Corporate Code or the Certificate/Articles of Incorporation, directors are elected by a plurality of votes cast, and all other matters are decided by a majority of votes cast at a meeting where a quorum is present.\n\n**2.5 Action by Written Consent.** Unless restricted by the Certificate/Articles of Incorporation, any action required or permitted at a shareholder meeting may be taken without a meeting via written or electronic consent signed by holders of outstanding stock having not less than the minimum votes necessary to authorize such action at a meeting.\n\n## 3. Board of Directors\n**3.1 General Powers & Number.** The business and affairs of the Corporation shall be managed by or under the direction of the Board. The authorized number of directors shall be **{{board_size_range}}**, as fixed from time to time by resolution of the Board or the shareholders.\n\n**3.2 Election, Term & Vacancies.** Directors are elected at each annual meeting of shareholders to serve until the next annual meeting and until their successors are elected and qualified, or until earlier resignation or removal. Vacancies and newly created directorships may be filled by a majority of the directors then in office, even if less than a quorum.\n\n**3.3 Board Meetings, Quorum & Remote Attendance.** Regular Board meetings may be held without notice at times fixed by the Board. Special Board meetings require at least 24 hours' notice by email, telephone, or written delivery. A majority of the total number of directors then in office constitutes a quorum, and the vote of a majority of directors present at a meeting with a quorum is the act of the Board. Directors may participate via conference telephone or video conference where all participants can hear each other simultaneously.\n\n**3.4 Action Without Meeting & Committees.** Any Board action may be taken without a meeting if all directors consent in writing or by electronic transmission. The Board may designate one or more committees (each consisting of one or more directors) with delegated authority permitted by the Corporate Code.\n\n## 4. Corporate Officers\n**4.1 Required & Optional Officers.** The officers of the Corporation shall consist of a President (or Chief Executive Officer), a Secretary, and a Treasurer (or Chief Financial Officer), and such Vice Presidents or other officers as the Board may appoint. Any two or more offices may be held by the same individual unless prohibited by the Corporate Code.\n\n**4.2 Duties & Removal.**\n- (a) **President / CEO:** Supervises day-to-day operations, executes authorized contracts and instruments, and presides over meetings in the absence of a Chairperson.\n- (b) **Secretary:** Maintains corporate minutes, shareholder ledgers, and official notices, and certifies corporate resolutions and these Bylaws.\n- (c) **Treasurer / CFO:** Oversees corporate funds, banking, tax filings, and financial reporting.\nAny officer may be removed by the Board at any time, with or without cause, without prejudice to contract rights, if any.\n\n## 5. Capital Stock & Transfers\n**5.1 Certificated & Uncertificated Shares.** Shares of the Corporation's capital stock may be represented by physical certificates signed by two authorized officers or issued in uncertificated (electronic book-entry) form as permitted by the Corporate Code.\n\n**5.2 Record Date & Transfers.** The Board may fix a record date (not more than 60 nor less than 10 days before a meeting or dividend) to determine shareholders of record. Transfers of shares shall be recorded on the Corporation's stock ledger only upon compliance with applicable securities laws and any valid transfer restrictions (including any S-Corporation eligibility restrictions, if applicable).\n\n## 6. Indemnification & Advancement of Expenses\n**6.1 Mandatory Indemnification.** To the fullest extent permitted by the Corporate Code of **{{governing_state}}**, the Corporation shall indemnify any current or former director or officer who is made a party to any threatened, pending, or completed civil, criminal, administrative, or investigative proceeding by reason of their corporate service, provided the person acted in good faith and in a manner reasonably believed to be in or not opposed to the best interests of the Corporation.\n\n**6.2 Advancement & Insurance.** Reasonable defense expenses incurred by a director or officer shall be advanced by the Corporation prior to final disposition upon receipt of an undertaking to repay such amounts if it is ultimately determined the person is not entitled to indemnification. The Corporation may purchase and maintain Directors & Officers (D&O) liability insurance.\n\n## 7. Corporate Records, Fiscal Year & Execution\n**7.1 Fiscal Year.** The fiscal year of the Corporation shall end on **{{fiscal_year_end}}** of each year unless changed by Board resolution.\n\n**7.2 Books, Minutes & Inspection.** The Corporation shall maintain accurate books of account, shareholder ledgers, and minutes of all shareholder and Board proceedings. Shareholders may inspect corporate books and records for a proper purpose in accordance with the Corporate Code.\n\n**7.3 Execution of Instruments.** The Board may authorize any officer or agent to enter into contracts, open bank accounts, or sign checks and instruments on behalf of the Corporation.\n\n## 8. Governing Law & Amendments\n**8.1 Governing Law & Hierarchy.** These Bylaws are governed by the Corporate Code of the State of **{{governing_state}}**. In the event of any conflict between these Bylaws and the Certificate/Articles of Incorporation or mandatory law of **{{governing_state}}**, the Certificate/Articles of Incorporation or mandatory law shall control.\n\n**8.2 Amendments.** Subject to the Certificate/Articles of Incorporation and the Corporate Code, these Bylaws may be adopted, amended, or repealed by the affirmative vote of a majority of the shareholders entitled to vote or, if authorized in the Certificate/Articles of Incorporation, by a majority of the Board of Directors.\n\n---\n### CERTIFICATE OF ADOPTION OF BYLAWS\nI, **{{secretary_name}}**, hereby certify that I am the duly elected and acting Corporate Secretary of **{{corporation_name}}**, a **{{governing_state}}** corporation, and that the foregoing Bylaws were duly adopted as the Bylaws of the Corporation on **{{adoption_date}}**.\n\n| Corporate Secretary Certification |\n|---|\n| Signature: _______________________ |\n| Printed Name: {{secretary_name}} |\n| Title: Corporate Secretary |\n| Date: ____________________________ |"
+  },
+  {
+    "id": "tpl-business-asset-purchase",
+    "kind": "template",
+    "audience": "business",
+    "title": "Business Asset Purchase Agreement (APA)",
+    "category": "contract",
+    "aliases": [
+      "asset purchase agreement",
+      "APA",
+      "business acquisition agreement",
+      "purchase of business assets",
+      "small business sale contract"
+    ],
+    "summary": "Commercial Business Asset Purchase Agreement (APA) for acquiring selected operating assets of an existing business while leaving excluded assets and unwanted liabilities with the Seller. Includes purchase price and IRS Form 8594 allocation, closing deliverables, Seller representations and warranties, capped indemnification, and a sale-of-business non-competition covenant.",
+    "stateClauseHooks": [
+      "governing_law",
+      "non_compete",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "While the APA itself rarely requires notarization, ancillary closing transfer instruments (such as trademark/patent assignments, vehicle titles, or real estate lease assignments) often require notarization for recording.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Agreement Date",
+        "placeholder": "April 1, 2026",
+        "required": true,
+        "helpText": "Date the Asset Purchase Agreement is signed."
+      },
+      {
+        "key": "seller_name",
+        "label": "Seller Legal Name & Entity Type",
+        "placeholder": "Summit Coffee Roasters, LLC, a Colorado LLC",
+        "required": true,
+        "helpText": "Full legal name and entity type of the business selling its assets."
+      },
+      {
+        "key": "buyer_name",
+        "label": "Buyer Legal Name & Entity Type",
+        "placeholder": "Alpine Hospitality Group, Inc., a Colorado corporation",
+        "required": true,
+        "helpText": "Full legal name and entity type of the acquiring entity."
+      },
+      {
+        "key": "business_description",
+        "label": "Target Business Description",
+        "placeholder": "specialty coffee roasting and wholesale distribution business located in Denver, CO",
+        "required": true,
+        "helpText": "Brief description of the operating business whose assets are being acquired."
+      },
+      {
+        "key": "purchased_assets",
+        "label": "Purchased Assets Description",
+        "placeholder": "roasting equipment, inventory, customer lists, trade name, website domain, and assigned supplier contracts",
+        "required": true,
+        "helpText": "Specific tangible and intangible assets transferring to Buyer at Closing."
+      },
+      {
+        "key": "excluded_assets",
+        "label": "Excluded Assets Description",
+        "placeholder": "Seller's cash on hand, pre-closing accounts receivable, tax refunds, and corporate minute books",
+        "required": true,
+        "helpText": "Assets retained by Seller and not transferred to Buyer."
+      },
+      {
+        "key": "purchase_price_usd",
+        "label": "Total Purchase Price ($)",
+        "placeholder": "450,000",
+        "required": true,
+        "helpText": "Aggregate purchase price in U.S. dollars."
+      },
+      {
+        "key": "payment_structure",
+        "label": "Payment Terms & Allocation",
+        "placeholder": "$350,000 wire at Closing, $50,000 12-month escrow holdback, and $50,000 promissory note; allocated per IRC § 1060 / IRS Form 8594",
+        "required": true,
+        "helpText": "Breakdown of closing wire, escrow/holdback, seller financing, and IRC § 1060 asset allocation."
+      },
+      {
+        "key": "closing_date",
+        "label": "Target Closing Date",
+        "placeholder": "April 30, 2026",
+        "required": true,
+        "helpText": "Scheduled date for transfer of title and funding."
+      },
+      {
+        "key": "indemnity_cap_usd",
+        "label": "Indemnification Liability Cap ($)",
+        "placeholder": "90,000",
+        "required": true,
+        "helpText": "Maximum aggregate liability cap for standard representation breaches (commonly 15%–25% of Purchase Price; fraud and fundamental reps excluded)."
+      },
+      {
+        "key": "non_compete_scope",
+        "label": "Sale-of-Business Non-Compete Term & Territory",
+        "placeholder": "3 years following Closing within a 50-mile radius of Denver, Colorado",
+        "required": true,
+        "helpText": "Reasonable duration and geographic scope tied directly to the sale of business goodwill."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Colorado",
+        "required": true,
+        "helpText": "State whose laws govern the APA."
+      },
+      {
+        "key": "venue_county",
+        "label": "Venue County or Judicial District",
+        "placeholder": "City and County of Denver",
+        "required": true,
+        "helpText": "County or federal judicial district within the governing state for disputes."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Even states that broadly ban employee non-competes — including California (Bus. & Prof. Code § 16601), Colorado (C.R.S. § 8-2-113(3)(c)), and Minnesota — generally permit reasonable non-competition covenants executed in connection with the bona fide sale of a business and its goodwill.",
+      "Both Buyer and Seller must file IRS Form 8594 (Asset Acquisition Statement) under IRC § 1060 reporting a consistent purchase price allocation across Asset Classes I–VII.",
+      "Check state bulk-sales tax clearance and successor-liability rules (e.g., California Rev. & Tax. Code § 6811, New York Tax Law § 1141(c), New Jersey N.J.S.A. 54:50-38) prior to Closing so Buyer does not inherit Seller's unpaid sales or payroll taxes."
+    ],
+    "templateMarkdown": "# BUSINESS ASSET PURCHASE AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Educational clean-room Apache-2.0 M&A template generated via DocketKit. Engage licensed **{{governing_state}}** M&A counsel and a CPA for UCC lien searches, tax clearance, and IRS Form 8594 allocation before closing.\n\nThis Business Asset Purchase Agreement (this \"**Agreement**\") is entered into as of **{{effective_date}}** (the \"**Effective Date**\") by and between **{{seller_name}}** (\"**Seller**\"), and **{{buyer_name}}** (\"**Buyer**\"). Seller and Buyer are each a \"**Party**\" and together the \"**Parties**.\"\n\n## 1. Purchase & Sale of Assets\n**1.1 Purchased Assets.** Subject to the terms and conditions of this Agreement, at the Closing (defined in Section 3), Seller shall sell, assign, transfer, and deliver to Buyer, free and clear of all liens, security interests, and encumbrances, all of Seller's right, title, and interest in and to the following assets used in Seller's **{{business_description}}** (the \"**Purchased Assets**\"): **{{purchased_assets}}**.\n\n**1.2 Excluded Assets.** Notwithstanding Section 1.1, Seller retains all right, title, and interest in the following excluded assets (the \"**Excluded Assets**\"): **{{excluded_assets}}**.\n\n**1.3 Excluded Liabilities.** Buyer is acquiring only the Purchased Assets and does **not** assume any pre-Closing debts, tax obligations, employee wage/benefit claims, litigation, environmental liabilities, or unassumed contracts of Seller (collectively, \"**Excluded Liabilities**\"), all of which remain the sole responsibility of Seller.\n\n## 2. Purchase Price, Payment & Tax Allocation\n**2.1 Purchase Price.** In consideration for the Purchased Assets and the covenants in Section 7, Buyer shall pay Seller an aggregate purchase price of **${{purchase_price_usd}}** (the \"**Purchase Price**\").\n\n**2.2 Payment Structure & IRC § 1060 Allocation.** The Purchase Price shall be paid and allocated as follows: **{{payment_structure}}**. The Parties agree to report the agreed allocation consistently on IRS Form 8594 under Internal Revenue Code § 1060 and not to take any contrary tax reporting position unless required by final determination of a taxing authority.\n\n## 3. Closing & Deliverables\n**3.1 Closing Date.** The consummation of the transaction (the \"**Closing**\") shall take place remotely via electronic exchange of signed documents and funds on **{{closing_date}}**, or such other date mutually agreed in writing (the \"**Closing Date**\").\n\n**3.2 Seller Deliverables.** At Closing, Seller shall deliver: (a) a duly executed Bill of Sale; (b) an Assignment and Assumption Agreement for any assigned contracts and intellectual property; (c) UCC-3 termination statements or payoff letters releasing all liens on the Purchased Assets; and (d) possession, keys, credentials, and records for the Purchased Assets.\n\n**3.3 Buyer Deliverables.** At Closing, Buyer shall deliver the Closing payment in accordance with Section 2.2 and counterparts of all ancillary transfer instruments.\n\n## 4. Representations & Warranties of Seller\nSeller represents and warrants to Buyer as of the Effective Date and as of the Closing Date that:\n- (a) **Organization & Authority:** Seller is duly organized, validly existing, and has full corporate/LLC power and authority to execute and perform this Agreement.\n- (b) **Good & Marketable Title:** Seller holds sole, good, and marketable title to all Purchased Assets, free and clear of all liens, pledges, or third-party claims (other than liens released at Closing).\n- (c) **Condition of Assets:** Tangible Purchased Assets are in good working order, ordinary wear and tear excepted, and sufficient to operate the business as currently conducted.\n- (d) **Compliance, Taxes & Litigation:** Seller has materially complied with applicable laws, timely filed and paid all material business taxes (preventing successor tax liens), and has no pending or threatened litigation affecting the Purchased Assets.\n- (e) **Intellectual Property:** Seller owns or has valid rights to transfer all included IP without infringing third-party rights.\n\n## 5. Representations & Warranties of Buyer\nBuyer represents and warrants to Seller that Buyer is duly organized, validly existing, has full legal authority to execute and consummate this Agreement, and has sufficient immediately available funds (or committed financing) to pay the Purchase Price at Closing.\n\n## 6. Survival & Indemnification\n**6.1 Survival.** General representations and warranties in Sections 4 and 5 survive the Closing for **eighteen (18) months**; fundamental representations (authority, title to assets, taxes) survive until 60 days after expiration of the applicable statute of limitations.\n\n**6.2 Seller Indemnification.** Seller shall indemnify and hold harmless Buyer from Losses arising out of: (a) any inaccuracy or breach of Seller's representations or warranties in Section 4; (b) any breach of Seller's covenants; or (c) any Excluded Liability.\n\n**6.3 Buyer Indemnification.** Buyer shall indemnify Seller from Losses arising out of Buyer's breach of Section 5 or Buyer's post-Closing ownership and operation of the Purchased Assets.\n\n**6.4 Indemnification Cap.** Except for fraud, willful misconduct, fundamental representations, or Excluded Liabilities (which are uncapped up to the Purchase Price), Seller's aggregate indemnification liability for breaches of general representations in Section 4 shall not exceed **${{indemnity_cap_usd}}**.\n\n## 7. Sale-of-Business Non-Competition & Transition\n**7.1 Non-Competition & Non-Solicitation.** As a material inducement to Buyer to purchase the goodwill of the business, Seller (and its controlling principals signing below) covenants that for **{{non_compete_scope}}**, Seller shall not directly or indirectly own, manage, operate, or consult for a competing business, nor solicit transferred customers or key employees away from Buyer.\n\n**7.2 Enforceability & Blue-Penciling.** The Parties acknowledge this covenant is strictly tailored to protect the acquired business goodwill under the sale-of-business exception of **{{governing_state}}** law. If any court finds the scope excessive, the court is requested to modify (blue-pencil) it to the maximum enforceable extent.\n\n## 8. Confidentiality & Public Announcements\nEach Party shall keep the financial terms of this Agreement confidential, except for disclosures to legal, tax, and financial advisors, required tax filings, or mutually approved customer/vendor transition notices.\n\n## 9. Governing Law, Dispute Resolution & General Provisions\n**9.1 Governing Law & Venue.** This Agreement is governed by the laws of the State of **{{governing_state}}**, without regard to conflict-of-laws rules. Exclusive venue for any legal proceeding lies in the state or federal courts located in **{{venue_county}}, {{governing_state}}**.\n\n**9.2 Jury Trial Waiver.** TO THE FULLEST EXTENT PERMITTED BY LAW, EACH PARTY IRREVOCABLY WAIVES ANY RIGHT TO A TRIAL BY JURY IN ANY DISPUTE ARISING OUT OF THIS AGREEMENT.\n\n**9.3 Entire Agreement & Severability.** This Agreement (together with its Closing deliverables) constitutes the entire agreement of the Parties and supersedes all prior letters of intent. Amendments require a signed writing.\n\n---\n**IN WITNESS WHEREOF**, the Parties have executed this Business Asset Purchase Agreement as of **{{effective_date}}**.\n\n| {{seller_name}} (Seller) | {{buyer_name}} (Buyer) |\n|---|---|\n| Signature: _______________________ | Signature: _______________________ |\n| Name / Title: ____________________ | Name / Title: ____________________ |\n| Date: ____________________________ | Date: ____________________________ |"
+  },
+  {
+    "id": "tpl-equipment-lease",
+    "kind": "template",
+    "audience": "business",
+    "title": "Commercial Equipment Lease Agreement (UCC Article 2A)",
+    "category": "contract",
+    "aliases": [
+      "equipment lease",
+      "commercial equipment lease",
+      "UCC Article 2A lease",
+      "machinery rental agreement",
+      "hardware lease agreement"
+    ],
+    "summary": "Commercial Equipment Lease Agreement governed by Uniform Commercial Code (UCC) Article 2A for leasing machinery, vehicles, medical devices, or commercial hardware. Covers equipment identification, lease term, monthly rent, security deposit, maintenance and insurance obligations, risk of loss, UCC-1 precautionary filing, default remedies, and end-of-term return or purchase option.",
+    "stateClauseHooks": [
+      "governing_law",
+      "auto_renewal",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required for a commercial equipment lease. Lessor should consider filing a precautionary UCC-1 Financing Statement in Lessee's state of organization to protect title against third-party creditors if the lease includes a nominal buyout option.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "May 1, 2026",
+        "required": true,
+        "helpText": "Date the Equipment Lease Agreement is executed."
+      },
+      {
+        "key": "lessor_name",
+        "label": "Lessor (Equipment Owner) Name",
+        "placeholder": "Pacific Industrial Leasing, LLC",
+        "required": true,
+        "helpText": "Full legal name of the party leasing out the equipment."
+      },
+      {
+        "key": "lessee_name",
+        "label": "Lessee (Renter) Name",
+        "placeholder": "Precision Fabrication Co.",
+        "required": true,
+        "helpText": "Full legal name of the commercial business leasing the equipment."
+      },
+      {
+        "key": "equipment_description",
+        "label": "Equipment Description, Make, Model & Serial Number",
+        "placeholder": "2025 Haas VF-2SS CNC Vertical Machining Center, Serial #1184920, with standard tooling",
+        "required": true,
+        "helpText": "Specific make, model, serial number, and included accessories to unambiguously identify the leased property."
+      },
+      {
+        "key": "equipment_location",
+        "label": "Authorized Equipment Location",
+        "placeholder": "820 Industrial Parkway, Tacoma, WA 98421",
+        "required": true,
+        "helpText": "Physical street address where Lessee will house and operate the equipment."
+      },
+      {
+        "key": "lease_term_months",
+        "label": "Initial Lease Term (Months)",
+        "placeholder": "36",
+        "required": true,
+        "helpText": "Duration of the initial lease term in months."
+      },
+      {
+        "key": "monthly_rent_usd",
+        "label": "Monthly Rent ($)",
+        "placeholder": "1,850.00",
+        "required": true,
+        "helpText": "Recurring monthly rental payment amount."
+      },
+      {
+        "key": "security_deposit_usd",
+        "label": "Security Deposit ($)",
+        "placeholder": "3,700.00",
+        "required": true,
+        "helpText": "Refundable security deposit held by Lessor (enter 0.00 if waived)."
+      },
+      {
+        "key": "replacement_value_usd",
+        "label": "Stipulated Replacement Value ($)",
+        "placeholder": "65,000.00",
+        "required": true,
+        "helpText": "Insured replacement value used for casualty insurance and total-loss payoff."
+      },
+      {
+        "key": "end_of_term_option",
+        "label": "End-of-Term Return or Buyout Option",
+        "placeholder": "Return Equipment freight-prepaid to Lessor, OR purchase Equipment at Fair Market Value upon 60 days' prior written notice",
+        "required": true,
+        "helpText": "Specify return procedure, renewal notice window, or end-of-term purchase option (FMV vs. fixed buyout)."
+      },
+      {
+        "key": "renewal_notice_days",
+        "label": "Non-Renewal Notice Window (Days)",
+        "placeholder": "60",
+        "required": true,
+        "helpText": "Days prior to term expiration by which Lessee must give notice to prevent month-to-month holdover or renewal."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Washington",
+        "required": true,
+        "helpText": "State whose UCC Article 2A governs this commercial equipment lease."
+      },
+      {
+        "key": "venue_county",
+        "label": "Venue County or Judicial District",
+        "placeholder": "Pierce County",
+        "required": true,
+        "helpText": "County or federal judicial district within the governing state for disputes."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under UCC § 1-203, if a commercial equipment lease is non-cancellable and grants Lessee a nominal buyout option (such as $1) at the end of the term, courts recharacterize it as a disguised secured transaction under UCC Article 9 rather than a true lease under Article 2A — making a UCC-1 filing essential.",
+      "Several states (including New York Gen. Oblig. Law § 5-901 for personal property leases, California, Illinois, and Wisconsin) restrict automatic renewal clauses in commercial equipment leases unless the lessor sends a statutory advance reminder notice.",
+      "Louisiana has not adopted UCC Article 2A and instead governs equipment leases under the Louisiana Civil Code and Louisiana Lease of Movables Act (La. R.S. 9:3301 et seq.)."
+    ],
+    "templateMarkdown": "# COMMERCIAL EQUIPMENT LEASE AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Educational clean-room Apache-2.0 commercial lease template (UCC Article 2A) generated via DocketKit. Review with licensed **{{governing_state}}** counsel before signing.\n\nThis Commercial Equipment Lease Agreement (this \"**Lease**\") is entered into as of **{{effective_date}}** (the \"**Effective Date**\") by and between **{{lessor_name}}** (\"**Lessor**\") and **{{lessee_name}}** (\"**Lessee**\").\n\n## 1. Lease of Equipment & Title\n**1.1 Leased Equipment.** Lessor hereby leases to Lessee, and Lessee hereby leases from Lessor, the following commercial equipment (collectively, the \"**Equipment**\"): **{{equipment_description}}**.\n\n**1.2 Authorized Location & Ownership.** The Equipment shall be kept and operated solely at **{{equipment_location}}** and may not be relocated without Lessor's prior written consent. Title to the Equipment remains solely with Lessor at all times. Lessee shall keep the Equipment free of all liens, levies, and encumbrances, and authorizes Lessor to file precautionary UCC-1 financing statements solely to provide public notice of Lessor's ownership.\n\n## 2. Lease Term & Renewal\n**2.1 Initial Term.** The initial term of this Lease is **{{lease_term_months}} months** commencing upon delivery and acceptance of the Equipment (the \"**Initial Term**\").\n\n**2.2 End-of-Term Notice & Holdover.** Unless Lessee provides written notice at least **{{renewal_notice_days}} calendar days** before expiration of the Initial Term exercising an option under Section 7, this Lease shall continue on a month-to-month basis at the same monthly rent (subject to any mandatory automatic-renewal notice statutes of **{{governing_state}}**) until terminated by either Party on 30 days' written notice.\n\n## 3. Rent, Security Deposit & Taxes\n**3.1 Monthly Rent.** Lessee shall pay Lessor monthly rent of **${{monthly_rent_usd}}** in advance on the first (1st) day of each calendar month. Late payments remaining unpaid more than ten (10) days after the due date incur a late fee of 5% of the overdue installment (or the maximum rate permitted by **{{governing_state}}** law, if lower).\n\n**3.2 Security Deposit.** Upon execution, Lessee shall deposit **${{security_deposit_usd}}** with Lessor as security for Lessee's performance. Lessor may apply the deposit to cure any Lessee default and shall refund any unused balance within thirty (30) days after satisfactory return of the Equipment.\n\n**3.3 Net Lease & Taxes.** This is a commercial net lease. Lessee is responsible for all applicable sales, use, excise, and personal property taxes assessed on the leasing or use of the Equipment (excluding Lessor's net income taxes).\n\n## 4. Maintenance, Operation & Inspection\n**4.1 Care & Maintenance.** Lessee shall operate the Equipment strictly in accordance with manufacturer specifications using qualified personnel and shall, at Lessee's sole expense, maintain the Equipment in good operating condition and repair, ordinary wear and tear excepted.\n\n**4.2 Inspection Rights.** Upon reasonable prior notice during regular business hours, Lessor or its representatives may inspect the Equipment and Lessee's maintenance logs at **{{equipment_location}}**.\n\n## 5. Risk of Loss & Insurance\n**5.1 Risk of Loss.** Lessee bears the entire risk of loss, theft, destruction, or damage to the Equipment from delivery until physical return to Lessor. No loss or damage relieves Lessee of rent obligations unless Lessee pays the stipulated replacement value of **${{replacement_value_usd}}** (less applicable insurance proceeds received by Lessor).\n\n**5.2 Required Insurance.** Throughout the Lease term, Lessee shall maintain at its expense: (a) all-risk property insurance covering the Equipment for at least **${{replacement_value_usd}}** naming Lessor as Loss Payee; and (b) commercial general liability insurance of at least $1,000,000 per occurrence naming Lessor as Additional Insured. Lessee shall furnish certificates of insurance upon request.\n\n## 6. Warranty Disclaimer (UCC § 2A-214) & Indemnification\n**6.1 AS-IS Disclaimer.** LESSOR LEASES THE EQUIPMENT \"AS IS\" AND \"WITH ALL FAULTS.\" TO THE FULLEST EXTENT PERMITTED BY UCC § 2A-214, LESSOR DISCLAIMS ALL EXPRESS OR IMPLIED WARRANTIES, INCLUDING ANY IMPLIED WARRANTY OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. Lessor assigns to Lessee, during the Lease term, any transferable manufacturer warranties covering the Equipment.\n\n**6.2 Indemnification.** Lessee shall indemnify, defend, and hold harmless Lessor from any third-party claims, personal injury, property damage, or regulatory fines arising out of Lessee's possession, operation, or maintenance of the Equipment, except to the extent caused by Lessor's gross negligence or willful misconduct.\n\n## 7. End-of-Term Return or Purchase Option\n**7.1 End-of-Term Disposition.** Upon expiration of the Initial Term (provided Lessee is not in default), disposition of the Equipment shall be governed as follows: **{{end_of_term_option}}**.\n\n**7.2 Return Condition.** If the Equipment is returned to Lessor, Lessee shall properly crate, insure, and ship the Equipment at Lessee's expense in good working condition, clean, and complete with all manuals and accessories, ordinary wear and tear excepted.\n\n## 8. Default & Remedies (UCC Article 2A)\n**8.1 Events of Default.** An Event of Default occurs if: (a) Lessee fails to pay any rent or sum due within ten (10) days after written notice of non-payment; (b) Lessee breaches any non-monetary covenant (including insurance under Section 5.2) and fails to cure within fifteen (15) days after written notice; or (c) Lessee becomes insolvent or files for bankruptcy.\n\n**8.2 Lessor Remedies.** Upon an Event of Default, Lessor may exercise any remedy available under UCC Article 2A, including: (a) terminating this Lease; (b) repossessing the Equipment peacefully without breach of the peace; (c) recovering accrued unpaid rent plus the present value of remaining rent less mitigation proceeds from re-leasing or resale; and (d) recovering reasonable repossession costs and attorneys' fees.\n\n## 9. Governing Law, Dispute Resolution & General Provisions\n**9.1 Governing Law & Venue.** This Lease is governed by the laws of the State of **{{governing_state}}** (including its enactment of UCC Article 2A), without regard to conflict-of-laws rules. Exclusive venue lies in the state or federal courts located in **{{venue_county}}, {{governing_state}}**.\n\n**9.2 Jury Trial Waiver.** TO THE FULLEST EXTENT PERMITTED BY LAW, BOTH LESSOR AND LESSEE IRREVOCABLY WAIVE TRIAL BY JURY IN ANY ACTION ARISING OUT OF THIS LEASE.\n\n**9.3 Assignment & Entire Agreement.** Lessee may not assign this Lease or sublease the Equipment without Lessor's prior written consent. This Lease is the entire agreement between the Parties and may be modified only in writing signed by both Parties.\n\n---\n**IN WITNESS WHEREOF**, Lessor and Lessee have executed this Commercial Equipment Lease Agreement as of **{{effective_date}}**.\n\n| {{lessor_name}} (Lessor) | {{lessee_name}} (Lessee) |\n|---|---|\n| Signature: _______________________ | Signature: _______________________ |\n| Name / Title: ____________________ | Name / Title: ____________________ |\n| Date: ____________________________ | Date: ____________________________ |"
+  },
+  {
+    "id": "tpl-sale-of-goods-ucc",
+    "kind": "template",
+    "audience": "business",
+    "title": "Commercial Sale of Goods Agreement (UCC Article 2)",
+    "category": "contract",
+    "aliases": [
+      "sale of goods agreement",
+      "UCC Article 2 contract",
+      "purchase and sale agreement for goods",
+      "commercial supply contract",
+      "merchandise purchase agreement"
+    ],
+    "summary": "Business-to-business Commercial Sale of Goods Agreement governed by Uniform Commercial Code (UCC) Article 2. Specifies goods description, quantity, unit and total pricing, payment terms, FOB delivery and risk-of-loss transfer, buyer inspection and rejection window, limited express warranty with conspicuous UCC § 2-316 disclaimers, liability cap, and force majeure.",
+    "stateClauseHooks": [
+      "governing_law",
+      "jury_waiver"
+    ],
+    "notarizationOrWitnessNote": "Notarization is not required. Under the UCC Article 2 Statute of Frauds (UCC § 2-201), any contract for the sale of goods priced at $500 or more must be evidenced by a signed writing specifying a quantity term to be enforceable.",
+    "variables": [
+      {
+        "key": "effective_date",
+        "label": "Effective Date",
+        "placeholder": "June 1, 2026",
+        "required": true,
+        "helpText": "Date the Sale of Goods Agreement is executed."
+      },
+      {
+        "key": "seller_name",
+        "label": "Seller Legal Name",
+        "placeholder": "Midwest Component Manufacturing, Inc.",
+        "required": true,
+        "helpText": "Full legal name of the merchant or supplier selling the goods."
+      },
+      {
+        "key": "buyer_name",
+        "label": "Buyer Legal Name",
+        "placeholder": "Great Lakes Assembly Corp.",
+        "required": true,
+        "helpText": "Full legal name of the business purchasing the goods."
+      },
+      {
+        "key": "goods_description",
+        "label": "Goods Description & Specifications",
+        "placeholder": "Grade-304 stainless steel precision housings (Part #SH-402) conforming to Drawing Rev. C",
+        "required": true,
+        "helpText": "Detailed product description, SKU/part numbers, and technical specifications."
+      },
+      {
+        "key": "quantity",
+        "label": "Quantity",
+        "placeholder": "2,500 units",
+        "required": true,
+        "helpText": "Exact quantity term (mandatory under the UCC § 2-201 Statute of Frauds)."
+      },
+      {
+        "key": "unit_price_usd",
+        "label": "Unit Price ($)",
+        "placeholder": "42.00",
+        "required": true,
+        "helpText": "Price per unit in U.S. dollars."
+      },
+      {
+        "key": "total_price_usd",
+        "label": "Total Contract Price ($)",
+        "placeholder": "105,000.00",
+        "required": true,
+        "helpText": "Total purchase price for the stated quantity."
+      },
+      {
+        "key": "payment_terms",
+        "label": "Payment Terms",
+        "placeholder": "30% deposit upon execution; 70% balance Net 30 days from invoice and delivery",
+        "required": true,
+        "helpText": "Deposit, Net 30/60 terms, and acceptable payment method."
+      },
+      {
+        "key": "delivery_terms",
+        "label": "FOB Delivery Terms & Risk of Loss",
+        "placeholder": "FOB Destination — Buyer's Warehouse, 1500 Lakefront Blvd, Chicago, IL 60616",
+        "required": true,
+        "helpText": "Specify FOB Shipping Point (risk passes at Seller's dock) or FOB Destination (risk passes upon delivery to Buyer's address)."
+      },
+      {
+        "key": "delivery_date",
+        "label": "Scheduled Delivery Date",
+        "placeholder": "July 15, 2026",
+        "required": true,
+        "helpText": "Target delivery deadline for the shipment."
+      },
+      {
+        "key": "inspection_days",
+        "label": "Inspection & Rejection Window (Business Days)",
+        "placeholder": "10",
+        "required": true,
+        "helpText": "Number of business days after delivery for Buyer to inspect and report non-conforming goods."
+      },
+      {
+        "key": "warranty_period_months",
+        "label": "Limited Express Warranty Period (Months)",
+        "placeholder": "12",
+        "required": true,
+        "helpText": "Duration of Seller's limited warranty covering defects in materials and workmanship."
+      },
+      {
+        "key": "governing_state",
+        "label": "Governing Law State",
+        "placeholder": "Illinois",
+        "required": true,
+        "helpText": "State whose enactment of UCC Article 2 governs this sale."
+      },
+      {
+        "key": "venue_county",
+        "label": "Venue County or Judicial District",
+        "placeholder": "Cook County",
+        "required": true,
+        "helpText": "County or federal judicial district within the governing state for disputes."
+      }
+    ],
+    "jurisdictionNotes": [
+      "Under UCC § 2-316(2), any disclaimer of the implied warranty of merchantability MUST mention the word \"merchantability\" and (if in writing) be conspicuous (such as ALL-CAPS or bold), and any disclaimer of fitness for a particular purpose must be in writing and conspicuous.",
+      "Under UCC § 2-725, the default statute of limitations for breach of a sale-of-goods contract is 4 years; parties may shorten it by agreement to not less than 1 year (except in states with statutory variations, such as South Carolina or Wisconsin).",
+      "For cross-border sales where one party is located outside the United States, explicitly disclaim the UN Convention on Contracts for the International Sale of Goods (CISG) if you intend for domestic UCC Article 2 to apply exclusively."
+    ],
+    "templateMarkdown": "# COMMERCIAL SALE OF GOODS AGREEMENT\n\n> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Educational clean-room Apache-2.0 commercial contract template (UCC Article 2) generated via DocketKit. Review with licensed **{{governing_state}}** counsel before execution.\n\nThis Commercial Sale of Goods Agreement (this \"**Agreement**\") is entered into as of **{{effective_date}}** (the \"**Effective Date**\") by and between **{{seller_name}}** (\"**Seller**\") and **{{buyer_name}}** (\"**Buyer**\").\n\n## 1. Sale of Goods & Quantity\n**1.1 Goods & Specifications.** Seller agrees to manufacture, sell, and deliver to Buyer, and Buyer agrees to purchase from Seller, the following goods (the \"**Goods**\"): **{{goods_description}}**.\n\n**1.2 Firm Quantity.** The agreed quantity of Goods under this Agreement is **{{quantity}}**. Any modification to quantity or technical specifications requires a written Change Order signed by both Parties.\n\n## 2. Purchase Price & Payment Terms\n**2.1 Pricing.** Buyer shall pay Seller **${{unit_price_usd}}** per unit, for a total contract price of **${{total_price_usd}}** (the \"**Contract Price**\"). Prices exclude applicable sales, use, or excise taxes, which Buyer shall pay unless Buyer provides a valid resale or tax-exemption certificate.\n\n**2.2 Payment Schedule.** Payment of the Contract Price shall be made as follows: **{{payment_terms}}**. Undisputed past-due amounts accrue interest at 1.5% per month (or the maximum rate permitted by **{{governing_state}}** law, if lower).\n\n## 3. Delivery, Title & Risk of Loss\n**3.1 Delivery Terms.** Seller shall ship and deliver the Goods on or before **{{delivery_date}}** in accordance with the following shipping terms: **{{delivery_terms}}**.\n\n**3.2 Transfer of Title & Risk of Loss.** Title and risk of loss or damage to the Goods pass from Seller to Buyer strictly in accordance with the FOB delivery point specified in Section 3.1 under UCC § 2-319 and § 2-509. Seller shall package all Goods in accordance with commercially reasonable freight standards.\n\n## 4. Inspection, Acceptance & Rejection\n**4.1 Inspection Window.** Buyer shall have **{{inspection_days}} business days** following physical delivery (the \"**Inspection Period**\") to inspect the Goods for quantity shortages, transit damage, or material non-conformity with Section 1.1.\n\n**4.2 Rejection & Seller's Right to Cure.** If Buyer discovers non-conforming Goods during the Inspection Period, Buyer shall notify Seller in writing specifying the defect in reasonable detail. Upon verification, Seller shall, at Seller's expense and election, promptly repair, replace, or credit Buyer for the non-conforming Goods in accordance with UCC § 2-508. Goods not timely rejected in writing within the Inspection Period are deemed accepted, except for latent defects covered by Section 5.\n\n## 5. Limited Express Warranty & UCC § 2-316 Disclaimer\n**5.1 Limited Express Warranty.** Seller warrants that for **{{warranty_period_months}} months** following delivery, the Goods will conform to the written specifications in Section 1.1 and be free from material defects in materials and workmanship, and that Seller conveys good and marketable title free of liens.\n\n**5.2 Exclusive Remedy.** Buyer's exclusive remedy for breach of the limited warranty in Section 5.1 is repair or replacement of defective Goods (or refund of the purchase price of the defective units if repair/replacement is impracticable), provided the Goods have not been misused, improperly stored, or modified by Buyer.\n\n**5.3 CONSPICUOUS WARRANTY DISCLAIMER (UCC § 2-316).** EXCEPT FOR THE EXPRESS LIMITED WARRANTY IN SECTION 5.1, SELLER MAKES NO OTHER WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED. SELLER EXPRESSLY DISCLAIMS ALL IMPLIED WARRANTIES, INCLUDING ANY IMPLIED WARRANTY OF **MERCHANTABILITY**, **FITNESS FOR A PARTICULAR PURPOSE**, OR NON-INFRINGEMENT ARISING FROM COURSE OF DEALING OR USAGE OF TRADE.\n\n## 6. Limitation of Liability\n**6.1 Exclusion of Consequential Damages.** NEITHER PARTY SHALL BE LIABLE TO THE OTHER FOR ANY INDIRECT, INCIDENTAL, SPECIAL, PUNITIVE, OR CONSEQUENTIAL DAMAGES (INCLUDING LOST PROFITS OR DOWNTIME) ARISING OUT OF THIS AGREEMENT, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.\n\n**6.2 Aggregate Liability Cap.** EXCEPT FOR PAYMENT OBLIGATIONS, FRAUD, OR WILLFUL MISCONDUCT, SELLER'S AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT SHALL NOT EXCEED THE TOTAL CONTRACT PRICE PAID BY BUYER (**${{total_price_usd}}**).\n\n## 7. Force Majeure\nNeither Party shall be liable for delay or failure in performance (other than payment obligations) caused by events beyond its reasonable control, including acts of God, natural disasters, war, terrorism, governmental embargoes, port closures, epidemics, or widespread supply-chain disruptions (\"**Force Majeure**\"), provided the affected Party gives prompt written notice and uses commercially reasonable efforts to resume performance. If a Force Majeure delay exceeds sixty (60) days, the non-affected Party may cancel undelivered Goods without penalty.\n\n## 8. Confidentiality & Independent Contractors\nEach Party shall treat non-public drawings, specifications, and pricing exchanged under this Agreement as confidential. The Parties are independent contractors; nothing herein creates an agency, partnership, or joint venture.\n\n## 9. Governing Law, Dispute Resolution & General Provisions\n**9.1 Governing Law & Venue.** This Agreement is governed by the laws of the State of **{{governing_state}}** (specifically its enactment of UCC Article 2), without regard to conflict-of-laws rules. The United Nations Convention on Contracts for the International Sale of Goods (CISG) is expressly excluded. Exclusive venue lies in the state or federal courts located in **{{venue_county}}, {{governing_state}}**.\n\n**9.2 Jury Trial Waiver.** TO THE FULLEST EXTENT PERMITTED BY LAW, EACH PARTY IRREVOCABLY WAIVES ANY RIGHT TO A TRIAL BY JURY IN ANY LEGAL PROCEEDING ARISING OUT OF THIS AGREEMENT.\n\n**9.3 Entire Agreement & Battle of the Forms.** This Agreement constitutes the complete and exclusive statement of the terms of sale and supersedes all conflicting pre-printed terms on purchase orders, acknowledgments, or invoices (UCC § 2-207). Amendments require a writing signed by both Parties.\n\n---\n**IN WITNESS WHEREOF**, Seller and Buyer have executed this Commercial Sale of Goods Agreement as of **{{effective_date}}**.\n\n| {{seller_name}} (Seller) | {{buyer_name}} (Buyer) |\n|---|---|\n| Signature: _______________________ | Signature: _______________________ |\n| Name / Title: ____________________ | Name / Title: ____________________ |\n| Date: ____________________________ | Date: ____________________________ |"
+  }
+]
