@@ -34,6 +34,15 @@
   let activeAbort: AbortController | null = $state(null);
   let feedEl: HTMLDivElement | undefined = $state();
   let fileInputEl: HTMLInputElement | undefined = $state();
+  let composerInputEl: HTMLTextAreaElement | undefined = $state();
+
+  function populateDraftFromPreset(prompt: string) {
+    draft = prompt;
+    appState.announce('Prompt populated below. Edit details and click Send when ready.');
+    requestAnimationFrame(() => {
+      composerInputEl?.focus();
+    });
+  }
 
   // Interactive MCP Query Approval state
   let pendingMcpApproval = $state<{
@@ -590,7 +599,10 @@
       <RiskAlertBanner alerts={session.riskAlerts} />
 
       {#if session.messages.length === 0}
-        <ScenarioStarters onSelect={(prompt) => void submitPrompt(prompt)} />
+        <ScenarioStarters
+          stateCode={activeProject?.jurisdictionStateCode}
+          onSelect={(prompt) => populateDraftFromPreset(prompt)}
+        />
       {:else}
         {#each session.messages as msg (msg.id)}
           <MessageBubble
@@ -700,17 +712,12 @@
         </button>
 
         <textarea
+          bind:this={composerInputEl}
           class="field-textarea composer-input"
           rows="2"
-          placeholder="Ask a legal question, paste a contract clause, upload PDF/.docx exhibits for discovery, or request a brief/contract draft..."
+          placeholder="Ask a legal question, paste a contract clause, or pick a workflow above — click Send when ready..."
           bind:value={draft}
           onpaste={handlePaste}
-          onkeydown={(e) => {
-            if (e.key === 'Enter' && !e.shiftKey) {
-              e.preventDefault();
-              void submitPrompt();
-            }
-          }}
         ></textarea>
 
         {#if sending}
