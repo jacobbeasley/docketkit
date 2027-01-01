@@ -63,17 +63,71 @@
         }}
       >
         <span class="brand-icon" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 64 64" fill="none">
+          <svg width="20" height="20" viewBox="0 0 64 64" fill="none">
             <path d="M32 12v38M18 50h28" stroke="#e0b956" stroke-width="5" stroke-linecap="round" />
             <path d="M14 21h36" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" />
             <path d="M14 21l-5 14h10l-5-14zM50 21l-5 14h10l-5-14z" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
           </svg>
         </span>
-        <span class="brand-text">
-          <span class="brand-title">DocketKit</span>
-          <span class="brand-sub">Legal Research, Discovery &amp; Drafting · Not Legal Advice</span>
-        </span>
+        <span class="brand-title">DocketKit</span>
       </a>
+    </div>
+
+    <div class="header-actions">
+      <button
+        type="button"
+        class="status-pill search-pill"
+        onclick={() => appState.openUnifiedResearch(appState.activeTab === 'workspace')}
+        aria-label="Search Legal Library & Project Chats (Ctrl+K)"
+        title="Search Legal Library, Project Chats & Vault (Ctrl+K)"
+      >
+        🔎
+      </button>
+
+      <button
+        type="button"
+        class={['status-pill mcp-pill', mcpToolCount > 0 && 'mcp-active']}
+        onclick={() => appState.openSettings('mcp')}
+        aria-label="Configure Optional MCP & CourtListener Search"
+        title="Configure MCP & CourtListener Search"
+      >
+        <span class={['status-dot', mcpToolCount > 0 && 'ready']} aria-hidden="true"></span>
+        <span class="pill-label">MCP</span>
+        {#if mcpToolCount > 0}
+          <span class="pill-sub">{mcpServerCount}·{mcpToolCount}</span>
+        {/if}
+      </button>
+
+      <button
+        type="button"
+        class="btn btn-sm icon-btn"
+        onclick={() => appState.openQuickStart()}
+        aria-label="Quick-Start, Shortcuts & Legal Notice"
+        title="Quick-Start, Shortcuts & Legal Notice (?)"
+      >
+        ?
+      </button>
+
+      <button
+        type="button"
+        class="btn btn-sm icon-btn"
+        onclick={() => appState.toggleTheme()}
+        aria-label={appState.theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme'}
+        title={appState.theme === 'light' ? 'Dark mode' : 'Light mode'}
+      >
+        {appState.theme === 'light' ? '🌙' : '☀️'}
+      </button>
+
+      <button
+        type="button"
+        class="status-pill provider-pill"
+        onclick={() => appState.openSettings('providers')}
+        aria-label="Configure AI Provider & Model"
+        title={`${providerMeta.shortLabel} · ${settingsStore.activeModel}`}
+      >
+        <span class={['status-dot', providerReady && 'ready']} aria-hidden="true"></span>
+        <span class="pill-sub">{settingsStore.activeModel}</span>
+      </button>
     </div>
 
     <nav class="primary-tabs" aria-label="Main sections">
@@ -89,73 +143,14 @@
             onclick={() => appState.setTab(tab.id)}
             onkeydown={(e) => handleTabKeydown(e, idx)}
           >
-            <span class="tab-label-desktop">{tab.label}</span>
-            <span class="tab-label-mobile">{tab.shortLabel}</span>
-            {#if tab.id === 'library'}
-              <span class="tab-pill hide-xs">51 States</span>
-            {:else if tab.id === 'projects' && projectsStore.activeTotalBadgeCount > 0}
+            <span>{tab.label}</span>
+            {#if tab.id === 'projects' && projectsStore.activeTotalBadgeCount > 0}
               <span class="tab-pill">{projectsStore.activeTotalBadgeCount}</span>
             {/if}
           </button>
         {/each}
       </div>
     </nav>
-
-    <div class="header-actions">
-      <button
-        type="button"
-        class="status-pill"
-        onclick={() => appState.openUnifiedResearch(appState.activeTab === 'workspace')}
-        aria-label="Unified Legal Research Search (Ctrl+K)"
-        title="Search all 5 KB Tiers, Discovery Vault & Live Case Law (Ctrl+K)"
-      >
-        🔎 <span class="hide-xs">Search</span>
-      </button>
-      <button
-        type="button"
-        class={['status-pill mcp-pill', mcpToolCount > 0 && 'mcp-active']}
-        onclick={() => appState.openSettings('mcp')}
-        aria-label="Configure Optional MCP Search Servers"
-        title="Configure Optional MCP & DuckDuckGo Search"
-      >
-        <span class={['status-dot', mcpToolCount > 0 && 'ready']} aria-hidden="true"></span>
-        <span class="pill-label">MCP</span>
-        <span class="pill-sub">
-          {mcpToolCount > 0 ? `${mcpServerCount} srv · ${mcpToolCount} tools` : 'Off'}
-        </span>
-      </button>
-
-      <button
-        type="button"
-        class="status-pill provider-pill"
-        onclick={() => appState.openSettings('providers')}
-        aria-label="Configure AI Provider"
-      >
-        <span class={['status-dot', providerReady && 'ready']} aria-hidden="true"></span>
-        <span class="pill-label">{providerMeta.shortLabel}</span>
-        <span class="pill-sub">{settingsStore.activeModel}</span>
-      </button>
-
-      <button
-        type="button"
-        class="btn btn-sm icon-btn"
-        onclick={() => appState.openQuickStart()}
-        aria-label="Open Quick-Start Tour & Keyboard Shortcuts"
-        title="Quick-Start Tour & Shortcuts (?)"
-      >
-        ?
-      </button>
-
-      <button
-        type="button"
-        class="btn btn-sm icon-btn"
-        onclick={() => appState.toggleTheme()}
-        aria-label={appState.theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme'}
-        title={appState.theme === 'light' ? 'Dark mode' : 'Light mode'}
-      >
-        {appState.theme === 'light' ? '🌙' : '☀️'}
-      </button>
-    </div>
   </div>
 </header>
 
@@ -170,33 +165,33 @@
 
   .header-inner {
     width: 100%;
-    padding: 0 18px;
-    min-height: 54px;
+    padding: 0 12px;
+    min-height: 48px;
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: stretch;
-    justify-content: space-between;
-    gap: 0 18px;
+    gap: 8px;
   }
 
   .brand-group {
     display: flex;
     align-items: center;
-    padding: 7px 0;
+    padding: 6px 0;
+    flex-shrink: 0;
   }
 
   .brand-link {
     display: inline-flex;
     align-items: center;
-    gap: 9px;
+    gap: 7px;
     text-decoration: none;
     color: var(--text-primary);
   }
 
   .brand-icon {
-    width: 34px;
-    height: 34px;
-    border-radius: 8px;
+    width: 30px;
+    height: 30px;
+    border-radius: 7px;
     background: var(--brand);
     color: var(--brand-text);
     display: inline-flex;
@@ -205,52 +200,51 @@
     flex-shrink: 0;
   }
 
-  .brand-text {
+  .brand-title {
+    font-size: 0.98rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .header-actions {
     display: flex;
-    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: nowrap;
+    padding: 6px 0;
     min-width: 0;
   }
 
-  .brand-title {
-    font-size: 1.02rem;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    line-height: 1.15;
-  }
-
-  .brand-sub {
-    font-size: 0.7rem;
-    color: var(--text-muted);
-    line-height: 1.2;
-  }
-
   .primary-tabs {
+    margin-left: auto;
     display: flex;
     align-items: flex-end;
     overflow-x: auto;
-    max-width: 100%;
+    flex-shrink: 0;
     margin-bottom: -1px;
   }
 
   .tabs-inner {
     display: flex;
     align-items: flex-end;
-    gap: 4px;
+    gap: 2px;
     height: 100%;
   }
 
   .tab-btn {
     display: inline-flex;
     align-items: center;
-    gap: 7px;
-    min-height: 44px;
-    padding: 10px 16px 9px;
-    border-radius: 8px 8px 0 0;
+    gap: 5px;
+    min-height: 40px;
+    padding: 8px 13px 7px;
+    border-radius: 7px 7px 0 0;
     border: 1px solid transparent;
     border-bottom: 2.5px solid transparent;
     background: transparent;
     color: var(--text-secondary);
-    font-size: 0.85rem;
+    font-size: 0.83rem;
     font-weight: 600;
     cursor: pointer;
     white-space: nowrap;
@@ -271,40 +265,41 @@
   }
 
   .tab-pill {
-    font-size: 0.69rem;
+    font-size: 0.68rem;
     font-weight: 700;
-    padding: 1px 6px;
+    padding: 1px 5px;
     border-radius: var(--radius-pill);
     background: var(--brand-soft);
     color: var(--brand);
-  }
-
-  .header-actions {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    flex-wrap: wrap;
-    padding: 7px 0;
   }
 
   .status-pill {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    min-height: 32px;
-    max-width: 190px;
-    padding: 4px 9px;
+    min-height: 30px;
+    padding: 3px 8px;
     border-radius: var(--radius-md);
     border: 1px solid var(--border-subtle);
     background: var(--bg-page);
     color: var(--text-primary);
-    font-size: 0.76rem;
+    font-size: 0.75rem;
     cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .search-pill {
+    min-width: 30px;
+    justify-content: center;
+    padding: 3px 7px;
   }
 
   .provider-pill {
-    max-width: 142px;
-    padding: 4px 8px;
+    max-width: 132px;
+    padding: 3px 8px;
+    flex-shrink: 1;
+    min-width: 0;
   }
 
   .status-pill:hover {
@@ -348,47 +343,41 @@
   }
 
   .icon-btn {
-    min-width: 36px;
-    padding: 5px 8px;
+    min-width: 30px;
+    min-height: 30px;
+    padding: 3px 7px;
   }
 
-  .tab-label-mobile {
-    display: none;
-  }
+  @media (max-width: 780px) {
+    .header-inner {
+      flex-wrap: wrap;
+      gap: 0 6px;
+    }
 
-  @media (max-width: 820px) {
-    .brand-sub,
-    .pill-sub {
-      display: none;
+    .header-actions {
+      margin-left: auto;
+    }
+
+    .provider-pill {
+      max-width: 96px;
     }
 
     .primary-tabs {
       order: 3;
+      margin-left: 0;
+      width: 100%;
+    }
+
+    .tabs-inner {
       width: 100%;
     }
 
     .tab-btn {
       flex: 1;
       justify-content: center;
-      min-height: 44px;
+      min-height: 38px;
       padding: 6px 8px;
       font-size: 0.8rem;
-    }
-  }
-
-  @media (max-width: 560px) {
-    .tab-label-desktop,
-    .hide-xs {
-      display: none;
-    }
-
-    .tab-label-mobile {
-      display: inline;
-    }
-
-    .tab-btn {
-      padding: 6px 6px;
-      font-size: 0.82rem;
     }
   }
 </style>
