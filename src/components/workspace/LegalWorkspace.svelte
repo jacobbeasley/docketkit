@@ -702,12 +702,13 @@
         />
         <button
           type="button"
-          class="btn btn-sm"
+          class="btn btn-sm attach-btn"
+          aria-label="Attach legal document or image"
           title="Attach PDF, Word .docx, email, text, or exhibit image"
           disabled={parsingFiles || sending}
           onclick={() => fileInputEl?.click()}
         >
-          📎 {parsingFiles ? 'Parsing…' : 'Attach'}
+          📎 <span class="attach-label">{parsingFiles ? 'Parsing…' : 'Attach'}</span>
         </button>
 
         <textarea
@@ -1013,8 +1014,9 @@
   }
 
   .composer-wrap {
+    flex-shrink: 0;
     border-top: 1px solid var(--border-subtle);
-    padding: 10px 12px;
+    padding: 8px 12px max(8px, env(safe-area-inset-bottom));
     background: var(--bg-surface);
   }
 
@@ -1051,8 +1053,18 @@
   .composer-input {
     flex: 1;
     resize: vertical;
-    min-height: 44px;
+    min-height: 42px;
     max-height: 150px;
+    font-size: 16px;
+    line-height: 1.4;
+    padding: 8px 11px;
+  }
+
+  .composer-input:focus,
+  .composer-input:focus-visible {
+    outline: none;
+    border-color: var(--brand);
+    box-shadow: 0 0 0 2px var(--brand-soft);
   }
 
   .pane-head-actions {
@@ -1112,6 +1124,20 @@
   @media (max-width: 768px) {
     .desktop-undock-btn {
       display: none;
+    }
+
+    .composer-input {
+      resize: none;
+      max-height: 110px;
+    }
+
+    .attach-label {
+      display: none;
+    }
+
+    .attach-btn {
+      min-width: 40px;
+      padding: 6px;
     }
 
     .mobile-close-btn {
