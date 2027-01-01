@@ -1,0 +1,83 @@
+{
+  "caveats": [
+    "Local district court rules, judicial district administrative orders, and county-level filing procedures across Iowa's 8 judicial districts may impose additional deadlines or formatting requirements.",
+    "Statutory limitations periods and remedies are subject to tolling (such as minority, mental incapacity, or fraudulent concealment), discovery rules, and specialized statutory carve-outs (e.g., medical malpractice, tort claims against government entities, or UCC sale-of-goods contracts).",
+    "Verify current codified text, court rules, and recent enactments (including 2025-2026 laws such as UPEPA Ch. 652 and HF 2254) directly against the official Iowa Code on legis.iowa.gov before relying on them in any legal matter."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Strong protection under the Uniform Public Expression Protection Act (UPEPA), Iowa Code Ch. 652 (HF 472, applicable to civil actions filed on or after July 1, 2025): provides a 60-day special motion for expedited relief on protected public-concern expression, automatic stay of discovery and proceedings, mandatory attorney's fees for prevailing movants, and immediate expedited appeal of denials.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative fault with a 51% bar (Iowa Code \u00a7 668.3): a claimant may recover damages if their share of fault is not greater than the combined fault of defendants, third-party defendants, and released parties (50% or less), reduced proportionally; recovery is barred if the claimant is 51% or more at fault.",
+    "proceduralCode": "Iowa Rules of Civil Procedure (Iowa R. Civ. P. 1.101 et seq.)",
+    "standardAnswerDeadline": "20 days after service of original notice and petition (60 days if served by mail/alternate method under Rule 1.306; Iowa R. Civ. P. 1.303(1))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception (discharge violating well-recognized public policy, such as filing workers' compensation claims, exercising statutory rights, or refusing unlawful acts)",
+      "Implied contract exception (definite termination procedures or job-security assurances in employee handbooks or policy manuals)",
+      "Statutory anti-discrimination and anti-retaliation protections (Iowa Civil Rights Act, Iowa Code Ch. 216, covering employers with 4 or more employees)"
+    ],
+    "autoRenewalLawSummary": "No universal general-purpose B2C auto-renewal statute; regulated in specific sectors, including physical exercise/health club contracts (Iowa Code \u00a7 552.8), personal-lines insurance renewal/non-renewal notices (\u00a7 515.129C), and residential/motor vehicle service contracts (Iowa Code Ch. 523C).",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "No general statutory ban or salary threshold; private-sector covenants are governed by common law and enforced if reasonably necessary to protect legitimate business interests, not unduly burdensome, and not injurious to the public, with courts authorized to judicially reform overbroad terms. Targeted statutory bans prohibit non-competes for licensed mental health professionals (Iowa Code \u00a7 147.161), temporary healthcare staffing agency workers (\u00a7 135Q.2), and UIHC clinical staff/physicians (2026 HF 2254, amending \u00a7 262.9, effective June 2, 2026).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Iowa applies a common-law control-and-direction test (evaluating employer control over how work is performed, tools, scheduling, and overall economic realities) rather than an ABC test; Iowa Workforce Development (IWD) audits worker classifications for tax and unemployment compliance."
+  },
+  "courtSystem": {
+    "highestCourt": "Iowa Supreme Court",
+    "intermediateAppellate": "Iowa Court of Appeals",
+    "smallClaimsCitation": "Iowa Code \u00a7 631.1",
+    "smallClaimsLimit": "$6,500",
+    "trialCourt": "Iowa District Court (general-jurisdiction trial court across 8 judicial districts, including magistrate and small claims divisions)"
+  },
+  "federalCircuit": "8th Circuit",
+  "id": "state-ia",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "legis.iowa.gov",
+    "iowacourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Iowa Legislature (Official Iowa Code & Statutes)",
+      "url": "https://www.legis.iowa.gov"
+    },
+    {
+      "label": "Iowa Judicial Branch (Official State Courts)",
+      "url": "https://www.iowacourts.gov"
+    },
+    {
+      "label": "Iowa Legal Aid (Free Civil Legal Assistance Portal)",
+      "url": "https://www.iowalegalaid.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Iowa Consumer Data Protection Act (ICDPA), Iowa Code Ch. 715D (effective January 1, 2025; applies to controllers processing data of 100,000+ consumers or 25,000+ consumers with >50% revenue from data sales; enforced exclusively by the Attorney General with a 90-day cure period and no private right of action).",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent state under Iowa Code \u00a7 808B.2(2)(c) and \u00a7 727.8: a party to the communication, or someone with prior consent from at least one party, may lawfully intercept or record wire, oral, or electronic communications unless done for a criminal, tortious, or injurious purpose.",
+    "udapStatute": "Iowa Consumer Fraud Act, Iowa Code \u00a7 714.16 (Attorney General enforcement), and Private Right of Action for Consumer Frauds Act, Iowa Code Ch. 714H (private remedies including actual damages, attorney's fees, and up to 3x damages for intentional violations)."
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "3-day written notice to pay or quit (Iowa Code \u00a7 562A.27(2)); paying overdue rent within 3 days cures the nonpayment, after which the landlord may file a Forcible Entry and Detainer action under Iowa Code Ch. 648 (self-help evictions are prohibited).",
+    "habitabilitySummary": "Under the Uniform Residential Landlord and Tenant Law (Iowa Code \u00a7\u00a7 562A.15, 562A.21, 562A.23), landlords must comply with health and safety building codes, keep premises fit and habitable, maintain common areas, and supply running water, hot water, and heat; tenants have written-notice remedies including lease termination, substitute-service/repair remedies, or damages.",
+    "securityDepositCap": "2 months' rent (Iowa Code \u00a7 562A.12(1))",
+    "securityDepositReturnDays": "30 days from termination of tenancy and receipt of tenant's mailing address or delivery instructions, whichever is later (Iowa Code \u00a7 562A.12(3); missed deadline forfeits withholding rights, with up to 2 months' rent punitive damages for bad-faith retention)"
+  },
+  "stateCode": "IA",
+  "stateName": "Iowa",
+  "statutesOfLimitations": {
+    "citations": [
+      "Iowa Code \u00a7 614.1(2)",
+      "Iowa Code \u00a7 614.1(4)",
+      "Iowa Code \u00a7 614.1(5)",
+      "Iowa Code \u00a7 614.1(8)"
+    ],
+    "employmentWage": "2 years (Iowa Code \u00a7 614.1(8) for unpaid wages or wage-payment penalties)",
+    "fraud": "5 years (Iowa Code \u00a7 614.1(4); generally runs from discovery of the fraud)",
+    "oralContract": "5 years (Iowa Code \u00a7 614.1(4) for unwritten contracts)",
+    "personalInjury": "2 years (Iowa Code \u00a7 614.1(2); discovery rule may apply in latent injury cases)",
+    "propertyDamage": "5 years (Iowa Code \u00a7 614.1(4) for injuries to real or personal property)",
+    "writtenContract": "10 years (Iowa Code \u00a7 614.1(5) for written contracts)"
+  }
+}

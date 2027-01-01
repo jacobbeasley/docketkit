@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "Louisiana follows a civil law tradition (Louisiana Civil Code and Revised Statutes), so civilian concepts (e.g., liberative prescription, delictual actions, tacit reconduction) and parish, city, or district court local rules apply.",
+    "Major 2024-2026 statutory transitions depend on incident or effective dates: torts prior to July 1, 2024 retain a 1-year prescriptive period, pre-2026 incidents remain under pure comparative fault, and Acts 2026, No. 502 (LDPA) and No. 830 (Click-to-Cancel) take effect January 1, 2027.",
+    "Peremptive deadlines, contra non valentem tolling, contractual notice waivers, and municipal ordinances can significantly alter outcomes; always verify current codified text on legis.la.gov before taking legal action."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "moderate",
+    "antiSlappSummary": "La. C.C.P. art. 971 authorizes a special motion to strike claims arising from acts in furtherance of free speech or petition in connection with a public issue, imposing an automatic stay of discovery and mandatory attorney's fees for the prevailing party (though 5th Circuit federal courts decline to apply Art. 971 in diversity suits).",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Effective January 1, 2026 (Acts 2025, No. 15), La. C.C. art. 2323 applies a modified comparative fault 51% bar: a claimant assigned 51% or more fault is barred from recovery, while fault of 50% or less reduces damages proportionally (pre-2026 claims remain under pure comparative fault; intentional tortfeasors cannot reduce recovery via plaintiff negligence).",
+    "proceduralCode": "Louisiana Code of Civil Procedure (La. C.C.P.)",
+    "standardAnswerDeadline": "21 days after service of citation (30 days if discovery is served with the petition; 15 days after ruling on overruled exceptions) (La. C.C.P. art. 1001)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Express fixed-term employment contracts or collective bargaining agreements modifying the default at-will rule (La. C.C. art. 2747)",
+      "Louisiana Employment Discrimination Law (La. R.S. 23:301 et seq.) and federal anti-discrimination statutes",
+      "Workers' compensation retaliation prohibition (La. R.S. 23:1361)",
+      "Statutory whistleblower reprisal protection for disclosing or objecting to actual state-law violations (La. R.S. 23:967; Louisiana courts reject a broad common-law public-policy exception)"
+    ],
+    "autoRenewalLawSummary": "La. R.S. 9:2716 mandates clear and conspicuous disclosure of automatic renewal clauses and cancellation procedures in consumer contracts, converting non-compliant renewals into 30-day terms (with safe-harbor refund and financial/insurance exemptions). Additionally, the Louisiana Click-to-Cancel Act (La. R.S. 51:3301 et seq., Acts 2026, No. 830, eff. Jan. 1, 2027) requires affirmative consent, advance renewal notices, anti-dark-pattern protections, and straightforward cancellation mechanisms.",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Under La. R.S. 23:921, non-compete agreements are null and void by default unless strictly within statutory exceptions limited to 2 years post-termination and explicitly naming the parishes or municipalities where the employer carries on a like business. Under Acts 2024, No. 273 (eff. Jan. 1, 2025), physician non-competes burn off after 3 years (primary care) or 5 years (specialists) and are capped at 3 contiguous parishes (rural hospital/FQHC exemptions apply); Acts 2026, No. 150 (eff. Aug. 1, 2026) prohibits non-competes for interns and apprentices.",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "Louisiana uses a 3-prong ABC-style test for unemployment insurance (La. R.S. 23:1472(12)(E)) alongside an independent contractor rebuttable presumption when 6 of 11 statutory criteria are met (La. R.S. 23:1711.1), while workers' compensation (La. R.S. 23:1021(7)) and general agency/tort liability apply a right-of-control test (control over result vs. means) with an express coverage rule for workers performing substantial manual labor."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Louisiana",
+    "intermediateAppellate": "Louisiana Courts of Appeal (First through Fifth Circuits)",
+    "smallClaimsCitation": "La. R.S. 13:5202(A) (City Court Small Claims Division); La. C.C.P. art. 4911 & La. R.S. 13:2586 (Justice of the Peace Courts)",
+    "smallClaimsLimit": "$5,000",
+    "trialCourt": "District Courts (43 judicial districts, plus Orleans Parish Civil and Criminal District Courts; specialized Family, Juvenile, City, Parish, and Justice of the Peace Courts)"
+  },
+  "federalCircuit": "5th Circuit",
+  "id": "state-la",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "legis.la.gov",
+    "lasc.org",
+    "lajudicial.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Louisiana State Legislature (Laws & Statutes)",
+      "url": "https://www.legis.la.gov/"
+    },
+    {
+      "label": "Supreme Court of Louisiana",
+      "url": "https://www.lasc.org/"
+    },
+    {
+      "label": "Louisiana State Bar Association",
+      "url": "https://www.lsba.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Louisiana Data Privacy Act (LDPA), Acts 2026, No. 502 (SB 386), effective January 1, 2027 (applies to entities with >$25M annual revenue, 75,000+ consumers/households/devices, or >=50% revenue from data sales; AG-exclusive enforcement, no private right of action); data breach notification also applies under La. R.S. 51:3071 et seq.",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "Under the Louisiana Electronic Surveillance Act (La. R.S. 15:1303(C)(4)), a person who is a party to a wire, electronic, or oral communication\u2014or who has prior consent from at least one party\u2014may lawfully record it, unless the interception is for a criminal, tortious, or other injurious purpose.",
+    "udapStatute": "Louisiana Unfair Trade Practices and Consumer Protection Law (LUTPA), La. R.S. 51:1401 et seq. (La. R.S. 51:1405(A))"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "Minimum 5 days written notice to vacate after delivery before filing an eviction rule, unless validly waived in a written lease (La. C.C.P. art. 4701); month-to-month leases also require a 10-day termination notice prior to the end of the month (La. C.C. art. 2728).",
+    "habitabilitySummary": "Under La. C.C. arts. 2696-2699, residential landlords owe a legal warranty against vices and defects and must deliver and maintain premises fit for their intended use; tenants may pursue repair-and-deduct, rent reduction, or lease dissolution after notice, subject to narrow contractual repair-assumption rules under La. R.S. 9:3221.",
+    "securityDepositCap": "No statutory cap (governed by lease agreement; La. R.S. 9:3251)",
+    "securityDepositReturnDays": "1 month (30 days) after lease termination, with an itemized statement for retained deductions; willful failure within 30 days after written demand triggers damages of $300 or double the wrongfully withheld amount plus attorney's fees (La. R.S. 9:3251-9:3252)."
+  },
+  "stateCode": "LA",
+  "stateName": "Louisiana",
+  "statutesOfLimitations": {
+    "citations": [
+      "La. C.C. art. 3493.1 (Delictual actions \u2014 2 years, eff. July 1, 2024)",
+      "La. C.C. art. 3493.2 (Immovable property damage \u2014 2 years)",
+      "La. C.C. art. 3494 (3-year actions: wages, open accounts, money lent)",
+      "La. C.C. art. 3499 (Personal actions / general contracts \u2014 10 years)",
+      "La. C.C. art. 2032 (Annulment of relatively null contracts / fraud \u2014 5 years)"
+    ],
+    "employmentWage": "3 years for recovery of salaries, wages, and compensation for services rendered (La. C.C. art. 3494(1))",
+    "fraud": "2 years for delictual/tort fraud on or after July 1, 2024 (La. C.C. art. 3493.1; 1 year prior); 5 years for contract annulment/rescission based on fraud (La. C.C. art. 2032); 1 year peremptive/prescriptive limit under LUTPA (La. R.S. 51:1409(E))",
+    "oralContract": "10 years for general personal/contractual actions (La. C.C. art. 3499), unless governed by a 3-year period such as open accounts, money lent, or service compensation (La. C.C. art. 3494)",
+    "personalInjury": "2 years for delictual actions arising on or after July 1, 2024 (La. C.C. art. 3493.1, Acts 2024, No. 423); 1 year for injuries prior to July 1, 2024",
+    "propertyDamage": "2 years from damage for movable property (La. C.C. art. 3493.1) and 2 years from actual or constructive knowledge for immovable property (La. C.C. art. 3493.2) for post-July 1, 2024 claims; 1 year prior",
+    "writtenContract": "10 years for general personal/contractual actions (La. C.C. art. 3499); 3 years for open accounts, money lent, or specified payment obligations (La. C.C. art. 3494)"
+  }
+}

@@ -3,32 +3,42 @@
   import ConsentModal from './components/ConsentModal.svelte';
   import Header from './components/Header.svelte';
   import SettingsModal from './components/SettingsModal.svelte';
-  import ChatWorkspace from './components/chat/ChatWorkspace.svelte';
-  import ProfileWorkspace from './components/profile/ProfileWorkspace.svelte';
-  import WikiWorkspace from './components/wiki/WikiWorkspace.svelte';
+  import LibraryWorkspace from './components/library/LibraryWorkspace.svelte';
+  import ProjectsWorkspace from './components/projects/ProjectsWorkspace.svelte';
+  import LegalWorkspace from './components/workspace/LegalWorkspace.svelte';
   import { checkBrowserAiAvailability } from './lib/ai/providers/browserAi';
   import { probeWebGPUCapability } from './lib/ai/providers/webllmHardware';
   import { appState } from './lib/stores/appState.svelte';
+  import { mcpStore } from './lib/stores/mcp.svelte';
+  import { projectsStore } from './lib/stores/projects.svelte';
+  import { sessionsStore } from './lib/stores/sessions.svelte';
   import { settingsStore } from './lib/stores/settings.svelte';
 
   onMount(async () => {
     const [browserStatus, webgpuCap] = await Promise.all([
       checkBrowserAiAvailability(),
-      probeWebGPUCapability()
+      probeWebGPUCapability(),
+      projectsStore.hydrateVault(),
+      mcpStore.hydrateEnabledServers()
     ]);
     settingsStore.setBrowserAiStatus(browserStatus);
     settingsStore.setWebGPUCapability(webgpuCap);
+
+    // Ensure the initial active session is bound to the active project if unassigned and empty
+    const activeSess = sessionsStore.activeSession;
+    if (!activeSess.projectId && activeSess.messages.length === 0 && projectsStore.activeProject) {
+      sessionsStore.assignSessionProject(activeSess.id, projectsStore.activeProject.id);
+    }
   });
 
-  // Only enforce the blocking Consent Gate when the user is on the Triage Chat tab
+  // Only enforce blocking Consent Gate on the AI Workspace tab (Library & Projects remain accessible)
   let needsBlockingConsent = $derived(
-    appState.activeTab === 'chat' && !appState.hasValidConsent
+    appState.activeTab === 'workspace' && !appState.hasValidConsent
   );
 </script>
 
 <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<!-- Screen-Reader Polite Status Announcer -->
 <div class="sr-only" role="status" aria-live="polite" aria-atomic="true">
   {appState.statusAnnouncement}
 </div>
@@ -37,26 +47,26 @@
   <Header />
 
   <main id="main-content" class="app-main" tabindex="-1">
-    {#if appState.activeTab === 'chat'}
-      <ChatWorkspace />
-    {:else if appState.activeTab === 'wiki'}
-      <WikiWorkspace />
+    {#if appState.activeTab === 'workspace'}
+      <LegalWorkspace />
+    {:else if appState.activeTab === 'projects'}
+      <ProjectsWorkspace />
     {:else}
-      <ProfileWorkspace />
+      <LibraryWorkspace />
     {/if}
   </main>
 
   <footer class="app-footer no-print">
     <span>
-      <strong>TriageKit</strong> · Educational visit-preparation toolkit, NOT medical advice or diagnosis.
-      Emergency: <strong>911</strong> · Crisis: <strong>988</strong>.
+      <strong>DocketKit</strong> · 100% client-side BYOK legal research, discovery &amp; drafting toolkit —
+      <strong>NOT legal advice</strong> or an attorney–client relationship. Independently verify all citations &amp; deadlines.
     </span>
     <span class="footer-links">
       <button type="button" class="foot-btn" onclick={() => (appState.consentModalOpen = true)}>
-        Terms &amp; Consent
+        Legal Notice &amp; Terms
       </button>
       <span aria-hidden="true">·</span>
-      <span>Tier 2 Encyclopedia: Source: MedlinePlus, National Library of Medicine</span>
+      <span>50-State + Federal Public-Domain Reference</span>
       <span aria-hidden="true">·</span>
       <span>Apache-2.0 License</span>
     </span>
@@ -70,7 +80,10 @@
 {/if}
 
 {#if appState.settingsModalOpen}
-  <SettingsModal onClose={() => (appState.settingsModalOpen = false)} />
+  <SettingsModal
+    initialTab={appState.settingsModalTab}
+    onClose={() => (appState.settingsModalOpen = false)}
+  />
 {/if}
 
 <style>
@@ -83,7 +96,7 @@
   .app-main {
     flex: 1;
     width: 100%;
-    max-width: 1480px;
+    max-width: 1520px;
     margin: 0 auto;
     padding: 14px 16px;
     min-width: 0;

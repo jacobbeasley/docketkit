@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "Missouri circuit courts and associate circuit divisions maintain local court rules and standing orders that alter filing, motion, and return-date procedures.",
+    "Statutory limitations are subject to tolling exceptions (e.g., minority, incapacity, or absence from the state) and shorter claim-specific deadlines (such as wrongful death or medical negligence rules).",
+    "Verify current codified text on revisor.mo.gov and Missouri Supreme Court Rules on courts.mo.gov, including 2026 statutory updates such as Missouri's UPEPA enactment (RSMo \u00a7 537.529)."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Missouri enacted the Uniform Public Expression Protection Act (UPEPA) at RSMo \u00a7 537.529 (effective Aug. 28, 2026, repealing narrow \u00a7 537.528), protecting speech, press, assembly, and petition on matters of public concern with a special motion to dismiss, automatic discovery stay, immediate appeal right, and mandatory attorney's fees for prevailing movants.",
+    "comparativeFaultRule": "pure_comparative",
+    "comparativeFaultSummary": "Pure comparative fault applies under Missouri common law (Gustafson v. Benda) and strict products liability (RSMo \u00a7 537.765); a plaintiff's fault reduces damages proportionately without barring recovery.",
+    "proceduralCode": "Missouri Rules of Civil Procedure (Sup. Ct. Rules 41-103) and Title XXXV RSMo (Ch. 506-517)",
+    "standardAnswerDeadline": "30 days after service in circuit court (Mo. Sup. Ct. R. 55.25(a)); associate circuit cases under RSMo Ch. 517 generally require appearance on the summons return date (RSMo \u00a7 517.031)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Missouri Whistleblower's Protection Act (RSMo \u00a7 285.575), which codifies and replaces common-law public policy wrongful discharge claims",
+      "Workers' compensation retaliation (RSMo \u00a7 287.780)",
+      "Statutory anti-discrimination and retaliation protections (e.g., Missouri Human Rights Act, RSMo Ch. 213)",
+      "Express contract for a definite term (Missouri courts strictly reject employee-handbook implied contract claims)"
+    ],
+    "autoRenewalLawSummary": "No general statewide automatic-renewal statute for consumer subscriptions (unfair or deceptive billing is policed under the MMPA, RSMo \u00a7 407.020); however, RSMo \u00a7 407.675 explicitly prohibits automatic-renewal clauses in buyers' club contracts.",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "Enforceable under Missouri common law if reasonable in duration and geographic scope to protect legitimate business interests (trade secrets or customer goodwill), with judicial modification ('blue-penciling') permitted. Under RSMo \u00a7 431.202, post-employment non-solicitation covenants of 1 year or less are conclusively presumed reasonable, while purely secretarial or clerical workers are excluded from the statute.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Applies the common-law right-to-control test (whether the hiring party retains the right to control the manner and means of work), evaluated under RSMo \u00a7 288.034.5 and the IRS 20-factor guide for unemployment insurance."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Missouri",
+    "intermediateAppellate": "Missouri Court of Appeals (Eastern, Southern, and Western Districts)",
+    "smallClaimsCitation": "RSMo \u00a7 482.305",
+    "smallClaimsLimit": "$5,000",
+    "trialCourt": "Circuit Courts (circuit, associate circuit, and small claims divisions)"
+  },
+  "federalCircuit": "8th Circuit",
+  "id": "state-mo",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "revisor.mo.gov",
+    "courts.mo.gov",
+    "mo.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Missouri Revisor of Statutes (RSMo)",
+      "url": "https://revisor.mo.gov/"
+    },
+    {
+      "label": "Missouri Courts",
+      "url": "https://www.courts.mo.gov/"
+    },
+    {
+      "label": "The Missouri Bar",
+      "url": "https://www.mobar.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific / breach notice laws apply, including RSMo \u00a7 407.1500)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent applies to wire and electronic communications unless intercepted for a criminal or tortious act (RSMo \u00a7 542.402.2(3)); oral in-person communications are governed by narrower statutory definitions (RSMo \u00a7 542.402.1(2)), and unlawful interception is a Class E felony with civil damages under RSMo \u00a7 542.418.",
+    "udapStatute": "Missouri Merchandising Practices Act (MMPA), RSMo \u00a7 407.020 et seq."
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "Demand for rent required before filing a Rent and Possession action, with no statutory multi-day waiting period after rent is due unless required by lease (RSMo \u00a7\u00a7 535.020, 535.060); tenants generally have a right to pay and stay prior to judgment or execution (RSMo \u00a7 535.160).",
+    "habitabilitySummary": "Implied warranty of habitability applies to residential leases; statutory repair-and-deduct (RSMo \u00a7 441.234) is strictly limited to tenants residing 6+ consecutive months with current rent, after 14 days' written notice of a housing/building code violation (capped at the greater of $300 or half a month's rent, up to 1 month's rent).",
+    "securityDepositCap": "2 months' rent (RSMo \u00a7 535.300.1)",
+    "securityDepositReturnDays": "30 days after termination of tenancy with an itemized list of deductions; wrongful withholding creates liability up to twice the amount wrongfully withheld (RSMo \u00a7 535.300)"
+  },
+  "stateCode": "MO",
+  "stateName": "Missouri",
+  "statutesOfLimitations": {
+    "citations": [
+      "RSMo \u00a7 516.110",
+      "RSMo \u00a7 516.120",
+      "RSMo \u00a7 516.140",
+      "RSMo \u00a7 537.100",
+      "RSMo \u00a7 290.527"
+    ],
+    "employmentWage": "3 years for minimum wage and overtime underpayment claims under the Missouri Minimum Wage Law (RSMo \u00a7 290.527)",
+    "fraud": "5 years from discovery of the facts constituting fraud, subject to a 10-year outer discovery window (RSMo \u00a7 516.120(5))",
+    "oralContract": "5 years (RSMo \u00a7 516.120(1))",
+    "personalInjury": "5 years generally (RSMo \u00a7 516.120(4)); 3 years for wrongful death (RSMo \u00a7 537.100); 2 years for certain intentional torts such as assault, battery, or false imprisonment (RSMo \u00a7 516.140)",
+    "propertyDamage": "5 years (RSMo \u00a7 516.120(4))",
+    "writtenContract": "10 years for writings for the payment of money or property (RSMo \u00a7 516.110(1)); 5 years for other written contracts (RSMo \u00a7 516.120(1)); 4 years under UCC for sale of goods (RSMo \u00a7 400.2-725)"
+  }
+}

@@ -186,6 +186,21 @@ export const selfhostedProvider: ProviderAdapter = {
     }
 
     const headers = buildAuthHeaders(request.apiKey);
-    return runOpenAiCompatibleTurn(`${base}/chat/completions`, headers, request, callbacks, signal);
+    const endpoint = `${base}/chat/completions`;
+    let lastErr: unknown;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        return await runOpenAiCompatibleTurn(endpoint, headers, request, callbacks, signal);
+      } catch (err) {
+        lastErr = err;
+        if (signal?.aborted) throw err;
+        const msg = err instanceof Error ? err.message : String(err);
+        const isTransient =
+          /API error \(50[023]\)|fetch failed|ETIMEDOUT|ECONNRESET|socket hang up/i.test(msg);
+        if (!isTransient || attempt === 2) throw err;
+        await new Promise((r) => setTimeout(r, 450 * (attempt + 1)));
+      }
+    }
+    throw lastErr;
   }
 };

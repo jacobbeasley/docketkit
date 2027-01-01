@@ -1,29 +1,42 @@
-TriageKit
-Copyright 2026 TriageKit Contributors
+DocketKit
+Copyright 2026 DocketKit Contributors
+Forked from TriageKit (Copyright 2026 TriageKit Contributors)
 
 This product is licensed under the Apache License, Version 2.0.
 
-THIRD-PARTY DATA ATTRIBUTION:
-1. Tier 2 Medical Encyclopedia summaries, alternative names ("also called"),
-   and reference URLs in public/data/medlineplus.json are derived from
-   MedlinePlus Health Topics XML data files (U.S. Government Public Domain):
-     Source: MedlinePlus, National Library of Medicine (https://medlineplus.gov)
-     National Library of Medicine / NIH does not endorse or sponsor TriageKit.
+THIRD-PARTY & PUBLIC-DOMAIN DATA ATTRIBUTIONS:
+1. Tier 2 Federal Rules & Statutory Anchors (public/data/federal-rules.json):
+   Derived from public-domain U.S. Federal Rules of Civil Procedure (FRCP),
+   Federal Rules of Evidence (FRE), Federal Rules of Appellate Procedure (FRAP),
+   United States Code (U.S.C.), and U.S. Constitution (U.S. Government Works,
+   17 U.S.C. § 105). Official references: https://www.uscourts.gov and
+   https://uscode.house.gov.
 
-2. Tier 3 Medication Safety & Interaction summaries in public/data/drug-safety.json
-   are derived from U.S. Food and Drug Administration (FDA) Structured Product
-   Labeling via the openFDA Drug Labeling API / DailyMed (U.S. Government Public Domain):
-     Source: openFDA / FDA DailyMed (https://open.fda.gov/apis/drug/label/)
-     FDA does not endorse or sponsor TriageKit.
+2. Tier 3 Open Legal Templates & Commercial Clause Playbook
+   (public/data/templates-clauses.json):
+   Original Apache-2.0 clean-room educational templates and commercial drafting
+   playbooks authored for DocketKit. Not a substitute for jurisdiction-specific
+   legal counsel.
+
+3. Tier 4 Legal Glossary & Citation Reference (public/data/legal-glossary.json):
+   Derived from public-domain U.S. Courts Glossary of Legal Terms
+   (https://www.uscourts.gov/glossary) and citation conventions compatible with
+   The Indigo Book (CC0 1.0 Universal Public Domain Dedication).
+
+4. Tier 5 50-State + D.C. State Law Reference (public/data/state-law.json):
+   Compiled educational reference pointers linking to official state legislature,
+   judiciary, and state bar portals. Statutory limits and deadlines change
+   frequently; always verify current codified statutes before relying on them.
 
 OPTIONAL CLIENT-SIDE RUNTIMES (Apache License 2.0, dynamically lazy-loaded):
 - Mozilla PDF.js (pdfjs-dist) — client-side PDF text extraction & page rendering
 - MLC WebLLM (@mlc-ai/web-llm) — optional local WebGPU LLM inference
 
-EDUCATIONAL & NON-MEDICAL-DEVICE NOTICE:
-TriageKit is an open-source, client-side educational health reference and
-visit-preparation toolkit. It is NOT a medical device, does not diagnose
-conditions or prescribe treatments, and does not create a clinician-patient
-relationship. Users connect their own third-party or on-device AI models;
-TriageKit contributors do not control, verify, or assume responsibility for
-AI-generated outputs or health outcomes.
+EDUCATIONAL & NON-LEGAL-ADVICE NOTICE:
+DocketKit is an open-source, 100% client-side legal research, discovery
+organization, and drafting productivity toolkit. It is NOT a law firm, attorney,
+or provider of legal advice, and using it does NOT create an attorney-client
+relationship or legal privilege. Users connect their own third-party, local, or
+on-device AI models and optional MCP search servers; DocketKit contributors do
+not control, verify, or assume responsibility for AI-generated outputs,
+hallucinated citations, missed deadlines, or legal outcomes.

@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Mississippi divides trial jurisdiction among Circuit Court (law), Chancery Court (equity, family, probate, real property), County Court (where established), and Justice Court (small claims up to $3,500), with county-specific rules and filing fees.",
+    "Shorter limitation periods, discovery rules, and statutory notice requirements apply to specialized actions (including 1-year intentional torts, medical malpractice, and claims against governmental entities).",
+    "Verify the current codified text of the Mississippi Code of 1972 (accessed via sos.ms.gov or legislature.ms.gov) and the latest Mississippi Rules of Civil Procedure on courts.ms.gov before relying on deadlines or procedures."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "none",
+    "antiSlappSummary": "Mississippi has no enacted general anti-SLAPP statute (repeated bills have died in committee); litigants rely on standard M.R.C.P. 12(b)(6) motions to dismiss or summary judgment.",
+    "comparativeFaultRule": "pure_comparative",
+    "comparativeFaultSummary": "Pure comparative negligence under Miss. Code Ann. \u00a7 11-7-15 reduces a plaintiff's recovery in proportion to their fault without barring claims; liability among multiple tortfeasors is generally several only under Miss. Code Ann. \u00a7 85-5-7.",
+    "proceduralCode": "Mississippi Rules of Civil Procedure (M.R.C.P.)",
+    "standardAnswerDeadline": "30 days after service of summons and complaint (M.R.C.P. 12(a))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Refusal to participate in an illegal act carrying criminal penalties (McArn public policy exception)",
+      "Reporting or threatening to report an employer's criminal acts (McArn public policy exception)",
+      "Lawful firearm storage in a locked vehicle on company parking property (Swindol v. Aurora Flight Sciences Corp.)",
+      "Statutory protections for jury service and reporting under the Mississippi Vulnerable Persons Act"
+    ],
+    "autoRenewalLawSummary": "No comprehensive consumer automatic-renewal or negative-option statute is enacted (2025\u20132026 bills died in committee); general contract principles, Miss. Code Ann. \u00a7 75-24-5, and federal ROSCA rules govern, while state agency auto-renewals are restricted.",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "No statutory ban or income threshold; non-competes are governed by common law and enforced when reasonable in duration, geographic scope, and activity to protect legitimate business interests, subject to judicial blue-penciling.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Mississippi applies common-law right-of-control and multi-factor agency tests rather than a statutory ABC test to distinguish employees from independent contractors."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Mississippi",
+    "intermediateAppellate": "Mississippi Court of Appeals",
+    "smallClaimsCitation": "Miss. Code Ann. \u00a7 9-11-9",
+    "smallClaimsLimit": "$3,500 (Justice Court)",
+    "trialCourt": "Circuit Court (law/felonies) and Chancery Court (equity/family/probate/land), plus County, Justice, and Municipal Courts"
+  },
+  "federalCircuit": "5th Circuit",
+  "id": "state-ms",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "legislature.ms.gov",
+    "courts.ms.gov",
+    "sos.ms.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Mississippi Legislature",
+      "url": "https://www.legislature.ms.gov"
+    },
+    {
+      "label": "State of Mississippi Judiciary",
+      "url": "https://courts.ms.gov"
+    },
+    {
+      "label": "The Mississippi Bar",
+      "url": "https://msbar.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (data breach notification under Miss. Code Ann. \u00a7 75-24-29 and sector-specific rules apply)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under Miss. Code Ann. \u00a7 41-29-531(e); a party to a wire, oral, or electronic communication\u2014or anyone with one party's prior consent\u2014may record unless intercepted for a criminal, tortious, or injurious purpose.",
+    "udapStatute": "Mississippi Consumer Protection Act (Miss. Code Ann. \u00a7 75-24-5)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "3-day written notice to pay or quit for residential nonpayment of rent (Miss. Code Ann. \u00a7 89-8-13(5); \u00a7 89-7-27 governs general/nonresidential removals)",
+    "habitabilitySummary": "Under Miss. Code Ann. \u00a7 89-8-13 and \u00a7 89-8-15, landlords must comply with health/safety codes and keep premises habitable; after written notice, landlords have up to 14 days to remedy material defects before lease termination or minor repair-and-deduct remedies.",
+    "securityDepositCap": "No statutory cap",
+    "securityDepositReturnDays": "45 days after tenancy termination, delivery of possession, and tenant demand, with written itemization of any deductions (Miss. Code Ann. \u00a7 89-8-21)"
+  },
+  "stateCode": "MS",
+  "stateName": "Mississippi",
+  "statutesOfLimitations": {
+    "citations": [
+      "Miss. Code Ann. \u00a7 15-1-49",
+      "Miss. Code Ann. \u00a7 15-1-29",
+      "Miss. Code Ann. \u00a7 15-1-35",
+      "Miss. Code Ann. \u00a7 75-2-725"
+    ],
+    "employmentWage": "1 year for unwritten employment contracts (\u00a7 15-1-29) and failure-to-employ claims (\u00a7 15-1-35); 3 years for written employment contracts (\u00a7 15-1-49)",
+    "fraud": "3 years from discovery under Miss. Code Ann. \u00a7 15-1-49",
+    "oralContract": "3 years for unwritten contracts and open accounts (\u00a7 15-1-29); 1 year for unwritten employment contracts",
+    "personalInjury": "3 years under catch-all (\u00a7 15-1-49, discovery rule for latent injuries); 1 year for enumerated intentional torts (\u00a7 15-1-35)",
+    "propertyDamage": "3 years from accrual or discovery under Miss. Code Ann. \u00a7 15-1-49",
+    "writtenContract": "3 years under catch-all (\u00a7 15-1-49); 6 years for UCC contracts for the sale of goods (\u00a7 75-2-725)"
+  }
+}

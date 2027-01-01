@@ -1,0 +1,623 @@
+{
+  "source": "DocketKit Public-Domain Legal Glossary & Indigo Book Citation Guide",
+  "attribution": "Adapted from public-domain U.S. Courts Glossary concepts and The Indigo Book (CC0 1.0 Public Domain) citation conventions.",
+  "dateGenerated": "2027-01-01",
+  "count": 46,
+  "entries": [
+    {
+      "id": "gloss-cite-us-supreme",
+      "term": "U.S. Supreme Court Case Citation (Indigo Book)",
+      "aliases": [
+        "SCOTUS citation",
+        "U.S. reporter",
+        "Bluebook SCOTUS"
+      ],
+      "category": "citation_rule",
+      "definition": "Cite official United States Reports (U.S.) when available: Case Name (italicized), Volume U.S. FirstPage, PinpointPage (Year). Never fabricate volume or page numbers.",
+      "exampleOrFormat": "Bell Atl. Corp. v. Twombly, 550 U.S. 544, 570 (2007).",
+      "relatedTerms": [
+        "gloss-cite-fed-appellate"
+      ],
+      "sourceUrl": "https://law.resource.org/pub/us/code/blue/IndigoBook.html"
+    },
+    {
+      "id": "gloss-cite-fed-appellate",
+      "term": "Federal Appellate & District Case Citation (Indigo Book)",
+      "aliases": [
+        "F.3d",
+        "F.4th",
+        "F. Supp. 3d",
+        "circuit citation"
+      ],
+      "category": "citation_rule",
+      "definition": "Cite Federal Reporter (F.2d, F.3d, F.4th) for U.S. Courts of Appeals and Federal Supplement (F. Supp. 2d/3d) for U.S. District Courts, always including the court and year in the parenthetical.",
+      "exampleOrFormat": "Smith v. Jones, 912 F.3d 410, 415 (9th Cir. 2019); Doe v. Roe, 450 F. Supp. 3d 120, 124 (S.D.N.Y. 2020).",
+      "relatedTerms": [
+        "gloss-cite-us-supreme"
+      ],
+      "sourceUrl": "https://law.resource.org/pub/us/code/blue/IndigoBook.html"
+    },
+    {
+      "id": "gloss-cite-usc",
+      "term": "United States Code (U.S.C.) Statutory Citation",
+      "aliases": [
+        "U.S.C. citation",
+        "federal statute format"
+      ],
+      "category": "citation_rule",
+      "definition": "Format federal statutes as: Title U.S.C. § Section (optional Year). Use §§ for multiple sections.",
+      "exampleOrFormat": "28 U.S.C. § 1332(a); 17 U.S.C. § 107.",
+      "relatedTerms": [
+        "gloss-cite-cfr"
+      ],
+      "sourceUrl": "https://law.resource.org/pub/us/code/blue/IndigoBook.html"
+    },
+    {
+      "id": "gloss-cite-cfr",
+      "term": "Code of Federal Regulations (C.F.R.) Citation",
+      "aliases": [
+        "CFR citation",
+        "federal regulation format"
+      ],
+      "category": "citation_rule",
+      "definition": "Format federal agency regulations as: Title C.F.R. § Section (Year).",
+      "exampleOrFormat": "29 C.F.R. § 541.100 (2024).",
+      "relatedTerms": [
+        "gloss-cite-usc"
+      ],
+      "sourceUrl": "https://law.resource.org/pub/us/code/blue/IndigoBook.html"
+    },
+    {
+      "id": "gloss-cite-rules",
+      "term": "Federal Rules Citation (FRCP / FRE / FRAP)",
+      "aliases": [
+        "Fed. R. Civ. P.",
+        "Fed. R. Evid.",
+        "rule citation"
+      ],
+      "category": "citation_rule",
+      "definition": "Abbreviate current federal rules without a date: Fed. R. Civ. P. 12(b)(6), Fed. R. Evid. 803(6), Fed. R. App. P. 4(a).",
+      "exampleOrFormat": "Fed. R. Civ. P. 56(a); Fed. R. Evid. 702.",
+      "sourceUrl": "https://law.resource.org/pub/us/code/blue/IndigoBook.html"
+    },
+    {
+      "id": "gloss-cite-signals",
+      "term": "Introductory Citation Signals (See, Cf., Contra, But see)",
+      "aliases": [
+        "citation signals",
+        "see also",
+        "cf.",
+        "contra"
+      ],
+      "category": "citation_rule",
+      "definition": "No signal = authority directly states proposition; See = directly supports proposition; See also = additional support; Cf. = analogous support (requires parenthetical); Contra = directly contradicts; But see = contradicts by inference.",
+      "exampleOrFormat": "See Celotex Corp. v. Catrett, 477 U.S. 317, 322 (1986) (explaining movant burden under Rule 56).",
+      "sourceUrl": "https://law.resource.org/pub/us/code/blue/IndigoBook.html"
+    },
+    {
+      "id": "gloss-de-novo",
+      "term": "De Novo Review",
+      "aliases": [
+        "de novo",
+        "standard of review",
+        "plenary review"
+      ],
+      "category": "procedure",
+      "definition": "Appellate review of legal questions (such as statutory interpretation, Rule 12(b)(6) dismissals, and summary judgment rulings) from scratch with ZERO deference to the trial court’s legal conclusion.",
+      "exampleOrFormat": "Legal rulings on motions to dismiss and summary judgment are reviewed de novo.",
+      "relatedTerms": [
+        "gloss-abuse-of-discretion",
+        "gloss-clear-error"
+      ],
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-abuse-of-discretion",
+      "term": "Abuse of Discretion",
+      "aliases": [
+        "abuse of discretion",
+        "discretionary review"
+      ],
+      "category": "procedure",
+      "definition": "Deferential appellate standard applied to trial court evidentiary rulings, discovery orders, scheduling decisions, and sanctions; reversed only if the court applied the wrong legal standard or made a clearly unreasonable judgment call.",
+      "exampleOrFormat": "Evidentiary exclusions under FRE 403 and discovery sanctions under FRCP 37 are reviewed for abuse of discretion.",
+      "relatedTerms": [
+        "gloss-de-novo",
+        "gloss-clear-error"
+      ],
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-clear-error",
+      "term": "Clearly Erroneous Standard",
+      "aliases": [
+        "clear error",
+        "factual findings review",
+        "FRCP 52(a)"
+      ],
+      "category": "procedure",
+      "definition": "Highly deferential review of a trial judge’s bench-trial factual findings (FRCP 52(a)(6)); reversed only when the reviewing court is left with a definite and firm conviction that a mistake has been committed.",
+      "relatedTerms": [
+        "gloss-de-novo",
+        "gloss-abuse-of-discretion"
+      ],
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-preponderance",
+      "term": "Preponderance of the Evidence",
+      "aliases": [
+        "preponderance",
+        "more likely than not",
+        "civil burden"
+      ],
+      "category": "evidence",
+      "definition": "Standard burden of proof in most civil litigation: the proposition is more likely true than not true (> 50% probability).",
+      "exampleOrFormat": "Applies to breach of contract, negligence, and Rule 104(a)/FRE 702 admissibility determinations.",
+      "relatedTerms": [
+        "gloss-clear-convincing",
+        "gloss-beyond-reasonable-doubt"
+      ],
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-clear-convincing",
+      "term": "Clear and Convincing Evidence",
+      "aliases": [
+        "clear and convincing",
+        "heightened civil burden"
+      ],
+      "category": "evidence",
+      "definition": "Intermediate elevated burden of proof requiring that the fact is highly and substantially more probable to be true than not; commonly required for fraud, punitive damages, patent invalidity, and public-figure actual malice.",
+      "relatedTerms": [
+        "gloss-preponderance"
+      ],
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-beyond-reasonable-doubt",
+      "term": "Beyond a Reasonable Doubt",
+      "aliases": [
+        "reasonable doubt",
+        "criminal burden"
+      ],
+      "category": "evidence",
+      "definition": "Highest legal standard of proof, constitutionally required for the prosecution to prove every element of a criminal offense.",
+      "relatedTerms": [
+        "gloss-preponderance",
+        "gloss-clear-convincing"
+      ],
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-bates-number",
+      "term": "Bates Numbering (Bates Stamp)",
+      "aliases": [
+        "Bates stamp",
+        "Bates range",
+        "production numbering"
+      ],
+      "category": "litigation",
+      "definition": "Sequential unique alphanumeric identifiers stamped onto every page of produced discovery documents (e.g., ACME-00001) so parties, witnesses, and courts can cite exact pages unambiguously.",
+      "exampleOrFormat": "Ex. 4 (ACME-00012–ACME-00015).",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-spoliation",
+      "term": "Spoliation of Evidence",
+      "aliases": [
+        "spoliation",
+        "destruction of evidence",
+        "FRCP 37(e)"
+      ],
+      "category": "litigation",
+      "definition": "Destruction, material alteration, or failure to preserve relevant physical or electronic evidence once litigation is pending or reasonably anticipated; can result in curative measures or adverse-inference sanctions under FRCP 37(e).",
+      "exampleOrFormat": "Issuing an immediate Litigation Hold suspending auto-delete policies prevents spoliation.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-summary-judgment",
+      "term": "Summary Judgment (MSJ)",
+      "aliases": [
+        "MSJ",
+        "FRCP 56",
+        "no genuine dispute"
+      ],
+      "category": "procedure",
+      "definition": "Dispositive pretrial ruling granting judgment without trial when record evidence shows no genuine dispute of material fact and the movant is entitled to judgment as a matter of law.",
+      "exampleOrFormat": "Movant must cite specific Bates documents, admissions, or sworn declarations under FRCP 56(c).",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-res-judicata",
+      "term": "Res Judicata (Claim Preclusion)",
+      "aliases": [
+        "claim preclusion",
+        "res judicata"
+      ],
+      "category": "procedure",
+      "definition": "Bars relitigating the same claim (or claims that could have been brought from the same transaction) between the same parties or their privies after a final judgment on the merits.",
+      "relatedTerms": [
+        "gloss-collateral-estoppel"
+      ],
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-collateral-estoppel",
+      "term": "Collateral Estoppel (Issue Preclusion)",
+      "aliases": [
+        "issue preclusion",
+        "collateral estoppel"
+      ],
+      "category": "procedure",
+      "definition": "Prevents relitigating a specific factual or legal issue that was actually litigated, necessarily decided, and essential to a valid final judgment in a prior proceeding.",
+      "relatedTerms": [
+        "gloss-res-judicata"
+      ],
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-standing",
+      "term": "Article III Standing",
+      "aliases": [
+        "standing",
+        "injury in fact",
+        "Lujan"
+      ],
+      "category": "procedure",
+      "definition": "Constitutional threshold requiring a federal plaintiff to show: (1) concrete, particularized, actual or imminent injury in fact; (2) traceability to defendant’s conduct; and (3) redressability by a favorable judicial decision.",
+      "exampleOrFormat": "Lack of standing deprives a federal court of subject-matter jurisdiction (FRCP 12(b)(1)).",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-personal-jurisdiction",
+      "term": "Personal Jurisdiction (General & Specific)",
+      "aliases": [
+        "personal jurisdiction",
+        "minimum contacts",
+        "International Shoe"
+      ],
+      "category": "procedure",
+      "definition": "Court’s power over a particular defendant: General jurisdiction (where defendant is \"at home\" — domicile, state of incorporation, or PPB) or Specific jurisdiction (purposeful availment + claim arises out of forum contacts + fair play).",
+      "exampleOrFormat": "Waived if omitted from a defendant’s first FRCP 12 motion or answer!",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-anti-slapp",
+      "term": "Anti-SLAPP Statute",
+      "aliases": [
+        "anti-SLAPP",
+        "SLAPP",
+        "strategic lawsuit against public participation"
+      ],
+      "category": "litigation",
+      "definition": "State statute allowing rapid early dismissal (and often mandatory attorney-fee shifting) of meritless lawsuits targeting protected speech or petitioning on matters of public interest. Strength varies widely by state (e.g., very strong in CA, TX, NY; absent in several states).",
+      "exampleOrFormat": "Check lookup_state_law for state-specific anti-SLAPP strength and federal-court applicability splits.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-default-judgment",
+      "term": "Default Judgment",
+      "aliases": [
+        "default",
+        "FRCP 55",
+        "failure to answer"
+      ],
+      "category": "litigation",
+      "definition": "Binding judgment entered against a defendant who fails to timely file an Answer or Rule 12 motion (typically 21 days in federal court, 20–30 days in state courts) after proper service of process.",
+      "exampleOrFormat": "Never ignore a served summons — even a meritorious defense can be lost to default.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-tro-pi",
+      "term": "Temporary Restraining Order (TRO) & Preliminary Injunction",
+      "aliases": [
+        "TRO",
+        "preliminary injunction",
+        "irreparable harm"
+      ],
+      "category": "litigation",
+      "definition": "Emergency court orders preserving the status quo before trial. Require showing likelihood of success on the merits, likely irreparable harm absent relief, favorable balance of equities, and public interest (Winter v. NRDC).",
+      "exampleOrFormat": "Federal ex parte TROs expire within 14 days under FRCP 65(b).",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-privilege-log",
+      "term": "Privilege Log",
+      "aliases": [
+        "privilege log",
+        "FRCP 26(b)(5)",
+        "attorney-client privilege"
+      ],
+      "category": "litigation",
+      "definition": "Itemized schedule of documents withheld from discovery on attorney-client privilege or work-product grounds, listing date, author, recipients, document type, and specific basis so the opposing party/court can evaluate the claim without exposing privileged content.",
+      "exampleOrFormat": "Failure to serve a timely, sufficiently detailed privilege log can risk waiver.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-work-product",
+      "term": "Attorney Work-Product Doctrine",
+      "aliases": [
+        "work product",
+        "Hickman v Taylor",
+        "FRCP 26(b)(3)"
+      ],
+      "category": "evidence",
+      "definition": "Qualified protection for documents and tangible things prepared in anticipation of litigation by or for a party or its representative. Fact work product requires substantial need + undue hardship to overcome; opinion work product (mental impressions/legal theories) is nearly absolute.",
+      "exampleOrFormat": "Distinct from attorney-client privilege — work product applies even to non-communications prepared for litigation.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-hearsay",
+      "term": "Hearsay",
+      "aliases": [
+        "hearsay",
+        "FRE 801",
+        "out of court statement"
+      ],
+      "category": "evidence",
+      "definition": "An out-of-court statement offered in evidence to prove the truth of the matter asserted. Presumptively inadmissible under FRE 802 unless excluded as non-hearsay (e.g., opposing-party statement under 801(d)(2)) or covered by an exception (e.g., business records under 803(6)).",
+      "exampleOrFormat": "Run run_legal_calculator(\"hearsay_triage_tree\", ...) for structured FRE 801–807 routing.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-daubert",
+      "term": "Daubert Standard (Expert Reliability)",
+      "aliases": [
+        "Daubert",
+        "FRE 702",
+        "gatekeeping"
+      ],
+      "category": "evidence",
+      "definition": "Federal gatekeeping standard (FRE 702) requiring trial judges to verify by a preponderance of the evidence that expert testimony rests on testable, peer-reviewed, reliable methodology reliably applied to case facts.",
+      "exampleOrFormat": "Some states still apply the Frye \"general acceptance\" test in state court.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-motion-in-limine",
+      "term": "Motion in Limine",
+      "aliases": [
+        "motion in limine",
+        "MIL",
+        "pretrial exclusion"
+      ],
+      "category": "litigation",
+      "definition": "Pretrial motion requesting the judge to exclude prejudicial, irrelevant, or inadmissible evidence (e.g., FRE 403/404/408/802) before the jury hears it.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-consideration",
+      "term": "Consideration",
+      "aliases": [
+        "consideration",
+        "bargained-for exchange"
+      ],
+      "category": "contracts",
+      "definition": "Bargained-for legal value (a promise, performance, or forbearance) exchanged by each party; required to form an enforceable bilateral or unilateral contract (distinguished from gratuitous gifts or past consideration).",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-material-breach",
+      "term": "Material Breach",
+      "aliases": [
+        "material breach",
+        "substantial performance",
+        "discharge"
+      ],
+      "category": "contracts",
+      "definition": "A breach going to the root of the contract that deprives the non-breaching party of the substantial benefit it reasonably expected; excuses the non-breaching party’s remaining performance and permits termination (versus a minor/partial breach, which yields only damages).",
+      "exampleOrFormat": "Check contractual notice-and-cure clauses (e.g., 30 days written notice) before terminating!",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-indemnification",
+      "term": "Indemnification",
+      "aliases": [
+        "indemnity",
+        "hold harmless",
+        "duty to defend"
+      ],
+      "category": "contracts",
+      "definition": "Contractual promise by one party to defend, reimburse, and hold another party harmless from specified losses or third-party legal claims. Duty to defend is broader than duty to indemnify.",
+      "exampleOrFormat": "Watch whether indemnification sits outside the Agreement’s Liability Cap!",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-consequential-damages",
+      "term": "Consequential (Special) Damages",
+      "aliases": [
+        "consequential damages",
+        "lost profits",
+        "Hadley v Baxendale"
+      ],
+      "category": "contracts",
+      "definition": "Indirect downstream losses (such as lost profits from third-party contracts or reputational harm) recoverable only if reasonably foreseeable to both parties at contract formation and not waived by a limitation-of-liability clause.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-liquidated-damages",
+      "term": "Liquidated Damages vs. Unenforceable Penalty",
+      "aliases": [
+        "liquidated damages",
+        "penalty clause"
+      ],
+      "category": "contracts",
+      "definition": "Contractually pre-agreed damages amount enforceable ONLY when actual damages are difficult to calculate at signing AND the fixed sum is a reasonable forecast of anticipated loss rather than a punitive penalty.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-parol-evidence",
+      "term": "Parol Evidence Rule",
+      "aliases": [
+        "parol evidence",
+        "integration clause",
+        "merger clause"
+      ],
+      "category": "contracts",
+      "definition": "Prevents introducing prior or contemporaneous oral/written statements to contradict or add to a fully integrated final written contract (typically signaled by an Entire Agreement / Merger clause), with exceptions for fraud, duress, ambiguity, or subsequent modifications.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-statute-of-frauds",
+      "term": "Statute of Frauds",
+      "aliases": [
+        "statute of frauds",
+        "writing requirement"
+      ],
+      "category": "contracts",
+      "definition": "Requires specific categories of agreements (real estate transfers, contracts incapable of performance within 1 year, suretyship/guarantees, and UCC sales of goods >= $500) to be evidenced by a signed writing to be enforceable.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-force-majeure",
+      "term": "Force Majeure",
+      "aliases": [
+        "force majeure",
+        "impossibility",
+        "impracticability"
+      ],
+      "category": "contracts",
+      "definition": "Contractual clause allocating risk when extraordinary, unforeseeable events outside a party’s reasonable control (natural disasters, war, government shutdowns) prevent performance. Courts construe force majeure clauses narrowly.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-cognovit",
+      "term": "Confession of Judgment (Cognovit Clause)",
+      "aliases": [
+        "confession of judgment",
+        "cognovit note"
+      ],
+      "category": "contracts",
+      "definition": "Extreme debtor-hostile clause authorizing a creditor to enter an immediate court judgment against a borrower/guarantor without prior notice or hearing. Banned in consumer transactions by FTC rule and restricted/prohibited in many states.",
+      "exampleOrFormat": "High-severity Tier 2 contract trap — always flag for immediate counsel review.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-fiduciary-duty",
+      "term": "Fiduciary Duty (Care & Loyalty)",
+      "aliases": [
+        "fiduciary duty",
+        "duty of care",
+        "duty of loyalty",
+        "business judgment rule"
+      ],
+      "category": "doctrine",
+      "definition": "Highest legal standard of trust owed by corporate officers, directors, managing LLC members, trustees, and agents: Duty of Care (informed decisions, protected by the Business Judgment Rule) and Duty of Loyalty (no self-dealing or usurping corporate opportunities).",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-piercing-veil",
+      "term": "Piercing the Corporate Veil",
+      "aliases": [
+        "veil piercing",
+        "alter ego",
+        "limited liability"
+      ],
+      "category": "doctrine",
+      "definition": "Equitable doctrine holding LLC members or corporate shareholders personally liable when the entity is an \"alter ego\" (commingled funds, failure to observe formalities, severe undercapitalization) used to perpetrate fraud or injustice.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-comparative-fault",
+      "term": "Comparative vs. Contributory Negligence",
+      "aliases": [
+        "comparative fault",
+        "contributory negligence",
+        "50% bar",
+        "51% bar"
+      ],
+      "category": "doctrine",
+      "definition": "State tort rules governing plaintiff’s own fault: Pure Comparative (reduces recovery by plaintiff % even at 99% fault, e.g., CA/NY/WA), Modified 50% Bar (barred at >=50%, e.g., CO/GA/UT), Modified 51% Bar (barred at >=51%, e.g., TX/FL/IL/PA), or Pure Contributory (ANY plaintiff fault bars recovery, e.g., VA/NC/MD/AL/DC).",
+      "exampleOrFormat": "Always verify state rule via lookup_state_law and damages_and_interest_calculator.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-abc-test",
+      "term": "ABC Worker Classification Test",
+      "aliases": [
+        "ABC test",
+        "Dynamex",
+        "AB 5",
+        "independent contractor"
+      ],
+      "category": "doctrine",
+      "definition": "Strict worker-classification test (California, Massachusetts, New Jersey, etc.) presuming a worker is an EMPLOYEE unless the hiring entity proves ALL three prongs: (A) free from control, (B) work outside the usual course of business, and (C) independently established trade/business.",
+      "exampleOrFormat": "Contrast with federal FLSA Economic Realities totality-of-circumstances test.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-one-party-consent",
+      "term": "One-Party vs. All-Party Recording Consent",
+      "aliases": [
+        "recording consent",
+        "wiretap",
+        "two-party consent",
+        "eavesdropping"
+      ],
+      "category": "evidence",
+      "definition": "Federal Wiretap Act (18 U.S.C. § 2511) allows recording a conversation if ONE party consents, but ~11–13 states (including CA, FL, IL, MA, MD, PA, WA) require ALL-PARTY consent for confidential communications — secret recordings can be a crime and inadmissible!",
+      "exampleOrFormat": "Always verify state recording law via lookup_state_law before advising on recorded calls.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-at-will",
+      "term": "At-Will Employment",
+      "aliases": [
+        "at-will",
+        "wrongful termination"
+      ],
+      "category": "doctrine",
+      "definition": "Default U.S. employment rule (except Montana post-probation) allowing employer or employee to terminate employment at any time for any lawful reason — EXCEPT illegal discrimination/retaliation (Title VII/ADA/ADEA/FMLA), public-policy violations, or express/implied contract promises.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-work-made-for-hire",
+      "term": "Work Made for Hire (17 U.S.C. § 101)",
+      "aliases": [
+        "work made for hire",
+        "copyright ownership"
+      ],
+      "category": "doctrine",
+      "definition": "Copyright vests initially in the employer ONLY for (1) works created by employees within the scope of employment, OR (2) specially ordered works by independent contractors falling within 9 narrow statutory categories WITH a signed written agreement. Always include a backup \"hereby assigns\" clause!",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-fair-use",
+      "term": "Copyright Fair Use (17 U.S.C. § 107)",
+      "aliases": [
+        "fair use",
+        "transformative use"
+      ],
+      "category": "doctrine",
+      "definition": "Fact-intensive affirmative defense permitting unlicensed use of copyrighted works for criticism, comment, news reporting, teaching, or scholarship, weighed across 4 statutory factors (purpose/transformativeness, nature, amount, market effect).",
+      "exampleOrFormat": "Run fair_use_four_factor_matrix calculator for structured analysis.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-miranda",
+      "term": "Miranda Warnings (Custodial Interrogation)",
+      "aliases": [
+        "Miranda",
+        "custodial interrogation",
+        "right to remain silent"
+      ],
+      "category": "doctrine",
+      "definition": "Fifth Amendment prophylactic warnings required before law enforcement conducts custodial interrogation (suspect not free to leave + questioning reasonably likely to elicit incriminating response). Unwarned statements are generally suppressed from the prosecution’s case-in-chief.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-statute-of-limitations",
+      "term": "Statute of Limitations (SOL) & Discovery Rule",
+      "aliases": [
+        "SOL",
+        "statute of limitations",
+        "tolling",
+        "discovery rule"
+      ],
+      "category": "procedure",
+      "definition": "Statutory deadline to initiate a lawsuit after a claim accrues. Missing the SOL is typically an absolute bar; narrow exceptions include the discovery rule (claim accrues when injury discovered), minority/incapacity tolling, fraudulent concealment, or written tolling agreements.",
+      "exampleOrFormat": "Run sol_tracker_calculator and verify exact state statute via lookup_state_law.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    }
+  ]
+}

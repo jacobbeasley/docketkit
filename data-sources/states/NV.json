@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Local judicial district, Justice Court, and Municipal Court rules impose specialized filing, summary eviction, and court-annexed arbitration/short-trial procedures (including the $100,000 arbitration threshold effective January 1, 2026 under 2025 AB 3).",
+    "Statutes of limitations are subject to discovery rules, tolling doctrines (e.g., minority or incapacity), and shorter specialty deadlines (such as professional malpractice or administrative wage claims) that can alter filing windows.",
+    "Verify the current codified text of the Nevada Revised Statutes (NRS), court rules, and recent Nevada Supreme Court precedent on leg.state.nv.us and nvcourts.gov before relying on any legal summary."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Strong protection under NRS 41.635\u201341.670 (special motion to dismiss within 60 days of service): covers good-faith communications on matters of public concern, stays discovery pending ruling and appeal, shifts burden to plaintiff to show prima facie probability of prevailing, and mandates attorney's fees for prevailing defendants.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence with a 51% bar under NRS 41.141: a plaintiff may recover if their fault is 50% or less (not greater than the combined fault of defendant(s)), with damages reduced proportionately, and is barred at 51% or more.",
+    "proceduralCode": "Nevada Rules of Civil Procedure (NRCP) and Nevada Revised Statutes (NRS)",
+    "standardAnswerDeadline": "21 days after service (NRCP 12(a)(1)(A)(i)); 60 days after waiver request under Rule 4.1; 45 days for the State and public entities (NRCP 12(a)(2))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Tortious discharge violating public policy (narrowly limited to refusing illegal acts, refusing unreasonably dangerous work, filing workers' compensation claims, external whistleblowing, or jury duty)",
+      "Express or implied-in-fact contracts (such as unambiguous handbook terms or specific assurances overcoming the at-will presumption)",
+      "Breach of the implied covenant of good faith and fair dealing (limited to employees with an underlying contract or rare special relationships)",
+      "Statutory anti-discrimination and anti-retaliation protections (including NRS 613.330, NRS 613.340, and NRS 618.445)"
+    ],
+    "autoRenewalLawSummary": "No general statewide consumer automatic renewal statute under NRS 597/598; however, NRS 598.948(8) prohibits automatic renewal clauses in health club and dance studio contracts, while general online subscriptions remain subject to federal ROSCA and Nevada Deceptive Trade Practices Act (NRS Chapter 598) rules.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Enforceable if supported by valuable consideration and reasonable without undue hardship (NRS 613.195), but banned for employees paid solely on an hourly wage basis (NRS 613.195(3)), inapplicable to voluntary un-solicited customer relationships, and restricted during layoffs unless compensated. Courts must blue-pencil overbroad terms unless fundamentally deficient (Tough Turtle Turf, LLC v. Scott, 2023), with mandatory fee-shifting for prohibited enforcement.",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "Multi-track framework: DETR applies a 3-prong ABC test for unemployment insurance under NRS 612.085, whereas state wage-and-hour law under NRS 608.0155 uses a separate conclusive-presumption test requiring an EIN/tax filing, required licenses/insurance, and at least 3 of 5 operational independence criteria."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Nevada",
+    "intermediateAppellate": "Nevada Court of Appeals",
+    "smallClaimsCitation": "NRS 73.010 (Justice Court small claims jurisdiction, money recovery only)",
+    "smallClaimsLimit": "$10,000",
+    "trialCourt": "District Court (general jurisdiction across 11 judicial districts); Justice Court (civil claims up to $15,000, evictions, small claims) and Municipal Court (limited city jurisdiction)"
+  },
+  "federalCircuit": "9th Circuit",
+  "id": "state-nv",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "leg.state.nv.us",
+    "nvcourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Nevada Legislature \u2014 Nevada Revised Statutes (NRS)",
+      "url": "https://www.leg.state.nv.us/nrs/"
+    },
+    {
+      "label": "Supreme Court of Nevada & Nevada Judiciary",
+      "url": "https://nvcourts.gov/"
+    },
+    {
+      "label": "State Bar of Nevada",
+      "url": "https://nvbar.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted for general consumer data (NRS Chapter 603A requires website privacy notices, data security/breach notice, and an opt-out right for covered data sales; SB 370, effective March 31, 2024, added strict opt-in consent and geofencing rules for consumer health data under NRS 603A)",
+    "recordingConsent": "mixed",
+    "recordingConsentSummary": "Mixed rule: all-party consent is required to intercept or record telephone and wire communications under NRS 200.620 (Category D felony), whereas in-person oral conversations generally require one-party consent under NRS 200.650.",
+    "udapStatute": "Nevada Deceptive Trade Practices Act (NRS Chapter 598, e.g., NRS 598.0915 et seq.), with private right of action for consumer fraud under NRS 41.600"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "7-Day Notice to Pay Rent or Quit (7 judicial days, excluding weekends and court holidays) under NRS 40.253; 2025 AB 283 overhaul was vetoed, leaving the summary eviction framework intact.",
+    "habitabilitySummary": "Landlords must maintain habitable dwellings throughout the tenancy (NRS 118A.290). After written notice, landlords generally have 14 days to cure general habitability defects (NRS 118A.355) and 48 hours (excluding weekends and holidays) to restore essential services such as heat, water, or electricity (NRS 118A.380).",
+    "securityDepositCap": "Up to 3 months' periodic rent (NRS 118A.242; includes cash deposits, advance rent equivalents, or surety bonds; only a reasonable cleaning charge may be designated non-refundable)",
+    "securityDepositReturnDays": "30 days after termination of tenancy, with an itemized written accounting of any deductions (NRS 118A.242)"
+  },
+  "stateCode": "NV",
+  "stateName": "Nevada",
+  "statutesOfLimitations": {
+    "citations": [
+      "NRS 11.190(1)(b)",
+      "NRS 11.190(2)(c)",
+      "NRS 11.190(3)(b)-(d)",
+      "NRS 11.190(4)(e)",
+      "NRS 608.260"
+    ],
+    "employmentWage": "2 years (NRS 608.260 / NRS 608.135; Nevada Supreme Court applies a uniform 2-year limit to statutory unpaid wage, minimum-wage, and overtime suits)",
+    "fraud": "3 years (NRS 11.190(3)(d); discovery rule applies\u2014accrues upon discovery of facts constituting fraud or mistake)",
+    "oralContract": "4 years (NRS 11.190(2)(c); unwritten or implied contracts, running from breach)",
+    "personalInjury": "2 years (NRS 11.190(4)(e); actions for personal injury or wrongful death)",
+    "propertyDamage": "3 years (NRS 11.190(3)(b)-(c); real property trespass/waste and personal property damage or taking)",
+    "writtenContract": "6 years (NRS 11.190(1)(b); founded upon an instrument in writing, running from breach)"
+  }
+}

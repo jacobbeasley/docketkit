@@ -25,14 +25,14 @@ export const openrouterProvider: ProviderAdapter = {
     const referer =
       typeof window !== 'undefined'
         ? `${window.location.origin}${window.location.pathname}`
-        : 'https://triagekit.github.io/';
+        : 'https://jacobbeasley.github.io/docketkit/';
 
     return runOpenAiCompatibleTurn(
       OPENROUTER_URL,
       {
         Authorization: `Bearer ${request.apiKey}`,
         'HTTP-Referer': referer,
-        'X-Title': 'TriageKit'
+        'X-Title': 'DocketKit'
       },
       request,
       callbacks,

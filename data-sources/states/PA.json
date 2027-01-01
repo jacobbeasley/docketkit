@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "Local court rules and municipal ordinances (such as Philadelphia Municipal Court procedures and Philadelphia's Eviction Diversion Program) vary significantly by county and judicial district.",
+    "Statutory limitations periods are subject to the discovery rule, minority/incapacity tolling, 6-month government-defendant notice rules (42 Pa.C.S. \u00a7 5522), and contractual or statutory modifications.",
+    "Always verify current codified statutory text, Pennsylvania Supreme Court procedural rulemaking updates (including UPEPA special-motion procedures), and recent appellate decisions before relying on any rule or deadline."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Act 72 of 2024 enacted the Uniform Public Expression Protection Act (UPEPA), 42 Pa.C.S. \u00a7\u00a7 8340.11\u20138340.18, establishing substantive civil immunity, mandatory attorney's fees, and immediate interlocutory appeal rights for protected public expression on matters of public concern (subject to ongoing PA Supreme Court procedural rulemaking for the pretrial special-motion mechanism).",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence (51% bar rule): a plaintiff's contributory negligence does not bar recovery if it is not greater than the causal negligence of the defendant(s) (50% or less fault recovers reduced damages; 51%+ bars recovery), 42 Pa.C.S. \u00a7 7102.",
+    "proceduralCode": "Pennsylvania Rules of Civil Procedure (Pa.R.C.P.) and Judicial Code (42 Pa.C.S.)",
+    "standardAnswerDeadline": "20 days after service of complaint with Notice to Defend (Pa.R.C.P. 1026(a)); 60 days if served outside the U.S."
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Narrow public policy exception (discharges violating clear statutory or constitutional mandates, such as retaliation for filing workers' compensation or unemployment claims)",
+      "Express or implied contract (overcoming the strong at-will presumption requires clear, unequivocal intent or additional consideration)",
+      "Pennsylvania Whistleblower Law (43 P.S. \u00a7\u00a7 1421\u20131428; covers public bodies and publicly funded private employers, with a 180-day filing deadline)",
+      "Statutory anti-discrimination and retaliation protections (e.g., Pennsylvania Human Relations Act, 43 P.S. \u00a7 951 et seq.)"
+    ],
+    "autoRenewalLawSummary": "No dedicated statewide automatic-renewal statute enacted as of 2026 (HB 129 passed the PA House in July 2025 but stalled in the Senate); consumer auto-renewals are policed under the PA Unfair Trade Practices and Consumer Protection Law (73 P.S. \u00a7 201-1 et seq.) alongside federal ROSCA and FTC rules.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Governed generally by common law (must protect a legitimate business interest, be reasonable in duration/geography, and include new consideration if signed mid-employment; no general salary cap). Effective Jan. 1, 2025, the Fair Contracting for Health Care Practitioners Act (35 P.S. \u00a7 10321 et seq.) voids non-competes over 1 year\u2014and voids any non-compete if the employer dismisses the practitioner\u2014for physicians (MD/DO), CRNAs, CRNPs, and PAs.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "No universal ABC test: PA applies the common-law right-of-control test for tax and general employment purposes, a two-prong test (freedom from control + independently established trade/business) for unemployment compensation (43 P.S. \u00a7 753(l)(2)(B)), and a strict written-contract plus 6-factor test in construction under the Construction Workplace Misclassification Act (43 P.S. \u00a7 933.3)."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Pennsylvania",
+    "intermediateAppellate": "Superior Court of Pennsylvania (general civil/criminal appeals) and Commonwealth Court of Pennsylvania (state/local government and administrative appeals)",
+    "smallClaimsCitation": "42 Pa.C.S. \u00a7 1515(a)(3) (Magisterial District Judges); 42 Pa.C.S. \u00a7 1123(a)(4) (Philadelphia Municipal Court)",
+    "smallClaimsLimit": "$12,000 (exclusive of interest and costs)",
+    "trialCourt": "Court of Common Pleas (general jurisdiction across 60 judicial districts); Magisterial District Courts (statewide) and Philadelphia Municipal Court (small claims/limited civil)"
+  },
+  "federalCircuit": "3rd Circuit",
+  "id": "state-pa",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "palegis.us",
+    "pacourts.us",
+    "pa.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Pennsylvania General Assembly (Official Statutes & Legislation)",
+      "url": "https://www.palegis.us/"
+    },
+    {
+      "label": "Unified Judicial System of Pennsylvania (Official State Courts)",
+      "url": "https://www.pacourts.us/"
+    },
+    {
+      "label": "PALawHELP (Pennsylvania Legal Aid Portal)",
+      "url": "https://www.palawhelp.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (HB 78 passed the PA House in Oct. 2025 but stalled in the Senate in 2026; the Breach of Personal Information Notification Act, 73 P.S. \u00a7 2301 et seq., as amended by Act 33 of 2024, and UTPCPL deceptive-practice enforcement apply)",
+    "recordingConsent": "all_party",
+    "recordingConsentSummary": "Strict all-party consent state under the Wiretapping and Electronic Surveillance Control Act, 18 Pa.C.S. \u00a7\u00a7 5703\u20135704; intentionally intercepting or recording wire, electronic, or private oral communications without prior consent of all parties is a third-degree felony and triggers civil liability.",
+    "udapStatute": "Pennsylvania Unfair Trade Practices and Consumer Protection Law (UTPCPL), 73 P.S. \u00a7 201-1 et seq."
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "10 days' written Notice to Quit for non-payment of rent (68 P.S. \u00a7 250.501(b)), unless expressly waived in a written lease; self-help evictions are strictly prohibited",
+    "habitabilitySummary": "Implied warranty of habitability applies to all residential leases and cannot be waived (Pugh v. Holmes, 405 A.2d 897 (Pa. 1979)), permitting rent abatement, repair-and-deduct, or withholding after notice and reasonable opportunity to repair; supplemented by the Rent Withholding Act (35 P.S. \u00a7 1700-1) for certified unfit dwellings.",
+    "securityDepositCap": "2 months' rent during the first year of tenancy; reduced to 1 month's rent in the second and subsequent years (68 P.S. \u00a7 250.511a)",
+    "securityDepositReturnDays": "30 days after lease termination or surrender of premises with an itemized written list of damages; failure forfeits right to withhold and triggers double-damages liability (68 P.S. \u00a7 250.512)"
+  },
+  "stateCode": "PA",
+  "stateName": "Pennsylvania",
+  "statutesOfLimitations": {
+    "citations": [
+      "42 Pa.C.S. \u00a7 5524",
+      "42 Pa.C.S. \u00a7 5525",
+      "42 Pa.C.S. \u00a7 5529",
+      "13 Pa.C.S. \u00a7 2725",
+      "43 P.S. \u00a7 260.9a(g)"
+    ],
+    "employmentWage": "3 years under the PA Wage Payment and Collection Law (43 P.S. \u00a7 260.9a(g)) and PA Minimum Wage Act; 4 years for general breach of employment contract",
+    "fraud": "2 years from accrual or discovery of fraud or deceit (42 Pa.C.S. \u00a7 5524(7))",
+    "oralContract": "4 years for express oral contracts and implied contracts (42 Pa.C.S. \u00a7 5525(a)(3), (4))",
+    "personalInjury": "2 years (42 Pa.C.S. \u00a7 5524(2), subject to discovery rule; 6-month written notice required for government defendants under 42 Pa.C.S. \u00a7 5522)",
+    "propertyDamage": "2 years for injury to personal property or trespass/waste to real property (42 Pa.C.S. \u00a7 5524(3), (4))",
+    "writtenContract": "4 years (42 Pa.C.S. \u00a7 5525; 13 Pa.C.S. \u00a7 2725 for UCC sales); 20 years for instruments executed under seal (42 Pa.C.S. \u00a7 5529(b))"
+  }
+}

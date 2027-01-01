@@ -1,0 +1,998 @@
+<script lang="ts">
+  import { runLegalAgentTurn } from '../../lib/ai/agentLoop';
+  import { PROVIDER_META } from '../../lib/ai/providers';
+  import { appState } from '../../lib/stores/appState.svelte';
+  import { mcpStore } from '../../lib/stores/mcp.svelte';
+  import { projectsStore } from '../../lib/stores/projects.svelte';
+  import { sessionsStore } from '../../lib/stores/sessions.svelte';
+  import { settingsStore } from '../../lib/stores/settings.svelte';
+  import { createId } from '../../lib/stores/storage';
+  import type { ChatAttachment, ChatMessage, ToolCallRecord } from '../../lib/types/ai';
+  import type { ProjectUpdateProposal } from '../../lib/types/legal';
+  import type { McpCallApprovalRequest } from '../../lib/types/mcp';
+  import {
+    createPastedTextAttachment,
+    MAX_ATTACHMENTS_PER_MESSAGE,
+    processUploadedFile,
+    shouldConvertPasteToAttachment
+  } from '../../lib/utils/attachments';
+  import MatterWorkbenchPanel from './MatterWorkbenchPanel.svelte';
+  import MessageBubble from './MessageBubble.svelte';
+  import RiskAlertBanner from './RiskAlertBanner.svelte';
+  import ScenarioStarters from './ScenarioStarters.svelte';
+
+  let draft = $state('');
+  let pendingAttachments = $state<ChatAttachment[]>([]);
+  let saveUploadsToVault = $state(true);
+  let parsingFiles = $state(false);
+  let dragActive = $state(false);
+  let sending = $state(false);
+  let statusLine = $state('');
+  let downloadProgress = $state<{ pct: number; text: string } | null>(null);
+  let errorBanner = $state('');
+  let activeAbort: AbortController | null = $state(null);
+  let feedEl: HTMLDivElement | undefined = $state();
+  let fileInputEl: HTMLInputElement | undefined = $state();
+
+  // Interactive MCP Query Approval state
+  let pendingMcpApproval = $state<{
+    request: McpCallApprovalRequest;
+    resolve: (approved: boolean) => void;
+  } | null>(null);
+
+  let session = $derived(sessionsStore.activeSession);
+  let activeProject = $derived(projectsStore.getProjectById(session.projectId) ?? projectsStore.activeProject);
+  let projectDocs = $derived(activeProject ? (projectsStore.documentSummaries[activeProject.id] ?? []) : []);
+
+  // Automatically pick up prompts launched from State Law Library or Templates!
+  $effect(() => {
+    const queued = appState.pendingWorkspacePrompt;
+    if (queued && !sending) {
+      appState.pendingWorkspacePrompt = null;
+      if (appState.hasValidConsent) {
+        void submitPrompt(queued);
+      } else {
+        draft = queued;
+      }
+    }
+  });
+
+  async function addFiles(files: FileList | File[]) {
+    errorBanner = '';
+    const list = Array.from(files);
+    if (list.length === 0) return;
+
+    const remaining = MAX_ATTACHMENTS_PER_MESSAGE - pendingAttachments.length;
+    if (remaining <= 0) {
+      errorBanner = `Maximum ${MAX_ATTACHMENTS_PER_MESSAGE} attachments per turn.`;
+      return;
+    }
+
+    parsingFiles = true;
+    try {
+      for (const file of list.slice(0, remaining)) {
+        const parsed = await processUploadedFile(file);
+        pendingAttachments = [...pendingAttachments, parsed];
+        appState.announce(`Attached ${parsed.name}`);
+      }
+    } catch (err) {
+      errorBanner = err instanceof Error ? err.message : 'Unable to parse file.';
+    } finally {
+      parsingFiles = false;
+    }
+  }
+
+  function handlePaste(e: ClipboardEvent) {
+    const pasted = e.clipboardData?.getData('text/plain') || '';
+    if (pasted && shouldConvertPasteToAttachment(pasted)) {
+      e.preventDefault();
+      if (pendingAttachments.length >= MAX_ATTACHMENTS_PER_MESSAGE) {
+        errorBanner = `Maximum ${MAX_ATTACHMENTS_PER_MESSAGE} attachments per turn.`;
+        return;
+      }
+      pendingAttachments = [...pendingAttachments, createPastedTextAttachment(pasted)];
+      appState.announce('Converted large pasted document into attachment');
+    }
+  }
+
+  function scrollToBottom() {
+    requestAnimationFrame(() => {
+      if (feedEl) feedEl.scrollTop = feedEl.scrollHeight;
+    });
+  }
+
+  function handleAcceptProposal(messageId: string, prop: ProjectUpdateProposal) {
+    const pid = prop.projectId || activeProject?.id;
+    if (!pid) return;
+    const sd = prop.structuredData ?? {};
+    if (prop.target === 'party') {
+      projectsStore.addParty(pid, {
+        name: String(sd.name || prop.summary),
+        role: String(sd.role || 'Party'),
+        counsel: typeof sd.counsel === 'string' ? sd.counsel : undefined
+      });
+    } else if (prop.target === 'deadline') {
+      projectsStore.addDeadline(pid, {
+        label: String(sd.label || prop.summary),
+        date: String(sd.date || new Date().toISOString().slice(0, 10)),
+        type: (sd.type as 'filing') || 'filing',
+        status: 'upcoming',
+        ruleBasis: typeof sd.ruleBasis === 'string' ? sd.ruleBasis : undefined
+      });
+    } else if (prop.target === 'evidence_fact') {
+      projectsStore.addFact(pid, {
+        date: String(sd.date || new Date().toISOString().slice(0, 10)),
+        event: String(sd.event || prop.summary),
+        sourceDocId: typeof sd.sourceDocId === 'string' ? sd.sourceDocId : undefined,
+        batesOrPage: typeof sd.batesOrPage === 'string' ? sd.batesOrPage : undefined,
+        quote: typeof sd.quote === 'string' ? sd.quote : undefined,
+        favorability:
+          (sd.favorability as 'favorable' | 'adverse' | 'neutral' | 'disputed') || 'neutral',
+        issueTags: Array.isArray(sd.issueTags) ? sd.issueTags.map(String) : [],
+        verificationStatus: 'ai_extracted'
+      });
+    } else if (prop.target === 'privilege_entry') {
+      projectsStore.addPrivilegeEntry(pid, {
+        batesRange: String(sd.batesRange || 'TBD'),
+        date: String(sd.date || new Date().toISOString().slice(0, 10)),
+        author: String(sd.author || 'Unknown'),
+        recipients: String(sd.recipients || 'Unknown'),
+        documentDescription: String(sd.documentDescription || prop.summary),
+        privilegeClaim: (sd.privilegeClaim as 'attorney_client') || 'attorney_client',
+        basis: String(sd.basis || prop.reason)
+      });
+    } else {
+      projectsStore.addNote(pid, {
+        category: (sd.category as 'strategy') || 'research',
+        note: String(sd.note || prop.summary),
+        pinned: Boolean(sd.pinned),
+        source: 'ai_confirmed'
+      });
+    }
+    sessionsStore.updateProposalStatus(session.id, messageId, prop.id, 'accepted');
+    appState.announce(`Saved ${prop.target} to project.`);
+  }
+
+  function handleDismissProposal(messageId: string, proposalId: string) {
+    sessionsStore.updateProposalStatus(session.id, messageId, proposalId, 'dismissed');
+  }
+
+  async function submitPrompt(overrideText?: string) {
+    const rawText = (overrideText ?? draft).trim();
+    const attachmentsToSend = overrideText ? [] : [...pendingAttachments];
+    if ((!rawText && attachmentsToSend.length === 0) || sending || parsingFiles) return;
+
+    if (!appState.hasValidConsent) {
+      appState.consentModalOpen = true;
+      return;
+    }
+
+    const sessionId = session.id;
+    const boundProject = session.includeProjectContext
+      ? projectsStore.getProjectById(session.projectId) ?? projectsStore.activeProject
+      : null;
+
+    // Optionally persist uploaded discovery/contract files directly into the Project IndexedDB Vault with Bates numbers!
+    if (boundProject && saveUploadsToVault && attachmentsToSend.length > 0) {
+      for (const att of attachmentsToSend) {
+        if (!att.vaultDocumentId) {
+          const savedDoc = await projectsStore.addAttachmentToVault(boundProject.id, att);
+          if (savedDoc) {
+            att.vaultDocumentId = savedDoc.id;
+            att.batesRange = `${savedDoc.batesStart}..${savedDoc.batesEnd}`;
+            sessionsStore.addCitation(sessionId, 'doc', savedDoc.id);
+          }
+        }
+      }
+    }
+
+    const text =
+      rawText ||
+      `Please review my attached legal document(s) (${attachmentsToSend.map((a) => a.name).join(', ')}) and provide a structured risk & legal analysis.`;
+
+    const priorMessages = [...session.messages];
+    draft = '';
+    pendingAttachments = [];
+    errorBanner = '';
+    downloadProgress = null;
+
+    sessionsStore.addMessage(sessionId, {
+      id: createId('msg'),
+      role: 'user',
+      content: text,
+      createdAt: new Date().toISOString(),
+      attachments: attachmentsToSend.length > 0 ? attachmentsToSend : undefined
+    });
+    scrollToBottom();
+
+    sending = true;
+    statusLine = 'Running local ethics & legal risk pre-screen...';
+    const controller = new AbortController();
+    activeAbort = controller;
+
+    let assistantMsgId: string | null = null;
+    const ensureAssistantMsg = () => {
+      if (assistantMsgId) return assistantMsgId;
+      const pid = settingsStore.data.activeProvider;
+      const msg: ChatMessage = {
+        id: createId('msg'),
+        role: 'assistant',
+        content: '',
+        createdAt: new Date().toISOString(),
+        toolCalls: [],
+        projectUpdateProposals: [],
+        createdArtifactIds: [],
+        providerLabel: `${PROVIDER_META[pid].shortLabel} · ${settingsStore.activeModel}`,
+        modelLabel: settingsStore.activeModel,
+        streaming: true
+      };
+      sessionsStore.addMessage(sessionId, msg);
+      assistantMsgId = msg.id;
+      return msg.id;
+    };
+
+    const getAssistantMsg = (): ChatMessage | undefined => {
+      if (!assistantMsgId) return undefined;
+      return sessionsStore.sessions
+        .find((s) => s.id === sessionId)
+        ?.messages.find((m) => m.id === assistantMsgId);
+    };
+
+    try {
+      const providerId = settingsStore.data.activeProvider;
+      const ready = settingsStore.isActiveProviderReady;
+      const mcpTools = mcpStore.activeToolDefinitions;
+
+      const result = await runLegalAgentTurn({
+        userText: text,
+        attachments: attachmentsToSend,
+        priorMessages,
+        providerId,
+        model: settingsStore.activeModel,
+        apiKey: settingsStore.activeApiKey,
+        baseUrl: settingsStore.activeBaseUrl,
+        isLocalProvider: settingsStore.isLocalProvider,
+        reasoningDepth: settingsStore.data.reasoningDepth,
+        currentWorkbench: session.workbench,
+        includeProjectContext: Boolean(boundProject),
+        project: boundProject,
+        serializeProject: (compact) =>
+          projectsStore.serializeProjectForAI(boundProject?.id ?? null, compact),
+        getProjectDocuments: () =>
+          boundProject ? projectsStore.getProjectDocuments(boundProject.id) : Promise.resolve([]),
+        getProjectDocumentById: (docId) => projectsStore.getDocumentById(docId),
+        saveWorkProductDraft: async (input) => {
+          const targetProject = boundProject ?? projectsStore.activeProject;
+          if (!targetProject) return null;
+          return projectsStore.saveArtifactDraft({
+            projectId: targetProject.id,
+            ...input
+          });
+        },
+        mcpBridge:
+          mcpTools.length > 0
+            ? {
+                toolDefinitions: mcpTools,
+                resolveToolMeta: (name) => {
+                  const r = mcpStore.resolveToolByNamespacedName(name);
+                  return r ? { server: r.server, originalName: r.tool.originalName } : null;
+                },
+                executeTool: (name, args, opts) =>
+                  mcpStore.executeNamespacedTool(name, args, opts)
+              }
+            : undefined,
+        onMcpApprovalRequest: (req) =>
+          new Promise<boolean>((resolve) => {
+            pendingMcpApproval = { request: req, resolve };
+            scrollToBottom();
+          }),
+        adapterOverride: ready
+          ? undefined
+          : {
+              id: providerId,
+              async runTurn() {
+                throw new Error(
+                  'No AI provider is configured yet. Open Settings to connect local Ollama (qwen3.5:9b), Chrome Built-in AI, WebLLM GPU, or a BYOK API key.'
+                );
+              }
+            },
+        signal: controller.signal,
+        onPreScreenAlerts: (alerts) => sessionsStore.addRiskAlerts(sessionId, alerts),
+        onStatus: (s) => (statusLine = s),
+        onDownloadProgress: (pct, msgText) => {
+          downloadProgress = { pct, text: msgText || `Downloading model (${pct}%)...` };
+        },
+        onToolCallStart: (record: ToolCallRecord) => {
+          ensureAssistantMsg();
+          const m = getAssistantMsg();
+          if (m) m.toolCalls = [...(m.toolCalls ?? []), { ...record }];
+          scrollToBottom();
+        },
+        onToolCallFinish: (record: ToolCallRecord) => {
+          const m = getAssistantMsg();
+          if (m && m.toolCalls) {
+            m.toolCalls = m.toolCalls.map((t) => (t.id === record.id ? { ...record } : t));
+          }
+          scrollToBottom();
+        },
+        onTextDelta: (fullSoFar) => {
+          ensureAssistantMsg();
+          const m = getAssistantMsg();
+          if (m) m.content = fullSoFar;
+          scrollToBottom();
+        },
+        onCalculatorResult: (calcRes) => sessionsStore.addCalculatorResult(sessionId, calcRes),
+        onWorkbenchPatch: (patch) => sessionsStore.patchWorkbench(sessionId, patch),
+        onCitation: (kind, id) => sessionsStore.addCitation(sessionId, kind, id),
+        onWebCitation: (ref) => sessionsStore.addWebCitation(sessionId, ref),
+        onProjectUpdateProposal: (prop) => {
+          ensureAssistantMsg();
+          const m = getAssistantMsg();
+          if (m) m.projectUpdateProposals = [...(m.projectUpdateProposals ?? []), prop];
+        },
+        onDraftArtifactSaved: (art) => {
+          sessionsStore.linkArtifact(sessionId, art.id);
+          ensureAssistantMsg();
+          const m = getAssistantMsg();
+          if (m && !(m.createdArtifactIds ?? []).includes(art.id)) {
+            m.createdArtifactIds = [...(m.createdArtifactIds ?? []), art.id];
+          }
+        },
+        onTraceUpdate: (trace) => {
+          if (assistantMsgId) sessionsStore.updateMessageTrace(sessionId, assistantMsgId, trace);
+        }
+      });
+
+      if (result.blockedBySafety) {
+        sessionsStore.addMessage(sessionId, {
+          id: createId('msg'),
+          role: 'system_safety',
+          content: result.blockedBySafety.message,
+          createdAt: new Date().toISOString(),
+          safetyIntercept: result.blockedBySafety
+        });
+      } else if (result.redactedByWatchdog && result.watchdogIntercept) {
+        const m = getAssistantMsg();
+        if (m) {
+          m.streaming = false;
+          m.redactedByWatchdog = true;
+          m.content = '';
+          m.role = 'system_safety';
+          m.safetyIntercept = result.watchdogIntercept;
+        }
+      } else {
+        ensureAssistantMsg();
+        const m = getAssistantMsg();
+        if (m) {
+          m.content = result.assistantText;
+          m.streaming = false;
+          m.aborted = result.aborted;
+          m.citationAudit = result.citationAudit;
+          if (result.trace) m.trace = result.trace;
+        }
+      }
+      sessionsStore.persist();
+    } catch (err) {
+      errorBanner = err instanceof Error ? err.message : 'Unable to complete AI turn.';
+      const m = getAssistantMsg();
+      if (m) {
+        m.streaming = false;
+        if (!m.content) m.content = `⚠️ ${errorBanner}`;
+      }
+      sessionsStore.persist();
+    } finally {
+      pendingMcpApproval = null;
+      sending = false;
+      statusLine = '';
+      downloadProgress = null;
+      activeAbort = null;
+      scrollToBottom();
+    }
+  }
+</script>
+
+<svelte:window
+  onkeydown={(e) => {
+    if (e.key === 'Escape' && (appState.mobileThreadsOpen || appState.mobileWorkbenchOpen)) {
+      appState.mobileThreadsOpen = false;
+      appState.mobileWorkbenchOpen = false;
+    }
+  }}
+/>
+
+<!-- Mobile Toggle Bar -->
+<div class="mobile-bar no-print">
+  <button
+    type="button"
+    class="btn btn-sm"
+    onclick={() => {
+      appState.mobileWorkbenchOpen = false;
+      appState.mobileThreadsOpen = !appState.mobileThreadsOpen;
+    }}
+  >
+    📁 Matters &amp; Threads
+  </button>
+  <button
+    type="button"
+    class="btn btn-sm"
+    onclick={() => {
+      appState.mobileThreadsOpen = false;
+      appState.mobileWorkbenchOpen = !appState.mobileWorkbenchOpen;
+    }}
+  >
+    ⚖️ Workbench
+  </button>
+</div>
+
+{#if appState.mobileThreadsOpen || appState.mobileWorkbenchOpen}
+  <button
+    type="button"
+    class="mobile-drawer-backdrop no-print"
+    aria-label="Close drawer"
+    onclick={() => {
+      appState.mobileThreadsOpen = false;
+      appState.mobileWorkbenchOpen = false;
+    }}
+  ></button>
+{/if}
+
+<!-- svelte-ignore a11y_no_static_element_interactions -->
+<div
+  class={['workspace-grid', dragActive && 'drag-active']}
+  ondragover={(e) => { e.preventDefault(); dragActive = true; }}
+  ondragleave={(e) => { if (e.currentTarget === e.target) dragActive = false; }}
+  ondrop={async (e) => { e.preventDefault(); dragActive = false; if (e.dataTransfer?.files?.length) await addFiles(e.dataTransfer.files); }}
+>
+  <!-- LEFT PANE: Active Project Switcher, Ethical Wall Toggle & Matter Threads -->
+  <aside class={['pane conversations-pane card no-print', appState.mobileThreadsOpen && 'mobile-open']}>
+    <div class="pane-head">
+      <strong>Active Matter</strong>
+      <div class="pane-head-actions">
+        <button type="button" class="btn btn-sm btn-primary" onclick={() => sessionsStore.createSession(projectsStore.activeProject.id, true)}>
+          + New Thread
+        </button>
+        <button
+          type="button"
+          class="btn-close mobile-close-btn"
+          aria-label="Close Matters & Threads drawer"
+          onclick={() => (appState.mobileThreadsOpen = false)}
+        >
+          ✕
+        </button>
+      </div>
+    </div>
+
+    <select
+      class="field-select proj-sel"
+      aria-label="Select active legal project"
+      value={projectsStore.activeProjectId}
+      onchange={(e) => {
+        const nextId = (e.target as HTMLSelectElement).value;
+        projectsStore.selectProject(nextId);
+        sessionsStore.assignSessionProject(session.id, nextId);
+      }}
+    >
+      {#each projectsStore.projects as p}
+        <option value={p.id}>{p.name} ({p.jurisdictionStateCode || p.jurisdiction.slice(0, 14)})</option>
+      {/each}
+    </select>
+
+    <label class="wall-toggle">
+      <input
+        type="checkbox"
+        checked={session.includeProjectContext}
+        onchange={() => sessionsStore.toggleIncludeProjectContext(session.id)}
+      />
+      <span>Include Project Context &amp; Vault</span>
+    </label>
+
+    {#if projectDocs.length > 0}
+      <div class="mini-vault">
+        <div class="mini-label">Vault Exhibits ({projectDocs.length})</div>
+        {#each projectDocs.slice(0, 4) as doc}
+          <button
+            type="button"
+            class="mini-doc-btn"
+            onclick={() => appState.openProjectVaultDoc(doc.id, 1)}
+          >
+            📄 {doc.name} <span class="bates-mini">{doc.batesStart}</span>
+          </button>
+        {/each}
+      </div>
+    {/if}
+
+    <div class="threads-head">Threads ({sessionsStore.sessions.length})</div>
+    <div class="threads-list">
+      {#each sessionsStore.sessions as s (s.id)}
+        <div class={['thread-item', s.id === session.id && 'active']}>
+          <button
+            type="button"
+            class="thread-btn"
+            onclick={() => {
+              sessionsStore.selectSession(s.id);
+              appState.mobileThreadsOpen = false;
+            }}
+          >
+            <span class="thread-title">{s.title}</span>
+            <span class="thread-meta">{s.messages.length} msgs</span>
+          </button>
+          {#if sessionsStore.sessions.length > 1}
+            <button
+              type="button"
+              class="btn-del"
+              aria-label="Delete thread"
+              onclick={() => sessionsStore.deleteSession(s.id)}
+            >
+              ✕
+            </button>
+          {/if}
+        </div>
+      {/each}
+    </div>
+  </aside>
+
+  <!-- CENTER PANE: Legal AI Chat & Discovery Composer -->
+  <section class="pane chat-stream-pane card">
+    <div class="chat-feed" bind:this={feedEl}>
+      <RiskAlertBanner alerts={session.riskAlerts} />
+
+      {#if session.messages.length === 0}
+        <ScenarioStarters onSelect={(prompt) => void submitPrompt(prompt)} />
+      {:else}
+        {#each session.messages as msg (msg.id)}
+          <MessageBubble
+            message={msg}
+            webRefs={session.workbench.citedWebRefs}
+            onAcceptProposal={handleAcceptProposal}
+            onDismissProposal={handleDismissProposal}
+          />
+        {/each}
+      {/if}
+
+      <!-- Interactive MCP Query Approval Card -->
+      {#if pendingMcpApproval}
+        <div class="mcp-approval-card" role="alertdialog" aria-label="Approve external MCP query">
+          <div class="appr-title">🔌 Approve External MCP Search Query?</div>
+          <p class="appr-sub">
+            <strong>{pendingMcpApproval.request.serverName}</strong> →
+            <code>{pendingMcpApproval.request.toolName}</code>
+          </p>
+          <pre class="appr-args">{JSON.stringify(pendingMcpApproval.request.arguments, null, 2)}</pre>
+          <div class="appr-btns">
+            <button
+              type="button"
+              class="btn btn-sm btn-primary"
+              onclick={() => {
+                const fn = pendingMcpApproval?.resolve;
+                pendingMcpApproval = null;
+                fn?.(true);
+              }}
+            >
+              ✓ Approve &amp; Run Search
+            </button>
+            <button
+              type="button"
+              class="btn btn-sm btn-danger"
+              onclick={() => {
+                const fn = pendingMcpApproval?.resolve;
+                pendingMcpApproval = null;
+                fn?.(false);
+              }}
+            >
+              ✕ Decline (Use Offline KB Only)
+            </button>
+          </div>
+        </div>
+      {/if}
+
+      {#if statusLine}
+        <div class="status-line">
+          <span>⏳ {statusLine}</span>
+          {#if downloadProgress}
+            <span> ({downloadProgress.pct}%)</span>
+          {/if}
+        </div>
+      {/if}
+
+      {#if errorBanner}
+        <div class="err-banner">{errorBanner}</div>
+      {/if}
+    </div>
+
+    <!-- Composer Footer -->
+    <div class="composer-wrap no-print">
+      {#if pendingAttachments.length > 0}
+        <div class="pending-atts">
+          {#each pendingAttachments as att (att.id)}
+            <span class="badge badge-gold">
+              📎 {att.name} ({att.pageCount ?? 1}p)
+              <button
+                type="button"
+                class="att-x"
+                aria-label="Remove attachment"
+                onclick={() => (pendingAttachments = pendingAttachments.filter((x) => x.id !== att.id))}
+              >
+                ✕
+              </button>
+            </span>
+          {/each}
+          <label class="vault-save-chk">
+            <input type="checkbox" bind:checked={saveUploadsToVault} />
+            <span>Save to Project Vault (auto-Bates)</span>
+          </label>
+        </div>
+      {/if}
+
+      <div class="composer-row">
+        <input
+          bind:this={fileInputEl}
+          type="file"
+          multiple
+          hidden
+          accept=".pdf,.docx,.txt,.md,.csv,.json,.eml,.rtf,image/*"
+          onchange={(e) => {
+            const files = (e.target as HTMLInputElement).files;
+            if (files) void addFiles(files);
+            (e.target as HTMLInputElement).value = '';
+          }}
+        />
+        <button
+          type="button"
+          class="btn btn-sm"
+          title="Attach PDF, Word .docx, email, text, or exhibit image"
+          disabled={parsingFiles || sending}
+          onclick={() => fileInputEl?.click()}
+        >
+          📎 {parsingFiles ? 'Parsing…' : 'Attach'}
+        </button>
+
+        <textarea
+          class="field-textarea composer-input"
+          rows="2"
+          placeholder="Ask a legal question, paste a contract clause, upload PDF/.docx exhibits for discovery, or request a brief/contract draft..."
+          bind:value={draft}
+          onpaste={handlePaste}
+          onkeydown={(e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+              e.preventDefault();
+              void submitPrompt();
+            }
+          }}
+        ></textarea>
+
+        {#if sending}
+          <button type="button" class="btn btn-danger" onclick={() => activeAbort?.abort()}>
+            Stop
+          </button>
+        {:else}
+          <button
+            type="button"
+            class="btn btn-primary"
+            disabled={(!draft.trim() && pendingAttachments.length === 0) || parsingFiles}
+            onclick={() => void submitPrompt()}
+          >
+            Send
+          </button>
+        {/if}
+      </div>
+    </div>
+  </section>
+
+  <!-- RIGHT PANE: Live Matter Workbench -->
+  <aside class={['pane workbench-pane card', appState.mobileWorkbenchOpen && 'mobile-open']}>
+    <MatterWorkbenchPanel
+      {session}
+      onMobileClose={() => (appState.mobileWorkbenchOpen = false)}
+    />
+  </aside>
+</div>
+
+<style>
+  .mobile-bar {
+    display: none;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .workspace-grid {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr) 330px;
+    gap: 12px;
+    height: calc(100dvh - 134px);
+    min-height: 540px;
+  }
+
+  .workspace-grid.drag-active {
+    outline: 3px dashed var(--brand);
+    outline-offset: 4px;
+    border-radius: var(--radius-lg);
+  }
+
+  .pane {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .workbench-pane {
+    overflow-y: auto;
+  }
+
+  .pane-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+
+  .proj-sel {
+    font-size: 0.82rem;
+    min-height: 36px;
+    margin-bottom: 8px;
+  }
+
+  .wall-toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+
+  .mini-vault {
+    padding: 8px;
+    border-radius: var(--radius-md);
+    background: var(--bg-subtle);
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .mini-label,
+  .threads-head {
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+  }
+
+  .mini-doc-btn {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    border: none;
+    background: var(--bg-surface);
+    padding: 5px 7px;
+    border-radius: 5px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    text-align: left;
+  }
+
+  .bates-mini {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    color: var(--text-muted);
+  }
+
+  .threads-list {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .thread-item {
+    display: flex;
+    align-items: center;
+    border-radius: var(--radius-md);
+    border: 1px solid transparent;
+    background: var(--bg-subtle);
+  }
+
+  .thread-item.active {
+    border-color: var(--brand);
+    background: var(--brand-soft);
+  }
+
+  .thread-btn {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 8px;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .thread-title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .thread-meta {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+  }
+
+  .btn-del {
+    border: none;
+    background: transparent;
+    padding: 6px 8px;
+    cursor: pointer;
+    color: var(--text-muted);
+  }
+
+  .chat-stream-pane {
+    padding: 0;
+  }
+
+  .chat-feed {
+    flex: 1;
+    overflow-y: auto;
+    padding: 14px;
+  }
+
+  .mcp-approval-card {
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: var(--radius-md);
+    border: 1.5px solid var(--accent-gold-border);
+    background: var(--accent-gold-bg);
+    font-size: 0.84rem;
+  }
+
+  .appr-title {
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+
+  .appr-sub {
+    margin: 0 0 6px;
+  }
+
+  .appr-args {
+    margin: 0 0 8px;
+    padding: 7px;
+    border-radius: 6px;
+    background: var(--bg-surface);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    overflow-x: auto;
+  }
+
+  .appr-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .status-line {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    padding: 6px 4px;
+  }
+
+  .err-banner {
+    padding: 9px 12px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--tier1-border);
+    background: var(--tier1-bg);
+    color: var(--tier1-text);
+    font-size: 0.83rem;
+    margin-top: 8px;
+  }
+
+  .composer-wrap {
+    border-top: 1px solid var(--border-subtle);
+    padding: 10px 12px;
+    background: var(--bg-surface);
+  }
+
+  .pending-atts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+
+  .att-x {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 0 2px;
+    font-weight: 800;
+  }
+
+  .vault-save-chk {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+  }
+
+  .composer-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+  }
+
+  .composer-input {
+    flex: 1;
+    resize: vertical;
+    min-height: 44px;
+    max-height: 150px;
+  }
+
+  .pane-head-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .mobile-close-btn,
+  .mobile-drawer-backdrop {
+    display: none;
+  }
+
+  @media (max-width: 1120px) {
+    .mobile-bar {
+      display: flex;
+    }
+
+    .mobile-close-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 40px;
+      min-height: 40px;
+    }
+
+    .mobile-drawer-backdrop {
+      display: block;
+      position: fixed;
+      inset: 0;
+      z-index: 55;
+      background: rgba(12, 24, 42, 0.52);
+      border: none;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    .workspace-grid {
+      grid-template-columns: 1fr;
+      height: calc(100dvh - 185px);
+    }
+
+    .conversations-pane,
+    .workbench-pane {
+      display: none;
+    }
+
+    .conversations-pane.mobile-open,
+    .workbench-pane.mobile-open {
+      display: flex;
+      position: fixed;
+      inset: 12px 10px 12px 10px;
+      z-index: 60;
+      box-shadow: var(--shadow-lg);
+      overflow-y: auto;
+    }
+  }
+</style>

@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Circuit Court (HRCP), District Court (DCRCP), and Small Claims procedures differ significantly\u2014District Court civil actions use return-day summonses rather than Circuit Court's 20-day answer deadline, and local judicial circuit rules govern JEFS e-filing and mediation procedures.",
+    "Statutes of limitations are subject to tolling, discovery-rule accrual, and shorter statutory notice or filing windows for claims against state or county entities (e.g., HRS \u00a7 657-13 disability tolling and HRS \u00a7 657-20 fraudulent concealment).",
+    "Time-limited statutory programs such as Act 278's residential nonpayment eviction notice and mandatory mediation requirements (HRS \u00a7 521-68, effective Feb. 5, 2026 through Feb. 4, 2028) are subject to sunset or amendment; verify current codified text at data.capitol.hawaii.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Hawaii enacted the Uniform Public Expression Protection Act (UPEPA) as HRS Chapter 634G in 2022, replacing former narrow Chapter 634F. It broadly protects speech on matters of public concern and provides an automatic stay of discovery, expedited hearing, interlocutory appeal right, and mandatory attorney's fees upon prevailing.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence (51% bar) under HRS \u00a7 663-31: a plaintiff may recover if their negligence is not greater than the aggregate negligence of the defendants (50% or less), with damages reduced in proportion to fault.",
+    "proceduralCode": "Hawaii Rules of Civil Procedure (HRCP); District Court Rules of Civil Procedure (DCRCP)",
+    "standardAnswerDeadline": "20 days after service in Circuit Court (HRCP Rule 12(a)(1)); return day on the second Monday after service in District Court, or at least 5 days in summary possession (DCRCP Rule 12(a))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public-policy exception for terminations violating a clear mandate of public policy (Parnar v. Americana Hotels, Inc., 65 Haw. 370 (1982))",
+      "Implied-contract exception based on employee handbook provisions or employer assurances (Kinoshita v. Canadian Pacific Airlines, Ltd.)",
+      "Statutory anti-discrimination and anti-retaliation protections (HRS Chapter 378; Hawaii Whistleblowers' Protection Act, HRS \u00a7 378-62)"
+    ],
+    "autoRenewalLawSummary": "Under HRS \u00a7 481-9.5, consumer contracts with automatic renewal or continuous service clauses must clearly and conspicuously disclose terms and cancellation procedures, obtain affirmative consent, provide a retainable acknowledgment, offer easy cancellation, and send advance notice 30\u201360 days before the cancellation deadline for terms of 12 months or more; knowing refusal to cancel violates HRS \u00a7 480-2.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Under HRS \u00a7 480-4(d), non-compete and employee non-solicitation clauses are void for employees of a 'technology business' (deriving a majority of gross income from software or IT development). For other workers, restrictive covenants remain enforceable under HRS \u00a7 480-4(c) if reasonable in time, geographic scope, and protected business interest.",
+    "workerClassificationStandard": "abc_test",
+    "workerClassificationSummary": "Hawaii applies a statutory 3-prong ABC test for Unemployment Insurance under HRS \u00a7 383-6 (with a disjunctive Prong B: outside usual course OR outside all places of business, and HAR \u00a7 12-5-2 referencing 20 common-law factors for Prong A). Workers' compensation, TDI, and wage laws apply separate right-of-control or relative-nature-of-the-work tests."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Hawaii",
+    "intermediateAppellate": "Intermediate Court of Appeals",
+    "smallClaimsCitation": "HRS \u00a7 633-27",
+    "smallClaimsLimit": "$5,000 (no dollar cap for residential security deposit disputes)",
+    "trialCourt": "Circuit Courts (general jurisdiction, jury trials) and District Courts (limited civil claims up to $40,000 under HRS \u00a7 604-5, exclusive up to $10,000, summary possession, small claims)"
+  },
+  "federalCircuit": "9th Circuit",
+  "id": "state-hi",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "capitol.hawaii.gov",
+    "data.capitol.hawaii.gov",
+    "courts.state.hi.us"
+  ],
+  "officialResources": [
+    {
+      "label": "Hawaii State Legislature (Hawaii Revised Statutes)",
+      "url": "https://data.capitol.hawaii.gov/hrscurrent/"
+    },
+    {
+      "label": "Hawaii State Judiciary",
+      "url": "https://www.courts.state.hi.us"
+    },
+    {
+      "label": "Hawaii State Bar Association",
+      "url": "https://www.hsba.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific / breach notice laws apply, including HRS Chapter 487N data breach notification and HRS \u00a7 480-2 UDAP enforcement)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under HRS \u00a7 803-42(b)(3)(A): intercepting or recording a wire, oral, or electronic communication is lawful if one party consents and it is not done for a criminal or tortious purpose; covert surveillance in private places is separately restricted under HRS \u00a7 711-1111.",
+    "udapStatute": "Hawaii Unfair and Deceptive Acts or Practices Act (HRS \u00a7 480-2, remedies under \u00a7 480-13) and Uniform Deceptive Trade Practices Act (HRS Chapter 481A)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "10 calendar days' written notice to pay or quit with a concurrent copy sent to a state-funded mediation center; if mediation is scheduled within 10 days, filing is stayed until 20 calendar days from receipt (HRS \u00a7 521-68, as amended by Act 278 effective Feb. 5, 2026)",
+    "habitabilitySummary": "Under HRS \u00a7 521-42, landlords must comply with building and housing codes materially affecting health and safety, make necessary repairs, keep common areas clean and safe, and maintain plumbing, electrical, and supplied facilities in good working order.",
+    "securityDepositCap": "1 month's rent for standard security deposit, plus up to 1 additional month's rent as a pet deposit where pets are permitted (excluding assistance animals) under HRS \u00a7 521-44",
+    "securityDepositReturnDays": "14 calendar days after termination of the rental agreement, with written itemized accounting and receipts or estimates for any deductions (HRS \u00a7 521-44)"
+  },
+  "stateCode": "HI",
+  "stateName": "Hawaii",
+  "statutesOfLimitations": {
+    "citations": [
+      "HRS \u00a7 657-1",
+      "HRS \u00a7 657-7",
+      "HRS \u00a7 490:2-725",
+      "HRS \u00a7 657-20",
+      "HRS \u00a7 388-11(b)"
+    ],
+    "employmentWage": "6 years for private civil wage lawsuits (HRS \u00a7 657-1); 1 year for administrative wage claim assignment to DLIR (HRS \u00a7 388-11(b))",
+    "fraud": "6 years under catch-all personal actions (HRS \u00a7 657-1(4)), typically subject to the discovery rule and HRS \u00a7 657-20 fraudulent concealment tolling",
+    "oralContract": "6 years (HRS \u00a7 657-1(1))",
+    "personalInjury": "2 years (HRS \u00a7 657-7; subject to discovery rule and HRS \u00a7 657-13 tolling)",
+    "propertyDamage": "2 years (HRS \u00a7 657-7)",
+    "writtenContract": "6 years (HRS \u00a7 657-1(1)); 4 years for UCC sale of goods contracts (HRS \u00a7 490:2-725)"
+  }
+}

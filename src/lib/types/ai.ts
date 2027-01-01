@@ -1,10 +1,11 @@
 import type {
-  DispositionTier,
-  MemoryProposal,
-  RedFlagAlert,
-  TriageChart,
-  VitalSigns
-} from './medical';
+  CitationAuditFinding,
+  LegalRiskAlert,
+  MatterWorkbench,
+  ParsedLegalExtract,
+  ProjectUpdateProposal,
+  RiskTier
+} from './legal';
 
 export type ProviderId =
   | 'browser'
@@ -72,9 +73,11 @@ export interface ToolCallRecord {
   name: string;
   arguments: Record<string, unknown>;
   result?: unknown;
-  status: 'running' | 'done' | 'error';
+  status: 'running' | 'done' | 'error' | 'denied';
   error?: string;
   durationMs?: number;
+  isMcp?: boolean;
+  mcpServerName?: string;
 }
 
 export interface SafetyIntercept {
@@ -85,20 +88,7 @@ export interface SafetyIntercept {
   helplines?: Array<{ label: string; detail: string; action?: string }>;
 }
 
-export type AttachmentKind = 'image' | 'pdf' | 'pasted_text' | 'text_file';
-
-export interface ParsedClinicalExtract {
-  detectedVitals: VitalSigns;
-  labFindings: Array<{
-    name: string;
-    value: string;
-    unit?: string;
-    flag?: 'high' | 'low' | 'critical' | 'normal';
-  }>;
-  mentionedMedications: string[];
-  mentionedAllergies: string[];
-  summaryLines: string[];
-}
+export type AttachmentKind = 'image' | 'pdf' | 'docx' | 'pasted_text' | 'text_file';
 
 export interface ChatAttachment {
   id: string;
@@ -106,21 +96,16 @@ export interface ChatAttachment {
   name: string;
   mimeType: string;
   sizeBytes: number;
-  /** Compressed base64 data URL (e.g. data:image/jpeg;base64,...) for images or scanned PDF pages */
   imageDataUrl?: string;
-  /** Additional rendered page images for multi-page scanned PDFs (capped at 3) */
   scannedPageImages?: string[];
-  /** Extracted text content for PDFs, pasted large text, or .txt/.md/.csv files */
   extractedText?: string;
-  /** Page count for PDFs */
+  pages?: Array<{ pageNumber: number; text: string }>;
   pageCount?: number;
-  /** Character count of original text */
   charCount?: number;
-  /** Line count of original text */
   lineCount?: number;
-  /** Structured clinical items automatically parsed client-side */
-  clinicalExtract?: ParsedClinicalExtract;
-  /** True if raw image bytes were trimmed during localStorage compaction */
+  legalExtract?: ParsedLegalExtract;
+  vaultDocumentId?: string;
+  batesRange?: string;
   previewOnly?: boolean;
 }
 
@@ -129,14 +114,15 @@ export interface ChatMessage {
   role: 'user' | 'assistant' | 'system_safety';
   content: string;
   createdAt: string;
-  vitalsSnapshot?: VitalSigns;
   attachments?: ChatAttachment[];
   toolCalls?: ToolCallRecord[];
   trace?: TurnIntrospectionTrace;
   providerLabel?: string;
   modelLabel?: string;
   safetyIntercept?: SafetyIntercept;
-  memoryProposals?: MemoryProposal[];
+  projectUpdateProposals?: ProjectUpdateProposal[];
+  createdArtifactIds?: string[];
+  citationAudit?: CitationAuditFinding[];
   streaming?: boolean;
   aborted?: boolean;
   redactedByWatchdog?: boolean;
@@ -144,14 +130,15 @@ export interface ChatMessage {
 
 export interface ChatSession {
   id: string;
+  projectId: string | null;
+  includeProjectContext: boolean;
   title: string;
   autoTitled: boolean;
   createdAt: string;
   updatedAt: string;
-  includeProfile: boolean;
   messages: ChatMessage[];
-  chart: TriageChart;
-  emergencyAlerts: RedFlagAlert[];
+  workbench: MatterWorkbench;
+  riskAlerts: LegalRiskAlert[];
 }
 
 export interface ToolDefinition {
@@ -233,8 +220,10 @@ export interface TurnIntrospectionTrace {
   compactMode: boolean;
   systemPrompt: string;
   preScreenAlertsCount: number;
+  mcpToolsExposedCount: number;
   loadedSkills: LoadedSkillSnapshot[];
   thinkingSummary: string;
+  citationAudit?: CitationAuditFinding[];
   rounds: AgentRoundTrace[];
   totalDurationMs: number;
   compactedFromStorage?: boolean;
@@ -250,10 +239,10 @@ export interface ProviderStreamCallbacks {
 export interface ProviderTurnResult {
   text: string;
   toolCalls: Array<{ id: string; name: string; arguments: Record<string, unknown> }>;
-  structuredChart?: {
-    dispositionTier?: DispositionTier;
-    possibilities?: string[];
-    returnPrecautions?: string[];
+  structuredWorkbench?: {
+    riskTier?: RiskTier;
+    legalIssues?: string[];
+    nextSteps?: string[];
   };
   rawGeminiSteps?: unknown[];
   rawAnthropicBlocks?: unknown[];

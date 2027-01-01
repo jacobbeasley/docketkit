@@ -1,74 +1,64 @@
-import type { MedicalArticle, MedicalCategory } from '../types/medical';
-import { MEDICAL_ARTICLES } from './index';
+import type { LegalCategory, LegalPlaybook } from '../types/legal';
+import { LEGAL_PLAYBOOKS } from './index';
 
 const STOP_WORDS = new Set([
   'a', 'an', 'the', 'and', 'or', 'but', 'in', 'on', 'at', 'to', 'for', 'of', 'with',
   'by', 'from', 'is', 'am', 'are', 'was', 'were', 'be', 'been', 'have', 'has', 'had',
-  'do', 'does', 'did', 'my', 'me', 'i', 'im', 'ive', 'it', 'its', 'this', 'that',
-  'very', 'really', 'feel', 'feeling', 'getting', 'having', 'like', 'some', 'about'
+  'do', 'does', 'did', 'my', 'me', 'i', 'it', 'its', 'this', 'that', 'can', 'could',
+  'would', 'should', 'how', 'what', 'when', 'where', 'about', 'under', 'into', 'some'
 ]);
 
-const CLINICAL_SYNONYMS: Record<string, string[]> = {
-  'heart attack': ['acute', 'coronary', 'syndrome', 'myocardial', 'infarction', 'chest', 'pressure'],
-  'chest pain': ['acute', 'coronary', 'syndrome', 'pulmonary', 'embolism', 'angina', 'gerd'],
-  'stomach flu': ['gastroenteritis', 'norovirus', 'vomiting', 'diarrhea'],
-  'food poisoning': ['gastroenteritis', 'vomiting', 'diarrhea', 'nausea'],
-  'pink eye': ['conjunctivitis', 'red', 'eye', 'discharge'],
-  'strep': ['pharyngitis', 'streptococcal', 'sore', 'throat', 'tonsillitis', 'centor'],
-  'sore throat': ['pharyngitis', 'strep', 'tonsillitis', 'uri'],
-  'blood clot': ['dvt', 'deep', 'vein', 'thrombosis', 'pulmonary', 'embolism'],
-  'clot in leg': ['deep', 'vein', 'thrombosis', 'dvt', 'calf', 'swelling'],
-  'lung clot': ['pulmonary', 'embolism', 'pe', 'pleuritic', 'dyspnea'],
-  'short of breath': ['dyspnea', 'shortness', 'breath', 'asthma', 'pneumonia', 'embolism'],
-  'cant breathe': ['shortness', 'breath', 'anaphylaxis', 'asthma', 'embolism'],
-  'dizzy': ['vertigo', 'bppv', 'dizziness', 'lightheadedness', 'dehydration', 'stroke'],
-  'room spinning': ['vertigo', 'bppv', 'vestibular'],
-  'shingles': ['herpes', 'zoster', 'dermatome', 'blisters'],
-  'hives': ['urticaria', 'welts', 'angioedema', 'anaphylaxis'],
-  'poison ivy': ['contact', 'dermatitis', 'itchy', 'rash'],
-  'uti': ['urinary', 'tract', 'infection', 'burning', 'urination', 'pyelonephritis'],
-  'pee burns': ['burning', 'urination', 'uti', 'bladder', 'infection'],
-  'twisted ankle': ['ankle', 'sprain', 'ottawa', 'fracture'],
-  'rolled ankle': ['ankle', 'sprain', 'ottawa'],
-  'back pain': ['low', 'back', 'lumbar', 'sciatica', 'cauda', 'equina'],
-  'low blood sugar': ['hypoglycemia', 'diabetic', 'emergencies', 'glucose'],
-  'high blood sugar': ['dka', 'diabetic', 'ketoacidosis', 'hyperglycemia'],
-  'high bp': ['hypertensive', 'crisis', 'hypertension', 'blood', 'pressure'],
-  'racing heart': ['palpitations', 'afib', 'arrhythmia', 'tachycardia'],
-  'throat closing': ['anaphylaxis', 'angioedema', 'airway', 'epipen'],
-  'earache': ['otitis', 'media', 'externa', 'ear', 'infection'],
-  'swimmers ear': ['otitis', 'externa', 'ear', 'canal'],
-  'tylenol': ['acetaminophen', 'otc', 'analgesics', 'safety'],
-  'advil': ['ibuprofen', 'nsaid', 'otc', 'analgesics', 'safety'],
-  'motrin': ['ibuprofen', 'nsaid', 'otc', 'analgesics', 'safety'],
-  'aleve': ['naproxen', 'nsaid', 'otc', 'analgesics', 'safety'],
-  'heartburn': ['gerd', 'acid', 'reflux', 'peptic', 'ulcer'],
-  'gallbladder': ['cholecystitis', 'biliary', 'colic', 'gallstones'],
-  'appendix': ['appendicitis', 'right', 'lower', 'quadrant'],
-  'barking cough': ['croup', 'stridor', 'pediatric', 'laryngotracheobronchitis'],
-  'croup': ['croup', 'stridor', 'barking', 'pediatric'],
-  'rsv': ['rsv', 'bronchiolitis', 'infant', 'wheezing'],
-  'kawasaki': ['kawasaki', 'strawberry', 'tongue', 'misc', 'pediatric'],
-  'preeclampsia': ['preeclampsia', 'postpartum', 'pregnancy', 'hypertension', 'hellp'],
-  'testicle pain': ['testicular', 'torsion', 'scrotal', 'epididymitis'],
-  'ripping chest': ['aortic', 'dissection', 'thoracic', 'tearing'],
-  'temporal arteritis': ['giant', 'cell', 'arteritis', 'gca', 'polymyalgia', 'pmr'],
-  'polymyalgia': ['polymyalgia', 'rheumatica', 'pmr', 'giant', 'cell', 'arteritis'],
-  'guillain barre': ['guillain', 'barre', 'gbs', 'ascending', 'weakness'],
-  'bells palsy': ['bells', 'palsy', 'facial', 'paralysis', 'stroke'],
-  'broken blood vessel eye': ['subconjunctival', 'hemorrhage', 'eye', 'glaucoma'],
-  'glaucoma': ['angle', 'closure', 'glaucoma', 'eye', 'halos'],
-  'carbon monoxide': ['carbon', 'monoxide', 'co', 'poisoning', 'heater'],
-  'serotonin syndrome': ['serotonin', 'syndrome', 'toxicity', 'clonus', 'nms'],
-  'stevens johnson': ['stevens', 'johnson', 'sjs', 'ten', 'blistering', 'drug'],
-  'heat stroke': ['heat', 'stroke', 'exhaustion', 'hypothermia'],
-  'bullseye rash': ['lyme', 'erythema', 'migrans', 'tick'],
-  'tick bite': ['lyme', 'erythema', 'migrans', 'tick'],
-  'gout': ['gout', 'podagra', 'septic', 'arthritis', 'hot', 'joint'],
-  'septic arthritis': ['septic', 'arthritis', 'gout', 'hot', 'swollen', 'joint'],
-  'pancreatitis': ['pancreatitis', 'epigastric', 'back', 'lipase'],
-  'thyroid storm': ['thyroid', 'storm', 'adrenal', 'crisis', 'hyperkalemia'],
-  'high potassium': ['hyperkalemia', 'potassium', 'electrolyte', 'adrenal']
+const LEGAL_SYNONYMS: Record<string, string[]> = {
+  'motion to dismiss': ['frcp', '12', 'twombly', 'iqbal', 'pleadings', 'dismissal'],
+  'sued': ['summons', 'complaint', 'answer', 'pleadings', 'default', 'jurisdiction'],
+  'summons': ['answer', '21', 'pleadings', 'default', 'removal', 'service'],
+  'diversity': ['1332', '75000', 'jurisdiction', 'removal', 'citizenship', 'llc'],
+  'remove to federal': ['removal', '1441', '1446', 'diversity', 'jurisdiction'],
+  'delete emails': ['spoliation', 'ediscovery', 'preservation', 'litigation', 'hold', '37'],
+  'litigation hold': ['spoliation', 'preservation', 'ediscovery', '37'],
+  'summary judgment': ['frcp', '56', 'msj', 'genuine', 'dispute', 'celotex'],
+  'restraining order': ['tro', 'preliminary', 'injunction', '65', 'irreparable'],
+  'breach of contract': ['contract', 'formation', 'material', 'breach', 'cure', 'damages'],
+  'redline': ['indemnification', 'liability', 'cap', 'consequential', 'contract', 'saas'],
+  'unlimited liability': ['indemnification', 'liability', 'cap', 'consequential', 'trap'],
+  'nda': ['confidentiality', 'non-disclosure', 'trade', 'secrets', 'dtsa', 'residuals'],
+  'saas': ['software', 'licensing', 'subscription', 'auto-renewal', 'data', 'ai'],
+  'purchase order': ['ucc', '2-207', 'battle', 'forms', 'goods', 'warranty'],
+  'arbitration': ['faa', 'jams', 'aaa', 'forum', 'selection', 'class', 'waiver'],
+  'hearsay': ['fre', '801', '802', '803', '804', 'business', 'records', 'opposing'],
+  'business records': ['hearsay', '803', '902', 'authentication', 'custodian'],
+  'settlement offer': ['408', 'settlement', 'demand', 'batna', 'release', 'rule', '68'],
+  'expert witness': ['daubert', '702', 'frye', 'reliability', 'report'],
+  'privileged': ['privilege', 'attorney-client', 'work', 'product', '502', 'clawback', 'log'],
+  'fired': ['wrongful', 'termination', 'at-will', 'retaliation', 'severance', 'discrimination'],
+  'harassment': ['discrimination', 'title', 'vii', 'eeoc', 'hostile', 'work'],
+  '1099': ['misclassification', 'independent', 'contractor', 'abc', 'flsa', 'employee'],
+  'overtime': ['flsa', 'exempt', 'wage', 'misclassification', 'labor'],
+  'non compete': ['non-compete', 'restrictive', 'covenant', 'trade', 'secrets', 'dtsa'],
+  'non-compete': ['non-compete', 'restrictive', 'covenant', 'trade', 'secrets', 'dtsa'],
+  'layoff': ['severance', 'owbpa', 'adea', 'release', '45', '21'],
+  'severance': ['owbpa', 'adea', 'release', 'separation', 'nlrb'],
+  'llc': ['entity', 'formation', 'fiduciary', 'corp', 'veil', 'piercing'],
+  'work for hire': ['ip', 'assignment', 'copyright', 'contractor', 'reid'],
+  'fair use': ['copyright', '107', 'warhol', 'transformative', 'dmca'],
+  'dmca': ['copyright', 'takedown', '512', 'fair', 'use'],
+  'trademark': ['lanham', 'confusion', 'brand', 'logo', 'cease', 'desist'],
+  'data breach': ['privacy', 'ccpa', 'cpra', 'notification', 'ransomware', 'security'],
+  'recording call': ['recording', 'consent', 'wiretap', 'privacy', 'all-party'],
+  'landlord': ['lease', 'habitability', 'security', 'deposit', 'eviction', 'tenant'],
+  'eviction': ['unlawful', 'detainer', 'security', 'deposit', 'lease', 'notice'],
+  'security deposit': ['deposit', 'landlord', 'tenant', 'eviction', 'small', 'claims'],
+  'debt collector': ['fdcpa', 'validation', 'zombie', 'debt', 'collection'],
+  'scam': ['udap', 'consumer', 'deceptive', 'fraud', 'warranty', 'ftc'],
+  'slip and fall': ['negligence', 'personal', 'injury', 'comparative', 'fault', 'tort'],
+  'car accident': ['negligence', 'comparative', 'fault', 'contributory', 'damages'],
+  'libel': ['defamation', 'slander', 'anti-slapp', 'actual', 'malice', '230'],
+  'slander': ['defamation', 'libel', 'anti-slapp', 'opinion'],
+  'fraud': ['misrepresentation', '9(b)', 'inducement', 'scienter', 'economic', 'loss'],
+  'police search': ['fourth', 'amendment', 'warrant', 'probable', 'cause', 'riley'],
+  'arrested': ['miranda', 'fifth', 'sixth', 'amendment', 'counsel', 'silence'],
+  'subpoena': ['frcp', '45', 'grand', 'jury', 'quash', 'investigation', 'preservation'],
+  'free speech': ['first', 'amendment', 'due', 'process', 'state', 'action', 'scrutiny']
 };
 
 export function tokenize(text: string): string[] {
@@ -85,7 +75,7 @@ function expandQueryTokens(rawQuery: string): string[] {
   const base = tokenize(lowered);
   const expanded = new Set<string>(base);
 
-  for (const [phrase, syns] of Object.entries(CLINICAL_SYNONYMS)) {
+  for (const [phrase, syns] of Object.entries(LEGAL_SYNONYMS)) {
     if (lowered.includes(phrase)) {
       for (const s of syns) expanded.add(s);
     }
@@ -93,30 +83,26 @@ function expandQueryTokens(rawQuery: string): string[] {
   return Array.from(expanded);
 }
 
-interface IndexedDoc {
-  article: MedicalArticle;
+interface IndexedPlaybook {
+  playbook: LegalPlaybook;
   titleTokens: Set<string>;
   aliasTokens: Set<string>;
-  symptomTokens: Set<string>;
   allTokenFreq: Map<string, number>;
   docLen: number;
 }
 
-const INDEXED_DOCS: IndexedDoc[] = MEDICAL_ARTICLES.map((article) => {
-  const titleTokens = new Set(tokenize(article.title));
-  const aliasTokens = new Set(tokenize(article.aliases.join(' ')));
-  const symptomTokens = new Set(
-    tokenize([...article.primarySymptoms, ...article.associatedSymptoms].join(' '))
-  );
+const INDEXED_PLAYBOOKS: IndexedPlaybook[] = LEGAL_PLAYBOOKS.map((playbook) => {
+  const titleTokens = new Set(tokenize(playbook.title));
+  const aliasTokens = new Set(tokenize(playbook.aliases.join(' ')));
   const fullText = [
-    article.title,
-    article.title,
-    ...article.aliases,
-    ...article.primarySymptoms,
-    ...article.associatedSymptoms,
-    article.summary,
-    ...article.redFlags,
-    ...article.clinicalPearls
+    playbook.title,
+    playbook.title,
+    ...playbook.aliases,
+    playbook.summary,
+    ...playbook.elementsOrTest,
+    ...playbook.keyAuthorities,
+    ...playbook.criticalDeadlinesAndTraps,
+    ...playbook.practiceNotes
   ].join(' ');
   const tokens = tokenize(fullText);
   const freq = new Map<string, number>();
@@ -124,86 +110,74 @@ const INDEXED_DOCS: IndexedDoc[] = MEDICAL_ARTICLES.map((article) => {
     freq.set(t, (freq.get(t) ?? 0) + 1);
   }
   return {
-    article,
+    playbook,
     titleTokens,
     aliasTokens,
-    symptomTokens,
     allTokenFreq: freq,
     docLen: tokens.length || 1
   };
 });
 
 const AVG_DOC_LEN =
-  INDEXED_DOCS.reduce((sum, d) => sum + d.docLen, 0) / Math.max(INDEXED_DOCS.length, 1);
+  INDEXED_PLAYBOOKS.reduce((sum, d) => sum + d.docLen, 0) / Math.max(INDEXED_PLAYBOOKS.length, 1);
 
 const DOC_FREQ = new Map<string, number>();
-for (const doc of INDEXED_DOCS) {
+for (const doc of INDEXED_PLAYBOOKS) {
   for (const tok of doc.allTokenFreq.keys()) {
     DOC_FREQ.set(tok, (DOC_FREQ.get(tok) ?? 0) + 1);
   }
 }
 
-export interface KBSearchMatch {
-  article: MedicalArticle;
+export interface LegalKBSearchMatch {
+  playbook: LegalPlaybook;
   score: number;
 }
 
-export function searchMedicalKB(
+export function searchLegalKB(
   query: string,
   options?: {
-    category?: MedicalCategory;
-    symptoms?: string[];
+    category?: LegalCategory;
+    keywords?: string[];
     limit?: number;
   }
-): KBSearchMatch[] {
-  const limit = options?.limit ?? 8;
-  const combinedQuery = [query, ...(options?.symptoms ?? [])].join(' ').trim();
+): LegalKBSearchMatch[] {
+  const limit = options?.limit ?? 6;
+  const combinedQuery = [query, ...(options?.keywords ?? [])].join(' ').trim();
   const lowered = combinedQuery.toLowerCase();
 
-  let candidates = INDEXED_DOCS;
+  let candidates = INDEXED_PLAYBOOKS;
   if (options?.category) {
-    candidates = candidates.filter((d) => d.article.category === options.category);
+    candidates = candidates.filter((d) => d.playbook.category === options.category);
   }
-
   if (!combinedQuery) {
-    return candidates.slice(0, limit).map((d) => ({ article: d.article, score: 1 }));
+    return candidates.slice(0, limit).map((d) => ({ playbook: d.playbook, score: 1 }));
   }
 
   const queryTokens = expandQueryTokens(combinedQuery);
-  const N = INDEXED_DOCS.length;
+  const N = INDEXED_PLAYBOOKS.length;
   const k1 = 1.5;
   const b = 0.75;
 
-  const results: KBSearchMatch[] = [];
-
+  const results: LegalKBSearchMatch[] = [];
   for (const doc of candidates) {
     let score = 0;
 
-    // Exact phrase boosts in title & aliases
-    const titleLow = doc.article.title.toLowerCase();
+    const titleLow = doc.playbook.title.toLowerCase();
     if (lowered && titleLow.includes(lowered)) score += 16;
-    for (const alias of doc.article.aliases) {
+    for (const alias of doc.playbook.aliases) {
       const al = alias.toLowerCase();
-      if (lowered.includes(al) || al.includes(lowered)) {
-        score += 14;
-      }
+      if (lowered.includes(al) || al.includes(lowered)) score += 14;
     }
 
-    // BM25 + field boosts
     for (const tok of queryTokens) {
       const tf = doc.allTokenFreq.get(tok) ?? 0;
       if (tf > 0) {
         const df = DOC_FREQ.get(tok) ?? 0;
         const idf = Math.log(1 + (N - df + 0.5) / (df + 0.5));
-        const bm25 = idf * ((tf * (k1 + 1)) / (tf + k1 * (1 - b + (b * doc.docLen) / AVG_DOC_LEN)));
-        score += bm25;
+        score += idf * ((tf * (k1 + 1)) / (tf + k1 * (1 - b + (b * doc.docLen) / AVG_DOC_LEN)));
       }
-
       if (doc.titleTokens.has(tok)) score += 4.5;
       if (doc.aliasTokens.has(tok)) score += 4.0;
-      if (doc.symptomTokens.has(tok)) score += 2.5;
-
-      // Substring prefix boost for partial search typing in Wiki
       if (tok.length >= 3) {
         for (const t of doc.titleTokens) {
           if (t.startsWith(tok) && t !== tok) {
@@ -211,167 +185,14 @@ export function searchMedicalKB(
             break;
           }
         }
-        for (const a of doc.aliasTokens) {
-          if (a.startsWith(tok) && a !== tok) {
-            score += 1.5;
-            break;
-          }
-        }
       }
     }
 
     if (score > 0.25) {
-      results.push({ article: doc.article, score: Number(score.toFixed(2)) });
+      results.push({ playbook: doc.playbook, score: Number(score.toFixed(2)) });
     }
   }
 
-  results.sort((a, b) => b.score - a.score || a.article.defaultMaxTier - b.article.defaultMaxTier);
+  results.sort((a, b) => b.score - a.score || a.playbook.defaultMaxTier - b.playbook.defaultMaxTier);
   return results.slice(0, limit);
-}
-
-export interface DifferentialAnalysis {
-  mustNotMiss: Array<{
-    articleId: string;
-    title: string;
-    matchedSymptoms: string[];
-    acuityRange: string;
-    keyRedFlag: string;
-  }>;
-  likelyPatterns: Array<{
-    articleId: string;
-    title: string;
-    matchedSymptoms: string[];
-    acuityRange: string;
-    summary: string;
-  }>;
-  suggestedNextQuestions: string[];
-}
-
-const GENERIC_SYMPTOM_TOKENS = new Set([
-  'pain', 'ache', 'mild', 'severe', 'acute', 'sudden', 'new', 'high', 'low',
-  'area', 'side', 'sided', 'one', 'two', 'worse', 'better', 'chronic'
-]);
-
-export function analyzeSymptomDifferential(
-  symptoms: string[],
-  pertinentNegatives: string[] = [],
-  ageGroup?: 'infant' | 'child' | 'adult' | 'older_adult'
-): DifferentialAnalysis {
-  const rawSymptomsLow = symptoms.map((s) => s.toLowerCase().trim()).filter(Boolean);
-  const posTokens = new Set(tokenize(symptoms.join(' ')));
-  const negTokens = new Set(tokenize(pertinentNegatives.join(' ')));
-
-  const scored: Array<{
-    article: MedicalArticle;
-    score: number;
-    matchedSymptoms: string[];
-  }> = [];
-
-  const matchSymptomPhrase = (phrase: string): { matched: boolean; weight: number } => {
-    const low = phrase.toLowerCase();
-    for (const userSym of rawSymptomsLow) {
-      if (userSym === low || userSym.includes(low) || low.includes(userSym)) {
-        return { matched: true, weight: 10 };
-      }
-    }
-    const stoks = tokenize(phrase);
-    const negOverlap = stoks.filter((t) => negTokens.has(t));
-    if (negOverlap.length > 0) return { matched: false, weight: -2 };
-
-    const specificOverlap = stoks.filter((t) => posTokens.has(t) && !GENERIC_SYMPTOM_TOKENS.has(t));
-    const allOverlap = stoks.filter((t) => posTokens.has(t));
-    if (specificOverlap.length > 0 && allOverlap.length / Math.max(stoks.length, 1) >= 0.5) {
-      return { matched: true, weight: 3 + specificOverlap.length * 2 };
-    }
-    return { matched: false, weight: 0 };
-  };
-
-  for (const article of MEDICAL_ARTICLES) {
-    if (article.id === 'otc-analgesics-safety') continue;
-
-    const matched: string[] = [];
-    let score = 0;
-
-    for (const sym of article.primarySymptoms) {
-      const m = matchSymptomPhrase(sym);
-      if (m.matched) {
-        matched.push(sym);
-        score += m.weight + 2;
-      } else {
-        score += m.weight;
-      }
-    }
-
-    for (const sym of article.associatedSymptoms) {
-      const m = matchSymptomPhrase(sym);
-      if (m.matched) {
-        if (!matched.includes(sym)) matched.push(sym);
-        score += m.weight;
-      } else {
-        score += m.weight * 0.5;
-      }
-    }
-
-    // Exact alias match bonus
-    for (const alias of article.aliases) {
-      const al = alias.toLowerCase();
-      if (rawSymptomsLow.some((u) => u.includes(al) || al.includes(u))) {
-        score += 6;
-      }
-    }
-
-    if (ageGroup === 'infant' && article.id === 'fever-evaluation' && posTokens.has('fever')) {
-      score += 5;
-    }
-    if (ageGroup === 'older_adult' && (article.id === 'sepsis' || article.id === 'acute-coronary-syndrome' || article.id === 'stroke-tia') && score > 0) {
-      score += 2;
-    }
-
-    if (score >= 4 && matched.length > 0) {
-      scored.push({ article, score, matchedSymptoms: matched.slice(0, 5) });
-    }
-  }
-
-  scored.sort((a, b) => b.score - a.score);
-
-  const mustNotMiss = scored
-    .filter((s) => s.article.defaultMaxTier <= 2 || s.article.category === 'emergency')
-    .slice(0, 3)
-    .map((s) => ({
-      articleId: s.article.id,
-      title: s.article.title,
-      matchedSymptoms: s.matchedSymptoms,
-      acuityRange: s.article.acuityRange,
-      keyRedFlag: s.article.redFlags[0] ?? ''
-    }));
-
-  const mustIds = new Set(mustNotMiss.map((m) => m.articleId));
-  const likelyPatterns = scored
-    .filter((s) => !mustIds.has(s.article.id))
-    .slice(0, 4)
-    .map((s) => ({
-      articleId: s.article.id,
-      title: s.article.title,
-      matchedSymptoms: s.matchedSymptoms,
-      acuityRange: s.article.acuityRange,
-      summary: s.article.summary
-    }));
-
-  const questions: string[] = [];
-  for (const item of [...mustNotMiss.slice(0, 2), ...likelyPatterns.slice(0, 2)]) {
-    const art = MEDICAL_ARTICLES.find((a) => a.id === item.articleId);
-    if (art) {
-      for (const q of art.historyQuestions.slice(0, 2)) {
-        if (!questions.includes(q) && questions.length < 5) {
-          questions.push(q);
-        }
-      }
-    }
-  }
-
-  return {
-    mustNotMiss,
-    likelyPatterns,
-    suggestedNextQuestions: questions
-  };
 }

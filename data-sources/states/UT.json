@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local district, justice, and municipal court rules and standing orders vary across Utah's eight judicial districts and may impose supplemental filing or scheduling requirements.",
+    "Statutory limitations, tolling doctrines (e.g., discovery rule, minority, or governmental notice-of-claim requirements), and specialized statutory remedies can materially alter deadlines.",
+    "Verify the current codified text on le.utah.gov and Utah Judicial Council rules on utcourts.gov, as 2025-2026 amendments (such as HB 270 healthcare non-compete bans and UCPA correction rights) have phased effective dates."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Utah enacted the Uniform Public Expression Protection Act (UPEPA), Utah Code \u00a7 78B-25-101 et seq. (effective May 3, 2023, replacing former \u00a7 78B-6-1401), authorizing a special motion for expedited relief within 60 days of service, an automatic discovery stay, and mandatory attorney's fees and costs to a prevailing movant.",
+    "comparativeFaultRule": "modified_50",
+    "comparativeFaultSummary": "Modified comparative fault with a 50% bar (Utah Code \u00a7 78B-5-818): a claimant may recover proportionally reduced damages if their fault is less than the combined fault of all defendants and allocated nonparties/immune persons (49% or less), but recovery is barred at 50% or more fault.",
+    "proceduralCode": "Utah Rules of Civil Procedure (URCP); Utah Rules of Small Claims Procedure (URSCP)",
+    "standardAnswerDeadline": "21 days after service within Utah; 30 days after service outside Utah (URCP Rule 12(a)(1)); 14 days after notice of court action denying or postponing a Rule 12 motion"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception (retaliation for refusing illegal acts or exercising statutory rights)",
+      "Implied-in-fact contract (handbooks, policies, or oral assurances)",
+      "Covenant of good faith and fair dealing (narrowly applied)"
+    ],
+    "autoRenewalLawSummary": "Under the Utah Automatic Renewal Contracts Act (Utah Code \u00a7 13-70-101 et seq., effective Jan 1, 2025), contracts auto-renewing for a subsequent paid term longer than 45 days require clear and conspicuous notice 30 to 60 days before renewal detailing the renewal date, total cost, and cancellation options; non-compliant auto-renewal provisions are void.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Under the Post-Employment Restrictions Act (Utah Code \u00a7 34-51-101 et seq.), post-employment non-competes entered on or after May 10, 2016 cannot exceed 1 year (\u00a7 34-51-201), and overbroad durations are void (no blue-penciling). Effective May 6, 2026 (HB 270, \u00a7 34-51-201(1)(b)), new healthcare worker non-competes are prospectively banned; broadcasting limits also apply, and employers enforcing void restrictions owe actual damages, costs, and attorney's fees (\u00a7 34-51-301).",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "For unemployment insurance under the Utah Employment Security Act (Utah Code \u00a7 35A-4-204(3)), Utah applies a two-prong test (free from control/direction and customarily engaged in an independently established trade or business, omitting the third 'usual course of business' prong). Workers' compensation (\u00a7 34A-2-103) and general common-law or wage contexts apply right-to-control and economic realities standards."
+  },
+  "courtSystem": {
+    "highestCourt": "Utah Supreme Court",
+    "intermediateAppellate": "Utah Court of Appeals",
+    "smallClaimsCitation": "Utah Code \u00a7 78A-8-102",
+    "smallClaimsLimit": "$20,000 (Jan 1, 2025 - Dec 31, 2029; increases to $25,000 on Jan 1, 2030; includes attorney fees, excludes court costs and interest)",
+    "trialCourt": "District Court (general jurisdiction across 8 judicial districts); Justice Court (limited jurisdiction: Class B/C misdemeanors, infractions, small claims); Juvenile Court"
+  },
+  "federalCircuit": "10th Circuit",
+  "id": "state-ut",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "le.utah.gov",
+    "utcourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Utah State Legislature & Utah Code",
+      "url": "https://le.utah.gov/xcode/code.html"
+    },
+    {
+      "label": "Utah State Courts",
+      "url": "https://www.utcourts.gov"
+    },
+    {
+      "label": "Utah State Bar Public Resources",
+      "url": "https://www.utahbar.org/public-resources/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Utah Consumer Privacy Act (UCPA), Utah Code \u00a7 13-61-101 et seq. (effective Dec 31, 2023; amended by 2025 HB 418 adding a consumer right to correct personal data effective July 1, 2026); enforced exclusively by the Utah Attorney General (no private right of action).",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "Utah is a one-party consent state under the Interception of Communications Act (Utah Code \u00a7\u00a7 77-23a-3, 77-23a-4): a party to a wire, electronic, or oral communication (or someone with prior consent of at least one party) may lawfully record it, unless done for a criminal or tortious purpose.",
+    "udapStatute": "Utah Consumer Sales Practices Act (UCSPA), Utah Code \u00a7 13-11-1 et seq."
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "3-Day Notice to Pay or Vacate for nonpayment of rent (Utah Code \u00a7 78B-6-802(1)(c)); 3-Day Notice to Comply or Vacate for lease violations; 15-day notice before end of period for month-to-month termination without cause. Self-help evictions are prohibited.",
+    "habitabilitySummary": "Under the Utah Fit Premises Act (Utah Code Title 57, Chapter 22), landlords must maintain residential rental units in fit, habitable condition\u2014including safe structural and weatherproof conditions and working electrical, plumbing, heating, and hot/cold running water systems\u2014and remediate deficiencies after proper written tenant notice.",
+    "securityDepositCap": "No statutory dollar cap; non-refundable fees or deposits must be explicitly disclosed in writing at collection or they are presumed refundable (Utah Code \u00a7 57-17-2)",
+    "securityDepositReturnDays": "30 days after tenant vacates and returns possession, with a written itemized statement of deductions; if missed, tenant may serve notice giving 5 business days to comply or sue for the deposit plus a $100 statutory penalty and costs (Utah Code \u00a7 57-17-3)"
+  },
+  "stateCode": "UT",
+  "stateName": "Utah",
+  "statutesOfLimitations": {
+    "citations": [
+      "Utah Code \u00a7 78B-2-309",
+      "Utah Code \u00a7 78B-2-307",
+      "Utah Code \u00a7 78B-2-305",
+      "Utah Code \u00a7 34-28-9",
+      "Utah Code \u00a7 78B-3-404"
+    ],
+    "employmentWage": "1 year for administrative wage claims with the Utah Labor Commission (Utah Code \u00a7 34-28-9(1)(e), claims up to $10,000); 3 years for statutory civil wage suits (\u00a7 78B-2-305) or 4 years for unwritten contract wage claims (\u00a7 78B-2-307)",
+    "fraud": "3 years from discovery of facts constituting the fraud or mistake (Utah Code \u00a7 78B-2-305(1)(a)(iii), (d))",
+    "oralContract": "4 years (Utah Code \u00a7 78B-2-307(1)(a))",
+    "personalInjury": "4 years generally (Utah Code \u00a7 78B-2-307); shorter limits apply to specialized claims (e.g., 2 years from discovery for medical malpractice under \u00a7 78B-3-404; 1-year notice of claim for governmental entities)",
+    "propertyDamage": "3 years for general real or personal property damage (Utah Code \u00a7 78B-2-305(1)(a)); 4 years for property damage arising from a motor vehicle accident (\u00a7 78B-2-307(3))",
+    "writtenContract": "6 years (Utah Code \u00a7 78B-2-309(1)(b))"
+  }
+}

@@ -1,25 +1,30 @@
 :root,
 [data-theme='light'] {
-  --bg-page: #f5f7f8;
+  --bg-page: #f7f6f3;
   --bg-surface: #ffffff;
-  --bg-subtle: #eef3f5;
+  --bg-subtle: #efede8;
   --bg-elevated: #ffffff;
-  --bg-overlay: rgba(15, 23, 42, 0.56);
+  --bg-overlay: rgba(15, 23, 42, 0.58);
 
-  --text-primary: #0f172a;
+  --text-primary: #111827;
   --text-secondary: #334155;
-  --text-muted: #526277;
+  --text-muted: #566376;
 
-  --border-subtle: #d8e2e7;
-  --border-strong: #94a9b6;
+  --border-subtle: #dcd8ce;
+  --border-strong: #9ca5b4;
 
-  --brand: #0b6b6b;
-  --brand-hover: #085555;
+  /* Deep Judicial Navy & Burnished Brass Accent (WCAG AA compliant) */
+  --brand: #1b365d;
+  --brand-hover: #132847;
   --brand-text: #ffffff;
-  --brand-soft: #e4f3f3;
-  --brand-border: #8ec9c9;
+  --brand-soft: #e9eff7;
+  --brand-border: #9ab2d4;
 
-  /* Telehealth 5-Tier Disposition Colors (WCAG AA compliant) */
+  --accent-gold: #8c6d1f;
+  --accent-gold-bg: #fdf8e8;
+  --accent-gold-border: #d9be6c;
+
+  /* 5-Tier Legal Risk & Urgency Colors (WCAG AA compliant) */
   --tier1-bg: #fef2f2;
   --tier1-border: #dc2626;
   --tier1-text: #991b1b;
@@ -45,7 +50,7 @@
   --tier5-text: #065f46;
   --tier5-solid: #047857;
 
-  --focus-ring: #0b6b6b;
+  --focus-ring: #1b365d;
   --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
   --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
   --shadow-lg: 0 18px 48px rgba(15, 23, 42, 0.22);
@@ -64,24 +69,28 @@
 }
 
 [data-theme='dark'] {
-  --bg-page: #0c1218;
-  --bg-surface: #131c24;
-  --bg-subtle: #1a2631;
-  --bg-elevated: #17222c;
-  --bg-overlay: rgba(4, 8, 13, 0.76);
+  --bg-page: #0d131c;
+  --bg-surface: #141c28;
+  --bg-subtle: #1c2738;
+  --bg-elevated: #182231;
+  --bg-overlay: rgba(4, 8, 13, 0.78);
 
-  --text-primary: #eef4f8;
-  --text-secondary: #cbd6e2;
-  --text-muted: #93a7ba;
+  --text-primary: #eef3f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
 
-  --border-subtle: #263645;
-  --border-strong: #435a6e;
+  --border-subtle: #28364a;
+  --border-strong: #465b76;
 
-  --brand: #2eb8af;
-  --brand-hover: #47ccc3;
-  --brand-text: #062120;
-  --brand-soft: rgba(46, 184, 175, 0.14);
-  --brand-border: rgba(46, 184, 175, 0.45);
+  --brand: #6ea8fe;
+  --brand-hover: #90beff;
+  --brand-text: #091628;
+  --brand-soft: rgba(110, 168, 254, 0.14);
+  --brand-border: rgba(110, 168, 254, 0.45);
+
+  --accent-gold: #e0b956;
+  --accent-gold-bg: rgba(224, 185, 86, 0.14);
+  --accent-gold-border: rgba(224, 185, 86, 0.42);
 
   --tier1-bg: rgba(239, 68, 68, 0.16);
   --tier1-border: #f87171;
@@ -108,10 +117,10 @@
   --tier5-text: #a7f3d0;
   --tier5-solid: #10b981;
 
-  --focus-ring: #5eead4;
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42);
-  --shadow-lg: 0 20px 56px rgba(0, 0, 0, 0.6);
+  --focus-ring: #90beff;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.36);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.44);
+  --shadow-lg: 0 20px 56px rgba(0, 0, 0, 0.62);
 
   color-scheme: dark;
 }

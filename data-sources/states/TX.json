@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "Texas procedure varies significantly across District Courts, County Courts at Law, the Texas Business Court, and Justice Courts (including local rules and differing answer deadlines), and eviction notice and appeal rules under SB 38 took effect January 1, 2026.",
+    "Limitations periods and filing deadlines are subject to statutory tolling, the discovery rule, contractual shortening (e.g., UCC sales of goods), and shorter administrative or governmental claim notice windows (such as the Texas Tort Claims Act).",
+    "Always verify current codified text on statutes.capitol.texas.gov and Texas Rules of Civil Procedure updates on txcourts.gov, as legislative amendments and court rule revisions may alter thresholds or procedures."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "The Texas Citizens Participation Act (TCPA, Tex. Civ. Prac. & Rem. Code Ch. 27) provides an expedited motion to dismiss within 60 days of service, an automatic discovery stay, and mandatory attorney's fees for actions based on or in response to free speech, petition, or association rights; 2019 amendments (HB 2730) narrowed triggers and expanded commercial and contract exemptions.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Texas applies proportionate responsibility with a 51% bar: a claimant may not recover damages if their percentage of responsibility is greater than 50%; if 50% or less, recovery is reduced by their fault percentage (Tex. Civ. Prac. & Rem. Code \u00a7\u00a7 33.001, 33.012).",
+    "proceduralCode": "Texas Rules of Civil Procedure (Tex. R. Civ. P.) and Texas Civil Practice and Remedies Code (Tex. Civ. Prac. & Rem. Code)",
+    "standardAnswerDeadline": "10:00 a.m. on the Monday next after the expiration of 20 days after service in District and County Courts (Tex. R. Civ. P. 99(b)); 14 days after service in Justice Court (Tex. R. Civ. P. 502.5(d))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy refusal-to-commit-criminal-act exception (Sabine Pilot Service, Inc. v. Hauck, 687 S.W.2d 733)",
+      "Statutory anti-discrimination and retaliation protections (Tex. Lab. Code Ch. 21)",
+      "Workers' compensation retaliation prohibition (Tex. Lab. Code \u00a7 451.001)",
+      "Express written employment contracts and statutory protections (e.g., jury duty, military service, public whistleblower)"
+    ],
+    "autoRenewalLawSummary": "No general standalone state automatic renewal statute (2025 bills SB 838, HB 2859, and HB 509 did not pass); deceptive or hidden recurring billing is enforced under the Texas Deceptive Trade Practices-Consumer Protection Act (Tex. Bus. & Com. Code \u00a7 17.46) and federal ROSCA, alongside sector-specific rules (e.g., health spas and residential leases).",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "Enforceable if ancillary to an otherwise enforceable agreement and reasonable in time, geographic area, and scope of activity, with courts required to reform overbroad covenants rather than void them for injunctive relief (Tex. Bus. & Com. Code \u00a7\u00a7 15.50\u201315.51). Effective Sept. 1, 2025 (SB 1318), covenants entered into or renewed for physicians, dentists, nurses, and physician assistants are capped at 1 year, a 5-mile radius, and a buyout no greater than total annual salary/wages, and are void if discharged without good cause (Tex. Bus. & Com. Code \u00a7\u00a7 15.50(b), 15.501).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Texas presumes service for pay is employment unless proven free from control or direction under contract and in fact (Tex. Lab. Code \u00a7 201.041); the Texas Workforce Commission (TWC) applies a 20-factor common-law direction-and-control test for unemployment and Payday Law claims, while federal FLSA claims use the economic realities test."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Texas (civil and juvenile) and Texas Court of Criminal Appeals (criminal)",
+    "intermediateAppellate": "14 regional Courts of Appeals plus the statewide 15th Court of Appeals (Business Court, state-agency, and constitutional appeals)",
+    "smallClaimsCitation": "Tex. Gov't Code \u00a7 27.031(a)(1); Tex. R. Civ. P. 500.3",
+    "smallClaimsLimit": "$20,000 (exclusive of statutory interest and court costs, inclusive of attorney's fees)",
+    "trialCourt": "District Courts (general jurisdiction), Texas Business Court (specialized commercial disputes), County Courts / County Courts at Law, and Justice Courts / Municipal Courts (limited jurisdiction)"
+  },
+  "federalCircuit": "5th Circuit",
+  "id": "state-tx",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "statutes.capitol.texas.gov",
+    "capitol.texas.gov",
+    "txcourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Texas Constitution and Statutes (Texas Legislature)",
+      "url": "https://statutes.capitol.texas.gov/"
+    },
+    {
+      "label": "Texas Judicial Branch (State Courts)",
+      "url": "https://www.txcourts.gov/"
+    },
+    {
+      "label": "TexasLawHelp.org (Free Legal Aid Portal)",
+      "url": "https://texaslawhelp.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Texas Data Privacy and Security Act (TDPSA), Tex. Bus. & Com. Code Ch. 541 (effective July 1, 2024; universal opt-out / authorized agent provisions effective January 1, 2025)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "Texas is a one-party consent state: intercepting or recording an oral, wire, or electronic communication is lawful if at least one party to the communication consents and it is not done for a criminal or tortious purpose (Tex. Penal Code \u00a7 16.02). Unlawful interception carries criminal penalties and civil statutory damages of $10,000 per occurrence (Tex. Civ. Prac. & Rem. Code \u00a7\u00a7 123.002, 123.004).",
+    "udapStatute": "Texas Deceptive Trade Practices-Consumer Protection Act (DTPA), Tex. Bus. & Com. Code \u00a7\u00a7 17.41\u201317.63"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "At least 3 days' written notice to vacate before filing a forcible detainer suit unless the written lease specifies otherwise (Tex. Prop. Code \u00a7 24.005). Under SB 38 (effective Jan. 1, 2026), first-time delinquent tenants require a notice to pay rent or vacate, and permissible delivery is restricted to mail, hand delivery to a tenant age 16+, conspicuous inside placement, or agreed electronic notice.",
+    "habitabilitySummary": "No general common-law implied warranty of habitability for residential repairs; replaced by a statutory duty requiring landlords to make a diligent effort to repair conditions materially affecting an ordinary tenant's physical health or safety after notice, provided the tenant is current on rent (Tex. Prop. Code \u00a7\u00a7 92.052, 92.056).",
+    "securityDepositCap": "No statutory maximum cap on residential security deposits (Tex. Prop. Code Ch. 92, Subch. C)",
+    "securityDepositReturnDays": "30 days after tenant surrenders the premises and provides a written forwarding address, with an itemized written accounting of any deductions; bad-faith retention triggers liability for $100 plus 3x the wrongfully withheld amount and attorney's fees (Tex. Prop. Code \u00a7\u00a7 92.103, 92.107, 92.109)"
+  },
+  "stateCode": "TX",
+  "stateName": "Texas",
+  "statutesOfLimitations": {
+    "citations": [
+      "Tex. Civ. Prac. & Rem. Code \u00a7 16.003",
+      "Tex. Civ. Prac. & Rem. Code \u00a7 16.004",
+      "Tex. Civ. Prac. & Rem. Code \u00a7 16.051",
+      "Tex. Bus. & Com. Code \u00a7 2.725",
+      "Tex. Lab. Code \u00a7 61.051"
+    ],
+    "employmentWage": "180 days to file an administrative Texas Payday Law claim with TWC (jurisdictional, Tex. Lab. Code \u00a7 61.051(c)); 4 years for contract-based wage suits (Tex. Civ. Prac. & Rem. Code \u00a7 16.004); 2\u20133 years under federal FLSA",
+    "fraud": "4 years from accrual, generally subject to the discovery rule until fraud was or should have been discovered (Tex. Civ. Prac. & Rem. Code \u00a7 16.004(a)(4))",
+    "oralContract": "4 years from breach (Tex. Civ. Prac. & Rem. Code \u00a7 16.004(a)(1), \u00a7 16.051); Texas applies the same 4-year period to oral and written contracts",
+    "personalInjury": "2 years from accrual (Tex. Civ. Prac. & Rem. Code \u00a7 16.003(a)); health care liability claims are subject to a 2-year limit and 10-year statute of repose (Tex. Civ. Prac. & Rem. Code \u00a7 74.251)",
+    "propertyDamage": "2 years from accrual (Tex. Civ. Prac. & Rem. Code \u00a7 16.003(a))",
+    "writtenContract": "4 years from breach (Tex. Civ. Prac. & Rem. Code \u00a7 16.004(a)(1), \u00a7 16.051); 4 years for sale of goods under UCC, contractually reducible to not less than 1 year (Tex. Bus. & Com. Code \u00a7 2.725)"
+  }
+}

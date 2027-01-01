@@ -1,96 +1,41 @@
-import type { MedicalArticle, MedicalCategory } from '../types/medical';
-import { emergencyArticles } from './articles/emergency';
-import { cardiopulmonaryArticles } from './articles/cardiopulmonary';
-import { gastroRenalArticles } from './articles/gastroRenal';
-import { neuroHeentArticles } from './articles/neuroHeent';
-import { mskDermArticles } from './articles/mskDerm';
-import { pediatricObArticles } from './articles/pediatricOb';
-import { toxSpecialtyArticles } from './articles/toxSpecialty';
-import { systemicAndCareArticles } from './articles/systemicAndCare';
+import type { LegalCategory, LegalPlaybook } from '../types/legal';
+import { CIVIL_LITIGATION_PLAYBOOKS } from './articles/civilLitigation';
+import { CONTRACTS_COMMERCIAL_PLAYBOOKS } from './articles/contractsCommercial';
+import { CORPORATE_IP_PLAYBOOKS } from './articles/corporateIp';
+import { CRIMINAL_CONSTITUTIONAL_PLAYBOOKS } from './articles/criminalConstitutional';
+import { EMPLOYMENT_LABOR_PLAYBOOKS } from './articles/employmentLabor';
+import { EVIDENCE_PROCEDURE_PLAYBOOKS } from './articles/evidenceProcedure';
+import { REAL_ESTATE_CONSUMER_PLAYBOOKS } from './articles/realEstateConsumer';
+import { TORTS_LIABILITY_PLAYBOOKS } from './articles/tortsLiability';
 
-export const MEDICAL_ARTICLES: MedicalArticle[] = [
-  ...emergencyArticles,
-  ...cardiopulmonaryArticles,
-  ...gastroRenalArticles,
-  ...neuroHeentArticles,
-  ...mskDermArticles,
-  ...pediatricObArticles,
-  ...toxSpecialtyArticles,
-  ...systemicAndCareArticles
-];
-
-export const ARTICLE_MAP: Map<string, MedicalArticle> = new Map(
-  MEDICAL_ARTICLES.map((article) => [article.id, article])
-);
-
-export const CATEGORY_META: Record<
-  MedicalCategory,
-  { label: string; shortLabel: string; description: string }
-> = {
-  emergency: {
-    label: 'Emergency & Life-Threat Red Flags',
-    shortLabel: 'Emergency',
-    description: 'Immediate 911 / Emergency Department presentations requiring rapid recognition.'
-  },
-  cardiopulmonary: {
-    label: 'Cardiopulmonary & Respiratory',
-    shortLabel: 'Heart & Lungs',
-    description: 'Breathing, cough, chest, blood pressure, rhythm, and blood clot conditions.'
-  },
-  gastro_renal: {
-    label: 'Gastrointestinal & Urinary',
-    shortLabel: 'GI & Urinary',
-    description: 'Abdominal pain, nausea/vomiting, reflux, biliary, kidney stones, and UTIs.'
-  },
-  neuro_heent: {
-    label: 'Neurological & HEENT',
-    shortLabel: 'Head, ENT & Eyes',
-    description: 'Headaches, dizziness/vertigo, ears, sore throat, sinuses, and red-eye safety.'
-  },
-  msk_derm: {
-    label: 'Musculoskeletal & Skin',
-    shortLabel: 'Bones & Skin',
-    description: 'Back pain red flags, joint sprains, skin infections, rashes, shingles, and wounds.'
-  },
-  pediatric_ob: {
-    label: 'Pediatrics, OB/GYN & Urology',
-    shortLabel: 'Peds, OB & GU',
-    description: 'Childhood airway/fever/rashes, pregnancy & postpartum preeclampsia, and acute scrotal/pelvic triage.'
-  },
-  tox_specialty: {
-    label: 'Toxicology, Vascular & Specialty Emergencies',
-    shortLabel: 'Tox & Specialty',
-    description: 'Aortic dissection, GCA/PMR, GBS, Bell’s palsy, eye emergencies, CO/serotonin/SJS, Lyme, gout & endocrine crises.'
-  },
-  systemic_care: {
-    label: 'Systemic, Mental Health & OTC Safety',
-    shortLabel: 'Systemic & OTC',
-    description: 'Fever rules, hydration, fatigue, panic vs cardiac mimics, allergies, and OTC cautions.'
-  }
+export const LEGAL_CATEGORY_LABELS: Record<LegalCategory, string> = {
+  civil_litigation: 'Civil Litigation & Procedure',
+  contracts_commercial: 'Contracts & Commercial',
+  evidence_procedure: 'Evidence & Privilege',
+  employment_labor: 'Employment & Labor',
+  corporate_ip: 'Corporate, IP & Privacy',
+  real_estate_consumer: 'Real Estate & Consumer',
+  torts_liability: 'Torts & Settlement',
+  criminal_constitutional: 'Criminal & Constitutional Rights'
 };
 
-export function getArticleById(id: string): MedicalArticle | undefined {
-  return ARTICLE_MAP.get(id);
+export const LEGAL_PLAYBOOKS: LegalPlaybook[] = [
+  ...CIVIL_LITIGATION_PLAYBOOKS,
+  ...CONTRACTS_COMMERCIAL_PLAYBOOKS,
+  ...EVIDENCE_PROCEDURE_PLAYBOOKS,
+  ...EMPLOYMENT_LABOR_PLAYBOOKS,
+  ...CORPORATE_IP_PLAYBOOKS,
+  ...REAL_ESTATE_CONSUMER_PLAYBOOKS,
+  ...TORTS_LIABILITY_PLAYBOOKS,
+  ...CRIMINAL_CONSTITUTIONAL_PLAYBOOKS
+];
+
+const PLAYBOOK_MAP = new Map<string, LegalPlaybook>(LEGAL_PLAYBOOKS.map((p) => [p.id, p]));
+
+export function getPlaybookById(id: string): LegalPlaybook | undefined {
+  return PLAYBOOK_MAP.get(id);
 }
 
-export function getArticlesByCategory(category?: MedicalCategory): MedicalArticle[] {
-  if (!category) return MEDICAL_ARTICLES;
-  return MEDICAL_ARTICLES.filter((a) => a.category === category);
-}
-
-export function getCategoryCounts(): Record<MedicalCategory, number> {
-  const counts: Record<MedicalCategory, number> = {
-    emergency: 0,
-    cardiopulmonary: 0,
-    gastro_renal: 0,
-    neuro_heent: 0,
-    msk_derm: 0,
-    pediatric_ob: 0,
-    tox_specialty: 0,
-    systemic_care: 0
-  };
-  for (const a of MEDICAL_ARTICLES) {
-    counts[a.category]++;
-  }
-  return counts;
+export function getPlaybooksByCategory(category: LegalCategory): LegalPlaybook[] {
+  return LEGAL_PLAYBOOKS.filter((p) => p.category === category);
 }

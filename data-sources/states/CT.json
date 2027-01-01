@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Connecticut civil deadlines run from the summons Return Date (always a Tuesday) rather than the date of service, and housing summary process, small claims, and administrative appeals follow accelerated Connecticut Practice Book tracks.",
+    "Statutes of limitations are subject to statutory tolling (e.g., fraudulent concealment under Conn. Gen. Stat. \u00a7 52-595 or minority), pre-suit notice preconditions for municipal or state claims, and specialized limitation or repose periods (such as 4-year UCC sales claims under \u00a7 42a-2-725).",
+    "Verify current codified text and local Superior Court rules directly on cga.ct.gov and jud.ct.gov, particularly for 2023\u20132026 statutory updates covering security deposit timelines, automatic renewals, and CTDPA privacy amendments."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Conn. Gen. Stat. \u00a7 52-196a provides a special motion to dismiss claims based on free speech, petition, or association on a matter of public concern, triggering an expedited hearing, automatic discovery stay, immediate interlocutory appeal of denials (Smith v. Supple, 346 Conn. 928), and mandatory costs and attorney's fees upon dismissal.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence (51% bar) under Conn. Gen. Stat. \u00a7 52-572h(b): a plaintiff may recover if their negligence is not greater than the combined negligence of defendants (50% or less), with damages reduced proportionally; 51% or more bars recovery.",
+    "proceduralCode": "Connecticut Practice Book (Rules of the Superior Court) & Conn. Gen. Stat. Title 52",
+    "standardAnswerDeadline": "Deadlines run from the Tuesday Return Date on the summons: written appearance due within 2 days after the return date (Conn. Practice Book \u00a7 3-2), and responsive pleadings/answer due within 30 days after the return date (Conn. Practice Book \u00a7 10-8)."
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception (wrongful discharge violating a clear statutory or public policy mandate, e.g., Sheets v. Teddy's Frosted Foods, Inc.)",
+      "Implied contract exception (employee handbooks or oral assurances creating for-cause or procedural discharge limits)",
+      "Implied covenant of good faith and fair dealing (narrowly applied when discharge violates an important public policy)",
+      "Statutory whistleblower and anti-retaliation protections (e.g., Conn. Gen. Stat. \u00a7 31-51m; CFEPA \u00a7 46a-60)"
+    ],
+    "autoRenewalLawSummary": "Conn. Gen. Stat. \u00a7 42-126b regulates trial offers and automatic renewals of certain long-term contracts (>180 days), while Conn. Gen. Stat. \u00a7 42-158ff (effective Oct. 1, 2023, as amended through 2026) mandates clear disclosures, affirmative consent, annual reminders, simple online cancellation, and (effective July 1, 2026) 1-business-day voicemail cancellation processing; violations constitute CUTPA unfair trade practices.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "General non-competes remain enforceable if reasonable under common law (Scott v. General Iron & Welding Co.), as broad 2025\u20132026 wage-threshold bills did not pass; however, statutes ban non-competes for broadcast employees (\u00a7 31-50b) and homemaker/companion/home health workers (\u00a7 20-681), restrict security guards (\u00a7 31-50a), and cap physicians (\u00a7 20-14p), PAs (\u00a7 20-12k), and APRNs (\u00a7 20-101d) at 1 year and 15 miles.",
+    "workerClassificationStandard": "abc_test",
+    "workerClassificationSummary": "Conn. Gen. Stat. \u00a7 31-222(a)(1)(B)(ii) applies the three-prong ABC test for unemployment compensation (free from direction/control; outside usual course or all places of business; independently established trade); workers' compensation and certain wage claims apply distinct right-to-control or statutory tests."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court",
+    "intermediateAppellate": "Appellate Court",
+    "smallClaimsCitation": "Conn. Gen. Stat. \u00a7 51-15; Conn. Practice Book \u00a7\u00a7 24-1 et seq.",
+    "smallClaimsLimit": "$5,000 ($15,000 for claims against registered home improvement or new home construction contractors; statutory double damages for security deposits may exceed $5,000)",
+    "trialCourt": "Superior Court"
+  },
+  "federalCircuit": "2nd Circuit",
+  "id": "state-ct",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "www.cga.ct.gov",
+    "jud.ct.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Connecticut General Statutes (Connecticut General Assembly)",
+      "url": "https://www.cga.ct.gov/current/pub/titles.htm"
+    },
+    {
+      "label": "Connecticut Judicial Branch",
+      "url": "https://jud.ct.gov"
+    },
+    {
+      "label": "CTLawHelp (Connecticut Legal Aid)",
+      "url": "https://www.ctlawhelp.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Connecticut Data Privacy Act (CTDPA), Conn. Gen. Stat. \u00a7 42-515 et seq. (effective July 1, 2023; cure period sunset Dec. 31, 2024; universal opt-out signals required Jan. 1, 2025; 2025\u20132026 amendments expanding applicability, geolocation sales bans, AI/facial recognition rules, and data broker registration)",
+    "recordingConsent": "mixed",
+    "recordingConsentSummary": "All-party consent (or recorded verbal notice / 15-second warning tone) is required under Conn. Gen. Stat. \u00a7 52-570d to record private telephone communications (civil liability), whereas criminal eavesdropping statutes (\u00a7\u00a7 53a-187 to 53a-189) generally permit one-party consent for in-person conversations.",
+    "udapStatute": "Connecticut Unfair Trade Practices Act (CUTPA), Conn. Gen. Stat. \u00a7 42-110a et seq."
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "9-day grace period for monthly rent (4 days for week-to-week) under Conn. Gen. Stat. \u00a7 47a-15a, followed by a Notice to Quit giving at least 3 days to vacate served by a state marshal under \u00a7 47a-23 before filing summary process.",
+    "habitabilitySummary": "Implied warranty of habitability under Conn. Gen. Stat. \u00a7 47a-7 requires landlords to comply with building/housing codes, maintain structural and utility systems, and supply running water, hot water, and heat; under \u00a7 47a-4a, no rent is owed during material health/safety noncompliance.",
+    "securityDepositCap": "2 months' rent (1 month's rent for tenants aged 62 or older) under Conn. Gen. Stat. \u00a7 47a-21(b)",
+    "securityDepositReturnDays": "21 days after tenancy termination or 15 days after receiving tenant's written forwarding address, whichever is later (Conn. Gen. Stat. \u00a7 47a-21(d)(2); reduced from 30 days by PA 23-207; double damages for wrongful withholding)."
+  },
+  "stateCode": "CT",
+  "stateName": "Connecticut",
+  "statutesOfLimitations": {
+    "citations": [
+      "Conn. Gen. Stat. \u00a7 52-576",
+      "Conn. Gen. Stat. \u00a7 52-581",
+      "Conn. Gen. Stat. \u00a7 52-584",
+      "Conn. Gen. Stat. \u00a7 52-577",
+      "Conn. Gen. Stat. \u00a7 52-596"
+    ],
+    "employmentWage": "2 years from the date wages or compensation were due (Conn. Gen. Stat. \u00a7 52-596).",
+    "fraud": "3 years from the act or omission complained of (Conn. Gen. Stat. \u00a7 52-577), subject to tolling for fraudulent concealment (\u00a7 52-595).",
+    "oralContract": "3 years for executory oral contracts (Conn. Gen. Stat. \u00a7 52-581); 6 years if completely executed by one party (\u00a7 52-576).",
+    "personalInjury": "2 years from discovery of injury, subject to a 3-year absolute repose from the act or omission for negligence (\u00a7 52-584); 3 years for intentional torts (\u00a7 52-577).",
+    "propertyDamage": "2 years from discovery with a 3-year repose from the act or omission for negligence (\u00a7 52-584); 3 years for intentional property torts (\u00a7 52-577).",
+    "writtenContract": "6 years from breach/accrual (Conn. Gen. Stat. \u00a7 52-576; 4 years for UCC sale of goods under \u00a7 42a-2-725)."
+  }
+}

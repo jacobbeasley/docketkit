@@ -1,16 +1,16 @@
 import type {
-  AdpiePhase,
-  CalculatorResult,
-  DispositionTier,
-  OldCartsData,
-  PossibilityItem,
-  RedFlagAlert,
-  SampleData,
-  SbarNotes,
-  TriageChart,
-  VitalSigns
-} from '../types/medical';
+  IracNotes,
+  IssueMatrixItem,
+  LegalCalculatorResult,
+  LegalRiskAlert,
+  MatterWorkbench,
+  RiskTier,
+  WebCitationRef,
+  WorkflowPhase
+} from '../types/legal';
 import type { ChatMessage, ChatSession, TurnIntrospectionTrace } from '../types/ai';
+import { compactAttachmentsForStorage } from '../utils/attachments';
+import { compactTraceForStorage } from '../utils/traceSanitizer';
 import {
   createId,
   getLocalStorage,
@@ -18,8 +18,6 @@ import {
   safeWriteJSON,
   STORAGE_KEYS
 } from './storage';
-import { compactAttachmentsForStorage } from '../utils/attachments';
-import { compactTraceForStorage } from '../utils/traceSanitizer';
 
 export const SESSIONS_SCHEMA_VERSION = 1;
 
@@ -29,42 +27,48 @@ interface PersistedSessionsState {
   sessions: ChatSession[];
 }
 
-export function createEmptyTriageChart(): TriageChart {
+export function createEmptyWorkbench(): MatterWorkbench {
   return {
-    adpiePhase: 'assess',
-    chiefComplaint: '',
-    dispositionTier: null,
-    dispositionSummary: '',
-    oldCarts: {},
-    sample: {},
-    vitals: {},
-    reportedSymptoms: [],
-    pertinentNegatives: [],
-    redFlagsDetected: [],
-    possibilitiesToDiscuss: [],
+    workflowPhase: 'intake',
+    matterHeadline: '',
+    jurisdictionDetected: '',
+    riskTier: null,
+    riskSummary: '',
+    issuesMatrix: [],
+    riskFlagsDetected: [],
     calculatorResults: [],
-    returnPrecautions: [],
-    sbarNotes: {},
+    actionItemsAndNextSteps: [],
+    iracNotes: {},
     citedKbIds: [],
-    citedMedlineIds: [],
-    citedDrugIds: [],
-    citedLabIds: [],
+    citedRuleIds: [],
+    citedTemplateIds: [],
+    citedClauseIds: [],
+    citedGlossaryIds: [],
+    citedStateCodes: [],
+    citedDocIds: [],
+    citedWebRefs: [],
+    linkedArtifactIds: [],
     updatedAt: new Date().toISOString()
   };
 }
 
-export function createNewSession(includeProfile = true, title = 'New Triage Session'): ChatSession {
+export function createNewSession(
+  projectId: string | null = null,
+  includeProjectContext = true,
+  title = 'New Legal Session'
+): ChatSession {
   const now = new Date().toISOString();
   return {
     id: createId('chat'),
+    projectId,
+    includeProjectContext: projectId ? includeProjectContext : false,
     title,
     autoTitled: true,
     createdAt: now,
     updatedAt: now,
-    includeProfile,
     messages: [],
-    chart: createEmptyTriageChart(),
-    emergencyAlerts: []
+    workbench: createEmptyWorkbench(),
+    riskAlerts: []
   };
 }
 
@@ -72,26 +76,24 @@ function migrateSession(raw: unknown): ChatSession | null {
   if (!raw || typeof raw !== 'object') return null;
   const obj = raw as Partial<ChatSession>;
   if (typeof obj.id !== 'string') return null;
-  const emptyChart = createEmptyTriageChart();
+  const emptyWb = createEmptyWorkbench();
   return {
     id: obj.id,
-    title: typeof obj.title === 'string' && obj.title.trim() ? obj.title : 'Triage Session',
+    projectId: typeof obj.projectId === 'string' ? obj.projectId : null,
+    includeProjectContext: obj.includeProjectContext !== false && Boolean(obj.projectId),
+    title: typeof obj.title === 'string' && obj.title.trim() ? obj.title : 'Legal Session',
     autoTitled: obj.autoTitled !== false,
     createdAt: typeof obj.createdAt === 'string' ? obj.createdAt : new Date().toISOString(),
     updatedAt: typeof obj.updatedAt === 'string' ? obj.updatedAt : new Date().toISOString(),
-    includeProfile: obj.includeProfile !== false,
     messages: Array.isArray(obj.messages)
       ? obj.messages.map((m) => ({ ...m, streaming: false }))
       : [],
-    chart: {
-      ...emptyChart,
-      ...(obj.chart ?? {}),
-      oldCarts: { ...(obj.chart?.oldCarts ?? {}) },
-      sample: { ...(obj.chart?.sample ?? {}) },
-      vitals: { ...(obj.chart?.vitals ?? {}) },
-      sbarNotes: { ...(obj.chart?.sbarNotes ?? {}) }
+    workbench: {
+      ...emptyWb,
+      ...(obj.workbench ?? {}),
+      iracNotes: { ...(obj.workbench?.iracNotes ?? {}) }
     },
-    emergencyAlerts: Array.isArray(obj.emergencyAlerts) ? obj.emergencyAlerts : []
+    riskAlerts: Array.isArray(obj.riskAlerts) ? obj.riskAlerts : []
   };
 }
 
@@ -116,7 +118,7 @@ function loadInitialSessions(): PersistedSessionsState {
       };
     }
   }
-  const initial = createNewSession(true);
+  const initial = createNewSession(null, false);
   return {
     schemaVersion: SESSIONS_SCHEMA_VERSION,
     activeSessionId: initial.id,
@@ -124,20 +126,25 @@ function loadInitialSessions(): PersistedSessionsState {
   };
 }
 
-export interface ChartPatch {
-  adpiePhase?: AdpiePhase;
-  chiefComplaint?: string;
-  dispositionTier?: DispositionTier;
-  dispositionSummary?: string;
-  oldCarts?: OldCartsData;
-  sample?: SampleData;
-  vitals?: VitalSigns;
-  reportedSymptoms?: string[];
-  pertinentNegatives?: string[];
-  possibilitiesToDiscuss?: PossibilityItem[];
-  returnPrecautions?: string[];
-  sbarNotes?: SbarNotes;
+export interface WorkbenchPatch {
+  workflowPhase?: WorkflowPhase;
+  matterHeadline?: string;
+  jurisdictionDetected?: string;
+  riskTier?: RiskTier;
+  riskSummary?: string;
+  issuesMatrix?: IssueMatrixItem[];
+  actionItemsAndNextSteps?: string[];
+  iracNotes?: IracNotes;
 }
+
+export type LegalCitationKind =
+  | 'kb'
+  | 'rule'
+  | 'tpl'
+  | 'clause'
+  | 'gloss'
+  | 'state'
+  | 'doc';
 
 class SessionsStore {
   sessions = $state<ChatSession[]>([]);
@@ -153,13 +160,18 @@ class SessionsStore {
     const found = this.sessions.find((s) => s.id === this.activeSessionId);
     if (found) return found;
     if (this.sessions.length === 0) {
-      const fresh = createNewSession(true);
+      const fresh = createNewSession(null, false);
       this.sessions = [fresh];
       this.activeSessionId = fresh.id;
       return fresh;
     }
     this.activeSessionId = this.sessions[0].id;
     return this.sessions[0];
+  }
+
+  sessionsForProject(projectId: string | null): ChatSession[] {
+    if (!projectId) return this.sessions;
+    return this.sessions.filter((s) => s.projectId === projectId || s.projectId === null);
   }
 
   persist(): void {
@@ -184,8 +196,8 @@ class SessionsStore {
     safeWriteJSON(getLocalStorage(), STORAGE_KEYS.sessions, payload);
   }
 
-  createSession(includeProfile = true): ChatSession {
-    const fresh = createNewSession(includeProfile);
+  createSession(projectId: string | null = null, includeProjectContext = true): ChatSession {
+    const fresh = createNewSession(projectId, includeProjectContext);
     this.sessions.unshift(fresh);
     this.activeSessionId = fresh.id;
     this.persist();
@@ -199,6 +211,23 @@ class SessionsStore {
     }
   }
 
+  assignSessionProject(sessionId: string, projectId: string | null): void {
+    const session = this.sessions.find((s) => s.id === sessionId);
+    if (!session) return;
+    session.projectId = projectId;
+    session.includeProjectContext = Boolean(projectId);
+    session.updatedAt = new Date().toISOString();
+    this.persist();
+  }
+
+  toggleIncludeProjectContext(id: string, value?: boolean): void {
+    const session = this.sessions.find((s) => s.id === id);
+    if (!session) return;
+    session.includeProjectContext = value !== undefined ? value : !session.includeProjectContext;
+    session.updatedAt = new Date().toISOString();
+    this.persist();
+  }
+
   renameSession(id: string, title: string): void {
     const session = this.sessions.find((s) => s.id === id);
     if (!session || !title.trim()) return;
@@ -208,18 +237,10 @@ class SessionsStore {
     this.persist();
   }
 
-  toggleIncludeProfile(id: string, value?: boolean): void {
-    const session = this.sessions.find((s) => s.id === id);
-    if (!session) return;
-    session.includeProfile = value !== undefined ? value : !session.includeProfile;
-    session.updatedAt = new Date().toISOString();
-    this.persist();
-  }
-
   deleteSession(id: string): void {
     this.sessions = this.sessions.filter((s) => s.id !== id);
     if (this.sessions.length === 0) {
-      const fresh = createNewSession(true);
+      const fresh = createNewSession(null, false);
       this.sessions = [fresh];
       this.activeSessionId = fresh.id;
     } else if (this.activeSessionId === id) {
@@ -228,8 +249,8 @@ class SessionsStore {
     this.persist();
   }
 
-  clearAllSessions(): void {
-    const fresh = createNewSession(true);
+  clearAllSessions(defaultProjectId: string | null = null): void {
+    const fresh = createNewSession(defaultProjectId, Boolean(defaultProjectId));
     this.sessions = [fresh];
     this.activeSessionId = fresh.id;
     this.persist();
@@ -241,7 +262,7 @@ class SessionsStore {
     session.messages.push(message);
     if (message.role === 'user' && session.autoTitled && session.messages.length <= 2) {
       const clean = message.content.replace(/\s+/g, ' ').trim();
-      session.title = clean.length > 48 ? `${clean.slice(0, 48)}…` : clean || 'Triage Session';
+      session.title = clean.length > 48 ? `${clean.slice(0, 48)}…` : clean || 'Legal Session';
     }
     session.updatedAt = new Date().toISOString();
     this.persist();
@@ -254,120 +275,120 @@ class SessionsStore {
     msg.trace = trace;
   }
 
-  addEmergencyAlerts(sessionId: string, alerts: RedFlagAlert[]): void {
+  addRiskAlerts(sessionId: string, alerts: LegalRiskAlert[]): void {
     const session = this.sessions.find((s) => s.id === sessionId);
     if (!session || alerts.length === 0) return;
 
     for (const alert of alerts) {
-      if (!session.emergencyAlerts.some((e) => e.ruleId === alert.ruleId)) {
-        session.emergencyAlerts.push(alert);
+      if (!session.riskAlerts.some((e) => e.ruleId === alert.ruleId)) {
+        session.riskAlerts.push(alert);
       }
-      if (!session.chart.redFlagsDetected.some((e) => e.ruleId === alert.ruleId)) {
-        session.chart.redFlagsDetected.push(alert);
+      if (!session.workbench.riskFlagsDetected.some((e) => e.ruleId === alert.ruleId)) {
+        session.workbench.riskFlagsDetected.push(alert);
       }
       if (
-        session.chart.dispositionTier === null ||
-        alert.tier < session.chart.dispositionTier
+        alert.category !== 'privilege_pii' &&
+        (session.workbench.riskTier === null || alert.tier < session.workbench.riskTier)
       ) {
-        session.chart.dispositionTier = alert.tier;
-        if (!session.chart.dispositionSummary) {
-          session.chart.dispositionSummary = alert.immediateAction;
+        session.workbench.riskTier = alert.tier;
+        if (!session.workbench.riskSummary) {
+          session.workbench.riskSummary = alert.immediateAction;
         }
       }
     }
-    session.chart.updatedAt = new Date().toISOString();
+    session.workbench.updatedAt = new Date().toISOString();
     session.updatedAt = new Date().toISOString();
     this.persist();
   }
 
-  addCalculatorResult(sessionId: string, result: CalculatorResult): void {
+  addCalculatorResult(sessionId: string, result: LegalCalculatorResult): void {
     const session = this.sessions.find((s) => s.id === sessionId);
     if (!session) return;
-    const idx = session.chart.calculatorResults.findIndex(
+    const idx = session.workbench.calculatorResults.findIndex(
       (c) => c.calculator === result.calculator
     );
     if (idx >= 0) {
-      session.chart.calculatorResults[idx] = result;
+      session.workbench.calculatorResults[idx] = result;
     } else {
-      session.chart.calculatorResults.push(result);
+      session.workbench.calculatorResults.push(result);
     }
-    session.chart.updatedAt = new Date().toISOString();
+    session.workbench.updatedAt = new Date().toISOString();
     session.updatedAt = new Date().toISOString();
     this.persist();
   }
 
-  addCitation(sessionId: string, kind: 'kb' | 'mp' | 'drug' | 'lab', id: string): void {
+  addCitation(sessionId: string, kind: LegalCitationKind, id: string): void {
     const session = this.sessions.find((s) => s.id === sessionId);
-    if (!session) return;
-    if (kind === 'drug' && !session.chart.citedDrugIds) {
-      session.chart.citedDrugIds = [];
-    }
-    if (kind === 'lab' && !session.chart.citedLabIds) {
-      session.chart.citedLabIds = [];
-    }
-    const arr =
-      kind === 'kb'
-        ? session.chart.citedKbIds
-        : kind === 'mp'
-          ? session.chart.citedMedlineIds
-          : kind === 'drug'
-            ? (session.chart.citedDrugIds as string[])
-            : (session.chart.citedLabIds as string[]);
+    if (!session || !id) return;
+    const wb = session.workbench;
+    const map: Record<LegalCitationKind, string[]> = {
+      kb: wb.citedKbIds,
+      rule: wb.citedRuleIds,
+      tpl: wb.citedTemplateIds,
+      clause: wb.citedClauseIds,
+      gloss: wb.citedGlossaryIds,
+      state: wb.citedStateCodes,
+      doc: wb.citedDocIds
+    };
+    const arr = map[kind];
     if (!arr.includes(id)) {
       arr.push(id);
       this.persist();
     }
   }
 
-  patchTriageChart(sessionId: string, patch: ChartPatch): void {
+  addWebCitation(sessionId: string, ref: WebCitationRef): void {
     const session = this.sessions.find((s) => s.id === sessionId);
     if (!session) return;
-    const chart = session.chart;
+    if (!session.workbench.citedWebRefs.some((w) => w.id === ref.id || w.url === ref.url)) {
+      session.workbench.citedWebRefs.push(ref);
+      this.persist();
+    }
+  }
 
-    if (patch.adpiePhase) chart.adpiePhase = patch.adpiePhase;
-    if (patch.chiefComplaint) {
-      chart.chiefComplaint = patch.chiefComplaint;
+  linkArtifact(sessionId: string, artifactId: string): void {
+    const session = this.sessions.find((s) => s.id === sessionId);
+    if (!session) return;
+    if (!session.workbench.linkedArtifactIds.includes(artifactId)) {
+      session.workbench.linkedArtifactIds.unshift(artifactId);
+      this.persist();
+    }
+  }
+
+  patchWorkbench(sessionId: string, patch: WorkbenchPatch): void {
+    const session = this.sessions.find((s) => s.id === sessionId);
+    if (!session) return;
+    const wb = session.workbench;
+
+    if (patch.workflowPhase) wb.workflowPhase = patch.workflowPhase;
+    if (patch.matterHeadline) {
+      wb.matterHeadline = patch.matterHeadline;
       if (session.autoTitled) {
-        session.title = patch.chiefComplaint.slice(0, 56);
+        session.title = patch.matterHeadline.slice(0, 56);
       }
     }
-    if (patch.dispositionTier !== undefined) {
-      // Never allow AI to silently downgrade below a deterministic Tier 1 emergency
-      const hasDetTier1 = session.emergencyAlerts.some(
-        (a) => a.source === 'deterministic_prescreen' && a.tier === 1
+    if (patch.jurisdictionDetected) wb.jurisdictionDetected = patch.jurisdictionDetected;
+    if (patch.riskTier !== undefined) {
+      const hasDetTier1 = session.riskAlerts.some(
+        (a) => a.source === 'deterministic_prescreen' && a.tier === 1 && a.category !== 'privilege_pii'
       );
-      chart.dispositionTier = hasDetTier1 ? 1 : patch.dispositionTier;
+      wb.riskTier = hasDetTier1 ? 1 : patch.riskTier;
     }
-    if (patch.dispositionSummary) chart.dispositionSummary = patch.dispositionSummary;
-    if (patch.oldCarts) chart.oldCarts = { ...chart.oldCarts, ...patch.oldCarts };
-    if (patch.sample) chart.sample = { ...chart.sample, ...patch.sample };
-    if (patch.vitals) chart.vitals = { ...chart.vitals, ...patch.vitals };
-    if (patch.reportedSymptoms) {
-      chart.reportedSymptoms = Array.from(
-        new Set([...chart.reportedSymptoms, ...patch.reportedSymptoms])
+    if (patch.riskSummary) wb.riskSummary = patch.riskSummary;
+    if (patch.issuesMatrix) wb.issuesMatrix = patch.issuesMatrix;
+    if (patch.actionItemsAndNextSteps) {
+      wb.actionItemsAndNextSteps = Array.from(
+        new Set([...wb.actionItemsAndNextSteps, ...patch.actionItemsAndNextSteps])
       );
     }
-    if (patch.pertinentNegatives) {
-      chart.pertinentNegatives = Array.from(
-        new Set([...chart.pertinentNegatives, ...patch.pertinentNegatives])
-      );
-    }
-    if (patch.possibilitiesToDiscuss) {
-      chart.possibilitiesToDiscuss = patch.possibilitiesToDiscuss;
-    }
-    if (patch.returnPrecautions) {
-      chart.returnPrecautions = Array.from(
-        new Set([...chart.returnPrecautions, ...patch.returnPrecautions])
-      );
-    }
-    if (patch.sbarNotes) chart.sbarNotes = { ...chart.sbarNotes, ...patch.sbarNotes };
+    if (patch.iracNotes) wb.iracNotes = { ...wb.iracNotes, ...patch.iracNotes };
 
-    chart.updatedAt = new Date().toISOString();
+    wb.updatedAt = new Date().toISOString();
     session.updatedAt = new Date().toISOString();
     this.persist();
   }
 
-  updateMemoryProposalStatus(
+  updateProposalStatus(
     sessionId: string,
     messageId: string,
     proposalId: string,
@@ -375,29 +396,9 @@ class SessionsStore {
   ): void {
     const session = this.sessions.find((s) => s.id === sessionId);
     const msg = session?.messages.find((m) => m.id === messageId);
-    const prop = msg?.memoryProposals?.find((p) => p.id === proposalId);
+    const prop = msg?.projectUpdateProposals?.find((p) => p.id === proposalId);
     if (!prop) return;
     prop.status = status;
-    this.persist();
-  }
-
-  importSessions(incoming: ChatSession[], mode: 'merge' | 'replace'): void {
-    const migrated = incoming
-      .map(migrateSession)
-      .filter((s): s is ChatSession => s !== null);
-    if (migrated.length === 0) return;
-
-    if (mode === 'replace') {
-      this.sessions = migrated;
-      this.activeSessionId = migrated[0].id;
-    } else {
-      for (const s of migrated) {
-        if (!this.sessions.some((existing) => existing.id === s.id)) {
-          this.sessions.push(s);
-        }
-      }
-      this.sessions.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
-    }
     this.persist();
   }
 

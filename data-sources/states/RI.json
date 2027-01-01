@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Municipal ordinances, Superior and District Court local administrative orders, and standing orders may modify filing procedures, motion schedules, and deadlines.",
+    "Limitation periods and remedies are subject to statutory tolling (such as minority, incapacity, or fraudulent concealment under R.I. Gen. Laws \u00a7 9-1-20), discovery rules, and special notice/cap rules for claims against governmental entities.",
+    "Always verify the current codified text of the Rhode Island General Laws and recent General Assembly enactments before relying on any summary, as legislative amendments and judicial rulings may alter scope or thresholds."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Conditional immunity for speech or petitioning in connection with a matter of public concern unless the activity is a 'sham' (both objectively and subjectively baseless) under R.I. Gen. Laws \u00a7 9-33-2; filing triggers an automatic discovery stay (absent good cause) and mandatory award of costs and reasonable attorney's fees to a prevailing movant (though the statute lacks an express interlocutory appeal of right).",
+    "comparativeFaultRule": "pure_comparative",
+    "comparativeFaultSummary": "Pure comparative negligence under R.I. Gen. Laws \u00a7 9-20-4: in personal injury, wrongful death, and property damage actions, a plaintiff's contributory negligence does not bar recovery unless 100% at fault, and damages are reduced in proportion to the plaintiff's percentage of fault.",
+    "proceduralCode": "Rhode Island Superior Court Rules of Civil Procedure (R.I. Super. R. Civ. P.) and District Court Civil Rules (R.I. Dist. R. Civ. P.), supplemented by R.I. Gen. Laws Title 9",
+    "standardAnswerDeadline": "20 days after service of summons and complaint (R.I. Super. R. Civ. P. 12(a)(1)(A)); 60 days if service is waived under Rule 4(d) (90 days outside the U.S.)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Express fixed-term written employment contracts or collective bargaining agreements (RI Supreme Court rejects common-law public policy wrongful discharge and implied-covenant claims in at-will employment)",
+      "Statutory anti-discrimination and anti-retaliation protections (e.g., Rhode Island Fair Employment Practices Act, R.I. Gen. Laws \u00a7 28-5-1 et seq.)",
+      "Rhode Island Whistleblowers' Protection Act (R.I. Gen. Laws \u00a7 28-50-1 et seq.) and workers' compensation anti-retaliation (\u00a7 28-33-17)"
+    ],
+    "autoRenewalLawSummary": "No general statewide consumer automatic renewal law (ARL) enacted as of 2026 (recent bills failed to pass); sector-specific protections apply to health clubs (R.I. Gen. Laws \u00a7\u00a7 5-50-4 to 5-50-5: 24-month cap, 30-day stop on recurring debits after written cancellation notice, 60-day notice for rate/service changes) and residential competitive electricity supply.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Under the Rhode Island Noncompetition Agreement Act (R.I. Gen. Laws \u00a7\u00a7 28-59-1 to 28-59-3), post-employment non-competes are unenforceable against FLSA-nonexempt employees, undergraduate/graduate student interns, workers age 18 or younger, and low-wage employees earning \u2264 250% of federal poverty guidelines (separate statutory bans also apply to certain healthcare clinicians; a 2024 broad ban bill was vetoed).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Rhode Island does not use a universal ABC test; worker status is assessed using IRS common-law control factors (tax/unemployment) and FLSA economic-realities principles (wage-and-hour), with an annual Form DWC-11-IC independent contractor designation filing for workers' compensation (R.I. Gen. Laws \u00a7 28-29-17.1) that remains subject to substantive review."
+  },
+  "courtSystem": {
+    "highestCourt": "Rhode Island Supreme Court",
+    "smallClaimsCitation": "R.I. Gen. Laws \u00a7 10-16-1",
+    "smallClaimsLimit": "$5,000",
+    "trialCourt": "Superior Court (exclusive civil > $10,000, concurrent $5,000\u2013$10,000, felony trials); District Court (exclusive civil \u2264 $5,000, concurrent up to $10,000, small claims, evictions); specialized Family Court and Workers' Compensation Court"
+  },
+  "federalCircuit": "1st Circuit",
+  "id": "state-ri",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "webserver.rilegislature.gov",
+    "www.rilegislature.gov",
+    "www.courts.ri.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Rhode Island General Laws (Official Legislature)",
+      "url": "https://webserver.rilegislature.gov/Statutes/"
+    },
+    {
+      "label": "Rhode Island Judiciary (Official State Courts)",
+      "url": "https://www.courts.ri.gov/"
+    },
+    {
+      "label": "Help RI Law (Rhode Island Legal Services)",
+      "url": "https://www.helprilaw.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Rhode Island Data Transparency and Privacy Protection Act (RIDTPPA, R.I. Gen. Laws \u00a7 6-48.1-1 et seq.), effective January 1, 2026 (covers controllers processing data of \u2265 35,000 RI consumers, or \u2265 10,000 with >20% gross revenue from data sales, plus universal commercial website privacy disclosure rules; enforced exclusively by the Attorney General via UDAP)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under R.I. Gen. Laws \u00a7 11-35-21(c)(3) and Chapter 12-5.1: recording a wire, electronic, or oral communication is lawful if the recorder is a party or has one party's prior consent, unless done for the purpose of committing a criminal, tortious, or other injurious act.",
+    "udapStatute": "Rhode Island Unfair Trade Practices and Consumer Protection Act (R.I. Gen. Laws \u00a7 6-13.1-1 et seq.)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "5-day written demand notice mailed only after rent is at least 15 days in arrears; eviction complaint may be filed if unpaid after the 5-day cure period (R.I. Gen. Laws \u00a7 34-18-35)",
+    "habitabilitySummary": "Implied warranty of habitability (R.I. Gen. Laws \u00a7 34-18-22) requires compliance with health and safety housing codes, safe plumbing/electrical/HVAC systems, running and hot water at all times, heat from October 1 to May 1, trash receptacles/removal, and maintaining \u2265 $100,000 general liability insurance.",
+    "securityDepositCap": "1 month's periodic rent (R.I. Gen. Laws \u00a7 34-18-19(a))",
+    "securityDepositReturnDays": "20 days after the later of tenancy termination, delivery of possession, or provision of a forwarding address, with itemized written deductions; wrongful withholding allows recovery of up to 2x the amount wrongfully withheld plus attorney's fees (R.I. Gen. Laws \u00a7 34-18-19(b)\u2013(c))"
+  },
+  "stateCode": "RI",
+  "stateName": "Rhode Island",
+  "statutesOfLimitations": {
+    "citations": [
+      "R.I. Gen. Laws \u00a7 9-1-13(a)",
+      "R.I. Gen. Laws \u00a7 9-1-14(b)",
+      "R.I. Gen. Laws \u00a7 9-1-20",
+      "R.I. Gen. Laws \u00a7 6A-2-725",
+      "R.I. Gen. Laws \u00a7 28-14-19.2"
+    ],
+    "employmentWage": "3 years from accrual for unpaid wages and minimum wage civil claims (R.I. Gen. Laws \u00a7 28-14-19.2)",
+    "fraud": "10 years (R.I. Gen. Laws \u00a7 9-1-13(a)); accrual tolled until discovery where fraudulently concealed (\u00a7 9-1-20)",
+    "oralContract": "10 years (general civil catch-all, R.I. Gen. Laws \u00a7 9-1-13(a)); 4 years for UCC sale of goods (\u00a7 6A-2-725)",
+    "personalInjury": "3 years from accrual (R.I. Gen. Laws \u00a7 9-1-14(b)); 3 years for medical/professional malpractice with discovery rule (\u00a7\u00a7 9-1-14.1, 9-1-14.3) and wrongful death (\u00a7 10-7-2)",
+    "propertyDamage": "10 years for real or personal property damage (general civil catch-all, R.I. Gen. Laws \u00a7 9-1-13(a)); 10-year statute of repose for real-property improvement defects (\u00a7 9-1-29)",
+    "writtenContract": "10 years (general civil catch-all, R.I. Gen. Laws \u00a7 9-1-13(a)); 4 years for UCC sale of goods (\u00a7 6A-2-725); 20 years for contracts under seal (\u00a7 9-1-17)"
+  }
+}

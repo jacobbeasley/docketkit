@@ -1,54 +1,54 @@
 import type { ToolDefinition } from '../types/ai';
 
-export const CLINICAL_TOOLS: ToolDefinition[] = [
+export const LEGAL_TOOLS: ToolDefinition[] = [
   {
-    name: 'search_medical_kb',
+    name: 'search_legal_kb',
     description:
-      'Search TriageKit Tier 1 curated clinical triage protocols (66 monographs) by symptoms, condition names, or lay aliases (e.g., "heart attack", "strep", "pink eye", "blood clot in leg").',
+      'Search DocketKit Tier 1 curated legal practice playbooks (39 monographs across 8 practice domains) by legal issue, doctrine, or lay keywords (e.g., "motion to dismiss", "uncapped indemnity", "1099 misclassification", "hearsay", "spoliation").',
     parameters: {
       type: 'object',
       properties: {
         query: {
           type: 'string',
-          description: 'Search query (condition, symptom phrase, or lay alias).'
+          description: 'Legal issue, doctrine, statute keyword, or plain-English description.'
         },
         category: {
           type: 'string',
           enum: [
-            'emergency',
-            'cardiopulmonary',
-            'gastro_renal',
-            'neuro_heent',
-            'msk_derm',
-            'pediatric_ob',
-            'tox_specialty',
-            'systemic_care'
+            'civil_litigation',
+            'contracts_commercial',
+            'evidence_procedure',
+            'employment_labor',
+            'corporate_ip',
+            'real_estate_consumer',
+            'torts_liability',
+            'criminal_constitutional'
           ],
-          description: 'Optional body-system category filter.'
+          description: 'Optional practice-area filter.'
         },
-        symptoms: {
+        keywords: {
           type: 'array',
           items: { type: 'string' },
-          description: 'Optional list of reported symptom keywords.'
+          description: 'Optional additional legal keywords.'
         },
         limit: {
           type: 'integer',
-          description: 'Maximum matches to return (1–8, default 4).'
+          description: 'Maximum results (1–6, default 4).'
         }
       },
       required: ['query']
     }
   },
   {
-    name: 'get_kb_article',
+    name: 'get_legal_playbook',
     description:
-      'Retrieve full details or specific sections of a Tier 1 medical triage monograph by article_id (including risk factors, workup, causes, atypical presentations, typical clinical treatments, complications/outlook, prevention, and matching NIH MedlinePlus topic ID).',
+      'Retrieve full details or targeted sections of a Tier 1 legal playbook by playbook_id (elements, key authorities, defenses, critical deadlines/traps, discovery checklist, drafting guidance, and counterarguments).',
     parameters: {
       type: 'object',
       properties: {
-        article_id: {
+        playbook_id: {
           type: 'string',
-          description: 'Exact Tier 1 KB article ID (e.g., "acute-pharyngitis", "pulmonary-embolism").'
+          description: 'Exact Tier 1 playbook ID (e.g., "pleadings-rule12b6", "indemnification-liability-caps").'
         },
         sections: {
           type: 'array',
@@ -56,352 +56,339 @@ export const CLINICAL_TOOLS: ToolDefinition[] = [
             type: 'string',
             enum: [
               'overview',
-              'symptoms',
-              'redFlags',
-              'historyQuestions',
-              'differentials',
-              'riskFactors',
-              'workup',
-              'causes',
-              'atypical',
-              'treatments',
-              'complications',
-              'prevention',
-              'selfCare',
-              'whenToSeekCare',
-              'pearls'
+              'elements',
+              'authorities',
+              'defenses',
+              'deadlinesAndTraps',
+              'intakeQuestions',
+              'discoveryChecklist',
+              'draftingGuidance',
+              'counterarguments',
+              'escalationCriteria',
+              'practiceNotes'
             ]
           },
-          description: 'Optional subset of sections to return to keep context compact.'
+          description: 'Optional subset of sections to keep context focused.'
         }
       },
-      required: ['article_id']
+      required: ['playbook_id']
     }
   },
   {
-    name: 'search_medlineplus',
+    name: 'search_federal_rules',
     description:
-      'Search the Tier 2 public-domain NIH MedlinePlus encyclopedia (1,017 English health topics) for conditions outside Tier 1 triage protocols.',
+      'Search Tier 2 public-domain Federal Rules & Statutory Anchors (FRCP, FRE, FRAP, 28 U.S.C., U.S. Constitution, UCC Article 2).',
     parameters: {
       type: 'object',
       properties: {
         query: {
           type: 'string',
-          description: 'Condition, symptom, or synonym to search in NIH MedlinePlus.'
+          description: 'Rule number or topic (e.g., "FRCP 12(b)(6)", "FRE 803(6)", "28 U.S.C. 1332", "UCC 2-207").'
         },
-        limit: {
-          type: 'integer',
-          description: 'Maximum results (1–5, default 3).'
-        }
+        rule_set: {
+          type: 'string',
+          enum: ['FRCP', 'FRE', 'FRAP', 'USC', 'CONSTITUTION', 'UCC']
+        },
+        limit: { type: 'integer', description: 'Maximum matches (1–5, default 3).' }
       },
       required: ['query']
     }
   },
   {
-    name: 'get_medlineplus_topic',
+    name: 'get_federal_rule',
     description:
-      'Retrieve the complete, untruncated NIH MedlinePlus topic summary, all aliases, related topics, and official medlineplus.gov URL by topic_id.',
+      'Retrieve full provisions, deadline triggers, and official URL for a Tier 2 Federal Rule or statutory anchor by rule_id.',
     parameters: {
       type: 'object',
       properties: {
-        topic_id: {
+        rule_id: {
           type: 'string',
-          description: 'Exact MedlinePlus topic ID returned by search_medlineplus (e.g., "mp-giant-cell-arteritis").'
+          description: 'Exact rule_id (e.g., "frcp-12", "fre-502", "usc-28-1332").'
         }
       },
-      required: ['topic_id']
+      required: ['rule_id']
     }
   },
   {
-    name: 'lookup_medication_safety',
+    name: 'search_templates_and_clauses',
     description:
-      'Search the Tier 3 public-domain FDA Drug Labeling (openFDA / DailyMed) safety index (400+ top Rx & OTC meds) for Boxed Warnings, contraindications, major drug interactions, pregnancy cautions, and high-risk flags.',
-    parameters: {
-      type: 'object',
-      properties: {
-        query: {
-          type: 'string',
-          description: 'Generic name, brand name, or drug class (e.g., "Eliquis", "sertraline", "linezolid", "lamotrigine", "ibuprofen").'
-        },
-        limit: {
-          type: 'integer',
-          description: 'Maximum results (1–4, default 2).'
-        }
-      },
-      required: ['query']
-    }
-  },
-  {
-    name: 'lookup_lab_test',
-    description:
-      'Search the Tier 4 public-domain NIH MedlinePlus Medical & Lab Tests directory (~300 official lab and diagnostic test guides) to explain what a lab test measures, why it is ordered, and what high/low/abnormal results mean (e.g., "potassium", "troponin", "CBC", "D-dimer", "A1C", "TSH", "creatinine", "urinalysis").',
+      'Search Tier 3 Apache-2.0 Open Legal Templates (16 contracts, briefs, memos, discovery sets, litigation hold) and Commercial Clause Playbooks (standard/pro-customer/pro-vendor fallback redlines).',
     parameters: {
       type: 'object',
       properties: {
         query: {
           type: 'string',
-          description: 'Lab test name, panel, or abbreviation (e.g., "potassium", "K+", "CBC", "CMP", "troponin", "D-dimer", "HbA1c", "TSH").'
+          description: 'Template or clause topic (e.g., "mutual NDA", "MSA", "liability cap", "motion brief", "litigation hold", "indemnification").'
         },
-        limit: {
-          type: 'integer',
-          description: 'Maximum results (1–4, default 2).'
-        }
+        kind: {
+          type: 'string',
+          enum: ['all', 'template', 'clause'],
+          description: 'Filter to templates, clauses, or both.'
+        },
+        limit: { type: 'integer', description: 'Maximum results (1–6, default 4).' }
       },
       required: ['query']
     }
   },
   {
-    name: 'load_clinical_skill',
+    name: 'get_template_or_clause',
     description:
-      'Load a structured AAACN nursing triage skill playbook on demand (progressive disclosure).',
+      'Fetch the full structured Markdown template (with variables and jurisdiction notes) or full clause fallback playbook (standard, pro-customer, pro-vendor, risk signals) by exact id.',
+    parameters: {
+      type: 'object',
+      properties: {
+        id: {
+          type: 'string',
+          description: 'Exact template or clause ID (e.g., "tpl-mutual-nda", "tpl-motion-brief", "clause-liability-cap").'
+        }
+      },
+      required: ['id']
+    }
+  },
+  {
+    name: 'lookup_legal_glossary',
+    description:
+      'Search Tier 4 Legal Glossary & The Indigo Book (CC0) Citation Format Rules for legal definitions, standards of review, burdens of proof, and federal citation formatting.',
+    parameters: {
+      type: 'object',
+      properties: {
+        query: {
+          type: 'string',
+          description: 'Legal term or citation format query (e.g., "de novo", "spoliation", "SCOTUS citation", "ABC test").'
+        },
+        limit: { type: 'integer', description: 'Maximum matches (1–5, default 3).' }
+      },
+      required: ['query']
+    }
+  },
+  {
+    name: 'lookup_state_law',
+    description:
+      'Query DocketKit Tier 5 50-State + D.C. (51-jurisdiction) State Law KB for state-specific statutes of limitations, comparative/contributory fault rules, non-compete laws, ABC vs. common-law worker classification, one-party vs. all-party recording consent, security deposit deadlines, civil answer deadlines, anti-SLAPP strength, privacy/UDAP statutes, small claims caps, and official .gov portal links.',
+    parameters: {
+      type: 'object',
+      properties: {
+        state: {
+          type: 'string',
+          description: '2-letter state code or full state name (e.g., "CA", "Texas", "NY", "VA", "DC") OR cross-state query (e.g., "all-party recording", "banned non-compete").'
+        },
+        limit: { type: 'integer', description: 'Max states to return for cross-state search (1–6, default 3).' }
+      },
+      required: ['state']
+    }
+  },
+  {
+    name: 'load_legal_skill',
+    description:
+      'Load a structured legal practice playbook skill on demand (progressive disclosure).',
     parameters: {
       type: 'object',
       properties: {
         skill_id: {
           type: 'string',
           enum: [
-            'red-flag-abcde-screen',
-            'old-carts-assessment',
-            'sample-and-high-risk',
-            'differential-narrowing',
-            'top-down-disposition',
-            'teach-back-safety-netting',
-            'sbar-clinical-handoff',
-            'symptom-pathways',
-            'pediatric-and-ob-triage',
-            'medication-and-toxidrome-screen'
+            'matter-intake-and-conflict-screen',
+            'discovery-evidence-extraction',
+            'external-research-and-citation-verification',
+            'irac-creac-legal-analysis',
+            'statutory-and-regulatory-interpretation',
+            'contract-review-and-redlining',
+            'brief-and-motion-writing',
+            'contract-and-template-drafting',
+            'deposition-and-discovery-requests',
+            'legal-ethics-and-anti-hallucination-audit'
           ],
-          description: 'ID of the clinical triage skill to load.'
+          description: 'ID of the legal skill to load.'
         }
       },
       required: ['skill_id']
     }
   },
   {
-    name: 'check_red_flags',
+    name: 'check_legal_risk_flags',
     description:
-      'Run TriageKit’s deterministic rule-based clinical safety screener over symptoms, vital signs, and high-risk patient modifiers (blood thinners, pregnancy, infant < 3mo, immunocompromise).',
+      'Run DocketKit’s deterministic legal risk & deadline screener over matter text or contract excerpts (checks criminal custody/warrants, spoliation triggers, served summons/deadlines, severe contract traps, and privilege/PII exposure).',
     parameters: {
       type: 'object',
       properties: {
-        symptoms: {
-          type: 'array',
-          items: { type: 'string' },
-          description: 'List of reported symptoms or clinical observations.'
-        },
         free_text: {
           type: 'string',
-          description: 'Optional natural-language description of the presentation.'
-        },
-        vitals: {
-          type: 'object',
-          properties: {
-            tempF: { type: 'number' },
-            hr: { type: 'number' },
-            sbp: { type: 'number' },
-            dbp: { type: 'number' },
-            rr: { type: 'number' },
-            spo2: { type: 'number' }
-          }
-        },
-        age_years: { type: 'number' },
-        pregnant: { type: 'boolean' },
-        on_blood_thinner: { type: 'boolean' },
-        immunocompromised: { type: 'boolean' }
-      },
-      required: ['symptoms']
-    }
-  },
-  {
-    name: 'check_symptom_differential',
-    description:
-      'Cross-reference reported symptoms and pertinent negatives against Tier 1 KB symptom matrices to surface Must-Not-Miss emergencies, likely patterns, and high-yield discriminating questions.',
-    parameters: {
-      type: 'object',
-      properties: {
-        symptoms: {
-          type: 'array',
-          items: { type: 'string' },
-          description: 'Positive symptoms reported by the patient.'
-        },
-        pertinent_negatives: {
-          type: 'array',
-          items: { type: 'string' },
-          description: 'Symptoms explicitly denied (e.g., "cough", "fever").'
-        },
-        age_group: {
-          type: 'string',
-          enum: ['infant', 'child', 'adult', 'older_adult']
+          description: 'Description of matter facts, deadlines, or contract clause text to screen.'
         }
       },
-      required: ['symptoms']
+      required: ['free_text']
     }
   },
   {
-    name: 'run_clinical_calculator',
+    name: 'run_legal_calculator',
     description:
-      'Execute one of 12 deterministic, validated clinical scoring calculators so clinical risk math is exact and auditable.',
+      'Execute one of 10 deterministic, auditable legal calculators so court deadlines, diversity jurisdiction, contract risk, comparative fault damages, SOL, hearsay, fair use, ABC worker classification, and settlement EV math are exact.',
     parameters: {
       type: 'object',
       properties: {
         calculator: {
           type: 'string',
           enum: [
-            'centor',
-            'crb65',
-            'wells_dvt',
-            'wells_pe',
-            'perc',
-            'qsofa',
-            'befast',
-            'vitals_check',
-            'dehydration',
-            'alvarado',
-            'ottawa_ankle_knee',
-            'peds_vitals_fever'
-          ],
-          description: 'Calculator identifier.'
+            'frcp_deadline_calculator',
+            'contract_risk_scorer',
+            'diversity_jurisdiction_check',
+            'damages_and_interest_calculator',
+            'sol_tracker_calculator',
+            'discovery_proportionality_scorer',
+            'hearsay_triage_tree',
+            'fair_use_four_factor_matrix',
+            'worker_classification_check',
+            'settlement_net_recovery_calculator'
+          ]
         },
         params: {
           type: 'object',
           description:
-            'Boolean/numeric criteria for the chosen calculator: centor: {fever_over_38c, absence_of_cough, anterior_cervical_adenopathy, tonsillar_swelling_or_exudate, age_years}; crb65: {confusion, rr, sbp, dbp, age_years}; wells_dvt: {active_cancer, paralysis_or_cast, bedridden_or_surgery, deep_vein_tenderness, entire_leg_swollen, calf_swelling_gt_3cm, pitting_edema, collateral_superficial_veins, previous_dvt, alternative_diagnosis_likely}; wells_pe: {dvt_signs, pe_most_likely, hr, immobilization_or_surgery, previous_dvt_pe, hemoptysis, malignancy}; perc: {age_years, hr, spo2, unilateral_leg_swelling, hemoptysis, recent_surgery_or_trauma, prior_pe_or_dvt, estrogen_use}; qsofa: {rr, altered_mentation, sbp}; befast: {balance, eyes, face, arm, speech}; vitals_check: {age_years, tempF, hr, sbp, dbp, rr, spo2}; dehydration: {no_urine_gt_12h, dry_mucous_membranes, orthostatic_dizziness, sunken_eyes_or_no_tears, rapid_pulse, unable_to_keep_fluids_down, lethargy_or_confusion}; alvarado: {migration_to_rlq, anorexia, nausea_or_vomiting, rlq_tenderness, rebound_pain, elevated_temp_over_37_3c, wbc_k_ul, left_shift_neutrophils}; ottawa_ankle_knee: {joint ("ankle"|"knee"), malleolar_bone_tenderness, midfoot_navicular_or_5th_mt_tenderness, unable_to_bear_weight_4_steps, age_years, isolated_patella_tenderness, fibular_head_tenderness, unable_to_flex_knee_90}; peds_vitals_fever: {age_months, age_years, tempF, hr, rr, spo2, retractions_or_stridor_at_rest, lethargy_or_poor_perfusion}.'
+            'Parameters for the chosen calculator: frcp_deadline_calculator: {trigger_date (YYYY-MM-DD), rule_preset ("answer_21"|"waiver_us_60"|"removal_30"|"discovery_30"|"rule59_28"|"appeal_30"|"tro_14"), days, service_method ("personal_or_ecf"|"mail")}; contract_risk_scorer: {uncapped_liability, no_consequential_waiver, uncapped_broad_indemnity, broad_ip_assignment, unilateral_modification, auto_renewal_trap, unfavorable_arbitration_venue, overbroad_non_compete, weak_data_security_breach_terms, personal_guarantee_or_cognovit, liability_cap_months_of_fees}; diversity_jurisdiction_check: {plaintiff_states: string[], defendant_states: string[], amount_in_controversy: number, is_removal?: boolean, forum_state?: string, includes_llc_or_partnership?: boolean}; damages_and_interest_calculator: {principal_damages, mitigation_offset?, annual_interest_rate_pct?, days_elapsed?, compound_interest?, statutory_multiplier?, plaintiff_fault_pct?, state_code?, comparative_fault_rule? ("pure_comparative"|"modified_50"|"modified_51"|"contributory")}; sol_tracker_calculator: {accrual_date (YYYY-MM-DD), limitation_years, limitation_months?, tolling_days?, state_code?}; discovery_proportionality_scorer: {estimated_doc_count, amount_in_controversy, review_cost_per_doc?, issue_centrality?}; hearsay_triage_tree: {out_of_court_statement, offered_for_truth, opposing_party_statement?, business_record_803_6?, present_sense_or_excited_803_1_2?, state_of_mind_803_3?, declarant_unavailable_804?, former_testimony_or_against_interest_804?, criminal_testimonial_statement?}; fair_use_four_factor_matrix: {highly_transformative, commercial_use, factual_or_published_work, small_portion_no_heart_of_work, substitutes_in_primary_or_licensing_market}; worker_classification_check: {state_code?, company_controls_schedule_and_methods, work_is_core_to_company_business, worker_has_independent_business_and_clients, company_provides_tools_and_expenses?, indefinite_or_exclusive_relationship?}; settlement_net_recovery_calculator: {win_probability_pct, expected_verdict, settlement_offer, contingency_fee_pct?, estimated_hourly_fees?, litigation_costs?, liens_or_subrogation?}.'
         }
       },
       required: ['calculator', 'params']
     }
   },
   {
-    name: 'update_triage_chart',
+    name: 'get_project_context',
     description:
-      'Update the live Clinical Triage Chart sidebar (AAACN ADPIE stage, Disposition Tier 1–5, OLD CARTS, SAMPLE, vitals, possibilities to discuss, return precautions, and SBAR clinician handoff notes).',
-    parameters: {
-      type: 'object',
-      properties: {
-        adpiePhase: {
-          type: 'string',
-          enum: ['assess', 'determine', 'plan', 'implement', 'evaluate']
-        },
-        chiefComplaint: { type: 'string' },
-        dispositionTier: { type: 'integer', enum: [1, 2, 3, 4, 5] },
-        dispositionSummary: { type: 'string' },
-        oldCarts: {
-          type: 'object',
-          properties: {
-            onset: { type: 'string' },
-            location: { type: 'string' },
-            duration: { type: 'string' },
-            characteristics: { type: 'string' },
-            aggravating: { type: 'string' },
-            relieving: { type: 'string' },
-            treatmentsTried: { type: 'string' },
-            severity: { type: 'string' }
-          }
-        },
-        sample: {
-          type: 'object',
-          properties: {
-            allergies: { type: 'string' },
-            medications: { type: 'string' },
-            pastHistory: { type: 'string' },
-            lastIntakeOrPregnancy: { type: 'string' },
-            events: { type: 'string' }
-          }
-        },
-        vitals: {
-          type: 'object',
-          properties: {
-            tempF: { type: 'number' },
-            hr: { type: 'number' },
-            sbp: { type: 'number' },
-            dbp: { type: 'number' },
-            rr: { type: 'number' },
-            spo2: { type: 'number' }
-          }
-        },
-        reportedSymptoms: { type: 'array', items: { type: 'string' } },
-        pertinentNegatives: { type: 'array', items: { type: 'string' } },
-        possibilitiesToDiscuss: {
-          type: 'array',
-          items: {
-            type: 'object',
-            properties: {
-              title: { type: 'string' },
-              likelihood: {
-                type: 'string',
-                enum: ['must_not_miss', 'high', 'moderate', 'lower']
-              },
-              articleId: { type: 'string' },
-              note: { type: 'string' }
-            },
-            required: ['title', 'likelihood']
-          }
-        },
-        returnPrecautions: { type: 'array', items: { type: 'string' } },
-        sbarNotes: {
-          type: 'object',
-          properties: {
-            situation: { type: 'string' },
-            background: { type: 'string' },
-            assessment: { type: 'string' },
-            recommendation: { type: 'string' }
-          }
-        }
-      }
-    }
-  },
-  {
-    name: 'get_patient_profile',
-    description:
-      'Read the user’s local browser Personal Health Profile (demographics, allergies, medications with high-risk flags, chronic conditions, and saved memories). Respects the per-session "Include My Profile" toggle.',
+      'Read the active Legal Project / Matter metadata (jurisdiction, state code, client role, parties, upcoming deadlines, Discovery Vault document inventory, existing drafts, and recent verified facts). Respects General Q&A ethical wall mode.',
     parameters: {
       type: 'object',
       properties: {}
     }
   },
   {
-    name: 'propose_profile_memory',
+    name: 'search_project_documents',
     description:
-      'Propose saving a durable newly disclosed allergy, medication, condition, or longitudinal health memory to the user’s local Health Profile. Displays an inline Save/Dismiss confirmation card (never writes without user approval).',
+      'Search across ALL uploaded discovery exhibits, contracts, pleadings, and emails in the active Project’s IndexedDB Discovery Vault using BM25 + Bates matching. Returns exact Bates numbers, page numbers, excerpts, and [[doc:docId:pN]] citation tokens.',
+    parameters: {
+      type: 'object',
+      properties: {
+        query: {
+          type: 'string',
+          description: 'Search phrase, clause name, person/party name, date, dollar amount, or Bates number.'
+        },
+        doc_type: {
+          type: 'string',
+          enum: ['all', 'contract', 'pleading', 'correspondence', 'evidence_exhibit', 'deposition', 'statute_case', 'other']
+        },
+        limit: { type: 'integer', description: 'Maximum page hits (1–12, default 6).' }
+      },
+      required: ['query']
+    }
+  },
+  {
+    name: 'read_project_document',
+    description:
+      'Read specific Bates-numbered page range(s) of a Discovery Vault document in full so you can quote verbatim and cite exact pages ([[doc:docId:pN]]).',
+    parameters: {
+      type: 'object',
+      properties: {
+        doc_id: { type: 'string', description: 'Vault document ID from get_project_context or search_project_documents.' },
+        start_page: { type: 'integer', description: 'First page number (1-indexed, default 1).' },
+        end_page: { type: 'integer', description: 'Last page number (inclusive, max 8 pages per call).' }
+      },
+      required: ['doc_id']
+    }
+  },
+  {
+    name: 'update_matter_workbench',
+    description:
+      'Update the live Matter Workbench sidebar (IRAC workflow phase, Risk & Urgency Tier 1–5, headline, jurisdiction, issues matrix, IRAC notes, and recommended next steps). Call as your final tool call on substantive legal analyses.',
+    parameters: {
+      type: 'object',
+      properties: {
+        workflowPhase: { type: 'string', enum: ['intake', 'research', 'analyze', 'draft', 'verify'] },
+        matterHeadline: { type: 'string' },
+        jurisdictionDetected: { type: 'string' },
+        riskTier: { type: 'integer', enum: [1, 2, 3, 4, 5] },
+        riskSummary: { type: 'string' },
+        issuesMatrix: {
+          type: 'array',
+          items: {
+            type: 'object',
+            properties: {
+              issue: { type: 'string' },
+              strength: { type: 'string', enum: ['critical_risk', 'strong', 'contested', 'weak_or_gap'] },
+              playbookId: { type: 'string' },
+              ruleRef: { type: 'string' },
+              note: { type: 'string' }
+            },
+            required: ['issue', 'strength']
+          }
+        },
+        actionItemsAndNextSteps: { type: 'array', items: { type: 'string' } },
+        iracNotes: {
+          type: 'object',
+          properties: {
+            issue: { type: 'string' },
+            rule: { type: 'string' },
+            application: { type: 'string' },
+            conclusion: { type: 'string' }
+          }
+        }
+      }
+    }
+  },
+  {
+    name: 'propose_project_update',
+    description:
+      'Propose adding a durable verified record (party, court/contract deadline, Bates-cited evidence chronology fact, privilege log entry, or strategy note) to the active Legal Project. Displays an inline Save/Dismiss approval card — never silently mutates verified matter data.',
     parameters: {
       type: 'object',
       properties: {
         target: {
           type: 'string',
-          enum: ['allergy', 'medication', 'condition', 'memory_note']
+          enum: ['party', 'deadline', 'evidence_fact', 'privilege_entry', 'project_note']
         },
-        category: {
-          type: 'string',
-          enum: [
-            'symptom_pattern',
-            'medication_tolerance',
-            'past_episode',
-            'care_preference',
-            'lifestyle_context'
-          ]
-        },
-        summary: {
-          type: 'string',
-          description: 'Concise, clear text to save if the user approves.'
-        },
+        summary: { type: 'string', description: 'Clear concise description of the record to add.' },
         structuredData: {
           type: 'object',
-          properties: {
-            name: { type: 'string' },
-            reaction: { type: 'string' },
-            dose: { type: 'string' },
-            highRiskFlag: {
-              type: 'string',
-              enum: ['anticoagulant', 'immunosuppressant', 'insulin_sulfonylurea', 'antiplatelet', 'none']
-            }
-          }
+          description:
+            'Target-specific fields: party={name, role, counsel?}; deadline={label, date (YYYY-MM-DD), type, ruleBasis?}; evidence_fact={date, event, sourceDocId?, batesOrPage?, quote?, favorability ("favorable"|"adverse"|"neutral"|"disputed"), issueTags?: string[]}; privilege_entry={batesRange, date, author, recipients, documentDescription, privilegeClaim, basis}; project_note={category, note, pinned?}.'
         },
-        reason: {
-          type: 'string',
-          description: 'Brief explanation of why saving this helps future triage.'
-        }
+        reason: { type: 'string', description: 'Why saving this helps the legal matter.' }
       },
       required: ['target', 'summary', 'reason']
+    }
+  },
+  {
+    name: 'save_work_product_draft',
+    description:
+      'Save or update a structured Legal Work Product Draft (Brief/Motion, Research Memo, Contract Draft, Contract Redline Report, Discovery Requests, Demand Letter, Litigation Hold, Chronology, or Privilege Log) inside the active Project’s Work Product Studio for side-by-side preview, revision history, and Markdown/Word/PDF export.',
+    parameters: {
+      type: 'object',
+      properties: {
+        artifact_id: {
+          type: 'string',
+          description: 'Optional existing artifact ID to create a new revision of an existing draft.'
+        },
+        kind: {
+          type: 'string',
+          enum: [
+            'brief_motion',
+            'research_memo',
+            'contract_draft',
+            'contract_redline_report',
+            'discovery_requests',
+            'demand_letter',
+            'litigation_hold',
+            'chronology',
+            'privilege_log',
+            'other'
+          ]
+        },
+        title: { type: 'string', description: 'Clear document title (e.g., "Acme MSA Clause Redline Report").' },
+        content_markdown: {
+          type: 'string',
+          description: 'Full well-structured Markdown content of the legal draft (including [COUNSEL REVIEW] placeholders where jurisdiction or record verification is needed).'
+        },
+        template_id: { type: 'string', description: 'Optional Tier 3 template ID used as the foundation.' },
+        revision_note: { type: 'string', description: 'Brief note describing this draft or revision.' }
+      },
+      required: ['kind', 'title', 'content_markdown']
     }
   }
 ];

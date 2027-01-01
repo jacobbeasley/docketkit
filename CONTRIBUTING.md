@@ -1,24 +1,26 @@
-# Contributing to TriageKit
+# Contributing to DocketKit
 
-Thank you for helping improve TriageKit! We warmly welcome contributions from **software engineers, accessibility specialists, and licensed clinicians / nurses / medical educators** who want to audit protocols, sharpen triage accuracy, or improve usability.
+Thank you for helping improve **DocketKit**! We warmly welcome contributions from **software engineers, accessibility specialists, paralegals, law librarians, and licensed attorneys** who want to audit legal playbooks, keep our 50-State + D.C. statutory summaries current, sharpen accuracy benchmarks, or improve client-side privacy and usability.
 
-> **Important Scope Reminder:** TriageKit is strictly an **educational health reference and visit-preparation toolkit**, not a medical device. All contributions must preserve non-diagnostic framing (*"possibilities to discuss with a clinician"*), zero prescription recommendations, and immediate 911/988 emergency escalation rules.
+> **Important Scope Reminder (Zero UPL):** DocketKit is strictly an **educational legal research, discovery organization, contract review, and drafting-preparation toolkit**, not a law firm or substitute for licensed legal counsel. All contributions must preserve non-legal-advice framing, unverified-AI-draft headers on exported work product, strict refusal of illegal obstruction/forgery/perjury facilitation, and immediate Tier 1 warnings for active subpoenas, TROs, custodial interrogations, or imminent deadlines.
 
 ---
 
 ## Ways to Contribute
 
-1. **Clinical Monograph & Skill Audits (Clinicians & Nurses Especially Welcome!):**
-   - Review our 44 Tier 1 monographs under `src/lib/kb/articles/` and 8 AAACN nursing triage skills in `src/lib/kb/skills.ts`.
-   - Cite authoritative public-domain or guideline sources (e.g., NIH/MedlinePlus, CDC, AAACN, AHRQ, AHA/ACC, IDSA, ACEP, WHO IITT) in every clinical PR.
-   - Never copy copyrighted proprietary text verbatim — write clear, original, plain-language clinical syntheses.
-2. **Expanding the 30-Case Triage Accuracy Benchmark:**
-   - Add realistic, non-leading patient vignettes (never naming the disease in the user prompt) to `tests/triageAccuracy.dataset.ts` to test atypical presentations, benign mimics, and special populations.
-3. **Deterministic Calculators & Red-Flag Rules:**
-   - Add unit tests in `tests/calculators.test.ts` or `tests/safety.test.ts` covering both positive triggers and negated pertinent negatives (*"no fever, no chest pain"*) so false-positive emergency banners remain at zero.
-4. **Frontend, Accessibility & Provider Improvements:**
-   - Preserve our **zero-framework core** (pure Svelte 5 + TypeScript + Vite + hand-crafted WCAG 2.1 AA CSS, with zero backend and zero third-party UI/CSS/AI-SDK frameworks).
-   - Keep heavy optional runtimes (like `@mlc-ai/web-llm` and `pdfjs-dist`) strictly lazy-loaded via dynamic `import()` so initial page load stays fast.
+1. **50-State + D.C. Statutory Audits & Tier 1 Playbooks:**
+   - Review individual state profiles under `data-sources/states/<ABBR>.json` (compiled via `npm run build:states` into `public/data/state-law.json`) and Tier 1 playbooks under `src/lib/kb/articles/`.
+   - Always link to **official `.gov` state legislatures and judiciaries** or public-domain federal anchors (`uscourts.gov`, `uscode.house.gov`).
+   - Never copy copyrighted proprietary treatises, West headnotes, or commercial bar outlines verbatim — write clear, original, public-domain syntheses.
+2. **Expanding the 50-Case Legal Accuracy Benchmark:**
+   - Add realistic legal, discovery, state-law, contract-trap, and adversarial test cases to `tests/legalAccuracy.dataset.ts`.
+3. **Deterministic Legal Calculators & Risk-Flag Rules:**
+   - Add unit tests in `tests/calculators.test.ts` or `tests/safety.test.ts` covering both positive triggers and negated statements (*"no subpoena, no lawsuit, no TRO"*) so false-positive Tier 1/2 alerts remain at zero.
+4. **Browser MCP Client & Optional Bridge Improvements:**
+   - Keep `src/lib/mcp/client.ts` zero-dependency (native browser `fetch` + Streamable HTTP / SSE) and maintain strict secret redaction (`traceSanitizer.ts`), untrusted-web-content prompt-injection framing, and SSRF protection in `scripts/mcp-local-bridge.mjs`.
+5. **Frontend, Accessibility & Provider Improvements:**
+   - Preserve our **zero-framework core** (pure Svelte 5 runes + TypeScript + Vite + hand-crafted WCAG 2.1 AA CSS, with zero backend and zero third-party UI/CSS/AI-SDK/MCP-SDK packages).
+   - Keep heavy optional runtimes (`@mlc-ai/web-llm` and `pdfjs-dist`) strictly lazy-loaded via dynamic `import()`.
 
 ---
 
@@ -29,30 +31,39 @@ Requirements: **Node.js ≥ 20**
 ```bash
 npm install
 npm run dev
+# Optional keyless DuckDuckGo State & Web Legal Search MCP bridge:
+npm run mcp:bridge
 ```
 
 ## Required Checks Before Opening a Pull Request
 
-Run all offline verification commands locally (these also run automatically in CI):
+Run all offline verification commands locally (these also run automatically in GitHub Actions):
 
 ```bash
-# 1. Offline unit, calculator, KB, safety, attachment, profile & dataset tests
+# 1. Validate & compile all 51 jurisdiction JSON files
+npm run build:states
+
+# 2. Offline unit, safety, KB, calculator, Vault, MCP & export tests
 npm test
 
-# 2. Svelte 5 & TypeScript typecheck (must pass with 0 errors and 0 warnings)
+# 3. Svelte 5 & TypeScript typecheck (0 errors, 0 warnings)
 npm run check
 
-# 3. Static production build
+# 4. Static production Vite build
 npm run build
 ```
 
-### Optional: Running the Live 30-Case Clinical Accuracy Benchmark
-
-If your PR edits `src/lib/kb/skills.ts`, `src/lib/kb/redFlags.ts`, `src/lib/ai/systemPrompt.ts`, or `src/lib/kb/articles/*`, please run the live accuracy benchmark and include before/after metrics in your PR description:
+### Optional: Running Live Zero-Cost Local Ollama (Qwen) Benchmarks
 
 ```bash
-# Uses GEMINI_API_KEY + gemini-4-helium by default (or override via TRIAGE_EVAL_PROVIDER / TRIAGE_EVAL_MODEL)
+# Live local Ollama + built-in DuckDuckGo MCP integration test
+npm run test:mcp:live
+
+# 50-case legal accuracy evaluation (defaults to local Ollama qwen3.5:9b at $0 API cost)
 npm run test:eval
+
+# Local WebLLM compact JSON-envelope harness benchmark (defaults to Ollama qwen3.5:4b)
+npm run test:eval:local
 ```
 
 ---
@@ -60,6 +71,6 @@ npm run test:eval
 ## Pull Request Guidelines
 
 - Keep PRs focused and well-scoped.
-- For clinical changes, explain the clinical rationale and cite guideline/public-domain references.
-- Never commit API keys, `.env` files, real patient data, or personal health profiles.
+- For legal-content changes, cite official `.gov` or public-domain statutory/rule sources.
+- Never commit API keys, `.env*` files, `mcp-bridge.config.json`, or real confidential client/matter files.
 - All contributions are licensed under the **[Apache License, Version 2.0](LICENSE)**.

@@ -1,17 +1,21 @@
 /**
- * Origin-safe namespaced storage helpers for GitHub Pages (username.github.io/repo/).
- * Every key is strictly prefixed with `triagekit_v1_` so TriageKit never collides
- * with other repositories hosted under the same GitHub Pages domain.
+ * Origin-safe namespaced storage helpers for GitHub Pages (username.github.io/docketkit/).
+ * Every key is strictly prefixed with `docketkit_v1_` so DocketKit never collides
+ * with TriageKit or any other repository hosted under the same GitHub Pages domain.
  */
 
-export const STORAGE_PREFIX = 'triagekit_v1_';
+export const STORAGE_PREFIX = 'docketkit_v1_';
+export const VAULT_DB_NAME = 'docketkit_v1_db';
 
 export const STORAGE_KEYS = {
   consent: `${STORAGE_PREFIX}consent`,
   theme: `${STORAGE_PREFIX}theme`,
   settings: `${STORAGE_PREFIX}settings`,
   sessionKeys: `${STORAGE_PREFIX}session_keys`,
-  profile: `${STORAGE_PREFIX}profile`,
+  mcpConfig: `${STORAGE_PREFIX}mcp_config`,
+  mcpLocalKeys: `${STORAGE_PREFIX}mcp_keys`,
+  mcpSessionKeys: `${STORAGE_PREFIX}mcp_session_keys`,
+  projects: `${STORAGE_PREFIX}projects`,
   sessions: `${STORAGE_PREFIX}sessions`
 } as const;
 
@@ -53,10 +57,11 @@ export function getSessionStorage(): Storage | undefined {
 }
 
 /**
- * Selectively wipes ONLY TriageKit keys (`triagekit_v1_*`), preserving any other
+ * Selectively wipes ONLY DocketKit keys (`docketkit_v1_*`) and optionally
+ * the DocketKit IndexedDB Vault (`docketkit_v1_db`), preserving any other
  * GitHub Pages apps hosted on the same origin.
  */
-export function wipeTriageKitStorage(): { removedLocal: number; removedSession: number } {
+export function wipeDocketKitStorage(): { removedLocal: number; removedSession: number } {
   let removedLocal = 0;
   let removedSession = 0;
 
@@ -87,6 +92,14 @@ export function wipeTriageKitStorage(): { removedLocal: number; removedSession: 
     for (const k of keysToRemove) {
       ss.removeItem(k);
       removedSession++;
+    }
+  }
+
+  if (typeof indexedDB !== 'undefined') {
+    try {
+      indexedDB.deleteDatabase(VAULT_DB_NAME);
+    } catch {
+      // Ignore deletion errors in restricted environments
     }
   }
 

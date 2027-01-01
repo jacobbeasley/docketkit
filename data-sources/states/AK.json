@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Check local judicial district standing orders, Alaska Rules of Civil Procedure (including Civil Rule 82 partial attorney fee-shifting), and court administrative rules before filing.",
+    "Statutory limitation periods are subject to tolling (e.g., minority or legal incapacity under AS 09.10.140), discovery rules, and specialized notice or pre-suit requirements.",
+    "Verify current codified statutory text and any post-2026 legislative or judicial rule amendments directly on akleg.gov and courts.alaska.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "none",
+    "antiSlappSummary": "Alaska has no anti-SLAPP statute; defendants rely on standard dispositive motions (e.g., Alaska R. Civ. P. 12(b)(6) or summary judgment) and general prevailing-party partial fee-shifting under Civil Rule 82.",
+    "comparativeFaultRule": "pure_comparative",
+    "comparativeFaultSummary": "Pure comparative fault under AS 09.17.060: a claimant's contributory fault does not bar recovery but diminishes compensatory damages proportionately; multi-defendant fault allocation is several only under AS 09.17.080.",
+    "proceduralCode": "Alaska Rules of Civil Procedure (and AS Title 09)",
+    "standardAnswerDeadline": "20 days after service (40 days for the State of Alaska or state officers/agencies) under Alaska R. Civ. P. 12(a)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Implied covenant of good faith and fair dealing (implied in every Alaska employment contract)",
+      "Public policy / retaliatory discharge exceptions",
+      "Implied-in-fact contract from employee handbooks, policy manuals, or oral assurances"
+    ],
+    "autoRenewalLawSummary": "No general statewide consumer automatic renewal statute enacted; governed by general contract law, the Alaska Unfair Trade Practices and Consumer Protection Act (AS 45.50.471), sector-specific rules (e.g., insurance under AS 21.36.240), and federal ROSCA.",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "No statutory ban; governed by common law reasonableness (protectable interest, duration, geographic scope, undue hardship). Overbroad covenants are judicially modified ('blue-penciled') only if drafted in good faith.",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "Alaska uses different standards by statute: a 3-prong ABC test with a two-part Prong B for Unemployment Insurance (AS 23.20.525(a)(8)), a strict multi-factor statutory test for Workers' Compensation (AS 23.30.230(a)(12)), and economic realities / common-law factors for wage-and-hour claims."
+  },
+  "courtSystem": {
+    "highestCourt": "Alaska Supreme Court",
+    "intermediateAppellate": "Alaska Court of Appeals (criminal, post-conviction, and juvenile delinquency appeals only; civil Superior Court appeals go directly to the Supreme Court, and District Court appeals go to Superior Court)",
+    "smallClaimsCitation": "Alaska Stat. \u00a7 22.15.040",
+    "smallClaimsLimit": "$10,000 (exclusive of interest, costs, and attorney fees; $20,000 for Dept. of Labor wage claims)",
+    "trialCourt": "Superior Court (general jurisdiction) & District Court (limited jurisdiction, civil up to $100,000)"
+  },
+  "federalCircuit": "9th Circuit",
+  "id": "state-ak",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "akleg.gov",
+    "courts.alaska.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Alaska State Legislature \u2014 Alaska Statutes",
+      "url": "https://www.akleg.gov/basis/statutes.asp"
+    },
+    {
+      "label": "Alaska Court System",
+      "url": "https://courts.alaska.gov/"
+    },
+    {
+      "label": "AlaskaLawHelp (Legal Aid Portal)",
+      "url": "https://www.alaskalawhelp.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific / breach notice laws apply, including the Personal Information Protection Act, AS 45.48.010\u2013.090, and Genetic Privacy Act)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under Alaska Stat. \u00a7 42.20.310; unlawful to use an eavesdropping device to hear or record a conversation without the consent of at least one participant.",
+    "udapStatute": "Alaska Unfair Trade Practices and Consumer Protection Act (AS 45.50.471\u2013.561)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "7-day written notice to pay or quit (AS 34.03.220(b)); add 3 days if served by mail",
+    "habitabilitySummary": "Under the Alaska Uniform Residential Landlord and Tenant Act (AS 34.03.100), landlords must maintain fit, habitable premises, clean common areas, working plumbing/heating/electrical/water, and smoke/CO detectors; tenants may deliver a 10-day written notice to remedy material noncompliance (AS 34.03.160).",
+    "securityDepositCap": "2 months' periodic rent (plus up to 1 month's rent pet deposit under AS 34.03.070(h)); cap does not apply when monthly rent exceeds $2,000 (AS 34.03.070(a))",
+    "securityDepositReturnDays": "14 days if tenant gives proper notice and no deductions are made; 30 days with an itemized written statement if deductions are taken or tenant fails to give proper notice (AS 34.03.070(g))"
+  },
+  "stateCode": "AK",
+  "stateName": "Alaska",
+  "statutesOfLimitations": {
+    "citations": [
+      "Alaska Stat. \u00a7 09.10.050",
+      "Alaska Stat. \u00a7 09.10.053",
+      "Alaska Stat. \u00a7 09.10.070",
+      "Alaska Stat. \u00a7 23.10.130",
+      "Alaska Stat. \u00a7 45.02.725"
+    ],
+    "employmentWage": "2 years for Alaska Wage & Hour Act minimum wage/overtime claims (AS 23.10.130); 3 years for contract-based wage claims (AS 09.10.053) or willful FLSA violations",
+    "fraud": "2 years (AS 09.10.070(a); discovery rule applies)",
+    "oralContract": "3 years (AS 09.10.053)",
+    "personalInjury": "2 years (AS 09.10.070(a); discovery rule applies)",
+    "propertyDamage": "2 years for personal property (AS 09.10.070(a)(3)); 6 years for injury to or trespass on real property (AS 09.10.050)",
+    "writtenContract": "3 years (AS 09.10.053); 4 years for UCC sale-of-goods contracts (AS 45.02.725)"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local Maine District and Superior Court rules, administrative orders, and municipal ordinances (such as local residential eviction notice or rent-stabilization ordinances in Portland) can impose stricter timelines or requirements than baseline state statutes.",
+    "Statutory limitation periods are subject to tolling and discovery exceptions (such as minority, fraudulent concealment under 14 M.R.S. \u00a7 859, and shortened 365-day notice/2-year suit limits under the Maine Tort Claims Act, 14 M.R.S. \u00a7\u00a7 8107, 8110).",
+    "Verify the current codified text on legislature.maine.gov/statutes and effective dates of recent 2025\u20132026 session laws before relying on any threshold or statutory provision in a live matter."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Maine enacted the Uniform Public Expression Protection Act (UPEPA), 14 M.R.S. \u00a7\u00a7 731\u2013742 (effective January 1, 2025, repealing former 14 M.R.S. \u00a7 556). It broadly protects speech, press, assembly, association, and governmental petitioning on matters of public concern, authorizes an expedited motion to dismiss within 60 days with an automatic stay of discovery, provides an interlocutory appeal as of right, and mandates attorney's fees and costs to a prevailing movant.",
+    "comparativeFaultRule": "modified_50",
+    "comparativeFaultSummary": "Modified comparative negligence (50% bar) under 14 M.R.S. \u00a7 156: a claimant found equally at fault (50% or more) with the defendant(s) is barred from recovery; if less than 50% at fault, damages are reduced to a just and equitable extent having regard to the claimant's share of responsibility.",
+    "proceduralCode": "Maine Rules of Civil Procedure (M.R. Civ. P.) and Title 14 M.R.S.",
+    "standardAnswerDeadline": "20 days after service of summons and complaint (M.R. Civ. P. 12(a); 50 days if served outside the continental U.S. or Canada)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Express or clear, explicit implied contract terms limiting termination to 'for cause' (Maine courts strictly construe employee handbooks)",
+      "Statutory public-policy and anti-retaliation protections, including the Maine Whistleblowers' Protection Act (26 M.R.S. \u00a7 833) and workers' compensation retaliation (39-A M.R.S. \u00a7 353)",
+      "Maine Human Rights Act anti-discrimination and protected leave prohibitions (5 M.R.S. \u00a7 4572)"
+    ],
+    "autoRenewalLawSummary": "Under 10 M.R.S. \u00a7\u00a7 1210-C and 1210-D (amended by P.L. 2025, c. 376, effective January 1, 2026), enumerated digital/online subscription services and health club memberships require clear pre-enrollment disclosures, affirmative consent, online/same-method ('click-to-cancel') cancellation, and 30-to-60-day renewal reminders for terms of 12 months or more renewing for over 1 month. Violations constitute Maine UTPA violations and entitle consumers to a refund or credit equal to 3 times (treble) unauthorized amounts billed.",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Under 26 M.R.S. \u00a7 599-A, non-compete agreements are prohibited for employees earning at or below 400% of the federal poverty level, require pre-offer disclosure and at least 3 business days to review before signing, and generally take effect only after 1 year of employment or 6 months from signing (whichever is later), carrying a $5,000 minimum civil penalty. Effective July 13, 2026 (L.D. 2200 / P.L. 2025, c. 718), non-compete agreements are also prohibited for licensed health care practitioners who do not hold an ownership interest in the employing entity.",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "Under 26 M.R.S. \u00a7 1043(11)(E) (aligned across unemployment, wage-hour, and workers' compensation), services for remuneration are presumed to be employment unless the hiring entity proves freedom from direction and control plus all 5 mandatory criteria (control of means/progress, independently established business, opportunity for profit/loss, hiring/paying own assistants, availability to client community) and at least 3 of 7 additional criteria."
+  },
+  "courtSystem": {
+    "highestCourt": "Maine Supreme Judicial Court (sitting as the Law Court)",
+    "intermediateAppellate": "None (appeals generally go directly to the Supreme Judicial Court sitting as the Law Court, though District Court small claims and certain administrative appeals are heard in Superior Court)",
+    "smallClaimsCitation": "14 M.R.S. \u00a7 7482 (as amended by P.L. 2025, c. 261)",
+    "smallClaimsLimit": "$10,000 (exclusive of interest and costs; increased from $6,000 effective January 1, 2026)",
+    "trialCourt": "Maine Superior Court (general jurisdiction, jury trials) and Maine District Court (limited jurisdiction, non-jury, including Small Claims, Family, and FED/evictions)"
+  },
+  "federalCircuit": "1st Circuit",
+  "id": "state-me",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "legislature.maine.gov",
+    "courts.maine.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Maine Revised Statutes (Maine Legislature)",
+      "url": "https://legislature.maine.gov/statutes"
+    },
+    {
+      "label": "Maine Judicial Branch (State Courts)",
+      "url": "https://www.courts.maine.gov/"
+    },
+    {
+      "label": "Pine Tree Legal Assistance (Legal Aid)",
+      "url": "https://www.ptla.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (L.D. 1977 failed in 2024 and L.D. 1822 failed in April 2026; sector-specific broadband ISP opt-in privacy under 35-A M.R.S. \u00a7 9301 and data breach notification under 10 M.R.S. \u00a7 1346 et seq. apply)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "Under Maine's Interception of Wire and Oral Communications Act (15 M.R.S. \u00a7\u00a7 709\u2013710), only a non-participant acting without prior authority from the sender or receiver commits an unlawful 'intercept' (Class C crime; civil damages under \u00a7 711), making Maine functionally a one-party/participant consent state. However, hidden audio or visual recording in private places with a reasonable expectation of privacy (e.g., bathrooms, bedrooms) is prohibited under 17-A M.R.S. \u00a7 511.",
+    "udapStatute": "Maine Unfair Trade Practices Act (UTPA), 5 M.R.S. \u00a7\u00a7 205-A to 214 (core prohibition at 5 M.R.S. \u00a7 207)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "7-day written Notice to Quit (permitted once rent is at least 7 days past due under 14 M.R.S. \u00a7 6002(1)); tenant may void the notice by paying all arrears before the 7-day period expires (self-help evictions are prohibited)",
+    "habitabilitySummary": "Every residential lease carries an implied warranty of habitability under 14 M.R.S. \u00a7 6021 requiring premises fit for human habitation (including heat capable of maintaining at least 68\u00b0F when landlord-supplied). After notice and failure to repair, tenants may pursue rent withholding, lease termination, or statutory repair-and-deduct remedies (14 M.R.S. \u00a7 6026).",
+    "securityDepositCap": "2 months' rent (14 M.R.S. \u00a7 6032)",
+    "securityDepositReturnDays": "30 days under a written lease (or shorter lease term), or 21 days for a tenancy at will, with a written itemized statement of deductions; wrongful withholding forfeits the right to retain any portion and allows double damages plus fees (14 M.R.S. \u00a7\u00a7 6033\u20136034)"
+  },
+  "stateCode": "ME",
+  "stateName": "Maine",
+  "statutesOfLimitations": {
+    "citations": [
+      "14 M.R.S. \u00a7 752",
+      "14 M.R.S. \u00a7 753",
+      "14 M.R.S. \u00a7 859",
+      "11 M.R.S. \u00a7 2-725",
+      "24 M.R.S. \u00a7 2902"
+    ],
+    "employmentWage": "6 years for state unpaid wage/final pay claims under 26 M.R.S. \u00a7\u00a7 626, 626-A and 14 M.R.S. \u00a7 752 (2 years, or 3 years if willful, under federal FLSA; 300 days to file with MHRC for discrimination/whistleblower claims)",
+    "fraud": "6 years from accrual, or 6 years from discovery in cases of fraud or fraudulent concealment under 14 M.R.S. \u00a7 859",
+    "oralContract": "6 years from accrual under 14 M.R.S. \u00a7 752 (4 years for qualifying UCC goods contracts under 11 M.R.S. \u00a7 2-725)",
+    "personalInjury": "6 years from accrual generally under 14 M.R.S. \u00a7 752 (3 years for medical malpractice under 24 M.R.S. \u00a7 2902; 2 years for libel/slander under 14 M.R.S. \u00a7 753 and Maine Tort Claims Act actions under 14 M.R.S. \u00a7 8110)",
+    "propertyDamage": "6 years from accrual under 14 M.R.S. \u00a7 752 (shorter 365-day notice and 2-year limit apply to governmental entities under the Maine Tort Claims Act)",
+    "writtenContract": "6 years from accrual under 14 M.R.S. \u00a7 752 (4 years for UCC sale of goods under 11 M.R.S. \u00a7 2-725; 20 years for witnessed/attested promissory notes under 14 M.R.S. \u00a7 751)"
+  }
+}

@@ -37,13 +37,11 @@ textarea {
   color: inherit;
 }
 
-/* High-contrast keyboard focus rings (WCAG 2.1 AA) */
 :focus-visible {
   outline: 2.5px solid var(--focus-ring);
   outline-offset: 2px;
 }
 
-/* Screen-reader only utility */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -56,7 +54,6 @@ textarea {
   border: 0;
 }
 
-/* Visible-on-focus Skip Link */
 .skip-link {
   position: fixed;
   top: -100px;
@@ -75,7 +72,6 @@ textarea {
   top: 12px;
 }
 
-/* Reusable Button Primitives */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -162,7 +158,6 @@ textarea {
   border-radius: var(--radius-md);
 }
 
-/* Inputs */
 .field-input,
 .field-select,
 .field-textarea {
@@ -190,7 +185,6 @@ textarea {
   margin-bottom: 4px;
 }
 
-/* Cards & Badges */
 .card {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -218,6 +212,12 @@ textarea {
   background: var(--brand-soft);
   border-color: var(--brand-border);
   color: var(--brand);
+}
+
+.badge-gold {
+  background: var(--accent-gold-bg);
+  border-color: var(--accent-gold-border);
+  color: var(--accent-gold);
 }
 
 .tier-1 {
@@ -250,7 +250,7 @@ textarea {
   color: var(--tier5-text);
 }
 
-/* Rendered Clinical Markdown & Wiki Citation Chips */
+/* Rendered Legal Markdown & Clickable Citation Chips */
 .md-body .md-p {
   margin: 0 0 0.65rem;
 }
@@ -280,12 +280,56 @@ textarea {
   margin-bottom: 0.3rem;
 }
 
+.md-body .md-quote {
+  margin: 0.5rem 0;
+  padding: 8px 12px;
+  border-left: 3px solid var(--brand-border);
+  background: var(--bg-subtle);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 0.9rem;
+}
+
 .md-body .md-code {
   font-family: var(--font-mono);
   font-size: 0.84em;
   background: var(--bg-subtle);
   padding: 1px 5px;
   border-radius: 4px;
+}
+
+.md-body .md-pre {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  margin: 0.5rem 0;
+}
+
+.md-body .md-table-wrap {
+  overflow-x: auto;
+  margin: 0.5rem 0;
+}
+
+.md-body .md-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+}
+
+.md-body .md-table th,
+.md-body .md-table td {
+  border: 1px solid var(--border-subtle);
+  padding: 6px 9px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.md-body .md-table th {
+  background: var(--bg-subtle);
+  font-weight: 700;
 }
 
 .wiki-cite-chip {
@@ -310,15 +354,55 @@ textarea {
   color: var(--brand-text);
 }
 
-.wiki-cite-mp {
+.wiki-cite-rule {
   border-color: var(--tier4-border);
   background: var(--tier4-bg);
   color: var(--tier4-text);
 }
 
-.wiki-cite-mp:hover {
+.wiki-cite-rule:hover {
   background: var(--tier4-solid);
   color: #ffffff;
+}
+
+.wiki-cite-tpl {
+  border-color: var(--accent-gold-border);
+  background: var(--accent-gold-bg);
+  color: var(--accent-gold);
+}
+
+.wiki-cite-tpl:hover {
+  background: var(--accent-gold);
+  color: #ffffff;
+}
+
+.wiki-cite-state {
+  border-color: var(--tier5-border);
+  background: var(--tier5-bg);
+  color: var(--tier5-text);
+}
+
+.wiki-cite-state:hover {
+  background: var(--tier5-solid);
+  color: #ffffff;
+}
+
+.wiki-cite-doc {
+  border-color: var(--tier3-border);
+  background: var(--tier3-bg);
+  color: var(--tier3-text);
+}
+
+.wiki-cite-doc:hover {
+  background: var(--tier3-solid);
+  color: #ffffff;
+}
+
+.wiki-cite-web {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+  text-decoration: none;
 }
 
 /* Modals */
@@ -337,7 +421,7 @@ textarea {
 
 .modal-panel {
   width: 100%;
-  max-width: 640px;
+  max-width: 720px;
   max-height: calc(100dvh - 32px);
   overflow-y: auto;
   background: var(--bg-elevated);
@@ -366,7 +450,7 @@ textarea {
   .field-input,
   .field-select,
   .field-textarea {
-    font-size: 16px; /* Prevents iOS Safari auto-zoom */
+    font-size: 16px;
   }
 }
 
@@ -381,7 +465,6 @@ textarea {
   }
 }
 
-/* Respect Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -393,11 +476,12 @@ textarea {
   }
 }
 
-/* Dedicated 1-Page Print / Save-as-PDF SBAR Clinician Handoff */
+/* Clean Legal Document & Matter Brief Print Stylesheet */
 @media print {
   body {
     background: #ffffff !important;
     color: #000000 !important;
+    font-family: var(--font-serif);
   }
 
   .no-print,
@@ -410,7 +494,7 @@ textarea {
     display: none !important;
   }
 
-  .triage-chart-printable {
+  .legal-printable {
     display: block !important;
     position: static !important;
     width: 100% !important;

@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local District Court rules and standing orders vary across Oklahoma's 77 counties and three federal districts (E.D., N.D., and W.D. Okla.).",
+    "Statutory tolling, discovery rules, minority/incapacity provisions, tribal/Indian Country jurisdictional rules, and shorter notice deadlines under the Oklahoma Governmental Tort Claims Act can alter filing timelines.",
+    "Verify current codified statutory text on OSCN or oklegislature.gov before relying on deadlines or thresholds; note that the Oklahoma Consumer Data Privacy Act (SB 546) takes effect January 1, 2027."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Oklahoma Citizens Participation Act (12 O.S. \u00a7\u00a7 1430\u20131440) protects speech, petition, and association on matters of public concern, shifting the burden to plaintiffs to establish a prima facie case by clear and specific evidence with mandatory fee-shifting, though strict ruling timelines apply (Rivero v. Stahlheber, 2026) and federal diversity applicability is unsettled.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence with a 51% bar (23 O.S. \u00a7\u00a7 13\u201314): a plaintiff may recover if their fault is not greater than the combined negligence of the defendant(s) (<=50%), reduced proportionally, and is barred at 51% or more.",
+    "proceduralCode": "Oklahoma Pleading Code (12 O.S. \u00a7 2001 et seq.)",
+    "standardAnswerDeadline": "20 days after service of summons and petition (12 O.S. \u00a7 2012(A))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy wrongful discharge (Burk tort: refusal to commit an illegal act, performing a public duty, or exercising a statutory right)",
+      "Express or implied contract / handbook provisions limiting discharge",
+      "Statutory anti-retaliation and discrimination protections (e.g., Oklahoma Anti-Discrimination Act; Title 85A workers' compensation retaliation)"
+    ],
+    "autoRenewalLawSummary": "No broad general consumer automatic-renewal statute enacted; however, 15 O.S. \u00a7 222 limits automatic renewals in provider-drafted contracts for the rental of goods or rental-related services to 6 months unless the customer may terminate anytime on 60 days' notice or less without penalty. Federal ROSCA/FTC rules also apply.",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Employee non-compete agreements are void under 15 O.S. \u00a7\u00a7 217 and 219A, except narrow covenants barring direct solicitation of the employer's established customers (alongside sale-of-business/partnership-dissolution exceptions and co-worker non-solicitation under 15 O.S. \u00a7 219B). Courts refuse to blue-pencil overbroad restrictions; SB 1543 (which sought to allow indirect solicitation bans and contractor coverage) was vetoed.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "No ABC test; Oklahoma applies common-law/IRS control factors for unemployment insurance (40 O.S. \u00a7 1-210), Title 85A totality/Affidavit of Exempt Status rules for workers' compensation, and federal FLSA economic-realities standards for minimum wage and overtime."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Oklahoma (civil and constitutional); Oklahoma Court of Criminal Appeals (criminal)",
+    "intermediateAppellate": "Oklahoma Court of Civil Appeals",
+    "smallClaimsCitation": "12 O.S. \u00a7 1751",
+    "smallClaimsLimit": "$10,000",
+    "trialCourt": "District Courts (77 counties)"
+  },
+  "federalCircuit": "10th Circuit",
+  "id": "state-ok",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "oklegislature.gov",
+    "oscn.net",
+    "oklahoma.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Oklahoma State Legislature (Statutes & Bills)",
+      "url": "https://www.oklegislature.gov/"
+    },
+    {
+      "label": "Oklahoma State Courts Network (OSCN)",
+      "url": "https://www.oscn.net/"
+    },
+    {
+      "label": "Oklahoma Bar Association",
+      "url": "https://www.okbar.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Oklahoma Consumer Data Privacy Act (OCDPA), SB 546 (signed March 20, 2026; effective January 1, 2027) \u2014 applies to businesses processing data of >=100,000 OK consumers (or >=25,000 with >50% gross revenue from data sales); enforced exclusively by the Attorney General with a 30-day cure period and no private right of action.",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under the Oklahoma Security of Communications Act (13 O.S. \u00a7 176.4); recording is lawful if at least one party to the communication consents and it is not done for a criminal or tortious purpose.",
+    "udapStatute": "Oklahoma Consumer Protection Act (15 O.S. \u00a7 751 et seq.)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "5-day written notice to pay rent or quit before filing a forcible entry and detainer action (41 O.S. \u00a7 131(B))",
+    "habitabilitySummary": "Under the Oklahoma Residential Landlord and Tenant Act (41 O.S. \u00a7 118), landlords must maintain fit, code-compliant premises and essential utilities; after 14 days' written notice of material noncompliance affecting health/safety, tenants may repair and deduct up to one month's rent (41 O.S. \u00a7 121).",
+    "securityDepositCap": "No statutory maximum cap (41 O.S. \u00a7 115)",
+    "securityDepositReturnDays": "45 days after tenancy termination, delivery of possession, and written demand by the tenant (41 O.S. \u00a7 115(B)); unclaimed deposits revert to the landlord after 6 months"
+  },
+  "stateCode": "OK",
+  "stateName": "Oklahoma",
+  "statutesOfLimitations": {
+    "citations": [
+      "12 O.S. \u00a7 95(A)(1)",
+      "12 O.S. \u00a7 95(A)(2)",
+      "12 O.S. \u00a7 95(A)(3)",
+      "76 O.S. \u00a7 18"
+    ],
+    "employmentWage": "3 years for statutory wage liability or unwritten wage claims (12 O.S. \u00a7 95(A)(2)); 5 years if grounded on a written contract (12 O.S. \u00a7 95(A)(1))",
+    "fraud": "2 years, accruing upon discovery of the fraud (12 O.S. \u00a7 95(A)(3))",
+    "oralContract": "3 years for express or implied contracts not in writing (12 O.S. \u00a7 95(A)(2))",
+    "personalInjury": "2 years from accrual (12 O.S. \u00a7 95(A)(3)); medical malpractice 2 years from discovery (76 O.S. \u00a7 18)",
+    "propertyDamage": "2 years for trespass on real property or injuring/taking personal property (12 O.S. \u00a7 95(A)(3))",
+    "writtenContract": "5 years (12 O.S. \u00a7 95(A)(1))"
+  }
+}

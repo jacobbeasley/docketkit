@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Court rules, filing deadlines, and jurisdictional procedures vary significantly across Delaware's distinct courts (Superior Court, Court of Chancery, Court of Common Pleas, Family Court, and Justice of the Peace Court); always check the applicable court's civil rules.",
+    "Statutes of limitations are subject to exceptions and tolling doctrines (e.g., discovery rule, fraudulent concealment, minority, UCC 4-year goods period under 6 Del. C. \u00a7 2-725, and written notice rules for claims against governmental entities).",
+    "Always verify the current codified text at delcode.delaware.gov, particularly for recently enacted or phased laws such as the 2025 UPEPA anti-SLAPP statute (actions filed on or after Sept. 15, 2025) and the 2026 DPDPA HB 380 amendments (effective Jan. 1, 2027)."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Strong under the Uniform Public Expression Protection Act (10 Del. C. \u00a7\u00a7 6001\u20136005, enacted Sept. 15, 2025 via SB 80, replacing former narrow 10 Del. C. \u00a7\u00a7 8136\u20138138): provides expedited dismissal, automatic stay of discovery, mandatory attorney-fee shifting, and interlocutory appeal for speech on matters of public concern in actions filed on or after Sept. 15, 2025.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence with a 51% bar (10 Del. C. \u00a7 8132): a plaintiff who is 50% or less at fault recovers damages reduced by their percentage of fault, while a plaintiff 51% or more at fault is barred from recovery.",
+    "proceduralCode": "Delaware Superior Court Civil Rules; Court of Chancery Rules; Court of Common Pleas Civil Rules; Justice of the Peace Court Civil Rules",
+    "standardAnswerDeadline": "20 days after service (Superior Court Civil Rule 12(a))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception and Delaware Whistleblowers' Protection Act (19 Del. C. \u00a7 1703)",
+      "Implied covenant of good faith and fair dealing (narrowly limited under E.I. DuPont de Nemours & Co. v. Pressman to employer deceit/falsified termination records, misrepresentation/inducement, or abuse of superior bargaining power to withhold earned pay)",
+      "Express employment contract terms and statutory anti-discrimination or anti-retaliation protections"
+    ],
+    "autoRenewalLawSummary": "Delaware's consumer auto-renewal statute (6 Del. C. \u00a7\u00a7 2731\u20132737, esp. \u00a7\u00a7 2732 & 2734) requires clear and conspicuous upfront disclosures, written reminder notices 30\u201360 days before cancellation deadlines for renewals >1 month extending total duration past 12 months, and easy cancellation (including online cancellation if enrolled online); noncompliant renewals are voidable by the consumer.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "General non-competes are enforceable only if reasonable in scope, duration, and legitimate business interest, and Delaware courts routinely refuse to blue-pencil overbroad employment covenants (adequacy of consideration is evaluated at formation per North American Fire Ultimate Holdings, LP v. Doorly, 2026). Physician non-competes are void by statute under 6 Del. C. \u00a7 2707, though reasonable termination damages clauses remain permitted.",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "Domain-specific: Delaware applies the statutory ABC test for unemployment insurance (19 Del. C. \u00a7 3302(14)(K)) and construction-industry misclassification under the Workplace Fraud Act (19 Del. C. \u00a7\u00a7 3501\u20133503), whereas general workers' compensation (19 Del. C. ch. 23) applies the common-law Restatement (Second) of Agency \u00a7 220 control test."
+  },
+  "courtSystem": {
+    "highestCourt": "Delaware Supreme Court",
+    "intermediateAppellate": "None standalone (Superior Court hears appeals on the record from the Court of Common Pleas, Justice of the Peace Court, and administrative agencies)",
+    "smallClaimsCitation": "10 Del. C. \u00a7 9301",
+    "smallClaimsLimit": "$25,000",
+    "trialCourt": "Superior Court (general law); Court of Chancery (equity); Court of Common Pleas & Family Court (limited/specialized); Justice of the Peace Court (small claims & summary possession)"
+  },
+  "federalCircuit": "3rd Circuit",
+  "id": "state-de",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "delcode.delaware.gov",
+    "legis.delaware.gov",
+    "courts.delaware.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Delaware Code Online (Official Statutes)",
+      "url": "https://delcode.delaware.gov/"
+    },
+    {
+      "label": "Delaware State Courts",
+      "url": "https://courts.delaware.gov/"
+    },
+    {
+      "label": "Delaware Legal Help Link (Legal Aid Portal)",
+      "url": "https://delegalhelplink.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Delaware Personal Data Privacy Act (DPDPA, 6 Del. C. ch. 12D, effective Jan. 1, 2025; universal opt-out mechanism mandate effective Jan. 1, 2026; HB 380 expansion signed Sept. 2, 2026, effective Jan. 1, 2027)",
+    "recordingConsent": "mixed",
+    "recordingConsentSummary": "Statutory conflict between the Wiretap Act (11 Del. C. \u00a7 2402(c)(4)), permitting one-party/participant consent unless for a criminal or tortious purpose (aligned with U.S. v. Vespe, 389 F. Supp. 1359 (D. Del. 1975)), and the criminal privacy statute (11 Del. C. \u00a7 1335(a)(4)), prohibiting interception of private conversations without all-party consent; obtaining all-party consent is standard conservative practice.",
+    "udapStatute": "Delaware Consumer Fraud Act (6 Del. C. \u00a7\u00a7 2511\u20132527, esp. \u00a7 2513) and Uniform Deceptive Trade Practices Act (6 Del. C. \u00a7\u00a7 2531\u20132536)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "At least 7 days' written notice to pay past-due rent before filing summary possession (25 Del. C. \u00a7 5502, expanded from 5 days by SB 116); late fees capped at 5% after a 5-day grace period",
+    "habitabilitySummary": "Statutory non-waivable warranty of habitability (25 Del. C. \u00a7 5305) requires landlords to maintain code compliance, safety, plumbing/electrical, and lead-safe conditions; tenants have repair-and-deduct rights up to the lesser of $400 or half a month's rent (\u00a7 5307) and essential-service remedies after 48-hour notice (\u00a7 5308).",
+    "securityDepositCap": "1 month's rent for residential leases of 1 year or more (and month-to-month tenancies lasting 1+ year); exempt for furnished units (25 Del. C. \u00a7 5514)",
+    "securityDepositReturnDays": "20 days after lease termination and surrender (double-damages liability for wrongful withholding under 25 Del. C. \u00a7 5514)"
+  },
+  "stateCode": "DE",
+  "stateName": "Delaware",
+  "statutesOfLimitations": {
+    "citations": [
+      "10 Del. C. \u00a7 8106",
+      "10 Del. C. \u00a7 8107",
+      "10 Del. C. \u00a7 8111",
+      "10 Del. C. \u00a7 8119"
+    ],
+    "employmentWage": "1 year for work, labor, or personal services (10 Del. C. \u00a7 8111); 3 years if framed as breach of a written compensation agreement (10 Del. C. \u00a7 8106)",
+    "fraud": "3 years (10 Del. C. \u00a7 8106; subject to discovery rule and fraudulent concealment tolling)",
+    "oralContract": "3 years (10 Del. C. \u00a7 8106)",
+    "personalInjury": "2 years (10 Del. C. \u00a7 8119)",
+    "propertyDamage": "2 years for personal property (10 Del. C. \u00a7 8107); 3 years for trespass/real property (10 Del. C. \u00a7 8106)",
+    "writtenContract": "3 years (10 Del. C. \u00a7 8106; written contracts of $100,000+ may specify up to 20 years under \u00a7 8106(c))"
+  }
+}

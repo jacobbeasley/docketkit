@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local Superior, District, and Municipal Court rules and municipal ordinances (e.g., Seattle move-in fee caps and local housing codes) can impose stricter procedural deadlines or tenant protections than statewide defaults.",
+    "Statutory limitation periods are subject to tolling (such as minority, incapacity, or L&I administrative wage complaint investigations), discovery rules, and pre-suit notice-of-claim requirements for claims against government entities.",
+    "Washington statutes and court rules are amended regularly\u2014including ESHB 1155's near-total non-compete ban effective June 30, 2027 and annual L&I earnings-threshold adjustments\u2014so verify current codified text on app.leg.wa.gov and courts.wa.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Washington's Uniform Public Expression Protection Act (UPEPA, RCW 4.105) provides an expedited dismissal motion (filed within 60 days of service after 14 days' prior written notice) for claims targeting protected public speech or petitioning, triggering an automatic stay of proceedings and mandatory attorney's fees for prevailing movants.",
+    "comparativeFaultRule": "pure_comparative",
+    "comparativeFaultSummary": "Pure comparative fault under RCW 4.22.005: a claimant's contributory fault reduces damages proportionately without barring recovery. Under RCW 4.22.070, liability is generally several only according to each entity's allocated percentage of fault, subject to statutory exceptions.",
+    "proceduralCode": "Washington Superior Court Civil Rules (CR) & Title 4 RCW",
+    "standardAnswerDeadline": "20 days after in-state personal service (60 days for out-of-state service, publication, or jail/prison service; CR 12(a))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Wrongful discharge in violation of a clear mandate of public policy (Thompson v. St. Regis Paper Co.)",
+      "Implied contract arising from employee handbooks or employer policy assurances lacking conspicuous at-will disclaimers (Thompson v. St. Regis Paper Co.)",
+      "Statutory anti-discrimination and anti-retaliation protections (e.g., Washington Law Against Discrimination, RCW 49.60)"
+    ],
+    "autoRenewalLawSummary": "No general omnibus automatic-renewal statute enacted statewide; deceptive subscription or negative-option practices are policed under the Consumer Protection Act (RCW 19.86), alongside sector-specific rules such as health studio contracts (RCW 19.142 RCW).",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Under RCW 49.62, non-competes are void unless annualized earnings exceed L&I CPI-adjusted thresholds ($126,858.83 for employees under RCW 49.62.020 and $317,147.09 for independent contractors under RCW 49.62.030 in 2026; $131,326.59 / $328,316.49 starting Jan. 1, 2027). ESHB 1155 (signed March 2026) enacts a near-total ban effective June 30, 2027 that retroactively voids existing non-competes.",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "Classification is agency-specific: Unemployment Insurance (RCW 50.04.140) uses a 3-part ABC-style test (or an alternative multi-factor test), while Workers' Compensation (RCW 51.08.195; RCW 51.08.181 for construction/electrical) applies a strict 6-part (or 7-part) statutory test requiring separate books, IRS expense schedules, and a WA UBI/DOR account."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Washington",
+    "intermediateAppellate": "Washington Court of Appeals (Divisions I, II, and III)",
+    "smallClaimsCitation": "RCW 12.40.010",
+    "smallClaimsLimit": "$10,000 for natural persons ($5,000 for all other claimants)",
+    "trialCourt": "Superior Court (general jurisdiction); District and Municipal Courts (limited jurisdiction)"
+  },
+  "federalCircuit": "9th Circuit",
+  "id": "state-wa",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "app.leg.wa.gov",
+    "leg.wa.gov",
+    "courts.wa.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Washington State Legislature (Revised Code of Washington)",
+      "url": "https://app.leg.wa.gov/rcw/"
+    },
+    {
+      "label": "Washington State Courts",
+      "url": "https://www.courts.wa.gov/"
+    },
+    {
+      "label": "WashingtonLawHelp (Northwest Justice Project)",
+      "url": "https://www.washingtonlawhelp.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted for general consumer data (general omnibus bills such as HB 1671 failed); however, the Washington My Health My Data Act (RCW 19.373, effective 2023\u20132024) comprehensively regulates consumer health data with a private right of action via the CPA.",
+    "recordingConsent": "all_party",
+    "recordingConsentSummary": "Strict all-party consent under Washington's Privacy Act (RCW 9.73.030): recording or intercepting private conversations or electronic communications without the consent of all participants is unlawful unless consent is obtained (e.g., via an effective recorded announcement); civil damages apply under RCW 9.73.060.",
+    "udapStatute": "Washington Consumer Protection Act (CPA), RCW 19.86"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "14-day written Pay-or-Vacate Notice required using the statutory form before filing an unlawful detainer action (RCW 59.12.030(3); RCW 59.18.057; subject to residential just-cause eviction rules under RCW 59.18.650).",
+    "habitabilitySummary": "Under RCW 59.18.060 and 59.18.070, landlords must keep premises fit for human habitation and code-compliant; after written notice, repairs must commence within 24 hours (lack of hot/cold water, heat, electricity, or life-threatening hazards), 72 hours (supplied refrigerator, range/oven, or major plumbing), or 10 days (other defects), with repair-and-deduct remedies under RCW 59.18.100.",
+    "securityDepositCap": "No statewide dollar cap under RCW 59.18 (must be in writing, held in a trust account, and paired with a signed move-in checklist); some municipalities (e.g., Seattle) impose local caps.",
+    "securityDepositReturnDays": "30 days after lease termination and vacation (14 days after learning of abandonment under RCW 59.18.310) with an itemized statement and supporting invoices/estimates (RCW 59.18.280)."
+  },
+  "stateCode": "WA",
+  "stateName": "Washington",
+  "statutesOfLimitations": {
+    "citations": [
+      "RCW 4.16.040",
+      "RCW 4.16.080",
+      "RCW 4.16.100",
+      "RCW 49.52"
+    ],
+    "employmentWage": "3 years for statutory or unwritten wage claims (RCW 4.16.080(3)); 6 years if arising from a written contract (RCW 4.16.040(1)); L&I administrative complaints toll limitations while under investigation.",
+    "fraud": "3 years, accruing upon discovery by the aggrieved party of the facts constituting the fraud (RCW 4.16.080(4)).",
+    "oralContract": "3 years from accrual for express or implied contracts not in writing (RCW 4.16.080(3)).",
+    "personalInjury": "3 years for negligence and general personal injury (RCW 4.16.080(2)); 2 years for specified intentional torts such as assault, battery, libel, or slander (RCW 4.16.100).",
+    "propertyDamage": "3 years for trespass, waste, or injury to real or personal property (RCW 4.16.080(1)-(2)).",
+    "writtenContract": "6 years from accrual for contracts in writing or liability arising out of a written agreement (RCW 4.16.040(1))."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local judicial circuit, family court, and magistrate court administrative rules may impose supplemental filing, scheduling, or e-filing requirements.",
+    "Statutory limitations periods are subject to tolling (e.g., minority, disability, fraudulent concealment), the discovery rule, and shorter notice or filing rules for claims against governmental entities.",
+    "West Virginia Code sections and court rules (including the 2025 Rules of Civil Procedure and magistrate jurisdiction amendments) should be verified directly against the current official text on wvlegislature.gov and courtswv.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "none",
+    "antiSlappSummary": "No general anti-SLAPP statute enacted; UPEPA proposals have stalled in the Legislature. Defendants rely on standard W. Va. R. Civ. P. 12(b)(6) motions and constitutional/common-law petitioning protections (e.g., Harris v. Adkins).",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative fault with a 51% bar: a plaintiff is barred only if their fault is greater than the combined fault of all other responsible persons (W. Va. Code \u00a7 55-7-13c(c)); otherwise damages are reduced proportionately, and several liability generally applies (W. Va. Code \u00a7\u00a7 55-7-13a to 55-7-13d).",
+    "proceduralCode": "West Virginia Rules of Civil Procedure (W. Va. R. Civ. P., significantly amended effective January 1, 2025)",
+    "standardAnswerDeadline": "30 days after service of summons and complaint (W. Va. R. Civ. P. 12(a)(1)(A), increased from 20 days effective Jan. 1, 2025)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception (Harless v. First National Bank \u2014 retaliatory discharge violating substantial public policy)",
+      "Express or implied contract exception (written agreements or binding employee handbook promises)",
+      "Statutory anti-discrimination and retaliation protections (e.g., West Virginia Human Rights Act, workers' compensation retaliation)"
+    ],
+    "autoRenewalLawSummary": "No general statewide consumer Automatic Renewal Law (ARL) enacted (recent ARL bills such as HB 2851 stalled). Auto-renewing consumer subscriptions are governed by general contract assent principles, federal ROSCA, and the WVCCPA (W. Va. Code \u00a7 46A-6-104) against deceptive billing.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Generally enforceable if reasonable in scope, duration, and geographic reach to protect a legitimate business interest (Reddy v. Community Health Found.). Physician non-competes are statutorily capped at 1 year and 30 road miles and are void if the employer terminates the physician (W. Va. Code \u00a7 47-11E-1 et seq.).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Under the Employment Law Worker Classification Act (W. Va. Code \u00a7 21-5I-4, linked to \u00a7 21A-1A-16), workers are independent contractors if they have a qualifying written contract and meet tax-filing or business-entity criteria; otherwise, classification falls back to the 20-factor IRS common-law control test (Rev. Rul. 87-41)."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Appeals of West Virginia",
+    "intermediateAppellate": "Intermediate Court of Appeals of West Virginia (ICA, operational July 1, 2022)",
+    "smallClaimsCitation": "W. Va. Code \u00a7 50-2-1",
+    "smallClaimsLimit": "$20,000 (increased from $10,000 effective July 7, 2025 via HB 2761, exclusive of interest and costs)",
+    "trialCourt": "Circuit Courts (general jurisdiction); Magistrate Courts (limited jurisdiction / small claims); Family Courts"
+  },
+  "federalCircuit": "4th Circuit",
+  "id": "state-wv",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "wvlegislature.gov",
+    "courtswv.gov",
+    "wv.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "West Virginia Legislature (Code & Bills)",
+      "url": "https://www.wvlegislature.gov/"
+    },
+    {
+      "label": "West Virginia Judiciary (Official Courts Portal)",
+      "url": "https://www.courtswv.gov/"
+    },
+    {
+      "label": "The West Virginia State Bar",
+      "url": "https://wvbar.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific / breach notice laws under W. Va. Code \u00a7 46A-2A-101 et seq. and WVCCPA apply; recent bills such as HB 5698, HB 2987, and HB 4868 stalled)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent state: lawful to intercept or record wire, oral, or electronic communications if at least one party consents, unless done for a criminal or tortious purpose (W. Va. Code \u00a7 62-1D-3(e)).",
+    "udapStatute": "West Virginia Consumer Credit and Protection Act (WVCCPA), W. Va. Code \u00a7 46A-6-104 (and \u00a7 46A-6-106)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "No mandatory statutory pre-filing pay-or-quit notice for nonpayment unless required by the lease; landlords may file a Petition for Summary Relief for Wrongful Occupation for a hearing within 5 to 10 judicial days (W. Va. Code \u00a7 55-3A-1).",
+    "habitabilitySummary": "Statutory implied warranty of habitability requires landlords to maintain safe electrical, plumbing, sanitary, and HVAC systems and supply running/hot water and heat from Oct. 1 through April 30; however, the duty to repair does not apply while a tenant is in rent arrears (W. Va. Code \u00a7 37-6-30).",
+    "securityDepositCap": "No statutory cap on residential security deposit amounts (W. Va. Code \u00a7 37-6A-1 et seq.).",
+    "securityDepositReturnDays": "60 days after termination of tenancy or 45 days after a subsequent tenant occupies the unit, whichever is shorter (+15 days if third-party contractor repair notice is timely sent); 1.5x statutory damages for willful/bad-faith withholding (W. Va. Code \u00a7\u00a7 37-6A-2, 37-6A-5)."
+  },
+  "stateCode": "WV",
+  "stateName": "West Virginia",
+  "statutesOfLimitations": {
+    "citations": [
+      "W. Va. Code \u00a7 55-2-6",
+      "W. Va. Code \u00a7 55-2-12",
+      "W. Va. Code \u00a7 21-5-1 et seq.",
+      "W. Va. Code \u00a7 21-5C-8(d)"
+    ],
+    "employmentWage": "5 years for unpaid wages under the WPCA/implied contract (W. Va. Code \u00a7 55-2-6, continuing claim per payday); 2 years for statutory minimum wage or overtime recovery (W. Va. Code \u00a7 21-5C-8(d))",
+    "fraud": "2 years (subject to discovery rule upon actual or reasonable discovery)",
+    "oralContract": "5 years (unwritten, oral, or implied contracts)",
+    "personalInjury": "2 years (subject to discovery rule for latent injuries)",
+    "propertyDamage": "2 years (damage to real or personal property)",
+    "writtenContract": "10 years (contracts in writing, signed or under seal)"
+  }
+}

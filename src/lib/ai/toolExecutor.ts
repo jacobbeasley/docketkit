@@ -1,281 +1,318 @@
-import { getArticleById } from '../kb';
-import { runClinicalCalculator } from '../kb/calculators';
-import { lookupMedicationSafety } from '../kb/drugSafety';
-import { lookupLabTest } from '../kb/labTests';
-import { getMedlinePlusTopicById, MEDLINEPLUS_ATTRIBUTION, searchMedlinePlus } from '../kb/medlinePlus';
-import { evaluateRedFlags, extractProfileRiskFlags } from '../kb/redFlags';
-import { analyzeSymptomDifferential, searchMedicalKB } from '../kb/search';
+import { getPlaybookById } from '../kb';
+import { LEGAL_CALCULATOR_IDS, runLegalCalculator } from '../kb/calculators';
+import { getFederalRuleById, searchFederalRules } from '../kb/federalRules';
+import { lookupLegalGlossary } from '../kb/legalGlossary';
+import { applyPreScreenSafetyFloor, evaluateLegalRiskFlags } from '../kb/riskFlags';
+import { searchLegalKB } from '../kb/search';
 import { getSkillById } from '../kb/skills';
+import { getStateLawByCode, lookupStateLaw, STATE_LAW_ATTRIBUTION } from '../kb/stateLaw';
+import { getTemplateOrClauseById, searchTemplatesAndClauses } from '../kb/templatesAndClauses';
+import { searchProjectVaultDocuments } from '../kb/vaultSearch';
+import type { LegalCitationKind, WorkbenchPatch } from '../stores/sessions.svelte';
 import { createId } from '../stores/storage';
-import type { ChartPatch } from '../stores/sessions.svelte';
 import type {
-  CalculatorId,
-  CalculatorResult,
-  DispositionTier,
-  HealthProfile,
-  HighRiskMedFlag,
-  MedicalCategory,
-  MemoryCategory,
-  MemoryProposal,
-  RedFlagAlert
-} from '../types/medical';
+  FederalRuleEntry,
+  LegalArtifact,
+  LegalArtifactKind,
+  LegalCalculatorId,
+  LegalCalculatorResult,
+  LegalCategory,
+  LegalProject,
+  LegalRiskAlert,
+  ProjectDocument,
+  ProjectUpdateProposal,
+  RiskTier,
+  WebCitationRef
+} from '../types/legal';
 import {
-  applyPreScreenSafetyFloor,
   coerceCalculatorParams,
-  coerceOptionalBoolean,
   coerceOptionalNumber,
-  coerceStringArray,
-  coerceVitals
+  coerceStringArray
 } from './toolCoercion';
 
-export interface ToolExecutionContext {
+export interface LegalToolExecutionContext {
   compactMode: boolean;
-  includeProfile: boolean;
-  profile: HealthProfile | null;
-  serializeProfile: (compact: boolean) => Record<string, unknown>;
-  /** Already-triggered deterministic pre-screener alerts for this turn (preserved as a safety floor). */
-  existingPreScreenAlerts?: RedFlagAlert[];
-  /** Raw user + attachment clinical text used as fallback if a model passes empty/malformed symptoms to check_red_flags. */
+  includeProjectContext: boolean;
+  project: LegalProject | null;
+  serializeProject: (compact: boolean) => Record<string, unknown>;
+  getProjectDocuments: () => Promise<ProjectDocument[]>;
+  getProjectDocumentById: (docId: string) => Promise<ProjectDocument | null>;
+  saveWorkProductDraft: (input: {
+    artifactId?: string;
+    kind: LegalArtifactKind;
+    title: string;
+    contentMarkdown: string;
+    templateId?: string;
+    revisionNote?: string;
+  }) => Promise<LegalArtifact | null>;
+  isCloudOrExternalMcp: boolean;
+  existingPreScreenAlerts?: LegalRiskAlert[];
   fallbackUserText?: string;
-  onRedFlagAlerts?: (alerts: RedFlagAlert[]) => void;
-  onCalculatorResult?: (result: CalculatorResult) => void;
-  onChartPatch?: (patch: ChartPatch) => void;
-  onCitation?: (kind: 'kb' | 'mp' | 'drug' | 'lab', id: string) => void;
-  onMemoryProposal?: (proposal: MemoryProposal) => void;
+  onRiskAlerts?: (alerts: LegalRiskAlert[]) => void;
+  onCalculatorResult?: (result: LegalCalculatorResult) => void;
+  onWorkbenchPatch?: (patch: WorkbenchPatch) => void;
+  onCitation?: (kind: LegalCitationKind, id: string) => void;
+  onWebCitation?: (ref: WebCitationRef) => void;
+  onProjectUpdateProposal?: (proposal: ProjectUpdateProposal) => void;
+  onDraftArtifactSaved?: (artifact: LegalArtifact) => void;
 }
 
-export async function executeClinicalTool(
+export async function executeLegalTool(
   name: string,
   args: Record<string, unknown>,
-  ctx: ToolExecutionContext
+  ctx: LegalToolExecutionContext
 ): Promise<unknown> {
   switch (name) {
-    case 'search_medical_kb': {
+    case 'search_legal_kb': {
       const query = String(args.query ?? '');
-      const category = args.category as MedicalCategory | undefined;
-      const coercedSymptoms = coerceStringArray(args.symptoms);
-      const symptoms = coercedSymptoms.length > 0 ? coercedSymptoms : undefined;
+      const category = args.category as LegalCategory | undefined;
+      const keywords = coerceStringArray(args.keywords);
       const rawLimit = coerceOptionalNumber(args.limit) ?? (ctx.compactMode ? 3 : 4);
-      const limit = Math.max(1, Math.min(ctx.compactMode ? 3 : 8, Math.round(rawLimit)));
+      const limit = Math.max(1, Math.min(ctx.compactMode ? 3 : 6, Math.round(rawLimit)));
 
-      const matches = searchMedicalKB(query, { category, symptoms, limit });
+      const matches = searchLegalKB(query, {
+        category,
+        keywords: keywords.length > 0 ? keywords : undefined,
+        limit
+      });
       return {
         count: matches.length,
         matches: matches.map((m) => ({
-          id: m.article.id,
-          citationToken: `[[kb:${m.article.id}]]`,
-          title: m.article.title,
-          category: m.article.category,
-          acuityRange: m.article.acuityRange,
+          id: m.playbook.id,
+          citationToken: `[[kb:${m.playbook.id}]]`,
+          title: m.playbook.title,
+          category: m.playbook.category,
+          riskRange: m.playbook.riskRange,
+          jurisdictionScope: m.playbook.jurisdictionScope,
           score: m.score,
-          summary: ctx.compactMode ? m.article.summary.slice(0, 220) : m.article.summary,
-          redFlagsPreview: m.article.redFlags.slice(0, ctx.compactMode ? 2 : 3),
-          ...(m.article.whenToSeekCare.homeSelfCare?.length
-            ? { homeSelfCarePreview: m.article.whenToSeekCare.homeSelfCare[0] }
-            : {}),
-          calculators: m.article.calculators ?? []
+          summary: ctx.compactMode ? m.playbook.summary.slice(0, 220) : m.playbook.summary,
+          deadlinesAndTrapsPreview: m.playbook.criticalDeadlinesAndTraps.slice(0, 2),
+          calculators: m.playbook.calculators ?? [],
+          templateIds: m.playbook.templateIds ?? []
         }))
       };
     }
 
-    case 'get_kb_article': {
-      const id = String(args.article_id ?? '').trim();
-      const article = getArticleById(id);
-      if (!article) {
-        return { error: `Article '${id}' not found. Try search_medical_kb first.` };
+    case 'get_legal_playbook': {
+      const id = String(args.playbook_id ?? args.article_id ?? '').trim();
+      const pb = getPlaybookById(id);
+      if (!pb) {
+        return { error: `Playbook '${id}' not found. Call search_legal_kb first.` };
       }
-      ctx.onCitation?.('kb', article.id);
+      ctx.onCitation?.('kb', pb.id);
 
-      const coercedSections = coerceStringArray(args.sections);
-      const sections = coercedSections.length > 0 ? new Set(coercedSections) : null;
-      const include = (key: string) => !sections || sections.has(key);
+      const coerced = coerceStringArray(args.sections);
+      const sections = coerced.length > 0 ? new Set(coerced) : null;
+      const inc = (k: string) => !sections || sections.has(k);
 
       const out: Record<string, unknown> = {
-        id: article.id,
-        citationToken: `[[kb:${article.id}]]`,
-        title: article.title,
-        acuityRange: article.acuityRange,
-        icd10Hint: article.icd10Hint
+        id: pb.id,
+        citationToken: `[[kb:${pb.id}]]`,
+        title: pb.title,
+        riskRange: pb.riskRange,
+        jurisdictionScope: pb.jurisdictionScope
       };
-      if (include('overview')) out.summary = article.summary;
-      if (include('symptoms')) {
-        out.primarySymptoms = article.primarySymptoms;
-        out.associatedSymptoms = article.associatedSymptoms;
-      }
-      if (include('redFlags')) out.redFlags = article.redFlags;
-      if (include('historyQuestions')) out.historyQuestions = article.historyQuestions;
-      if (include('differentials')) out.differentialDiagnoses = article.differentialDiagnoses;
-      if (include('riskFactors') && article.riskFactors?.length) {
-        out.riskFactors = article.riskFactors;
-      }
-      if (include('workup') && article.diagnosticWorkup?.length) {
-        out.diagnosticWorkup = article.diagnosticWorkup;
-      }
-      if (include('causes') && article.causes?.length) {
-        out.causes = article.causes;
-      }
-      if (include('atypical') && article.atypicalPresentations?.length) {
-        out.atypicalPresentations = article.atypicalPresentations;
-      }
-      if (include('treatments') && article.clinicalTreatments?.length) {
-        out.clinicalTreatments = article.clinicalTreatments;
-      }
-      if (include('complications') && article.complicationsAndOutlook?.length) {
-        out.complicationsAndOutlook = article.complicationsAndOutlook;
-      }
-      if (include('prevention') && article.prevention?.length) {
-        out.prevention = article.prevention;
-      }
-      if (include('selfCare')) {
-        out.selfCareAndManagement = article.selfCareAndManagement;
-        out.contraindicationsAndCautions = article.contraindicationsAndCautions;
-      }
-      if (include('whenToSeekCare')) out.whenToSeekCare = article.whenToSeekCare;
-      if (include('pearls')) out.clinicalPearls = article.clinicalPearls;
-      if (article.calculators?.length) out.calculators = article.calculators;
-      if (article.medlinePlusId) out.medlinePlusTopicId = article.medlinePlusId;
-      if (article.references?.length) out.references = article.references;
-
+      if (inc('overview')) out.summary = pb.summary;
+      if (inc('elements')) out.elementsOrTest = pb.elementsOrTest;
+      if (inc('authorities')) out.keyAuthorities = pb.keyAuthorities;
+      if (inc('defenses')) out.affirmativeDefenses = pb.affirmativeDefenses;
+      if (inc('deadlinesAndTraps')) out.criticalDeadlinesAndTraps = pb.criticalDeadlinesAndTraps;
+      if (inc('intakeQuestions')) out.intakeQuestions = pb.intakeQuestions;
+      if (inc('discoveryChecklist')) out.discoveryChecklist = pb.discoveryChecklist;
+      if (inc('draftingGuidance')) out.draftingAndArgumentGuidance = pb.draftingAndArgumentGuidance;
+      if (inc('counterarguments')) out.counterarguments = pb.counterarguments;
+      if (inc('escalationCriteria')) out.escalationCriteria = pb.escalationCriteria;
+      if (inc('practiceNotes')) out.practiceNotes = pb.practiceNotes;
+      if (pb.calculators?.length) out.calculators = pb.calculators;
+      if (pb.templateIds?.length) out.templateIds = pb.templateIds;
+      if (pb.relatedRuleIds?.length) out.relatedRuleIds = pb.relatedRuleIds;
+      out.references = pb.references;
       return out;
     }
 
-    case 'search_medlineplus': {
+    case 'search_federal_rules': {
       const query = String(args.query ?? '');
-      const parsedLimit = coerceOptionalNumber(args.limit) ?? 3;
-      const limit = Math.max(1, Math.min(ctx.compactMode ? 2 : 5, Math.round(parsedLimit)));
+      const ruleSet = args.rule_set as FederalRuleEntry['ruleSet'] | undefined;
+      const limit = Math.max(
+        1,
+        Math.min(ctx.compactMode ? 2 : 5, Math.round(coerceOptionalNumber(args.limit) ?? 3))
+      );
       try {
-        const res = await searchMedlinePlus(query, limit);
-        for (const t of res.matches.slice(0, 2)) {
-          ctx.onCitation?.('mp', t.id);
-        }
+        const res = await searchFederalRules(query, { ruleSet, limit });
+        for (const r of res.matches.slice(0, 2)) ctx.onCitation?.('rule', r.id);
         return {
           attribution: res.attribution,
           count: res.matches.length,
-          matches: res.matches.map((t) => ({
-            id: t.id,
-            citationToken: `[[mp:${t.id}]]`,
-            title: t.title,
-            aliases: t.aliases,
-            summary: ctx.compactMode ? t.summary.slice(0, 600) : t.summary.slice(0, 1200),
-            hasMoreDetail: t.summary.length > (ctx.compactMode ? 600 : 1200),
-            url: t.url
+          matches: res.matches.map((r) => ({
+            id: r.id,
+            citationToken: `[[rule:${r.id}]]`,
+            ruleNumber: r.ruleNumber,
+            title: r.title,
+            summary: r.summary,
+            keyProvisions: r.keyProvisions,
+            deadlineTriggers: r.deadlineTriggers,
+            officialUrl: r.officialUrl
           }))
         };
       } catch (err) {
         return {
-          error: `MedlinePlus dataset unavailable right now (${err instanceof Error ? err.message : 'fetch failed'}). Use Tier 1 KB tools instead.`
+          error: `Federal Rules dataset unavailable (${err instanceof Error ? err.message : 'fetch failed'}).`
         };
       }
     }
 
-    case 'get_medlineplus_topic': {
-      const id = String(args.topic_id ?? '').trim();
+    case 'get_federal_rule': {
+      const id = String(args.rule_id ?? '').trim();
       try {
-        const topic = await getMedlinePlusTopicById(id);
-        if (!topic) {
-          return { error: `MedlinePlus topic '${id}' not found. Call search_medlineplus first.` };
-        }
-        ctx.onCitation?.('mp', topic.id);
+        const rule = await getFederalRuleById(id);
+        if (!rule) return { error: `Rule '${id}' not found. Call search_federal_rules first.` };
+        ctx.onCitation?.('rule', rule.id);
         return {
-          attribution: MEDLINEPLUS_ATTRIBUTION,
-          id: topic.id,
-          citationToken: `[[mp:${topic.id}]]`,
-          title: topic.title,
-          aliases: topic.aliases,
-          groups: topic.groups,
-          primaryInstitute: topic.primaryInstitute,
-          meshHeadings: topic.meshHeadings,
-          summary: topic.summary,
-          relatedTopics: topic.relatedTopics,
-          resources: topic.resources,
-          url: topic.url
+          ...rule,
+          citationToken: `[[rule:${rule.id}]]`
         };
       } catch (err) {
-        return {
-          error: `MedlinePlus dataset unavailable right now (${err instanceof Error ? err.message : 'fetch failed'}).`
-        };
+        return { error: `Federal Rules dataset unavailable (${err instanceof Error ? err.message : 'fetch failed'}).` };
       }
     }
 
-    case 'lookup_medication_safety': {
+    case 'search_templates_and_clauses': {
       const query = String(args.query ?? '');
-      const parsedLimit = coerceOptionalNumber(args.limit) ?? 2;
-      const limit = Math.max(1, Math.min(ctx.compactMode ? 2 : 4, Math.round(parsedLimit)));
+      const kind = (args.kind as 'all' | 'template' | 'clause') || 'all';
+      const limit = Math.max(
+        1,
+        Math.min(ctx.compactMode ? 3 : 6, Math.round(coerceOptionalNumber(args.limit) ?? 4))
+      );
       try {
-        const res = await lookupMedicationSafety(query, limit);
-        for (const d of res.matches.slice(0, 2)) {
-          ctx.onCitation?.('drug', d.id);
+        const res = await searchTemplatesAndClauses(query, { kind, limit });
+        return {
+          attribution: res.attribution,
+          count: res.matches.length,
+          matches: res.matches.map((item) =>
+            item.kind === 'template'
+              ? {
+                  id: item.id,
+                  kind: 'template',
+                  citationToken: `[[tpl:${item.id}]]`,
+                  title: item.title,
+                  category: item.category,
+                  summary: item.summary,
+                  variables: item.variables.map((v) => v.key)
+                }
+              : {
+                  id: item.id,
+                  kind: 'clause',
+                  citationToken: `[[clause:${item.id}]]`,
+                  title: item.title,
+                  pillar: item.pillar,
+                  summary: item.summary,
+                  riskSignals: item.riskSignals,
+                  standardBalanced: item.standardBalanced
+                }
+          )
+        };
+      } catch (err) {
+        return { error: `Templates/Clauses dataset unavailable (${err instanceof Error ? err.message : 'fetch failed'}).` };
+      }
+    }
+
+    case 'get_template_or_clause': {
+      const id = String(args.id ?? '').trim();
+      try {
+        const item = await getTemplateOrClauseById(id);
+        if (!item) return { error: `Template or clause '${id}' not found.` };
+        if (item.kind === 'template') {
+          ctx.onCitation?.('tpl', item.id);
+          return { citationToken: `[[tpl:${item.id}]]`, ...item };
+        }
+        ctx.onCitation?.('clause', item.id);
+        return { citationToken: `[[clause:${item.id}]]`, ...item };
+      } catch (err) {
+        return { error: `Templates/Clauses dataset unavailable (${err instanceof Error ? err.message : 'fetch failed'}).` };
+      }
+    }
+
+    case 'lookup_legal_glossary': {
+      const query = String(args.query ?? '');
+      const limit = Math.max(
+        1,
+        Math.min(ctx.compactMode ? 2 : 5, Math.round(coerceOptionalNumber(args.limit) ?? 3))
+      );
+      try {
+        const res = await lookupLegalGlossary(query, limit);
+        for (const e of res.matches.slice(0, 2)) ctx.onCitation?.('gloss', e.id);
+        return {
+          attribution: res.attribution,
+          count: res.matches.length,
+          matches: res.matches.map((e) => ({
+            id: e.id,
+            citationToken: `[[gloss:${e.id}]]`,
+            term: e.term,
+            category: e.category,
+            definition: e.definition,
+            exampleOrFormat: e.exampleOrFormat,
+            sourceUrl: e.sourceUrl
+          }))
+        };
+      } catch (err) {
+        return { error: `Legal Glossary unavailable (${err instanceof Error ? err.message : 'fetch failed'}).` };
+      }
+    }
+
+    case 'lookup_state_law': {
+      const stateQuery = String(args.state ?? args.query ?? '').trim();
+      const limit = Math.max(
+        1,
+        Math.min(ctx.compactMode ? 2 : 6, Math.round(coerceOptionalNumber(args.limit) ?? 3))
+      );
+      try {
+        const exact = await getStateLawByCode(stateQuery);
+        if (exact) {
+          ctx.onCitation?.('state', exact.stateCode);
+          return {
+            attribution: STATE_LAW_ATTRIBUTION,
+            citationToken: `[[state:${exact.stateCode.toLowerCase()}]]`,
+            profile: exact
+          };
+        }
+        const res = await lookupStateLaw(stateQuery, limit);
+        for (const st of res.matches.slice(0, 3)) {
+          ctx.onCitation?.('state', st.stateCode);
         }
         return {
           attribution: res.attribution,
           count: res.matches.length,
-          matches: res.matches.map((d) => ({
-            id: d.id,
-            citationToken: `[[drug:${d.id}]]`,
-            genericName: d.genericName,
-            brandNames: d.brandNames,
-            category: d.category,
-            highRiskFlag: d.highRiskFlag,
-            boxedWarning: d.boxedWarning || undefined,
-            contraindications: d.contraindications || undefined,
-            drugInteractions: d.drugInteractions || undefined,
-            warnings: d.warnings || undefined,
-            pregnancyCaution: d.pregnancyCaution || undefined,
-            dailymedUrl: d.dailymedUrl
+          matches: res.matches.map((st) => ({
+            stateCode: st.stateCode,
+            stateName: st.stateName,
+            citationToken: `[[state:${st.stateCode.toLowerCase()}]]`,
+            federalCircuit: st.federalCircuit,
+            smallClaimsLimit: st.courtSystem.smallClaimsLimit,
+            statutesOfLimitations: st.statutesOfLimitations,
+            comparativeFaultRule: st.civilProcedure.comparativeFaultRule,
+            nonCompeteStatus: st.contractsAndEmployment.nonCompeteStatus,
+            nonCompeteSummary: st.contractsAndEmployment.nonCompeteSummary,
+            workerClassificationStandard: st.contractsAndEmployment.workerClassificationStandard,
+            recordingConsent: st.privacyEvidenceAndConsumer.recordingConsent,
+            securityDepositReturnDays: st.realEstateAndLandlordTenant.securityDepositReturnDays,
+            officialDomains: st.officialDomains,
+            officialResources: st.officialResources
           }))
         };
       } catch (err) {
-        return {
-          error: `FDA drug safety dataset unavailable right now (${err instanceof Error ? err.message : 'fetch failed'}).`
-        };
+        return { error: `State Law KB unavailable (${err instanceof Error ? err.message : 'fetch failed'}).` };
       }
     }
 
-    case 'lookup_lab_test': {
-      const query = String(args.query ?? '');
-      const parsedLimit = coerceOptionalNumber(args.limit) ?? 2;
-      const limit = Math.max(1, Math.min(ctx.compactMode ? 2 : 4, Math.round(parsedLimit)));
-      try {
-        const res = await lookupLabTest(query, limit);
-        for (const t of res.matches.slice(0, 2)) {
-          ctx.onCitation?.('lab', t.id);
-        }
-        return {
-          attribution: res.attribution,
-          count: res.matches.length,
-          matches: res.matches.map((t) => ({
-            id: t.id,
-            citationToken: `[[lab:${t.id}]]`,
-            title: t.title,
-            aliases: t.aliases,
-            whatIsIt: ctx.compactMode ? t.whatIsIt.slice(0, 400) : t.whatIsIt,
-            usedFor: t.usedFor,
-            whyNeeded: ctx.compactMode ? t.whyNeeded.slice(0, 400) : t.whyNeeded,
-            whatResultsMean: ctx.compactMode ? t.whatResultsMean.slice(0, 900) : t.whatResultsMean,
-            preparation: t.preparation || undefined,
-            extraNotes: t.extraNotes || undefined,
-            url: t.url
-          }))
-        };
-      } catch (err) {
-        return {
-          error: `NIH Lab Tests dataset unavailable right now (${err instanceof Error ? err.message : 'fetch failed'}).`
-        };
-      }
-    }
-
-    case 'load_clinical_skill': {
+    case 'load_legal_skill': {
       const skillId = String(args.skill_id ?? '').trim();
       const skill = getSkillById(skillId);
-      if (!skill) {
-        return { error: `Unknown skill_id '${skillId}'.` };
-      }
+      if (!skill) return { error: `Unknown legal skill_id '${skillId}'.` };
       return {
         id: skill.id,
         title: skill.title,
         phase: skill.phase,
         standardRef: skill.standardRef,
-        // Never slice skill.checklist — even compact local models need ALL red-flag & pathway rules!
         checklist: skill.checklist,
         keyQuestions: skill.keyQuestions,
         pitfallsToAvoid: skill.pitfallsToAvoid,
@@ -283,158 +320,207 @@ export async function executeClinicalTool(
       };
     }
 
-    case 'check_red_flags': {
-      const symptoms = coerceStringArray(args.symptoms);
-      const explicitFreeText = typeof args.free_text === 'string' ? args.free_text.trim() : '';
-      const freeText =
-        explicitFreeText || (symptoms.length === 0 ? (ctx.fallbackUserText ?? '') : '');
-      const vitals = coerceVitals(args.vitals);
-
-      const profileFlags = ctx.includeProfile
-        ? extractProfileRiskFlags(ctx.profile)
-        : { ageYears: null, pregnant: false, onBloodThinner: false, immunocompromised: false };
-
-      const coercedAge = coerceOptionalNumber(args.age_years);
-      const coercedPregnant = coerceOptionalBoolean(args.pregnant);
-      const coercedBloodThinner = coerceOptionalBoolean(args.on_blood_thinner);
-      const coercedImmuno = coerceOptionalBoolean(args.immunocompromised);
-
-      const evaluation = evaluateRedFlags({
-        symptoms,
+    case 'check_legal_risk_flags': {
+      const freeText = String(args.free_text ?? '').trim() || (ctx.fallbackUserText ?? '');
+      const evaluation = evaluateLegalRiskFlags({
         freeText,
-        vitals,
-        ageYears: coercedAge !== null ? coercedAge : profileFlags.ageYears,
-        pregnant: coercedPregnant !== undefined ? coercedPregnant : profileFlags.pregnant,
-        onBloodThinner:
-          coercedBloodThinner !== undefined ? coercedBloodThinner : profileFlags.onBloodThinner,
-        immunocompromised:
-          coercedImmuno !== undefined ? coercedImmuno : profileFlags.immunocompromised,
+        project: ctx.includeProjectContext ? ctx.project : null,
+        isCloudOrExternalMcp: ctx.isCloudOrExternalMcp,
         source: 'ai_tool'
       });
-
-      // Safety floor: never allow a partial symptom subset from the LLM to erase
-      // already-triggered deterministic pre-screener emergency alerts for this turn.
       applyPreScreenSafetyFloor(evaluation, ctx.existingPreScreenAlerts);
-
-      const allAlerts = [...evaluation.criticalAlerts, ...evaluation.urgentFlags];
-      if (allAlerts.length > 0) {
-        ctx.onRedFlagAlerts?.(allAlerts);
-      }
+      const all = [...evaluation.criticalAlerts, ...evaluation.highRiskFlags, ...evaluation.advisories];
+      if (all.length > 0) ctx.onRiskAlerts?.(all);
       return evaluation;
     }
 
-    case 'check_symptom_differential': {
-      const symptoms = coerceStringArray(args.symptoms);
-      const negatives = coerceStringArray(args.pertinent_negatives);
-      const ageGroup = args.age_group as 'infant' | 'child' | 'adult' | 'older_adult' | undefined;
-      return analyzeSymptomDifferential(symptoms, negatives, ageGroup);
-    }
-
-    case 'run_clinical_calculator': {
-      const calcId = String(args.calculator ?? '').trim() as CalculatorId;
+    case 'run_legal_calculator': {
+      const calcId = String(args.calculator ?? '').trim() as LegalCalculatorId;
       const params = coerceCalculatorParams(args.params);
-      const validIds: CalculatorId[] = [
-        'centor',
-        'crb65',
-        'wells_dvt',
-        'wells_pe',
-        'perc',
-        'qsofa',
-        'befast',
-        'vitals_check',
-        'dehydration',
-        'alvarado',
-        'ottawa_ankle_knee',
-        'peds_vitals_fever'
-      ];
-      if (!validIds.includes(calcId)) {
-        return { error: `Unknown calculator '${calcId}'. Valid: ${validIds.join(', ')}` };
+      if (!LEGAL_CALCULATOR_IDS.includes(calcId)) {
+        return {
+          error: `Unknown calculator '${calcId}'. Valid: ${LEGAL_CALCULATOR_IDS.join(', ')}`
+        };
       }
-      const result = runClinicalCalculator(calcId, params);
+      // Auto-inject active project's state code if not explicitly supplied and helpful
+      if (
+        !params.state_code &&
+        ctx.includeProjectContext &&
+        ctx.project?.jurisdictionStateCode &&
+        ['damages_and_interest_calculator', 'sol_tracker_calculator', 'worker_classification_check'].includes(
+          calcId
+        )
+      ) {
+        params.state_code = ctx.project.jurisdictionStateCode;
+      }
+      const result = runLegalCalculator(calcId, params);
       ctx.onCalculatorResult?.(result);
       return result;
     }
 
-    case 'update_triage_chart': {
-      const rawPatch = { ...(args as Record<string, unknown>) };
-      const parsedTier = coerceOptionalNumber(rawPatch.dispositionTier);
-      if (parsedTier !== null && parsedTier >= 1 && parsedTier <= 5) {
-        rawPatch.dispositionTier = Math.round(parsedTier) as DispositionTier;
+    case 'get_project_context': {
+      if (!ctx.includeProjectContext || !ctx.project) {
+        return {
+          enabled: false,
+          note: 'Project context is OFF (General Legal Q&A / Ethical Wall mode). Do not assume facts from stored projects.'
+        };
       }
-      if (typeof rawPatch.reportedSymptoms === 'string') {
-        rawPatch.reportedSymptoms = coerceStringArray(rawPatch.reportedSymptoms);
+      return ctx.serializeProject(ctx.compactMode);
+    }
+
+    case 'search_project_documents': {
+      if (!ctx.includeProjectContext || !ctx.project) {
+        return {
+          count: 0,
+          note: 'No active project attached or project context is toggled OFF.'
+        };
       }
-      if (typeof rawPatch.pertinentNegatives === 'string') {
-        rawPatch.pertinentNegatives = coerceStringArray(rawPatch.pertinentNegatives);
+      const query = String(args.query ?? '').trim();
+      const docType = typeof args.doc_type === 'string' ? args.doc_type : 'all';
+      const limit = Math.max(
+        1,
+        Math.min(ctx.compactMode ? 4 : 12, Math.round(coerceOptionalNumber(args.limit) ?? 6))
+      );
+      const docs = await ctx.getProjectDocuments();
+      if (docs.length === 0) {
+        return { count: 0, note: 'Active project Discovery Vault currently has 0 uploaded documents.' };
       }
-      if (typeof rawPatch.returnPrecautions === 'string') {
-        rawPatch.returnPrecautions = coerceStringArray(rawPatch.returnPrecautions);
+      const hits = searchProjectVaultDocuments(docs, query, { docType, limit });
+      for (const h of hits.slice(0, 4)) {
+        ctx.onCitation?.('doc', h.docId);
       }
-      if (rawPatch.vitals && typeof rawPatch.vitals === 'object') {
-        rawPatch.vitals = coerceVitals(rawPatch.vitals);
-      }
-      const patch = rawPatch as ChartPatch;
-      ctx.onChartPatch?.(patch);
       return {
-        updated: true,
-        adpiePhase: patch.adpiePhase,
-        dispositionTier: patch.dispositionTier
+        projectDocumentCount: docs.length,
+        matchCount: hits.length,
+        hits
       };
     }
 
-    case 'get_patient_profile': {
-      if (!ctx.includeProfile) {
-        return {
-          enabled: false,
-          note: 'Profile context is toggled OFF for this conversation (user may be triaging someone else).'
-        };
+    case 'read_project_document': {
+      if (!ctx.includeProjectContext || !ctx.project) {
+        return { error: 'Project context is OFF — cannot read project Vault documents.' };
       }
-      return ctx.serializeProfile(ctx.compactMode);
+      const docId = String(args.doc_id ?? '').trim();
+      const doc = await ctx.getProjectDocumentById(docId);
+      if (!doc || doc.projectId !== ctx.project.id) {
+        return { error: `Document '${docId}' not found in the active Project Vault.` };
+      }
+      ctx.onCitation?.('doc', doc.id);
+      const startPage = Math.max(1, Math.round(coerceOptionalNumber(args.start_page) ?? 1));
+      const maxSpan = ctx.compactMode ? 3 : 8;
+      const requestedEnd = Math.round(
+        coerceOptionalNumber(args.end_page) ?? Math.min(doc.pageCount, startPage + maxSpan - 1)
+      );
+      const endPage = Math.min(doc.pageCount, Math.max(startPage, Math.min(startPage + maxSpan - 1, requestedEnd)));
+
+      const pages = doc.pages
+        .filter((pg) => pg.pageNumber >= startPage && pg.pageNumber <= endPage)
+        .map((pg) => ({
+          pageNumber: pg.pageNumber,
+          batesNumber: pg.batesNumber,
+          citationToken: `[[doc:${doc.id}:p${pg.pageNumber}]]`,
+          text: ctx.compactMode ? pg.text.slice(0, 2200) : pg.text
+        }));
+
+      return {
+        docId: doc.id,
+        name: doc.name,
+        docType: doc.docType,
+        batesRange: `${doc.batesStart}..${doc.batesEnd}`,
+        totalPages: doc.pageCount,
+        returnedPages: `${startPage}..${endPage}`,
+        legalHighlights: doc.legalExtract.summaryLines,
+        pages
+      };
     }
 
-    case 'propose_profile_memory': {
-      if (!ctx.includeProfile) {
+    case 'update_matter_workbench': {
+      const raw = { ...(args as Record<string, unknown>) };
+      const parsedTier = coerceOptionalNumber(raw.riskTier);
+      if (parsedTier !== null && parsedTier >= 1 && parsedTier <= 5) {
+        raw.riskTier = Math.round(parsedTier) as RiskTier;
+      }
+      if (typeof raw.actionItemsAndNextSteps === 'string') {
+        raw.actionItemsAndNextSteps = coerceStringArray(raw.actionItemsAndNextSteps);
+      }
+      const patch = raw as WorkbenchPatch;
+      ctx.onWorkbenchPatch?.(patch);
+      return {
+        updated: true,
+        workflowPhase: patch.workflowPhase,
+        riskTier: patch.riskTier,
+        note: 'Matter Workbench updated. Do not call update_matter_workbench again; now write your complete structured response to the user.'
+      };
+    }
+
+    case 'propose_project_update': {
+      if (!ctx.includeProjectContext || !ctx.project) {
         return {
           proposed: false,
-          note: 'Profile context is disabled (Guest mode); memory proposal skipped.'
+          note: 'Project context is OFF (General Q&A mode); project update proposal skipped.'
         };
       }
-      const target = (args.target as MemoryProposal['target']) || 'memory_note';
+      const target = (args.target as ProjectUpdateProposal['target']) || 'project_note';
       const summary = String(args.summary ?? '').trim();
       const reason = String(args.reason ?? '').trim();
-      if (!summary) {
-        return { error: 'summary is required for propose_profile_memory.' };
-      }
-      const rawStruct =
+      if (!summary) return { error: 'summary is required for propose_project_update.' };
+
+      const structuredData =
         args.structuredData && typeof args.structuredData === 'object'
           ? (args.structuredData as Record<string, unknown>)
           : undefined;
-      const proposal: MemoryProposal = {
+
+      const proposal: ProjectUpdateProposal = {
         id: createId('prop'),
+        projectId: ctx.project.id,
         target,
-        category: args.category as MemoryCategory | undefined,
         summary,
-        structuredData: rawStruct
-          ? {
-              name: typeof rawStruct.name === 'string' ? rawStruct.name : undefined,
-              reaction: typeof rawStruct.reaction === 'string' ? rawStruct.reaction : undefined,
-              dose: typeof rawStruct.dose === 'string' ? rawStruct.dose : undefined,
-              highRiskFlag: rawStruct.highRiskFlag as HighRiskMedFlag | undefined
-            }
-          : undefined,
-        reason: reason || 'Helpful baseline context for future triage sessions.',
+        structuredData,
+        reason: reason || 'Structured matter record for project docket/chronology.',
         status: 'pending',
         createdAt: new Date().toISOString()
       };
-      ctx.onMemoryProposal?.(proposal);
+      ctx.onProjectUpdateProposal?.(proposal);
       return {
         proposalId: proposal.id,
         status: 'pending_user_confirmation',
-        note: 'Displayed Save/Dismiss card to user. Do not claim it is already saved.'
+        note: 'Displayed Save/Dismiss card to user. Do not claim it is already permanently saved.'
+      };
+    }
+
+    case 'save_work_product_draft': {
+      const kind = (args.kind as LegalArtifactKind) || 'other';
+      const title = String(args.title ?? '').trim();
+      const contentMarkdown = String(args.content_markdown ?? '').trim();
+      if (!title || !contentMarkdown) {
+        return { error: 'title and content_markdown are required for save_work_product_draft.' };
+      }
+      const saved = await ctx.saveWorkProductDraft({
+        artifactId: typeof args.artifact_id === 'string' ? args.artifact_id.trim() : undefined,
+        kind,
+        title,
+        contentMarkdown,
+        templateId: typeof args.template_id === 'string' ? args.template_id.trim() : undefined,
+        revisionNote: typeof args.revision_note === 'string' ? args.revision_note.trim() : undefined
+      });
+      if (!saved) {
+        return {
+          saved: false,
+          note: 'No active project selected to attach draft; present the draft directly in your response.'
+        };
+      }
+      ctx.onDraftArtifactSaved?.(saved);
+      return {
+        saved: true,
+        artifactId: saved.id,
+        title: saved.title,
+        kind: saved.kind,
+        revisionNumber: (saved.revisions?.length ?? 0) + 1,
+        note: 'Draft saved in Project Work Product Studio & available for side-by-side preview/export. Do NOT call save_work_product_draft again for this same draft.'
       };
     }
 
     default:
-      return { error: `Unknown tool '${name}'.` };
+      return { error: `Unknown legal tool '${name}'.` };
   }
 }

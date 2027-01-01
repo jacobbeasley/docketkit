@@ -9,6 +9,7 @@
     "isolatedModules": true,
     "moduleDetection": "force",
     "moduleResolution": "bundler",
+    "noEmit": true,
     "strict": true,
     "noUnusedLocals": false,
     "noUnusedParameters": false,

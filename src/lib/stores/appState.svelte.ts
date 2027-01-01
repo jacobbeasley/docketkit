@@ -1,7 +1,16 @@
 import { getLocalStorage, safeReadJSON, safeWriteJSON, STORAGE_KEYS } from './storage';
 
-export type AppTab = 'chat' | 'wiki' | 'profile';
-export type WikiSubView = 'protocols' | 'medlineplus' | 'drugs' | 'labs' | 'skills' | 'calculators';
+export type AppTab = 'workspace' | 'projects' | 'library';
+export type LibrarySubView =
+  | 'playbooks'
+  | 'states'
+  | 'rules'
+  | 'templates'
+  | 'glossary'
+  | 'skills'
+  | 'calculators';
+export type ProjectSubView = 'overview' | 'vault' | 'chronology' | 'drafts';
+export type SettingsModalTab = 'providers' | 'mcp';
 export type ThemeMode = 'light' | 'dark';
 
 export const CONSENT_VERSION = '1.0';
@@ -10,10 +19,10 @@ export interface ConsentRecord {
   version: string;
   acceptedAt: string;
   checkboxes: {
-    educationalOnly: boolean;
-    notForEmergencies: boolean;
-    byokNonLiability: boolean;
-    localAndCloudPrivacy: boolean;
+    notLegalAdvice: boolean;
+    verifyCitationsAndDeadlines: boolean;
+    byokAndMcpNonLiability: boolean;
+    confidentialityAndPrivilege: boolean;
   };
 }
 
@@ -26,7 +35,10 @@ function detectInitialTheme(): ThemeMode {
   if (saved?.mode === 'light' || saved?.mode === 'dark') {
     return saved.mode;
   }
-  if (typeof window !== 'undefined' && window.matchMedia?.('(prefers-color-scheme: dark)').matches) {
+  if (
+    typeof window !== 'undefined' &&
+    window.matchMedia?.('(prefers-color-scheme: dark)').matches
+  ) {
     return 'dark';
   }
   return 'light';
@@ -37,10 +49,10 @@ function loadConsentRecord(): ConsentRecord | null {
   if (
     rec &&
     rec.version === CONSENT_VERSION &&
-    rec.checkboxes?.educationalOnly &&
-    rec.checkboxes?.notForEmergencies &&
-    rec.checkboxes?.byokNonLiability &&
-    rec.checkboxes?.localAndCloudPrivacy
+    rec.checkboxes?.notLegalAdvice &&
+    rec.checkboxes?.verifyCitationsAndDeadlines &&
+    rec.checkboxes?.byokAndMcpNonLiability &&
+    rec.checkboxes?.confidentialityAndPrivilege
   ) {
     return rec;
   }
@@ -48,22 +60,31 @@ function loadConsentRecord(): ConsentRecord | null {
 }
 
 class AppStateStore {
-  activeTab = $state<AppTab>('chat');
-  wikiSubView = $state<WikiSubView>('protocols');
-  selectedArticleId = $state<string>('acute-pharyngitis');
-  selectedMedlineId = $state<string | null>(null);
-  selectedDrugId = $state<string | null>(null);
-  selectedLabTestId = $state<string | null>(null);
-  selectedCalculatorId = $state<string>('centor');
-  cameFromChat = $state<boolean>(false);
+  activeTab = $state<AppTab>('workspace');
+  projectSubView = $state<ProjectSubView>('overview');
+  selectedVaultDocId = $state<string | null>(null);
+  selectedVaultDocPage = $state<number>(1);
+  selectedArtifactId = $state<string | null>(null);
+
+  librarySubView = $state<LibrarySubView>('playbooks');
+  selectedPlaybookId = $state<string>('contract-formation-breach');
+  selectedStateCode = $state<string>('CA');
+  selectedRuleId = $state<string | null>(null);
+  selectedTemplateId = $state<string | null>(null);
+  selectedGlossaryId = $state<string | null>(null);
+  selectedCalculatorId = $state<string>('frcp_deadline_calculator');
+  cameFromWorkspace = $state<boolean>(false);
+
+  pendingWorkspacePrompt = $state<string | null>(null);
 
   theme = $state<ThemeMode>(detectInitialTheme());
   consent = $state<ConsentRecord | null>(loadConsentRecord());
 
   settingsModalOpen = $state<boolean>(false);
+  settingsModalTab = $state<SettingsModalTab>('providers');
   consentModalOpen = $state<boolean>(false);
-  mobileConversationsOpen = $state<boolean>(false);
-  mobileChartOpen = $state<boolean>(false);
+  mobileThreadsOpen = $state<boolean>(false);
+  mobileWorkbenchOpen = $state<boolean>(false);
 
   statusAnnouncement = $state<string>('');
 
@@ -98,28 +119,33 @@ class AppStateStore {
     safeWriteJSON(getLocalStorage(), STORAGE_KEYS.theme, { mode: this.theme });
   }
 
+  openSettings(tab: SettingsModalTab = 'providers'): void {
+    this.settingsModalTab = tab;
+    this.settingsModalOpen = true;
+  }
+
   acceptConsent(): void {
     const rec: ConsentRecord = {
       version: CONSENT_VERSION,
       acceptedAt: new Date().toISOString(),
       checkboxes: {
-        educationalOnly: true,
-        notForEmergencies: true,
-        byokNonLiability: true,
-        localAndCloudPrivacy: true
+        notLegalAdvice: true,
+        verifyCitationsAndDeadlines: true,
+        byokAndMcpNonLiability: true,
+        confidentialityAndPrivilege: true
       }
     };
     this.consent = rec;
     this.consentModalOpen = false;
     safeWriteJSON(getLocalStorage(), STORAGE_KEYS.consent, rec);
-    this.announce('Informed consent accepted. Triage Chat unlocked.');
+    this.announce('Legal disclaimer acknowledged. DocketKit Workspace unlocked.');
   }
 
   revokeConsent(): void {
     this.consent = null;
     getLocalStorage()?.removeItem(STORAGE_KEYS.consent);
     this.consentModalOpen = false;
-    this.announce('Consent cleared. Triage Chat locked until re-confirmed.');
+    this.announce('Acknowledgment cleared. Workspace locked until re-confirmed.');
   }
 
   reloadFromStorage(): void {
@@ -134,136 +160,163 @@ class AppStateStore {
     }
   }
 
+  private pushHash(hash: string): void {
+    if (typeof window !== 'undefined' && window.location.hash !== hash) {
+      window.history.replaceState(null, '', hash);
+    }
+  }
+
   setTab(tab: AppTab, updateHash = true): void {
     const changed = this.activeTab !== tab;
     this.activeTab = tab;
-    this.mobileConversationsOpen = false;
-    this.mobileChartOpen = false;
-    if (tab !== 'wiki') {
-      this.cameFromChat = false;
+    this.mobileThreadsOpen = false;
+    this.mobileWorkbenchOpen = false;
+    if (tab !== 'library') {
+      this.cameFromWorkspace = false;
     }
-    if (updateHash && typeof window !== 'undefined') {
-      const target =
-        tab === 'wiki'
-          ? this.wikiSubView === 'protocols'
-            ? `#/wiki/${this.selectedArticleId}`
-            : `#/wiki/${this.wikiSubView}`
-          : `#/${tab}`;
-      if (window.location.hash !== target) {
-        window.history.replaceState(null, '', target);
+    if (updateHash) {
+      if (tab === 'library') {
+        const target =
+          this.librarySubView === 'playbooks'
+            ? `#/library/${this.selectedPlaybookId}`
+            : `#/library/${this.librarySubView}`;
+        this.pushHash(target);
+      } else if (tab === 'projects') {
+        this.pushHash(`#/projects/${this.projectSubView}`);
+      } else {
+        this.pushHash('#/workspace');
       }
     }
-    if (changed) {
-      this.scrollToTop();
-    }
+    if (changed) this.scrollToTop();
   }
 
-  openWikiArticle(articleId: string, fromChat = false): void {
-    this.cameFromChat = fromChat;
-    this.selectedArticleId = articleId;
-    this.wikiSubView = 'protocols';
-    this.activeTab = 'wiki';
-    if (typeof window !== 'undefined') {
-      window.history.replaceState(null, '', `#/wiki/${articleId}`);
-    }
+  launchWorkspacePrompt(prompt: string): void {
+    this.pendingWorkspacePrompt = prompt;
+    this.setTab('workspace');
+  }
+
+  openProjectVaultDoc(docId: string, page = 1): void {
+    this.selectedVaultDocId = docId;
+    this.selectedVaultDocPage = Math.max(1, page);
+    this.projectSubView = 'vault';
+    this.activeTab = 'projects';
+    this.pushHash(`#/projects/vault/${docId}`);
     this.scrollToTop();
   }
 
-  openMedlineTopic(topicId: string, fromChat = false): void {
-    this.cameFromChat = fromChat;
-    this.selectedMedlineId = topicId;
-    this.wikiSubView = 'medlineplus';
-    this.activeTab = 'wiki';
-    if (typeof window !== 'undefined') {
-      window.history.replaceState(null, '', `#/wiki/medlineplus/${topicId}`);
-    }
+  openProjectArtifact(artifactId: string): void {
+    this.selectedArtifactId = artifactId;
+    this.projectSubView = 'drafts';
+    this.activeTab = 'projects';
+    this.pushHash(`#/projects/drafts/${artifactId}`);
     this.scrollToTop();
   }
 
-  openDrugSafety(drugId?: string, fromChat = false): void {
-    this.cameFromChat = fromChat;
-    if (drugId) this.selectedDrugId = drugId;
-    this.wikiSubView = 'drugs';
-    this.activeTab = 'wiki';
-    if (typeof window !== 'undefined') {
-      window.history.replaceState(
-        null,
-        '',
-        drugId ? `#/wiki/drugs/${drugId}` : '#/wiki/drugs'
-      );
-    }
+  openPlaybook(playbookId: string, fromWorkspace = false): void {
+    this.cameFromWorkspace = fromWorkspace;
+    this.selectedPlaybookId = playbookId;
+    this.librarySubView = 'playbooks';
+    this.activeTab = 'library';
+    this.pushHash(`#/library/${playbookId}`);
     this.scrollToTop();
   }
 
-  openLabTest(labId?: string, fromChat = false): void {
-    this.cameFromChat = fromChat;
-    if (labId) this.selectedLabTestId = labId;
-    this.wikiSubView = 'labs';
-    this.activeTab = 'wiki';
-    if (typeof window !== 'undefined') {
-      window.history.replaceState(
-        null,
-        '',
-        labId ? `#/wiki/labs/${labId}` : '#/wiki/labs'
-      );
-    }
+  openStateLaw(stateCode: string, fromWorkspace = false): void {
+    this.cameFromWorkspace = fromWorkspace;
+    this.selectedStateCode = stateCode.toUpperCase();
+    this.librarySubView = 'states';
+    this.activeTab = 'library';
+    this.pushHash(`#/library/states/${this.selectedStateCode}`);
     this.scrollToTop();
   }
 
-  openWikiSkills(fromChat = false): void {
-    this.cameFromChat = fromChat;
-    this.wikiSubView = 'skills';
-    this.activeTab = 'wiki';
-    if (typeof window !== 'undefined') {
-      window.history.replaceState(null, '', '#/wiki/skills');
-    }
+  openFederalRule(ruleId?: string, fromWorkspace = false): void {
+    this.cameFromWorkspace = fromWorkspace;
+    if (ruleId) this.selectedRuleId = ruleId;
+    this.librarySubView = 'rules';
+    this.activeTab = 'library';
+    this.pushHash(ruleId ? `#/library/rules/${ruleId}` : '#/library/rules');
     this.scrollToTop();
   }
 
-  openWikiCalculator(calcId?: string, fromChat = false): void {
-    this.cameFromChat = fromChat;
+  openTemplateOrClause(id?: string, fromWorkspace = false): void {
+    this.cameFromWorkspace = fromWorkspace;
+    if (id) this.selectedTemplateId = id;
+    this.librarySubView = 'templates';
+    this.activeTab = 'library';
+    this.pushHash(id ? `#/library/templates/${id}` : '#/library/templates');
+    this.scrollToTop();
+  }
+
+  openGlossary(id?: string, fromWorkspace = false): void {
+    this.cameFromWorkspace = fromWorkspace;
+    if (id) this.selectedGlossaryId = id;
+    this.librarySubView = 'glossary';
+    this.activeTab = 'library';
+    this.pushHash(id ? `#/library/glossary/${id}` : '#/library/glossary');
+    this.scrollToTop();
+  }
+
+  openLibrarySkills(fromWorkspace = false): void {
+    this.cameFromWorkspace = fromWorkspace;
+    this.librarySubView = 'skills';
+    this.activeTab = 'library';
+    this.pushHash('#/library/skills');
+    this.scrollToTop();
+  }
+
+  openCalculator(calcId?: string, fromWorkspace = false): void {
+    this.cameFromWorkspace = fromWorkspace;
     if (calcId) this.selectedCalculatorId = calcId;
-    this.wikiSubView = 'calculators';
-    this.activeTab = 'wiki';
-    if (typeof window !== 'undefined') {
-      window.history.replaceState(null, '', '#/wiki/calculators');
-    }
+    this.librarySubView = 'calculators';
+    this.activeTab = 'library';
+    this.pushHash('#/library/calculators');
     this.scrollToTop();
   }
 
   syncFromHash(): void {
     if (typeof window === 'undefined') return;
     const hash = window.location.hash.replace(/^#\/?/, '');
-    if (!hash || hash === 'chat') {
-      this.activeTab = 'chat';
+    if (!hash || hash === 'workspace' || hash === 'chat') {
+      this.activeTab = 'workspace';
       return;
     }
-    if (hash === 'profile') {
-      this.activeTab = 'profile';
-      return;
-    }
-    if (hash.startsWith('wiki')) {
-      this.activeTab = 'wiki';
+    if (hash.startsWith('projects')) {
+      this.activeTab = 'projects';
       const parts = hash.split('/').filter(Boolean);
       const sub = parts[1];
-      if (sub === 'skills') {
-        this.wikiSubView = 'skills';
+      if (sub === 'vault' || sub === 'chronology' || sub === 'drafts' || sub === 'overview') {
+        this.projectSubView = sub;
+        if (sub === 'vault' && parts[2]) this.selectedVaultDocId = parts[2];
+        if (sub === 'drafts' && parts[2]) this.selectedArtifactId = parts[2];
+      }
+      return;
+    }
+    if (hash.startsWith('library') || hash.startsWith('wiki')) {
+      this.activeTab = 'library';
+      const parts = hash.split('/').filter(Boolean);
+      const sub = parts[1];
+      if (sub === 'states') {
+        this.librarySubView = 'states';
+        if (parts[2]) this.selectedStateCode = parts[2].toUpperCase();
+      } else if (sub === 'rules') {
+        this.librarySubView = 'rules';
+        if (parts[2]) this.selectedRuleId = parts[2];
+      } else if (sub === 'templates') {
+        this.librarySubView = 'templates';
+        if (parts[2]) this.selectedTemplateId = parts[2];
+      } else if (sub === 'glossary') {
+        this.librarySubView = 'glossary';
+        if (parts[2]) this.selectedGlossaryId = parts[2];
+      } else if (sub === 'skills') {
+        this.librarySubView = 'skills';
       } else if (sub === 'calculators') {
-        this.wikiSubView = 'calculators';
-      } else if (sub === 'medlineplus') {
-        this.wikiSubView = 'medlineplus';
-        if (parts[2]) this.selectedMedlineId = parts[2];
-      } else if (sub === 'drugs') {
-        this.wikiSubView = 'drugs';
-        if (parts[2]) this.selectedDrugId = parts[2];
-      } else if (sub === 'labs') {
-        this.wikiSubView = 'labs';
-        if (parts[2]) this.selectedLabTestId = parts[2];
-      } else if (sub && sub !== 'protocols') {
-        this.wikiSubView = 'protocols';
-        this.selectedArticleId = sub;
+        this.librarySubView = 'calculators';
+      } else if (sub && sub !== 'playbooks') {
+        this.librarySubView = 'playbooks';
+        this.selectedPlaybookId = sub;
       } else {
-        this.wikiSubView = 'protocols';
+        this.librarySubView = 'playbooks';
       }
     }
   }

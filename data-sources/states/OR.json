@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local procedural rules vary across Oregon's 27 judicial districts; verify both statewide Uniform Trial Court Rules (UTCR) and county-specific Supplementary Local Rules (SLR), as well as municipal housing ordinances (e.g., Portland PCC 30.01.087).",
+    "Statutory deadlines and remedies are subject to tolling, discovery rules, statutes of repose (e.g., 10-year repose for construction defects under ORS 12.135), and shorter notice mandates such as the 180-day Oregon Tort Claims Act notice requirement for public bodies (ORS 30.275).",
+    "Verify current codified text and recent session laws in the official Oregon Revised Statutes (ORS) and Oregon Judicial Department portals, as annual thresholds (such as the BOLI non-compete compensation threshold) and recent enactments (e.g., 2025\u20132026 healthcare non-compete, anti-SLAPP, and OCPA amendments) may be further amended or interpreted by Oregon courts."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Broad two-step special motion to strike under ORS 31.150\u201331.155 covering protected speech, petitioning, and public-interest expression (expanded Jan. 1, 2026 by SB 180 to cover good-faith communications regarding sexual assault). Triggers an immediate discovery stay, requires substantial evidence of a prima facie case from plaintiff, mandates attorney fees for prevailing defendants, and provides immediate interlocutory appeal.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative fault with a 51% bar under ORS 31.600: a claimant may recover damages if their fault is 50% or less (reduced proportionally by their fault percentage), but recovery is barred if their fault exceeds the combined fault of the defendants (51% or more).",
+    "proceduralCode": "Oregon Rules of Civil Procedure (ORCP) and Oregon Revised Statutes (ORS) Chapters 12 and 31",
+    "standardAnswerDeadline": "30 days after service (ORCP 7C(2))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy / common-law wrongful discharge (termination for fulfilling a public duty or exercising an employment-related right of public importance, where no adequate statutory remedy exists)",
+      "Implied-in-fact contract (enforceable assurances in handbooks, policies, or oral promises absent conspicuous at-will disclaimers)",
+      "Statutory anti-discrimination and whistleblower/retaliation protections (ORS Chapter 659A, workers' compensation, safety, and wage retaliation)"
+    ],
+    "autoRenewalLawSummary": "ORS 646A.295 (Oregon's Automatic Renewal Law) requires clear and conspicuous pre-purchase disclosure of automatic renewal or continuous service terms, affirmative consumer consent before charging, a retainable acknowledgment with cancellation instructions, and a cost-effective, timely, easy-to-use cancellation mechanism (toll-free phone, email, or equivalent); unconsented physical goods sent under an auto-renewal are treated as unconditional gifts.",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Heavily restricted under ORS 653.295: non-competes are void unless the employee is salaried exempt, earns more than $119,541 in annual gross salary and commissions in 2026 (CPI-adjusted annually by BOLI), received at least 2 weeks' advance written notice (or signed upon a bona fide advancement), and receives a signed copy within 30 days of termination; maximum duration is 12 months. SB 951 and HB 3410 further void most non-competes for licensed healthcare clinicians subject to narrow ownership/recruitment exceptions.",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "Oregon uses multiple agency-specific tests rather than a single universal rule. ORS 670.600 establishes a statutory hybrid test (freedom from direction and control, required licensing, and an independently established business meeting at least 3 of 5 statutory criteria\u2014omitting a strict ABC Prong B restriction) for tax, unemployment insurance, workers' compensation, and contractor boards. For wage-and-hour enforcement, BOLI and Oregon courts apply the federal-style economic realities test (and common-law right-to-control in certain civil contexts)."
+  },
+  "courtSystem": {
+    "highestCourt": "Oregon Supreme Court",
+    "intermediateAppellate": "Oregon Court of Appeals",
+    "smallClaimsCitation": "ORS 46.405 (Circuit Court); ORS 55.011 (Justice Court)",
+    "smallClaimsLimit": "$10,000 ($750 or less generally must be filed in small claims department; $750.01\u2013$10,000 may be filed in small claims or regular civil court)",
+    "trialCourt": "Oregon Circuit Courts (36 counties across 27 judicial districts; general jurisdiction), plus local Justice Courts and Municipal Courts (limited jurisdiction)"
+  },
+  "federalCircuit": "9th Circuit",
+  "id": "state-or",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "www.oregonlegislature.gov",
+    "www.courts.oregon.gov",
+    "www.doj.state.or.us"
+  ],
+  "officialResources": [
+    {
+      "label": "Oregon Revised Statutes (Oregon State Legislature)",
+      "url": "https://www.oregonlegislature.gov/bills_laws/Pages/ORS.aspx"
+    },
+    {
+      "label": "Oregon Judicial Department (State Courts)",
+      "url": "https://www.courts.oregon.gov/"
+    },
+    {
+      "label": "Oregon State Bar (Official Bar & Public Legal Resources)",
+      "url": "https://www.osbar.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Oregon Consumer Privacy Act (OCPA), ORS 646A.570\u2013646A.589 (effective July 1, 2024 for covered businesses; July 1, 2025 for covered nonprofits; universal opt-out preference signal recognition, 15-day consent revocation, teen/geolocation restrictions, and expiration of the 30-day statutory cure period effective Jan. 1, 2026 under SB 619 and HB 2008).",
+    "recordingConsent": "mixed",
+    "recordingConsentSummary": "Mixed consent rule under ORS 165.540: one-party consent applies to telephone and electronic communications (ORS 165.540(1)(a)), whereas in-person oral conversations generally require specifically informing all participants that the conversation is being recorded (ORS 165.540(1)(c)), subject to narrow exceptions (e.g., unconcealed recording in public meetings or of law enforcement). Upheld en banc by the 9th Circuit in Project Veritas v. Schmidt (2025).",
+    "udapStatute": "Oregon Unlawful Trade Practices Act (UTPA), ORS 646.605\u2013646.652 (unlawful practices enumerated at ORS 646.608; private right of action at ORS 646.638)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "10-day written notice (served no sooner than day 8 of the rental period) or 13-day written notice (served no sooner than day 5) under ORS 90.394 (as amended by HB 2001); 72-hour notice for week-to-week tenancies. Must include mandatory Oregon Judicial Department nonpayment disclosures, and tenants retain a statutory right to cure up to first court appearance.",
+    "habitabilitySummary": "ORS 90.320 imposes an ongoing, non-waivable duty on landlords to maintain residential premises in habitable condition (weatherproofing, plumbing, safe hot/cold running water, working heating, safe electrical systems, sanitation, locks, and smoke/CO detectors), with tenant remedies including damages, repair-and-deduct, or rent withholding under ORS 90.360\u201390.370.",
+    "securityDepositCap": "No statewide statutory dollar cap under ORS 90.300 (cannot be increased during the first year of tenancy except for agreed lease modifications such as pets); local caps apply in certain municipalities (e.g., Portland PCC 30.01.087 caps deposits at 1 month's rent, or 0.5 month's rent if last month's rent is collected).",
+    "securityDepositReturnDays": "31 days after termination of tenancy and delivery of possession, accompanied by a written itemized accounting for any deductions (ORS 90.300(12)\u2013(13); bad-faith withholding or failure to account triggers double damages)."
+  },
+  "stateCode": "OR",
+  "stateName": "Oregon",
+  "statutesOfLimitations": {
+    "citations": [
+      "ORS 12.080",
+      "ORS 12.110",
+      "ORS 12.135",
+      "ORS 30.275"
+    ],
+    "employmentWage": "6 years for general unpaid wages or contractual compensation (ORS 12.080); 2 years for overtime, premium pay, or statutory overtime penalties (ORS 12.110(3))",
+    "fraud": "2 years from discovery of the fraud or deceit (ORS 12.110(1))",
+    "oralContract": "6 years for express or implied contracts (ORS 12.080(1))",
+    "personalInjury": "2 years from injury or reasonable discovery (ORS 12.110(1)); 180-day written notice applies to public bodies under the Oregon Tort Claims Act (ORS 30.275)",
+    "propertyDamage": "6 years for injury to real or personal property (ORS 12.080(3)\u2013(4)); construction defect claims subject to 10-year statute of repose (ORS 12.135)",
+    "writtenContract": "6 years from accrual/breach (ORS 12.080(1))"
+  }
+}

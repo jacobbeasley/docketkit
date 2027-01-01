@@ -1,13 +1,14 @@
 <script lang="ts">
   import { PROVIDER_META } from '../lib/ai/providers';
   import { appState, type AppTab } from '../lib/stores/appState.svelte';
-  import { profileStore } from '../lib/stores/profile.svelte';
+  import { mcpStore } from '../lib/stores/mcp.svelte';
+  import { projectsStore } from '../lib/stores/projects.svelte';
   import { settingsStore } from '../lib/stores/settings.svelte';
 
-  const tabs: Array<{ id: AppTab; label: string }> = [
-    { id: 'chat', label: 'Triage Chat' },
-    { id: 'wiki', label: 'Medical Wiki' },
-    { id: 'profile', label: 'Health Profile' }
+  const tabs: Array<{ id: AppTab; label: string; shortLabel: string }> = [
+    { id: 'workspace', label: 'Legal Workspace', shortLabel: 'Workspace' },
+    { id: 'projects', label: 'Projects & Discovery', shortLabel: 'Projects' },
+    { id: 'library', label: 'Legal Library', shortLabel: 'Library' }
   ];
 
   function handleTabKeydown(e: KeyboardEvent, idx: number) {
@@ -26,29 +27,31 @@
 
   let providerMeta = $derived(PROVIDER_META[settingsStore.data.activeProvider]);
   let providerReady = $derived(settingsStore.isActiveProviderReady);
+  let mcpToolCount = $derived(mcpStore.activeToolDefinitions.length);
+  let mcpServerCount = $derived(mcpStore.connectedServerCount);
 </script>
 
 <header class="app-header no-print">
   <div class="header-inner">
     <div class="brand-group">
       <a
-        href="#/chat"
+        href="#/workspace"
         class="brand-link"
         onclick={(e) => {
           e.preventDefault();
-          appState.setTab('chat');
+          appState.setTab('workspace');
         }}
       >
         <span class="brand-icon" aria-hidden="true">
           <svg width="22" height="22" viewBox="0 0 64 64" fill="none">
-            <rect x="9" y="16" width="46" height="36" rx="7" stroke="currentColor" stroke-width="5" />
-            <path d="M23 16v-4a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v4" stroke="currentColor" stroke-width="5" stroke-linecap="round" />
-            <path d="M32 25v18M23 34h18" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" />
+            <path d="M32 12v38M18 50h28" stroke="#e0b956" stroke-width="5" stroke-linecap="round" />
+            <path d="M14 21h36" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" />
+            <path d="M14 21l-5 14h10l-5-14zM50 21l-5 14h10l-5-14z" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
           </svg>
         </span>
         <span class="brand-text">
-          <span class="brand-title">TriageKit</span>
-          <span class="brand-sub">Educational Health Triage · Emergencies: 911 / 988</span>
+          <span class="brand-title">DocketKit</span>
+          <span class="brand-sub">Legal Research, Discovery &amp; Drafting · Not Legal Advice</span>
         </span>
       </a>
     </div>
@@ -66,11 +69,12 @@
             onclick={() => appState.setTab(tab.id)}
             onkeydown={(e) => handleTabKeydown(e, idx)}
           >
-            <span>{tab.label}</span>
-            {#if tab.id === 'wiki'}
-              <span class="tab-pill">1k+</span>
-            {:else if tab.id === 'profile' && profileStore.totalItemsCount > 0}
-              <span class="tab-pill">{profileStore.totalItemsCount}</span>
+            <span class="tab-label-desktop">{tab.label}</span>
+            <span class="tab-label-mobile">{tab.shortLabel}</span>
+            {#if tab.id === 'library'}
+              <span class="tab-pill hide-xs">51 States</span>
+            {:else if tab.id === 'projects' && projectsStore.activeTotalBadgeCount > 0}
+              <span class="tab-pill">{projectsStore.activeTotalBadgeCount}</span>
             {/if}
           </button>
         {/each}
@@ -80,16 +84,27 @@
     <div class="header-actions">
       <button
         type="button"
-        class="provider-pill"
-        onclick={() => (appState.settingsModalOpen = true)}
+        class={['status-pill mcp-pill', mcpToolCount > 0 && 'mcp-active']}
+        onclick={() => appState.openSettings('mcp')}
+        aria-label="Configure Optional MCP Search Servers"
+        title="Configure Optional MCP & DuckDuckGo Search"
+      >
+        <span class={['status-dot', mcpToolCount > 0 && 'ready']} aria-hidden="true"></span>
+        <span class="pill-label">MCP</span>
+        <span class="pill-sub">
+          {mcpToolCount > 0 ? `${mcpServerCount} srv · ${mcpToolCount} tools` : 'Off'}
+        </span>
+      </button>
+
+      <button
+        type="button"
+        class="status-pill provider-pill"
+        onclick={() => appState.openSettings('providers')}
         aria-label="Configure AI Provider"
       >
-        <span
-          class={['status-dot', providerReady && 'ready']}
-          aria-hidden="true"
-        ></span>
-        <span class="provider-name">{providerMeta.shortLabel}</span>
-        <span class="provider-model">{settingsStore.activeModel}</span>
+        <span class={['status-dot', providerReady && 'ready']} aria-hidden="true"></span>
+        <span class="pill-label">{providerMeta.shortLabel}</span>
+        <span class="pill-sub">{settingsStore.activeModel}</span>
       </button>
 
       <button
@@ -116,14 +131,14 @@
   }
 
   .header-inner {
-    max-width: 1480px;
+    max-width: 1520px;
     margin: 0 auto;
     padding: 10px 16px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 10px 16px;
+    gap: 10px 14px;
   }
 
   .brand-link {
@@ -160,7 +175,7 @@
   }
 
   .brand-sub {
-    font-size: 0.74rem;
+    font-size: 0.72rem;
     color: var(--text-muted);
     line-height: 1.25;
   }
@@ -186,12 +201,12 @@
     align-items: center;
     gap: 6px;
     min-height: 34px;
-    padding: 5px 13px;
+    padding: 5px 12px;
     border-radius: 7px;
     border: 1px solid transparent;
     background: transparent;
     color: var(--text-secondary);
-    font-size: 0.85rem;
+    font-size: 0.84rem;
     font-weight: 700;
     cursor: pointer;
     white-space: nowrap;
@@ -209,7 +224,7 @@
   }
 
   .tab-pill {
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     font-weight: 700;
     padding: 1px 6px;
     border-radius: var(--radius-pill);
@@ -220,26 +235,33 @@
   .header-actions {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 7px;
+    flex-wrap: wrap;
   }
 
-  .provider-pill {
+  .status-pill {
     display: inline-flex;
     align-items: center;
-    gap: 7px;
+    gap: 6px;
     min-height: 36px;
-    max-width: 240px;
-    padding: 5px 11px;
+    max-width: 220px;
+    padding: 5px 10px;
     border-radius: var(--radius-pill);
     border: 1px solid var(--border-subtle);
     background: var(--bg-subtle);
     color: var(--text-primary);
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     cursor: pointer;
   }
 
-  .provider-pill:hover {
+  .status-pill:hover {
     border-color: var(--brand);
+  }
+
+  .mcp-pill.mcp-active {
+    border-color: var(--tier5-border);
+    background: var(--tier5-bg);
+    color: var(--tier5-text);
   }
 
   .status-dot {
@@ -254,18 +276,22 @@
     background: var(--tier5-solid);
   }
 
-  .provider-name {
+  .pill-label {
     font-weight: 700;
     white-space: nowrap;
   }
 
-  .provider-model {
+  .pill-sub {
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.71rem;
     color: var(--text-muted);
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+  }
+
+  .mcp-pill.mcp-active .pill-sub {
+    color: inherit;
   }
 
   .icon-btn {
@@ -273,26 +299,42 @@
     padding: 5px 8px;
   }
 
-  @media (max-width: 720px) {
-    .brand-sub {
-      display: none;
-    }
+  .tab-label-mobile {
+    display: none;
+  }
 
-    .provider-model {
+  @media (max-width: 820px) {
+    .brand-sub,
+    .pill-sub {
       display: none;
     }
 
     .primary-tabs {
       order: 3;
       width: 100%;
-      justify-content: space-between;
     }
 
     .tab-btn {
       flex: 1;
       justify-content: center;
-      min-height: 40px;
+      min-height: 44px;
       padding: 6px 8px;
+      font-size: 0.8rem;
+    }
+  }
+
+  @media (max-width: 560px) {
+    .tab-label-desktop,
+    .hide-xs {
+      display: none;
+    }
+
+    .tab-label-mobile {
+      display: inline;
+    }
+
+    .tab-btn {
+      padding: 6px 6px;
       font-size: 0.82rem;
     }
   }

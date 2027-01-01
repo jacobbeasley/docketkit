@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "The Uniform Residential Landlord and Tenant Act (URLTA, Tenn. Code Ann. \u00a7 66-28-101 et seq.) applies automatically only to counties with populations over 75,000; smaller non-URLTA counties are governed by different statutory and common-law rules.",
+    "Local court rules and scheduling practices vary significantly across Tennessee's judicial districts and county General Sessions Courts (including detainer warrant and civil motion procedures).",
+    "Tennessee's 1-year personal injury statute of limitations is among the shortest in the nation, and statutory tolling, discovery rules, and Governmental Tort Liability Act (GTLA) requirements can materially alter deadlines; always verify current codified text."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Tennessee Public Participation Act (TPPA), Tenn. Code Ann. \u00a7\u00a7 20-17-101 to 20-17-110 (enacted 2019), protects free speech, petition, and association rights on matters of public concern, shifts the burden to plaintiffs to establish a prima facie case on each element, stays discovery, and mandates attorney's fee-shifting upon dismissal.",
+    "comparativeFaultRule": "modified_50",
+    "comparativeFaultSummary": "Modified comparative fault (less than 50% bar): a plaintiff who is 50% or more at fault recovers nothing, while a plaintiff under 50% at fault has damages reduced proportionally (McIntyre v. Balentine, 833 S.W.2d 52 (Tenn. 1992)). Under Tenn. Code Ann. \u00a7 29-11-107, liability is generally several-only with fault allocation to nonparties.",
+    "proceduralCode": "Tennessee Rules of Civil Procedure (Tenn. R. Civ. P.)",
+    "standardAnswerDeadline": "30 days after service of summons and complaint (Tenn. R. Civ. P. 12.01); General Sessions Court does not require a written answer and instead sets a court appearance/trial date."
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Tennessee Public Protection Act (TPPA) statutory whistleblower protection for refusing to participate in or remain silent about illegal activities (sole-cause standard, Tenn. Code Ann. \u00a7 50-1-304)",
+      "Retaliatory discharge for exercising clear statutory rights (e.g., filing a workers' compensation claim, jury duty, voting, or military service)",
+      "Statutory anti-discrimination and retaliation protections under the Tennessee Human Rights Act and Tennessee Disability Act",
+      "Express written employment contracts for a definite term (implied-contract claims from handbooks rarely succeed when an at-will disclaimer is present)"
+    ],
+    "autoRenewalLawSummary": "Under Tenn. Code Ann. \u00a7 47-18-133 (part of the Tennessee Consumer Protection Act), consumer automatic renewal and continuous service offers require clear and conspicuous pre-sale disclosures, affirmative consent, a retainable acknowledgment, simple online cancellation if accepted online, and notice of material changes. Alarm/security contracts have separate rules under Tenn. Code Ann. \u00a7 62-32-325.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Under Tenn. Code Ann. \u00a7\u00a7 50-1-210 and 50-1-211 (HB 1034 / Pub. Ch. 934, effective July 1, 2026), non-compete agreements are void and unenforceable against employees earning less than $70,000 in annualized compensation, and covenants of 2 years or less are presumed reasonable for employees/contractors (up to 5 years for business sales). Licensed healthcare providers (excluding emergency medicine) are governed by Tenn. Code Ann. \u00a7 63-1-148 (safe harbor for <=2 years and <=10 miles, county, or covered facilities).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Tennessee repealed its unemployment ABC test in 2020 and applies the IRS 20-factor common-law test for unemployment insurance, state wage/hour regulations, and TN OSHA (Tenn. Code Ann. \u00a7 50-7-207; \u00a7 50-2-111), while workers' compensation applies a 7-factor right-of-control test (Tenn. Code Ann. \u00a7 50-6-102)."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Tennessee",
+    "intermediateAppellate": "Tennessee Court of Appeals (civil) and Tennessee Court of Criminal Appeals (criminal)",
+    "smallClaimsCitation": "Tenn. Code Ann. \u00a7 16-15-501",
+    "smallClaimsLimit": "$25,000 (excluding attorney's fees and court costs; unlimited in forcible entry/detainer and personal property recovery actions)",
+    "trialCourt": "Circuit Court, Chancery Court, Criminal Court, Probate Court, and General Sessions Court"
+  },
+  "federalCircuit": "6th Circuit",
+  "id": "state-tn",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "capitol.tn.gov",
+    "tncourts.gov",
+    "tn.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Tennessee General Assembly (Legislation & Statutes)",
+      "url": "https://www.capitol.tn.gov/"
+    },
+    {
+      "label": "Tennessee Administrative Office of the Courts",
+      "url": "https://www.tncourts.gov/"
+    },
+    {
+      "label": "Tennessee Alliance for Legal Services (Legal Aid)",
+      "url": "https://www.tals.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Tennessee Information Protection Act (TIPA), Tenn. Code Ann. \u00a7\u00a7 47-18-3301 to 47-18-3315 (effective July 1, 2025; amended through July 1, 2026). Applies to for-profit businesses with >$25M revenue processing >=175,000 consumers' data (or >=25,000 with >50% revenue from data sales); enforced exclusively by the Attorney General with a 60-day cure period and a NIST Privacy Framework affirmative defense.",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under the Tennessee Wiretapping and Electronic Surveillance Act, Tenn. Code Ann. \u00a7 39-13-601(b)(5): a party to a wire, oral, or electronic communication (or someone with one party's prior consent) may lawfully record it unless done for a criminal or tortious purpose.",
+    "udapStatute": "Tennessee Consumer Protection Act of 1977 (TCPA), Tenn. Code Ann. \u00a7 47-18-101 et seq. (unlawful acts codified at \u00a7 47-18-104)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "14-day written notice to pay or quit under URLTA (Tenn. Code Ann. \u00a7 66-28-505(a)), unless explicitly waived in the lease in 12-point bold type; self-help evictions are illegal and require filing a detainer warrant in General Sessions Court.",
+    "habitabilitySummary": "In URLTA-covered counties (>75,000 population), Tenn. Code Ann. \u00a7 66-28-304 requires landlords to comply with building and housing codes affecting health and safety, make necessary repairs to keep premises fit and habitable, maintain clean and safe common areas, and provide trash receptacles for 4+ unit buildings.",
+    "securityDepositCap": "No statutory cap under Tennessee law (amount is governed by the lease agreement).",
+    "securityDepositReturnDays": "No fixed statutory return-days deadline in Tenn. Code Ann. \u00a7 66-28-301; in URLTA counties (>75,000 population), landlords must hold deposits in a separate account, offer move-out inspections within 4 calendar days (or 10 business days of occupancy termination), discover physical damages within 30 days of vacancy (or 7 days after a new tenant takes possession), and send refund notice\u2014retaining unclaimed balances after 60 days without tenant response."
+  },
+  "stateCode": "TN",
+  "stateName": "Tennessee",
+  "statutesOfLimitations": {
+    "citations": [
+      "Tenn. Code Ann. \u00a7 28-3-109",
+      "Tenn. Code Ann. \u00a7 28-3-104",
+      "Tenn. Code Ann. \u00a7 28-3-105",
+      "Tenn. Code Ann. \u00a7 47-2-725",
+      "Tenn. Code Ann. \u00a7 50-2-103"
+    ],
+    "employmentWage": "6 years for contract-based state unpaid wage claims under T.C.A. \u00a7 28-3-109 (TWRA \u00a7 50-2-103 sets payday/final wage duties without a separate SOL); 2 years (3 years if willful) under federal FLSA",
+    "fraud": "3 years from discovery of the fraud or intentional misrepresentation (T.C.A. \u00a7 28-3-105)",
+    "oralContract": "6 years from breach (same statutory limitation as written contracts under T.C.A. \u00a7 28-3-109)",
+    "personalInjury": "1 year from injury or accrual/discovery (T.C.A. \u00a7 28-3-104)",
+    "propertyDamage": "3 years for injury to real or personal property or conversion (T.C.A. \u00a7 28-3-105)",
+    "writtenContract": "6 years from breach (T.C.A. \u00a7 28-3-109); 4 years for UCC sale of goods (T.C.A. \u00a7 47-2-725)"
+  }
+}

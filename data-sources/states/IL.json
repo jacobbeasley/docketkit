@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local municipal and county ordinances (notably the Chicago RLTO and Cook County Residential Tenant and Landlord Ordinance) impose stricter landlord-tenant, security deposit interest/cap, and eviction notice rules than statewide baseline statutes.",
+    "Statutes of limitations and procedural deadlines are subject to discovery rules, tolling exceptions (e.g., minors or fraudulent concealment), shorter deadlines against government entities, and local Circuit Court rules across Illinois's 24 judicial circuits.",
+    "Verify the current codified text of the Illinois Compiled Statutes (ILCS) and Illinois Supreme Court Rules before relying on thresholds or deadlines, as statutory thresholds (such as 820 ILCS 90/ earnings minimums increasing Jan. 1, 2027) and rules are periodically amended."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "moderate",
+    "antiSlappSummary": "Illinois Citizen Participation Act (735 ILCS 110/), as amended by P.A. 104-0431 (eff. Jan. 1, 2026), mandates an expedited 90-day hearing, an automatic stay of proceedings and discovery, fee shifting, and explicit protection for news reporting and commentary, though immunity turns on protected participation and retaliatory-purpose standards (clarified in Anderson v. Smith, 2026 IL 131714).",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative fault with a 51% bar (735 ILCS 5/2-1116): a plaintiff is barred from recovering damages if their contributory fault exceeds 50% of the proximate cause; at 50% or less, damages are reduced proportionally by the plaintiff's percentage of fault.",
+    "proceduralCode": "Illinois Code of Civil Procedure (735 ILCS 5/) & Illinois Supreme Court Rules",
+    "standardAnswerDeadline": "30 days after service (appearance, motion, or answer under Ill. Sup. Ct. R. 181(a))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy / retaliatory discharge tort",
+      "Implied contract from employee handbooks (Duldulao)",
+      "Statutory whistleblowing & refusal to violate law (740 ILCS 174/)"
+    ],
+    "autoRenewalLawSummary": "Illinois Automatic Contract Renewal Act (815 ILCS 601/), as updated by P.A. 103-0070 (eff. Jan. 1, 2024), requires clear and conspicuous pre-purchase disclosures, affirmative consent, a retainable acknowledgment with cancellation instructions, 3\u201321 day reminders for free trials or promos over 32 days, and 15\u201345 day renewal notices for contracts of 12+ months.",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Heavily restricted under the Illinois Freedom to Work Act (820 ILCS 90/). Non-competes are void unless annualized earnings exceed $75,000 through Dec. 31, 2026 ($80,000 starting Jan. 1, 2027), and non-solicits require earnings exceeding $45,000 ($47,500 starting Jan. 1, 2027), plus a 14-day review period, written advisement to consult counsel, and adequate consideration.",
+    "workerClassificationStandard": "abc_test",
+    "workerClassificationSummary": "Illinois applies a strict three-prong ABC test under the Unemployment Insurance Act (820 ILCS 405/) and construction-industry Employee Classification Act (820 ILCS 185/), presuming employee status unless the hiring entity proves freedom from control, work outside the usual course or places of business, and an independently established trade; wage claims under the IWPCA (820 ILCS 115/) evaluate economic realities and operational control."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Illinois",
+    "intermediateAppellate": "Appellate Court of Illinois (5 districts)",
+    "smallClaimsCitation": "Ill. Sup. Ct. R. 281",
+    "smallClaimsLimit": "$10,000 (exclusive of interest and costs)",
+    "trialCourt": "Circuit Courts (24 judicial circuits)"
+  },
+  "federalCircuit": "7th Circuit",
+  "id": "state-il",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "www.ilga.gov",
+    "www.illinoiscourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Illinois General Assembly (Illinois Compiled Statutes)",
+      "url": "https://www.ilga.gov/legislation/ilcs/"
+    },
+    {
+      "label": "Illinois Courts (Supreme, Appellate & Circuit Courts)",
+      "url": "https://www.illinoiscourts.gov"
+    },
+    {
+      "label": "Illinois Legal Aid Online (ILAO)",
+      "url": "https://www.illinoislegalaid.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific / breach notice laws apply: BIPA 740 ILCS 14/, PIPA 815 ILCS 530/, and GIPA 410 ILCS 513/)",
+    "recordingConsent": "all_party",
+    "recordingConsentSummary": "All-party consent for surreptitious recording of private conversations under the Illinois Eavesdropping Statute (720 ILCS 5/14-2); open, announced recording where participants remain on the line or open recording of police in public spaces is not surreptitious.",
+    "udapStatute": "Illinois Consumer Fraud and Deceptive Business Practices Act (815 ILCS 505/1 et seq.)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "5-day written demand to pay rent in full before lease termination and eviction filing (735 ILCS 5/9-209); local ordinances (e.g., Chicago RLTO, Cook County) may impose additional notice rules.",
+    "habitabilitySummary": "Illinois recognizes an implied warranty of habitability in residential leases; under the Residential Tenants' Right to Repair Act (765 ILCS 742/), after written notice and a 14-day cure period (sooner for emergencies), tenants may repair and deduct the lesser of $500 or 50% of one month's rent.",
+    "securityDepositCap": "No statewide statutory cap (local ordinances, such as Evanston, Oak Park, and suburban Cook County, may cap deposits at 1.5x monthly rent)",
+    "securityDepositReturnDays": "30 days to provide itemized damage statement and estimates/receipts if deducting (paid receipts within 30 days thereafter); 45 days to return full deposit if no itemized statement is provided (765 ILCS 710/)"
+  },
+  "stateCode": "IL",
+  "stateName": "Illinois",
+  "statutesOfLimitations": {
+    "citations": [
+      "735 ILCS 5/13-202",
+      "735 ILCS 5/13-205",
+      "735 ILCS 5/13-206",
+      "820 ILCS 105/12(a)",
+      "820 ILCS 115/1 et seq."
+    ],
+    "employmentWage": "3 years for minimum wage/overtime claims (820 ILCS 105/12(a)); 10 years for civil unpaid-wage lawsuits under the IWPCA (735 ILCS 5/13-206; 1 year for administrative IDOL wage claims)",
+    "fraud": "5 years from accrual or discovery (735 ILCS 5/13-205)",
+    "oralContract": "5 years (735 ILCS 5/13-205)",
+    "personalInjury": "2 years (735 ILCS 5/13-202; subject to discovery rule)",
+    "propertyDamage": "5 years (735 ILCS 5/13-205)",
+    "writtenContract": "10 years (735 ILCS 5/13-206)"
+  }
+}

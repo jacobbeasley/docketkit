@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Circuit, county, and appellate courts enforce local administrative orders and division procedures that supplement the Florida Rules of Civil Procedure and Florida Small Claims Rules.",
+    "Statutes of limitations and pre-suit notice requirements depend on accrual dates (notably pre- vs. post-March 24, 2023 general negligence claims under HB 837), delayed discovery, tolling doctrines, statutes of repose, and government-claim notice rules under Fla. Stat. \u00a7 768.28.",
+    "Verify the current codified text, subsection numbering, and recent session laws directly via Online Sunshine (leg.state.fl.us) before relying on any statutory rule or deadline."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "moderate",
+    "antiSlappSummary": "Fla. Stat. \u00a7 768.295 prohibits meritless lawsuits targeting free speech in connection with public issues or petitioning/assembly rights, provides expedited hearings, mandates prevailing-party attorney's fees and costs, and allows immediate non-final appeal of denials (Fla. R. App. P. 9.130(a)(3)(J)), though it does not provide an automatic statutory stay of discovery.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative fault with a 51% bar under Fla. Stat. \u00a7 768.81(6) (enacted via HB 837 in 2023): a claimant found greater than 50% at fault is barred from recovery, except in medical negligence actions (which retain pure comparative fault).",
+    "proceduralCode": "Florida Rules of Civil Procedure (Fla. R. Civ. P.) and Florida Statutes Ch. 48 & 95",
+    "standardAnswerDeadline": "20 days after service of original process and initial pleading (Fla. R. Civ. P. 1.140(a)(1))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Express written employment contract or collective bargaining agreement",
+      "Statutory anti-discrimination protections (Florida Civil Rights Act, Fla. Stat. \u00a7 760.10)",
+      "Florida Private Whistleblower Act retaliation protections (Fla. Stat. \u00a7 448.102)",
+      "Workers' compensation retaliation protections (Fla. Stat. \u00a7 440.205); Florida does not recognize a broad common-law public policy exception"
+    ],
+    "autoRenewalLawSummary": "Under Fla. Stat. \u00a7 501.165, automatic-renewal service contracts must clearly and conspicuously disclose renewal terms; for contracts of 12 months or longer renewing for more than 1 month, sellers must send written or electronic notice 30 to 60 days before the cancellation deadline.",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "Dual-track enforceability: Fla. Stat. \u00a7 542.335 enforces written covenants protecting legitimate business interests (<=6 months presumed reasonable, >2 years presumed unreasonable for employees; mandatory judicial modification), while the Florida CHOICE Act (Fla. Stat. \u00a7\u00a7 542.41\u2013542.45, eff. July 1, 2025) permits up to 4-year non-competes and garden-leave agreements with mandatory preliminary injunctions for covered non-healthcare workers earning >2x the applicable county annual mean wage.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Florida has no single statewide ABC test; Fla. Stat. \u00a7 443.1216 (reemployment assistance) applies common-law right-of-control agency rules, whereas workers' compensation (Ch. 440) uses separate statutory criteria."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Florida",
+    "intermediateAppellate": "District Courts of Appeal (1st through 6th Districts)",
+    "smallClaimsCitation": "Fla. Sm. Cl. R. 7.010(b); Fla. Stat. \u00a7 34.01",
+    "smallClaimsLimit": "$8,000 (exclusive of court costs, interest, and attorney's fees)",
+    "trialCourt": "Circuit Courts (general jurisdiction; civil claims over $50,000) and County Courts (civil claims up to $50,000 under Fla. Stat. \u00a7 34.01)"
+  },
+  "federalCircuit": "11th Circuit",
+  "id": "state-fl",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "leg.state.fl.us",
+    "flsenate.gov",
+    "flcourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Florida Legislature \u2014 Online Sunshine (Official Statutes & Laws)",
+      "url": "https://www.leg.state.fl.us"
+    },
+    {
+      "label": "Florida State Courts (Official Judicial Branch Portal)",
+      "url": "https://www.flcourts.gov"
+    },
+    {
+      "label": "The Florida Bar (Attorney Directory & Public Legal Resources)",
+      "url": "https://www.floridabar.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Florida Digital Bill of Rights (FDBR), Fla. Stat. \u00a7\u00a7 501.701\u2013501.721 (eff. July 1, 2024); applies primarily to for-profit controllers exceeding $1 billion in global gross annual revenue meeting specific online advertising, voice-assistant, or app-store thresholds, and is enforced exclusively by the Attorney General (no private right of action).",
+    "recordingConsent": "all_party",
+    "recordingConsentSummary": "All-party consent is required under the Florida Security of Communications Act (Fla. Stat. \u00a7 934.03) to intentionally intercept any wire, oral, or electronic communication.",
+    "udapStatute": "Florida Deceptive and Unfair Trade Practices Act (FDUTPA), Fla. Stat. \u00a7\u00a7 501.201\u2013501.213"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "3 business days' written notice to pay rent or deliver possession (excluding delivery day, weekends, and court-observed legal holidays) under Fla. Stat. \u00a7 83.56(3).",
+    "habitabilitySummary": "Landlords must comply with applicable building, housing, and health codes\u2014or maintain structural components and plumbing if no codes apply\u2014under Fla. Stat. \u00a7 83.51 (single-family/duplex duties may be modified in writing); tenants may serve a 7-day written notice to cure before terminating or withholding rent.",
+    "securityDepositCap": "No statutory dollar cap under Fla. Stat. \u00a7 83.49; landlords may also offer a voluntary nonrefundable fee in lieu of a security deposit under Fla. Stat. \u00a7 83.491.",
+    "securityDepositReturnDays": "15 days after vacate if no deductions are claimed; 30 days to send written itemized claim notice by certified mail (or consented email under \u00a7 83.505) or forfeit the right to withhold from the deposit (Fla. Stat. \u00a7 83.49(3))."
+  },
+  "stateCode": "FL",
+  "stateName": "Florida",
+  "statutesOfLimitations": {
+    "citations": [
+      "Fla. Stat. \u00a7 95.11",
+      "Fla. Stat. \u00a7 95.031",
+      "Fla. Stat. \u00a7 448.110",
+      "Fla. Stat. \u00a7 768.28"
+    ],
+    "employmentWage": "2 years for actions to recover wages or overtime (Fla. Stat. \u00a7 95.11(5)(d)); 4 years (5 years if willful) for Florida Minimum Wage Act claims (\u00a7 448.110(8))",
+    "fraud": "4 years from discovery or when discoverable with due diligence, subject to a 12-year statute of repose (Fla. Stat. \u00a7\u00a7 95.11(3)(i), 95.031(2)(a))",
+    "oralContract": "4 years (Fla. Stat. \u00a7 95.11(3)(j))",
+    "personalInjury": "2 years for negligence actions accruing on or after March 24, 2023 (Fla. Stat. \u00a7 95.11(5)(a)); 4 years for intentional torts",
+    "propertyDamage": "4 years for taking, detaining, or injuring personal property or trespass on real property (Fla. Stat. \u00a7 95.11(3)); 2 years if founded on negligence (\u00a7 95.11(5)(a))",
+    "writtenContract": "5 years (Fla. Stat. \u00a7 95.11(2)(b)); 1 year for specific performance"
+  }
+}

@@ -1,10 +1,15 @@
 {
-  "name": "triagekit",
+  "name": "docketkit",
   "version": "1.0.0",
   "private": false,
-  "description": "100% client-side BYOK educational health triage toolkit, Medical Wiki, and local Personal Health Profile built with Svelte 5.",
+  "description": "100% client-side BYOK legal research, discovery vault, contract review, and brief-drafting toolkit with a 5-tier public-domain Legal Library (including 50-State + D.C. law), deterministic legal calculators, and optional browser MCP search.",
   "license": "Apache-2.0",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jacobbeasley/docketkit.git"
+  },
+  "homepage": "https://jacobbeasley.github.io/docketkit/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -12,13 +17,17 @@
     "check": "svelte-check --tsconfig ./tsconfig.json",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:eval": "node scripts/run-triage-eval.mjs",
-    "test:eval:raw": "node scripts/run-triage-eval.mjs --mode=raw",
-    "test:eval:compare": "node scripts/run-triage-eval.mjs --mode=compare",
+    "sync:rules": "node scripts/sync-federal-rules.mjs",
+    "sync:templates": "node scripts/sync-templates-clauses.mjs",
+    "sync:glossary": "node scripts/sync-legal-glossary.mjs",
+    "build:states": "node scripts/build-state-law-kb.mjs",
+    "research:state": "node scripts/ddg-state-research.mjs",
+    "mcp:bridge": "node scripts/mcp-local-bridge.mjs",
+    "test:eval": "node scripts/run-legal-eval.mjs",
+    "test:eval:raw": "node scripts/run-legal-eval.mjs --mode=raw",
+    "test:eval:compare": "node scripts/run-legal-eval.mjs --mode=compare",
     "test:eval:local": "node scripts/run-webllm-eval.mjs",
-    "sync:medlineplus": "node scripts/sync-medlineplus.mjs",
-    "sync:drugs": "node scripts/sync-openfda-drugs.mjs",
-    "sync:labs": "node scripts/sync-lab-tests.mjs"
+    "test:mcp:live": "node scripts/run-mcp-ollama-test.mjs"
   },
   "dependencies": {
     "@mlc-ai/web-llm": "^0.2.79",

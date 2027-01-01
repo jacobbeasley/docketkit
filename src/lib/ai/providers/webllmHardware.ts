@@ -46,7 +46,7 @@ export const WEBLLM_MODEL_PRESETS: ProviderPreset[] = [
   {
     id: 'Qwen2.5-3B-Instruct-q4f16_1-MLC',
     label: 'Qwen 2.5 3B Instruct (Lighter 3B · F16)',
-    note: 'Fast low-VRAM 3B model for pre-grounded local triage (~2.5 GB VRAM)',
+    note: 'Fast low-VRAM 3B model for pre-grounded local legal analysis (~2.5 GB VRAM)',
     requiresF16: true,
     minBufferMB: 256,
     sizeLabel: '~2.5 GB'

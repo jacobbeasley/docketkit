@@ -1,132 +1,63 @@
 import { createId } from '../../stores/storage';
 import type { AgentMessage, ProviderTurnResult, ToolDefinition } from '../../types/ai';
-import type { DispositionTier } from '../../types/medical';
+import type { RiskTier } from '../../types/legal';
 
-const COMPACT_ALLOWED_TOOLS = new Set([
-  'search_medical_kb',
-  'get_kb_article',
-  'run_clinical_calculator',
-  'lookup_medication_safety',
-  'search_medlineplus',
-  'lookup_lab_test'
+const COMPACT_ALLOWED_BUILTIN_TOOLS = new Set([
+  'search_legal_kb',
+  'get_legal_playbook',
+  'lookup_state_law',
+  'search_federal_rules',
+  'search_templates_and_clauses',
+  'run_legal_calculator',
+  'search_project_documents',
+  'read_project_document'
 ]);
 
-export const COMPACT_TOOL_NAMES = Array.from(COMPACT_ALLOWED_TOOLS);
+export const COMPACT_TOOL_NAMES = Array.from(COMPACT_ALLOWED_BUILTIN_TOOLS);
 
 export const LOCAL_RESPOND_ONLY_SCHEMA = {
   type: 'object',
   properties: {
-    action: {
-      type: 'string',
-      enum: ['respond']
-    },
-    disposition_tier: {
-      type: 'integer',
-      minimum: 1,
-      maximum: 5
-    },
-    possibilities: {
-      type: 'array',
-      items: { type: 'string' }
-    },
-    return_precautions: {
-      type: 'array',
-      items: { type: 'string' }
-    },
-    message: {
-      type: 'string'
-    }
+    action: { type: 'string', enum: ['respond'] },
+    risk_tier: { type: 'integer', minimum: 1, maximum: 5 },
+    legal_issues: { type: 'array', items: { type: 'string' } },
+    next_steps: { type: 'array', items: { type: 'string' } },
+    message: { type: 'string' }
   },
-  required: ['action', 'disposition_tier', 'possibilities', 'return_precautions', 'message']
+  required: ['action', 'risk_tier', 'legal_issues', 'next_steps', 'message']
 };
 
 export function getActiveCompactTools(tools: ToolDefinition[]): ToolDefinition[] {
   if (tools.length === 0) return [];
-  const filtered = tools.filter((t) => COMPACT_ALLOWED_TOOLS.has(t.name));
-  return filtered.length > 0 ? filtered : tools;
+  const builtins = tools.filter((t) => COMPACT_ALLOWED_BUILTIN_TOOLS.has(t.name));
+  // Allow up to 3 connected MCP search tools in compact local mode too!
+  const mcpTools = tools.filter((t) => t.name.startsWith('mcp__')).slice(0, 3);
+  const combined = [...builtins, ...mcpTools];
+  return combined.length > 0 ? combined : tools;
 }
 
-/**
- * Builds a strict JSON-schema response constraint for local WebLLM / Chrome AI models.
- * - When tools are available: constrains `tool_name` to an explicit enum of valid tool IDs
- *   so small models can never emit hallucinated tool names like "911" or "Emergency Department".
- * - When no tools are passed (final round or forced synthesis): locks `action` strictly to
- *   `"respond"` and requires all clinical chart/message fields.
- */
 export function buildLocalResponseSchema(tools: ToolDefinition[]): Record<string, unknown> {
   const activeTools = getActiveCompactTools(tools);
-  if (activeTools.length === 0) {
-    return LOCAL_RESPOND_ONLY_SCHEMA;
-  }
+  if (activeTools.length === 0) return LOCAL_RESPOND_ONLY_SCHEMA;
 
   return {
     type: 'object',
     properties: {
-      action: {
-        type: 'string',
-        enum: ['call_tool', 'respond']
-      },
-      tool_name: {
-        type: 'string',
-        enum: activeTools.map((t) => t.name)
-      },
-      tool_arguments: {
-        type: 'object'
-      },
-      disposition_tier: {
-        type: 'integer',
-        minimum: 1,
-        maximum: 5
-      },
-      possibilities: {
-        type: 'array',
-        items: { type: 'string' }
-      },
-      return_precautions: {
-        type: 'array',
-        items: { type: 'string' }
-      },
-      message: {
-        type: 'string'
-      }
+      action: { type: 'string', enum: ['call_tool', 'respond'] },
+      tool_name: { type: 'string', enum: activeTools.map((t) => t.name) },
+      tool_arguments: { type: 'object' },
+      risk_tier: { type: 'integer', minimum: 1, maximum: 5 },
+      legal_issues: { type: 'array', items: { type: 'string' } },
+      next_steps: { type: 'array', items: { type: 'string' } },
+      message: { type: 'string' }
     },
     required: ['action']
   };
 }
 
-export const LOCAL_TOOL_RESPONSE_SCHEMA = {
-  type: 'object',
-  properties: {
-    action: {
-      type: 'string',
-      enum: ['call_tool', 'respond']
-    },
-    tool_name: {
-      type: 'string',
-      enum: COMPACT_TOOL_NAMES
-    },
-    tool_arguments: {
-      type: 'object'
-    },
-    disposition_tier: {
-      type: 'integer',
-      minimum: 1,
-      maximum: 5
-    },
-    possibilities: {
-      type: 'array',
-      items: { type: 'string' }
-    },
-    return_precautions: {
-      type: 'array',
-      items: { type: 'string' }
-    },
-    message: {
-      type: 'string'
-    }
-  },
-  required: ['action']
-};
+export const LOCAL_TOOL_RESPONSE_SCHEMA = buildLocalResponseSchema(
+  COMPACT_TOOL_NAMES.map((name) => ({ name, description: name, parameters: { type: 'object', properties: {} } }))
+);
 
 export function buildLocalToolSystemInstructions(
   baseSystemPrompt: string,
@@ -139,10 +70,10 @@ export function buildLocalToolSystemInstructions(
 OUTPUT FORMAT (STRICT JSON OBJECT ONLY — FINAL RESPONSE):
 Return a single JSON object with "action": "respond" and ALL required fields:
 - "action": "respond"
-- "disposition_tier": integer 1, 2, 3, 4, or 5 matching the patient's exact acuity
-- "possibilities": JSON array of 1 to 3 condition names to discuss with a clinician
-- "return_precautions": JSON array of 2 to 4 concrete worsening warning signs
-- "message": your complete plain-English triage reply beginning with **Recommended Urgency: Tier X — [Action]** and citing the exact [[kb:...]], [[drug:...]], or [[lab:...]] tokens from the grounded reference block.`;
+- "risk_tier": integer 1, 2, 3, 4, or 5 matching the exact legal risk & urgency
+- "legal_issues": JSON array of 1 to 4 core legal issues identified
+- "next_steps": JSON array of 2 to 4 concrete protective or drafting next steps
+- "message": your complete plain-English legal analysis starting with **Risk & Urgency: Tier X — [Action]**, citing exact [[kb:...]], [[rule:...]], [[state:...]], [[clause:...]], or [[doc:...]] tokens from the grounded blocks (NEVER fabricate case citations).`;
   }
 
   const compactTools = activeTools
@@ -156,20 +87,15 @@ Return a single JSON object with "action": "respond" and ALL required fields:
   return `${baseSystemPrompt}
 
 OUTPUT FORMAT (STRICT JSON OBJECT ONLY):
-Return a single JSON object using these fields:
-- "action": either "respond" (strongly preferred when [GROUNDED LOCAL KB REFERENCE] is already provided) or "call_tool"
-- When "action" is "respond": include "disposition_tier" (integer 1, 2, 3, 4, or 5 matching the patient's exact acuity), "possibilities" (JSON array of 1 to 3 condition names to discuss), "return_precautions" (JSON array of 2 to 4 concrete warning signs), and "message" (your full plain-English triage reply starting with **Recommended Urgency: Tier X — [Action]** and citing the matching [[kb:...]], [[drug:...]], or [[lab:...]] token inline).
-- When "action" is "call_tool": "tool_name" MUST be one of the exact tool names listed below (NEVER an emergency service like "911" or "Emergency Department") and "tool_arguments" must be a JSON object.
+Return a single JSON object:
+- "action": "respond" (preferred when grounded references already cover the question) or "call_tool"
+- When "action" is "respond": include "risk_tier" (1–5), "legal_issues" (1–4 items), "next_steps" (2–4 items), and "message" starting with **Risk & Urgency: Tier X — [Action]** and citing grounded tokens verbatim.
+- When "action" is "call_tool": "tool_name" MUST be one of the exact tool names below and "tool_arguments" must be a JSON object.
 
 OPTIONAL TOOLS:
 ${compactTools}`;
 }
 
-/**
- * Semantically compacts oversized tool outputs for small local models while
- * GUARANTEEING clinical safety fields (redFlags, whenToSeekCare, contraindications,
- * criticalAlerts, calculator scores, and full skill checklists) are NEVER cut off.
- */
 export function compactToolPayloadForLocal(content: string, maxChars = 2800): string {
   if (content.length <= maxChars) return content;
   try {
@@ -178,25 +104,24 @@ export function compactToolPayloadForLocal(content: string, maxChars = 2800): st
       'id',
       'title',
       'citationToken',
-      'acuityRange',
+      'stateCode',
+      'stateName',
+      'riskRange',
       'highestTier',
       'criticalAlerts',
-      'urgentFlags',
-      'vitalAbnormalities',
-      'redFlags',
-      'whenToSeekCare',
-      'contraindicationsAndCautions',
-      'boxedWarning',
-      'contraindications',
-      'majorInteractions',
+      'highRiskFlags',
+      'elementsOrTest',
+      'criticalDeadlinesAndTraps',
       'score',
       'riskLevel',
       'interpretation',
       'recommendedAction',
-      'checklist',
-      'pitfallsToAvoid',
-      'mustNotMiss',
-      'likelyPatterns',
+      'breakdown',
+      'statutesOfLimitations',
+      'civilProcedure',
+      'contractsAndEmployment',
+      'privacyEvidenceAndConsumer',
+      'hits',
       'summary',
       'references'
     ];
@@ -206,7 +131,7 @@ export function compactToolPayloadForLocal(content: string, maxChars = 2800): st
     }
     const serialized = JSON.stringify(prioritized);
     if (serialized.length <= maxChars) return serialized;
-    return `${serialized.slice(0, maxChars - 24)}…[prioritized clinical view]`;
+    return `${serialized.slice(0, maxChars - 24)}…[prioritized legal view]`;
   } catch {
     return `${content.slice(0, maxChars - 1)}…`;
   }
@@ -218,7 +143,7 @@ export function formatLocalConversationHistory(messages: AgentMessage[], maxTurn
   for (const m of recent) {
     if (m.role === 'user') {
       const imgNotice = m.images?.length
-        ? `\n[System note: User attached ${m.images.length} photo/image(s), which this local text-only model cannot see visually. Be honest that you cannot inspect images locally and suggest switching to Gemini, Anthropic, OpenAI, or OpenRouter for visual review while helping with any text details.]`
+        ? `\n[System note: User attached ${m.images.length} image(s), which this local text-only model cannot inspect visually. State clearly that you cannot view images locally and suggest switching to Ollama vision, Gemini, Anthropic, OpenAI, or OpenRouter for scanned exhibits while helping with any text.]`
         : '';
       lines.push(`USER: ${m.content}${imgNotice}`);
     } else if (m.role === 'assistant') {
@@ -245,7 +170,6 @@ export function parseLocalEnvelopeOutput(
   let trimmed = raw.trim();
   let thinkingText: string | undefined;
 
-  // Extract Qwen3 / Qwen3.5 / DeepSeek-R1 inline <think>...</think> reasoning blocks before JSON parsing
   const thinkBlocks: string[] = [];
   trimmed = trimmed
     .replace(/<think>([\s\S]*?)<\/think>/gi, (_full, inner: string) => {
@@ -258,7 +182,6 @@ export function parseLocalEnvelopeOutput(
     thinkingText = thinkBlocks.join('\n\n');
   }
 
-  // Strip optional markdown JSON fences
   const fenceMatch = trimmed.match(/```(?:json)?\s*([\s\S]*?)```/i);
   const candidate = fenceMatch ? fenceMatch[1].trim() : trimmed;
   const withThinking = (res: ProviderTurnResult): ProviderTurnResult =>
@@ -269,35 +192,29 @@ export function parseLocalEnvelopeOutput(
       action?: string;
       tool_name?: string;
       tool_arguments?: Record<string, unknown>;
-      disposition_tier?: unknown;
-      possibilities?: unknown;
-      return_precautions?: unknown;
+      risk_tier?: unknown;
+      legal_issues?: unknown;
+      next_steps?: unknown;
       message?: string;
     };
 
     if (parsed.action === 'call_tool' && typeof parsed.tool_name === 'string' && parsed.tool_name) {
       const cleanedName = parsed.tool_name.trim();
-      const allowedSet = allowedToolNames ? new Set(allowedToolNames) : COMPACT_ALLOWED_TOOLS;
+      const allowedSet = allowedToolNames ? new Set(allowedToolNames) : COMPACT_ALLOWED_BUILTIN_TOOLS;
       if (!allowedSet.has(cleanedName)) {
-        // Reject hallucinated tool names (e.g. "911", "Emergency Department", "TriageKit") so
-        // agentLoop recovers cleanly with a respond-only pass instead of wasting tool rounds.
         if (typeof parsed.message === 'string' && parsed.message.trim()) {
-          const rawTier = Number(parsed.disposition_tier);
-          const dispositionTier =
+          const rawTier = Number(parsed.risk_tier);
+          const riskTier =
             Number.isInteger(rawTier) && rawTier >= 1 && rawTier <= 5
-              ? (rawTier as DispositionTier)
+              ? (rawTier as RiskTier)
               : undefined;
           return withThinking({
             text: parsed.message.trim(),
             toolCalls: [],
-            ...(dispositionTier ? { structuredChart: { dispositionTier } } : {})
+            ...(riskTier ? { structuredWorkbench: { riskTier } } : {})
           });
         }
-        return withThinking({
-          text: '',
-          toolCalls: [],
-          malformedToolCallCount: 1
-        });
+        return withThinking({ text: '', toolCalls: [], malformedToolCallCount: 1 });
       }
       return withThinking({
         text: '',
@@ -315,49 +232,31 @@ export function parseLocalEnvelopeOutput(
     }
 
     if (typeof parsed.message === 'string' && parsed.message.trim()) {
-      const rawTier = Number(parsed.disposition_tier);
-      const dispositionTier =
+      const rawTier = Number(parsed.risk_tier);
+      const riskTier =
         Number.isInteger(rawTier) && rawTier >= 1 && rawTier <= 5
-          ? (rawTier as DispositionTier)
+          ? (rawTier as RiskTier)
           : undefined;
-      const possibilities = Array.isArray(parsed.possibilities)
-        ? parsed.possibilities.map((p) => String(p ?? '').trim()).filter(Boolean)
-        : typeof parsed.possibilities === 'string' && parsed.possibilities.trim()
-          ? parsed.possibilities.split(/[,;\n]+/).map((s) => s.trim()).filter(Boolean)
-          : undefined;
-      const returnPrecautions = Array.isArray(parsed.return_precautions)
-        ? parsed.return_precautions.map((p) => String(p ?? '').trim()).filter(Boolean)
+      const legalIssues = Array.isArray(parsed.legal_issues)
+        ? parsed.legal_issues.map((p) => String(p ?? '').trim()).filter(Boolean)
+        : undefined;
+      const nextSteps = Array.isArray(parsed.next_steps)
+        ? parsed.next_steps.map((p) => String(p ?? '').trim()).filter(Boolean)
         : undefined;
 
-      const structuredChart =
-        dispositionTier !== undefined ||
-        (possibilities && possibilities.length > 0) ||
-        (returnPrecautions && returnPrecautions.length > 0)
-          ? { dispositionTier, possibilities, returnPrecautions }
+      const structuredWorkbench =
+        riskTier !== undefined ||
+        (legalIssues && legalIssues.length > 0) ||
+        (nextSteps && nextSteps.length > 0)
+          ? { riskTier, legalIssues, nextSteps }
           : undefined;
 
-      return withThinking({ text: parsed.message.trim(), toolCalls: [], structuredChart });
+      return withThinking({ text: parsed.message.trim(), toolCalls: [], structuredWorkbench });
     }
   } catch {
-    // Detect truncated or slightly malformed JSON envelope (e.g. local model hit token ceiling mid-string)
     if (candidate.startsWith('{')) {
-      const tierMatch = candidate.match(/"disposition_tier"\s*:\s*"?([1-5])"?/);
-      const dispositionTier = tierMatch ? (Number(tierMatch[1]) as DispositionTier) : undefined;
-
-      let possibilities: string[] | undefined;
-      const possMatch = candidate.match(/"possibilities"\s*:\s*\[([^\]]*)\]/);
-      if (possMatch) {
-        const extracted = Array.from(possMatch[1].matchAll(/"([^"]+)"/g))
-          .map((m) => m[1].trim())
-          .filter(Boolean);
-        if (extracted.length > 0) possibilities = extracted;
-      }
-
-      const structuredChart =
-        dispositionTier !== undefined || (possibilities && possibilities.length > 0)
-          ? { dispositionTier, possibilities }
-          : undefined;
-
+      const tierMatch = candidate.match(/"risk_tier"\s*:\s*"?([1-5])"?/);
+      const riskTier = tierMatch ? (Number(tierMatch[1]) as RiskTier) : undefined;
       const msgMatch = candidate.match(/"message"\s*:\s*"([\s\S]*)$/);
       if (msgMatch) {
         const recovered = msgMatch[1]
@@ -370,25 +269,11 @@ export function parseLocalEnvelopeOutput(
           return withThinking({
             text: recovered,
             toolCalls: [],
-            structuredChart,
+            ...(riskTier ? { structuredWorkbench: { riskTier } } : {}),
             truncated: !candidate.endsWith('}'),
             stopReason: !candidate.endsWith('}') ? 'length' : undefined
           });
         }
-      }
-      if (structuredChart && !/"action"\s*:\s*"call_tool"/i.test(candidate)) {
-        const synthBits: string[] = [];
-        if (dispositionTier) synthBits.push(`Recommended Urgency: Tier ${dispositionTier}.`);
-        if (possibilities?.length) {
-          synthBits.push(`Possibilities to discuss with a clinician: ${possibilities.join(', ')}.`);
-        }
-        return withThinking({
-          text: synthBits.join(' '),
-          toolCalls: [],
-          structuredChart,
-          truncated: true,
-          stopReason: 'length'
-        });
       }
       if (/"action"\s*:\s*"call_tool"/i.test(candidate)) {
         return withThinking({

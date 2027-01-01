@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "Local Indiana county circuit and superior courts, as well as Marion County Small Claims Courts, maintain local rules governing automatic answer extensions, e-filing, and small claims procedures.",
+    "Tort claims against Indiana state or local governmental entities are excluded from comparative fault (Ind. Code \u00a7 34-51-2-2) and remain subject to contributory negligence and strict Indiana Tort Claims Act notice deadlines; discovery and tolling rules may also alter limitation periods.",
+    "Verify the current codified text of the Indiana Code on iga.in.gov and Indiana Rules of Court on in.gov/courts before relying on statutory thresholds or deadlines, as recent enactments (including IC 25-22.5-5.5 and IC 24-15) carry specific effective dates and grandfathering rules."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "moderate",
+    "antiSlappSummary": "Indiana's anti-SLAPP statute (Ind. Code \u00a7 34-7-7) protects lawful acts in furtherance of petition or free speech rights on public issues, stays non-relevant discovery upon motion (treated as summary judgment under \u00a7 34-7-7-9), and mandates fee-shifting for prevailing defendants (\u00a7 34-7-7-7), though Indiana has not enacted UPEPA and lacks a statutory right to immediate interlocutory appeal of denied motions.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative fault with a 51% bar: a claimant is barred from recovery if their contributory fault is greater than the fault of all other persons whose fault proximately contributed (>50%), and damages are otherwise reduced proportionally (Ind. Code \u00a7\u00a7 34-51-2-5, 34-51-2-6). Claims against governmental entities under the Indiana Tort Claims Act are excluded and remain governed by contributory negligence (Ind. Code \u00a7 34-51-2-2).",
+    "proceduralCode": "Indiana Rules of Trial Procedure (Ind. Trial Rules)",
+    "standardAnswerDeadline": "20 days after service (Ind. Trial Rule 6(C)); 23 days if served by mail (Ind. Trial Rule 6(G))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy: retaliatory discharge for exercising a statutorily conferred right, such as filing a workers' compensation claim (Frampton v. Central Indiana Gas Co.)",
+      "Public policy: termination for refusing to commit an illegal act carrying personal criminal liability (McClanahan v. Remington Freight Lines, Inc.)",
+      "Adequate independent consideration converting an indefinite arrangement into for-cause employment",
+      "Promissory estoppel (strictly applied where a clear promise induces detrimental reliance)"
+    ],
+    "autoRenewalLawSummary": "No general statewide consumer automatic-renewal statute; recurring consumer subscriptions are governed by general contract law and the Deceptive Consumer Sales Act (Ind. Code \u00a7 24-5-0.5). Sector-specific rules apply to health spa contracts under Ind. Code \u00a7 24-5-7 (36-month term cap, 3-business-day right to cancel, and $24/year minimum renewal price).",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Generally enforceable if reasonable in time, geography, and scope to protect a legitimate business interest (strictly construed under Indiana's erasure-only blue-pencil rule). Physician non-competes are heavily restricted under Ind. Code \u00a7 25-22.5-5.5: primary care physician non-competes have been banned since July 1, 2023, and SEA 475 (effective July 1, 2025) bans non-competes\u2014as well as post-3-year repayment/penalty clauses\u2014between hospitals or hospital systems and physicians of any specialty.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Context-dependent: Indiana applies the 10-factor common-law control/agency test from Moberly v. Day, 757 N.E.2d 1007 (Ind. 2001) (Restatement (Second) of Agency \u00a7 220) for tort/vicarious liability and general civil determinations, the FLSA economic realities test for federal wage-and-hour compliance, and a strict 3-prong ABC ('1-2-3') test under Ind. Code \u00a7 22-4-8-1 for state unemployment insurance."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Indiana",
+    "intermediateAppellate": "Court of Appeals of Indiana",
+    "smallClaimsCitation": "Ind. Code \u00a7\u00a7 33-28-3-4 (Circuit), 33-29-2-4 (Superior), 33-34-3-2 (Marion County)",
+    "smallClaimsLimit": "$10,000",
+    "trialCourt": "Circuit Courts and Superior Courts (plus Marion County Small Claims Courts and city/town courts)"
+  },
+  "federalCircuit": "7th Circuit",
+  "id": "state-in",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "iga.in.gov",
+    "in.gov",
+    "mycase.in.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Indiana General Assembly & Indiana Code",
+      "url": "https://iga.in.gov"
+    },
+    {
+      "label": "Indiana Judicial Branch (Official State Courts)",
+      "url": "https://www.in.gov/courts"
+    },
+    {
+      "label": "Indiana Legal Help Portal",
+      "url": "https://indianalegalhelp.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Indiana Consumer Data Protection Act (ICDPA), Ind. Code \u00a7 24-15 (effective January 1, 2026); covers entities processing personal data of 100,000+ Indiana consumers or 25,000+ consumers with >50% gross revenue from data sales, with exclusive Attorney General enforcement and a 30-day right to cure.",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent state: intercepting or recording electronic communications is lawful if at least one sender or receiver consents (Ind. Code \u00a7\u00a7 35-31.5-2-176, 35-33.5); unauthorized third-party interception is a Level 5 felony with civil liability.",
+    "udapStatute": "Indiana Deceptive Consumer Sales Act (DCSA), Ind. Code \u00a7 24-5-0.5"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "10-day notice to quit for nonpayment of rent unless paid in full within the 10-day cure period (Ind. Code \u00a7\u00a7 32-31-1-6, 32-31-1-7); self-help evictions are prohibited.",
+    "habitabilitySummary": "Non-waivable statutory duty to deliver and maintain safe, clean, habitable premises and essential systems (plumbing, electrical, heating, structure) under Ind. Code \u00a7\u00a7 32-31-8-4 and 32-31-8-5. After written notice and a reasonable repair period, tenants may sue for damages, injunctions, and fees (\u00a7 32-31-8-6), but unilateral rent withholding or repair-and-deduct is not statutorily authorized.",
+    "securityDepositCap": "No statutory maximum cap (Ind. Code \u00a7 32-31-3)",
+    "securityDepositReturnDays": "45 days after lease termination and delivery of possession, conditioned on tenant providing a written forwarding address (Ind. Code \u00a7 32-31-3-12)"
+  },
+  "stateCode": "IN",
+  "stateName": "Indiana",
+  "statutesOfLimitations": {
+    "citations": [
+      "Ind. Code \u00a7 34-11-2-11",
+      "Ind. Code \u00a7 34-11-2-9",
+      "Ind. Code \u00a7 34-11-2-7",
+      "Ind. Code \u00a7 34-11-2-4",
+      "Ind. Code \u00a7 34-11-2-1"
+    ],
+    "employmentWage": "2 years for employment-related actions not based on a written contract, including unpaid wages (Ind. Code \u00a7 34-11-2-1)",
+    "fraud": "6 years from accrual/discovery (Ind. Code \u00a7 34-11-2-7(4))",
+    "oralContract": "6 years for accounts and unwritten contracts (Ind. Code \u00a7 34-11-2-7(1))",
+    "personalInjury": "2 years from accrual (Ind. Code \u00a7 34-11-2-4(1))",
+    "propertyDamage": "2 years for personal property (Ind. Code \u00a7 34-11-2-4(2)); 6 years for real property/land (Ind. Code \u00a7 34-11-2-7(3))",
+    "writtenContract": "10 years generally (Ind. Code \u00a7 34-11-2-11); 6 years for written contracts for the payment of money such as promissory notes (Ind. Code \u00a7 34-11-2-9)"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Verify local circuit/magistrate court standing orders, filing procedures, and e-filing requirements, as procedural timelines can vary by proceeding type (e.g., expedited forcible entry and detainer summons deadlines under SDCL \u00a7 21-16-7).",
+    "Statutory limitations and accrual periods are subject to tolling, minority/disability rules, discovery rules, shorter specialty statutes (such as 2-year medical malpractice under SDCL \u00a7 15-2-14.1), and mandatory pre-suit notice deadlines (e.g., 180-day notice for claims against public entities).",
+    "Always confirm the current codified text on sdlegislature.gov before relying on any statute, especially for recent 2024\u20132026 enactments (such as the 2026 UPEPA anti-SLAPP chapter, the 2026 expansion of SDCL \u00a7 53-9-11.2, and the 2024 repeal of SDCL \u00a7 21-16-2)."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Enacted in 2026 via SB 137 (SL 2026, ch. 91, codified in SDCL Title 15, eff. July 1, 2026), adopting a version of the Uniform Public Expression Protection Act (UPEPA): provides a 60-day special motion to dismiss claims targeting protected public expression or governmental proceedings, an automatic stay of discovery, broad construction, and mandatory fee-shifting for prevailing movants.",
+    "comparativeFaultRule": "modified_50",
+    "comparativeFaultSummary": "Unique slight-versus-gross modified comparative negligence rule (SDCL \u00a7 20-9-2): plaintiff's contributory negligence does not bar recovery only if it was 'slight' in comparison with defendant's negligence (with proportional reduction in damages); fault exceeding slight bars recovery (stricter than a 50% threshold).",
+    "proceduralCode": "South Dakota Rules of Civil Procedure (SDCL Chapter 15-6)",
+    "standardAnswerDeadline": "30 days after service of the complaint (SDCL \u00a7 15-6-12(a))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception (narrowly limited to clear statutory or constitutional mandates, such as refusing to commit an unlawful act or workers' compensation retaliation)",
+      "Implied contract exception (strictly limited to explicit handbook provisions listing exclusive discharge grounds and mandatory termination procedures)",
+      "Promissory estoppel / detrimental reliance on specific employment promises (narrowly recognized in limited circumstances)",
+      "Statutory anti-discrimination and retaliation protections (e.g., South Dakota Human Relations Act, SDCL ch. 20-13; baseline at-will codified at SDCL \u00a7 60-4-4; implied covenant of good faith and fair dealing rejected)"
+    ],
+    "autoRenewalLawSummary": "No comprehensive general consumer automatic-renewal statute. Sector-specific notice rules apply to retail telecommunications contracts of 1+ year renewing for >60 days (30\u201360 days' prior written notice under SDCL \u00a7 49-31-116) and termination/renewal disclosures in direct primary care agreements (SDCL \u00a7 34-54-3); deceptive renewal practices remain actionable under SDCL ch. 37-24.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Restraints on exercising a lawful profession are void unless within statutory exceptions (SDCL \u00a7 53-9-8). Employee non-competes and customer non-solicitation agreements are permitted for up to 2 years within a specified county, municipality, or area where the employer continues a like business (SDCL \u00a7 53-9-11), subject to reasonableness review if terminated without cause. Non-competes are voidable for defined licensed healthcare/clinical practitioners (SDCL \u00a7\u00a7 53-9-11.1, 53-9-11.2; eff. July 1, 2023) and developmental-disability community services providers (SDCL \u00a7 53-9-11.2; eff. July 1, 2026).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "South Dakota does not use the ABC test. For state unemployment insurance (SDCL \u00a7 61-1-11), a two-prong test requires freedom from control/direction (in contract and fact) and engagement in an independently established trade or business; common-law right-of-control applies to tort/agency and FLSA economic realities govern federal wage claims."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of South Dakota (sole appellate court; direct appeals from Circuit Court)",
+    "smallClaimsCitation": "SDCL \u00a7 15-39-45.1",
+    "smallClaimsLimit": "$12,000",
+    "trialCourt": "Circuit Court (general jurisdiction across 7 judicial circuits, plus Magistrate Courts of limited jurisdiction)"
+  },
+  "federalCircuit": "8th Circuit",
+  "id": "state-sd",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "sdlegislature.gov",
+    "ujs.sd.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "South Dakota Legislature (South Dakota Codified Laws)",
+      "url": "https://sdlegislature.gov/Statutes"
+    },
+    {
+      "label": "South Dakota Unified Judicial System (Courts & Self-Help)",
+      "url": "https://ujs.sd.gov"
+    },
+    {
+      "label": "SD Law Help (Civil Legal Aid Portal)",
+      "url": "https://sdlawhelp.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific / breach notice laws apply under SDCL \u00a7\u00a7 22-40-19 to 22-40-26, requiring notice within 60 days and AG notice if >250 residents affected)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent state (SDCL \u00a7 23A-35A-20): intentionally intercepting or recording a wire, electronic, or oral communication is a Class 5 felony unless the person is a party to the communication or has prior consent from at least one party.",
+    "udapStatute": "South Dakota Deceptive Trade Practices and Consumer Protection Law (SDCL Chapter 37-24; prohibited acts under SDCL \u00a7 37-24-6, private civil action under SDCL \u00a7 37-24-31)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "No statutory pre-filing notice to quit is required for nonpayment (former SDCL \u00a7 21-16-2 was repealed by SL 2024, ch. 75), though rent must remain unpaid for 3 days after due before filing a forcible entry and detainer action under SDCL \u00a7 21-16-1(4) (lease terms may impose notice or grace periods).",
+    "habitabilitySummary": "Landlords must keep residential premises in reasonable repair and fit for human habitation, maintaining electrical, plumbing, and heating systems in good/safe working order (SDCL \u00a7 43-32-8); this duty cannot be waived. After notice and reasonable time, tenants may repair and deduct, vacate without further rent liability, or pursue rent escrow for major repairs (SDCL \u00a7 43-32-9).",
+    "securityDepositCap": "1 month's rent (SDCL \u00a7 43-32-6.1), unless a higher deposit is mutually agreed upon due to special conditions posing a danger to premises maintenance.",
+    "securityDepositReturnDays": "21 days after tenancy termination and receipt of tenant's mailing address or delivery instructions to return the deposit or send a written withholding statement; itemized accounting due within 45 days upon request (SDCL \u00a7 43-32-24)."
+  },
+  "stateCode": "SD",
+  "stateName": "South Dakota",
+  "statutesOfLimitations": {
+    "citations": [
+      "SDCL \u00a7 15-2-13(1), (3)\u2013(4), (6)",
+      "SDCL \u00a7 15-2-14(3)",
+      "SDCL \u00a7 15-2-15(3)\u2013(4)",
+      "SDCL \u00a7 15-2-3",
+      "SDCL \u00a7 57A-2-725"
+    ],
+    "employmentWage": "2 years (for unpaid wages, overtime, or statutory wage penalties)",
+    "fraud": "6 years (accrues upon discovery under SDCL \u00a7 15-2-3)",
+    "oralContract": "6 years",
+    "personalInjury": "3 years (2 years for medical malpractice under SDCL \u00a7 15-2-14.1; 180-day notice for public entities)",
+    "propertyDamage": "6 years",
+    "writtenContract": "6 years (4 years for UCC sale of goods under SDCL \u00a7 57A-2-725)"
+  }
+}

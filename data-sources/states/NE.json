@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local District and County Court rules, judicial district standing orders, and municipal housing ordinances (e.g., Omaha or Lincoln) may impose additional procedural requirements or deadlines beyond statewide statutes.",
+    "Limitations periods are subject to tolling (e.g., minority, disability, or absence from state), discovery rules, and shorter notice or filing deadlines for claims against political subdivisions or the State (e.g., Tort Claims Acts).",
+    "Always verify the current codified text on nebraskalegislature.gov and Nebraska Judicial Branch rules on nebraskajudicial.gov, as Unicameral enactments (such as LB 921 taking effect in phases) can alter effective dates and statutory thresholds."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "narrow",
+    "antiSlappSummary": "Nebraska's anti-SLAPP statute (Neb. Rev. Stat. \u00a7\u00a7 25-21,241 to 25-21,246) is narrow, applying only to actions brought by a public applicant or permittee challenging public participation or opposition regarding government permits, licenses, or zoning. Legislative efforts to adopt the broader Uniform Public Expression Protection Act (e.g., LB 1387, LB 493) have not passed.",
+    "comparativeFaultRule": "modified_50",
+    "comparativeFaultSummary": "Modified comparative negligence with a 50% bar rule: a claimant's damages are reduced proportionally by their share of negligence, and recovery is completely barred if the claimant's negligence is equal to or greater than (50% or more) the total negligence of all persons against whom recovery is sought (Neb. Rev. Stat. \u00a7 25-21,185.09).",
+    "proceduralCode": "Nebraska Revised Statutes Chapter 25 & Nebraska Court Rules of Pleading in Civil Cases (Neb. Ct. R. Pldg. \u00a7\u00a7 6-1101 et seq.)",
+    "standardAnswerDeadline": "30 days after service of summons and complaint (Neb. Ct. R. Pldg. \u00a7 6-1112(a)(1)(A))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception (narrow; discharge violating a clear constitutional or statutory mandate, e.g., Ambroz v. Cornhusker Square)",
+      "Implied contract exception (provisions in employee handbooks, manuals, or binding employer representations restricting termination)",
+      "Statutory anti-discrimination and anti-retaliation protections (e.g., Nebraska Fair Employment Practice Act, wage claims, jury duty, and workers' compensation retaliation)"
+    ],
+    "autoRenewalLawSummary": "Nebraska has not enacted a general state consumer automatic renewal statute (prior bills such as LB 132 were indefinitely postponed); federal ROSCA/FTC rules and the Nebraska Consumer Protection Act (Neb. Rev. Stat. \u00a7 59-1602) govern deceptive renewal or cancellation practices.",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "No general statutory ban; covenants not to compete are disfavored and enforced only if narrowly tailored in duration, geography, and scope to protect a legitimate business interest (e.g., customer goodwill or trade secrets) without undue hardship. Nebraska courts refuse to 'blue-pencil' or modify overbroad covenants, voiding them entirely. Sector restrictions bar non-competes for transportation network company drivers and, under LB 921 (enacted April 2026, operative July 1, 2027), healthcare staffing agencies.",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "Context-dependent hybrid framework: Nebraska applies a strict statutory ABC test for unemployment insurance (Neb. Rev. Stat. \u00a7 48-604(5)) and presumes employee status unless ABC and registration criteria are met for construction and delivery services under the Employee Classification Act (Neb. Rev. Stat. \u00a7\u00a7 48-2901 et seq.), while applying common-law right-of-control tests for wage-and-hour, workers' compensation, and tort claims."
+  },
+  "courtSystem": {
+    "highestCourt": "Nebraska Supreme Court",
+    "intermediateAppellate": "Nebraska Court of Appeals",
+    "smallClaimsCitation": "Neb. Rev. Stat. \u00a7 25-2802",
+    "smallClaimsLimit": "$7,500 (exclusive of interest and costs, effective July 1, 2025; previously $6,000)",
+    "trialCourt": "District Court (general jurisdiction) & County Court (limited jurisdiction, including Small Claims Department)"
+  },
+  "federalCircuit": "8th Circuit",
+  "id": "state-ne",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "nebraskalegislature.gov",
+    "nebraskajudicial.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Nebraska Legislature (Revised Statutes)",
+      "url": "https://nebraskalegislature.gov/laws/browse-chapters.php"
+    },
+    {
+      "label": "Nebraska Judicial Branch (State Courts)",
+      "url": "https://nebraskajudicial.gov/"
+    },
+    {
+      "label": "Legal Aid of Nebraska",
+      "url": "https://www.legalaidofnebraska.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Nebraska Data Privacy Act (NDPA), LB 1074, Neb. Rev. Stat. \u00a7\u00a7 87-1101 to 87-1130 (effective January 1, 2025; enforced exclusively by the Attorney General with a 30-day cure period and no private right of action)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent state: intercepting wire, electronic, or oral communications is lawful when the person is a party to the communication or at least one party has given prior consent, unless done for a criminal or tortious purpose (Neb. Rev. Stat. \u00a7 86-290(2)(c)).",
+    "udapStatute": "Nebraska Consumer Protection Act (Neb. Rev. Stat. \u00a7\u00a7 59-1601 to 59-1623) & Uniform Deceptive Trade Practices Act (Neb. Rev. Stat. \u00a7\u00a7 87-301 to 87-306)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "7-day written notice to pay rent or the rental agreement terminates (Neb. Rev. Stat. \u00a7 76-1431(2))",
+    "habitabilitySummary": "Landlords must comply with housing codes, maintain fit and habitable premises, keep common areas clean and safe, and supply running water, hot water, and reasonable heat (Neb. Rev. Stat. \u00a7 76-1419). Nebraska has no general repair-and-deduct statute, though tenants may procure essential services (heat, water, hot water) and deduct reasonable costs after written notice (\u00a7 76-1427), or deliver a 14/30-day notice to cure or terminate for material noncompliance (\u00a7 76-1425).",
+    "securityDepositCap": "1 month's periodic rent, plus up to 0.25 month's rent as a pet deposit (Neb. Rev. Stat. \u00a7 76-1416(1))",
+    "securityDepositReturnDays": "14 days after termination of tenancy and delivery of forwarding address/instructions, with itemized written deductions (Neb. Rev. Stat. \u00a7 76-1416(2))"
+  },
+  "stateCode": "NE",
+  "stateName": "Nebraska",
+  "statutesOfLimitations": {
+    "citations": [
+      "Neb. Rev. Stat. \u00a7 25-205",
+      "Neb. Rev. Stat. \u00a7 25-206",
+      "Neb. Rev. Stat. \u00a7 25-207",
+      "Neb. Rev. Stat. \u00a7 25-222",
+      "Neb. Rev. Stat. \u00a7 48-1231"
+    ],
+    "employmentWage": "4 years for civil wage actions under the Nebraska Wage Payment and Collection Act via \u00a7 25-206 / \u00a7 25-212 (2-year window for administrative Department of Labor claims)",
+    "fraud": "4 years from discovery of the fraud (Neb. Rev. Stat. \u00a7 25-207(4))",
+    "oralContract": "4 years (Neb. Rev. Stat. \u00a7 25-206)",
+    "personalInjury": "4 years (Neb. Rev. Stat. \u00a7 25-207; 2 years for medical/professional malpractice under \u00a7 25-222)",
+    "propertyDamage": "4 years (Neb. Rev. Stat. \u00a7 25-207)",
+    "writtenContract": "5 years (Neb. Rev. Stat. \u00a7 25-205)"
+  }
+}

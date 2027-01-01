@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local administrative orders and circuit/district court rules may alter filing procedures, e-filing mandates, and motion schedules; verify the presiding court's local rules under MCR 8.112.",
+    "Statutory limitation periods are subject to tolling (e.g., minority/insanity under MCL 600.5851, fraudulent concealment under MCL 600.5855), shorter specialized statutes (such as 2-year medical malpractice or 1-year administrative wage claims), and Michigan's No-Fault auto insurance thresholds under MCL 500.3135.",
+    "Always verify current codified statutory text, effective dates of recent Public Acts (including 2025-2026 enactments such as PA 52 of 2025), and pending legislation on legislature.mi.gov before relying on this summary."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Strong anti-SLAPP protection under Michigan's Uniform Public Expression Protection Act (UPEPA), Public Act 52 of 2025 (MCL \u00a7 691.1851 et seq., effective March 24, 2026), providing a 60-day special motion for expedited relief, automatic stay of discovery, and mandatory attorney's fees and costs for prevailing movants.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Hybrid modified comparative fault under MCL \u00a7 600.2959: all tort damages are reduced by the plaintiff's percentage of fault, and if the plaintiff's fault exceeds the aggregate fault of all others (>50%, a 51% bar), noneconomic damages are completely barred while economic damages remain recoverable subject to percentage reduction.",
+    "proceduralCode": "Michigan Court Rules (MCR) & Revised Judicature Act (MCL Chapter 600)",
+    "standardAnswerDeadline": "21 days after personal service in Michigan; 28 days if served outside Michigan or by registered/certified mail (MCR 2.108(A))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception barring discharge for exercising a statutory right, refusing to violate the law, or reporting a violation (Suchodolski v. Michigan Consolidated Gas Co.)",
+      "Implied contract / legitimate expectations exception based on handbook policies, progressive-discipline promises, or unequivocal oral assurances (Toussaint v. Blue Cross & Blue Shield of Michigan)",
+      "Statutory anti-retaliation and civil rights protections (e.g., Elliott-Larsen Civil Rights Act, Whistleblowers' Protection Act)"
+    ],
+    "autoRenewalLawSummary": "No comprehensive general consumer automatic-renewal / click-to-cancel statute enacted as of late 2026 (bipartisan bills SB 535 and HB 4826 advanced in the 2025-2026 Legislature without final enactment); deceptive renewal practices remain policed under the Michigan Consumer Protection Act (MCL \u00a7 445.901 et seq.).",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "Enforceable if reasonable under MCL \u00a7 445.774a: covenants must protect a legitimate competitive business interest and be reasonable in duration, geographic scope, and line of business; courts may judicially narrow (blue-pencil) overbroad terms, and no statutory ban or salary threshold has been enacted.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Michigan courts and wage-and-hour authorities apply a multi-factor Economic Realities Test (evaluating control, profit/loss opportunity, equipment investment, skill, permanence, and integration into the employer's business), while the Unemployment Insurance Agency (UIA) applies the IRS 20-factor test."
+  },
+  "courtSystem": {
+    "highestCourt": "Michigan Supreme Court",
+    "intermediateAppellate": "Michigan Court of Appeals",
+    "smallClaimsCitation": "MCL \u00a7 600.8401",
+    "smallClaimsLimit": "$7,000",
+    "trialCourt": "Circuit Court (general jurisdiction over $25,000); District Court (limited civil jurisdiction up to $25,000, including the Small Claims Division); Probate Court"
+  },
+  "federalCircuit": "6th Circuit",
+  "id": "state-mi",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "legislature.mi.gov",
+    "courts.michigan.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Michigan Legislature (Compiled Laws & Bills)",
+      "url": "https://www.legislature.mi.gov"
+    },
+    {
+      "label": "Michigan Courts (One Court of Justice)",
+      "url": "https://www.courts.michigan.gov"
+    },
+    {
+      "label": "State Bar of Michigan",
+      "url": "https://www.michbar.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific and targeted laws apply, including the Identity Theft Protection Act breach notice statute, Social Security Number Privacy Act, and Preservation of Personal Privacy Act; SB 359 remained unenacted in 2025-2026)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "Effectively one-party consent for conversation participants under MCL \u00a7\u00a7 750.539c and 750.539a(2) as construed in Sullivan v. Gray, 117 Mich. App. 476 (1982) and Fisher v. Perron, 30 F.4th 289 (6th Cir. 2022), though the statutory text references 'consent of all parties' and non-participant third-party eavesdropping is a felony.",
+    "udapStatute": "Michigan Consumer Protection Act (MCPA), MCL \u00a7 445.901 et seq. (subject to regulatory-authorization exemptions under MCL \u00a7 445.904)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "7-day written demand for possession prior to filing summary eviction proceedings (MCL \u00a7 600.5714(1)(a))",
+    "habitabilitySummary": "Statutory covenant of habitability and reasonable repair under MCL \u00a7 554.139 requiring premises and common areas to be fit for intended use and compliant with health and safety laws (non-waivable in leases under 1 year).",
+    "securityDepositCap": "1.5 months' rent (MCL \u00a7 554.602)",
+    "securityDepositReturnDays": "30 days after termination of occupancy to return the deposit or mail an itemized damages list; tenant must provide a forwarding address within 4 days (MCL \u00a7\u00a7 554.609\u2013554.611)"
+  },
+  "stateCode": "MI",
+  "stateName": "Michigan",
+  "statutesOfLimitations": {
+    "citations": [
+      "MCL \u00a7 600.5807(9)",
+      "MCL \u00a7 600.5805(2)",
+      "MCL \u00a7 600.5813",
+      "MCL \u00a7 408.939",
+      "MCL \u00a7 408.481(1)"
+    ],
+    "employmentWage": "3 years for minimum wage/overtime claims under the Improved Workforce Opportunity Wage Act (MCL \u00a7 408.939); 12 months for administrative claims under the Payment of Wages and Fringe Benefits Act (MCL \u00a7 408.481(1)); up to 6 years for contractual wage claims (MCL \u00a7 600.5807(9))",
+    "fraud": "6 years under catch-all statute (MCL \u00a7 600.5813), with a 2-year discovery extension if fraudulently concealed (MCL \u00a7 600.5855)",
+    "oralContract": "6 years from breach (MCL \u00a7 600.5807(9))",
+    "personalInjury": "3 years (MCL \u00a7 600.5805(2)); 2 years for medical malpractice (MCL \u00a7 600.5805(8)) and assault/battery (MCL \u00a7 600.5805(3))",
+    "propertyDamage": "3 years (MCL \u00a7 600.5805(2))",
+    "writtenContract": "6 years from breach (MCL \u00a7 600.5807(9)); 4 years for UCC sale-of-goods contracts (MCL \u00a7 440.2725)"
+  }
+}

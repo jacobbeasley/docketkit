@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local judicial district standing orders, Conciliation Court local filing procedures, and municipal housing ordinances (such as St. Paul's security deposit cap) may impose stricter rules or shorter deadlines than statewide baselines.",
+    "Statutory limitations and notice-of-claim rules carry critical exceptions and tolling provisions, including a 180-day written notice-of-claim requirement for tort claims against state or local government entities (Minn. Stat. \u00a7\u00a7 3.736, 466.05) and specialized rules for minors or real-property improvements.",
+    "Always verify current codified text on revisor.mn.gov and check appellate status\u2014particularly regarding the December 2026 Ramsey County District Court single-subject ruling staying 2024 omnibus amendments to Minn. Stat. \u00a7 181.723, Earned Sick and Safe Time, and Paid Leave."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Uniform Public Expression Protection Act (UPEPA), Minn. Stat. \u00a7\u00a7 554.07\u2013554.20 (effective May 25, 2024, replacing \u00a7\u00a7 554.01\u2013554.06 invalidated in 2017). Provides a special motion for expedited relief on protected public-concern expression, an automatic stay of discovery, immediate appeal of denials, and mandatory attorney fees to prevailing movants.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative fault with a 51% bar: a claimant may recover proportionally reduced damages if their contributory fault is not greater than (50% or less than) the fault of the person against whom recovery is sought; recovery is barred at 51% or more (Minn. Stat. \u00a7 604.01, subd. 1).",
+    "proceduralCode": "Minnesota Rules of Civil Procedure (Minn. R. Civ. P.) and Minn. Stat. ch. 540\u2013550",
+    "standardAnswerDeadline": "21 days after service of summons and complaint (Minn. R. Civ. P. 12.01; 60 days if service waived; Minnesota permits 'hip-pocket' service commencing actions upon service before court filing)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Implied-in-fact contract from definite handbook or policy promises (Pine River State Bank v. Mettille)",
+      "Public policy wrongful discharge for refusing to violate a clear mandate of law (Phipps v. Clark Oil & Refining Corp.)",
+      "Statutory anti-discrimination, whistleblower, and retaliation protections (Minn. Stat. ch. 363A; Minn. Stat. \u00a7 181.932)"
+    ],
+    "autoRenewalLawSummary": "Comprehensive automatic renewal and continuous service statute (Minn. Stat. \u00a7\u00a7 325G.56\u2013325G.63, effective Jan. 1, 2025) mandates clear pre-signup disclosures, retainable acknowledgments, advance renewal notices, and accessible online cancellation; consumers may terminate indefinite subscriptions at any time (\u00a7 325G.59), and unconsented goods are treated as unconditional gifts (\u00a7 325G.61).",
+    "nonCompeteStatus": "banned",
+    "nonCompeteSummary": "Post-employment covenants not to compete are void and unenforceable for agreements entered into on or after July 1, 2023, covering both employees and independent contractors (Minn. Stat. \u00a7 181.988). Narrow exceptions apply only to agreements incident to the sale or dissolution of a business; non-disclosure and customer non-solicitation clauses remain permissible if not disguised non-competes.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "No single universal test; general employment and unemployment-insurance classification follows a common-law right-of-control multi-factor test. Building construction/improvement services are subject to a statutory presumption of employee status unless all 14 criteria are satisfied (Minn. Stat. \u00a7 181.723), though a Dec. 2026 Ramsey County District Court single-subject ruling stayed the 2024 omnibus 14-factor amendments pending appeal or re-enactment."
+  },
+  "courtSystem": {
+    "highestCourt": "Minnesota Supreme Court",
+    "intermediateAppellate": "Minnesota Court of Appeals",
+    "smallClaimsCitation": "Minn. Stat. \u00a7 491A.01",
+    "smallClaimsLimit": "$20,000 ($4,000 for consumer credit transactions)",
+    "trialCourt": "Minnesota District Court (10 judicial districts across 87 counties, general jurisdiction; Conciliation Court division handles small claims)"
+  },
+  "federalCircuit": "8th Circuit",
+  "id": "state-mn",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "revisor.mn.gov",
+    "mncourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Minnesota Office of the Revisor of Statutes (Official Statutes & Rules)",
+      "url": "https://www.revisor.mn.gov"
+    },
+    {
+      "label": "Minnesota Judicial Branch (Official State Courts)",
+      "url": "https://www.mncourts.gov"
+    },
+    {
+      "label": "LawHelpMN (Official Legal Aid Portal)",
+      "url": "https://www.lawhelpmn.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Minnesota Consumer Data Privacy Act (MCDPA), Minn. Stat. ch. 325O (\u00a7\u00a7 325O.01\u2013325O.11), effective July 31, 2025 (cure period expired Jan. 31, 2026); enforced by the Attorney General with no private right of action.",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under the Minnesota Privacy of Communications Act (Minn. Stat. \u00a7 626A.02, subd. 2(d)): a party to a wire, electronic, or oral communication\u2014or a person with prior consent from one party\u2014may lawfully record it unless done for a criminal or tortious purpose.",
+    "udapStatute": "Minnesota Prevention of Consumer Fraud Act (Minn. Stat. \u00a7\u00a7 325F.68\u2013325F.70), enforceable privately via the Private Attorney General Statute (Minn. Stat. \u00a7 8.31, subd. 3a), alongside the Uniform Deceptive Trade Practices Act (Minn. Stat. \u00a7 325D.44)."
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "Mandatory 14-day written notice (delivered personally or by first-class mail) itemizing rent/fees owed and containing statutory legal and financial assistance disclosures before filing a nonpayment eviction; failure to serve or attach the notice requires dismissal and expungement (Minn. Stat. \u00a7 504B.321, subd. 1a).",
+    "habitabilitySummary": "Non-waivable statutory covenants of habitability require landlords to keep premises fit for intended use, in reasonable repair, pest-free, energy-efficient, and compliant with health/safety codes, including minimum heat of 68\u00b0F from Oct. 1 through Apr. 30 (Minn. Stat. \u00a7 504B.161); tenants may pursue rent escrow (\u00a7 504B.385) or tenant remedies actions.",
+    "securityDepositCap": "No statewide statutory cap (Minn. Stat. \u00a7 504B.178), though local ordinances (e.g., St. Paul) may restrict deposit amounts; deposits accrue 1% annual simple interest.",
+    "securityDepositReturnDays": "21 days (3 weeks) after tenancy termination and receipt of tenant's mailing address or delivery instructions, with 1% annual simple interest and itemized deductions; bad-faith retention triggers a matching penalty plus up to $500 punitive damages (Minn. Stat. \u00a7 504B.178)."
+  },
+  "stateCode": "MN",
+  "stateName": "Minnesota",
+  "statutesOfLimitations": {
+    "citations": [
+      "Minn. Stat. \u00a7 541.05",
+      "Minn. Stat. \u00a7 541.07",
+      "Minn. Stat. \u00a7 541.076",
+      "Minn. Stat. \u00a7 541.051",
+      "Minn. Stat. \u00a7 336.2-725"
+    ],
+    "employmentWage": "2 years generally; 3 years for willful nonpayment (Minn. Stat. \u00a7 541.07(5))",
+    "fraud": "6 years, accruing upon discovery of facts constituting the fraud (Minn. Stat. \u00a7 541.05, subd. 1(6))",
+    "oralContract": "6 years for express or implied contracts (Minn. Stat. \u00a7 541.05, subd. 1(1))",
+    "personalInjury": "6 years for negligence (Minn. Stat. \u00a7 541.05, subd. 1(5)); 2 years for intentional torts such as assault, battery, or defamation (\u00a7 541.07(1)), except 6 years for domestic-abuse torts (\u00a7 541.05, subd. 1(9)); 4 years for medical malpractice (\u00a7 541.076)",
+    "propertyDamage": "6 years for personal property injury or real-property trespass (Minn. Stat. \u00a7 541.05, subd. 1(3)\u2013(4)); 2-year discovery / 10-year repose for real-property improvements (\u00a7 541.051)",
+    "writtenContract": "6 years generally (Minn. Stat. \u00a7 541.05, subd. 1(1)); 4 years for UCC sale-of-goods contracts (Minn. Stat. \u00a7 336.2-725)"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Vermont Superior Court divisions and county units maintain local scheduling practices, and municipal ordinances (such as in Burlington) may impose stricter landlord-tenant notice or relocation requirements.",
+    "Statutes of limitations and procedural deadlines are subject to statutory exceptions, discovery rules, tolling, and shorter notice or filing requirements for specialized claims (such as alpine skiing injuries or government-entity claims).",
+    "Recent enactments\u2014including 21 V.S.A. \u00a7 495q (health care non-compete ban effective July 1, 2026) and Act 145 / VDPOSA (9 V.S.A. ch. 61A, effective January 1, 2028)\u2014should be verified against the current codified text on legislature.vermont.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "moderate",
+    "antiSlappSummary": "12 V.S.A. \u00a7 1041 provides a special motion to strike within 60 days of complaint filing for actions arising from free speech or petitioning in connection with a public issue, with an automatic discovery stay and mandatory attorney's fees for prevailing defendants; the Vermont Supreme Court requires a genuine public-issue nexus (Felis v. Downs Rachlin Martin PLLC, 2015 VT 129).",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence (51% bar) under 12 V.S.A. \u00a7 1036: plaintiff may recover proportionally reduced damages if causal negligence is 50% or less (not greater than total defendant fault) and is barred at 51% or more; multi-defendant liability is several by fault share, and comparative fault does not apply to negligence claims involving sexual acts.",
+    "proceduralCode": "Vermont Rules of Civil Procedure (V.R.C.P.) and Title 12, Vermont Statutes Annotated",
+    "standardAnswerDeadline": "21 days after service of summons and complaint (V.R.C.P. 12(a)(1)(A)); Vermont generally uses a serve-before-file framework"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Implied contract / employee handbook or personnel manual modifications limiting termination to just cause (Taylor v. National Life Ins. Co., 1993)",
+      "Clear and compelling public policy exception rooted in statutory or constitutional law (e.g., whistleblowing or exercising statutory rights)",
+      "Statutory anti-discrimination and anti-retaliation protections (e.g., Vermont Fair Employment Practices Act, 21 V.S.A. \u00a7 495)",
+      "Implied covenant of good faith and fair dealing (enforceable only where an independent contract exists; does not convert pure at-will status to just cause)"
+    ],
+    "autoRenewalLawSummary": "Under 9 V.S.A. \u00a7 2454a, consumer contracts (broadly covering many B2B transactions) with an initial term of 1 year or more that renew for longer than 1 month require bold-face pre-contract disclosure, a separate affirmative opt-in, a written/electronic reminder notice 30\u201360 days before the cancellation deadline or renewal, and an easy cancellation method; violations constitute UDAP under 9 V.S.A. \u00a7 2453.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "No general statutory ban or wage threshold; general non-competes are evaluated under common-law reasonableness (legitimate business interest, reasonable duration/scope, public policy). Under 21 V.S.A. \u00a7 495q (Act 177, effective July 1, 2026), post-termination non-competes and certain practice restrictions for health care providers are void and unenforceable in agreements entered into, amended, or renewed on or after July 1, 2026.",
+    "workerClassificationStandard": "abc_test",
+    "workerClassificationSummary": "Strict statutory ABC test applies for unemployment insurance (21 V.S.A. \u00a7 1301(6)(B)) and state wage-and-hour law (21 V.S.A. \u00a7 341): workers are presumed employees unless the hiring entity proves (A) freedom from control/direction, (B) service outside the usual course of business or outside all places of business, and (C) engagement in an independently established trade, occupation, profession, or business."
+  },
+  "courtSystem": {
+    "highestCourt": "Vermont Supreme Court",
+    "intermediateAppellate": "None (appeals go directly from the Superior Court to the Vermont Supreme Court)",
+    "smallClaimsCitation": "12 V.S.A. \u00a7 5531",
+    "smallClaimsLimit": "$10,000 ($5,000 cap for certain consumer credit debt or medical debt actions)",
+    "trialCourt": "Vermont Superior Court (Civil, Criminal, Family, Probate, and Environmental Divisions)"
+  },
+  "federalCircuit": "2nd Circuit",
+  "id": "state-vt",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "legislature.vermont.gov",
+    "vtcourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Vermont General Assembly & Statutes Online",
+      "url": "https://legislature.vermont.gov/statutes/"
+    },
+    {
+      "label": "Vermont Judiciary Official Portal",
+      "url": "https://www.vtcourts.gov/"
+    },
+    {
+      "label": "Vermont Law Help (Legal Aid & Self-Help)",
+      "url": "https://www.vtlawhelp.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Vermont Data Privacy and Online Surveillance Act (VDPOSA), Act 145 / S.71 (9 V.S.A. ch. 61A, \u00a7\u00a7 2415a\u20132415k), signed June 16, 2026 and effective January 1, 2028 (until 2028, breach notice and sector-specific laws apply)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "Vermont has no general state wiretapping/eavesdropping statute for private individuals, so federal law (18 U.S.C. \u00a7 2511(2)(d)) governs private recording with one-party consent (absent criminal or tortious purpose); the Vermont Constitution restricts warrantless police electronic monitoring inside a home (State v. Geraw).",
+    "udapStatute": "Vermont Consumer Protection Act (9 V.S.A. \u00a7 2453; private right of action under 9 V.S.A. \u00a7 2461)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "At least 14 days' written notice stating rent owed and right to cure; tenancy does not terminate if tenant pays or tenders full rent due through the rental period before expiration (9 V.S.A. \u00a7 4467(a)).",
+    "habitabilitySummary": "Implied, non-waivable warranty of habitability in every residential lease requiring premises to be safe, clean, and fit for human habitation and compliant with building, housing, and health codes (9 V.S.A. \u00a7 4457), with statutory repair-and-deduct, rent-withholding, and damages remedies after notice (9 V.S.A. \u00a7\u00a7 4458\u20134459).",
+    "securityDepositCap": "No statutory cap under Vermont law (9 V.S.A. \u00a7 4461)",
+    "securityDepositReturnDays": "14 days from vacating/discovery of abandonment with itemized deductions (60 days for seasonal non-primary-residence rentals); failure forfeits withholding rights, and willful failure incurs double damages plus attorney's fees (9 V.S.A. \u00a7 4461)"
+  },
+  "stateCode": "VT",
+  "stateName": "Vermont",
+  "statutesOfLimitations": {
+    "citations": [
+      "12 V.S.A. \u00a7 511",
+      "12 V.S.A. \u00a7 512",
+      "12 V.S.A. \u00a7 513",
+      "12 V.S.A. \u00a7 520",
+      "21 V.S.A. \u00a7 342a"
+    ],
+    "employmentWage": "2 years for unpaid wage claims in court or before the Department of Labor (12 V.S.A. \u00a7 520; 21 V.S.A. \u00a7 342a)",
+    "fraud": "6 years under general civil actions, generally subject to discovery accrual (12 V.S.A. \u00a7 511)",
+    "oralContract": "6 years from accrual/breach (12 V.S.A. \u00a7 511)",
+    "personalInjury": "3 years from accrual or reasonable discovery (12 V.S.A. \u00a7 512; 1 year for alpine skiing injuries under 12 V.S.A. \u00a7 513)",
+    "propertyDamage": "3 years for injury to personal property or real property damage (12 V.S.A. \u00a7 512)",
+    "writtenContract": "6 years from accrual/breach (12 V.S.A. \u00a7 511)"
+  }
+}

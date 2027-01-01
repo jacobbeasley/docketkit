@@ -22,6 +22,23 @@ export interface ProviderMetadata {
 }
 
 export const PROVIDER_META: Record<ProviderId, ProviderMetadata> = {
+  selfhosted: {
+    id: 'selfhosted',
+    label: 'Ollama / Self-Hosted (Private Local)',
+    shortLabel: 'Ollama / Local',
+    isOnDevice: false,
+    requiresKey: false,
+    keyPlaceholder: 'Optional (leave blank for local Ollama)',
+    description:
+      'Connect local Ollama, LM Studio, or vLLM directly from your browser. Ideal for zero-cost testing and strictly privileged legal files.',
+    presets: [
+      { id: 'qwen3.5:9b', label: 'qwen3.5:9b (Recommended Local Tool-Calling)' },
+      { id: 'qwen3.5:4b', label: 'qwen3.5:4b (Fast Local)' },
+      { id: 'qwen3:8b', label: 'qwen3:8b' },
+      { id: 'llama3.1:8b', label: 'llama3.1:8b' },
+      { id: 'gemma3:12b', label: 'gemma3:12b' }
+    ]
+  },
   browser: {
     id: 'browser',
     label: 'Browser Built-in AI',
@@ -37,24 +54,8 @@ export const PROVIDER_META: Record<ProviderId, ProviderMetadata> = {
     shortLabel: 'WebLLM GPU',
     isOnDevice: true,
     requiresKey: false,
-    description: 'Runs 3B–9B models on your desktop GPU via WebGPU. Private after one-time download.',
+    description: 'Runs Qwen3.5 4B–9B models on your desktop GPU via WebGPU. 100% private after download.',
     presets: WEBLLM_MODEL_PRESETS
-  },
-  selfhosted: {
-    id: 'selfhosted',
-    label: 'Ollama / Self-Hosted',
-    shortLabel: 'Ollama / Custom',
-    isOnDevice: false,
-    requiresKey: false,
-    keyPlaceholder: 'Optional (leave blank for local Ollama)',
-    description: 'Connect any OpenAI-compatible server (Ollama, LM Studio, vLLM) via URL and optional key.',
-    presets: [
-      { id: 'qwen3.5:9b', label: 'qwen3.5:9b (Benchmarked 98% / 100% Hard)' },
-      { id: 'qwen3:8b', label: 'qwen3:8b' },
-      { id: 'qwen3:4b', label: 'qwen3:4b' },
-      { id: 'llama3.1:8b', label: 'llama3.1:8b' },
-      { id: 'gemma3:12b', label: 'gemma3:12b' }
-    ]
   },
   gemini: {
     id: 'gemini',
@@ -128,9 +129,9 @@ export const PROVIDER_META: Record<ProviderId, ProviderMetadata> = {
 };
 
 export const PROVIDER_ADAPTERS: Record<ProviderId, ProviderAdapter> = {
+  selfhosted: selfhostedProvider,
   browser: browserAiProvider,
   webllm: webllmProvider,
-  selfhosted: selfhostedProvider,
   gemini: geminiProvider,
   openrouter: openrouterProvider,
   anthropic: anthropicProvider,
@@ -149,7 +150,7 @@ export async function testProviderConnection(params: {
 }): Promise<{ ok: boolean; message: string }> {
   const adapter = getProviderAdapter(params.provider);
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 18000);
+  const timer = setTimeout(() => controller.abort(), 25000);
 
   try {
     const res = await adapter.runTurn(

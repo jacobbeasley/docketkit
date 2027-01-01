@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Local court rules, administrative orders, and magistrate-versus-district court monetary thresholds can affect venue, filing procedures, and discovery timelines.",
+    "Statutes of limitations and tort claims are subject to statutory tolling (e.g., minority or incapacity), discovery rules, and shorter pre-suit notice deadlines such as the Idaho Tort Claims Act.",
+    "Recent enactments (including UPEPA anti-SLAPP effective January 1, 2026 and the $15,000 small claims limit effective July 1, 2026) and any subsequent amendments should be verified directly against the current codified text at legislature.idaho.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Idaho enacted the Uniform Public Expression Protection Act (UPEPA), Idaho Code \u00a7\u00a7 6-3901 through 6-3915 (eff. Jan. 1, 2026), providing a special motion for expedited relief, an automatic discovery stay upon filing, and mandatory attorney's fees and costs for prevailing movants.",
+    "comparativeFaultRule": "modified_50",
+    "comparativeFaultSummary": "Modified comparative responsibility with a 50% bar: a claimant may recover only if their fault is not as great as (less than) the negligence or responsibility of the party against whom recovery is sought, with damages diminished proportionally (Idaho Code \u00a7 6-801).",
+    "proceduralCode": "Idaho Rules of Civil Procedure (I.R.C.P.)",
+    "standardAnswerDeadline": "21 days after service of summons and complaint (I.R.C.P. 12(a)(1)(A)); 14 days after notice if a Rule 12 motion is denied or postponed (I.R.C.P. 12(a)(2))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception (narrowly rooted in explicit statute or case law, such as jury duty, subpoena compliance, workers' compensation claims, or refusing unlawful acts)",
+      "Implied-in-fact contract exception (clear handbook language or oral assurances overcoming the at-will presumption)",
+      "Implied covenant of good faith and fair dealing (protects already-earned or accrued contractual benefits, though it does not create a just-cause termination standard)"
+    ],
+    "autoRenewalLawSummary": "Under Idaho Code \u00a7 48-603G (eff. Jan. 1, 2023, enforced under the Idaho Consumer Protection Act), online automatic-renewal sellers must provide clear pre-purchase disclosures, a cost-free and easy-to-use online cancellation method for online sign-ups, and advance renewal notices 30 to 60 days prior to renewal for terms of 12 months or longer.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Enforceable under Idaho Code \u00a7\u00a7 44-2701 to 44-2704 only against key employees or key independent contractors (rebuttable presumption includes highest-paid 5%) to protect legitimate business interests; post-employment terms of 18 months or less are presumed reasonable, terms over 18 months require additional consideration, and courts must modify ('blue-pencil') overbroad restrictions (\u00a7 44-2703).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "No uniform ABC test: Workers' Compensation applies a four-factor common-law right-to-control test (Idaho Code \u00a7 72-102(16)), while Unemployment Insurance applies a two-prong statutory test requiring proof of (1) freedom from control under contract and in fact and (2) engagement in an independently established trade, occupation, profession, or business (Idaho Code \u00a7 72-1316(4))."
+  },
+  "courtSystem": {
+    "highestCourt": "Idaho Supreme Court",
+    "intermediateAppellate": "Idaho Court of Appeals (hears appeals assigned by the Idaho Supreme Court)",
+    "smallClaimsCitation": "Idaho Code \u00a7 1-2301 (as amended by S.B. 1330, eff. July 1, 2026)",
+    "smallClaimsLimit": "$15,000 (increased from $5,000 effective July 1, 2026)",
+    "trialCourt": "District Court (general jurisdiction) and Magistrate Division (misdemeanors, family, probate, civil actions up to $10,000, and small claims)"
+  },
+  "federalCircuit": "9th Circuit",
+  "id": "state-id",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "legislature.idaho.gov",
+    "isc.idaho.gov",
+    "isb.idaho.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Official Idaho Statutes & Legislature",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/"
+    },
+    {
+      "label": "Idaho Supreme Court & State Courts",
+      "url": "https://isc.idaho.gov/"
+    },
+    {
+      "label": "Idaho State Bar",
+      "url": "https://isb.idaho.gov/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (Idaho Data Breach Notification Act, Idaho Code \u00a7\u00a7 28-51-104 to 28-51-107, and sector-specific / ICPA deception rules apply)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under Idaho Code \u00a7 18-6702(2)(d): a party to an in-person, wire, or electronic communication\u2014or someone with prior consent from one party\u2014may lawfully record or disclose it unless done for the purpose of committing any criminal act (\u00a7 18-6702(2)(e)).",
+    "udapStatute": "Idaho Consumer Protection Act (Idaho Code \u00a7 48-601 et seq.)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "3-Day written notice to pay rent or vacate (Idaho Code \u00a7 6-303), stating unpaid rent due and notifying the tenant that upon an eviction judgment they have 72 hours to remove belongings.",
+    "habitabilitySummary": "Statutory warranty of habitability requires landlords to maintain weatherproofing, electrical, plumbing, heating/cooling, sanitary facilities, smoke detectors, and hazard-free premises; tenants must give 3 days' written notice specifying defects before suing under Idaho Code \u00a7 6-320 (up to treble damages for willful noncompliance).",
+    "securityDepositCap": "No statutory maximum cap",
+    "securityDepositReturnDays": "21 days after surrender of premises, or up to 30 days if specified in the lease, accompanied by a signed itemized statement of deductions (Idaho Code \u00a7 6-321)"
+  },
+  "stateCode": "ID",
+  "stateName": "Idaho",
+  "statutesOfLimitations": {
+    "citations": [
+      "Idaho Code \u00a7 5-216",
+      "Idaho Code \u00a7 5-217",
+      "Idaho Code \u00a7 5-218",
+      "Idaho Code \u00a7 5-219(4)",
+      "Idaho Code \u00a7 45-614"
+    ],
+    "employmentWage": "2 years generally; 12 months if claiming additional wages or penalties for an already-paid pay period (Idaho Code \u00a7 45-614)",
+    "fraud": "3 years from discovery of the facts constituting the fraud (Idaho Code \u00a7 5-218(4))",
+    "oralContract": "4 years from breach (Idaho Code \u00a7 5-217)",
+    "personalInjury": "2 years from occurrence or objectively ascertainable harm (Idaho Code \u00a7 5-219(4)); claims against government entities require prior notice under the Idaho Tort Claims Act (typically 180 days)",
+    "propertyDamage": "3 years for trespass or injury to personal property (Idaho Code \u00a7 5-218)",
+    "writtenContract": "5 years from breach (Idaho Code \u00a7 5-216)"
+  }
+}

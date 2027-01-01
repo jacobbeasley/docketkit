@@ -1,0 +1,82 @@
+{
+  "caveats": [
+    "D.C. Superior Court divisions (Civil, Small Claims, Landlord & Tenant) enforce distinct local rules, pre-filing notice/licensing requirements, and specialized dockets; verify current D.C. Superior Court rules before filing.",
+    "Statutes of limitations are subject to tolling rules, discovery doctrines, and strict pre-suit notice prerequisites\u2014notably D.C. Code \u00a7 12-309 requiring written notice to the Mayor within 6 months for unliquidated damages claims against the District of Columbia.",
+    "D.C. employment and landlord-tenant statutes change frequently (including annual CPI adjustments to non-compete thresholds and RENTAL Act of 2025 eviction notice amendments); always confirm the current codified text at code.dccouncil.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "D.C. Anti-SLAPP Act (D.C. Code \u00a7\u00a7 16-5501 to 16-5505) covers acts in furtherance of advocacy on issues of public interest, stays discovery, shifts the burden to the plaintiff to show likelihood of success on the merits, permits immediate interlocutory appeal of denials, and mandates attorney's fees for prevailing defendants (\u00a7 16-5504); note the D.C. Circuit held it inapplicable in federal diversity cases.",
+    "comparativeFaultRule": "contributory",
+    "comparativeFaultSummary": "D.C. retains common-law pure contributory negligence (any plaintiff fault bars recovery), subject to the last clear chance doctrine and a statutory exception for pedestrians and vulnerable road users under D.C. Code \u00a7 50-2204.52 (recovery not barred unless plaintiff's negligence exceeds the aggregated negligence of all defendants).",
+    "proceduralCode": "Superior Court Rules of Civil Procedure (D.C. Super. Ct. R. Civ. P., modeled on the Federal Rules) and D.C. Code Titles 13 & 16",
+    "standardAnswerDeadline": "21 days after service of summons and complaint (D.C. Super. Ct. R. Civ. P. 12(a)(1)(A))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Narrow public policy exception (Adams v. George W. Cochran & Co.; Carl v. Children's Hospital)",
+      "Implied-in-fact contract from handbook policies or specific assurances absent a clear at-will disclaimer",
+      "Statutory anti-discrimination and whistleblower protections (e.g., D.C. Human Rights Act, D.C. Code \u00a7 2-1401.01 et seq.)"
+    ],
+    "autoRenewalLawSummary": "Automatic Renewal Protections Act of 2018 (D.C. Code \u00a7\u00a7 28A-201 to 28A-204) requires clear pre-contract disclosures of renewal and cancellation terms, reminder notices 30-60 days before cancellation deadlines on 12+ month contracts, and 1-7 days' prior notice plus affirmative consent before converting a 1+ month free trial into a paid renewal; violations void the renewal and constitute a CPPA violation (\u00a7 28-3904).",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Ban on Non-Compete Agreements Amendment Act (D.C. Code \u00a7 32-581.01 et seq.) voids non-competes for employees earning below CPI-adjusted thresholds ($162,164 in 2026; $270,274 for medical specialists). For qualifying Highly Compensated Employees, agreements require 14 days' advance written notice, clear scope/geographic limits, and duration caps of 365 days (730 days for medical specialists).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "No universal ABC test: general wage-and-hour claims (D.C. Code \u00a7 32-1301) apply an FLSA-aligned economic realities test and unemployment/tax matters use common-law right-to-control (D.C. Code \u00a7 51-101), while construction services are governed by a strict statutory ABC test under the Workplace Fraud Act (D.C. Code \u00a7 32-1331.04)."
+  },
+  "courtSystem": {
+    "highestCourt": "District of Columbia Court of Appeals (two-tier local court system; no intermediate appellate court)",
+    "smallClaimsCitation": "D.C. Code \u00a7 11-1321",
+    "smallClaimsLimit": "$10,000 (exclusive of interest, costs, and attorney's fees)",
+    "trialCourt": "Superior Court of the District of Columbia"
+  },
+  "federalCircuit": "D.C. Circuit",
+  "id": "state-dc",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "code.dccouncil.gov",
+    "dccourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Code of the District of Columbia (D.C. Council)",
+      "url": "https://code.dccouncil.gov/"
+    },
+    {
+      "label": "District of Columbia Courts",
+      "url": "https://www.dccourts.gov/"
+    },
+    {
+      "label": "LawHelp.org/DC (D.C. Bar Pro Bono Center & Legal Aid Portal)",
+      "url": "https://www.lawhelp.org/dc"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (data security safeguards and breach notification laws apply under D.C. Code \u00a7\u00a7 28-3851 to 28-3853, covering personal, medical, biometric, and genetic data)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "D.C. is a one-party consent jurisdiction for wire, oral, and electronic communications under D.C. Code \u00a7 23-542; recording is lawful if at least one party consents, unless done for a criminal or tortious purpose.",
+    "udapStatute": "D.C. Consumer Protection Procedures Act (CPPA), D.C. Code \u00a7\u00a7 28-3901 to 28-3913 (specifically \u00a7 28-3904)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "At least 10 days' pre-filing written notice required before filing for possession, and unpaid rent must total at least $600 (D.C. Code \u00a7 42-3505.01(a-1)(1), amended by the RENTAL Act of 2025, D.C. Law 26-80, eff. Dec. 31, 2025; note statutory notice text discrepancy referencing a 30-day cure period).",
+    "habitabilitySummary": "Implied warranty of habitability applies to all residential leases (Javins v. First National Realty Corp.; 14 DCMR \u00a7 301), requiring ongoing compliance with D.C. Housing Regulations and supporting rent abatement or defense to eviction for serious code violations; cannot be waived by lease.",
+    "securityDepositCap": "1 month's rent (maximum one deposit equal to first full month's rent, 14 DCMR \u00a7 308.2)",
+    "securityDepositReturnDays": "45 days to return deposit with accrued interest (for tenancies \u226512 months) or send written notice of intent to withhold; +30 days thereafter for itemized deductions and remaining balance (14 DCMR \u00a7 309; D.C. Code \u00a7 42-3502.17)"
+  },
+  "stateCode": "DC",
+  "stateName": "District of Columbia",
+  "statutesOfLimitations": {
+    "citations": [
+      "D.C. Code \u00a7 12-301",
+      "D.C. Code \u00a7 28:2-725",
+      "D.C. Code \u00a7 32-1308",
+      "D.C. Code \u00a7 32-1013"
+    ],
+    "employmentWage": "3 years under D.C. Wage Payment and Collection Law & Minimum Wage Act (D.C. Code \u00a7\u00a7 32-1308, 32-1013; tolled while employer fails to provide required wage notices or postings)",
+    "fraud": "3 years (D.C. Code \u00a7 12-301(8), subject to discovery rule)",
+    "oralContract": "3 years (simple contracts, express or implied, D.C. Code \u00a7 12-301(7))",
+    "personalInjury": "3 years for general negligence (D.C. Code \u00a7 12-301(8)); 1 year for listed intentional torts including assault, battery, libel, slander, and false imprisonment (\u00a7 12-301(4))",
+    "propertyDamage": "3 years (real or personal property injury, D.C. Code \u00a7 12-301(3))",
+    "writtenContract": "3 years (simple contracts, express or implied, D.C. Code \u00a7 12-301(7)); 4 years for UCC sale of goods (\u00a7 28:2-725); 12 years for instruments under seal (\u00a7 12-301(6))"
+  }
+}

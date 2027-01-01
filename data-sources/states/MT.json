@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Local court rules across Montana's District Courts and Justice, City, and Municipal Courts may impose specific filing formats, scheduling rules, or local procedures.",
+    "Statutes of limitations are subject to tolling exceptions (including the discovery rule under MCA \u00a7 27-2-102, minority/incapacity, and defendant absence under MCA \u00a7 27-2-402) and transition rules such as the October 1, 2025 reduction of written-contract limitations from 8 to 6 years.",
+    "Verify current codified text and recent legislative amendments on legmt.gov before relying on any statutory citation in a legal matter."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Strong protection under the Uniform Public Expression Protection Act (UPEPA), enacted May 1, 2025 (HB 292; MCA \u00a7\u00a7 27-34-101 to 27-34-112). Provides a special motion for expedited relief within 60 days, an automatic stay of proceedings and discovery, and mandatory attorney fees and costs to a prevailing movant.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence with a 51% bar (MCA \u00a7 27-1-702): a plaintiff may recover damages if their contributory negligence is not greater than (<= 50%) the combined negligence of defendants, with recovery reduced proportionally; fault exceeding 50% completely bars recovery.",
+    "proceduralCode": "Montana Rules of Civil Procedure (M.R.Civ.P., Title 25, Chapter 20 MCA)",
+    "standardAnswerDeadline": "21 days after service of summons and complaint (M.R.Civ.P. 12(a)(1)(A))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Wrongful Discharge From Employment Act (WDFEA, MCA \u00a7 39-2-904): after the probationary period (default 12 months), discharge requires good cause (Montana is not a pure at-will state post-probation)",
+      "Public policy exception (discharge for refusal to violate public policy or reporting a violation under the WDFEA)",
+      "Violation of the employer's own written personnel policy (MCA \u00a7 39-2-904(1)(c))",
+      "Statutory anti-discrimination and anti-retaliation protections (written fixed-term contracts are exempt from the WDFEA under MCA \u00a7 39-2-912)"
+    ],
+    "autoRenewalLawSummary": "No general state consumer automatic-renewal or click-to-cancel statute; deceptive recurring billing is addressed under the Montana Consumer Protection Act (MCA \u00a7 30-14-103) and federal ROSCA, with sector-specific rules (e.g., 60-day advance written notice for utility/energy supply renewals under ARM 38.5.6004). Fixed-term employment contracts may include auto-renewal clauses under MCA \u00a7 39-2-912(2).",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "General restraints are void under MCA \u00a7 28-2-703 unless partial, reasonable in scope and duration, supported by consideration, and backed by a legitimate business interest (unenforceable if terminated without cause; no judicial blue-penciling). Under MCA \u00a7 28-2-724 (expanded effective January 1, 2026), post-employment non-competes and patient non-solicitation restrictions are banned for physicians, APRNs, RNs, PAs, and behavioral health providers, except for bona fide practice sales and prorated repayment clawbacks.",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "Two-prong statutory test plus Independent Contractor Exemption Certificate (ICEC) framework under MCA \u00a7 39-71-417: worker must be (1) free from control or direction in contract and in fact, and (2) engaged in an independently established trade, occupation, profession, or business. Holding an approved ICEC establishes a conclusive presumption of independent contractor status for covered occupations, while lack of a required ICEC can result in employee classification."
+  },
+  "courtSystem": {
+    "highestCourt": "Montana Supreme Court",
+    "intermediateAppellate": "None (appeals from District Courts and specialized courts go directly to the Montana Supreme Court)",
+    "smallClaimsCitation": "MCA \u00a7 25-35-502",
+    "smallClaimsLimit": "$7,000",
+    "trialCourt": "District Courts (general jurisdiction across 56 counties); Justice, City, and Municipal Courts (limited jurisdiction); specialized Water Court and Workers' Compensation Court"
+  },
+  "federalCircuit": "9th Circuit",
+  "id": "state-mt",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "legmt.gov",
+    "courts.mt.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Montana Legislature & Montana Code Annotated",
+      "url": "https://legmt.gov/"
+    },
+    {
+      "label": "Montana Judicial Branch (Courts)",
+      "url": "https://courts.mt.gov/"
+    },
+    {
+      "label": "State Bar of Montana",
+      "url": "https://www.montanabar.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Montana Consumer Data Privacy Act (MTCDPA, MCA \u00a7 30-14-2801 et seq.), effective October 1, 2024, with major amendments effective October 1, 2025 (SB 297: lowered applicability thresholds to 25,000 consumers or 15,000 with >25% gross revenue from data sales, added minor duty-of-care rules, and eliminated the cure period)",
+    "recordingConsent": "all_party",
+    "recordingConsentSummary": "Effectively an all-party knowledge/consent state under MCA \u00a7 45-8-213(1)(c) (Privacy in Communications): recording a conversation with a hidden electronic or mechanical device without the knowledge of all parties is a misdemeanor, unless a warning is given (once warned, any party may record) or an exception applies (such as public officials in official duties or public meetings).",
+    "udapStatute": "Montana Consumer Protection Act (MCA \u00a7 30-14-103)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "3-day written notice to pay rent or quit prior to filing an eviction action (MCA \u00a7 70-24-422(2))",
+    "habitabilitySummary": "Landlords must maintain fit, habitable premises and essential facilities (MCA \u00a7 70-24-303). After written notice of a material breach affecting health and safety and 14 days without cure, tenants may terminate the rental agreement or use repair-and-deduct up to one month's rent (MCA \u00a7 70-24-406).",
+    "securityDepositCap": "No statutory cap (governed by lease agreement; upfront cleaning or damage fees, even if labeled non-refundable, are treated as part of the security deposit under MCA Title 70, Ch. 25)",
+    "securityDepositReturnDays": "10 days if no deductions for damages, cleaning, unpaid rent, or utilities; 30 days with a written itemized list of deductions (MCA \u00a7 70-25-202)"
+  },
+  "stateCode": "MT",
+  "stateName": "Montana",
+  "statutesOfLimitations": {
+    "citations": [
+      "MCA \u00a7 27-2-202(1)-(3)",
+      "MCA \u00a7 27-2-203",
+      "MCA \u00a7 27-2-204",
+      "MCA \u00a7 27-2-207",
+      "MCA \u00a7 39-3-207"
+    ],
+    "employmentWage": "180 days from wage default or delay to file a wage complaint; recovery lookback period is generally 2 years prior to filing (3 years for repeat violations)",
+    "fraud": "2 years (accruing upon discovery of the facts constituting the fraud or mistake)",
+    "oralContract": "5 years (contract, account, or promise not founded on a written instrument; 3 years for other unwritten obligations)",
+    "personalInjury": "3 years (general negligence and personal injury); 2 years for intentional torts such as assault, battery, libel, slander, and false imprisonment",
+    "propertyDamage": "2 years (injury to real or personal property, trespass, waste, or conversion)",
+    "writtenContract": "6 years (reduced from 8 years effective October 1, 2025 under SB 143 for actions filed on or after that date)"
+  }
+}

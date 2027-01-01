@@ -1,18 +1,15 @@
 #!/usr/bin/env node
 /**
- * Cross-platform runner for evaluating a local <1B WebLLM-equivalent model
- * (default: qwen3:0.6b, 751M params — matches WebLLM Qwen3-0.6B-q4f16_1-MLC)
- * on the standard 50-case clinical triage suite via local Ollama server + TriageKit's
- * production `webllmProvider` compact JSON-envelope harness.
+ * Cross-platform runner for evaluating DocketKit's WebLLM compact JSON-envelope
+ * harness locally via Ollama (`qwen3.5:4b` default — matches WebLLM's Qwen3.5-4B preset).
  *
  * Environment variables:
  *   OLLAMA_BASE_URL          http://127.0.0.1:11434 (default)
- *   WEBLLM_OLLAMA_MODEL      qwen3:0.6b (default)
- *   WEBLLM_OLLAMA_THINK      0 (default, fast JSON instruction mode) | 1 (Qwen3 thinking enabled)
- *   WEBLLM_EVAL_MODE         compare (default) | harness | raw
+ *   WEBLLM_OLLAMA_MODEL      qwen3.5:4b (default)
+ *   WEBLLM_OLLAMA_THINK      0 (default, fast JSON schema mode) | 1
  *   WEBLLM_EVAL_DIFFICULTY   all (default) | easy | medium | hard
- *   WEBLLM_EVAL_CASES        Optional comma-separated case IDs (e.g., E01,M03,H14)
- *   WEBLLM_EVAL_REPORT_PATH  Optional path to save .md + .json evaluation report
+ *   WEBLLM_EVAL_CASES        Optional comma-separated IDs (e.g., E02,E04,H01,H03,H10,H11,H14)
+ *   WEBLLM_EVAL_REPORT_PATH  Optional path to save .md + .json report
  */
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';

@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Local Wisconsin circuit court rules, county e-filing procedures, and municipal ordinances can impose additional filing requirements or distinct small-claims and eviction practices.",
+    "Statutes of limitations are subject to tolling, discovery rules, and strict notice-of-claim prerequisites for actions against governmental entities and public employees (e.g., 120-day notice under Wis. Stat. \u00a7 893.80).",
+    "Effective January 1, 2027, 2025 Wisconsin Act 105 raises the general small claims cap to $15,000 and the Wisconsin Consumer Act coverage ceiling (Wis. Stat. \u00a7 421.202(6)) to $50,000; always verify current codified statutory and administrative text on docs.legis.wisconsin.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "none",
+    "antiSlappSummary": "Wisconsin has no general anti-SLAPP statute; legislative proposals (including UPEPA-based bills in the 2025\u20132026 session) were not enacted, so defendants rely on ordinary motions to dismiss under Wis. Stat. \u00a7 802.06 or frivolous-pleading sanctions under \u00a7 802.05.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence with a 51% bar rule under Wis. Stat. \u00a7 895.045(1): a plaintiff may recover if their causal negligence is not greater than (50% or less compared to) each individual defendant's negligence, with damages reduced proportionally; a defendant found 51% or more negligent is jointly and severally liable.",
+    "proceduralCode": "Wisconsin Rules of Civil Procedure (Wis. Stat. chs. 801\u2013847)",
+    "standardAnswerDeadline": "20 days after service (Wis. Stat. \u00a7 802.06(1)(a)); extended to 45 days for tort actions, insurance company defendants, or the State of Wisconsin and state officers/employees"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception for discharges violating a fundamental, well-defined constitutional, statutory, or administrative mandate (Brockmeyer v. Dun & Bradstreet, Inc.)",
+      "Implied contract modifications arising from definite employer promises or employee handbooks lacking conspicuous at-will disclaimers (Ferraro v. Koelsch)",
+      "Statutory protections including the Wisconsin Fair Employment Act (Wis. Stat. \u00a7\u00a7 111.31\u2013111.395) and protected leave or anti-retaliation statutes"
+    ],
+    "autoRenewalLawSummary": "Under Wis. Stat. \u00a7 134.49, automatic renewal clauses in covered business-to-business service and equipment-lease contracts are void unless the seller provides prescribed written disclosures with separate customer signature/initials and, for contracts with an initial term exceeding one year that renew for more than one year, timely written advance reminder notice.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Under Wis. Stat. \u00a7 103.465, restrictive covenants (including forfeiture-for-competition clauses) are enforceable only if reasonably necessary to protect the employer and reasonable in time, geography, and scope; Wisconsin rejects blue-penciling, so any overbroad provision voids the entire covenant.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Wisconsin has no universal ABC test: wage-and-hour and Wisconsin Fair Employment Act claims apply a hybrid common-law right-to-control and economic-realities test, while unemployment insurance uses a statutory two-part control plus 6-of-9 economic-independence test (Wis. Stat. \u00a7 108.02(12)(bm)) and workers' compensation requires meeting all 9 statutory criteria (Wis. Stat. \u00a7 102.07(8))."
+  },
+  "courtSystem": {
+    "highestCourt": "Wisconsin Supreme Court",
+    "intermediateAppellate": "Wisconsin Court of Appeals (4 districts)",
+    "smallClaimsCitation": "Wis. Stat. \u00a7 799.01(1)",
+    "smallClaimsLimit": "$10,000 for money judgments and replevin filed through Dec. 31, 2026, increasing to $15,000 effective Jan. 1, 2027 (2025 Wis. Act 105); $5,000 cap for tort and personal injury claims; no dollar cap for eviction actions",
+    "trialCourt": "Circuit Courts (72 counties organized into judicial circuits; Municipal Courts handle local ordinance violations)"
+  },
+  "federalCircuit": "7th Circuit",
+  "id": "state-wi",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "docs.legis.wisconsin.gov",
+    "wicourts.gov",
+    "wilawlibrary.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Wisconsin Statutes & Annotations (Wisconsin Legislature)",
+      "url": "https://docs.legis.wisconsin.gov/statutes"
+    },
+    {
+      "label": "Wisconsin Court System (Official Portal & Self-Help Center)",
+      "url": "https://www.wicourts.gov/"
+    },
+    {
+      "label": "State Bar of Wisconsin (Public Legal Resources & Lawyer Referral)",
+      "url": "https://www.wisbar.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific laws, statutory privacy torts under Wis. Stat. \u00a7 995.50, and 45-day data breach notice requirements under Wis. Stat. \u00a7 134.98 apply)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "Under Wis. Stat. \u00a7 968.31(2)(c), recording an in-person, telephone, or electronic communication is lawful with the consent of at least one party to the conversation, unless done to commit a crime, tort, or other injurious act; unlawful interception is a Class H felony with civil damages under \u00a7 968.31(2m).",
+    "udapStatute": "Wisconsin Deceptive Trade Practices Act (Wis. Stat. \u00a7 100.18) and Unfair Trade Practices / Methods of Competition (Wis. Stat. \u00a7 100.20)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "5-day pay-or-vacate notice with right to cure for tenancies of 1 year or less or month-to-month tenancies; 30-day notice for leases exceeding 1 year (Wis. Stat. \u00a7 704.17)",
+    "habitabilitySummary": "Under Wis. Stat. \u00a7 704.07, landlords must keep structural elements, plumbing, electrical, heating, and common areas in reasonable, tenantable repair; substantial failure to repair after notice can support rent abatement or constructive eviction remedies.",
+    "securityDepositCap": "No statutory dollar cap (Wis. Admin. Code \u00a7 ATCP 134.06)",
+    "securityDepositReturnDays": "21 days after tenant surrender of premises or lease termination (Wis. Admin. Code \u00a7 ATCP 134.06(2)); wrongful withholding allows double damages plus attorney's fees under Wis. Stat. \u00a7 100.20(5)"
+  },
+  "stateCode": "WI",
+  "stateName": "Wisconsin",
+  "statutesOfLimitations": {
+    "citations": [
+      "Wis. Stat. \u00a7 893.43",
+      "Wis. Stat. \u00a7 893.54",
+      "Wis. Stat. \u00a7 893.52",
+      "Wis. Stat. \u00a7 893.93",
+      "Wis. Stat. \u00a7 893.44"
+    ],
+    "employmentWage": "2 years to recover unpaid wages, salary, overtime, or personal service compensation (Wis. Stat. \u00a7 893.44(1))",
+    "fraud": "6 years from discovery of the facts constituting the fraud (Wis. Stat. \u00a7 893.93(1m)(b))",
+    "oralContract": "6 years from breach (same 6-year period applies to express and implied contracts under Wis. Stat. \u00a7 893.43)",
+    "personalInjury": "3 years from accrual (Wis. Stat. \u00a7 893.54(1m); 2 years for wrongful death arising from a motor vehicle accident under \u00a7 893.54(2m))",
+    "propertyDamage": "6 years for general real/personal property damage (Wis. Stat. \u00a7 893.52(1)); 3 years for property damage arising from a motor vehicle accident (\u00a7 893.52(2))",
+    "writtenContract": "6 years from breach (Wis. Stat. \u00a7 893.43; 4 years for UCC sale-of-goods contracts under \u00a7 402.725)"
+  }
+}

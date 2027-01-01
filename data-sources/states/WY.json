@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "Local District, Circuit, and Chancery Court rules and standing orders vary by county and judicial district; always confirm local filing, CTEF e-filing, and motion-practice requirements.",
+    "Statutes of limitations may be modified by the discovery rule, statutory tolling (such as minority or legal disability), shorter governmental claims notice deadlines, or specific statutory carve-outs.",
+    "Confirm current codified statutory text and any post-2026 legislative enactments (especially regarding non-competes, consumer privacy, and anti-SLAPP proposals) directly on wyoleg.gov before taking legal action."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "none",
+    "antiSlappSummary": "Wyoming has no anti-SLAPP statute. Recent legislative proposals (2025 HB 223 and 2026 HB 103) failed to pass, leaving defendants to rely on standard W.R.C.P. motions to dismiss or for summary judgment while the Joint Judiciary Committee studies UPEPA-style frameworks.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative fault with a 51% bar: a claimant may recover proportionally reduced damages if their fault is not greater than 50% of total fault, and is barred from recovery if 51% or more at fault (Wyo. Stat. \u00a7 1-1-109(b)).",
+    "proceduralCode": "Wyoming Rules of Civil Procedure (W.R.C.P.)",
+    "standardAnswerDeadline": "20 days after service within Wyoming; 30 days if served outside Wyoming or by publication (W.R.C.P. 12(a))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy tort (e.g., retaliation for filing a workers' compensation claim or refusing to commit an illegal act)",
+      "Implied-in-fact contract (e.g., employee handbooks or assurances lacking clear, conspicuous at-will disclaimers)",
+      "Implied covenant of good faith and fair dealing (narrowly applied where a special relationship of trust or longevity exists)",
+      "Statutory protections (e.g., military-leave return protections and statutory anti-retaliation provisions)"
+    ],
+    "autoRenewalLawSummary": "No general state automatic renewal law (ARL) enacted for consumer subscriptions; recurring-billing practices are governed primarily by the Wyoming Consumer Protection Act (Wyo. Stat. \u00a7 40-12-105), industry-specific rules (e.g., insurance policy renewals under Wyo. Stat. \u00a7 26-35-204), and federal ROSCA/FTC rules.",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Under Wyo. Stat. \u00a7 1-23-108 (effective July 1, 2025, prospective only), covenants not to compete restricting any person's right to receive compensation for skilled or unskilled labor\u2014including all physician non-competes\u2014are void. Statutory exceptions apply to business sales, trade-secret protection (Wyo. Stat. \u00a7 6-3-501(a)(xi)), executive and management personnel plus supporting professional staff, and tiered relocation/training repayment (up to 100% <2 yrs, 66% 2-3 yrs, 33% 3-4 yrs); pre-July 2025 agreements remain under common-law reasonableness.",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "For unemployment insurance (Wyo. Stat. \u00a7 27-3-104(b)) and workers' compensation (Wyo. Stat. \u00a7 27-14-102(a)(xxiii)), Wyoming applies a three-part statutory test requiring (1) freedom from control in contract and fact, (2) customary representation to the public as self-employed, and (3) the right to substitute another worker; general wage and tort matters also implicate common-law control and federal FLSA economic-realities standards."
+  },
+  "courtSystem": {
+    "highestCourt": "Wyoming Supreme Court",
+    "intermediateAppellate": "None (District Courts hear appeals from Circuit/Municipal Courts and agencies; appeals from District and Chancery Courts go directly to the Wyoming Supreme Court)",
+    "smallClaimsCitation": "Wyo. Stat. \u00a7\u00a7 1-21-201 to 1-21-205",
+    "smallClaimsLimit": "$6,000",
+    "trialCourt": "District Courts (general jurisdiction: civil > $50,000, felony, family, probate), Circuit Courts (limited jurisdiction: civil up to $50,000, misdemeanors, small claims), Chancery Court (complex business/commercial disputes), and Municipal Courts (ordinance violations)"
+  },
+  "federalCircuit": "10th Circuit",
+  "id": "state-wy",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "wyoleg.gov",
+    "wyocourts.gov",
+    "equaljustice.wy.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Wyoming Legislature \u2014 State Statutes & Constitution",
+      "url": "https://wyoleg.gov/state-statutes"
+    },
+    {
+      "label": "Wyoming Judicial Branch (State Courts)",
+      "url": "https://www.wyocourts.gov/"
+    },
+    {
+      "label": "Wyoming State Bar (Lawyer Directory & Legal Aid Resources)",
+      "url": "https://www.wyomingbar.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted for commercial entities (sector-specific laws such as the Genetic Data Privacy Act, breach-notification laws, and the 2026 Data Privacy in Government Entities Act for public bodies apply)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent: a party to an oral, wire, or electronic communication\u2014or a person with prior consent from one party\u2014may lawfully intercept or record it, unless done for the purpose of committing a criminal or tortious act (Wyo. Stat. \u00a7 7-3-702(b)(iv)).",
+    "udapStatute": "Wyoming Consumer Protection Act (Wyo. Stat. \u00a7\u00a7 40-12-101 to 40-12-114; deceptive practices at \u00a7 40-12-105)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "At least 3 days' written notice to quit/vacate before filing a Forcible Entry and Detainer action in circuit court (Wyo. Stat. \u00a7 1-21-1003)",
+    "habitabilitySummary": "Landlords must maintain residential units in a safe, sanitary condition fit for human habitation with working electrical, heating, plumbing, and hot/cold running water unless modified by signed written agreement (Wyo. Stat. \u00a7 1-21-1202). Tenants must be current on rent and give formal written notice before pursuing statutory remedies; unilateral rent withholding or repair-and-deduct is not authorized (Wyo. Stat. \u00a7\u00a7 1-21-1203, 1-21-1206).",
+    "securityDepositCap": "No statutory cap",
+    "securityDepositReturnDays": "30 days after termination/surrender (or 15 days after receiving tenant's forwarding address, whichever is later), extended by an additional 30 days (up to 60 days total) if there is actual property damage beyond normal wear and tear (Wyo. Stat. \u00a7 1-21-1208)"
+  },
+  "stateCode": "WY",
+  "stateName": "Wyoming",
+  "statutesOfLimitations": {
+    "citations": [
+      "Wyo. Stat. \u00a7 1-3-105",
+      "Wyo. Stat. \u00a7 1-3-106",
+      "Wyo. Stat. \u00a7 1-3-107",
+      "Wyo. Stat. \u00a7 27-4-104",
+      "Wyo. Stat. \u00a7 27-4-502"
+    ],
+    "employmentWage": "8 years for statutory liability or oral contracts / 10 years for written contracts in court (Wyo. Stat. \u00a7 1-3-105(a)(i)-(ii)); administrative claims via Wyoming Dept. of Workforce Services are capped at 2 months' wages per claim under Wyo. Stat. \u00a7 27-4-502(a)",
+    "fraud": "4 years, accruing upon discovery of the fraud (Wyo. Stat. \u00a7 1-3-105(a)(iv)(D))",
+    "oralContract": "8 years for express or implied contracts not in writing (Wyo. Stat. \u00a7 1-3-105(a)(ii)(A))",
+    "personalInjury": "4 years generally (Wyo. Stat. \u00a7 1-3-105(a)(iv)(C)); 2 years for medical/professional malpractice and wrongful death (Wyo. Stat. \u00a7 1-3-107); 1 year for certain intentional torts such as assault or battery",
+    "propertyDamage": "4 years for trespass on real property or injury/taking of personal property (Wyo. Stat. \u00a7 1-3-105(a)(iv)(A)-(B))",
+    "writtenContract": "10 years from breach (Wyo. Stat. \u00a7 1-3-105(a)(i))"
+  }
+}

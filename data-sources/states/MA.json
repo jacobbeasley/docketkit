@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Trial Court departments (Superior, District, Boston Municipal, Housing, Land, Probate and Family, and Juvenile) maintain distinct standing orders, jurisdictional limits, and procedural rules.",
+    "Statutory limitations periods are subject to discovery-rule accrual, minority or incapacity tolling, fraudulent concealment (M.G.L. c. 260, \u00a7 12), and strict public-employer presentment deadlines (e.g., 2 years under M.G.L. c. 258, \u00a7 4).",
+    "Verify the current codified text of the Massachusetts General Laws, state regulations (940 CMR / 105 CMR), and pending legislative enactments before relying on any statutory deadline or compliance rule."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "moderate",
+    "antiSlappSummary": "M.G.L. c. 231, \u00a7 59H authorizes a special motion to dismiss, discovery stay, de novo appellate review, and mandatory attorney's fees for claims based solely on petitioning activity unless the petitioning lacked any reasonable factual support or arguable legal basis and caused actual injury; under Bristol Asphalt Co., Inc. v. Rochester Bituminous Products, Inc., 493 Mass. 539 (2024), mixed claims involving non-petitioning conduct cannot be parsed or dismissed.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence (51% bar) under M.G.L. c. 231, \u00a7 85: a plaintiff may recover proportionally reduced damages if their negligence is 50% or less (not greater than the combined negligence of defendants), and recovery is barred at 51% or greater fault.",
+    "proceduralCode": "Massachusetts Rules of Civil Procedure (Mass. R. Civ. P.)",
+    "standardAnswerDeadline": "20 days after service (Mass. R. Civ. P. 12(a)(1); 10 days after notice if a Rule 12 motion is denied or postponed)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception (narrowly construed for refusing illegal acts, performing legal duties, or exercising specific statutory rights)",
+      "Implied contract created by employee handbooks, offer letters, or mandatory progressive discipline policies",
+      "Implied covenant of good faith and fair dealing (narrowly applied to bad-faith terminations intended to deprive earned compensation or commissions)",
+      "Statutory anti-discrimination and whistleblower protections (e.g., M.G.L. c. 151B; M.G.L. c. 149, \u00a7 185)"
+    ],
+    "autoRenewalLawSummary": "No standalone general auto-renewal statute, but Massachusetts Attorney General regulations under M.G.L. c. 93A (940 CMR 38.00, effective September 2, 2025) require upfront total-price and auto-renewal disclosures, exact free-trial cancellation dates, written renewal reminders (5\u201330 days prior for terms over 31 days), and click-to-cancel parity.",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Heavily restricted under M.G.L. c. 149, \u00a7 24L: unenforceable against non-exempt hourly workers, students, minors, and employees laid off or terminated without cause; requires 10 business days' advance notice, right-to-counsel advisement, signature by the actual direct employer (Anaplan Parent, LP v. Brennan, 2026), garden leave (at least 50% base salary) or mutually agreed consideration, and a 1-year cap (2 years only for fiduciary breach or property theft).",
+    "workerClassificationStandard": "abc_test",
+    "workerClassificationSummary": "Strict 3-prong ABC test under M.G.L. c. 149, \u00a7 148B: workers are presumed employees unless the hiring entity proves freedom from control (A), work outside its usual course of business (B), and an independently established trade or business (C); misclassification carries Wage Act treble damages."
+  },
+  "courtSystem": {
+    "highestCourt": "Massachusetts Supreme Judicial Court",
+    "intermediateAppellate": "Massachusetts Appeals Court",
+    "smallClaimsCitation": "M.G.L. c. 218, \u00a7 21",
+    "smallClaimsLimit": "$7,000 ($15,000 for municipal actions; no cap for motor vehicle property damage)",
+    "trialCourt": "Trial Court of the Commonwealth (Superior, District, Boston Municipal, Housing, Land, Probate and Family, and Juvenile Court departments)"
+  },
+  "federalCircuit": "1st Circuit",
+  "id": "state-ma",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "malegislature.gov",
+    "mass.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Massachusetts General Laws (General Court)",
+      "url": "https://malegislature.gov/Laws/GeneralLaws"
+    },
+    {
+      "label": "Massachusetts Court System",
+      "url": "https://www.mass.gov/orgs/massachusetts-court-system"
+    },
+    {
+      "label": "Massachusetts Legal Help",
+      "url": "https://www.masslegalhelp.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (comprehensive data privacy legislation, S.2619/H.5479, remained in conference committee in 2026; data breach notice and security rules under M.G.L. c. 93H and 201 CMR 17.00 apply)",
+    "recordingConsent": "all_party",
+    "recordingConsentSummary": "Strict all-party consent under the Massachusetts Wiretap Act (M.G.L. c. 272, \u00a7 99), which criminalizes willful secret interception of wire or oral communications; First Amendment precedent (Project Veritas v. Rollins; Martin v. Gross) bars enforcement against recording police officers performing official duties in public.",
+    "udapStatute": "Massachusetts Consumer Protection Act (M.G.L. c. 93A)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "14-day written Notice to Quit (M.G.L. c. 186, \u00a7\u00a7 11\u201312) with the mandatory state Notice to Quit Accompanying Form (M.G.L. c. 186, \u00a7 31); tenants-at-will without a prior 14-day notice in the past 12 months may cure within 10 days, and leaseholders have statutory cure rights.",
+    "habitabilitySummary": "Non-waivable implied warranty of habitability (Boston Housing Authority v. Hemingway) tied to the State Sanitary Code (105 CMR 410.000; M.G.L. c. 111, \u00a7 127A), supporting rent withholding/counterclaims (M.G.L. c. 239, \u00a7 8A), repair-and-deduct (M.G.L. c. 111, \u00a7 127L), and board of health enforcement.",
+    "securityDepositCap": "1 month's rent (M.G.L. c. 186, \u00a7 15B; must be held in a separate Massachusetts interest-bearing escrow account with a 30-day bank receipt)",
+    "securityDepositReturnDays": "30 days after tenancy termination (with sworn itemization under pains and penalties of perjury and invoices/receipts for any deductions; violations carry treble damages)"
+  },
+  "stateCode": "MA",
+  "stateName": "Massachusetts",
+  "statutesOfLimitations": {
+    "citations": [
+      "M.G.L. c. 260, \u00a7 2",
+      "M.G.L. c. 260, \u00a7 2A",
+      "M.G.L. c. 260, \u00a7 5A",
+      "M.G.L. c. 260, \u00a7 12",
+      "M.G.L. c. 149, \u00a7 150"
+    ],
+    "employmentWage": "3 years under the Massachusetts Wage Act (AG complaint prerequisite); 6 years if pursued as common-law breach of contract (without statutory treble damages)",
+    "fraud": "3 years as tort of deceit (4 years under M.G.L. c. 93A; tolled during fraudulent concealment under M.G.L. c. 260, \u00a7 12)",
+    "oralContract": "6 years from breach (same as written contracts under M.G.L. c. 260, \u00a7 2)",
+    "personalInjury": "3 years from accrual (discovery rule may apply; 2-year written presentment requirement for public employer tort claims under M.G.L. c. 258, \u00a7 4)",
+    "propertyDamage": "3 years from accrual",
+    "writtenContract": "6 years from breach (4 years for UCC sale of goods under M.G.L. c. 106, \u00a7 2-725; 20 years for certain contracts under seal)"
+  }
+}

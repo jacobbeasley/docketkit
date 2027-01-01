@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "Local Kansas district court rules, standing administrative orders, and municipal court procedures vary by county and venue; verify local filing, service, and e-filing requirements before acting.",
+    "Statutes of limitations and statutory deadlines are subject to tolling exceptions (such as fraudulent concealment), governmental notice-of-claim requirements, and Kansas's 10-year outer statute of repose (K.S.A. 60-513(b)).",
+    "This profile is a general public-domain reference and not legal advice; verify current codified text in the Kansas Statutes Annotated (ksrevisor.gov) and recent session laws before relying on any rule or deadline."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Kansas Public Speech Protection Act (K.S.A. 60-5320) protects free speech on public issues, petitioning, and association; provides an automatic stay of discovery and hearings, two-step prima facie burden-shifting, mandatory attorney's fees and costs on dismissal, de novo appellate review, and immediate interlocutory appeal.",
+    "comparativeFaultRule": "modified_50",
+    "comparativeFaultSummary": "Modified comparative fault with a 50% bar under K.S.A. 60-258a: a claimant may recover only if their causal negligence is less than (<50%) the combined causal negligence of the party or parties against whom recovery is sought (including designated non-parties), with damages reduced proportionally.",
+    "proceduralCode": "Kansas Code of Civil Procedure (K.S.A. Chapter 60); Code of Civil Procedure for Limited Actions (K.S.A. Chapter 61)",
+    "standardAnswerDeadline": "21 days after service of summons and petition (K.S.A. 60-212); 14 days after notice of court action denying a preliminary motion; at least 41 days from first publication when served by publication"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy / retaliatory discharge (e.g., workers' compensation retaliation under Murphy v. City of Topeka; wage-claim retaliation)",
+      "Whistleblowing (common-law protection for good-faith reports of legal or public health/safety infractions under Palmer v. Brown; statutory public-employee protections under the Kansas Whistleblower Act)",
+      "Implied-in-fact contract (handbooks, policy manuals, or oral assurances under Morriss v. Coleman Co.; Kansas does not recognize an implied covenant of good faith and fair dealing in at-will employment)",
+      "Statutory anti-discrimination protections (Kansas Act Against Discrimination for employers with 4+ employees)"
+    ],
+    "autoRenewalLawSummary": "No general statewide automatic renewal (ARL) statute; clear, unambiguous commercial and consumer evergreen clauses are generally enforced under standard contract principles, with targeted rules in niche sectors such as fitness/health club contracts.",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "No statutory ban or wage threshold; traditional employee non-competes remain governed by common-law reasonableness (Weber v. Tillman: legitimate business interest, no undue burden, public welfare, reasonable scope/duration). Under SB 241 amending K.S.A. 50-163 (effective July 1, 2025), written employee/customer non-solicitation covenants are conclusively presumed enforceable up to 2 years for employees (4 years for owners/sellers) if limited to material-contact customers, and courts must reform overbroad covenants.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Common-law right-to-control test (evaluated using the IRS 20-factor totality framework) governs generally; for unemployment insurance (K.S.A. 44-703(i)(3)(D)), services are employment unless the worker is free from control/direction and the service is outside the usual course or all places of business. Intentional misclassification carries civil and criminal penalties under K.S.A. 44-766."
+  },
+  "courtSystem": {
+    "highestCourt": "Kansas Supreme Court",
+    "intermediateAppellate": "Kansas Court of Appeals",
+    "smallClaimsCitation": "K.S.A. 61-2703",
+    "smallClaimsLimit": "$10,000 (exclusive of interest, court costs, and certain statutory damages; increased from $4,000 effective July 1, 2024)",
+    "trialCourt": "Kansas District Courts (general jurisdiction trial courts, including a Small Claims division); Municipal Courts for city ordinance violations"
+  },
+  "federalCircuit": "10th Circuit",
+  "id": "state-ks",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "kslegislature.gov",
+    "ksrevisor.gov",
+    "kscourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Kansas Office of Revisor of Statutes (Official K.S.A.)",
+      "url": "https://ksrevisor.gov/statutes/"
+    },
+    {
+      "label": "Kansas Judicial Branch (State Courts)",
+      "url": "https://www.kscourts.gov"
+    },
+    {
+      "label": "Kansas Legal Services (Legal Aid & Self-Help Forms)",
+      "url": "https://www.kansaslegalservices.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific / breach notice laws apply, including Data Breach Notification Law K.S.A. 50-7a01 et seq. and Kansas No-Call Act K.S.A. 50-670)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under K.S.A. 21-6101(a)(1) (Breach of Privacy): intercepting or recording a telephone, electronic, or private in-person conversation is lawful if at least one participant consents, provided no illegal surreptitious listening device is used to capture otherwise inaudible communications.",
+    "udapStatute": "Kansas Consumer Protection Act (KCPA), K.S.A. 50-623 et seq. (prohibits deceptive and unconscionable acts or practices; includes Attorney General enforcement and a private right of action)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "3-day written notice to pay or quit (three consecutive 24-hour periods from delivery or conspicuous posting) before terminating the rental agreement under K.S.A. 58-2564(b); a separate forcible detainer notice under K.S.A. 61-3803 is required before filing an eviction lawsuit.",
+    "habitabilitySummary": "Non-waivable statutory landlord duties under K.S.A. 58-2553 to comply with housing/building codes affecting health and safety, maintain common areas and essential electrical/plumbing/HVAC/elevator systems, arrange waste removal, and supply running water, hot water, and heat.",
+    "securityDepositCap": "1 month's rent for unfurnished units; 1.5 months' rent for furnished units; plus up to 0.5 month's rent additional pet deposit (K.S.A. 58-2550)",
+    "securityDepositReturnDays": "14 days after determining deductions, and no later than 30 days after termination of tenancy, delivery of possession, and tenant demand (K.S.A. 58-2550); bad-faith withholding permits recovery of the balance plus 1.5x the wrongfully withheld amount"
+  },
+  "stateCode": "KS",
+  "stateName": "Kansas",
+  "statutesOfLimitations": {
+    "citations": [
+      "K.S.A. 60-511",
+      "K.S.A. 60-512",
+      "K.S.A. 60-513",
+      "K.S.A. 60-514",
+      "K.S.A. 84-2-725"
+    ],
+    "employmentWage": "3 years for oral/implied wage agreements or statutory liabilities under the Kansas Wage Payment Act (K.S.A. 60-512(1)-(2)), 5 years for written wage contracts (K.S.A. 60-511(1)), and 1 year for statutory penalties (K.S.A. 60-514(c)); federal FLSA claims are 2 years (3 years if willful)",
+    "fraud": "2 years from discovery of the fraud (K.S.A. 60-513(a)(3)); 10-year outer statute of repose may apply",
+    "oralContract": "3 years from breach for contracts not in writing, express or implied (K.S.A. 60-512(1))",
+    "personalInjury": "2 years from substantial injury or when reasonably ascertainable, subject to a 10-year statute of repose (K.S.A. 60-513(a)(4)-(5), (b))",
+    "propertyDamage": "2 years for trespass or taking/injuring real or personal property when reasonably ascertainable, subject to a 10-year repose (K.S.A. 60-513(a)(1)-(2), (b))",
+    "writtenContract": "5 years from breach (K.S.A. 60-511(1)); 4 years for UCC sale of goods (K.S.A. 84-2-725)"
+  }
+}

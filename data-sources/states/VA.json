@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "General District Court civil jurisdiction rose to $50,000 on July 1, 2025, while the informal Small Claims Division remains capped at $5,000 (Va. Code \u00a7 16.1-122.1) with attorneys generally barred unless removed.",
+    "Statutory deadlines, tolling rules (e.g., Va. Code \u00a7 8.01-229 for disability, infancy, or nonsuits), and VRLTA exemptions (such as certain single-family/small-landlord exclusions under \u00a7 55.1-1201) depend on case-specific facts and local court rules.",
+    "Major 2025-2026 enactments (FLSA non-exempt/healthcare/severance non-compete limits, 14-day nonpayment notice, and auto-renewal cancellation symmetry) apply prospectively based on effective or contract dates; verify current codified text at law.lis.virginia.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "moderate",
+    "antiSlappSummary": "Va. Code \u00a7 8.01-223.2 (amended effective July 1, 2025) grants substantive tort immunity and discretionary attorney's fees/costs for protected statements on matters of public concern, at local government proceedings, at Title IX hearings, or covered by \u00a7 40.1-27.3 (excluding knowing/reckless falsity); raised via plea in bar or defense without an automatic discovery stay or special motion to strike.",
+    "comparativeFaultRule": "contributory",
+    "comparativeFaultSummary": "Pure contributory negligence: common-law bar (received via Va. Code \u00a7 1-200) completely bars recovery if plaintiff's negligence proximately contributed to injury, pleaded as an affirmative defense under Va. Sup. Ct. R. 3:8(c) (narrow statutory comparative-fault exception for common-carrier/railroad employees under Va. Code \u00a7 8.01-58).",
+    "proceduralCode": "Code of Virginia Title 8.01 & Rules of Supreme Court of Virginia (Part 3)",
+    "standardAnswerDeadline": "21 days after service (Va. Sup. Ct. R. 3:8(a); 60 days if service waived under Va. Code \u00a7 8.01-286.1)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Narrow public-policy wrongful discharge (Bowman v. State Bank of Keysville)",
+      "Statutory whistleblower retaliation protection (Va. Code \u00a7 40.1-27.3)",
+      "Anti-discrimination and retaliation under Virginia Human Rights Act (Va. Code \u00a7 2.2-3900 et seq.)",
+      "Workers' compensation retaliation (Va. Code \u00a7 65.2-308) or express definite-term contract"
+    ],
+    "autoRenewalLawSummary": "Va. Code \u00a7\u00a7 59.1-207.45 to 59.1-207.49 require clear, conspicuous disclosure of automatic renewal/continuous service terms, affirmative consent, and post-purchase acknowledgment. Effective July 1, 2026 (HB 1022/SB 493), sellers must provide a simple cancellation method at least as easy as enrollment (without forced live/virtual agent interaction unless sold that way), enforceable via the VCPA.",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Va. Code \u00a7 40.1-28.7:8 bans non-competes for 'low-wage employees' (<$1,507.01/week or ~$78,364.52/year in 2026) and all FLSA non-exempt workers (effective July 1, 2025). Effective July 1, 2026, non-competes are also banned for covered healthcare workers (SB 128/HB 627) and unenforceable upon discharge without cause absent disclosed severance/monetary payment (SB 170).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Va. Code \u00a7 40.1-28.7:7 establishes a rebuttable presumption of employee status for remunerated services; employers bear the burden of proving independent-contractor status under IRS common-law guidelines (26 C.F.R. \u00a7 31.3121(d)-1 / 20-factor behavioral, financial, and relationship control test)."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Virginia",
+    "intermediateAppellate": "Court of Appeals of Virginia",
+    "smallClaimsCitation": "Va. Code \u00a7 16.1-122.1",
+    "smallClaimsLimit": "$5,000",
+    "trialCourt": "Circuit Court (general jurisdiction) & General District Court / Juvenile and Domestic Relations District Court (limited jurisdiction)"
+  },
+  "federalCircuit": "4th Circuit",
+  "id": "state-va",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "law.lis.virginia.gov",
+    "vacourts.gov",
+    "vsb.org"
+  ],
+  "officialResources": [
+    {
+      "label": "Code of Virginia (Virginia Legislative Information System)",
+      "url": "https://law.lis.virginia.gov/vacode"
+    },
+    {
+      "label": "Virginia Judicial System (State Courts)",
+      "url": "https://www.vacourts.gov/"
+    },
+    {
+      "label": "Virginia State Bar",
+      "url": "https://www.vsb.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Virginia Consumer Data Protection Act (VCDPA), Va. Code \u00a7\u00a7 59.1-575 to 59.1-585 (effective Jan. 1, 2023; subsequently amended with minor/social-media protections)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under Va. Code \u00a7 19.2-62(B)(2): intercepting or recording a wire, electronic, or oral communication is lawful if a person is a party or has prior consent from at least one party (unlawful interception is a Class 6 felony with civil damages under \u00a7 19.2-69).",
+    "udapStatute": "Virginia Consumer Protection Act (VCPA), Va. Code \u00a7\u00a7 59.1-196 to 59.1-207"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "14-day written pay-or-quit notice (extended from 5 days effective July 1, 2026 under HB 15/SB 48, Va. Code \u00a7 55.1-1245(F)) before lease termination and unlawful detainer filing",
+    "habitabilitySummary": "Under VRLTA (Va. Code \u00a7 55.1-1220), landlords must comply with health/safety building codes, keep premises and common areas fit, habitable, clean, and safe, and maintain electrical, plumbing, sanitary, HVAC, and running/hot water facilities.",
+    "securityDepositCap": "Up to 2 months' periodic rent (including pet deposits) under Va. Code \u00a7 55.1-1226(A)",
+    "securityDepositReturnDays": "45 days after tenancy termination and delivery of possession (extendable by 15 days with written notice for third-party damage estimates under Va. Code \u00a7 55.1-1226(A))"
+  },
+  "stateCode": "VA",
+  "stateName": "Virginia",
+  "statutesOfLimitations": {
+    "citations": [
+      "Va. Code \u00a7 8.01-243",
+      "Va. Code \u00a7 8.01-246",
+      "Va. Code \u00a7 8.01-248",
+      "Va. Code \u00a7 8.01-249",
+      "Va. Code \u00a7 40.1-29"
+    ],
+    "employmentWage": "3 years for unpaid wage claims (Va. Code \u00a7 40.1-29 / \u00a7 8.01-246(4)); 1 year for whistleblower retaliation under \u00a7 40.1-27.3",
+    "fraud": "2 years from discovery or when due diligence reasonably should have uncovered the fraud (Va. Code \u00a7 8.01-243(A), \u00a7 8.01-249(1))",
+    "oralContract": "3 years from breach/accrual (Va. Code \u00a7 8.01-246(4))",
+    "personalInjury": "2 years from injury/accrual (Va. Code \u00a7 8.01-243(A), \u00a7 8.01-230; limited statutory exceptions)",
+    "propertyDamage": "5 years (Va. Code \u00a7 8.01-243(B))",
+    "writtenContract": "5 years (Va. Code \u00a7 8.01-246(2); 4 years for UCC sale-of-goods contracts under \u00a7 8.2-725)"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local Circuit, Magistrate, and Family Court rules and administrative orders may impose additional filing, ADR/mediation, and scheduling requirements beyond statewide SCRCP defaults.",
+    "Statutes of limitations and claim deadlines are subject to discovery rules (e.g., S.C. Code Ann. \u00a7 15-3-535), tolling provisions, and specialized statutory regimes such as governmental tort claims, medical malpractice, or UCC sales (\u00a7 36-2-725).",
+    "This summary is for general public-domain reference only and is not legal advice; always verify current codified statutory text and recent amendments on scstatehouse.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "none",
+    "antiSlappSummary": "South Carolina has no comprehensive anti-SLAPP statute (uniform public expression bills such as H.4274 and H.3305 have not been enacted); defendants rely on standard SCRCP motions and sanctions.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence (51% bar): a plaintiff may recover if their negligence is not greater than (50% or less than) defendants' combined fault, with damages reduced proportionally, and is barred at 51% or more (Nelson v. Concrete Supply Co., 303 S.C. 243, 399 S.E.2d 783 (1991); fault allocation under S.C. Code Ann. \u00a7 15-38-15).",
+    "proceduralCode": "South Carolina Rules of Civil Procedure (SCRCP)",
+    "standardAnswerDeadline": "30 days after service (Rule 12(a), SCRCP; 30 days in Magistrate Court under Magistrate Court Rule 7(b))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Narrow public policy exception where discharge violates criminal law or requires an employee to violate the law (Ludwick v. This Minute of Carolina, Inc. (1985))",
+      "Implied contract from employee handbooks unless a conspicuous, first-page, underlined all-caps, employee-signed disclaimer complies with S.C. Code Ann. \u00a7 41-1-110",
+      "Statutory anti-retaliation protections, including Workers' Compensation retaliation (S.C. Code Ann. \u00a7 41-1-80, 1-year limitations period)"
+    ],
+    "autoRenewalLawSummary": "Under S.C. Act No. 159 of 2024 (S.C. Code Ann. \u00a7\u00a7 37-6-120 and 38-78-55), automatic renewal clauses in covered consumer service contracts (renewals >1 month extending total duration >6 months) are unenforceable unless written or electronic notice stating the renewal charge and cancellation methods is sent 30 to 60 days before the cancellation deadline.",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "Governed by common law and strictly construed against employers: enforceable only if necessary to protect a legitimate business interest, reasonable in geographic and temporal scope, not unduly burdensome on earning a living, and supported by independent consideration if signed post-hire. South Carolina courts do not 'blue-pencil' overbroad terms; any overbroad restriction voids the covenant.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "No ABC test; South Carolina agencies (DEW for unemployment and the Workers' Compensation Commission) apply fact-intensive common-law right-to-control tests evaluating behavioral, financial, and relationship factors."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of South Carolina",
+    "intermediateAppellate": "South Carolina Court of Appeals",
+    "smallClaimsCitation": "S.C. Code Ann. \u00a7 22-3-10",
+    "smallClaimsLimit": "$7,500",
+    "trialCourt": "Circuit Court (Court of Common Pleas for civil; Court of General Sessions for criminal); Magistrate, Municipal, Family, and Probate Courts"
+  },
+  "federalCircuit": "4th Circuit",
+  "id": "state-sc",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "scstatehouse.gov",
+    "sccourts.org"
+  ],
+  "officialResources": [
+    {
+      "label": "South Carolina Legislature & Code of Laws",
+      "url": "https://www.scstatehouse.gov"
+    },
+    {
+      "label": "South Carolina Judicial Branch",
+      "url": "https://www.sccourts.org"
+    },
+    {
+      "label": "South Carolina Bar",
+      "url": "https://www.scbar.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific laws and business data breach notification under S.C. Code Ann. \u00a7 39-1-90 apply)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under S.C. Code Ann. \u00a7 17-30-30(C): lawful to intercept or record wire, oral, or electronic communications if a party to the communication or with prior consent of one party (unauthorized interception is a felony under \u00a7\u00a7 17-30-20, 17-30-50 with civil remedies under \u00a7 17-30-135).",
+    "udapStatute": "South Carolina Unfair Trade Practices Act (SCUTPA), S.C. Code Ann. \u00a7 39-5-20 (requires showing impact on public interest; treble damages and attorney's fees for willful/knowing violations)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "5 days' written notice to pay or quit after rent is due under S.C. Code Ann. \u00a7 27-40-710(B) (written notice requirement may be satisfied by conspicuous statutory language in the lease); judicial ejectment in Magistrate Court required (no self-help).",
+    "habitabilitySummary": "Under S.C. Code Ann. \u00a7 27-40-440, landlords must comply with health and safety building codes, make necessary repairs to maintain fit and habitable premises, keep common areas safe, maintain supplied electrical, plumbing, sanitary, HVAC, and appliance systems, provide trash receptacles/removal, and supply running water, reasonable hot water, and reasonable heat.",
+    "securityDepositCap": "No statutory maximum cap (S.C. Code Ann. \u00a7 27-40-410)",
+    "securityDepositReturnDays": "30 days after termination of tenancy and delivery of possession/demand, with itemized written deductions (up to treble damages plus attorney's fees for willful wrongful withholding under S.C. Code Ann. \u00a7 27-40-410)"
+  },
+  "stateCode": "SC",
+  "stateName": "South Carolina",
+  "statutesOfLimitations": {
+    "citations": [
+      "S.C. Code Ann. \u00a7 15-3-530",
+      "S.C. Code Ann. \u00a7 15-3-535",
+      "S.C. Code Ann. \u00a7 15-3-520",
+      "S.C. Code Ann. \u00a7 36-2-725",
+      "S.C. Code Ann. \u00a7 41-10-80"
+    ],
+    "employmentWage": "3 years from when wages become due under the SC Payment of Wages Act (S.C. Code Ann. \u00a7 41-10-80(C))",
+    "fraud": "3 years from discovery of the facts constituting the fraud (S.C. Code Ann. \u00a7 15-3-530(7))",
+    "oralContract": "3 years from breach (S.C. Code Ann. \u00a7 15-3-530(1))",
+    "personalInjury": "3 years from accrual or reasonable discovery under S.C. Code Ann. \u00a7 15-3-535 (S.C. Code Ann. \u00a7 15-3-530(5))",
+    "propertyDamage": "3 years for real or personal property damage (S.C. Code Ann. \u00a7 15-3-530(3)\u2013(4))",
+    "writtenContract": "3 years from breach (S.C. Code Ann. \u00a7 15-3-530(1)); 6 years for UCC sale of goods (\u00a7 36-2-725); 20 years for certain sealed instruments excluding sealed money notes (\u00a7 15-3-520)"
+  }
+}

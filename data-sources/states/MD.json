@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "Local circuit/district administrative orders and county or municipal ordinances (notably in Baltimore City, Montgomery County, and Prince George's County) can impose stricter landlord-tenant, notice, and local employment requirements than statewide baselines.",
+    "Statutes of limitations are subject to discovery rules, minority/incapacity tolling, fraudulent concealment (Md. Code, Cts. & Jud. Proc. \u00a7 5-203), and strict shortened notice/filing rules for claims against Maryland state or local government entities.",
+    "Always verify the current codified statutory text at mgaleg.maryland.gov, as Maryland General Assembly enactments commonly take effect on June 1, July 1, or October 1 after each legislative session."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "narrow",
+    "antiSlappSummary": "Md. Code, Cts. & Jud. Proc. \u00a7 5-807 provides substantive immunity only for communications to a government body or the public on a matter within government authority/public concern made without constitutional malice, requires showing bad faith, and lacks mandatory attorney's fee-shifting (UPEPA reform bills failed in 2025\u20132026).",
+    "comparativeFaultRule": "contributory",
+    "comparativeFaultSummary": "Maryland follows strict common-law pure contributory negligence (pleaded as an affirmative defense under Md. Rule 2-323(g); no comparative fault statute enacted): any plaintiff fault contributing to the injury completely bars recovery, subject to narrow exceptions such as last clear chance.",
+    "proceduralCode": "Maryland Rules (Title 2: Circuit Court Civil Rules; Title 3: District Court Civil Rules) and Md. Code, Courts & Judicial Proceedings",
+    "standardAnswerDeadline": "30 days after service in Circuit Court (Md. Rule 2-321(a); 60 days out-of-state/statutory agent, 90 days outside U.S.); 15 days for Notice of Intention to Defend in District Court (Md. Rule 3-307(b); 60 days out-of-state)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy / abusive discharge tort (Adler v. American Standard Corp., 291 Md. 31 (1981)), applicable only where no statutory civil remedy exists",
+      "Implied-in-fact contract from specific, definite employee handbook or policy commitments absent an effective at-will disclaimer",
+      "Promissory estoppel (narrowly applied to clear, definite promises inducing reasonable detrimental reliance)",
+      "Statutory protections against discrimination and retaliation (e.g., Maryland Fair Employment Practices Act and wage/leave anti-retaliation laws)"
+    ],
+    "autoRenewalLawSummary": "Maryland's Automatic Renewal Law (Md. Code, Com. Law \u00a7 14-1329, effective June 1, 2026) requires clear upfront disclosures, affirmative consumer consent, easy online cancellation, and advance renewal notices for specified trials or annual terms; enforced by the Attorney General under the Consumer Protection Act with no private right of action.",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Under Md. Code, Lab. & Empl. \u00a7 3-716, non-competes are void for workers earning \u2264 150% of the state minimum wage ($22.50/hr or ~$46,800/yr at $15/hr), licensed veterinary practitioners/techs (since June 1, 2024), and direct-patient-care licensed healthcare providers earning \u2264 $350,000/yr (since July 1, 2025; capped at 1 year and 10 miles above $350,000), with 2026 additions covering certain architects.",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "Maryland applies a statutory ABC test for Unemployment Insurance (Md. Code, Lab. & Empl. \u00a7 8-205) and under the Workplace Fraud Act for construction and landscaping (Lab. & Empl. \u00a7 3-903), whereas general wage/hour and common-law claims typically apply common-law right-to-control and economic-realities tests."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Maryland (renamed from Court of Appeals in 2022)",
+    "intermediateAppellate": "Appellate Court of Maryland (renamed from Court of Special Appeals in 2022)",
+    "smallClaimsCitation": "Md. Code, Cts. & Jud. Proc. \u00a7 4-405",
+    "smallClaimsLimit": "$5,000 (exclusive of interest, court costs, and recoverable attorney's fees)",
+    "trialCourt": "Circuit Courts (24 county/Baltimore City courts of general jurisdiction) and District Court of Maryland (civil claims up to $30,000)"
+  },
+  "federalCircuit": "4th Circuit",
+  "id": "state-md",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "mgaleg.maryland.gov",
+    "mdcourts.gov",
+    "marylandattorneygeneral.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Maryland General Assembly \u2014 Statutes",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes"
+    },
+    {
+      "label": "Maryland Judiciary (Official State Courts)",
+      "url": "https://www.mdcourts.gov"
+    },
+    {
+      "label": "The People's Law Library of Maryland (Thurgood Marshall State Law Library)",
+      "url": "https://www.peoples-law.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Maryland Online Data Privacy Act of 2024 (MODPA), Md. Code, Com. Law \u00a7 14-4701 et seq. (effective October 1, 2025; strict sensitive-data and data-minimization rules; enforced by the Attorney General with no private right of action)",
+    "recordingConsent": "all_party",
+    "recordingConsentSummary": "Under the Maryland Wiretapping and Electronic Surveillance Act (Md. Code, Cts. & Jud. Proc. \u00a7 10-402), intercepting or recording a private wire, oral, or electronic communication is a felony unless all parties consent prior to recording.",
+    "udapStatute": "Maryland Consumer Protection Act (Md. Code, Com. Law \u00a7 13-101 et seq.)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "10 days' written notice of intent to file is required before filing a Failure to Pay Rent complaint in District Court (Md. Code, Real Prop. \u00a7 8-401), followed by at least 6 days' notice before executing a scheduled Warrant of Restitution.",
+    "habitabilitySummary": "Md. Code, Real Prop. \u00a7 8-211 establishes statutory landlord habitability duties requiring repair of serious threats to life, health, or safety (e.g., lack of heat, water, electricity, or structural hazards) and authorizes District Court rent escrow actions.",
+    "securityDepositCap": "1 month's rent for residential leases signed on or after October 1, 2024 (Md. Code, Real Prop. \u00a7 8-203; narrow 2-month exception for utility-assistance tenants with written agreement; earlier leases grandfathered at 2 months)",
+    "securityDepositReturnDays": "45 days after tenancy termination with accrued interest and itemized deduction list (Md. Code, Real Prop. \u00a7 8-203(e))"
+  },
+  "stateCode": "MD",
+  "stateName": "Maryland",
+  "statutesOfLimitations": {
+    "citations": [
+      "Md. Code, Cts. & Jud. Proc. \u00a7 5-101",
+      "Md. Code, Cts. & Jud. Proc. \u00a7 5-102",
+      "Md. Code, Cts. & Jud. Proc. \u00a7 5-109",
+      "Md. Code, Com. Law \u00a7 2-725",
+      "Md. Code, Lab. & Empl. \u00a7 3-507.2"
+    ],
+    "employmentWage": "3 years from accrual under \u00a7 5-101 (effectively 3 years plus 2 weeks under the Wage Payment and Collection Law, Lab. & Empl. \u00a7 3-507.2); 2 years for administrative Dept. of Labor claims",
+    "fraud": "3 years from discovery (Md. Code, Cts. & Jud. Proc. \u00a7 5-101; \u00a7 5-203 tolls accrual for fraudulent concealment)",
+    "oralContract": "3 years from accrual (Md. Code, Cts. & Jud. Proc. \u00a7 5-101)",
+    "personalInjury": "3 years from accrual/discovery (\u00a7 5-101); 1 year for libel/slander (\u00a7 5-105); medical malpractice capped at 5 years from injury or 3 years from discovery (\u00a7 5-109)",
+    "propertyDamage": "3 years from accrual (Md. Code, Cts. & Jud. Proc. \u00a7 5-101)",
+    "writtenContract": "3 years (\u00a7 5-101); 12 years for contracts under seal/specialties (\u00a7 5-102); 4 years for UCC sale of goods (Com. Law \u00a7 2-725)"
+  }
+}

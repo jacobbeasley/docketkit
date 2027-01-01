@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Magistrate Court small claims jurisdiction increases from $15,000 to $25,000 effective January 1, 2027 (HB 999, amending O.C.G.A. \u00a7 15-10-2(a)(5)) for actions filed on or after that date; local Magistrate, State, and Superior Court rules also govern procedures and filing fees.",
+    "Statutes of limitations are subject to statutory tolling (e.g., minority, incapacity, or fraud concealing a cause of action), specialized statutes of repose (such as 5 years for medical malpractice), and strict ante litem notice deadlines for claims against state, county, or municipal governments.",
+    "Always verify the current codified Official Code of Georgia Annotated (O.C.G.A.) text and recent Georgia General Assembly session acts before relying on any statutory threshold, deadline, or exemption."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Strong protection under O.C.G.A. \u00a7 9-11-11.1 (broadened in 2016): covers petitioning and free-speech acts on issues of public interest, triggers an automatic stay of discovery, requires the plaintiff to show a probability of prevailing, mandates attorney's fees for prevailing defendants, and provides a direct interlocutory appeal.",
+    "comparativeFaultRule": "modified_50",
+    "comparativeFaultSummary": "Modified comparative fault with a 50% bar (O.C.G.A. \u00a7 51-12-33): plaintiff's damages are reduced in proportion to fault, recovery is barred if plaintiff is 50% or more at fault, and liability among defendants is several rather than joint with nonparty fault apportionment upon timely notice.",
+    "proceduralCode": "Georgia Civil Practice Act (O.C.G.A. \u00a7 9-11-1 et seq.)",
+    "standardAnswerDeadline": "30 days after service (O.C.G.A. \u00a7 9-11-12(a))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Express written contract specifying a definite duration of employment or 'for-cause' termination restriction (O.C.G.A. \u00a7 34-7-1)",
+      "Federal and state anti-discrimination and anti-retaliation statutes (e.g., Title VII, ADA, ADEA, and Georgia age, sex, and disability employment laws)",
+      "Narrow statutory protections such as the Georgia Whistleblower Act for public employees (O.C.G.A. \u00a7 45-1-4), Fair Dismissal Act (O.C.G.A. \u00a7 20-2-940 et seq.), and O.C.G.A. \u00a7 16-12-142 (Georgia courts do not recognize a common-law public policy exception)"
+    ],
+    "autoRenewalLawSummary": "Service contracts (O.C.G.A. \u00a7 13-12-1 et seq.) with 12+ month initial terms auto-renewing >1 month require written or electronic reminder notice 30\u201360 days before the cancellation deadline (and affirmative consent for >24-month renewals). Online subscriptions (Georgia Online Automatic Renewal Transparency Act, O.C.G.A. \u00a7 10-1-439.5 et seq., eff. Jan. 1, 2024) require clear disclosures, post-purchase acknowledgment, and simple online cancellation.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Enforceable under Georgia's Restrictive Covenants Act (O.C.G.A. \u00a7 13-8-53) only if reasonable in time, geography, and scope and limited to workers who regularly solicit customers, make sales, manage 2+ employees with hiring/firing input, or serve as key employees or professionals; 2 years or less is presumed reasonable, and courts may blue-pencil overbroad covenants.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Georgia does not use a strict ABC test; it applies the common-law right-of-control test for workers' compensation (O.C.G.A. \u00a7 34-9-1) and civil liability, while unemployment insurance (O.C.G.A. \u00a7 34-8-35) presumes employment unless the hiring entity proves freedom from control under multi-factor statutory criteria or an IRS Form SS-8 determination."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Georgia",
+    "intermediateAppellate": "Court of Appeals of Georgia",
+    "smallClaimsCitation": "O.C.G.A. \u00a7 15-10-2(a)(5)",
+    "smallClaimsLimit": "$15,000 (increasing to $25,000 effective Jan. 1, 2027 under HB 999)",
+    "trialCourt": "Superior Court (general jurisdiction); State Court & Magistrate Court (limited jurisdiction)"
+  },
+  "federalCircuit": "11th Circuit",
+  "id": "state-ga",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "legis.ga.gov",
+    "georgiacourts.gov",
+    "gasupreme.us"
+  ],
+  "officialResources": [
+    {
+      "label": "Georgia General Assembly (Official Legislature & Statutes)",
+      "url": "https://www.legis.ga.gov/"
+    },
+    {
+      "label": "Judicial Council of Georgia / Georgia Courts",
+      "url": "https://georgiacourts.gov/"
+    },
+    {
+      "label": "State Bar of Georgia",
+      "url": "https://www.gabar.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific laws, O.C.G.A. \u00a7 10-1-910 et seq. breach notice, and FBPA apply; SB 111 privacy provisions were stripped prior to 2026 enactment)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent for wire, oral, or electronic audio communications under O.C.G.A. \u00a7 16-11-66(a); clandestine third-party eavesdropping is a felony (O.C.G.A. \u00a7 16-11-62), and photographing or filming another person in a private place out of public view requires the consent of all persons observed (O.C.G.A. \u00a7 16-11-62(2)).",
+    "udapStatute": "Georgia Fair Business Practices Act (FBPA), O.C.G.A. \u00a7 10-1-390 et seq."
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "3 business days' written notice to pay or vacate prior to filing a dispossessory action (O.C.G.A. \u00a7 44-7-50, eff. July 1, 2024)",
+    "habitabilitySummary": "Express, non-waivable residential warranty of habitability requiring premises fit for human habitation under O.C.G.A. \u00a7 44-7-13 (Safe at Home Act, eff. July 1, 2024); landlords cannot unlawfully disconnect essential utilities including cooling, heat, light, or water.",
+    "securityDepositCap": "2 months' rent for residential leases entered or renewed on or after July 1, 2024 (O.C.G.A. \u00a7 44-7-30.1)",
+    "securityDepositReturnDays": "30 days after lease termination and surrender of possession with itemized deduction statement (O.C.G.A. \u00a7 44-7-33 & \u00a7 44-7-34)"
+  },
+  "stateCode": "GA",
+  "stateName": "Georgia",
+  "statutesOfLimitations": {
+    "citations": [
+      "O.C.G.A. \u00a7 9-3-24",
+      "O.C.G.A. \u00a7 9-3-25",
+      "O.C.G.A. \u00a7 9-3-31",
+      "O.C.G.A. \u00a7 9-3-32",
+      "O.C.G.A. \u00a7 9-3-33"
+    ],
+    "employmentWage": "2 years for recovery of wages, overtime, or statutory wage penalties (O.C.G.A. \u00a7 9-3-22)",
+    "fraud": "4 years (generally runs from discovery or when fraud should have been discovered with reasonable diligence)",
+    "oralContract": "4 years (oral/unsigned contracts, open accounts, and implied promises)",
+    "personalInjury": "2 years from accrual (medical malpractice also subject to a 5-year statute of repose)",
+    "propertyDamage": "4 years (damage to real or personal property)",
+    "writtenContract": "6 years (4 years for UCC sale-of-goods contracts under O.C.G.A. \u00a7 11-2-725; 20 years for instruments under seal)"
+  }
+}

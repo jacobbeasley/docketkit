@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Arkansas circuit and district courts maintain local administrative rules and filing requirements; verify county-specific procedures and small claims docket rules (attorneys are prohibited in small claims hearings, and parties represented by counsel are transferred to the regular civil docket).",
+    "Statutes of limitations are subject to statutory tolling, accrual nuances (such as the strict occurrence rule for medical injury under Ark. Code Ann. \u00a7 16-114-203 versus the discovery rule for fraud), and specialized shorter deadlines for intentional torts or administrative claims.",
+    "Recent 2025 enactments (including Act 232 on physician non-competes, Act 652 on automatic renewals, Act 743 on worker classification, and Act 952 on minors' online privacy) carry specific effective dates and statutory exemptions; always verify the current codified text of the Arkansas Code Annotated."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "narrow",
+    "antiSlappSummary": "Citizen Participation in Government Act (Ark. Code Ann. \u00a7\u00a7 16-63-501 to 16-63-508) protects speech and petitioning related to governmental proceedings or matters under government review. It enforces protections via a sworn pleading verification requirement (\u00a7 16-63-505), an automatic stay of discovery and 30-day expedited hearing upon a motion to dismiss or strike (\u00a7 16-63-507), mandatory sanctions/attorney's fees, and SLAPPback compensatory damages.",
+    "comparativeFaultRule": "modified_50",
+    "comparativeFaultSummary": "Modified comparative fault with a 50% bar: an injured party may recover proportionally reduced damages only if their assigned fault is less than the fault of the opposing party or parties combined (49% or less); fault equal to or greater than 50% bars all recovery (Ark. Code Ann. \u00a7 16-64-122).",
+    "proceduralCode": "Arkansas Rules of Civil Procedure (Ark. R. Civ. P.)",
+    "standardAnswerDeadline": "30 days after service of summons and complaint (Ark. R. Civ. P. 12(a)(1); 60 days for defendants incarcerated in an Arkansas jail or prison)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception for discharges contravening well-established constitutional or statutory policy, sounding in contract (Sterling Drug, Inc. v. Oxford)",
+      "Express written or definite-term contract modifying at-will employment status",
+      "Employee handbook or manual provisions promising termination-for-cause procedures relied upon by the employee, unless negated by a clear and conspicuous disclaimer (Gladden v. Arkansas Children's Hospital)",
+      "Statutory anti-discrimination and whistleblower/retaliation protections"
+    ],
+    "autoRenewalLawSummary": "Act 652 of 2025 (Ark. Code Ann. \u00a7 4-86-112) regulates consumer automatic renewal and continuous service contracts, requiring clear and conspicuous pre-purchase disclosures, affirmative consent, retainable cancellation instructions, advance reminders for free-to-pay conversions/renewals and price changes, and simple online ('click-to-cancel') cancellation for online signups; enforced by the Attorney General under the ADTPA.",
+    "nonCompeteStatus": "restricted",
+    "nonCompeteSummary": "Generally enforceable under Ark. Code Ann. \u00a7 4-75-101 if ancillary to an employment relationship, supported by a protectable business interest, and reasonable in time and scope (2 years or less is presumed reasonable; courts must judicially reform/blue-pencil overbroad terms). Under Act 232 of 2025 (effective Aug. 5, 2025; \u00a7 4-75-101(k)), any non-compete restricting a licensed physician from practicing within their scope of practice is void.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Common-law right-to-control standard unified across Title 11 labor, unemployment insurance, and workers' compensation provisions under the Empower Independent Contractors Act (Ark. Code Ann. \u00a7\u00a7 11-1-201 to 11-1-204), updated by Act 743 of 2025 to reference the federal common-law employee regulations in 26 C.F.R. \u00a7 31.3121(d)-1 rather than an ABC test."
+  },
+  "courtSystem": {
+    "highestCourt": "Arkansas Supreme Court",
+    "intermediateAppellate": "Arkansas Court of Appeals",
+    "smallClaimsCitation": "Ark. Code Ann. \u00a7\u00a7 16-17-605, 16-17-704; Ark. Sup. Ct. Admin. Order No. 18 (Small Claims Division of District Court)",
+    "smallClaimsLimit": "$5,000",
+    "trialCourt": "Circuit Courts (general jurisdiction: Civil, Criminal, Probate, Domestic Relations, Juvenile); District Courts (limited jurisdiction)"
+  },
+  "federalCircuit": "8th Circuit",
+  "id": "state-ar",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "arkleg.state.ar.us",
+    "arcourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Arkansas General Assembly (Official Legislature)",
+      "url": "https://www.arkleg.state.ar.us/"
+    },
+    {
+      "label": "Arkansas Judiciary (Official State Courts)",
+      "url": "https://www.arcourts.gov/"
+    },
+    {
+      "label": "Arkansas Law Help (Legal Aid Portal)",
+      "url": "https://www.arlawhelp.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted for general adult consumers (PIPA data security/breach notice and sector-specific laws apply; Arkansas Children and Teens' Online Privacy Protection Act, Act 952 of 2025, took effect July 1, 2026 for minors under 17)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent state: recording or intercepting a wire, landline, oral, telephonic, or wireless communication is lawful if the person recording is a party or at least one party consents beforehand; non-consensual third-party interception is a Class A misdemeanor (Ark. Code Ann. \u00a7 5-60-120).",
+    "udapStatute": "Arkansas Deceptive Trade Practices Act (ADTPA), Ark. Code Ann. \u00a7 4-88-101 et seq."
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "5-day grace/waiting period after rent due date before termination (Ark. Code Ann. \u00a7 18-17-701(b)), followed by a 3-day written notice to quit for civil unlawful detainer (\u00a7 18-60-304). A 10-day criminal 'failure to vacate' statute (\u00a7 18-16-101) remains codified but has been held unconstitutional by multiple circuit courts and is rarely enforced.",
+    "habitabilitySummary": "Baseline implied residential quality standards apply to leases entered into or renewed after Nov. 1, 2021 (Ark. Code Ann. \u00a7 18-17-502), covering hot/cold running water, potable water, electricity, sanitary sewer/plumbing, a functioning roof/building envelope, and working HVAC if present at lease inception. Landlords have 30 calendar days after written notice to cure; rent withholding or repair-and-deduct is prohibited, leaving penalty-free lease termination and deposit recovery as the sole statutory remedy.",
+    "securityDepositCap": "2 months' periodic rent (Ark. Code Ann. \u00a7 18-16-304; exempts landlords owning 5 or fewer dwellings who do not use a paid third-party property manager)",
+    "securityDepositReturnDays": "60 calendar days after termination of tenancy and delivery of possession (Ark. Code Ann. \u00a7 18-16-305; double damages plus attorney's fees for wrongful withholding)"
+  },
+  "stateCode": "AR",
+  "stateName": "Arkansas",
+  "statutesOfLimitations": {
+    "citations": [
+      "Ark. Code Ann. \u00a7 16-56-111",
+      "Ark. Code Ann. \u00a7 16-56-105",
+      "Ark. Code Ann. \u00a7 16-56-104",
+      "Ark. Code Ann. \u00a7 16-114-203"
+    ],
+    "employmentWage": "3 years for private civil minimum wage and overtime claims under the Arkansas Minimum Wage Act (Ark. Code Ann. \u00a7 16-56-105; Douglas v. First Student, Inc.); 2-year limits apply to certain administrative wage claims",
+    "fraud": "3 years, accruing upon discovery or when the fraud should have been discovered through reasonable diligence (Ark. Code Ann. \u00a7 16-56-105)",
+    "oralContract": "3 years (Ark. Code Ann. \u00a7 16-56-105(1))",
+    "personalInjury": "3 years for general negligence (Ark. Code Ann. \u00a7 16-56-105); 1 year for specified intentional torts such as assault, battery, false imprisonment, and slander (\u00a7 16-56-104); 2 years from occurrence for medical injury (\u00a7 16-114-203)",
+    "propertyDamage": "3 years for injury to real or personal property (Ark. Code Ann. \u00a7 16-56-105(4), (6))",
+    "writtenContract": "5 years (Ark. Code Ann. \u00a7 16-56-111(a))"
+  }
+}

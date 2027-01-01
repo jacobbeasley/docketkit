@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "Municipal, county, and Common Pleas courts maintain local rules and standing orders that supplement the Ohio Rules of Civil Procedure and statewide court rules.",
+    "Statutes of limitations are subject to statutory tolling, discovery rules, statutes of repose, and specialized shorter limits (such as 1 year for defamation under Ohio Rev. Code \u00a7 2305.11(A) or 2 years for claims against the State in the Court of Claims under \u00a7 2743.16).",
+    "Always verify the current codified text in the Ohio Revised Code and recent Supreme Court of Ohio decisions before relying on any statutory summary."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Ohio Uniform Public Expression Protection Act (UPEPA), Ohio Rev. Code \u00a7\u00a7 2747.01\u20132747.06 (effective April 9, 2025 via S.B. 237): allows a 60-day expedited motion to dismiss claims targeting protected speech, press, assembly, or petitioning on matters of public concern or government proceedings, triggers an automatic stay of discovery, mandates attorney's fees upon dismissal, and grants an immediate right of appeal.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative fault (51% bar) under Ohio Rev. Code \u00a7 2315.33: a plaintiff may recover damages reduced proportionally by their share of fault only if their contributory fault is not greater than the combined tortious conduct of all others (50% or less recovers; 51% or more bars recovery).",
+    "proceduralCode": "Ohio Rules of Civil Procedure (Ohio Civ.R.) & Ohio Revised Code Title 23",
+    "standardAnswerDeadline": "28 days after service of summons and complaint (Ohio Civ.R. 12(A)(1))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy wrongful discharge (Greeley v. Miami Valley Maintenance Contractors, Inc.), where no statute provides an adequate remedy",
+      "Implied contract arising from handbooks, policies, or oral representations (Mers v. Dispatch Printing Co.)",
+      "Promissory estoppel for clear, unambiguous job-security promises reasonably relied upon to detriment",
+      "Statutory anti-discrimination, whistleblower, and retaliation protections (Ohio Rev. Code Ch. 4112; \u00a7 4113.52; \u00a7 4123.90)"
+    ],
+    "autoRenewalLawSummary": "No general all-industry consumer automatic renewal statute. Auto-renewals and subscription traps are policed under the Ohio Consumer Sales Practices Act (Ohio Rev. Code \u00a7 1345.02), industry-specific laws including the Prepaid Entertainment Contracts Act (Ohio Rev. Code \u00a7\u00a7 1345.41\u20131345.50) and PUCO energy rules (Ohio Admin. Code 4901:1-21-11, 4901:1-29-10), plus federal ROSCA.",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "No general statutory ban or income threshold; governed by common law under Raimonde v. Van Vlerah, 42 Ohio St.2d 21 (1975). Non-competes are enforceable if no greater than required to protect legitimate employer interests, not unduly burdensome to the employee, and not injurious to the public; Ohio courts may 'blue-pencil' (modify) overbroad restrictions.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "No unified ABC test; classification depends on statutory context. Common-law right-to-control governs general workers' compensation (Ohio Rev. Code Ch. 4123, with a 20-factor statutory test for construction); unemployment insurance uses a direction-and-control / 20-factor framework (Ohio Rev. Code \u00a7 4141.01(B)); and minimum wage/overtime claims apply the FLSA-aligned economic realities test (Ohio Const. art. II, \u00a7 34a)."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Ohio",
+    "intermediateAppellate": "Ohio Courts of Appeals (12 appellate districts)",
+    "smallClaimsCitation": "Ohio Rev. Code \u00a7 1925.02(A)(1)",
+    "smallClaimsLimit": "$6,000",
+    "trialCourt": "Courts of Common Pleas (general jurisdiction across 88 counties); Municipal and County Courts (limited civil/misdemeanor jurisdiction); Ohio Court of Claims (suits against the State)"
+  },
+  "federalCircuit": "6th Circuit",
+  "id": "state-oh",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "codes.ohio.gov",
+    "legislature.ohio.gov",
+    "supremecourt.ohio.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Ohio Revised Code & Administrative Code (Official Statutes)",
+      "url": "https://codes.ohio.gov"
+    },
+    {
+      "label": "Supreme Court of Ohio & Ohio Judicial System",
+      "url": "https://www.supremecourt.ohio.gov"
+    },
+    {
+      "label": "Ohio Legal Help (Legal Aid & Self-Help Portal)",
+      "url": "https://www.ohiolegalhelp.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific / breach notice laws apply, including Ohio Rev. Code \u00a7 1349.19 data breach notification and \u00a7\u00a7 1354.01\u20131354.05 cybersecurity safe harbor)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under Ohio Rev. Code \u00a7 2933.52(B)(4): a party to a wire, oral, or electronic communication\u2014or a person with prior consent from one party\u2014may lawfully intercept or record it, unless done for the purpose of committing a criminal or tortious act.",
+    "udapStatute": "Ohio Consumer Sales Practices Act (CSPA), Ohio Rev. Code \u00a7\u00a7 1345.01\u20131345.13"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "3-day written Notice to Leave the Premises containing mandatory statutory warning language prior to filing forcible entry and detainer (Ohio Rev. Code \u00a7 1923.04)",
+    "habitabilitySummary": "Under Ohio Rev. Code \u00a7 5321.04, landlords must comply with housing/safety codes, keep premises fit and habitable, maintain common areas and supplied appliances, and provide running/hot water and heat. If unrepaired within a reasonable time (up to 30 days) after written notice, a tenant current on rent may deposit rent into court escrow or seek court-ordered remedies under \u00a7 5321.07.",
+    "securityDepositCap": "No statutory cap; deposits exceeding $50 or one month's rent (whichever is greater) held for 6+ months accrue 5% annual interest on the excess (Ohio Rev. Code \u00a7 5321.16(A))",
+    "securityDepositReturnDays": "30 days after lease termination and delivery of possession with written itemized deductions, provided the tenant supplied a written forwarding address (double damages plus attorney's fees for wrongful withholding under Ohio Rev. Code \u00a7 5321.16(B)\u2013(C))"
+  },
+  "stateCode": "OH",
+  "stateName": "Ohio",
+  "statutesOfLimitations": {
+    "citations": [
+      "Ohio Rev. Code \u00a7 2305.06",
+      "Ohio Rev. Code \u00a7 2305.07(A)",
+      "Ohio Rev. Code \u00a7 2305.09",
+      "Ohio Rev. Code \u00a7 2305.10(A)",
+      "Ohio Rev. Code \u00a7 2305.11(A)"
+    ],
+    "employmentWage": "2 years for unpaid overtime and statutory minimum wage claims (Ohio Rev. Code \u00a7 2305.11(A)); 3 years for constitutional minimum wage claims (Ohio Const. art. II, \u00a7 34a; Ohio Rev. Code \u00a7 4111.14)",
+    "fraud": "4 years, accruing upon discovery of the fraud (Ohio Rev. Code \u00a7 2305.09(C))",
+    "oralContract": "4 years (Ohio Rev. Code \u00a7 2305.07(A); shortened from 6 years by 2021 S.B. 13)",
+    "personalInjury": "2 years (Ohio Rev. Code \u00a7 2305.10(A); discovery rule applies to certain latent/toxic exposure claims)",
+    "propertyDamage": "2 years for injury to personal property (Ohio Rev. Code \u00a7 2305.10(A)); 4 years for trespass or injury to real property (Ohio Rev. Code \u00a7 2305.09)",
+    "writtenContract": "6 years (Ohio Rev. Code \u00a7 2305.06; shortened from 8 years by 2021 S.B. 13)"
+  }
+}

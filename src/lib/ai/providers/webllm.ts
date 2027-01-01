@@ -248,7 +248,7 @@ export const webllmProvider: ProviderAdapter = {
           rawOutput: rawContent,
           parsedText: parsed.text,
           parsedToolCalls: parsed.toolCalls,
-          structuredChart: parsed.structuredChart
+          structuredWorkbench: parsed.structuredWorkbench
         }
       };
       return { ...parsed, debugExchange };

@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "URLTA (KRS 383.500-383.715) applies only in cities and counties that have opted in by local ordinance (e.g., Louisville/Jefferson, Lexington-Fayette); non-URLTA counties rely on lease terms, common law, and KRS 383.010-383.285.",
+    "Local Circuit and District Court rules, federal district rules (E.D. Ky. and W.D. Ky.), and statutory tolling or repose rules (such as minority, disability, or discovery accrual) can materially alter filing deadlines.",
+    "Verify current codified text, recent Kentucky General Assembly amendments, and local ordinances directly via legislature.ky.gov before relying on any rule or citation."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Enacted Uniform Public Expression Protection Act (UPEPA, KRS 454.460 to 454.478), providing a 60-day special motion for expedited relief on matters of public concern or government proceedings, automatic stay of discovery, and mandatory attorney's fees for prevailing movants.",
+    "comparativeFaultRule": "pure_comparative",
+    "comparativeFaultSummary": "Pure comparative fault: a claimant's recovery is reduced strictly in proportion to their percentage of fault without a 50%/51% bar, with fault allocated among all parties and released persons (KRS 411.182).",
+    "proceduralCode": "Kentucky Rules of Civil Procedure (CR)",
+    "standardAnswerDeadline": "20 days after service of summons (CR 12.01)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy wrongful discharge when prohibited by statute, for refusing to violate law, or for exercising a statutory right with an employment nexus (Firestone Textile Co. v. Meadows; Grzyb v. Evans)",
+      "Express or implied for-cause employment contracts overcoming the at-will presumption (Shah v. American Synthetic Rubber Corp.; subject to conspicuous handbook disclaimers)",
+      "Statutory anti-discrimination and anti-retaliation protections (Kentucky Civil Rights Act, KRS Chapter 344; workers' compensation KRS 342.197; jury service KRS 29A.160)"
+    ],
+    "autoRenewalLawSummary": "Consumer automatic renewal and continuous service offers exceeding one month require clear and conspicuous disclosure, affirmative consent, and an accessible cancellation method under KRS 365.400 to 365.408.",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "No general statutory ban or wage threshold; courts enforce non-competes reasonable in duration, geography, and scope protecting legitimate business interests (and may blue-pencil overbroad terms). Post-hire covenants require independent consideration beyond continued at-will employment (Charles T. Creech, Inc. v. Brown); banned for temporary direct-care staff of healthcare services agencies (KRS 216.724).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Kentucky evaluates right-of-control and common-law / economic-realities factors across KRS Chapter 337 (wages and hours), workers' compensation, and unemployment insurance rather than a statewide ABC test."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of Kentucky",
+    "intermediateAppellate": "Kentucky Court of Appeals",
+    "smallClaimsCitation": "KRS 24A.230",
+    "smallClaimsLimit": "$2,500",
+    "trialCourt": "Circuit Court (general jurisdiction; over $5,000 civil, felonies, Family Court division) and District Court (limited jurisdiction; up to $5,000 civil, misdemeanors, probate, small claims)"
+  },
+  "federalCircuit": "6th Circuit",
+  "id": "state-ky",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "legislature.ky.gov",
+    "apps.legislature.ky.gov",
+    "kycourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Kentucky General Assembly & Revised Statutes (LRC)",
+      "url": "https://apps.legislature.ky.gov/law/krs/statutes.aspx"
+    },
+    {
+      "label": "Kentucky Court of Justice",
+      "url": "https://www.kycourts.gov"
+    },
+    {
+      "label": "Kentucky Justice Online (Legal Aid Portal)",
+      "url": "https://www.kyjustice.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Kentucky Consumer Data Protection Act (KCDPA, KRS 367.3611 to 367.3629), effective January 1, 2026",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent state: recording or transmitting a wire or oral communication is lawful with the consent of at least one party; non-consensual third-party eavesdropping is a Class D felony (KRS 526.010, KRS 526.020).",
+    "udapStatute": "Kentucky Consumer Protection Act (KCPA), KRS 367.170"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "In URLTA jurisdictions, 7 days' written notice to pay or terminate (KRS 383.660(2)); in non-URLTA jurisdictions, governed by lease terms or 1 month's written notice for at-will/sufferance tenancies (KRS 383.195), followed by a District Court forcible detainer action (KRS 383.210).",
+    "habitabilitySummary": "No statewide common-law implied warranty of habitability. In local jurisdictions adopting the Uniform Residential Landlord and Tenant Act (URLTA, KRS 383.595), landlords must maintain fit premises, utilities, and heat (Oct 1-May 1), subject to a 14-day cure notice for tenant remedies.",
+    "securityDepositCap": "No statutory cap (governed by lease terms)",
+    "securityDepositReturnDays": "No fixed return deadline in URLTA (KRS 383.580); lease controls, though landlord may apply deposit to unpaid last month's rent after 30 days (KRS 383.580(6)) and must send refund notice to last known address (unclaimed after 60 days, KRS 383.580(7)); strict separate-account and move-in/move-out damage list compliance required or withholding right is forfeited."
+  },
+  "stateCode": "KY",
+  "stateName": "Kentucky",
+  "statutesOfLimitations": {
+    "citations": [
+      "KRS 413.160",
+      "KRS 413.120",
+      "KRS 413.140",
+      "KRS 413.125",
+      "KRS 304.39-230(6)"
+    ],
+    "employmentWage": "5 years as a liability created by statute for Kentucky Wages and Hours Act claims (KRS 413.120(2))",
+    "fraud": "5 years from discovery (KRS 413.120(11)), subject to a 10-year repose cap from commission or contract date (KRS 413.130(3))",
+    "oralContract": "5 years for express or implied contracts not in writing (KRS 413.120(1))",
+    "personalInjury": "1 year general personal injury and medical malpractice (KRS 413.140(1)(a), (e)); 2 years for motor vehicle accidents from injury or last PIP payment (KRS 304.39-230(6))",
+    "propertyDamage": "2 years for injury to personal property (KRS 413.125); 5 years for trespass or injury to real property (KRS 413.120(4))",
+    "writtenContract": "10 years for contracts executed after July 15, 2014 (KRS 413.160); 15 years if executed on or before July 15, 2014 (KRS 413.090(2)); 4 years for UCC sale of goods (KRS 355.2-725)"
+  }
+}

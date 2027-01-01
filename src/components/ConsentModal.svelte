@@ -9,43 +9,28 @@
 
   let { blocking = false, onClose }: Props = $props();
 
-  let chkEducational = $state(false);
-  let chkEmergency = $state(false);
+  let chkNotLegalAdvice = $state(false);
+  let chkVerifyCitations = $state(false);
   let chkByok = $state(false);
-  let chkPrivacy = $state(false);
+  let chkPrivilege = $state(false);
 
   $effect(() => {
     if (appState.hasValidConsent && !blocking) {
-      chkEducational = true;
-      chkEmergency = true;
+      chkNotLegalAdvice = true;
+      chkVerifyCitations = true;
       chkByok = true;
-      chkPrivacy = true;
+      chkPrivilege = true;
     }
   });
 
-  let allChecked = $derived(chkEducational && chkEmergency && chkByok && chkPrivacy);
+  let allChecked = $derived(
+    chkNotLegalAdvice && chkVerifyCitations && chkByok && chkPrivilege
+  );
 
   let dialogEl: HTMLDivElement | undefined = $state();
 
   function handleKeydown(e: KeyboardEvent) {
-    if (e.key === 'Escape' && !blocking && onClose) {
-      onClose();
-    }
-    if (e.key === 'Tab' && dialogEl) {
-      const focusable = dialogEl.querySelectorAll<HTMLElement>(
-        'button:not([disabled]), input:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])'
-      );
-      if (focusable.length === 0) return;
-      const first = focusable[0];
-      const last = focusable[focusable.length - 1];
-      if (e.shiftKey && document.activeElement === first) {
-        e.preventDefault();
-        last.focus();
-      } else if (!e.shiftKey && document.activeElement === last) {
-        e.preventDefault();
-        first.focus();
-      }
-    }
+    if (e.key === 'Escape' && !blocking && onClose) onClose();
   }
 
   onMount(() => {
@@ -54,9 +39,9 @@
     return () => prev?.focus?.();
   });
 
-  function browseWikiOnly() {
+  function browseLibraryOnly() {
     appState.consentModalOpen = false;
-    appState.setTab('wiki');
+    appState.setTab('library');
     onClose?.();
   }
 </script>
@@ -74,91 +59,80 @@
   >
     <div class="modal-head">
       <div class="head-badges">
-        <span class="badge tier-3">TERMS v{CONSENT_VERSION} · REQUIRED FOR AI CHAT</span>
+        <span class="badge tier-3">LEGAL NOTICE v{CONSENT_VERSION} · REQUIRED FOR AI WORKSPACE</span>
         {#if !blocking && onClose}
-          <button type="button" class="btn btn-ghost btn-close" onclick={onClose} aria-label="Close terms dialog" title="Close">
+          <button
+            type="button"
+            class="btn btn-ghost btn-close"
+            onclick={onClose}
+            aria-label="Close legal notice"
+            title="Close"
+          >
             ✕
           </button>
         {/if}
       </div>
-      <h2 id="consent-title">Clinical Safety &amp; BYOK Notice</h2>
-      <p class="subtitle">
-        Confirm all four items below to unlock AI Triage Chat.
-      </p>
+      <h2 id="consent-title">Legal Ethics, Anti-Hallucination &amp; BYOK Notice</h2>
+      <p class="subtitle">Confirm all four acknowledgments below to unlock the AI Legal Workspace.</p>
     </div>
 
     <div class="checks-list">
       <label class="check-row">
-        <input type="checkbox" bind:checked={chkEducational} />
+        <input type="checkbox" bind:checked={chkNotLegalAdvice} />
         <span>
-          <strong>1. Educational &amp; Visit-Prep Only (Not Medical Advice):</strong>
-          TriageKit is not a doctor, nurse, or medical device. It does <strong>not</strong> diagnose
-          conditions, prescribe medications, or create a clinician–patient relationship.
+          <strong>1. Educational &amp; Productivity Tool Only (Not Legal Advice):</strong>
+          DocketKit is <strong>not</strong> a law firm or licensed attorney. It does not provide legal
+          advice, cannot represent me in court, and creates <strong>no attorney–client relationship</strong>.
         </span>
       </label>
 
       <label class="check-row">
-        <input type="checkbox" bind:checked={chkEmergency} />
+        <input type="checkbox" bind:checked={chkVerifyCitations} />
         <span>
-          <strong>2. Not for Medical or Mental-Health Emergencies:</strong>
-          If I or someone else has chest pain, difficulty breathing, stroke signs, severe bleeding,
-          allergic swelling, or thoughts of self-harm, I will immediately call <strong>911</strong>
-          or <strong>988</strong> (Suicide &amp; Crisis Lifeline) or local emergency services.
+          <strong>2. Independent Verification of Citations &amp; Deadlines:</strong>
+          AI models can hallucinate case names, statutory subsections, or court deadlines. I will
+          independently Shepardize/KeyCite every legal authority and verify statutes of limitations and
+          local court rules before relying on or filing any work product.
         </span>
       </label>
 
       <label class="check-row">
         <input type="checkbox" bind:checked={chkByok} />
         <span>
-          <strong>3. Bring-Your-Own-AI &amp; No Responsibility for AI Outputs:</strong>
-          I understand I am connecting my own third-party or on-device AI model. AI models can
-          hallucinate, make errors, or miss critical signs. <strong>TriageKit’s creators do not
-          control, audit, or assume responsibility or liability for what my connected AI says or
-          for any medical decisions or health outcomes.</strong>
+          <strong>3. Bring-Your-Own-AI &amp; Optional MCP Non-Liability:</strong>
+          I connect my own local (Ollama/WebLLM/Chrome AI) or third-party AI providers and optional MCP
+          search servers directly from my browser. DocketKit’s contributors do not control, audit, or
+          assume liability for AI/MCP outputs or legal outcomes.
         </span>
       </label>
 
       <label class="check-row">
-        <input type="checkbox" bind:checked={chkPrivacy} />
+        <input type="checkbox" bind:checked={chkPrivilege} />
         <span>
-          <strong>4. Local Storage &amp; Cloud AI Privacy:</strong>
-          My Health Profile, memories, and conversations stay solely in browser
-          <code>localStorage</code> on this device (unencrypted on shared computers),
-          <em>except</em> chat messages — and profile context when enabled — are sent directly to
-          whichever cloud or remote AI provider I connect under that provider’s privacy terms (Chrome Built-in
-          AI, WebLLM, and local Ollama run on-device).
+          <strong>4. Confidentiality, Privilege Waiver &amp; Local Storage:</strong>
+          Sending privileged client documents to third-party cloud AI APIs or external search MCPs may
+          waive attorney–client privilege unless covered by appropriate vendor agreements. For strictly
+          privileged files, I should use local Ollama/WebLLM and keep external search queries anonymized.
         </span>
       </label>
     </div>
 
-    {#if appState.hasValidConsent && appState.consent}
-      <p class="consent-stamp">
-        Previously accepted v{appState.consent.version} on {new Date(appState.consent.acceptedAt).toLocaleString()}.
-      </p>
-    {/if}
-
     <div class="modal-actions">
-      {#if appState.hasValidConsent && !blocking}
-        <button
-          type="button"
-          class="btn btn-danger btn-sm"
-          onclick={() => appState.revokeConsent()}
-        >
+      <button type="button" class="btn" onclick={browseLibraryOnly}>
+        Browse 50-State Legal Library Only
+      </button>
+      {#if !blocking && appState.hasValidConsent}
+        <button type="button" class="btn btn-danger" onclick={() => appState.revokeConsent()}>
           Revoke Consent
         </button>
-      {:else}
-        <button type="button" class="btn" onclick={browseWikiOnly}>
-          Browse Wiki Only
-        </button>
       {/if}
-
       <button
         type="button"
         class="btn btn-primary"
         disabled={!allChecked}
         onclick={() => appState.acceptConsent()}
       >
-        Agree &amp; Continue
+        I Understand — Unlock Legal Workspace
       </button>
     </div>
   </div>
@@ -166,9 +140,7 @@
 
 <style>
   .consent-modal {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
+    max-width: 680px;
   }
 
   .head-badges {
@@ -180,13 +152,12 @@
   }
 
   h2 {
-    margin: 0 0 6px;
-    font-size: 1.2rem;
-    line-height: 1.3;
+    margin: 0 0 4px;
+    font-size: 1.24rem;
   }
 
   .subtitle {
-    margin: 0;
+    margin: 0 0 14px;
     font-size: 0.88rem;
     color: var(--text-muted);
   }
@@ -195,63 +166,33 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
+    margin-bottom: 18px;
   }
 
   .check-row {
     display: flex;
     align-items: flex-start;
-    gap: 12px;
-    padding: 12px;
+    gap: 10px;
+    padding: 11px 12px;
     border-radius: var(--radius-md);
     border: 1px solid var(--border-subtle);
     background: var(--bg-subtle);
     font-size: 0.86rem;
-    line-height: 1.48;
     cursor: pointer;
   }
 
-  .check-row:hover {
-    border-color: var(--brand);
-  }
-
-  .check-row input[type='checkbox'] {
-    width: 20px;
-    height: 20px;
-    min-width: 20px;
-    margin-top: 2px;
+  .check-row input {
+    margin-top: 3px;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
     accent-color: var(--brand);
-    cursor: pointer;
-  }
-
-  .check-row code {
-    font-family: var(--font-mono);
-    font-size: 0.82em;
-  }
-
-  .consent-stamp {
-    margin: 0;
-    font-size: 0.8rem;
-    color: var(--text-muted);
   }
 
   .modal-actions {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding-top: 6px;
-    border-top: 1px solid var(--border-subtle);
-  }
-
-  @media (max-width: 520px) {
-    .modal-actions {
-      flex-direction: column-reverse;
-      align-items: stretch;
-    }
-
-    .modal-actions .btn {
-      width: 100%;
-    }
+    justify-content: flex-end;
+    gap: 8px;
   }
 </style>

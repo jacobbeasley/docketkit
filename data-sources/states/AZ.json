@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Local Superior Court county rules (e.g., Maricopa and Pima County local rules), Justice Court small claims procedures, and specialized divisions (commercial, probate, tax) impose distinct filing, disclosure, and mandatory arbitration thresholds (A.R.S. \u00a7 12-133).",
+    "Statutory limitations periods are subject to tolling (e.g., minority or disability under A.R.S. \u00a7 12-502), discovery-rule exceptions, and strict shorter deadlines for claims against public entities or employees (180-day notice of claim under A.R.S. \u00a7 12-821.01 and 1-year suit deadline under A.R.S. \u00a7 12-821).",
+    "Statutory text, appellate interpretations (including ongoing litigation over the 2022 anti-SLAPP expansion in A.R.S. \u00a7 12-751), and municipal ordinances (such as local landlord-tenant or minimum wage rules) should be verified directly against the current Arizona Revised Statutes at azleg.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Expanded effective September 24, 2022 (A.R.S. \u00a7\u00a7 12-751 to 12-752) to protect lawful exercise of speech, press, assembly, association, and petition rights; allows an expedited motion to dismiss or quash, discovery limits, interlocutory appeal, and fee-shifting when the movant shows prima facie proof the legal action was substantially motivated to deter, retaliate against, or prevent lawful exercise of constitutional rights.",
+    "comparativeFaultRule": "pure_comparative",
+    "comparativeFaultSummary": "Arizona follows pure comparative fault under A.R.S. \u00a7 12-2505: a claimant's recoverable damages are reduced in proportion to their percentage of fault with no 50% or 51% cutoff, except recovery is barred if the claimant intentionally, willfully, or wantonly caused or contributed to the injury.",
+    "proceduralCode": "Arizona Rules of Civil Procedure (Ariz. R. Civ. P.) and A.R.S. Title 12",
+    "standardAnswerDeadline": "20 days after service within Arizona (30 days after out-of-state service under Rule 4.2, or 60 days after a timely waiver request under Rule 4.1(c)/4.2(d)) (Ariz. R. Civ. P. 12(a))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Breach of a written employment contract signed by both employer and employee, or an employee handbook explicitly stating a contract (A.R.S. \u00a7 23-1501(A)(2))",
+      "Termination in violation of an Arizona statute (such as the Arizona Civil Rights Act, A.R.S. \u00a7 41-1463, or minimum wage/paid sick time anti-retaliation, A.R.S. \u00a7 23-364)",
+      "Termination in violation of public policy expressed in Arizona's constitution or statutes, including protected whistleblowing and refusal to commit an unlawful act (A.R.S. \u00a7 23-1501(A)(3)(c))"
+    ],
+    "autoRenewalLawSummary": "Arizona has no standalone comprehensive automatic renewal (ARL) statute (2026 H.B. 2951 stalled in Senate committee). Deceptive subscription billing or cancellation hurdles are regulated under the Arizona Consumer Fraud Act (A.R.S. \u00a7 44-1522) and federal ROSCA.",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "Generally enforceable if narrowly tailored in duration, geographic scope, and activity to protect legitimate business interests without undue hardship or public harm, with no general statutory income threshold. Broadcast industry non-competes are banned by statute (A.R.S. \u00a7 23-494), physician covenants face heightened public-interest scrutiny (Valley Medical Specialists v. Farber, 194 Ariz. 363 (1999)), and Arizona courts strictly limit blue-penciling (striking only grammatically severable clauses rather than rewriting).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Arizona applies the common-law right-to-control test (A.R.S. \u00a7 23-902(C) for workers' compensation; A.R.S. \u00a7 23-613.01 for unemployment) and provides an optional Declaration of Independent Business Status (DIBS, A.R.S. \u00a7 23-1601) creating a rebuttable presumption of independent contractor status when six operational factors are met and followed in practice."
+  },
+  "courtSystem": {
+    "highestCourt": "Arizona Supreme Court",
+    "intermediateAppellate": "Arizona Court of Appeals (Division One in Phoenix; Division Two in Tucson)",
+    "smallClaimsCitation": "A.R.S. \u00a7 22-503",
+    "smallClaimsLimit": "$5,000 (exclusive of interest and costs; raised from $3,500 effective 2025)",
+    "trialCourt": "Superior Court of Arizona (general jurisdiction across 15 counties); Justice Courts and Municipal Courts (limited jurisdiction)"
+  },
+  "federalCircuit": "9th Circuit",
+  "id": "state-az",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "azleg.gov",
+    "azcourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Arizona Revised Statutes (Arizona Legislature)",
+      "url": "https://www.azleg.gov/arstitle/"
+    },
+    {
+      "label": "Arizona Judicial Branch",
+      "url": "https://www.azcourts.gov/"
+    },
+    {
+      "label": "AZLawHelp (Legal Aid & Self-Help Portal)",
+      "url": "https://www.azlawhelp.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific / breach notice laws apply, including A.R.S. \u00a7\u00a7 18-551 to 18-552 data breach notification)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "Arizona is a one-party consent state under A.R.S. \u00a7\u00a7 13-3005 and 13-3012(9): a party to an in-person, telephone, or electronic communication (or anyone with consent of at least one party) may lawfully record it, whereas non-consensual third-party interception is a Class 5 felony.",
+    "udapStatute": "Arizona Consumer Fraud Act, A.R.S. \u00a7\u00a7 44-1521 to 44-1534 (A.R.S. \u00a7 44-1522)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "5-day written notice to pay rent or quit before filing a special detainer action (A.R.S. \u00a7 33-1368(B))",
+    "habitabilitySummary": "Under A.R.S. \u00a7 33-1324, landlords must comply with health and safety building codes, maintain fit and habitable premises and common areas, and keep electrical, plumbing, sanitary, heating, A/C, and supplied appliances in good working order with running/hot water and seasonal heat/cooling.",
+    "securityDepositCap": "1.5 months' rent maximum (including any prepaid rent), unless the tenant voluntarily pays more in advance (A.R.S. \u00a7 33-1321(A))",
+    "securityDepositReturnDays": "14 business days (excluding Saturdays, Sundays, and legal holidays) after termination of tenancy, delivery of possession, and tenant demand (A.R.S. \u00a7 33-1321(D))"
+  },
+  "stateCode": "AZ",
+  "stateName": "Arizona",
+  "statutesOfLimitations": {
+    "citations": [
+      "A.R.S. \u00a7 12-541",
+      "A.R.S. \u00a7 12-542",
+      "A.R.S. \u00a7 12-543",
+      "A.R.S. \u00a7 12-548",
+      "A.R.S. \u00a7 23-364"
+    ],
+    "employmentWage": "1 year for unpaid wages or breach of oral/written employment contract (A.R.S. \u00a7 12-541; treble damages under A.R.S. \u00a7 23-355); 2 years (3 years if willful) for Arizona minimum wage or earned paid sick time claims (A.R.S. \u00a7 23-364(H))",
+    "fraud": "3 years from discovery of the facts constituting the fraud (A.R.S. \u00a7 12-543(3)); 1 year for statutory Consumer Fraud Act claims (A.R.S. \u00a7 12-541(5))",
+    "oralContract": "3 years (A.R.S. \u00a7 12-543(1))",
+    "personalInjury": "2 years (A.R.S. \u00a7 12-542); claims against public entities/employees require a 180-day notice of claim (A.R.S. \u00a7 12-821.01) and 1-year filing deadline (A.R.S. \u00a7 12-821)",
+    "propertyDamage": "2 years (A.R.S. \u00a7 12-542)",
+    "writtenContract": "6 years for written contracts/debts executed in Arizona (A.R.S. \u00a7 12-548); 4 years for written instruments executed outside Arizona (A.R.S. \u00a7 12-544(3)) and UCC sale of goods (A.R.S. \u00a7 47-2725)"
+  }
+}

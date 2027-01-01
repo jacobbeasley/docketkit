@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "New Jersey Rules of Court (including Special Civil Part, Law Division, and county vicinage practices) impose strict filing, service, and motion deadlines that vary by court division and case track.",
+    "Statutory limitations periods are subject to exceptions and tolling doctrines (such as the discovery rule and minority tolling), and claims against public entities carry a strict 90-day notice-of-claim deadline under the New Jersey Tort Claims Act (N.J.S.A. 59:8-8).",
+    "Pending legislative proposals (such as non-compete and universal auto-renewal bills) and appellate decisions can alter statutory rules; always verify the current codified text on the official New Jersey Legislature database before relying on any citation."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "New Jersey enacted the Uniform Public Expression Protection Act (UPEPA, N.J.S.A. 2A:53A-49 to -61) in 2023, providing expedited dismissal via order to show cause (typically within 60 days), a presumptive stay of discovery, and mandatory attorney's fees and costs for prevailing defendants on claims targeting protected speech, petition, or matters of public concern.",
+    "comparativeFaultRule": "modified_51",
+    "comparativeFaultSummary": "Modified comparative negligence (51% bar rule) under N.J.S.A. 2A:15-5.1: a claimant recovers damages reduced by their fault percentage so long as their negligence is not greater than (50% or less than) the combined negligence of the defendants; 51% or greater fault bars recovery.",
+    "proceduralCode": "New Jersey Rules of Court (Part IV governs general civil practice; Part VI governs Special Civil Part)",
+    "standardAnswerDeadline": "35 days after service of summons and complaint (N.J. Ct. R. 4:6-1(a))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy wrongful discharge (Pierce v. Ortho Pharmaceutical Corp., 84 N.J. 58 (1980))",
+      "Implied contract from employee handbooks or manuals absent a clear disclaimer (Woolley v. Hoffmann-La Roche, Inc., 99 N.J. 284 (1985))",
+      "Statutory whistleblower protection under CEPA (N.J.S.A. 34:19-1 et seq.) and anti-discrimination under NJLAD (N.J.S.A. 10:5-12)"
+    ],
+    "autoRenewalLawSummary": "No single universal auto-renewal law; N.J.S.A. 56:12-95.5 governs consumer service contracts (12+ month term renewing for >1 month, requiring 30-to-60-day advance notice and online cancellation), N.J.S.A. 56:8-42 and 56:8-42.1 govern health club contracts, and deceptive renewals are actionable under the Consumer Fraud Act (N.J.S.A. 56:8-1 et seq.).",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "No general statutory ban enacted; enforceable if reasonable under the three-prong common-law Solari/Whitmyer test (protects a legitimate business interest, imposes no undue hardship on the employee, and is not injurious to the public), with judicial blue-penciling permitted (Solari Industries, Inc. v. Malady, 55 N.J. 571 (1970)).",
+    "workerClassificationStandard": "abc_test",
+    "workerClassificationSummary": "Strict three-prong ABC test under N.J.S.A. 43:21-19(i)(6)(A)-(C), applied to Unemployment Compensation, Wage and Hour Law, and Wage Payment Law claims (Hargrove v. Sleepy's, LLC, 220 N.J. 289 (2015)); workers are presumed employees unless all three prongs are satisfied."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of New Jersey",
+    "intermediateAppellate": "Superior Court of New Jersey, Appellate Division",
+    "smallClaimsCitation": "N.J. Ct. R. 6:1-2(a)(2)",
+    "smallClaimsLimit": "$5,000 (Special Civil Part Small Claims Section; $20,000 in regular Special Civil Part)",
+    "trialCourt": "Superior Court of New Jersey (Law Division, Chancery Division, and Special Civil Part)"
+  },
+  "federalCircuit": "3rd Circuit",
+  "id": "state-nj",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "njleg.state.nj.us",
+    "njcourts.gov",
+    "pub.njleg.state.nj.us"
+  ],
+  "officialResources": [
+    {
+      "label": "New Jersey Legislature (Permanent Statutes)",
+      "url": "https://pub.njleg.state.nj.us/statutes/"
+    },
+    {
+      "label": "New Jersey Courts (Official Judiciary Portal)",
+      "url": "https://www.njcourts.gov"
+    },
+    {
+      "label": "Legal Services of New Jersey (LSNJLAW)",
+      "url": "https://www.lsnjlaw.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "New Jersey Data Privacy Act (NJDPA), N.J.S.A. 56:8-166.4 et seq. (enacted January 16, 2024; effective January 15, 2025)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under the New Jersey Wiretapping and Electronic Surveillance Control Act (N.J.S.A. 2A:156A-4(d)); a party to a communication (or person with one party's prior consent) may lawfully record unless done to commit a criminal, tortious, or injurious act.",
+    "udapStatute": "New Jersey Consumer Fraud Act (CFA), N.J.S.A. 56:8-1 et seq. (treble damages and attorney's fees under N.J.S.A. 56:8-19)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "No pre-suit Notice to Quit is required for straight nonpayment of rent under the Anti-Eviction Act (N.J.S.A. 2A:18-61.1(a), 2A:18-61.2), though habitual late payment requires a 1-month notice; residential tenants retain statutory cure rights to pay past-due rent and court costs.",
+    "habitabilitySummary": "Implied warranty of habitability applies to residential leases (Marini v. Ireland, 56 N.J. 130 (1970)); after notice and reasonable opportunity to repair vital defects, tenants may repair and deduct, withhold rent (subject to court deposit), or seek rent abatement.",
+    "securityDepositCap": "1.5 months' rent (annual increases capped at 10% of current deposit and never exceeding 1.5 months' rent total; N.J.S.A. 46:8-21.2); owner-occupied 2-unit or smaller premises are exempt unless tenant invokes protection by 30-day written notice",
+    "securityDepositReturnDays": "30 days after lease termination and vacating with itemized deductions (5 business days after displacement by fire, flood, or condemnation); wrongful withholding entitles tenant to double damages plus attorney's fees (N.J.S.A. 46:8-21.1)"
+  },
+  "stateCode": "NJ",
+  "stateName": "New Jersey",
+  "statutesOfLimitations": {
+    "citations": [
+      "N.J.S.A. 2A:14-1",
+      "N.J.S.A. 2A:14-2",
+      "N.J.S.A. 12A:2-725",
+      "N.J.S.A. 34:11-56a25.1"
+    ],
+    "employmentWage": "6 years for Wage Payment Law and Wage and Hour Law unpaid wage or overtime claims (N.J.S.A. 34:11-56a25.1; N.J.S.A. 2A:14-1)",
+    "fraud": "6 years from accrual or reasonable discovery (N.J.S.A. 2A:14-1; includes Consumer Fraud Act claims)",
+    "oralContract": "6 years from breach (N.J.S.A. 2A:14-1)",
+    "personalInjury": "2 years from accrual, subject to discovery rule and minority tolling (N.J.S.A. 2A:14-2)",
+    "propertyDamage": "6 years for injury to real or personal property (N.J.S.A. 2A:14-1)",
+    "writtenContract": "6 years from breach (4 years for UCC sale-of-goods contracts under N.J.S.A. 12A:2-725)"
+  }
+}

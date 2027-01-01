@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "Local District and Superior Court rules, as well as county-level magistrate small claims monetary assignment limits ($5,000\u2013$10,000), vary by judicial district and county.",
+    "Statutory limitation periods are subject to exceptions, tolling rules, discovery/accrual doctrines, and specialized statutes of repose (such as sealed contracts, UCC sales, or real-property improvements).",
+    "Always verify the current codified text of the North Carolina General Statutes and recent appellate decisions before relying on any summary for legal action."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "none",
+    "antiSlappSummary": "North Carolina has not enacted a general anti-SLAPP statute or special motion-to-strike procedure for public expression.",
+    "comparativeFaultRule": "contributory",
+    "comparativeFaultSummary": "North Carolina follows pure contributory negligence, completely barring recovery if the plaintiff's own negligence proximately contributed to the injury; the defendant bears the burden of proof and must plead it affirmatively (N.C.G.S. \u00a7 1-139; N.C.G.S. \u00a7 1A-1, Rule 8(c)).",
+    "proceduralCode": "North Carolina Rules of Civil Procedure (N.C.G.S. \u00a7 1A-1)",
+    "standardAnswerDeadline": "30 days after service of summons and complaint (N.C.G.S. \u00a7 1A-1, Rule 12(a)(1))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Wrongful discharge in violation of public policy (common law, e.g., Coman v. Thomas Mfg. Co., or anchored in NCEEPA, N.C.G.S. \u00a7 143-422.2)",
+      "Statutory retaliation under the Retaliatory Employment Discrimination Act / REDA (N.C.G.S. \u00a7 95-241)",
+      "Jury duty service protection (N.C.G.S. \u00a7 9-32)",
+      "Express fixed-term or just-cause employment contracts"
+    ],
+    "autoRenewalLawSummary": "Under N.C.G.S. \u00a7 75-41, consumer automatic renewal clauses and cancellation procedures must be clearly and conspicuously disclosed; for renewals exceeding 60 days, written notice must be sent 15\u201345 days before renewal (with term or price changes in at least 12-point bold type). Violations are actionable under N.C.G.S. \u00a7 75-1.1.",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "No general statutory ban; enforceable if in writing and signed (N.C.G.S. \u00a7 75-4), part of an employment contract, supported by valuable consideration, reasonable in time and territory, and not contrary to public policy. Courts apply a strict 'blue pencil' doctrine, striking severable overbroad provisions without rewriting terms.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Relies on the common-law right-of-control test (whether the hiring entity controls the manner and method of work), coordinated across state agencies under the Employee Fair Classification Act (N.C.G.S. \u00a7 143-786)."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of North Carolina",
+    "intermediateAppellate": "North Carolina Court of Appeals",
+    "smallClaimsCitation": "N.C.G.S. \u00a7 7A-210",
+    "smallClaimsLimit": "$10,000 (statewide statutory ceiling; local county magistrate limits range from $5,000 to $10,000)",
+    "trialCourt": "District Court (including Small Claims / Magistrate Court, and general civil claims up to $25,000) and Superior Court (civil claims exceeding $25,000 and felonies)"
+  },
+  "federalCircuit": "4th Circuit",
+  "id": "state-nc",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "ncleg.gov",
+    "nccourts.gov",
+    "ncbar.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "North Carolina General Assembly \u2014 General Statutes",
+      "url": "https://www.ncleg.gov/Laws/GeneralStatutes"
+    },
+    {
+      "label": "North Carolina Judicial Branch (Courts)",
+      "url": "https://www.nccourts.gov"
+    },
+    {
+      "label": "North Carolina State Bar",
+      "url": "https://www.ncbar.gov"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific / breach notice laws apply, including the Identity Theft Protection Act and Genetic Privacy Act; S.L. 2025-79 covers nonprofit donor privacy from government disclosure rather than commercial consumer data)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent applies to wire, oral, and electronic communications; willfully intercepting or disclosing a communication without at least one party's consent is a Class H felony (N.C.G.S. \u00a7 15A-287).",
+    "udapStatute": "North Carolina Unfair and Deceptive Trade Practices Act (N.C.G.S. \u00a7 75-1.1)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "Unless otherwise specified in the lease, a 10-day demand for all past-due rent is required before lease forfeiture and filing summary ejectment (N.C.G.S. \u00a7 42-3); self-help evictions are prohibited.",
+    "habitabilitySummary": "Under the Residential Rental Agreements Act (N.C.G.S. \u00a7 42-42), landlords have a non-waivable duty to comply with building/housing codes, make necessary repairs to keep premises fit and habitable, keep common areas safe, maintain working smoke/CO alarms, and supply operable plumbing, heating, and provided AC.",
+    "securityDepositCap": "2 weeks' rent (week-to-week), 1.5 months' rent (month-to-month), or 2 months' rent (terms longer than month-to-month) under N.C.G.S. \u00a7 42-51",
+    "securityDepositReturnDays": "30 days after tenancy ends and possession is delivered (extendable up to 60 days total with a written interim accounting within 30 days) under N.C.G.S. \u00a7 42-52"
+  },
+  "stateCode": "NC",
+  "stateName": "North Carolina",
+  "statutesOfLimitations": {
+    "citations": [
+      "N.C.G.S. \u00a7 1-52(1), (3)-(5), (9)",
+      "N.C.G.S. \u00a7 1-47(2)",
+      "N.C.G.S. \u00a7 1-50",
+      "N.C.G.S. \u00a7 25-2-725",
+      "N.C.G.S. \u00a7 95-25.22(f)"
+    ],
+    "employmentWage": "2 years under the North Carolina Wage and Hour Act (N.C.G.S. \u00a7 95-25.22(f))",
+    "fraud": "3 years from discovery of the facts constituting the fraud or mistake (N.C.G.S. \u00a7 1-52(9))",
+    "oralContract": "3 years (N.C.G.S. \u00a7 1-52(1))",
+    "personalInjury": "3 years (N.C.G.S. \u00a7 1-52(5))",
+    "propertyDamage": "3 years (N.C.G.S. \u00a7 1-52(3), (4)), subject to discovery rules and a 9-year real-property improvement statute of repose (N.C.G.S. \u00a7 1-50)",
+    "writtenContract": "3 years (N.C.G.S. \u00a7 1-52(1)); 10 years if executed under seal (N.C.G.S. \u00a7 1-47(2)); 4 years for UCC sale of goods (N.C.G.S. \u00a7 25-2-725)"
+  }
+}

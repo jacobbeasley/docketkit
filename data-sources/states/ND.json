@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "Always verify the current codified text in the North Dakota Century Code (ndlegis.gov) and North Dakota Rules of Court (ndcourts.gov), as biennial legislative sessions and Supreme Court rule amendments can alter statutory periods, caps, and deadlines.",
+    "Statutes of limitations are subject to tolling doctrines (e.g., minority, disability, or defendant absence under N.D.C.C. ch. 28-01), statutory repose limits, and shorter specialized deadlines such as 2 years for medical malpractice, wrongful death, and intentional torts (\u00a7 28-01-18) or 4 years for UCC sales of goods (\u00a7 41-02-104).",
+    "District courts, municipal courts, and small claims proceedings are subject to local administrative practices, and plaintiffs who elect North Dakota small claims court waive the right to a jury trial and direct appeal unless the defendant removes the case to District Court within 20 days (N.D.C.C. ch. 27-08.1)."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "none",
+    "antiSlappSummary": "No general statutory anti-SLAPP motion procedure enacted; defendants rely on standard N.D.R.Civ.P. 12(b)(6) or Rule 56 dismissal motions and substantive First Amendment or privilege defenses.",
+    "comparativeFaultRule": "modified_50",
+    "comparativeFaultSummary": "Modified comparative fault with a 50% bar under N.D.C.C. \u00a7 32-03.2-02: recovery is barred if the claimant's fault is as great as the combined fault of all other persons (>=50%), damages are otherwise reduced proportionally, and liability is generally several only.",
+    "proceduralCode": "North Dakota Rules of Civil Procedure (N.D.R.Civ.P.) and N.D.C.C. Title 28",
+    "standardAnswerDeadline": "21 days after service (N.D.R.Civ.P. 12(a)(1)(A))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy exception, including statutory whistleblower and illegal-act refusal protections (N.D.C.C. \u00a7 34-01-20), workers' compensation retaliation, and truthful subpoenaed testimony",
+      "Implied-in-fact contract exception where employee handbooks or policies create enforceable job-security or progressive-discipline promises without a conspicuous at-will disclaimer",
+      "Statutory anti-discrimination and retaliation protections under the North Dakota Human Rights Act (N.D.C.C. ch. 14-02.4)"
+    ],
+    "autoRenewalLawSummary": "N.D.C.C. ch. 51-37 (expanded effective Aug. 2023) covers automatic renewals >1 month for goods or services: caps renewal terms at 12 months, mandates clear disclosures, affirmative consent, simple cancellation, and 30\u201360 days' advance notice for renewals >6 months; non-compliant goods or services are treated as unconditional gifts.",
+    "nonCompeteStatus": "banned",
+    "nonCompeteSummary": "Post-employment non-compete covenants are void as a restraint on trade under N.D.C.C. \u00a7 9-08-06, with narrow statutory exceptions only for the sale of a business's goodwill or the dissolution or dissociation of a partnership or LLC.",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "Common-law right-to-control test (often evaluated using a 20-factor framework) across N.D.C.C. \u00a7\u00a7 34-05-01.4, 52-01-01, and 65-01-03; workers performing services for remuneration are presumed to be employees unless proven independent."
+  },
+  "courtSystem": {
+    "highestCourt": "North Dakota Supreme Court",
+    "intermediateAppellate": "Temporary Court of Appeals (N.D.C.C. ch. 27-02.1; convened in three-judge panels by Supreme Court assignment when caseload thresholds are met)",
+    "smallClaimsCitation": "N.D.C.C. \u00a7 27-08.1-01",
+    "smallClaimsLimit": "$15,000",
+    "trialCourt": "North Dakota District Courts (general jurisdiction across 53 counties) and Municipal Courts (local ordinance violations)"
+  },
+  "federalCircuit": "8th Circuit",
+  "id": "state-nd",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "ndlegis.gov",
+    "ndcourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "North Dakota Legislative Branch \u2014 Century Code",
+      "url": "https://ndlegis.gov/century-code"
+    },
+    {
+      "label": "North Dakota Court System \u2014 Legal Self Help Center",
+      "url": "https://www.ndcourts.gov/legal-self-help"
+    },
+    {
+      "label": "State Bar Association of North Dakota (SBAND)",
+      "url": "https://www.sband.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (general data breach notification under N.D.C.C. ch. 51-30 and sectoral financial-corporation data security rules under 2025 HB 1127 apply)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under N.D.C.C. \u00a7 12.1-15-02: intercepting a wire or oral communication is a Class C felony unless a party to the communication consents and the recording is not made for a criminal or other unlawful purpose.",
+    "udapStatute": "North Dakota Unlawful Sales or Advertising Practices Act (N.D.C.C. ch. 51-15, \u00a7 51-15-02)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "3-day written Notice of Intention to Evict after rent is 3 days past due before filing an eviction action (N.D.C.C. \u00a7\u00a7 47-32-01, 47-32-02)",
+    "habitabilitySummary": "Landlords must keep residential premises fit and habitable and maintain essential utilities and heat (N.D.C.C. \u00a7 47-16-13.1); after notice and reasonable time to cure, tenants may repair and deduct or vacate (\u00a7 47-16-13), but unilateral rent withholding is not permitted.",
+    "securityDepositCap": "1 month's rent (up to 2 months' rent if tenant has a felony conviction or prior rental judgment); separate pet deposit capped at greater of $2,500 or 2 months' rent (N.D.C.C. \u00a7 47-16-07.1)",
+    "securityDepositReturnDays": "30 days after lease termination and delivery of possession, with written itemized deductions and accrued interest for tenancies of 9 months or more (N.D.C.C. \u00a7 47-16-07.1)"
+  },
+  "stateCode": "ND",
+  "stateName": "North Dakota",
+  "statutesOfLimitations": {
+    "citations": [
+      "N.D.C.C. \u00a7 28-01-16",
+      "N.D.C.C. \u00a7 28-01-18",
+      "N.D.C.C. \u00a7 34-01-13",
+      "N.D.C.C. \u00a7 34-14-09",
+      "N.D.C.C. \u00a7 41-02-104"
+    ],
+    "employmentWage": "2 years for overtime, unpaid wage claims, and statutory wage penalties/damages (N.D.C.C. \u00a7\u00a7 34-01-13, 34-14-09)",
+    "fraud": "6 years from discovery of the facts constituting the fraud (N.D.C.C. \u00a7 28-01-16(6))",
+    "oralContract": "6 years for express or implied oral contracts (N.D.C.C. \u00a7 28-01-16(1))",
+    "personalInjury": "6 years for general personal injury/negligence (N.D.C.C. \u00a7 28-01-16(5)); 2 years for medical/professional malpractice, wrongful death, and intentional torts (\u00a7 28-01-18)",
+    "propertyDamage": "6 years for trespass to real property and injury to goods or personal property (N.D.C.C. \u00a7 28-01-16(3)\u2013(4))",
+    "writtenContract": "6 years (N.D.C.C. \u00a7 28-01-16(1); 4 years for UCC sale of goods under \u00a7 41-02-104)"
+  }
+}

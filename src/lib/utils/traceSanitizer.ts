@@ -1,7 +1,7 @@
 /**
- * Strict sanitization utilities for AI Turn Introspection traces.
- * Guarantees API keys, auth headers, and raw multi-MB base64 image payloads
- * NEVER appear in UI accordions, localStorage, or downloaded debug JSON traces.
+ * Strict sanitization utilities for AI & MCP Turn Introspection traces.
+ * Guarantees API keys, MCP auth headers, query-string keys, and raw base64
+ * payloads NEVER appear in UI accordions, localStorage, or debug JSON exports.
  */
 
 const SENSITIVE_HEADER_KEYS = new Set([
@@ -9,30 +9,54 @@ const SENSITIVE_HEADER_KEYS = new Set([
   'x-api-key',
   'x-goog-api-key',
   'api-key',
-  'proxy-authorization'
+  'proxy-authorization',
+  'x-mcp-api-key',
+  'x-auth-token'
 ]);
 
 const SENSITIVE_FIELD_KEYS = new Set([
   'apikey',
   'api_key',
+  'tavilyapikey',
   'authorization',
   'x-api-key',
-  'x-goog-api-key'
+  'x-goog-api-key',
+  'token',
+  'secret',
+  'password'
 ]);
 
+const SENSITIVE_QUERY_PARAM_REGEX = /(?:api[_-]?key|token|secret|auth|tavilyApiKey)/i;
+
 const SECRET_VALUE_REGEX =
-  /^(?:Bearer\s+\S+|AIza[0-9A-Za-z\-_]{25,}|sk-(?:proj-|ant-|or-)?[0-9A-Za-z\-_]{18,})$/;
+  /^(?:Bearer\s+\S+|AIza[0-9A-Za-z\-_]{25,}|sk-(?:proj-|ant-|or-)?[0-9A-Za-z\-_]{18,}|tvly-[0-9A-Za-z\-_]{16,})$/;
 
 export function redactHeaders(headers: Record<string, string>): Record<string, string> {
   const out: Record<string, string> = {};
   for (const [key, val] of Object.entries(headers)) {
-    if (SENSITIVE_HEADER_KEYS.has(key.toLowerCase())) {
+    if (SENSITIVE_HEADER_KEYS.has(key.toLowerCase()) || /token|secret|key/i.test(key)) {
       out[key] = '[REDACTED]';
     } else {
       out[key] = val;
     }
   }
   return out;
+}
+
+export function redactUrl(rawUrl: string): string {
+  try {
+    const parsed = new URL(rawUrl);
+    let mutated = false;
+    for (const key of Array.from(parsed.searchParams.keys())) {
+      if (SENSITIVE_QUERY_PARAM_REGEX.test(key)) {
+        parsed.searchParams.set(key, 'REDACTED');
+        mutated = true;
+      }
+    }
+    return mutated ? parsed.toString() : rawUrl;
+  } catch {
+    return rawUrl.replace(/([?&](?:api[_-]?key|token|secret|tavilyApiKey)=)[^&]+/gi, '$1REDACTED');
+  }
 }
 
 function summarizeBase64DataUrl(val: string): string {
@@ -63,6 +87,9 @@ export function sanitizeForTrace(value: unknown, parentKey = '', depth = 0): unk
     if (SECRET_VALUE_REGEX.test(value.trim())) {
       return '[REDACTED]';
     }
+    if (/^https?:\/\//i.test(value) && value.includes('?')) {
+      return redactUrl(value);
+    }
     if (value.startsWith('data:') && value.includes(';base64,')) {
       return summarizeBase64DataUrl(value);
     }
@@ -92,11 +119,6 @@ export function sanitizeForTrace(value: unknown, parentKey = '', depth = 0): unk
   return value;
 }
 
-/**
- * Strips bulky per-round wire request/response bodies before persisting
- * sessions into browser localStorage (5 MB quota) while keeping system prompt,
- * loaded skills, thinking summary, and per-round summary metadata intact.
- */
 export function compactTraceForStorage<
   T extends {
     rounds: Array<{

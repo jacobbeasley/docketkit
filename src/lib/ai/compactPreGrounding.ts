@@ -1,327 +1,206 @@
-import { getArticleById } from '../kb';
-import { runClinicalCalculator } from '../kb/calculators';
-import { getCachedDrugSafety } from '../kb/drugSafety';
-import { getCachedLabTests, searchLabTestsInMemory } from '../kb/labTests';
-import { stripNegatedClauses } from '../kb/redFlags/negation';
-import { searchMedicalKB } from '../kb/search';
-import type { HealthProfile, MedicalArticle, RedFlagAlert, VitalSigns } from '../types/medical';
+import { getPlaybookById } from '../kb';
+import { getCachedFederalRules, searchFederalRulesInMemory } from '../kb/federalRules';
+import { stripNegatedClauses } from '../kb/riskFlags/negation';
+import { searchLegalKB } from '../kb/search';
+import { getCachedStateLawDataset } from '../kb/stateLaw';
+import { getCachedTemplatesClauses, searchTemplatesAndClausesInMemory } from '../kb/templatesAndClauses';
+import { searchProjectVaultDocuments } from '../kb/vaultSearch';
+import type {
+  LegalPlaybook,
+  LegalProject,
+  LegalRiskAlert,
+  ProjectDocument,
+  StateLawProfile
+} from '../types/legal';
 
-export interface CompactPreGroundingResult {
+export interface CompactLegalPreGroundingResult {
   block: string;
-  matchedArticleIds: string[];
-  matchedDrugIds: string[];
-  matchedLabIds: string[];
+  matchedPlaybookIds: string[];
+  matchedRuleIds: string[];
+  matchedStateCodes: string[];
+  matchedClauseIds: string[];
+  matchedDocIds: string[];
 }
 
-function formatCompactProfileSummary(
-  includeProfile: boolean,
-  profile: HealthProfile | null
-): string | null {
-  if (!includeProfile || !profile) return null;
-  const profBits: string[] = [];
-  if (profile.ageYears !== null) profBits.push(`Age ${profile.ageYears}`);
-  if (profile.biologicalSex) profBits.push(profile.biologicalSex);
-  if (profile.pregnancyStatus && profile.pregnancyStatus !== 'not_applicable') {
-    profBits.push(`Pregnancy: ${profile.pregnancyStatus}`);
-  }
-  if (profile.allergies.length > 0) {
-    profBits.push(
-      `Allergies: ${profile.allergies.map((a) => `${a.substance} (${a.reaction})`).join(', ')}`
+function detectMentionedStates(
+  text: string,
+  project: LegalProject | null,
+  includeProject: boolean
+): StateLawProfile[] {
+  const ds = getCachedStateLawDataset();
+  if (!ds) return [];
+  const hits: StateLawProfile[] = [];
+  const seen = new Set<string>();
+
+  if (includeProject && project?.jurisdictionStateCode) {
+    const pSt = ds.states.find(
+      (s) => s.stateCode.toUpperCase() === project.jurisdictionStateCode?.toUpperCase()
     );
-  }
-  if (profile.medications.length > 0) {
-    profBits.push(
-      `Medications: ${profile.medications
-        .map((m) =>
-          m.highRiskFlag !== 'none' ? `${m.name} [HIGH-RISK: ${m.highRiskFlag}]` : m.name
-        )
-        .join(', ')}`
-    );
-  }
-  if (profile.chronicConditions.length > 0) {
-    profBits.push(`Conditions: ${profile.chronicConditions.join(', ')}`);
-  }
-  return profBits.length > 0 ? `[PATIENT PROFILE SUMMARY]: ${profBits.join(' | ')}` : null;
-}
-
-function selectCompactKbArticles(
-  positiveText: string,
-  fallbackText: string,
-  preScreenAlerts: RedFlagAlert[]
-): MedicalArticle[] {
-  // 1. Pin articles directly linked from triggered pre-screener alerts FIRST so
-  //    an emergency monograph (e.g., DVT, preeclampsia, head injury) is never shadowed.
-  const pinnedArticles = preScreenAlerts
-    .map((a) => (a.kbArticleId ? getArticleById(a.kbArticleId) : undefined))
-    .filter((a): a is MedicalArticle => Boolean(a));
-
-  const seenIds = new Set<string>();
-  const topArticles: MedicalArticle[] = [];
-  for (const art of pinnedArticles) {
-    if (!seenIds.has(art.id)) {
-      seenIds.add(art.id);
-      topArticles.push(art);
+    if (pSt) {
+      seen.add(pSt.stateCode);
+      hits.push(pSt);
     }
   }
 
-  // 2. Supplement via negation-stripped Tier 1 KB search so denied symptoms
-  //    ("NO chest pain", "no slurred speech", "no flank pain") never pollute matches.
-  const kbMatches = searchMedicalKB(positiveText || fallbackText, { limit: 3 }).filter(
-    (m) => m.score >= 8
-  );
-  for (const m of kbMatches) {
-    if (topArticles.length >= 2) break;
-    if (!seenIds.has(m.article.id)) {
-      seenIds.add(m.article.id);
-      topArticles.push(m.article);
+  const low = text.toLowerCase();
+  for (const st of ds.states) {
+    if (hits.length >= 2) break;
+    if (seen.has(st.stateCode)) continue;
+    const nameRx = new RegExp(`\\b${st.stateName.toLowerCase().replace(/\./g, '\\.')}\\b`, 'i');
+    if (nameRx.test(low)) {
+      seen.add(st.stateCode);
+      hits.push(st);
     }
   }
 
-  return topArticles;
-}
-
-function formatGroundedKbSection(
-  topArticles: MedicalArticle[],
-  preScreenAlerts: RedFlagAlert[]
-): string | null {
-  if (topArticles.length === 0) return null;
-  const primary = topArticles[0];
-  const kbLines: string[] = [
-    `Primary Match: ${primary.title} [[kb:${primary.id}]] (Acuity: ${primary.acuityRange})`
-  ];
-  if (topArticles[1]) {
-    kbLines.push(
-      `Secondary Match: ${topArticles[1].title} [[kb:${topArticles[1].id}]] (Acuity: ${topArticles[1].acuityRange})`
-    );
-  }
-
-  const wtsc = primary.whenToSeekCare;
-  const hasTriggeredEmergency = preScreenAlerts.some((a) => a.tier <= 2);
-
-  if (hasTriggeredEmergency) {
-    // Emergency pre-screener fired: highlight urgent/emergency disposition criteria prominently
-    if (wtsc.emergency911.length > 0) {
-      kbLines.push(`- Tier 1 (Call 911): ${wtsc.emergency911.slice(0, 2).join('; ')}`);
-    }
-    if (wtsc.emergencyDeptNow.length > 0) {
-      kbLines.push(`- Tier 2 (ER Now): ${wtsc.emergencyDeptNow.slice(0, 2).join('; ')}`);
-    }
-    if (primary.redFlags.length > 0) {
-      kbLines.push(`- Red Flags: ${primary.redFlags.slice(0, 4).join('; ')}`);
-    }
-  } else {
-    // No emergency pre-screen fired: lead with accurate tier boundaries so small models
-    // neither panic-escalate mild illnesses nor falsely downgrade Tier 3/4 conditions to Tier 5
-    if (wtsc.homeSelfCare && wtsc.homeSelfCare.length > 0) {
-      kbLines.push(`- Tier 5 (Supportive Home Care): ${wtsc.homeSelfCare.slice(0, 2).join('; ')}`);
-    }
-    if (wtsc.routinePrimaryCare.length > 0) {
-      kbLines.push(`- Tier 4 (Primary Care 24-72h): ${wtsc.routinePrimaryCare.slice(0, 2).join('; ')}`);
-    }
-    if (wtsc.urgentSameDay.length > 0) {
-      kbLines.push(`- Tier 3 (Urgent Care 4-24h): ${wtsc.urgentSameDay.slice(0, 2).join('; ')}`);
-    }
-    if (primary.selfCareAndManagement.length > 0) {
-      kbLines.push(
-        `- Supportive Care & Next Steps: ${primary.selfCareAndManagement.slice(0, 2).join('; ')}`
-      );
-    }
-    const conditionalEscalations = [
-      ...wtsc.emergency911.slice(0, 1),
-      ...wtsc.emergencyDeptNow.slice(0, 1)
-    ];
-    if (conditionalEscalations.length > 0) {
-      kbLines.push(
-        `- Return Precautions (ONLY escalate to ER/911 if these warning signs are present or develop): ${conditionalEscalations.join('; ')}`
-      );
-    }
-  }
-
-  if (primary.contraindicationsAndCautions.length > 0) {
-    kbLines.push(`- Key Cautions: ${primary.contraindicationsAndCautions.slice(0, 3).join('; ')}`);
-  }
-  if (primary.calculators && primary.calculators.length > 0) {
-    kbLines.push(`- Relevant Calculator(s): ${primary.calculators.join(', ')}`);
-  }
-
-  return `[GROUNDED LOCAL KB REFERENCE]:\n${kbLines.join('\n')}`;
-}
-
-function formatCachedDrugSafetySection(
-  positiveText: string,
-  fallbackText: string,
-  includeProfile: boolean,
-  profile: HealthProfile | null
-): { section: string | null; matchedDrugIds: string[] } {
-  const drugDataset = getCachedDrugSafety();
-  if (!drugDataset) return { section: null, matchedDrugIds: [] };
-
-  const searchCorpus = [
-    positiveText || fallbackText,
-    ...(includeProfile && profile ? profile.medications.map((m) => m.name) : [])
-  ]
-    .join(' ')
-    .toLowerCase();
-
-  const matchedDrugIds: string[] = [];
-  const drugHits: string[] = [];
-
-  for (const d of drugDataset.drugs) {
-    if (drugHits.length >= 2) break;
-    const names = [d.genericName, ...d.brandNames]
-      .map((n) => n.toLowerCase().trim())
-      .filter((n) => n.length >= 4);
-    const matched = names.some((n) => {
-      const idx = searchCorpus.indexOf(n);
-      if (idx === -1) return false;
-      const before = idx > 0 ? searchCorpus[idx - 1] : ' ';
-      const after = idx + n.length < searchCorpus.length ? searchCorpus[idx + n.length] : ' ';
-      return !/[a-z0-9]/.test(before) && !/[a-z0-9]/.test(after);
-    });
-    if (matched) {
-      matchedDrugIds.push(d.id);
-      const cue = [
-        d.highRiskFlag !== 'none' ? `Flag=${d.highRiskFlag}` : '',
-        d.boxedWarning ? `Boxed Warning: ${d.boxedWarning.slice(0, 180)}` : '',
-        d.drugInteractions ? `Interactions: ${d.drugInteractions.slice(0, 180)}` : ''
-      ]
-        .filter(Boolean)
-        .join(' | ');
-      if (cue) {
-        drugHits.push(`- ${d.genericName} [[drug:${d.id}]]: ${cue}`);
-      }
-    }
-  }
-
-  return {
-    section: drugHits.length > 0 ? `[FDA DRUG SAFETY]:\n${drugHits.join('\n')}` : null,
-    matchedDrugIds
-  };
-}
-
-const HIGH_SIGNAL_LAB_TRIGGERS: Array<{ pattern: RegExp; query: string }> = [
-  { pattern: /\b(?:potassium|k\+|hyperkalemia|hypokalemia)\b/i, query: 'potassium' },
-  { pattern: /\b(?:sodium|na\+|hyponatremia|hypernatremia)\b/i, query: 'sodium' },
-  { pattern: /\btroponin\b/i, query: 'troponin' },
-  { pattern: /\bd-?dimer\b/i, query: 'd-dimer' },
-  { pattern: /\b(?:creatinine|egfr|bun)\b/i, query: 'creatinine' },
-  { pattern: /\b(?:lipase|amylase)\b/i, query: 'lipase' },
-  { pattern: /\b(?:hba1c|a1c|ketones?|blood\s+glucose)\b/i, query: 'ketones' },
-  { pattern: /\b(?:lactate|lactic\s+acid)\b/i, query: 'lactate' },
-  { pattern: /\b(?:inr|prothrombin)\b/i, query: 'prothrombin time' },
-  { pattern: /\b(?:wbc|white\s+blood\s+cell|cbc)\b/i, query: 'complete blood count' }
-];
-
-function formatCachedLabTestsSection(
-  combinedText: string
-): { section: string | null; matchedLabIds: string[] } {
-  const labDataset = getCachedLabTests();
-  if (!labDataset) return { section: null, matchedLabIds: [] };
-
-  const matchedLabIds: string[] = [];
-  const labHits: string[] = [];
-  const seenIds = new Set<string>();
-
-  for (const trigger of HIGH_SIGNAL_LAB_TRIGGERS) {
-    if (labHits.length >= 2) break;
-    if (!trigger.pattern.test(combinedText)) continue;
-    const hit = searchLabTestsInMemory(labDataset, trigger.query, 1)[0];
-    if (hit && !seenIds.has(hit.id)) {
-      seenIds.add(hit.id);
-      matchedLabIds.push(hit.id);
-      const meaning = (hit.whatResultsMean || hit.whatIsIt || '').slice(0, 220).trim();
-      labHits.push(`- ${hit.title} [[lab:${hit.id}]]: ${meaning}`);
-    }
-  }
-
-  return {
-    section: labHits.length > 0 ? `[NIH LAB TEST REFERENCE]:\n${labHits.join('\n')}` : null,
-    matchedLabIds
-  };
-}
-
-function formatCompactVitalsCheckSection(
-  vitals: VitalSigns | undefined,
-  combinedText: string,
-  includeProfile: boolean,
-  profile: HealthProfile | null
-): string | null {
-  if (!vitals || Object.keys(vitals).length === 0) return null;
-
-  // Detect infant/child age in months/years when mentioned or in profile
-  const moMatch = combinedText.match(/\b(\d+(?:\.\d+)?)[- ]?(?:month|mo)[- ]old\b/i);
-  const wkMatch = combinedText.match(/\b(\d+)[- ]?(?:week|wk)[- ]old\b/i);
-  const yrMatch = combinedText.match(/\b(\d+)[- ]?(?:year|yr)[- ]old\b/i);
-  let ageYears: number | undefined = includeProfile && profile?.ageYears !== null && profile?.ageYears !== undefined
-    ? profile.ageYears
-    : undefined;
-  let ageMonths: number | undefined;
-  if (wkMatch) {
-    ageMonths = Number(wkMatch[1]) / 4.345;
-    ageYears = ageMonths / 12;
-  } else if (moMatch) {
-    ageMonths = Number(moMatch[1]);
-    ageYears = ageMonths / 12;
-  } else if (yrMatch) {
-    ageYears = Number(yrMatch[1]);
-    if (ageYears < 18) ageMonths = ageYears * 12;
-  }
-
-  const isPediatric = ageYears !== undefined && ageYears < 12;
-  const calc = isPediatric
-    ? runClinicalCalculator('peds_vitals_fever', {
-        ...(ageMonths !== undefined ? { age_months: ageMonths } : { age_years: ageYears }),
-        ...vitals
-      })
-    : runClinicalCalculator('vitals_check', {
-        ...(ageYears !== undefined ? { age_years: ageYears } : {}),
-        ...vitals
-      });
-
-  if (calc.riskLevel === 'low') return null;
-  return `[DETERMINISTIC VITALS CHECK (${calc.name})]: Risk=${calc.riskLevel.toUpperCase()} | ${calc.breakdown.join('; ')} -> ${calc.recommendedAction}`;
+  return hits;
 }
 
 /**
- * Deterministic (<3 ms) code-first clinical pre-grounding for compact/local models
- * (Chrome Built-in AI and WebLLM). Supplies profile risk flags, pinned/negation-clean
- * Tier 1 KB monographs, cached FDA drug & NIH lab cues, and abnormal vitals math.
+ * Deterministic (<5 ms) code-first legal pre-grounding for compact/local models
+ * (WebLLM Qwen3.5-4B & Chrome Built-in AI). Injects active matter summary,
+ * matched 50-state profile, top Tier 1 legal playbook, matched federal rules,
+ * contract clause cues, and top Project Vault excerpts.
  */
-export function buildCompactPreGroundingBlock(
-  combinedText: string,
-  includeProfile: boolean,
-  profile: HealthProfile | null,
-  preScreenAlerts: RedFlagAlert[],
-  vitals?: VitalSigns
-): CompactPreGroundingResult {
+export function buildCompactLegalPreGroundingBlock(options: {
+  combinedText: string;
+  includeProject: boolean;
+  project: LegalProject | null;
+  vaultDocuments?: ProjectDocument[];
+  preScreenAlerts: LegalRiskAlert[];
+}): CompactLegalPreGroundingResult {
   const parts: string[] = [];
+  const matchedPlaybookIds: string[] = [];
+  const matchedRuleIds: string[] = [];
+  const matchedStateCodes: string[] = [];
+  const matchedClauseIds: string[] = [];
+  const matchedDocIds: string[] = [];
 
-  const profileSection = formatCompactProfileSummary(includeProfile, profile);
-  if (profileSection) parts.push(profileSection);
+  // 1. Project Summary
+  if (options.includeProject && options.project) {
+    const p = options.project;
+    const bits = [
+      `Matter: ${p.name} (${p.matterType})`,
+      `Jurisdiction: ${p.jurisdiction}`,
+      `Client Role: ${p.clientRole}`
+    ];
+    if (p.deadlines.length > 0) {
+      bits.push(
+        `Deadlines: ${p.deadlines
+          .slice(0, 3)
+          .map((d) => `${d.label} (${d.date})`)
+          .join('; ')}`
+      );
+    }
+    parts.push(`[ACTIVE PROJECT SUMMARY]: ${bits.join(' | ')}`);
+  }
 
-  const vitalsSection = formatCompactVitalsCheckSection(vitals, combinedText, includeProfile, profile);
-  if (vitalsSection) parts.push(vitalsSection);
+  // 2. State Law Reference (Tier 5)
+  const states = detectMentionedStates(options.combinedText, options.project, options.includeProject);
+  if (states.length > 0) {
+    const lines = states.map((st) => {
+      matchedStateCodes.push(st.stateCode);
+      return `- ${st.stateName} [[state:${st.stateCode.toLowerCase()}]] (${st.federalCircuit}): Answer=${st.civilProcedure.standardAnswerDeadline} | Fault=${st.civilProcedure.comparativeFaultRule} | Non-Compete=${st.contractsAndEmployment.nonCompeteStatus} (${st.contractsAndEmployment.nonCompeteSummary.slice(0, 140)}) | Worker=${st.contractsAndEmployment.workerClassificationStandard} | Recording=${st.privacyEvidenceAndConsumer.recordingConsent} | Written Contract SOL=${st.statutesOfLimitations.writtenContract} | PI SOL=${st.statutesOfLimitations.personalInjury} | Deposit Return=${st.realEstateAndLandlordTenant.securityDepositReturnDays}`;
+    });
+    parts.push(`[STATE LAW REFERENCE]:\n${lines.join('\n')}`);
+  }
 
-  const positiveText = stripNegatedClauses(combinedText);
-  const topArticles = selectCompactKbArticles(positiveText, combinedText, preScreenAlerts);
-  const kbSection = formatGroundedKbSection(topArticles, preScreenAlerts);
-  if (kbSection) parts.push(kbSection);
-
-  const drugRes = formatCachedDrugSafetySection(
-    positiveText,
-    combinedText,
-    includeProfile,
-    profile
+  // 3. Tier 1 Legal Playbook (Pinned from pre-screener first, then negation-stripped BM25)
+  const positiveText = stripNegatedClauses(options.combinedText);
+  const topPlaybooks: LegalPlaybook[] = [];
+  const seenPb = new Set<string>();
+  for (const a of options.preScreenAlerts) {
+    if (a.kbArticleId && !seenPb.has(a.kbArticleId)) {
+      const pb = getPlaybookById(a.kbArticleId);
+      if (pb) {
+        seenPb.add(pb.id);
+        topPlaybooks.push(pb);
+      }
+    }
+  }
+  const kbHits = searchLegalKB(positiveText || options.combinedText, { limit: 3 }).filter(
+    (m) => m.score >= 6
   );
-  if (drugRes.section) parts.push(drugRes.section);
+  for (const h of kbHits) {
+    if (topPlaybooks.length >= 2) break;
+    if (!seenPb.has(h.playbook.id)) {
+      seenPb.add(h.playbook.id);
+      topPlaybooks.push(h.playbook);
+    }
+  }
+  if (topPlaybooks.length > 0) {
+    const primary = topPlaybooks[0];
+    for (const pb of topPlaybooks) matchedPlaybookIds.push(pb.id);
+    const kbLines = [
+      `Primary Playbook: ${primary.title} [[kb:${primary.id}]] (${primary.riskRange})`,
+      `- Core Elements: ${primary.elementsOrTest.slice(0, 2).join(' | ')}`,
+      `- Deadlines & Traps: ${primary.criticalDeadlinesAndTraps.slice(0, 2).join(' | ')}`,
+      `- Authorities: ${primary.keyAuthorities.slice(0, 3).join('; ')}`
+    ];
+    if (topPlaybooks[1]) {
+      kbLines.push(`Secondary Playbook: ${topPlaybooks[1].title} [[kb:${topPlaybooks[1].id}]]`);
+    }
+    parts.push(`[GROUNDED LEGAL KB]:\n${kbLines.join('\n')}`);
+  }
 
-  const labRes = formatCachedLabTestsSection(combinedText);
-  if (labRes.section) parts.push(labRes.section);
+  // 4. Cached Tier 2 Federal Rules
+  const rulesDs = getCachedFederalRules();
+  if (rulesDs) {
+    const ruleHits = searchFederalRulesInMemory(rulesDs, positiveText || options.combinedText, {
+      limit: 2
+    });
+    if (ruleHits.length > 0 && /\b(frcp|fre|frap|rule\s+\d+|u\.s\.c\.|1332|1446|ucc|hearsay|summary\s+judgment|motion\s+to\s+dismiss|subpoena|spoliation|fair\s+use|miranda|fourth\s+amendment)\b/i.test(options.combinedText)) {
+      const rLines = ruleHits.map((r) => {
+        matchedRuleIds.push(r.id);
+        return `- ${r.ruleNumber} (${r.title}) [[rule:${r.id}]]: ${r.summary.slice(0, 210)}`;
+      });
+      parts.push(`[FEDERAL RULES]:\n${rLines.join('\n')}`);
+    }
+  }
+
+  // 5. Cached Tier 3 Contract Clause Cues
+  const tplDs = getCachedTemplatesClauses();
+  if (
+    tplDs &&
+    /\b(contract|nda|msa|saas|indemnif|liability\s+cap|consequential|auto[- ]?renew|redline|non[- ]?compete|arbitration|background\s+ip)\b/i.test(
+      options.combinedText
+    )
+  ) {
+    const clHits = searchTemplatesAndClausesInMemory(tplDs, options.combinedText, {
+      kind: 'clause',
+      limit: 2
+    });
+    if (clHits.length > 0) {
+      const cLines = clHits.map((c) => {
+        matchedClauseIds.push(c.id);
+        return c.kind === 'clause'
+          ? `- ${c.title} [[clause:${c.id}]]: Risk signals: ${c.riskSignals.slice(0, 2).join('; ')}`
+          : `- ${c.title} [[tpl:${c.id}]]: ${c.summary.slice(0, 140)}`;
+      });
+      parts.push(`[CONTRACT CLAUSES]:\n${cLines.join('\n')}`);
+    }
+  }
+
+  // 6. Top Project Vault Excerpts (if uploaded discovery exhibits exist)
+  if (options.includeProject && options.vaultDocuments && options.vaultDocuments.length > 0) {
+    const docHits = searchProjectVaultDocuments(options.vaultDocuments, options.combinedText, {
+      limit: 2
+    });
+    if (docHits.length > 0) {
+      const dLines = docHits.map((h) => {
+        if (!matchedDocIds.includes(h.docId)) matchedDocIds.push(h.docId);
+        return `- ${h.docName} (${h.batesNumber}) ${h.citationToken}: "${h.excerpt.slice(0, 240)}"`;
+      });
+      parts.push(`[PROJECT VAULT EXCERPTS]:\n${dLines.join('\n')}`);
+    }
+  }
 
   return {
     block: parts.length > 0 ? `\n\n${parts.join('\n\n')}` : '',
-    matchedArticleIds: topArticles.map((a) => a.id),
-    matchedDrugIds: drugRes.matchedDrugIds,
-    matchedLabIds: labRes.matchedLabIds
+    matchedPlaybookIds,
+    matchedRuleIds,
+    matchedStateCodes,
+    matchedClauseIds,
+    matchedDocIds
   };
 }

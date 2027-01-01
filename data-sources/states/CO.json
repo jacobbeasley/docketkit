@@ -1,0 +1,85 @@
+{
+  "caveats": [
+    "Local judicial district, county, and municipal court rules (including Denver County Court procedures) may alter filing requirements, deadlines, and small claims practice.",
+    "Limitations periods, accrual, and tolling (including the discovery rule under C.R.S. \u00a7 13-80-108 and 182-day governmental immunity notice under C.R.S. \u00a7 24-10-109) depend on claim-specific facts and statutory exceptions.",
+    "Annual CDLE non-compete compensation thresholds and recent 2024-2026 housing and privacy enactments should be verified against the current official codified Colorado Revised Statutes."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "C.R.S. \u00a7 13-20-1101 authorizes an expedited special motion to dismiss (generally within 63 days of service) for claims arising from protected speech or petitioning on a public issue, automatically stays discovery, requires the plaintiff to show a reasonable likelihood of prevailing, and mandates attorney fees for prevailing defendants.",
+    "comparativeFaultRule": "modified_50",
+    "comparativeFaultSummary": "Modified comparative negligence (50% bar) under C.R.S. \u00a7 13-21-111: a plaintiff may recover proportionally reduced damages only if the plaintiff's negligence is not as great as (strictly less than 50% of) the combined negligence of the parties against whom recovery is sought; paired with pro rata several liability under C.R.S. \u00a7 13-21-111.5.",
+    "proceduralCode": "Colorado Rules of Civil Procedure (C.R.C.P.)",
+    "standardAnswerDeadline": "21 days after in-state service (35 days if served outside Colorado or by publication, under C.R.C.P. 12(a))"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy wrongful discharge (Martin Marietta Corp. v. Lorenz)",
+      "Implied contract based on employee handbooks or employer assurances",
+      "Promissory estoppel (detrimental reliance on clear employer promises)",
+      "Statutory anti-discrimination and anti-retaliation protections (C.R.S. \u00a7 24-34-402)"
+    ],
+    "autoRenewalLawSummary": "Under C.R.S. \u00a7 6-1-732, automatic renewal contracts require clear and conspicuous pre-purchase disclosure of renewal terms, recurring charges, and cancellation policies, advance reminder notices for qualifying terms, and a simple, cost-effective cancellation mechanism.",
+    "nonCompeteStatus": "heavily_restricted",
+    "nonCompeteSummary": "Void by default under C.R.S. \u00a7 8-2-113 with up to $5,000 per-worker statutory penalties. Permitted only for trade-secret protection of highly compensated workers meeting annual CDLE thresholds ($130,014 in 2026 for non-competes; 60% / $78,008.40 for customer non-solicits) or bona fide business sales (duration-capped for minority owners under SB 25-083, eff. Aug. 6, 2025, which also bans non-competes and patient non-solicits for physicians, PAs, APRNs, dentists, and certified midwives).",
+    "workerClassificationStandard": "modified_abc",
+    "workerClassificationSummary": "Under C.R.S. \u00a7 8-70-115 (Colorado Employment Security Act), workers are presumed employees unless the hiring entity proves a two-prong test: (1) freedom from control and direction in contract and in fact, and (2) engagement in an independent trade, occupation, profession, or business; a signed agreement meeting nine statutory factors creates a rebuttable presumption, though actual working conditions control."
+  },
+  "courtSystem": {
+    "highestCourt": "Colorado Supreme Court",
+    "intermediateAppellate": "Colorado Court of Appeals",
+    "smallClaimsCitation": "C.R.S. \u00a7 13-6-403",
+    "smallClaimsLimit": "$7,500",
+    "trialCourt": "Colorado District Courts (general jurisdiction) and County Courts (limited civil jurisdiction up to $25,000, including Small Claims Division)"
+  },
+  "federalCircuit": "10th Circuit",
+  "id": "state-co",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "leg.colorado.gov",
+    "coloradojudicial.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "Colorado General Assembly (Statutes & Bills)",
+      "url": "https://leg.colorado.gov"
+    },
+    {
+      "label": "Colorado Judicial Branch (State Courts)",
+      "url": "https://www.coloradojudicial.gov"
+    },
+    {
+      "label": "Colorado Legal Services (Civil Legal Aid)",
+      "url": "https://www.coloradolegalservices.org"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "Colorado Privacy Act (C.R.S. \u00a7 6-1-1301 et seq.), effective July 1, 2023 (expanded by HB 24-1130 biometric/neural data rules eff. July 1, 2025, and SB 24-041 minor protections eff. Oct. 1, 2025; enforced exclusively by the Attorney General and district attorneys with no private right of action)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent state under C.R.S. \u00a7 18-9-303 (wiretapping) and C.R.S. \u00a7 18-9-304 (eavesdropping): recording a telephone, electronic, or in-person communication is lawful if at least one party to the communication consents.",
+    "udapStatute": "Colorado Consumer Protection Act (CCPA), C.R.S. \u00a7 6-1-101 et seq."
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "10 days written demand to pay or vacate for standard residential leases (C.R.S. \u00a7 13-40-104(1)(d)); 5 days for qualifying exempt single-family landlords owning 5 or fewer properties; 30 days if covered by federal CARES Act; for-cause eviction protections apply under HB 24-1098",
+    "habitabilitySummary": "Implied warranty of habitability (C.R.S. \u00a7 38-12-503 et seq., strengthened by SB 24-094): landlords must commence remedial action within 24 hours for life, health, or safety hazards and 72 hours for other habitability defects, face rebuttable breach presumptions if unresolved within 7-14 days, and may owe comparable alternative housing during urgent repairs.",
+    "securityDepositCap": "2 months' rent (C.R.S. \u00a7 38-12-102.5); additional refundable pet deposits capped at $300",
+    "securityDepositReturnDays": "30 days after lease termination or surrender (up to 60 days if specified in the lease) under C.R.S. \u00a7 38-12-103 (updated by HB 25-1249, eff. Jan. 1, 2026), with itemized statement and 14-day duty to produce supporting documentation upon request"
+  },
+  "stateCode": "CO",
+  "stateName": "Colorado",
+  "statutesOfLimitations": {
+    "citations": [
+      "C.R.S. \u00a7 13-80-101",
+      "C.R.S. \u00a7 13-80-102",
+      "C.R.S. \u00a7 13-80-103.5",
+      "C.R.S. \u00a7 13-80-108",
+      "C.R.S. \u00a7 8-4-122"
+    ],
+    "employmentWage": "2 years for unpaid wages or compensation under C.R.S. \u00a7 8-4-122 (3 years for willful violations)",
+    "fraud": "3 years from discovery or when the fraud should have been discovered with reasonable diligence",
+    "oralContract": "3 years general (6 years for liquidated debt or determinable amount of money due under C.R.S. \u00a7 13-80-103.5(1)(a))",
+    "personalInjury": "2 years general tort/negligence (3 years for bodily injury arising out of the use or operation of a motor vehicle)",
+    "propertyDamage": "2 years general tort/negligence (3 years if arising out of the use or operation of a motor vehicle)",
+    "writtenContract": "3 years general and UCC contracts (6 years for liquidated debt or determinable amount of money due under C.R.S. \u00a7 13-80-103.5(1)(a))"
+  }
+}

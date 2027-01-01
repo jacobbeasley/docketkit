@@ -30,7 +30,7 @@ export const DEFAULT_MODELS: Record<ProviderId, string> = {
 export function createDefaultSettings(): ProviderSettings {
   return {
     schemaVersion: SETTINGS_SCHEMA_VERSION,
-    activeProvider: 'gemini',
+    activeProvider: 'selfhosted',
     keyStorageMode: 'local',
     reasoningDepth: 'auto',
     models: { ...DEFAULT_MODELS },
@@ -119,7 +119,6 @@ class SettingsStore {
     adapterDescription: ''
   });
 
-  // Shown strictly on hardware-capable desktop WebGPU machines (3B–9B models; never <1B or mobile)
   get showWebLLM(): boolean {
     return this.webgpu.checked && this.webgpu.supported && this.webgpu.canRun3B;
   }
@@ -157,8 +156,12 @@ class SettingsStore {
         this.data.selfhostedBaseUrl.trim().length > 0 && this.activeModel.trim().length > 0
       );
     }
-    if (p === 'openai' && this.data.openaiBaseUrl && !this.data.openaiBaseUrl.includes('api.openai.com')) {
-      return true; // Local OpenAI-compatible servers (Ollama/LM Studio) may not require a key
+    if (
+      p === 'openai' &&
+      this.data.openaiBaseUrl &&
+      !this.data.openaiBaseUrl.includes('api.openai.com')
+    ) {
+      return true;
     }
     return this.activeApiKey.trim().length > 0;
   }
@@ -166,12 +169,8 @@ class SettingsStore {
   get isLocalProvider(): boolean {
     const p = this.data.activeProvider;
     if (p === 'browser' || p === 'webllm') return true;
-    if (p === 'selfhosted' && isLoopbackUrl(this.data.selfhostedBaseUrl)) {
-      return true;
-    }
-    if (p === 'openai' && isLoopbackUrl(this.data.openaiBaseUrl)) {
-      return true;
-    }
+    if (p === 'selfhosted' && isLoopbackUrl(this.data.selfhostedBaseUrl)) return true;
+    if (p === 'openai' && isLoopbackUrl(this.data.openaiBaseUrl)) return true;
     return false;
   }
 
@@ -238,29 +237,16 @@ class SettingsStore {
 
   setBrowserAiStatus(status: BrowserAiStatus): void {
     this.browserAiStatus = status;
-    // Auto-select free on-device Chrome AI only when no cloud key or keyless local/self-hosted provider is configured
-    const hasAnyKey = Object.values(this.data.keys).some((k) => k.trim().length > 0);
-    const hasExplicitNonKeyProvider =
-      this.data.activeProvider === 'selfhosted' ||
-      this.data.activeProvider === 'webllm' ||
-      (this.data.activeProvider === 'openai' &&
-        !this.data.openaiBaseUrl.includes('api.openai.com'));
-    if (!hasAnyKey && !hasExplicitNonKeyProvider && status.availability === 'available') {
-      this.data.activeProvider = 'browser';
-      this.persist();
-    }
   }
 
   setWebGPUCapability(cap: WebGPUCapability): void {
     this.webgpu = cap;
-    // Auto-match WebLLM model precision (f16 vs f32) when GPU lacks shader-f16
     if (cap.supported && !cap.hasF16 && this.data.models.webllm.includes('q4f16_1')) {
       this.data.models.webllm = 'Qwen3.5-4B-q4f32_1-MLC';
     }
-    // If active provider was webllm on another machine but this one isn't capable, fall back cleanly
     if (this.data.activeProvider === 'webllm' && !(cap.supported && cap.canRun3B)) {
       this.data.activeProvider =
-        this.browserAiStatus.availability === 'available' ? 'browser' : 'gemini';
+        this.browserAiStatus.availability === 'available' ? 'browser' : 'selfhosted';
     }
     this.persist();
   }

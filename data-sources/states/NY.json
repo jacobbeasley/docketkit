@@ -1,0 +1,84 @@
+{
+  "caveats": [
+    "New York trial court jurisdiction, small claims caps ($3,000-$10,000), and local rules (including NYC Housing Court, Uniform Civil Rules, and NYC DCWP regulations) vary significantly by municipality and court tier.",
+    "Statutes of limitations and government-claim prerequisites (such as General Municipal Law \u00a7 50-e 90-day notices of claim, Court of Claims Act deadlines, and CPLR tolling rules) carry strict exceptions and shorter deadlines.",
+    "Recent 2025-2026 statutory enactments (including CPLR \u00a7 1411(b), GBL \u00a7 527-a, GOL \u00a7 7-107, and Labor Law Art. 37) and municipal Good Cause Eviction opt-ins should be verified against current codified text on nysenate.gov."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Expanded in 2020 under Civil Rights Law \u00a7\u00a7 70-a and 76-a (with CPLR 3211(g)): covers public petition and communications on issues of public interest, automatically stays discovery upon motion, shifts burden to plaintiff to show a substantial basis in law and clear and convincing evidence of actual malice, and mandates attorney's fees and costs upon dismissal.",
+    "comparativeFaultRule": "pure_comparative",
+    "comparativeFaultSummary": "Pure comparative fault applies generally under CPLR \u00a7 1411(a), reducing damages in proportion to plaintiff's culpable conduct without barring recovery. Effective May 26, 2026 (L. 2026, ch. 58, Part EE), CPLR \u00a7 1411(b) establishes a 51% modified comparative fault bar for motor vehicle personal injury actions (Insurance Law Art. 51) commenced on or after that date.",
+    "proceduralCode": "New York Civil Practice Law and Rules (CPLR)",
+    "standardAnswerDeadline": "20 days after personal delivery within NY; 30 days after completion of service for all other service methods (CPLR \u00a7\u00a7 320(a), 3012)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Express or implied-in-fact contractual limitation (specific written job-security assurances relied upon, Weiner v. McGraw-Hill)",
+      "Statutory anti-discrimination and anti-retaliation protections (NYSHRL Exec. Law \u00a7 296; Labor Law \u00a7 215)",
+      "Whistleblower protections covering employees and qualifying natural-person contractors (Labor Law \u00a7\u00a7 740, 741)"
+    ],
+    "autoRenewalLawSummary": "GBL \u00a7\u00a7 527 and 527-a (strengthened effective Nov. 5, 2025) require clear pre-consent disclosures, affirmative consent, 15-to-45-day reminders for 1+ year terms, 5-to-30-day advance notice for price increases or material changes (requiring affirmative consent or 14-day post-charge pro-rata cancellation), and click-to-cancel parity across enrollment mediums (plus NYC DCWP Click-to-Cancel rule effective Oct. 1, 2026).",
+    "nonCompeteStatus": "enforceable_reasonable",
+    "nonCompeteSummary": "No general statewide statutory ban (2023 ban vetoed; 2025-2026 bills not enacted). Enforceable if reasonable in duration, geography, and scope to protect a legitimate business interest without undue employee hardship (BDO Seidman v. Hirshberg). Statutory bans apply to non-management broadcast employees (Labor Law \u00a7 202-k) and certain stay-or-pay employment promissory notes (Labor Law Art. 37, eff. Dec. 19, 2026).",
+    "workerClassificationStandard": "economic_realities_common_law",
+    "workerClassificationSummary": "New York applies a common-law supervision, direction, and control test generally across labor, unemployment, and workers' compensation law, while statutory ABC tests govern construction (Labor Law Art. 25-B) and commercial goods transportation (Labor Law Art. 25-C). Covered freelance contractors ($800+ single or 120-day aggregate) receive written-contract and 30-day payment protections under the Freelance Isn't Free Act (GBL Art. 44-A)."
+  },
+  "courtSystem": {
+    "highestCourt": "New York Court of Appeals",
+    "intermediateAppellate": "Appellate Division of the Supreme Court (Four Judicial Departments); Appellate Terms (First and Second Departments)",
+    "smallClaimsCitation": "NYCCCA \u00a7 1801; UCCA \u00a7 1801; UDCA \u00a7 1801; UJCA \u00a7 1801",
+    "smallClaimsLimit": "$10,000 (NYC Civil Court); $5,000 (City and District Courts); $3,000 (Town and Village Justice Courts)",
+    "trialCourt": "Supreme Court (general jurisdiction); County, Family, Surrogate's, Court of Claims, NYC Civil/Criminal, District, City, and Town/Village Justice Courts (limited/specialized)"
+  },
+  "federalCircuit": "2nd Circuit",
+  "id": "state-ny",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "nysenate.gov",
+    "nycourts.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "New York State Senate \u2014 Consolidated Laws of New York",
+      "url": "https://www.nysenate.gov/legislation/laws"
+    },
+    {
+      "label": "New York State Unified Court System (NYCourts.gov)",
+      "url": "https://www.nycourts.gov/"
+    },
+    {
+      "label": "LawHelpNY \u2014 New York Free Civil Legal Aid Portal",
+      "url": "https://www.lawhelpny.org/"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "None enacted (sector-specific / breach notice laws apply, including SHIELD Act GBL \u00a7\u00a7 899-aa & 899-bb, Child Data Protection Act eff. June 20, 2025, and Algorithmic Pricing Disclosure Act GBL \u00a7 349-a)",
+    "recordingConsent": "one_party",
+    "recordingConsentSummary": "One-party consent under N.Y. Penal Law \u00a7\u00a7 250.00 and 250.05: a participant in an in-person or telephone/electronic conversation may lawfully record it without notifying other parties, while third-party interception without any participant's consent is Class E felony eavesdropping.",
+    "udapStatute": "Deceptive Acts and Practices & False Advertising (N.Y. Gen. Bus. Law \u00a7\u00a7 349, 350)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "14-day written rent demand required before filing a nonpayment summary proceeding (RPAPL \u00a7 711(2)); covered market-rate units are also subject to Good Cause Eviction pleading and rent-increase rules (RPL Art. 6-A, mandatory in NYC and opt-in statewide).",
+    "habitabilitySummary": "Non-waivable implied warranty of habitability in all residential leases requiring premises fit for human habitation and free of hazardous conditions (RPL \u00a7 235-b); tenants may recover rent abatements or assert breach as a defense without expert testimony.",
+    "securityDepositCap": "1 month's rent statewide for residential units, including market-rate and rent-stabilized/ETPA-regulated apartments (GOL \u00a7\u00a7 7-108, 7-107)",
+    "securityDepositReturnDays": "14 days after tenant vacates with an itemized deduction statement; missing the 14-day deadline forfeits all right to retain any portion, and willful violations carry up to 2x punitive damages (GOL \u00a7 7-108(1-a)(e), (g))"
+  },
+  "stateCode": "NY",
+  "stateName": "New York",
+  "statutesOfLimitations": {
+    "citations": [
+      "CPLR \u00a7 213(2), (8)",
+      "CPLR \u00a7 214(4)-(5)",
+      "CPLR \u00a7 214-a, \u00a7 214-c, \u00a7 215(3)",
+      "UCC \u00a7 2-725",
+      "Labor Law \u00a7 198(3)"
+    ],
+    "employmentWage": "6 years from violation under NY Labor Law (Labor Law \u00a7 198(3)); tolled during NYSDOL administrative proceedings",
+    "fraud": "Greater of 6 years from accrual or 2 years from discovery/reasonable diligence (CPLR \u00a7 213(8))",
+    "oralContract": "6 years from breach (CPLR \u00a7 213(2))",
+    "personalInjury": "3 years from accrual (CPLR \u00a7 214(5)); 2.5 years for medical/dental/podiatric malpractice (CPLR \u00a7 214-a); 1 year for intentional torts (CPLR \u00a7 215(3)); 3 years from discovery for toxic exposure (CPLR \u00a7 214-c)",
+    "propertyDamage": "3 years from injury (CPLR \u00a7 214(4)); 3 years from discovery for latent toxic exposure (CPLR \u00a7 214-c)",
+    "writtenContract": "6 years from breach (CPLR \u00a7 213(2)); 4 years for UCC sale of goods (UCC \u00a7 2-725)"
+  }
+}

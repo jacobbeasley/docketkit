@@ -1,14 +1,14 @@
 import { createId } from '../stores/storage';
 import type { AgentImagePart, ChatAttachment, ProviderId } from '../types/ai';
-import type { VitalSigns } from '../types/medical';
-import { parseClinicalDocumentText } from './documentParser';
+import { extractTextFromDocxBytes } from './docxParser';
+import { parseLegalDocumentText } from './legalDocumentParser';
 
 export const LARGE_PASTE_CHAR_THRESHOLD = 800;
 export const LARGE_PASTE_LINE_THRESHOLD = 12;
-export const MAX_ATTACHMENTS_PER_MESSAGE = 5;
-export const MAX_FILE_SIZE_MB = 20;
+export const MAX_ATTACHMENTS_PER_MESSAGE = 6;
+export const MAX_FILE_SIZE_MB = 25;
 const MAX_IMAGE_EDGE_PX = 1280;
-const MAX_PDF_PAGES_TEXT = 60;
+const MAX_PDF_PAGES_TEXT = 120;
 const MAX_SCANNED_PDF_PAGES_RENDER = 6;
 
 export const MULTIMODAL_IMAGE_PROVIDERS: ReadonlySet<ProviderId> = new Set([
@@ -31,20 +31,55 @@ export function shouldConvertPasteToAttachment(text: string): boolean {
   return lineCount >= LARGE_PASTE_LINE_THRESHOLD;
 }
 
+export function splitTextIntoSyntheticPages(
+  text: string,
+  charsPerPage = 3200
+): Array<{ pageNumber: number; text: string }> {
+  const trimmed = text.trim();
+  if (!trimmed) return [];
+  // Respect explicit "--- Page N ---" markers if already present
+  const markerChunks = trimmed.split(/\n*---+\s*Page\s+\d+\s*---+\n*/i).filter((s) => s.trim());
+  if (markerChunks.length > 1) {
+    return markerChunks.map((chunk, idx) => ({
+      pageNumber: idx + 1,
+      text: chunk.trim()
+    }));
+  }
+  if (trimmed.length <= charsPerPage) {
+    return [{ pageNumber: 1, text: trimmed }];
+  }
+  const pages: Array<{ pageNumber: number; text: string }> = [];
+  let offset = 0;
+  let pageNum = 1;
+  while (offset < trimmed.length) {
+    let end = Math.min(trimmed.length, offset + charsPerPage);
+    if (end < trimmed.length) {
+      const nl = trimmed.lastIndexOf('\n', end);
+      if (nl > offset + charsPerPage * 0.6) end = nl;
+    }
+    const slice = trimmed.slice(offset, end).trim();
+    if (slice) {
+      pages.push({ pageNumber: pageNum++, text: slice });
+    }
+    offset = end;
+  }
+  return pages;
+}
+
 export function createPastedTextAttachment(rawText: string, customName?: string): ChatAttachment {
   const text = rawText.replace(/\r\n/g, '\n').trim();
   const lineCount = text.split('\n').length;
-  const clinicalExtract = parseClinicalDocumentText(text);
+  const legalExtract = parseLegalDocumentText(text);
+  const pages = splitTextIntoSyntheticPages(text);
 
-  // Pick an informative label based on content
-  let autoName = customName || 'Pasted Clinical Text';
+  let autoName = customName || 'Pasted Legal Document';
   if (!customName) {
-    if (clinicalExtract.labFindings.length >= 2) {
-      autoName = 'Pasted Lab Results';
-    } else if (/discharge|after[- ]visit|summary/i.test(text.slice(0, 400))) {
-      autoName = 'Pasted Visit Summary';
-    } else if (clinicalExtract.mentionedMedications.length > 0) {
-      autoName = 'Pasted Medication / Clinical Note';
+    if (legalExtract.detectedClauses.length >= 2) {
+      autoName = 'Pasted Agreement / Contract';
+    } else if (/plaintiff|defendant|complaint|motion\s+to|court\s+of/i.test(text.slice(0, 500))) {
+      autoName = 'Pasted Pleading / Filing';
+    } else if (/from:|to:|subject:/i.test(text.slice(0, 300))) {
+      autoName = 'Pasted Correspondence / Email';
     }
   }
 
@@ -55,9 +90,11 @@ export function createPastedTextAttachment(rawText: string, customName?: string)
     mimeType: 'text/plain',
     sizeBytes: new TextEncoder().encode(text).length,
     extractedText: text,
+    pages,
+    pageCount: pages.length,
     charCount: text.length,
     lineCount,
-    clinicalExtract
+    legalExtract
   };
 }
 
@@ -100,7 +137,10 @@ function readFileAsArrayBuffer(file: Blob): Promise<ArrayBuffer> {
   });
 }
 
-async function compressImageDataUrl(rawDataUrl: string, mimeType: string): Promise<{ dataUrl: string; outMime: string }> {
+async function compressImageDataUrl(
+  rawDataUrl: string,
+  mimeType: string
+): Promise<{ dataUrl: string; outMime: string }> {
   if (typeof document === 'undefined' || typeof Image === 'undefined') {
     return { dataUrl: rawDataUrl, outMime: mimeType };
   }
@@ -129,11 +169,10 @@ async function compressImageDataUrl(rawDataUrl: string, mimeType: string): Promi
           resolve({ dataUrl: rawDataUrl, outMime: mimeType });
           return;
         }
-        // White backdrop prevents transparent PNGs turning black in JPEG
         ctx.fillStyle = '#ffffff';
         ctx.fillRect(0, 0, width, height);
         ctx.drawImage(img, 0, 0, width, height);
-        const compressed = canvas.toDataURL('image/jpeg', 0.82);
+        const compressed = canvas.toDataURL('image/jpeg', 0.84);
         resolve({ dataUrl: compressed, outMime: 'image/jpeg' });
       } catch {
         resolve({ dataUrl: rawDataUrl, outMime: mimeType });
@@ -154,9 +193,10 @@ export async function processImageFile(file: File): Promise<ChatAttachment> {
   return {
     id: createId('att'),
     kind: 'image',
-    name: file.name || 'Uploaded Photo',
+    name: file.name || 'Uploaded Exhibit Image',
     mimeType: outMime,
     sizeBytes: file.size,
+    pageCount: 1,
     imageDataUrl: dataUrl
   };
 }
@@ -169,7 +209,8 @@ export async function processTextFile(file: File): Promise<ChatAttachment> {
   if (!text) {
     throw new Error(`"${file.name}" appears to be empty.`);
   }
-  const clinicalExtract = parseClinicalDocumentText(text);
+  const legalExtract = parseLegalDocumentText(text);
+  const pages = splitTextIntoSyntheticPages(text);
 
   return {
     id: createId('att'),
@@ -178,16 +219,50 @@ export async function processTextFile(file: File): Promise<ChatAttachment> {
     mimeType: file.type || 'text/plain',
     sizeBytes: file.size,
     extractedText: text,
+    pages,
+    pageCount: pages.length,
     charCount: text.length,
     lineCount: text.split('\n').length,
-    clinicalExtract
+    legalExtract
   };
 }
 
-// Injectable PDF parser hook for fast deterministic unit tests
+export async function processDocxFile(file: File): Promise<ChatAttachment> {
+  if (file.size > MAX_FILE_SIZE_MB * 1024 * 1024) {
+    throw new Error(`"${file.name}" exceeds ${MAX_FILE_SIZE_MB} MB limit.`);
+  }
+  const bytes = new Uint8Array(await readFileAsArrayBuffer(file));
+  const text = await extractTextFromDocxBytes(bytes);
+  if (!text) {
+    throw new Error(`"${file.name}" contained no readable text.`);
+  }
+  const legalExtract = parseLegalDocumentText(text);
+  const pages = splitTextIntoSyntheticPages(text);
+
+  return {
+    id: createId('att'),
+    kind: 'docx',
+    name: file.name,
+    mimeType:
+      file.type || 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+    sizeBytes: file.size,
+    extractedText: text,
+    pages,
+    pageCount: pages.length,
+    charCount: text.length,
+    lineCount: text.split('\n').length,
+    legalExtract
+  };
+}
+
 type PdfExtractorFn = (
   data: Uint8Array
-) => Promise<{ text: string; pageCount: number; scannedPageImages?: string[] }>;
+) => Promise<{
+  text: string;
+  pageCount: number;
+  pages?: Array<{ pageNumber: number; text: string }>;
+  scannedPageImages?: string[];
+}>;
 
 let customPdfExtractorForTests: PdfExtractorFn | null = null;
 
@@ -201,12 +276,9 @@ export interface PdfTextLikeItem {
   transform?: number[];
 }
 
-/**
- * Reconstructs visual line breaks from PDF.js TextContent items using `hasEOL`
- * and baseline Y-coordinate changes (`transform[5]`), keeping tables and
- * header lines (`Allergies:`, `Medications:`, lab rows) intact for parsing.
- */
-export function joinPdfTextItems(items: ReadonlyArray<PdfTextLikeItem | Record<string, unknown>>): string {
+export function joinPdfTextItems(
+  items: ReadonlyArray<PdfTextLikeItem | Record<string, unknown>>
+): string {
   const lines: string[] = [];
   let currentLine = '';
   let lastY: number | null = null;
@@ -215,7 +287,10 @@ export function joinPdfTextItems(items: ReadonlyArray<PdfTextLikeItem | Record<s
     const item = rawItem as PdfTextLikeItem;
     if (typeof item.str !== 'string') continue;
     const text = item.str;
-    const y = Array.isArray(item.transform) && typeof item.transform[5] === 'number' ? item.transform[5] : null;
+    const y =
+      Array.isArray(item.transform) && typeof item.transform[5] === 'number'
+        ? item.transform[5]
+        : null;
 
     if (lastY !== null && y !== null && Math.abs(y - lastY) > 4) {
       if (currentLine.trim()) lines.push(currentLine.trim());
@@ -244,12 +319,22 @@ export function joinPdfTextItems(items: ReadonlyArray<PdfTextLikeItem | Record<s
 
 async function extractPdfWithPdfJs(
   data: Uint8Array
-): Promise<{ text: string; pageCount: number; scannedPageImages?: string[] }> {
+): Promise<{
+  text: string;
+  pageCount: number;
+  pages: Array<{ pageNumber: number; text: string }>;
+  scannedPageImages?: string[];
+}> {
   if (customPdfExtractorForTests) {
-    return customPdfExtractorForTests(data);
+    const mocked = await customPdfExtractorForTests(data);
+    return {
+      text: mocked.text,
+      pageCount: mocked.pageCount,
+      pages: mocked.pages ?? splitTextIntoSyntheticPages(mocked.text),
+      scannedPageImages: mocked.scannedPageImages
+    };
   }
 
-  // Dynamically lazy-import pdfjs-dist + its Vite-bundled worker URL (0 KB on initial load!)
   const [pdfjsLib, workerUrlMod] = await Promise.all([
     import('pdfjs-dist'),
     import('pdfjs-dist/build/pdf.worker.min.mjs?url')
@@ -263,11 +348,13 @@ async function extractPdfWithPdfJs(
   const pagesToRead = Math.min(pageCount, MAX_PDF_PAGES_TEXT);
 
   const pageTexts: string[] = [];
+  const pages: Array<{ pageNumber: number; text: string }> = [];
   for (let i = 1; i <= pagesToRead; i++) {
     const page = await pdf.getPage(i);
     const content = await page.getTextContent();
     const joined = joinPdfTextItems(content.items as ReadonlyArray<Record<string, unknown>>);
     if (joined) {
+      pages.push({ pageNumber: i, text: joined });
       pageTexts.push(`--- Page ${i} ---\n${joined}`);
     }
   }
@@ -275,7 +362,6 @@ async function extractPdfWithPdfJs(
   const combinedText = pageTexts.join('\n\n').trim();
   let scannedPageImages: string[] | undefined;
 
-  // Hybrid Scanned-PDF Fallback: if PDF has almost no selectable text, render first 1-3 pages to JPEG
   if (combinedText.length < 40 && typeof document !== 'undefined') {
     const renderCount = Math.min(pageCount, MAX_SCANNED_PDF_PAGES_RENDER);
     const images: string[] = [];
@@ -300,7 +386,7 @@ async function extractPdfWithPdfJs(
   }
 
   await pdf.cleanup();
-  return { text: combinedText, pageCount, scannedPageImages };
+  return { text: combinedText, pageCount, pages, scannedPageImages };
 }
 
 export async function processPdfFile(file: File): Promise<ChatAttachment> {
@@ -308,9 +394,8 @@ export async function processPdfFile(file: File): Promise<ChatAttachment> {
     throw new Error(`"${file.name}" exceeds ${MAX_FILE_SIZE_MB} MB limit.`);
   }
   const bytes = new Uint8Array(await readFileAsArrayBuffer(file));
-  const { text, pageCount, scannedPageImages } = await extractPdfWithPdfJs(bytes);
-
-  const clinicalExtract = text ? parseClinicalDocumentText(text) : undefined;
+  const { text, pageCount, pages, scannedPageImages } = await extractPdfWithPdfJs(bytes);
+  const legalExtract = text ? parseLegalDocumentText(text) : undefined;
 
   return {
     id: createId('att'),
@@ -319,12 +404,13 @@ export async function processPdfFile(file: File): Promise<ChatAttachment> {
     mimeType: 'application/pdf',
     sizeBytes: file.size,
     extractedText: text || undefined,
+    pages,
     pageCount,
     charCount: text.length,
     lineCount: text ? text.split('\n').length : 0,
     imageDataUrl: scannedPageImages?.[0],
     scannedPageImages,
-    clinicalExtract
+    legalExtract
   };
 }
 
@@ -339,15 +425,21 @@ export async function processUploadedFile(file: File): Promise<ChatAttachment> {
     return processPdfFile(file);
   }
   if (
+    mime === 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' ||
+    nameLow.endsWith('.docx')
+  ) {
+    return processDocxFile(file);
+  }
+  if (
     mime.startsWith('text/') ||
     mime === 'application/json' ||
-    /\.(txt|md|csv|tsv|json|log|rtf)$/i.test(nameLow)
+    /\.(txt|md|csv|tsv|json|log|rtf|eml)$/i.test(nameLow)
   ) {
     return processTextFile(file);
   }
 
   throw new Error(
-    `Unsupported file "${file.name}". Supported formats: Photos (PNG, JPG, WebP, GIF), PDF documents, and Text/CSV/Markdown files.`
+    `Unsupported file "${file.name}". Supported formats: PDF, Word (.docx), Text/Markdown/CSV/Email (.txt, .md, .csv, .eml), and Exhibit Images (PNG, JPG, WebP).`
   );
 }
 
@@ -357,17 +449,12 @@ export function splitDataUrl(dataUrl: string): { mimeType: string; base64Data: s
   return { mimeType: match[1], base64Data: match[2] };
 }
 
-/**
- * Preserves head (65%) + tail (35%) when an extraordinarily long document exceeds
- * a model's budget (e.g., compact on-device models), ensuring discharge medications,
- * abnormal labs, and follow-up plans near the back of a report are NEVER dropped.
- */
 export function budgetDocumentText(text: string, maxChars: number): string {
   if (text.length <= maxChars) return text;
-  const headChars = Math.floor(maxChars * 0.65);
+  const headChars = Math.floor(maxChars * 0.6);
   const tailChars = maxChars - headChars;
   const omitted = text.length - maxChars;
-  return `${text.slice(0, headChars)}\n\n...[middle ${omitted.toLocaleString()} chars omitted for local context budget; all vitals, abnormal labs, allergies, and medications from the full document are listed above]...\n\n${text.slice(text.length - tailChars)}`;
+  return `${text.slice(0, headChars)}\n\n...[middle ${omitted.toLocaleString()} chars omitted for context budget; use search_project_documents / read_project_document for exact pages]...\n\n${text.slice(text.length - tailChars)}`;
 }
 
 export function formatAttachmentsForAgent(
@@ -376,24 +463,21 @@ export function formatAttachmentsForAgent(
 ): {
   promptBlock: string;
   images: AgentImagePart[];
-  extractedVitals: VitalSigns;
   rawCombinedText: string;
 } {
   if (!attachments.length) {
-    return { promptBlock: '', images: [], extractedVitals: {}, rawCombinedText: '' };
+    return { promptBlock: '', images: [], rawCombinedText: '' };
   }
 
-  // Cloud models have 128K-1M context windows; preserve full multi-page reports without cutting back pages!
   const maxCharsPerDoc = compactMode ? 8000 : 120000;
   const blocks: string[] = [];
   const images: AgentImagePart[] = [];
-  const extractedVitals: VitalSigns = {};
   const rawTexts: string[] = [];
 
   for (const att of attachments) {
-    if (att.clinicalExtract?.detectedVitals) {
-      Object.assign(extractedVitals, att.clinicalExtract.detectedVitals);
-    }
+    const vaultTag = att.vaultDocumentId
+      ? ` · Vault ID: [[doc:${att.vaultDocumentId}]]${att.batesRange ? ` · Bates: ${att.batesRange}` : ''}`
+      : '';
 
     if (att.kind === 'image' && att.imageDataUrl) {
       const split = splitDataUrl(att.imageDataUrl);
@@ -404,14 +488,16 @@ export function formatAttachmentsForAgent(
           name: att.name
         });
       }
-      blocks.push(`[Attached Photo: "${att.name}" (${att.mimeType}, ${formatBytes(att.sizeBytes)})]`);
+      blocks.push(
+        `[Attached Exhibit Image: "${att.name}" (${att.mimeType}, ${formatBytes(att.sizeBytes)})${vaultTag}]`
+      );
     } else if (att.kind === 'pdf') {
-      const meta = `${att.pageCount ?? '?'} page(s)`;
+      const meta = `${att.pageCount ?? '?'} page(s)${vaultTag}`;
       if (att.extractedText && att.extractedText.trim().length > 0) {
         rawTexts.push(att.extractedText);
         const budgeted = budgetDocumentText(att.extractedText, maxCharsPerDoc);
-        const summaryHeader = att.clinicalExtract?.summaryLines.length
-          ? `Client-Side Clinical Highlights (Extracted Across Entire Document):\n- ${att.clinicalExtract.summaryLines.join('\n- ')}\n\n`
+        const summaryHeader = att.legalExtract?.summaryLines.length
+          ? `Client-Side Legal Highlights (Full Document Scan):\n- ${att.legalExtract.summaryLines.join('\n- ')}\n\n`
           : '';
         blocks.push(
           `[Attached PDF Document: "${att.name}" (${meta})]\n${summaryHeader}Extracted Text:\n${budgeted}`
@@ -428,19 +514,25 @@ export function formatAttachmentsForAgent(
           }
         }
         blocks.push(
-          `[Attached Scanned PDF: "${att.name}" (${meta}) — rendered ${att.scannedPageImages.length} page image(s) for visual reading]`
+          `[Attached Scanned PDF: "${att.name}" (${meta}) — rendered ${att.scannedPageImages.length} page image(s)]`
         );
       } else {
-        blocks.push(`[Attached PDF: "${att.name}" (${meta}) — no selectable text or rendered image available]`);
+        blocks.push(`[Attached PDF: "${att.name}" (${meta}) — no selectable text or rendered image]`);
       }
-    } else if ((att.kind === 'pasted_text' || att.kind === 'text_file') && att.extractedText) {
+    } else if (att.extractedText) {
       rawTexts.push(att.extractedText);
       const budgeted = budgetDocumentText(att.extractedText, maxCharsPerDoc);
-      const summaryHeader = att.clinicalExtract?.summaryLines.length
-        ? `Client-Side Clinical Highlights (Extracted Across Entire Document):\n- ${att.clinicalExtract.summaryLines.join('\n- ')}\n\n`
+      const summaryHeader = att.legalExtract?.summaryLines.length
+        ? `Client-Side Legal Highlights (Full Document Scan):\n- ${att.legalExtract.summaryLines.join('\n- ')}\n\n`
         : '';
+      const kindLabel =
+        att.kind === 'docx'
+          ? 'Word (.docx) Document'
+          : att.kind === 'pasted_text'
+            ? 'Pasted Legal Text'
+            : 'Text Document';
       blocks.push(
-        `[Attached ${att.kind === 'pasted_text' ? 'Pasted Clinical Text' : 'Text File'}: "${att.name}" (${att.charCount ?? att.extractedText.length} chars)]\n${summaryHeader}${budgeted}`
+        `[Attached ${kindLabel}: "${att.name}" (${att.charCount ?? att.extractedText.length} chars${vaultTag})]\n${summaryHeader}${budgeted}`
       );
     }
   }
@@ -448,29 +540,27 @@ export function formatAttachmentsForAgent(
   return {
     promptBlock: blocks.length ? `\n\n${blocks.join('\n\n')}` : '',
     images,
-    extractedVitals,
     rawCombinedText: rawTexts.join('\n\n')
   };
 }
 
-/**
- * Strips heavy multi-page scanned buffers or oversized image strings when persisting
- * to localStorage so storage quotas stay healthy across many conversations.
- */
-export function compactAttachmentsForStorage(attachments?: ChatAttachment[]): ChatAttachment[] | undefined {
+export function compactAttachmentsForStorage(
+  attachments?: ChatAttachment[]
+): ChatAttachment[] | undefined {
   if (!attachments || attachments.length === 0) return attachments;
   return attachments.map((att) => {
     const copy: ChatAttachment = { ...att };
-    // Never duplicate full scanned page buffers in localStorage
     if (copy.scannedPageImages && copy.scannedPageImages.length > 1) {
       copy.scannedPageImages = copy.scannedPageImages.slice(0, 1);
     }
-    // Cap persisted extracted text to 120k chars per attachment (head+tail if larger)
-    if (copy.extractedText && copy.extractedText.length > 120000) {
-      copy.extractedText = budgetDocumentText(copy.extractedText, 120000);
+    // If stored in IndexedDB Vault, avoid duplicating huge text in localStorage chat history
+    if (copy.vaultDocumentId && copy.extractedText && copy.extractedText.length > 12000) {
+      copy.extractedText = budgetDocumentText(copy.extractedText, 12000);
+      delete copy.pages;
+    } else if (copy.extractedText && copy.extractedText.length > 80000) {
+      copy.extractedText = budgetDocumentText(copy.extractedText, 80000);
     }
-    // If single image data URL is very large (> 320 KB base64), mark previewOnly after initial turn
-    if (copy.imageDataUrl && copy.imageDataUrl.length > 320000) {
+    if (copy.imageDataUrl && copy.imageDataUrl.length > 260000) {
       copy.previewOnly = true;
       delete copy.imageDataUrl;
       delete copy.scannedPageImages;

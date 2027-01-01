@@ -1,0 +1,86 @@
+{
+  "caveats": [
+    "California's 58 county Superior Courts enforce county-specific Local Rules and standing orders (including e-filing, motion scheduling, and civil department procedures), and residential rent-control/just-cause ordinances vary widely by municipality beyond statewide AB 1482.",
+    "Limitation periods are subject to specialized statutory rules, tolling doctrines (such as minority, incapacity, and delayed discovery), and mandatory administrative exhaustion or government-claim deadlines (including the 6-month claim requirement for public entities under Cal. Gov't Code \u00a7 911.2).",
+    "Always verify current codified statutory language on leginfo.legislature.ca.gov and current California Rules of Court before acting on any deadline, notice requirement, or statutory threshold."
+  ],
+  "civilProcedure": {
+    "antiSlappStrength": "strong",
+    "antiSlappSummary": "Broad anti-SLAPP protection under Cal. Code Civ. Proc. \u00a7 425.16 covering speech or petitioning on public issues; stays discovery upon filing, shifts burden to the plaintiff to show a probability of prevailing, grants an immediate right of appeal, and mandates attorney's fees for prevailing defendants.",
+    "comparativeFaultRule": "pure_comparative",
+    "comparativeFaultSummary": "Pure comparative fault adopted in Li v. Yellow Cab Co., 13 Cal. 3d 804 (1975), construing Cal. Civ. Code \u00a7 1714; under Proposition 51 (Cal. Civ. Code \u00a7 1431.2), economic damages remain joint and several while non-economic damages are several only in proportion to each defendant's fault.",
+    "proceduralCode": "California Code of Civil Procedure (CCP)",
+    "standardAnswerDeadline": "30 calendar days after personal service (Cal. Code Civ. Proc. \u00a7 412.20(a)(3)); 10 court days in unlawful detainer actions (CCP \u00a7 1167, amended by AB 2347 eff. Jan. 1, 2025)"
+  },
+  "contractsAndEmployment": {
+    "atWillExceptions": [
+      "Public policy / Tameny wrongful termination (including statutory whistleblower protections under Cal. Lab. Code \u00a7 1102.5)",
+      "Implied-in-fact contract (Foley v. Interactive Data Corp.)",
+      "Implied covenant of good faith and fair dealing",
+      "Statutory anti-discrimination and anti-retaliation protections (FEHA, Cal. Gov't Code \u00a7 12940 et seq.)"
+    ],
+    "autoRenewalLawSummary": "California Automatic Renewal Law (CARL), Cal. Bus. & Prof. Code \u00a7\u00a7 17600\u201317606, as amended by AB 2863 (eff. July 1, 2025): covers free-to-pay trials, requires clear pre-purchase disclosures, separate express affirmative consent with 3-year/post-termination recordkeeping, online click-to-cancel parity, post-purchase acknowledgments, and annual reminders for >1-year terms.",
+    "nonCompeteStatus": "banned",
+    "nonCompeteSummary": "Void and unenforceable under Cal. Bus. & Prof. Code \u00a7\u00a7 16600, 16600.1 (AB 1076), and 16600.5 (SB 699, eff. Jan. 1, 2024) regardless of where or when signed, with a private right of action and mandatory fee-shifting; narrow exceptions apply only to bona fide sales of business goodwill or partnership/LLC dissolutions (\u00a7\u00a7 16601\u201316602.5). Under Cal. Lab. Code \u00a7 925, employers cannot require California-resident employees to adjudicate claims outside California or apply non-California law (voidable by the employee unless independently represented by legal counsel when negotiating the clause).",
+    "workerClassificationStandard": "abc_test",
+    "workerClassificationSummary": "Strict ABC test codified by AB 5 / AB 2257 at Cal. Lab. Code \u00a7\u00a7 2775\u20132787 (codifying Dynamex Operations West, Inc. v. Superior Court): workers are presumed employees unless the hiring entity proves all three prongs (free from control, work outside usual course of business, independently established trade); statutorily exempt occupations fall back to the multi-factor Borello test."
+  },
+  "courtSystem": {
+    "highestCourt": "Supreme Court of California",
+    "intermediateAppellate": "California Courts of Appeal (6 appellate districts)",
+    "smallClaimsCitation": "Cal. Code Civ. Proc. \u00a7\u00a7 116.220, 116.221, 116.231",
+    "smallClaimsLimit": "$12,500 (natural persons); $6,250 (businesses/entities); max 2 claims exceeding $2,500 per calendar year",
+    "trialCourt": "Superior Court of California (58 county trial courts)"
+  },
+  "federalCircuit": "9th Circuit",
+  "id": "state-ca",
+  "lastVerifiedDate": "2026-12-31",
+  "officialDomains": [
+    "leginfo.legislature.ca.gov",
+    "courts.ca.gov",
+    "selfhelp.courts.ca.gov"
+  ],
+  "officialResources": [
+    {
+      "label": "California Legislative Information (Official Statutes & Codes)",
+      "url": "https://leginfo.legislature.ca.gov"
+    },
+    {
+      "label": "Judicial Branch of California (State Courts & Self-Help)",
+      "url": "https://www.courts.ca.gov"
+    },
+    {
+      "label": "The State Bar of California",
+      "url": "https://www.calbar.ca.gov"
+    }
+  ],
+  "privacyEvidenceAndConsumer": {
+    "comprehensivePrivacyLaw": "California Consumer Privacy Act (CCPA, Cal. Civ. Code \u00a7 1798.100 et seq., eff. Jan. 1, 2020) as amended by the California Privacy Rights Act (CPRA, Prop. 24, eff. Jan. 1, 2023), with updated CPPA regulations on ADMT, privacy policies, and GPC confirmation effective Jan. 1, 2026",
+    "recordingConsent": "all_party",
+    "recordingConsentSummary": "Strict all-party consent under the California Invasion of Privacy Act (CIPA), Cal. Penal Code \u00a7\u00a7 632 (confidential communications) and 632.7 (cellular/cordless calls, applicable to call participants without a confidentiality requirement per Smith v. LoanMe, Inc.); civil damages of $5,000 per violation or 3x actual damages (\u00a7 637.2).",
+    "udapStatute": "Unfair Competition Law (UCL, Cal. Bus. & Prof. Code \u00a7 17200 et seq.) and Consumers Legal Remedies Act (CLRA, Cal. Civ. Code \u00a7 1750 et seq.)"
+  },
+  "realEstateAndLandlordTenant": {
+    "evictionNoticeNonPayment": "3 court days' written Notice to Pay Rent or Quit excluding weekends and judicial holidays (Cal. Code Civ. Proc. \u00a7 1161(2)); after service of unlawful detainer summons, tenant has 10 court days to respond (CCP \u00a7 1167, AB 2347 eff. Jan. 1, 2025).",
+    "habitabilitySummary": "Non-waivable implied warranty of habitability (Green v. Superior Court, 10 Cal. 3d 616 (1974); Cal. Civ. Code \u00a7\u00a7 1941, 1941.1) requiring waterproofing, plumbing, heating, electricity, sanitation, and hot/cold running water; material breach is an affirmative defense to nonpayment eviction and supports repair-and-deduct (Civ. Code \u00a7 1942) or rent abatement.",
+    "securityDepositCap": "1 month's rent (furnished or unfurnished) under AB 12 amending Cal. Civ. Code \u00a7 1950.5 (eff. July 1, 2024); narrow small-landlord exception up to 2 months' rent for natural persons or qualifying LLCs owning \u22642 properties with \u22644 total units (inapplicable to active-duty military).",
+    "securityDepositReturnDays": "21 calendar days after tenant vacates, with an itemized statement and receipts/invoices for deductions over $125 (Cal. Civ. Code \u00a7 1950.5(g))"
+  },
+  "stateCode": "CA",
+  "stateName": "California",
+  "statutesOfLimitations": {
+    "citations": [
+      "Cal. Code Civ. Proc. \u00a7 335.1",
+      "Cal. Code Civ. Proc. \u00a7 337",
+      "Cal. Code Civ. Proc. \u00a7 338",
+      "Cal. Code Civ. Proc. \u00a7 339",
+      "Cal. Gov't Code \u00a7 911.2"
+    ],
+    "employmentWage": "3 years for statutory unpaid wages/overtime (Cal. Code Civ. Proc. \u00a7 338(a)); 4 years if based on written contract (\u00a7 337) or UCL (\u00a7 17208); 1 year for statutory penalties (\u00a7 340(a))",
+    "fraud": "3 years from discovery of facts constituting fraud or mistake (Cal. Code Civ. Proc. \u00a7 338(d))",
+    "oralContract": "2 years from breach (Cal. Code Civ. Proc. \u00a7 339)",
+    "personalInjury": "2 years from injury (Cal. Code Civ. Proc. \u00a7 335.1); 6-month administrative claim required against public entities (Cal. Gov't Code \u00a7 911.2)",
+    "propertyDamage": "3 years from damage (Cal. Code Civ. Proc. \u00a7 338(b), (c))",
+    "writtenContract": "4 years from breach (Cal. Code Civ. Proc. \u00a7 337; Cal. Com. Code \u00a7 2725 for sale of goods)"
+  }
+}

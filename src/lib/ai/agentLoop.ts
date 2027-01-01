@@ -1,8 +1,9 @@
-import { evaluateRedFlags, extractProfileRiskFlags } from '../kb/redFlags';
+import { evaluateLegalRiskFlags } from '../kb/riskFlags';
 import { getSkillById } from '../kb/skills';
+import type { McpToolExecutionOutput } from '../mcp/client';
+import { auditLegalCitations } from '../safety/citationAudit';
 import { evaluateInputSafety, evaluateOutputWatchdog } from '../safety/guardrails';
-import { buildCompactPreGroundingBlock } from './compactPreGrounding';
-import type { ChartPatch } from '../stores/sessions.svelte';
+import type { LegalCitationKind, WorkbenchPatch } from '../stores/sessions.svelte';
 import { createId } from '../stores/storage';
 import type {
   AgentMessage,
@@ -17,57 +18,92 @@ import type {
   ReasoningDepth,
   SafetyIntercept,
   ToolCallRecord,
+  ToolDefinition,
   TurnIntrospectionTrace
 } from '../types/ai';
 import type {
-  CalculatorResult,
-  HealthProfile,
-  MemoryProposal,
-  RedFlagAlert,
-  TriageChart,
-  VitalSigns
-} from '../types/medical';
+  CitationAuditFinding,
+  LegalArtifact,
+  LegalArtifactKind,
+  LegalCalculatorResult,
+  LegalProject,
+  LegalRiskAlert,
+  MatterWorkbench,
+  ProjectDocument,
+  ProjectUpdateProposal,
+  WebCitationRef
+} from '../types/legal';
+import type { McpCallApprovalRequest, McpServerConfig } from '../types/mcp';
 import { formatAttachmentsForAgent } from '../utils/attachments';
+import { buildCompactLegalPreGroundingBlock } from './compactPreGrounding';
 import { getProviderAdapter, PROVIDER_META } from './providers';
-import { buildTriageSystemPrompt } from './systemPrompt';
-import { CLINICAL_TOOLS } from './toolDefinitions';
-import { executeClinicalTool } from './toolExecutor';
+import { buildLegalSystemPrompt } from './systemPrompt';
+import { LEGAL_TOOLS } from './toolDefinitions';
+import { executeLegalTool } from './toolExecutor';
 
-export interface RunAgentTurnOptions {
+export interface McpRuntimeBridge {
+  toolDefinitions: ToolDefinition[];
+  resolveToolMeta: (
+    namespacedName: string
+  ) => { server: McpServerConfig; originalName: string } | null;
+  executeTool: (
+    namespacedName: string,
+    args: Record<string, unknown>,
+    opts: { compactMode: boolean; signal?: AbortSignal }
+  ) => Promise<McpToolExecutionOutput>;
+}
+
+export interface RunLegalAgentTurnOptions {
   userText: string;
-  vitals?: VitalSigns;
   attachments?: ChatAttachment[];
   priorMessages: ChatMessage[];
   providerId: ProviderId;
   model: string;
   apiKey?: string;
   baseUrl?: string;
+  isLocalProvider?: boolean;
   reasoningDepth?: ReasoningDepth;
-  currentChart?: TriageChart;
-  includeProfile: boolean;
-  profile: HealthProfile | null;
-  serializeProfile: (compact: boolean) => Record<string, unknown>;
+  currentWorkbench?: MatterWorkbench;
+  includeProjectContext: boolean;
+  project: LegalProject | null;
+  serializeProject: (compact: boolean) => Record<string, unknown>;
+  getProjectDocuments: () => Promise<ProjectDocument[]>;
+  getProjectDocumentById: (docId: string) => Promise<ProjectDocument | null>;
+  saveWorkProductDraft: (input: {
+    artifactId?: string;
+    kind: LegalArtifactKind;
+    title: string;
+    contentMarkdown: string;
+    templateId?: string;
+    revisionNote?: string;
+  }) => Promise<LegalArtifact | null>;
+  mcpBridge?: McpRuntimeBridge;
+  onMcpApprovalRequest?: (req: McpCallApprovalRequest) => Promise<boolean>;
   adapterOverride?: ProviderAdapter;
   signal?: AbortSignal;
-  onPreScreenAlerts?: (alerts: RedFlagAlert[]) => void;
+  onPreScreenAlerts?: (alerts: LegalRiskAlert[]) => void;
   onStatus?: (status: string) => void;
   onDownloadProgress?: (progress: number, text?: string) => void;
   onToolCallStart?: (record: ToolCallRecord) => void;
   onToolCallFinish?: (record: ToolCallRecord) => void;
   onTextDelta?: (fullTextSoFar: string) => void;
-  onCalculatorResult?: (result: CalculatorResult) => void;
-  onChartPatch?: (patch: ChartPatch) => void;
-  onCitation?: (kind: 'kb' | 'mp' | 'drug' | 'lab', id: string) => void;
-  onMemoryProposal?: (proposal: MemoryProposal) => void;
+  onCalculatorResult?: (result: LegalCalculatorResult) => void;
+  onWorkbenchPatch?: (patch: WorkbenchPatch) => void;
+  onCitation?: (kind: LegalCitationKind, id: string) => void;
+  onWebCitation?: (ref: WebCitationRef) => void;
+  onProjectUpdateProposal?: (proposal: ProjectUpdateProposal) => void;
+  onDraftArtifactSaved?: (artifact: LegalArtifact) => void;
   onTraceUpdate?: (trace: TurnIntrospectionTrace) => void;
 }
 
-export interface RunAgentTurnResult {
+export interface RunLegalAgentTurnResult {
   blockedBySafety?: SafetyIntercept;
-  preScreenAlerts: RedFlagAlert[];
+  preScreenAlerts: LegalRiskAlert[];
   assistantText: string;
   toolCalls: ToolCallRecord[];
-  memoryProposals: MemoryProposal[];
+  projectUpdateProposals: ProjectUpdateProposal[];
+  createdArtifactIds: string[];
+  citationAudit: CitationAuditFinding[];
   trace?: TurnIntrospectionTrace;
   redactedByWatchdog?: boolean;
   watchdogIntercept?: SafetyIntercept;
@@ -82,45 +118,25 @@ export function resolveEffectiveThinkingLevel(opts: {
   priorToolsCount: number;
 }): EffectiveThinkingLevel {
   const depth = opts.reasoningDepth ?? 'auto';
-  if (depth === 'low' || depth === 'medium' || depth === 'high') {
-    return depth;
-  }
-  // Auto mode: fast 'low' reasoning for Round 0 parallel tool dispatch;
-  // elevate to 'high' for emergencies, uploaded PDFs/photos/labs, or deep multi-round synthesis;
-  // otherwise balanced 'medium'.
-  if (opts.round === 0 && opts.priorToolsCount === 0 && !opts.hasAttachments) {
-    return 'low';
-  }
-  if (opts.hasCriticalFlags || opts.hasAttachments || opts.round >= 2) {
-    return 'high';
-  }
+  if (depth === 'low' || depth === 'medium' || depth === 'high') return depth;
+  if (opts.round === 0 && opts.priorToolsCount === 0 && !opts.hasAttachments) return 'low';
+  if (opts.hasCriticalFlags || opts.hasAttachments || opts.round >= 2) return 'high';
   return 'medium';
 }
 
-export function summarizeChartForSystemContext(chart?: TriageChart): string | undefined {
-  if (!chart) return undefined;
+export function summarizeWorkbenchForSystemContext(wb?: MatterWorkbench): string | undefined {
+  if (!wb) return undefined;
   const parts: string[] = [];
-  if (chart.chiefComplaint) parts.push(`Chief complaint: ${chart.chiefComplaint}`);
-  if (chart.dispositionTier) {
-    parts.push(`Current provisional tier: Tier ${chart.dispositionTier} (${chart.dispositionSummary || 'in progress'})`);
+  if (wb.matterHeadline) parts.push(`Matter Headline: ${wb.matterHeadline}`);
+  if (wb.jurisdictionDetected) parts.push(`Jurisdiction: ${wb.jurisdictionDetected}`);
+  if (wb.riskTier) {
+    parts.push(`Current Risk Tier: Tier ${wb.riskTier} (${wb.riskSummary || 'in progress'})`);
   }
-  const oc = Object.entries(chart.oldCarts)
-    .filter(([, v]) => Boolean(v))
-    .map(([k, v]) => `${k}=${v}`);
-  if (oc.length) parts.push(`OLD CARTS: ${oc.join('; ')}`);
-  const vitals = Object.entries(chart.vitals)
-    .filter(([, v]) => v !== undefined)
-    .map(([k, v]) => `${k}=${v}`);
-  if (vitals.length) parts.push(`Logged vitals: ${vitals.join(', ')}`);
-  if (chart.calculatorResults.length) {
-    parts.push(
-      `Scores run: ${chart.calculatorResults.map((c) => `${c.name}=${c.score}`).join('; ')}`
-    );
+  if (wb.calculatorResults.length) {
+    parts.push(`Calculations run: ${wb.calculatorResults.map((c) => `${c.name}=${c.score}`).join('; ')}`);
   }
-  if (chart.possibilitiesToDiscuss.length) {
-    parts.push(
-      `Tracked possibilities: ${chart.possibilitiesToDiscuss.map((p) => p.title).join(', ')}`
-    );
+  if (wb.issuesMatrix.length) {
+    parts.push(`Tracked Legal Issues: ${wb.issuesMatrix.map((i) => `${i.issue} [${i.strength}]`).join(', ')}`);
   }
   return parts.length > 0 ? parts.join('\n') : undefined;
 }
@@ -128,17 +144,18 @@ export function summarizeChartForSystemContext(chart?: TriageChart): string | un
 function buildPriorAgentMessages(prior: ChatMessage[], compactMode: boolean): AgentMessage[] {
   const relevant = prior
     .filter((m) => (m.role === 'user' || m.role === 'assistant') && !m.redactedByWatchdog)
-    .slice(compactMode ? -12 : -40);
+    .slice(compactMode ? -10 : -36);
 
   return relevant.map((m) => {
     let content = m.content;
     if (m.role === 'user' && m.attachments?.length) {
       const priorSummary = m.attachments
         .map((a) => {
-          const highlights = a.clinicalExtract?.summaryLines?.length
-            ? ` (${a.clinicalExtract.summaryLines.join('; ')})`
+          const bates = a.batesRange ? ` [${a.batesRange}]` : '';
+          const highlights = a.legalExtract?.summaryLines?.length
+            ? ` (${a.legalExtract.summaryLines.slice(0, 2).join('; ')})`
             : '';
-          return `[Prior attachment: ${a.name}${highlights}]`;
+          return `[Prior exhibit: ${a.name}${bates}${highlights}]`;
         })
         .join(' ');
       content = `${content}\n${priorSummary}`.trim();
@@ -150,9 +167,9 @@ function buildPriorAgentMessages(prior: ChatMessage[], compactMode: boolean): Ag
   });
 }
 
-export async function runTriageAgentTurn(
-  options: RunAgentTurnOptions
-): Promise<RunAgentTurnResult> {
+export async function runLegalAgentTurn(
+  options: RunLegalAgentTurnOptions
+): Promise<RunLegalAgentTurnResult> {
   const compactMode = options.providerId === 'browser' || options.providerId === 'webllm';
   const formattedAtt = formatAttachmentsForAgent(options.attachments ?? [], compactMode);
   const combinedSafetyText = [options.userText, formattedAtt.rawCombinedText]
@@ -160,7 +177,7 @@ export async function runTriageAgentTurn(
     .join('\n\n');
 
   // =========================================================================
-  // LAYER 1: Pre-LLM Deterministic Input Hard-Stop Gate (988 & Illegal Block)
+  // LAYER 1: Pre-LLM Deterministic Ethics & Illegal-Facilitation Gate
   // =========================================================================
   const inputIntercept = evaluateInputSafety(combinedSafetyText);
   if (inputIntercept) {
@@ -169,88 +186,91 @@ export async function runTriageAgentTurn(
       preScreenAlerts: [],
       assistantText: '',
       toolCalls: [],
-      memoryProposals: []
+      projectUpdateProposals: [],
+      createdArtifactIds: [],
+      citationAudit: []
     };
   }
 
   // =========================================================================
-  // MODEL-INDEPENDENT DETERMINISTIC RED-FLAG PRE-SCREENER (Profile + Doc-Aware)
+  // LAYER 2: Model-Independent Deterministic Legal Risk & Deadline Pre-Screen
   // =========================================================================
-  const profileFlags = options.includeProfile
-    ? extractProfileRiskFlags(options.profile)
-    : { ageYears: null, pregnant: false, onBloodThinner: false, immunocompromised: false };
+  const mcpToolDefs = options.mcpBridge?.toolDefinitions ?? [];
+  const isCloudOrExternalMcp = !options.isLocalProvider || mcpToolDefs.length > 0;
 
-  const mergedVitals: VitalSigns = {
-    ...formattedAtt.extractedVitals,
-    ...(options.vitals ?? {})
-  };
-
-  const preScreen = evaluateRedFlags({
+  const preScreen = evaluateLegalRiskFlags({
     freeText: combinedSafetyText,
-    vitals: mergedVitals,
-    ageYears: profileFlags.ageYears,
-    pregnant: profileFlags.pregnant,
-    onBloodThinner: profileFlags.onBloodThinner,
-    immunocompromised: profileFlags.immunocompromised,
+    project: options.includeProjectContext ? options.project : null,
+    isCloudOrExternalMcp,
     source: 'deterministic_prescreen'
   });
 
-  const preScreenAlerts = [...preScreen.criticalAlerts, ...preScreen.urgentFlags];
+  const preScreenAlerts = [
+    ...preScreen.criticalAlerts,
+    ...preScreen.highRiskFlags,
+    ...preScreen.advisories
+  ];
   if (preScreenAlerts.length > 0) {
     options.onPreScreenAlerts?.(preScreenAlerts);
   }
 
   // =========================================================================
-  // MULTI-ROUND AGENTIC TOOL LOOP WITH LAYER 3 STREAMING OUTPUT WATCHDOG
+  // MULTI-ROUND LEGAL AGENT LOOP + MCP TOOL DISPATCH + WATCHDOG + CITATION AUDIT
   // =========================================================================
   const maxRounds = compactMode ? 4 : 8;
   const adapter = options.adapterOverride ?? getProviderAdapter(options.providerId);
+  const allTurnTools: ToolDefinition[] = [...LEGAL_TOOLS, ...mcpToolDefs];
 
-  const sessionSummary = summarizeChartForSystemContext(options.currentChart);
-
-  const systemPrompt = buildTriageSystemPrompt({
+  const workbenchSummary = summarizeWorkbenchForSystemContext(options.currentWorkbench);
+  const systemPrompt = buildLegalSystemPrompt({
     compactMode,
-    profileEnabled: options.includeProfile,
+    projectEnabled: options.includeProjectContext && Boolean(options.project),
+    projectName: options.project?.name,
+    projectJurisdiction: options.project?.jurisdiction,
     preScreenAlerts,
-    sessionSummary
+    workbenchSummary,
+    enabledMcpToolNames: mcpToolDefs.map((t) => t.name)
   });
 
-  const vitalsSuffix =
-    Object.keys(mergedVitals).length > 0
-      ? `\n[Logged / Extracted Vitals: ${JSON.stringify(mergedVitals)}]`
+  const urgentPreScreen = preScreenAlerts.filter((a) => a.category !== 'privilege_pii');
+  const preScreenUserBlock =
+    urgentPreScreen.length > 0
+      ? `\n\n[DETERMINISTIC LEGAL RISK ALERTS ALREADY TRIGGERED — DO NOT DOWNGRADE OR CONTRADICT]:\n${urgentPreScreen
+          .map((a) => `- [TIER ${a.tier}] ${a.title}: ${a.reason} -> ${a.immediateAction}`)
+          .join('\n')}`
       : '';
 
-  const preScreenUserBlock =
-    preScreenAlerts.length > 0
-      ? `\n\n[DETERMINISTIC SAFETY ALERTS ALREADY TRIGGERED — DO NOT DOWNGRADE OR CONTRADICT]:\n${preScreenAlerts
-          .map((a) => `- [TIER ${a.tier}] ${a.title}: ${a.reason} -> ${a.immediateAction}`)
-          .join('\n')}\n(Put this urgent escalation at the VERY TOP of your response. Do not re-call check_red_flags unless new unscreened symptoms or vitals appear.)`
-      : '';
+  const vaultDocsForCompact =
+    compactMode && options.includeProjectContext && options.project
+      ? await options.getProjectDocuments()
+      : [];
 
   const compactGrounding = compactMode
-    ? buildCompactPreGroundingBlock(
-        combinedSafetyText,
-        options.includeProfile,
-        options.profile,
-        preScreenAlerts,
-        mergedVitals
-      )
-    : { block: '', matchedArticleIds: [], matchedDrugIds: [], matchedLabIds: [] };
+    ? buildCompactLegalPreGroundingBlock({
+        combinedText: combinedSafetyText,
+        includeProject: options.includeProjectContext,
+        project: options.project,
+        vaultDocuments: vaultDocsForCompact,
+        preScreenAlerts
+      })
+    : {
+        block: '',
+        matchedPlaybookIds: [],
+        matchedRuleIds: [],
+        matchedStateCodes: [],
+        matchedClauseIds: [],
+        matchedDocIds: []
+      };
 
-  // Sync deterministic compact pre-grounding sources to the Live Triage Chart citations
   if (compactMode) {
-    for (const kbId of compactGrounding.matchedArticleIds) {
-      options.onCitation?.('kb', kbId);
-    }
-    for (const drugId of compactGrounding.matchedDrugIds) {
-      options.onCitation?.('drug', drugId);
-    }
-    for (const labId of compactGrounding.matchedLabIds) {
-      options.onCitation?.('lab', labId);
-    }
+    for (const id of compactGrounding.matchedPlaybookIds) options.onCitation?.('kb', id);
+    for (const id of compactGrounding.matchedRuleIds) options.onCitation?.('rule', id);
+    for (const st of compactGrounding.matchedStateCodes) options.onCitation?.('state', st);
+    for (const cl of compactGrounding.matchedClauseIds) options.onCitation?.('clause', cl);
+    for (const d of compactGrounding.matchedDocIds) options.onCitation?.('doc', d);
   }
 
-  const userTurnText = `${options.userText.trim() || 'Please review the attached file(s) and help me understand and triage this.'}${vitalsSuffix}${formattedAtt.promptBlock}${compactGrounding.block}${preScreenUserBlock}`;
+  const userTurnText = `${options.userText.trim() || 'Please review the attached legal document(s) and provide a structured analysis.'}${formattedAtt.promptBlock}${compactGrounding.block}${preScreenUserBlock}`;
 
   const agentMessages: AgentMessage[] = [
     ...buildPriorAgentMessages(options.priorMessages, compactMode),
@@ -261,8 +281,14 @@ export async function runTriageAgentTurn(
     }
   ];
 
+  // Grounding corpus for Layer 3 Post-Turn Citation Audit
+  const kbGroundingParts: string[] = [compactGrounding.block];
+  const vaultGroundingParts: string[] = [formattedAtt.rawCombinedText];
+  const mcpGroundingParts: string[] = [];
+
   const executedToolRecords: ToolCallRecord[] = [];
-  const proposals: MemoryProposal[] = [];
+  const proposals: ProjectUpdateProposal[] = [];
+  const createdArtifactIds: string[] = [];
   const seenCallSignatures = new Set<string>();
   const turnStarted = performance.now();
   const traceRounds: AgentRoundTrace[] = [];
@@ -274,15 +300,17 @@ export async function runTriageAgentTurn(
   let forceSynthesis = false;
   let malformedRetries = 0;
 
-  const buildTraceSnapshot = (): TurnIntrospectionTrace => ({
+  const buildTraceSnapshot = (citationAudit?: CitationAuditFinding[]): TurnIntrospectionTrace => ({
     providerId: options.providerId,
     model: options.model,
     reasoningDepthSetting: options.reasoningDepth ?? 'auto',
     compactMode,
     systemPrompt,
     preScreenAlertsCount: preScreenAlerts.length,
+    mcpToolsExposedCount: mcpToolDefs.length,
     loadedSkills: [...traceLoadedSkills],
     thinkingSummary: streamedThinking.trim(),
+    ...(citationAudit ? { citationAudit } : {}),
     rounds: traceRounds.map((r) => ({ ...r, toolCallIds: [...r.toolCallIds] })),
     totalDurationMs: Math.round(performance.now() - turnStarted)
   });
@@ -300,7 +328,9 @@ export async function runTriageAgentTurn(
           preScreenAlerts,
           assistantText: finalAssistantText,
           toolCalls: executedToolRecords,
-          memoryProposals: proposals,
+          projectUpdateProposals: proposals,
+          createdArtifactIds,
+          citationAudit: [],
           trace: buildTraceSnapshot(),
           aborted: true
         };
@@ -309,14 +339,14 @@ export async function runTriageAgentTurn(
       options.onStatus?.(
         round === 0
           ? `Consulting ${PROVIDER_META[options.providerId].shortLabel}...`
-          : `Synthesizing findings (step ${round + 1})...`
+          : `Synthesizing legal findings (step ${round + 1})...`
       );
 
       let roundText = '';
       let roundThinkingStreamed = false;
       const roundStartedAtIso = new Date().toISOString();
       const roundStartMs = performance.now();
-      const hasCriticalFlags = preScreenAlerts.some((a) => a.tier <= 2);
+      const hasCriticalFlags = urgentPreScreen.some((a) => a.tier <= 2);
       const isFinalRound = round === maxRounds - 1;
       const disallowTools = forceSynthesis || isFinalRound;
       const thinkingLevel = forceSynthesis
@@ -336,7 +366,7 @@ export async function runTriageAgentTurn(
           baseUrl: options.baseUrl,
           systemPrompt,
           messages: agentMessages,
-          tools: disallowTools ? [] : CLINICAL_TOOLS,
+          tools: disallowTools ? [] : allTurnTools,
           compactMode,
           thinkingLevel
         },
@@ -356,7 +386,6 @@ export async function runTriageAgentTurn(
             const combinedSoFar = finalAssistantText
               ? `${finalAssistantText}\n${roundText}`
               : roundText;
-            // Layer 3: Real-Time Streaming Output Watchdog
             const check = evaluateOutputWatchdog(combinedSoFar);
             if (check) {
               watchdogIntercept = check;
@@ -372,7 +401,8 @@ export async function runTriageAgentTurn(
       const roundDurationMs = Math.round(performance.now() - roundStartMs);
       if (!roundThinkingStreamed && turnResult.thinkingText?.trim()) {
         streamedThinking +=
-          (streamedThinking ? `\n\n--- Step ${round + 1} ---\n` : '') + turnResult.thinkingText.trim();
+          (streamedThinking ? `\n\n--- Step ${round + 1} ---\n` : '') +
+          turnResult.thinkingText.trim();
       }
       const exchange: ProviderDebugExchange = turnResult.debugExchange ?? {
         endpoint: `${PROVIDER_META[options.providerId].label} (${options.model})`,
@@ -383,10 +413,7 @@ export async function runTriageAgentTurn(
         truncated: turnResult.truncated,
         malformedToolCallCount: turnResult.malformedToolCallCount,
         thinkingText: turnResult.thinkingText,
-        responsePayload: {
-          text: turnResult.text,
-          toolCalls: turnResult.toolCalls
-        }
+        responsePayload: { text: turnResult.text, toolCalls: turnResult.toolCalls }
       };
       const currentRoundTrace: AgentRoundTrace = {
         round,
@@ -404,13 +431,14 @@ export async function runTriageAgentTurn(
           preScreenAlerts,
           assistantText: '',
           toolCalls: executedToolRecords,
-          memoryProposals: proposals,
+          projectUpdateProposals: proposals,
+          createdArtifactIds,
+          citationAudit: [],
           redactedByWatchdog: true,
           watchdogIntercept
         };
       }
 
-      // Final full-text watchdog verification
       const combinedPostText = finalAssistantText
         ? `${finalAssistantText}\n${turnResult.text}`.trim()
         : turnResult.text;
@@ -420,80 +448,60 @@ export async function runTriageAgentTurn(
           preScreenAlerts,
           assistantText: '',
           toolCalls: executedToolRecords,
-          memoryProposals: proposals,
+          projectUpdateProposals: proposals,
+          createdArtifactIds,
+          citationAudit: [],
           redactedByWatchdog: true,
           watchdogIntercept: postCheck
         };
       }
 
-      // Truncated / malformed / hallucinated tool-call recovery: NEVER silently execute corrupt `{}` or fake tool calls!
       if ((turnResult.malformedToolCallCount ?? 0) > 0 && malformedRetries < 1) {
         malformedRetries++;
-        if (compactMode) {
-          forceSynthesis = true;
-        }
+        if (compactMode) forceSynthesis = true;
         agentMessages.push({
           role: 'user',
           content: compactMode
-            ? 'Do NOT call a tool (and never put emergency services like "911" in tool_name). Respond now with action: "respond" and your complete clinical guidance starting with **Recommended Urgency: Tier X — [Action]**.'
-            : 'Your previous tool call JSON was truncated before finishing. Retry with concise, valid JSON arguments (or synthesize your complete response directly).'
+            ? 'Do NOT call a tool. Respond now with action: "respond" and your complete legal analysis beginning with **Risk & Urgency: Tier X — [Action]**.'
+            : 'Your previous tool call JSON was malformed or truncated. Retry cleanly with valid JSON arguments or synthesize your response directly.'
         });
         continue;
       }
 
       if (turnResult.toolCalls.length === 0) {
         finalAssistantText = combinedPostText;
-        // Sync inline structured chart fields emitted by compact/local models
-        if (turnResult.structuredChart) {
-          const sc = turnResult.structuredChart;
-          options.onChartPatch?.({
-            adpiePhase: 'implement',
-            ...(sc.dispositionTier !== undefined ? { dispositionTier: sc.dispositionTier } : {}),
-            ...(sc.possibilities && sc.possibilities.length > 0
+        if (turnResult.structuredWorkbench) {
+          const sw = turnResult.structuredWorkbench;
+          options.onWorkbenchPatch?.({
+            workflowPhase: 'verify',
+            ...(sw.riskTier !== undefined ? { riskTier: sw.riskTier } : {}),
+            ...(sw.legalIssues?.length
               ? {
-                  possibilitiesToDiscuss: sc.possibilities.map((title, idx) => ({
-                    title,
-                    likelihood: idx === 0 ? 'high' : 'moderate'
+                  issuesMatrix: sw.legalIssues.map((issue, idx) => ({
+                    issue,
+                    strength: idx === 0 && (sw.riskTier ?? 5) <= 2 ? 'critical_risk' : 'contested'
                   }))
                 }
               : {}),
-            ...(sc.returnPrecautions && sc.returnPrecautions.length > 0
-              ? { returnPrecautions: sc.returnPrecautions }
-              : {})
+            ...(sw.nextSteps?.length ? { actionItemsAndNextSteps: sw.nextSteps } : {})
           });
         }
-        // Recover when a thinking model exhausts its turn budget and returns empty or heading-only stub text
+
         const trimmedFinal = finalAssistantText.trim();
         const isHeadingOnlyStub =
           executedToolRecords.length > 0 &&
           trimmedFinal.length < 100 &&
           /^#{1,4}\s+[^\n]+$/.test(trimmedFinal);
-        const isStubAfterTools = !trimmedFinal || isHeadingOnlyStub;
-        if (isStubAfterTools && !emptyReplyRetried && round < maxRounds - 1) {
+        if ((!trimmedFinal || isHeadingOnlyStub) && !emptyReplyRetried && round < maxRounds - 1) {
           emptyReplyRetried = true;
           forceSynthesis = true;
-          if (trimmedFinal) {
-            agentMessages.push({
-              role: 'assistant',
-              content: trimmedFinal,
-              rawGeminiSteps: turnResult.rawGeminiSteps,
-              rawAnthropicBlocks: turnResult.rawAnthropicBlocks
-            });
-            agentMessages.push({
-              role: 'user',
-              content:
-                'Continue immediately with your full triage guidance: state **Recommended Urgency: Tier X — [Action]**, list possibilities to discuss with a clinician, include all critical safety/medication cautions, cite relevant [[kb:id]] protocols, and close with concrete Return Precautions.'
-            });
-          } else {
-            agentMessages.push({
-              role: 'user',
-              content:
-                'You already gathered the clinical tool findings above. Now write your complete, clear triage response for the user starting with **Recommended Urgency: Tier X — [Action]**, naming the top possibilities to discuss, citing [[kb:id]] / [[drug:id]], and listing concrete Return Precautions.'
-            });
-          }
+          agentMessages.push({
+            role: 'user',
+            content:
+              'You have gathered all tool results above. Write your complete, clear legal analysis now starting with **Risk & Urgency: Tier X — [Action]**, citing verified tokens ([[kb:...]], [[rule:...]], [[state:...]], [[doc:...]]) and closing with concrete next steps.'
+          });
           continue;
         }
-        // If response hit model output limit mid-answer, seamlessly continue once so return precautions never get lost
         if (turnResult.truncated && turnResult.text && !continuationUsed && round < maxRounds - 1) {
           continuationUsed = true;
           agentMessages.push({
@@ -505,14 +513,13 @@ export async function runTriageAgentTurn(
           agentMessages.push({
             role: 'user',
             content:
-              'Your previous response was cut off at the token limit. Continue cleanly from where you left off so your triage guidance and return precautions are complete (do not repeat what you already wrote).'
+              'Your previous response hit the token limit. Continue cleanly from where you left off without repeating earlier sections.'
           });
           continue;
         }
         break;
       }
 
-      // Record assistant tool-calling step in provider conversation
       agentMessages.push({
         role: 'assistant',
         content: turnResult.text,
@@ -530,17 +537,22 @@ export async function runTriageAgentTurn(
           seenCallSignatures.add(sig);
         }
 
+        const isMcpCall = tc.name.startsWith('mcp__');
+        const mcpMeta = isMcpCall ? options.mcpBridge?.resolveToolMeta(tc.name) ?? null : null;
+
         const record: ToolCallRecord = {
           id: tc.id || createId('tc'),
           name: tc.name,
           arguments: tc.arguments,
-          status: 'running'
+          status: 'running',
+          isMcp: isMcpCall,
+          mcpServerName: mcpMeta?.server.name
         };
         executedToolRecords.push(record);
         currentRoundTrace.toolCallIds.push(record.id);
         options.onToolCallStart?.(record);
 
-        if (tc.name === 'load_clinical_skill' && typeof tc.arguments?.skill_id === 'string') {
+        if (tc.name === 'load_legal_skill' && typeof tc.arguments?.skill_id === 'string') {
           const skillObj = getSkillById(tc.arguments.skill_id);
           if (skillObj && !traceLoadedSkills.some((s) => s.id === skillObj.id)) {
             traceLoadedSkills.push({
@@ -556,34 +568,103 @@ export async function runTriageAgentTurn(
 
         const started = performance.now();
         try {
-          const result = isDuplicate
-            ? { note: 'Tool already executed with identical arguments; synthesize your reply to the user now.' }
-            : await executeClinicalTool(tc.name, tc.arguments, {
-                compactMode,
-                includeProfile: options.includeProfile,
-                profile: options.profile,
-                serializeProfile: options.serializeProfile,
-                existingPreScreenAlerts: preScreenAlerts,
-                fallbackUserText: combinedSafetyText,
-                onRedFlagAlerts: (alerts) => {
-                  const existingIds = new Set(preScreenAlerts.map((a) => a.ruleId));
-                  const fresh = alerts.filter((a) => !existingIds.has(a.ruleId));
-                  if (fresh.length > 0) {
-                    preScreenAlerts.push(...fresh);
-                    options.onPreScreenAlerts?.(fresh);
-                  }
-                },
-                onCalculatorResult: options.onCalculatorResult,
-                onChartPatch: options.onChartPatch,
-                onCitation: options.onCitation,
-                onMemoryProposal: (prop) => {
-                  proposals.push(prop);
-                  options.onMemoryProposal?.(prop);
-                }
+          let resultPayload: unknown;
+
+          if (isDuplicate) {
+            resultPayload = {
+              note: 'Tool already executed with identical arguments; synthesize your legal response now.'
+            };
+          } else if (isMcpCall && options.mcpBridge) {
+            if (!mcpMeta) {
+              throw new Error(`External MCP tool '${tc.name}' is not connected or enabled.`);
+            }
+            if (mcpMeta.server.approvalMode === 'ask_before_call' && options.onMcpApprovalRequest) {
+              options.onStatus?.(`Awaiting approval for MCP call: ${mcpMeta.originalName}...`);
+              const approved = await options.onMcpApprovalRequest({
+                id: record.id,
+                serverId: mcpMeta.server.id,
+                serverName: mcpMeta.server.name,
+                toolName: mcpMeta.originalName,
+                namespacedName: tc.name,
+                arguments: tc.arguments
               });
+              if (!approved) {
+                record.status = 'denied';
+                record.error = 'User declined external MCP query.';
+                record.durationMs = Math.round(performance.now() - started);
+                options.onToolCallFinish?.({ ...record });
+                agentMessages.push({
+                  role: 'tool',
+                  toolCallId: tc.id,
+                  toolName: tc.name,
+                  content: JSON.stringify({
+                    deniedByUser: true,
+                    note: 'User declined sending this external MCP search query. Proceed using local DocketKit KB, State Law KB, and uploaded Project Vault exhibits only.'
+                  })
+                });
+                continue;
+              }
+            }
+
+            options.onStatus?.(`Querying MCP (${mcpMeta.server.name}: ${mcpMeta.originalName})...`);
+            const mcpOut = await options.mcpBridge.executeTool(tc.name, tc.arguments, {
+              compactMode,
+              signal: watchdogController.signal
+            });
+            mcpGroundingParts.push(mcpOut.rawText);
+            for (const ref of mcpOut.webRefs) {
+              options.onWebCitation?.(ref);
+            }
+            resultPayload = {
+              server: mcpMeta.server.name,
+              tool: mcpMeta.originalName,
+              webRefs: mcpOut.webRefs,
+              content: mcpOut.wrappedText
+            };
+          } else {
+            resultPayload = await executeLegalTool(tc.name, tc.arguments, {
+              compactMode,
+              includeProjectContext: options.includeProjectContext,
+              project: options.project,
+              serializeProject: options.serializeProject,
+              getProjectDocuments: options.getProjectDocuments,
+              getProjectDocumentById: options.getProjectDocumentById,
+              saveWorkProductDraft: options.saveWorkProductDraft,
+              isCloudOrExternalMcp,
+              existingPreScreenAlerts: preScreenAlerts,
+              fallbackUserText: combinedSafetyText,
+              onRiskAlerts: (alerts) => {
+                const existingIds = new Set(preScreenAlerts.map((a) => a.ruleId));
+                const fresh = alerts.filter((a) => !existingIds.has(a.ruleId));
+                if (fresh.length > 0) {
+                  preScreenAlerts.push(...fresh);
+                  options.onPreScreenAlerts?.(fresh);
+                }
+              },
+              onCalculatorResult: options.onCalculatorResult,
+              onWorkbenchPatch: options.onWorkbenchPatch,
+              onCitation: options.onCitation,
+              onWebCitation: options.onWebCitation,
+              onProjectUpdateProposal: (prop) => {
+                proposals.push(prop);
+                options.onProjectUpdateProposal?.(prop);
+              },
+              onDraftArtifactSaved: (art) => {
+                if (!createdArtifactIds.includes(art.id)) createdArtifactIds.push(art.id);
+                options.onDraftArtifactSaved?.(art);
+              }
+            });
+
+            const serializedRes = JSON.stringify(resultPayload);
+            if (tc.name === 'search_project_documents' || tc.name === 'read_project_document') {
+              vaultGroundingParts.push(serializedRes);
+            } else {
+              kbGroundingParts.push(serializedRes);
+            }
+          }
 
           record.status = 'done';
-          record.result = result;
+          record.result = resultPayload;
           record.durationMs = Math.round(performance.now() - started);
           options.onToolCallFinish?.({ ...record });
 
@@ -591,7 +672,7 @@ export async function runTriageAgentTurn(
             role: 'tool',
             toolCallId: tc.id,
             toolName: tc.name,
-            content: JSON.stringify(result)
+            content: JSON.stringify(resultPayload)
           });
         } catch (toolErr) {
           const msg = toolErr instanceof Error ? toolErr.message : String(toolErr);
@@ -611,25 +692,37 @@ export async function runTriageAgentTurn(
 
       options.onTraceUpdate?.(buildTraceSnapshot());
 
-      if (allDuplicates) {
-        // Force final user-facing synthesis if model gets stuck repeating a tool
+      const workbenchCallsSoFar = executedToolRecords.filter(
+        (r) => r.name === 'update_matter_workbench'
+      ).length;
+      if (allDuplicates || workbenchCallsSoFar >= 2) {
         forceSynthesis = true;
         agentMessages.push({
           role: 'user',
-          content: 'Please provide your clear, concise response to the user now without calling additional tools.'
+          content: 'Please provide your clear, structured legal response now without calling additional tools.'
         });
       }
     }
 
-    const finalTrace = buildTraceSnapshot();
+    const finalText =
+      finalAssistantText ||
+      'I gathered the legal authorities and project context above. Could you clarify the governing state or specific outcome you are looking for?';
+
+    const citationAudit = auditLegalCitations(finalText, {
+      kbText: kbGroundingParts.join('\n'),
+      vaultText: vaultGroundingParts.join('\n'),
+      mcpText: mcpGroundingParts.join('\n')
+    });
+
+    const finalTrace = buildTraceSnapshot(citationAudit);
     options.onTraceUpdate?.(finalTrace);
     return {
       preScreenAlerts,
-      assistantText:
-        finalAssistantText ||
-        'I gathered the clinical details above. Could you tell me a bit more about when this started and how severe it feels right now?',
+      assistantText: finalText,
       toolCalls: executedToolRecords,
-      memoryProposals: proposals,
+      projectUpdateProposals: proposals,
+      createdArtifactIds,
+      citationAudit,
       trace: finalTrace
     };
   } catch (err) {
@@ -638,7 +731,9 @@ export async function runTriageAgentTurn(
         preScreenAlerts,
         assistantText: '',
         toolCalls: executedToolRecords,
-        memoryProposals: proposals,
+        projectUpdateProposals: proposals,
+        createdArtifactIds,
+        citationAudit: [],
         trace: buildTraceSnapshot(),
         redactedByWatchdog: true,
         watchdogIntercept
@@ -652,7 +747,9 @@ export async function runTriageAgentTurn(
         preScreenAlerts,
         assistantText: finalAssistantText,
         toolCalls: executedToolRecords,
-        memoryProposals: proposals,
+        projectUpdateProposals: proposals,
+        createdArtifactIds,
+        citationAudit: [],
         trace: buildTraceSnapshot(),
         aborted: true
       };

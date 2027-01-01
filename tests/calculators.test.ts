@@ -1,211 +1,158 @@
 import { describe, expect, it } from 'vitest';
-import { runClinicalCalculator } from '../src/lib/kb/calculators';
+import { getFederalHolidaysForYear, runLegalCalculator } from '../src/lib/kb/calculators';
+import { setStateLawDatasetForTests } from '../src/lib/kb/stateLaw';
 
-describe('All 9 Deterministic Clinical Calculators', () => {
-  it('Modified Centor (McIsaac) applies exact symptom and age boundaries', () => {
-    const childHigh = runClinicalCalculator('centor', {
-      fever_over_38c: true,
-      absence_of_cough: true,
-      anterior_cervical_adenopathy: true,
-      tonsillar_swelling_or_exudate: true,
-      age_years: 10
-    });
-    expect(childHigh.score).toBe(5);
-    expect(childHigh.riskLevel).toBe('high');
+describe('10 Deterministic Legal Calculators', () => {
+  it('computes FRCP Rule 6(a) deadline rolling past weekend & federal holiday + Rule 6(d) mail', () => {
+    const hol2026 = getFederalHolidaysForYear(2026);
+    expect(hol2026.has('2026-06-19')).toBe(true); // Juneteenth
+    expect(hol2026.has('2026-07-03')).toBe(true); // July 4, 2026 (Sat) observed Friday July 3
 
-    const olderLow = runClinicalCalculator('centor', {
-      fever_over_38c: true,
-      absence_of_cough: false,
-      anterior_cervical_adenopathy: false,
-      tonsillar_swelling_or_exudate: false,
-      age_years: 52
+    // 2026-05-29 + 21 calendar days = 2026-06-19 (Juneteenth Fri) -> rolls past Sat 6/20 & Sun 6/21 -> Mon 2026-06-22!
+    const res = runLegalCalculator('frcp_deadline_calculator', {
+      trigger_date: '2026-05-29',
+      rule_preset: 'answer_21'
     });
-    expect(olderLow.score).toBe(0);
-    expect(olderLow.riskLevel).toBe('low');
+    expect(res.score).toBe('2026-06-22');
+    expect(res.breakdown.some((b) => b.includes('Juneteenth'))).toBe(true);
+
+    // Mail service (+3 days under FRCP 6(d)): 2026-05-29 + 24 days = 2026-06-22 (Mon)
+    const mailRes = runLegalCalculator('frcp_deadline_calculator', {
+      trigger_date: '2026-05-29',
+      rule_preset: 'answer_21',
+      service_method: 'mail'
+    });
+    expect(mailRes.score).toBe('2026-06-22');
+    expect(mailRes.breakdown.some((b) => b.includes('+3 calendar days'))).toBe(true);
   });
 
-  it('CRB-65 stratifies pneumonia severity accurately', () => {
-    expect(runClinicalCalculator('crb65', { age_years: 35, rr: 18, sbp: 120, dbp: 76 }).score).toBe(0);
-    const high = runClinicalCalculator('crb65', {
-      confusion: true,
-      rr: 32,
-      sbp: 84,
-      age_years: 74
+  it('enforces INCOMPLETE guard on contract_risk_scorer and scores uncapped indemnity traps', () => {
+    const empty = runLegalCalculator('contract_risk_scorer', { bogus_key: true });
+    expect(empty.score).toBe('INCOMPLETE');
+    expect(empty.riskLevel).toBe('high');
+
+    const risky = runLegalCalculator('contract_risk_scorer', {
+      uncapped_liability: true,
+      uncapped_broad_indemnity: true,
+      no_consequential_waiver: true,
+      broad_ip_assignment: true
     });
-    expect(high.score).toBe(4);
-    expect(high.riskLevel).toBe('critical');
+    expect(risky.riskLevel).toBe('critical');
+    expect(risky.score).toBe('69/100');
   });
 
-  it('Wells DVT includes -2 alternative diagnosis deduction', () => {
-    const likely = runClinicalCalculator('wells_dvt', {
-      deep_vein_tenderness: true,
-      calf_swelling_gt_3cm: true,
-      pitting_edema: true
+  it('checks exact $75,000 strict inequality, LLC warning, and forum-defendant bar under § 1332', () => {
+    // Exact $75,000 FAILS 28 U.S.C. § 1332(a) ("exceeds $75,000")
+    const exact75k = runLegalCalculator('diversity_jurisdiction_check', {
+      plaintiff_states: ['CA'],
+      defendant_states: ['DE', 'TX'],
+      amount_in_controversy: 75000
     });
-    expect(likely.score).toBe(3);
-    expect(likely.riskLevel).toBe('high');
+    expect(exact75k.score).toBe('NO FEDERAL DIVERSITY');
 
-    const unlikely = runClinicalCalculator('wells_dvt', {
-      deep_vein_tenderness: true,
-      alternative_diagnosis_likely: true
+    // $75,001 with complete diversity PASSES
+    const over75k = runLegalCalculator('diversity_jurisdiction_check', {
+      plaintiff_states: ['CA'],
+      defendant_states: ['DE', 'TX'],
+      amount_in_controversy: 75001,
+      includes_llc_or_partnership: true
     });
-    expect(unlikely.score).toBe(-1);
-    expect(unlikely.riskLevel).toBe('low');
+    expect(over75k.score).toBe('DIVERSITY SATISFIED');
+    expect(over75k.breakdown.some((b) => b.includes('Carden v. Arkoma'))).toBe(true);
+
+    // Forum-defendant rule bar on removal
+    const forumBar = runLegalCalculator('diversity_jurisdiction_check', {
+      plaintiff_states: ['NY'],
+      defendant_states: ['CA'],
+      amount_in_controversy: 250000,
+      is_removal: true,
+      forum_state: 'CA'
+    });
+    expect(forumBar.score).toBe('NO FEDERAL DIVERSITY');
+    expect(forumBar.breakdown.some((b) => b.includes('1441(b)(2)'))).toBe(true);
   });
 
-  it('Wells PE handles fractional 1.5-point criteria accurately', () => {
-    const res = runClinicalCalculator('wells_pe', {
-      dvt_signs: true,
-      hr: 112,
-      immobilization_or_surgery: true
+  it('computes damages with state-aware comparative/contributory fault bars', () => {
+    // Contributory bar (e.g. VA/NC) at 5% fault -> $0
+    const contrib = runLegalCalculator('damages_and_interest_calculator', {
+      principal_damages: 100000,
+      plaintiff_fault_pct: 5,
+      comparative_fault_rule: 'contributory'
     });
-    expect(res.score).toBe(6);
-    expect(res.riskLevel).toBe('high');
+    expect(contrib.score).toBe('$0.00');
+
+    // Modified 51% bar at 50% fault -> recovers 50% ($50,000)
+    const mod51Pass = runLegalCalculator('damages_and_interest_calculator', {
+      principal_damages: 100000,
+      plaintiff_fault_pct: 50,
+      comparative_fault_rule: 'modified_51'
+    });
+    expect(mod51Pass.score).toBe('$50,000.00');
+
+    // Modified 50% bar at 50% fault -> BARRED ($0)
+    const mod50Fail = runLegalCalculator('damages_and_interest_calculator', {
+      principal_damages: 100000,
+      plaintiff_fault_pct: 50,
+      comparative_fault_rule: 'modified_50'
+    });
+    expect(mod50Fail.score).toBe('$0.00');
   });
 
-  it('PERC requires 0/8 positive criteria to rule out PE', () => {
-    const neg = runClinicalCalculator('perc', { age_years: 30, hr: 78, spo2: 99 });
-    expect(neg.riskLevel).toBe('low');
-    expect(neg.score).toBe('0 / 8 positive');
-
-    const pos = runClinicalCalculator('perc', { age_years: 52, hr: 80, spo2: 99 });
-    expect(pos.riskLevel).toBe('high');
-    expect(pos.score).toBe('1 / 8 positive');
+  it('tracks statute of limitations expiration and critical urgency windows', () => {
+    const soon = runLegalCalculator('sol_tracker_calculator', {
+      accrual_date: '2024-06-01',
+      limitation_years: 2,
+      reference_date: '2026-05-15'
+    });
+    expect(soon.riskLevel).toBe('critical');
+    expect(String(soon.score)).toContain('2026-06-01');
   });
 
-  it('qSOFA flags >= 2 as critical sepsis risk', () => {
-    const crit = runClinicalCalculator('qsofa', { rr: 24, sbp: 96, altered_mentation: false });
-    expect(crit.score).toBe(2);
-    expect(crit.riskLevel).toBe('critical');
-  });
-
-  it('BE-FAST triggers critical stroke alert on any single positive sign', () => {
-    expect(runClinicalCalculator('befast', {}).riskLevel).toBe('low');
-    const pos = runClinicalCalculator('befast', { face: true, speech: true });
-    expect(pos.riskLevel).toBe('critical');
-    expect(pos.score).toBe('2 / 5 signs');
-  });
-
-  it('Vitals Checker uses age-adjusted ranges and flags infant < 3mo fever & critical SpO2', () => {
-    const normalAdult = runClinicalCalculator('vitals_check', {
-      age_years: 32,
-      tempF: 98.6,
-      hr: 72,
-      sbp: 118,
-      dbp: 74,
-      rr: 16,
-      spo2: 99
+  it('evaluates discovery proportionality, FRE hearsay, fair use, ABC worker test, and settlement EV', () => {
+    const prop = runLegalCalculator('discovery_proportionality_scorer', {
+      estimated_doc_count: 50000,
+      amount_in_controversy: 100000
     });
-    expect(normalAdult.riskLevel).toBe('low');
+    expect(prop.riskLevel).toBe('critical');
 
-    const febrileInfant = runClinicalCalculator('vitals_check', {
-      age_years: 0.15,
-      tempF: 100.8,
-      hr: 140
+    const oppParty = runLegalCalculator('hearsay_triage_tree', {
+      out_of_court_statement: true,
+      offered_for_truth: true,
+      opposing_party_statement: true
     });
-    expect(febrileInfant.riskLevel).toBe('critical');
-  });
+    expect(oppParty.score).toContain('801(d)(2)');
 
-  it('Dehydration estimator grades mild, moderate, and severe accurately', () => {
-    expect(runClinicalCalculator('dehydration', { dry_mouth: true }).riskLevel).toBe('low');
-    expect(
-      runClinicalCalculator('dehydration', {
-        dry_mouth: true,
-        dizziness_standing: true
-      }).riskLevel
-    ).toBe('high');
-    expect(
-      runClinicalCalculator('dehydration', { lethargy_or_confusion: true }).riskLevel
-    ).toBe('critical');
-  });
-
-  it('Alvarado score stratifies appendicitis probability accurately', () => {
-    const high = runClinicalCalculator('alvarado', {
-      migration_to_rlq: true,
-      anorexia: true,
-      nausea_or_vomiting: true,
-      rlq_tenderness: true,
-      elevated_temp_over_37_3c: true,
-      wbc_k_ul: 14.5
+    const crawford = runLegalCalculator('hearsay_triage_tree', {
+      out_of_court_statement: true,
+      offered_for_truth: true,
+      criminal_testimonial_statement: true
     });
-    expect(high.score).toBe(8);
-    expect(high.riskLevel).toBe('critical');
+    expect(crawford.riskLevel).toBe('critical');
 
-    const low = runClinicalCalculator('alvarado', { nausea_or_vomiting: true });
-    expect(low.score).toBe(1);
-    expect(low.riskLevel).toBe('low');
-  });
-
-  it('Ottawa Ankle & Knee Rules separate negative sprains from X-ray positive injuries', () => {
-    const neg = runClinicalCalculator('ottawa_ankle_knee', { joint: 'ankle' });
-    expect(neg.score).toBe('NEGATIVE (0)');
-    expect(neg.riskLevel).toBe('low');
-
-    const pos = runClinicalCalculator('ottawa_ankle_knee', {
-      joint: 'ankle',
-      malleolar_bone_tenderness: true,
-      unable_to_bear_weight_4_steps: true
+    const fairUseBad = runLegalCalculator('fair_use_four_factor_matrix', {
+      highly_transformative: false,
+      commercial_use: true,
+      substitutes_in_primary_or_licensing_market: true
     });
-    expect(pos.score).toBe('POSITIVE (2)');
-    expect(pos.riskLevel).toBe('moderate');
+    expect(fairUseBad.riskLevel).toBe('critical');
 
-    const kneePos = runClinicalCalculator('ottawa_ankle_knee', {
-      joint: 'knee',
-      age_years: 60,
-      unable_to_flex_knee_90: true
+    // CA strict ABC test triggers critical misclassification risk when work is core to business
+    setStateLawDatasetForTests(null);
+    const workerCa = runLegalCalculator('worker_classification_check', {
+      state_code: 'CA',
+      work_is_core_to_company_business: true,
+      company_controls_schedule_and_methods: false,
+      worker_has_independent_business_and_clients: true
     });
-    expect(kneePos.score).toBe('POSITIVE (2)');
+    expect(workerCa.riskLevel).toBe('critical');
 
-    // Resilient natural aliases catch Ottawa-positive ankles even if an LLM varies parameter names
-    const aliasPos = runClinicalCalculator('ottawa_ankle_knee', {
-      joint: 'ankle',
-      lateral_malleolus_tenderness: true,
-      inability_to_bear_weight: true
+    const ev = runLegalCalculator('settlement_net_recovery_calculator', {
+      win_probability_pct: 50,
+      expected_verdict: 200000,
+      settlement_offer: 95000,
+      contingency_fee_pct: 33,
+      litigation_costs: 20000
     });
-    expect(aliasPos.score).toBe('POSITIVE (2)');
-
-    // Unrecognized parameter keys NEVER return a false-negative clearance
-    const unknownKeys = runClinicalCalculator('ottawa_ankle_knee', {
-      joint: 'ankle',
-      foo_bar_flag: true
-    });
-    expect(unknownKeys.score).toBe('INCOMPLETE');
-    expect(unknownKeys.riskLevel).toBe('moderate');
-  });
-
-  it('Pediatric Vitals & Fever Classifier enforces infant < 3mo fever and stridor/retractions', () => {
-    const infant = runClinicalCalculator('peds_vitals_fever', {
-      age_months: 1.5,
-      tempF: 100.6,
-      hr: 150,
-      rr: 44
-    });
-    expect(infant.riskLevel).toBe('critical');
-
-    const croupDistress = runClinicalCalculator('peds_vitals_fever', {
-      age_months: 24,
-      tempF: 100.2,
-      retractions_or_stridor_at_rest: true
-    });
-    expect(croupDistress.riskLevel).toBe('critical');
-
-    const mildToddlerFever = runClinicalCalculator('peds_vitals_fever', {
-      age_months: 24,
-      tempF: 100.5,
-      hr: 112,
-      rr: 24,
-      spo2: 99
-    });
-    expect(mildToddlerFever.riskLevel).toBe('moderate');
-    expect(mildToddlerFever.recommendedAction).toContain('Tier 5');
-
-    const healthyToddler = runClinicalCalculator('peds_vitals_fever', {
-      age_months: 24,
-      tempF: 98.8,
-      hr: 110,
-      rr: 24,
-      spo2: 99
-    });
-    expect(healthyToddler.riskLevel).toBe('low');
+    expect(String(ev.score)).toContain('Settlement');
   });
 });
