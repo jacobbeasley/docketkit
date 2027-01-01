@@ -8,9 +8,12 @@ const COMPACT_ALLOWED_BUILTIN_TOOLS = new Set([
   'lookup_state_law',
   'search_federal_rules',
   'search_templates_and_clauses',
+  'assemble_state_contract_template',
   'run_legal_calculator',
   'search_project_documents',
-  'read_project_document'
+  'read_project_document',
+  'extract_vault_matrix',
+  'save_work_product_draft'
 ]);
 
 export const COMPACT_TOOL_NAMES = Array.from(COMPACT_ALLOWED_BUILTIN_TOOLS);
