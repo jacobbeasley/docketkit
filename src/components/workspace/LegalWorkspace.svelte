@@ -1338,10 +1338,6 @@
       max-height: 110px;
     }
 
-    .attach-label {
-      display: none;
-    }
-
     .attach-btn {
       min-width: 40px;
       padding: 6px;
