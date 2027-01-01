@@ -17,6 +17,9 @@
   } from '../../lib/utils/legalLinters';
   import StateContractGeneratorView from '../library/StateContractGeneratorView.svelte';
   import AudioEvidencePanel from './AudioEvidencePanel.svelte';
+  import ESignaturePanel from './ESignaturePanel.svelte';
+  import LitigationPrepPanel from './LitigationPrepPanel.svelte';
+  import RedactionPanel from './RedactionPanel.svelte';
   import RedlineStudioPanel from './RedlineStudioPanel.svelte';
 
   interface Props {
@@ -33,6 +36,11 @@
     | 'hub'
     | 'contracts'
     | 'audio'
+    | 'esign'
+    | 'redaction'
+    | 'recap'
+    | 'deposition'
+    | 'intake'
     | 'deadlines'
     | 'redline'
     | 'audit'
@@ -171,32 +179,15 @@
       </div>
     </div>
 
+    <div class="tool-group-label">📄 Drafting, Contracts &amp; Execution</div>
     <div class="tool-grid">
       <button type="button" class="tool-card featured" onclick={() => (activeTool = 'contracts')}>
         <div class="tc-top">
           <span class="tc-icon">📜</span>
-          <span class="badge badge-brand">51 States · Personal &amp; Biz</span>
+          <span class="badge badge-brand">46 × 51 States</span>
         </div>
         <h4>State Contract Template Library</h4>
-        <p>Assemble 46+ personal &amp; business contracts tailored to {project.jurisdictionStateCode || 'any U.S. state'} with required-field checklists and statutory compliance alerts.</p>
-      </button>
-
-      <button type="button" class="tool-card featured" onclick={() => (activeTool = 'audio')}>
-        <div class="tc-top">
-          <span class="tc-icon">🎙️</span>
-          <span class="badge badge-brand">New · Audio-to-Text</span>
-        </div>
-        <h4>Audio Evidence Transcriber</h4>
-        <p>Upload <code>.mp3</code>, <code>.wav</code>, <code>.m4a</code>, <code>.ogg</code>, <code>.webm</code>, or <code>.srt/.vtt</code> — or dictate live — to create Bates-stamped, searchable Vault transcripts.</p>
-      </button>
-
-      <button type="button" class="tool-card" onclick={() => (activeTool = 'deadlines')}>
-        <div class="tc-top">
-          <span class="tc-icon">📅</span>
-          <span class="badge">{project.deadlines.length} on docket</span>
-        </div>
-        <h4>Court Deadline Calculator &amp; .ics</h4>
-        <p>Compute Federal FRCP Rule 6(a) or State-Court (CA/TX/NY/FL/IL) deadlines, add to this project's docket in 1 click, and export <code>.ics</code> reminders.</p>
+        <p>Assemble personal &amp; business contracts tailored to {project.jurisdictionStateCode || 'any U.S. state'} with required-field checklists and statutory alerts.</p>
       </button>
 
       <button type="button" class="tool-card" onclick={() => (activeTool = 'redline')}>
@@ -205,43 +196,16 @@
           <span class="badge badge-gold">Native .docx</span>
         </div>
         <h4>Contract Redline &amp; Track Changes</h4>
-        <p>Word-level baseline vs. revised diff, margin negotiation comments, and real Microsoft Word Track Changes (<code>.docx</code>) export.</p>
+        <p>Word-level baseline vs. revised diff, margin comments, and native Word Track Changes (<code>.docx</code>) export.</p>
       </button>
 
-      <button type="button" class="tool-card" onclick={() => (activeTool = 'audit')}>
+      <button type="button" class="tool-card" onclick={() => (activeTool = 'esign')}>
         <div class="tc-top">
-          <span class="tc-icon">🔍</span>
-          <span class="badge">CourtListener + TOA</span>
+          <span class="tc-icon">✍️</span>
+          <span class="badge">SHA-256 · Local</span>
         </div>
-        <h4>Linter, Citation Verifier &amp; TOA</h4>
-        <p>Catch undefined terms, broken <code>Section</code> refs, invalid Federal Rules, verify cases via CourtListener, and generate sorted Tables of Authorities.</p>
-      </button>
-
-      <button type="button" class="tool-card" onclick={() => onSwitchSubView('matrix')}>
-        <div class="tc-top">
-          <span class="tc-icon">📊</span>
-          <span class="badge">{vaultDocs.length} exhibit{vaultDocs.length === 1 ? '' : 's'}</span>
-        </div>
-        <h4>Multi-Doc Extraction Matrix</h4>
-        <p>Auto-extract M&amp;A diligence &amp; litigation discovery tables across all Vault exhibits with Bates jumps, contradiction flags, and CSV export.</p>
-      </button>
-
-      <button type="button" class="tool-card" onclick={() => onSwitchSubView('chronology')}>
-        <div class="tc-top">
-          <span class="tc-icon">⚖️</span>
-          <span class="badge">{(project.proofMatrix || []).length} elements</span>
-        </div>
-        <h4>Case Proof Matrix &amp; Privilege Log</h4>
-        <p>Map evidence to legal elements (Breach, Negligence, Fraud 9(b), FRCP 65 Winter) and maintain FRCP 26(b)(5) privilege logs.</p>
-      </button>
-
-      <button type="button" class="tool-card" onclick={() => (activeTool = 'conflicts')}>
-        <div class="tc-top">
-          <span class="tc-icon">🛡️</span>
-          <span class="badge">{projectsStore.projects.length} matters</span>
-        </div>
-        <h4>Cross-Project Conflict Screener</h4>
-        <p>Screen prospective clients, adverse parties, aliases, and opposing counsel across every local DocketKit matter in &lt;5 ms.</p>
+        <h4>Local E-Signature &amp; Execution Packet</h4>
+        <p>Draw or type a signature in-browser and export a printable packet stamped with a SHA-256 integrity hash.</p>
       </button>
 
       <button type="button" class="tool-card" onclick={() => (activeTool = 'playbook')}>
@@ -250,7 +214,103 @@
           <span class="badge">{(project.housePlaybook || []).length} rules</span>
         </div>
         <h4>House Contract Playbook</h4>
-        <p>Define preferred clause positions, fallbacks, and walk-away red lines automatically injected into every AI contract review.</p>
+        <p>Define preferred clause positions, fallbacks, and walk-away red lines injected into AI contract reviews.</p>
+      </button>
+    </div>
+
+    <div class="tool-group-label">🔎 Discovery, Audio &amp; Litigation Prep</div>
+    <div class="tool-grid">
+      <button type="button" class="tool-card featured" onclick={() => (activeTool = 'audio')}>
+        <div class="tc-top">
+          <span class="tc-icon">🎙️</span>
+          <span class="badge badge-brand">AI + Offline Whisper</span>
+        </div>
+        <h4>Audio Evidence Transcriber</h4>
+        <p>Upload audio or <code>.srt/.vtt</code>, run AI or offline in-browser Whisper, or dictate live into Bates-stamped Vault transcripts.</p>
+      </button>
+
+      <button type="button" class="tool-card" onclick={() => onSwitchSubView('matrix')}>
+        <div class="tc-top">
+          <span class="tc-icon">📊</span>
+          <span class="badge">{vaultDocs.length} exhibit{vaultDocs.length === 1 ? '' : 's'}</span>
+        </div>
+        <h4>Multi-Doc Extraction Matrix</h4>
+        <p>Auto-extract M&amp;A diligence &amp; litigation discovery tables across Vault exhibits with contradiction flags &amp; CSV export.</p>
+      </button>
+
+      <button type="button" class="tool-card" onclick={() => (activeTool = 'redaction')}>
+        <div class="tc-top">
+          <span class="tc-icon">🔒</span>
+          <span class="badge">FRCP 5.2 / 26(b)(5)</span>
+        </div>
+        <h4>PII &amp; Privilege Redactor</h4>
+        <p>1-click scrub of SSNs, EINs, financial accounts, DOBs, and privileged blocks with a matching CSV redaction log.</p>
+      </button>
+
+      <button type="button" class="tool-card" onclick={() => (activeTool = 'deposition')}>
+        <div class="tc-top">
+          <span class="tc-icon">🎤</span>
+          <span class="badge">Bates-Pinned</span>
+        </div>
+        <h4>Deposition &amp; Impeachment Builder</h4>
+        <p>Auto-compile cross-examination &amp; 30(b)(6) outlines from Vault contradictions, Chronology, and Proof Matrix gaps.</p>
+      </button>
+
+      <button type="button" class="tool-card" onclick={() => onSwitchSubView('chronology')}>
+        <div class="tc-top">
+          <span class="tc-icon">⚖️</span>
+          <span class="badge">{(project.proofMatrix || []).length} elements</span>
+        </div>
+        <h4>Case Proof Matrix &amp; Privilege Log</h4>
+        <p>Map evidence to legal elements (Breach, Negligence, Fraud 9(b), FRCP 65 Winter) and maintain privilege logs.</p>
+      </button>
+    </div>
+
+    <div class="tool-group-label">📅 Dockets, Citations, Conflicts &amp; Intake</div>
+    <div class="tool-grid">
+      <button type="button" class="tool-card" onclick={() => (activeTool = 'deadlines')}>
+        <div class="tc-top">
+          <span class="tc-icon">📅</span>
+          <span class="badge">{project.deadlines.length} on docket</span>
+        </div>
+        <h4>Court Deadline Calculator &amp; .ics</h4>
+        <p>Compute Federal FRCP Rule 6(a) or State-Court (CA/TX/NY/FL/IL) deadlines, add to docket, and export <code>.ics</code>.</p>
+      </button>
+
+      <button type="button" class="tool-card" onclick={() => (activeTool = 'recap')}>
+        <div class="tc-top">
+          <span class="tc-icon">🏛️</span>
+          <span class="badge">RECAP API v4</span>
+        </div>
+        <h4>Federal Court Docket Search</h4>
+        <p>Search free public-domain PACER/RECAP federal dockets via CourtListener and link docket numbers to this matter.</p>
+      </button>
+
+      <button type="button" class="tool-card" onclick={() => (activeTool = 'audit')}>
+        <div class="tc-top">
+          <span class="tc-icon">🔍</span>
+          <span class="badge">CourtListener + TOA</span>
+        </div>
+        <h4>Linter, Citation Verifier &amp; TOA</h4>
+        <p>Catch undefined terms, broken sections, invalid rules, verify cases via CourtListener, and generate sorted TOAs.</p>
+      </button>
+
+      <button type="button" class="tool-card" onclick={() => (activeTool = 'conflicts')}>
+        <div class="tc-top">
+          <span class="tc-icon">🛡️</span>
+          <span class="badge">{projectsStore.projects.length} matters</span>
+        </div>
+        <h4>Cross-Project Conflict Screener</h4>
+        <p>Screen prospective clients, adverse parties, aliases, and opposing counsel across every local matter in &lt;5 ms.</p>
+      </button>
+
+      <button type="button" class="tool-card" onclick={() => (activeTool = 'intake')}>
+        <div class="tc-top">
+          <span class="tc-icon">📋</span>
+          <span class="badge">Offline HTML</span>
+        </div>
+        <h4>Offline Client Intake Questionnaire</h4>
+        <p>Export a standalone offline HTML intake form and import completed <code>.intake.json</code> files directly into this matter.</p>
       </button>
     </div>
   {:else}
@@ -271,6 +331,26 @@
       </div>
     {:else if activeTool === 'audio'}
       <AudioEvidencePanel {project} onSavedToVault={onRefreshVault} />
+    {:else if activeTool === 'esign'}
+      <div class="focused-card">
+        <ESignaturePanel {project} {artifacts} />
+      </div>
+    {:else if activeTool === 'redaction'}
+      <div class="focused-card">
+        <RedactionPanel {project} {vaultDocs} />
+      </div>
+    {:else if activeTool === 'recap'}
+      <div class="focused-card">
+        <LitigationPrepPanel mode="recap" {project} {vaultDocs} {onRefreshVault} />
+      </div>
+    {:else if activeTool === 'deposition'}
+      <div class="focused-card">
+        <LitigationPrepPanel mode="deposition" {project} {vaultDocs} {onRefreshVault} />
+      </div>
+    {:else if activeTool === 'intake'}
+      <div class="focused-card">
+        <LitigationPrepPanel mode="intake" {project} {vaultDocs} {onRefreshVault} />
+      </div>
     {:else if activeTool === 'deadlines'}
       <div class="focused-card">
         <div class="fc-head">
@@ -562,6 +642,15 @@
     flex-wrap: wrap;
     gap: 8px;
     align-items: center;
+  }
+
+  .tool-group-label {
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+    margin-top: 4px;
   }
 
   .tool-grid {

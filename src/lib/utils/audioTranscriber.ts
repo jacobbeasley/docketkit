@@ -426,3 +426,97 @@ export function startBrowserSpeechRecognition(callbacks: {
     }
   };
 }
+
+/**
+ * Decodes an uploaded audio dataURL to 16 kHz mono PCM Float32Array using the native Web Audio API.
+ */
+async function decodeAudioDataUrlTo16kMono(audioDataUrl: string): Promise<Float32Array> {
+  if (typeof AudioContext === 'undefined' && typeof (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext === 'undefined') {
+    throw new Error('Web Audio API is not available in this browser.');
+  }
+  const { blob } = dataUrlToBlob(audioDataUrl);
+  const arrayBuf = await blob.arrayBuffer();
+  const AudioCtx = AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+  const ctx = new AudioCtx({ sampleRate: 16000 });
+  try {
+    const decoded = await ctx.decodeAudioData(arrayBuf.slice(0));
+    const channelData = decoded.getChannelData(0);
+    if (decoded.sampleRate === 16000) {
+      return new Float32Array(channelData);
+    }
+    // Resample via OfflineAudioContext to exact 16 kHz for Whisper
+    const targetLen = Math.ceil(decoded.duration * 16000);
+    const offline = new OfflineAudioContext(1, targetLen, 16000);
+    const src = offline.createBufferSource();
+    src.buffer = decoded;
+    src.connect(offline.destination);
+    src.start(0);
+    const resampled = await offline.startRendering();
+    return new Float32Array(resampled.getChannelData(0));
+  } finally {
+    await ctx.close().catch(() => {});
+  }
+}
+
+let cachedWhisperPipeline: ((audio: Float32Array, opts?: Record<string, unknown>) => Promise<{ text?: string; chunks?: Array<{ timestamp?: [number, number | null]; text?: string }> }>) | null = null;
+
+/**
+ * Opt-in 100% Offline In-Browser Whisper Transcription (WASM/WebGPU).
+ * Dynamically imports Transformers.js on demand (0 bytes in initial bundle, 0 npm bloat)
+ * and caches the quantized `Xenova/whisper-tiny.en` model in browser Cache Storage.
+ */
+export async function transcribeAudioOfflineInBrowser(params: {
+  audioDataUrl: string;
+  onProgress?: (status: string) => void;
+}): Promise<AudioTranscriptionResult> {
+  params.onProgress?.('Decoding audio to 16 kHz mono PCM…');
+  const pcm16k = await decodeAudioDataUrlTo16kMono(params.audioDataUrl);
+
+  if (!cachedWhisperPipeline) {
+    params.onProgress?.('Loading Transformers.js Whisper engine (~75 MB one-time browser cache)…');
+    const cdnUrl = 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.4.0';
+    const mod = (await import(/* @vite-ignore */ cdnUrl)) as {
+      pipeline: (
+        task: string,
+        model: string,
+        opts?: Record<string, unknown>
+      ) => Promise<(audio: Float32Array, opts?: Record<string, unknown>) => Promise<{ text?: string; chunks?: Array<{ timestamp?: [number, number | null]; text?: string }> }>>;
+    };
+    cachedWhisperPipeline = await mod.pipeline('automatic-speech-recognition', 'Xenova/whisper-tiny.en', {
+      dtype: 'q8',
+      progress_callback: (info: { status?: string; progress?: number; file?: string }) => {
+        if (typeof info.progress === 'number') {
+          params.onProgress?.(`Downloading offline Whisper (${info.file || 'model'}): ${Math.round(info.progress)}%`);
+        } else if (info.status) {
+          params.onProgress?.(`Offline Whisper: ${info.status}…`);
+        }
+      }
+    });
+  }
+
+  params.onProgress?.('Running local in-browser Whisper transcription…');
+  const out = await cachedWhisperPipeline(pcm16k, {
+    chunk_length_s: 30,
+    stride_length_s: 5,
+    return_timestamps: true
+  });
+
+  const segments: TranscriptSegment[] = (out.chunks ?? [])
+    .filter((c) => typeof c.text === 'string' && c.text.trim())
+    .map((c) => ({
+      startSec: Number(c.timestamp?.[0] ?? 0),
+      endSec: c.timestamp?.[1] !== null && c.timestamp?.[1] !== undefined ? Number(c.timestamp[1]) : undefined,
+      text: String(c.text).trim()
+    }));
+
+  const text =
+    segments.length > 0
+      ? segments.map((s) => `[${formatTimestamp(s.startSec)}] ${s.text}`).join('\n')
+      : String(out.text || '').trim();
+
+  return {
+    text,
+    segments,
+    engineLabel: 'Offline In-Browser Whisper (Xenova/whisper-tiny.en WASM)'
+  };
+}

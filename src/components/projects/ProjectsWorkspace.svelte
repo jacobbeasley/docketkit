@@ -30,6 +30,11 @@
     transcribeAudioWithProvider
   } from '../../lib/utils/audioTranscriber';
   import {
+    decryptJsonWithPassphrase,
+    encryptJsonWithPassphrase,
+    isEncryptedBundleEnvelope
+  } from '../../lib/utils/cryptoBackup';
+  import {
     downloadTextFile,
     exportArtifactAsWordDoc,
     exportBatesPacketHtml,
@@ -90,6 +95,7 @@
   let chosenTemplateId = $state('tpl-mutual-nda');
   let templateVarValues = $state<Record<string, string>>({});
   let backupStatus = $state('');
+  let backupPassphrase = $state('');
 
   let project = $derived(projectsStore.activeProject);
 
@@ -246,8 +252,23 @@
 
   async function exportProjectsJson() {
     const bundle = await projectsStore.exportBundle(undefined, true);
+    const dateStr = new Date().toISOString().slice(0, 10);
+    if (backupPassphrase.trim()) {
+      try {
+        const encrypted = await encryptJsonWithPassphrase(bundle, backupPassphrase.trim());
+        downloadTextFile(
+          `docketkit-backup-${dateStr}.docketkit.enc.json`,
+          JSON.stringify(encrypted, null, 2),
+          'application/json'
+        );
+        backupStatus = `Exported AES-256-GCM encrypted backup (${bundle.projects.length} project(s)).`;
+      } catch (err) {
+        backupStatus = err instanceof Error ? err.message : 'Encryption failed.';
+      }
+      return;
+    }
     downloadTextFile(
-      `docketkit-backup-${new Date().toISOString().slice(0, 10)}.docketkit.json`,
+      `docketkit-backup-${dateStr}.docketkit.json`,
       JSON.stringify(bundle, null, 2),
       'application/json'
     );
@@ -258,8 +279,16 @@
     if (!files?.[0]) return;
     try {
       const txt = await files[0].text();
-      const parsed = JSON.parse(txt) as ProjectBundleExport;
-      const count = await projectsStore.importBundle(parsed, 'merge');
+      let parsed: unknown = JSON.parse(txt);
+      if (isEncryptedBundleEnvelope(parsed)) {
+        const pass = backupPassphrase.trim() || window.prompt('Enter passphrase to decrypt this AES-256-GCM DocketKit backup:') || '';
+        if (!pass) {
+          backupStatus = 'Import cancelled — passphrase required for encrypted backup.';
+          return;
+        }
+        parsed = await decryptJsonWithPassphrase<ProjectBundleExport>(parsed, pass);
+      }
+      const count = await projectsStore.importBundle(parsed as ProjectBundleExport, 'merge');
       backupStatus = `Imported ${count} project(s) cleanly.`;
       await refreshProjectVaultData();
     } catch (err) {
@@ -484,9 +513,15 @@
 
     <div class="backup-box">
       <h3>Portable Matter Backup</h3>
+      <input
+        type="password"
+        class="field-input mb-10"
+        placeholder="Optional AES-256 passphrase (6+ chars)"
+        bind:value={backupPassphrase}
+      />
       <div class="backup-btns">
         <button type="button" class="btn btn-sm" onclick={exportProjectsJson}>
-          ⬇ Export .docketkit.json
+          {backupPassphrase.trim() ? '🔐 Export Encrypted' : '⬇ Export .docketkit.json'}
         </button>
         <label class="btn btn-sm">
           ⬆ Import Bundle
@@ -544,7 +579,12 @@
           role="tab"
           aria-selected={appState.projectSubView === t.id}
           class={['subtab-btn', appState.projectSubView === t.id && 'active']}
-          onclick={() => (appState.projectSubView = t.id)}
+          onclick={() => {
+            appState.projectSubView = t.id;
+            if (typeof window !== 'undefined') {
+              window.history.replaceState(null, '', `#/projects/${t.id}`);
+            }
+          }}
         >
           {t.label}
           {#if t.id === 'vault'} ({vaultDocs.length}){/if}

@@ -8,6 +8,12 @@ import {
   parseSubtitleTranscript,
   transcribeAudioWithProvider
 } from '../src/lib/utils/audioTranscriber';
+import {
+  decryptJsonWithPassphrase,
+  encryptJsonWithPassphrase,
+  isEncryptedBundleEnvelope,
+  sha256Hex
+} from '../src/lib/utils/cryptoBackup';
 import { extractTextFromDocxBytes } from '../src/lib/utils/docxParser';
 import { parseEmlContent } from '../src/lib/utils/emlParser';
 import { buildBatesPacketHtml } from '../src/lib/utils/exportLegal';
@@ -22,6 +28,12 @@ import {
   detectVaultContradictions,
   matrixToCsv
 } from '../src/lib/utils/legalMatrix';
+import {
+  buildDepositionOutlineMarkdown,
+  buildOfflineIntakeFormHtml
+} from '../src/lib/utils/litigationPrep';
+import { searchCourtListenerRecapDockets } from '../src/lib/utils/recapSearch';
+import { redactLegalText } from '../src/lib/utils/redactor';
 import {
   buildTrackChangesDocxBytes,
   computeWordDiff,
@@ -428,5 +440,134 @@ describe('Audio-to-Text Legal Evidence Transcriber', () => {
     });
     expect(gRes.text).toContain('acknowledge receipt of the demand letter');
     expect(gRes.engineLabel).toContain('Gemini');
+  });
+});
+
+describe('PII Redactor, AES-256 Encrypted Backup, RECAP Docket Search, Deposition & Offline Intake', () => {
+  it('redacts SSNs, EINs, financial accounts, DOBs, privilege blocks, and custom terms with CSV log', () => {
+    const raw = [
+      'Client SSN: 123-45-6789, EIN: 98-7654321, DOB: 04/15/1988, Account No. 453299887766.',
+      'Project Apollo confidential roadmap.',
+      'ATTORNEY-CLIENT PRIVILEGED: Outside counsel recommends settling below $80k.'
+    ].join('\n');
+
+    const res = redactLegalText(raw, { customTerms: ['Project Apollo'] });
+    expect(res.totalRedactions).toBeGreaterThanOrEqual(6);
+    expect(res.redactedText).not.toContain('123-45-6789');
+    expect(res.redactedText).not.toContain('98-7654321');
+    expect(res.redactedText).not.toContain('Project Apollo');
+    expect(res.redactedText).toContain('[REDACTED — SSN (FRCP 5.2)]');
+    expect(res.redactedText).toContain('ATTORNEY-CLIENT PRIVILEGED');
+    expect(res.logCsv).toContain('FRCP 5.2(a)(1)');
+  });
+
+  it('encrypts and decrypts matter backups with AES-256-GCM and computes SHA-256 document hashes', async () => {
+    const secretPayload = { matter: 'Acme v. Beta', privilegedNotes: ['Hold all emails'] };
+    const env = await encryptJsonWithPassphrase(secretPayload, 'StrongPassphrase123!');
+    expect(isEncryptedBundleEnvelope(env)).toBe(true);
+    expect(env.ciphertextBase64).not.toContain('Acme');
+
+    const decrypted = await decryptJsonWithPassphrase<typeof secretPayload>(env, 'StrongPassphrase123!');
+    expect(decrypted).toEqual(secretPayload);
+
+    await expect(decryptJsonWithPassphrase(env, 'WrongPass!')).rejects.toThrow(/Decryption failed/i);
+
+    const hash = await sha256Hex('Executed Mutual NDA');
+    expect(hash).toMatch(/^[a-f0-9]{64}$/);
+  });
+
+  it('searches CourtListener RECAP federal dockets cleanly', async () => {
+    const mockFetch = async () =>
+      new Response(
+        JSON.stringify({
+          count: 1,
+          results: [
+            {
+              docket_id: 17442392,
+              caseName: 'Epic Games, Inc. v. Apple Inc.',
+              docketNumber: '4:20-cv-05640',
+              court: 'District Court, N.D. California',
+              court_id: 'cand',
+              dateFiled: '2020-08-13',
+              assignedTo: 'Yvonne Gonzalez Rogers',
+              docket_absolute_url: '/docket/17442392/epic-games-inc-v-apple-inc/'
+            }
+          ]
+        }),
+        { status: 200, headers: { 'Content-Type': 'application/json' } }
+      );
+
+    const res = await searchCourtListenerRecapDockets({
+      query: 'Epic Games Apple',
+      court: 'cand',
+      fetchImpl: mockFetch as typeof fetch
+    });
+    expect(res.hits.length).toBe(1);
+    expect(res.hits[0].docketNumber).toBe('4:20-cv-05640');
+    expect(res.hits[0].url).toContain('courtlistener.com/docket/17442392');
+  });
+
+  it('builds Bates-pinned Deposition Outlines and standalone Offline Client Intake HTML', () => {
+    const proj: LegalProject = {
+      schemaVersion: 1,
+      id: 'p-depo',
+      name: 'Acme v. Beta',
+      matterType: 'litigation',
+      jurisdiction: 'California (9th Cir.)',
+      clientRole: 'Plaintiff',
+      summary: '',
+      batesPrefix: 'ACM',
+      nextBatesNumber: 1,
+      parties: [],
+      deadlines: [],
+      facts: [
+        {
+          id: 'f1',
+          date: '2026-02-10',
+          event: 'CFO signed SOW Amendment 1',
+          batesOrPage: 'ACM-0002',
+          issueTags: [],
+          favorability: 'favorable',
+          verificationStatus: 'verified',
+          createdAt: '2026-02-11T00:00:00Z'
+        }
+      ],
+      privilegeLog: [],
+      notes: [],
+      proofMatrix: [
+        {
+          id: 'pm1',
+          claimOrDefense: 'Breach of Contract',
+          elementName: 'Material Breach',
+          burdenOfProof: 'Preponderance',
+          supportingFacts: 'Invoice exceeded cap',
+          adverseFacts: '',
+          batesRefs: ['ACM-0002'],
+          gapNotes: '',
+          status: 'gap'
+        }
+      ],
+      createdAt: '2026-01-01T00:00:00Z',
+      updatedAt: '2026-01-01T00:00:00Z'
+    };
+
+    const outline = buildDepositionOutlineMarkdown({
+      project: proj,
+      documents: [],
+      witnessName: 'John Smith',
+      witnessRole: 'CFO',
+      examinationType: 'cross_impeachment'
+    });
+    expect(outline).toContain('John Smith');
+    expect(outline).toContain('ACM-0002');
+    expect(outline).toContain('Material Breach');
+
+    const intakeHtml = buildOfflineIntakeFormHtml({
+      projectName: 'Acme v. Beta',
+      governingState: 'California',
+      preset: 'general_dispute'
+    });
+    expect(intakeHtml).toContain('docketkit_client_intake_v1');
+    expect(intakeHtml).toContain('Acme v. Beta');
   });
 });

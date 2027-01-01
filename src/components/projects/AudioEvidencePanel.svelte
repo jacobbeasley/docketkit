@@ -11,6 +11,7 @@
     isBrowserSpeechRecognitionSupported,
     parseSubtitleTranscript,
     startBrowserSpeechRecognition,
+    transcribeAudioOfflineInBrowser,
     transcribeAudioWithProvider,
     type LiveSpeechController
   } from '../../lib/utils/audioTranscriber';
@@ -36,6 +37,8 @@
   let engineUsed = $state('Manual / Dictated Transcript');
 
   let transcribing = $state(false);
+  let offlineTranscribing = $state(false);
+  let offlineProgress = $state('');
   let dictating = $state(false);
   let speechCtrl = $state<LiveSpeechController | null>(null);
   let statusMsg = $state('');
@@ -136,6 +139,31 @@
       errorMsg = err instanceof Error ? err.message : String(err);
     } finally {
       transcribing = false;
+    }
+  }
+
+  async function runOfflineBrowserWhisper() {
+    if (!audioDataUrl) {
+      errorMsg = 'Upload an audio file (.mp3, .wav, .m4a, .ogg, .webm, .flac) first.';
+      return;
+    }
+    offlineTranscribing = true;
+    offlineProgress = 'Initializing offline Whisper…';
+    errorMsg = '';
+    statusMsg = '';
+    try {
+      const res = await transcribeAudioOfflineInBrowser({
+        audioDataUrl,
+        onProgress: (msg) => (offlineProgress = msg)
+      });
+      transcriptText = res.text;
+      engineUsed = res.engineLabel;
+      statusMsg = `Transcribed 100% locally in-browser via ${res.engineLabel} (${res.text.length.toLocaleString()} chars).`;
+    } catch (err) {
+      errorMsg = `Offline Whisper failed: ${err instanceof Error ? err.message : String(err)}`;
+    } finally {
+      offlineTranscribing = false;
+      offlineProgress = '';
     }
   }
 
@@ -246,10 +274,20 @@
     <button
       type="button"
       class="btn btn-sm"
-      disabled={!audioDataUrl || transcribing}
+      disabled={!audioDataUrl || transcribing || offlineTranscribing}
       onclick={() => void runAiTranscription()}
     >
       {transcribing ? 'Transcribing Audio…' : `🤖 Transcribe with ${settingsStore.data.activeProvider}`}
+    </button>
+
+    <button
+      type="button"
+      class="btn btn-sm"
+      disabled={!audioDataUrl || transcribing || offlineTranscribing}
+      onclick={() => void runOfflineBrowserWhisper()}
+      title="Downloads ~75 MB quantized Whisper once into browser cache and transcribes 100% locally with zero API key"
+    >
+      {offlineTranscribing ? 'Running Offline Whisper…' : '🧠 Offline In-Browser Whisper'}
     </button>
 
     <button
@@ -308,6 +346,9 @@
     </div>
   {/if}
 
+  {#if offlineProgress}
+    <div class="interim-box">🧠 {offlineProgress}</div>
+  {/if}
   {#if interimDictation}
     <div class="interim-box">🎤 Listening: <em>{interimDictation}</em></div>
   {/if}
@@ -471,6 +512,12 @@
   @media (max-width: 720px) {
     .whisper-grid {
       grid-template-columns: 1fr;
+    }
+
+    .ap-controls .btn,
+    .ap-footer .btn {
+      width: 100%;
+      justify-content: center;
     }
   }
 </style>
