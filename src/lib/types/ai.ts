@@ -43,6 +43,7 @@ export interface ProviderSettings {
     anthropic: string;
     openai: string;
     selfhosted: string;
+    courtListener?: string;
   };
 }
 

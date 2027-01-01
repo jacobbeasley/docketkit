@@ -1,0 +1,20 @@
+{
+  "name": "DocketKit — Client-Side Legal Analysis & Drafting Toolkit",
+  "short_name": "DocketKit",
+  "description": "100% client-side, zero-backend BYOK legal research, discovery vault, 51-state contract library, and drafting toolkit.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1b365d",
+  "background_color": "#f7f5f0",
+  "categories": ["productivity", "utilities", "education"],
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

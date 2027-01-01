@@ -9,6 +9,7 @@ export const VAULT_DB_NAME = 'docketkit_v1_db';
 
 export const STORAGE_KEYS = {
   consent: `${STORAGE_PREFIX}consent`,
+  onboarding: `${STORAGE_PREFIX}onboarding`,
   theme: `${STORAGE_PREFIX}theme`,
   settings: `${STORAGE_PREFIX}settings`,
   sessionKeys: `${STORAGE_PREFIX}session_keys`,

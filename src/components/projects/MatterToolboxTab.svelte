@@ -6,6 +6,7 @@
   } from '../../lib/safety/citationVerifier';
   import { appState, type ProjectSubView } from '../../lib/stores/appState.svelte';
   import { projectsStore } from '../../lib/stores/projects.svelte';
+  import { settingsStore } from '../../lib/stores/settings.svelte';
   import type { LegalArtifact, LegalProject, ProjectDocument } from '../../lib/types/legal';
   import { exportDeadlinesAsIcs } from '../../lib/utils/icsExport';
   import {
@@ -118,7 +119,10 @@
     toaMarkdown = generateTableOfAuthorities(auditText).markdown;
     checkingCites = true;
     try {
-      citeResult = await verifyCitationsInText(auditText, { liveCourtListener: liveCl });
+      citeResult = await verifyCitationsInText(auditText, {
+        liveCourtListener: liveCl && settingsStore.hasCourtListenerToken,
+        courtListenerToken: settingsStore.courtListenerToken
+      });
     } finally {
       checkingCites = false;
     }
@@ -490,10 +494,20 @@
               {/each}
             </select>
           {/if}
-          <label class="chk-inline">
-            <input type="checkbox" bind:checked={liveCl} />
+          <label
+            class="chk-inline"
+            title={settingsStore.hasCourtListenerToken
+              ? 'Verify ungrounded case citations against live CourtListener API'
+              : 'Configure a free CourtListener token in Settings → MCP & Search to enable'}
+          >
+            <input type="checkbox" disabled={!settingsStore.hasCourtListenerToken} bind:checked={liveCl} />
             <span>Live CourtListener API</span>
           </label>
+          {#if !settingsStore.hasCourtListenerToken}
+            <button type="button" class="btn btn-ghost btn-sm" onclick={() => appState.openSettings('mcp')}>
+              🔑 Setup Token
+            </button>
+          {/if}
           <button type="button" class="btn btn-sm btn-primary" disabled={checkingCites || !auditText.trim()} onclick={() => void runFullAudit()}>
             {checkingCites ? 'Auditing…' : '▶ Run Full Legal Audit'}
           </button>

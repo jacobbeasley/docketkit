@@ -41,7 +41,8 @@ export function createDefaultSettings(): ProviderSettings {
       openrouter: '',
       anthropic: '',
       openai: '',
-      selfhosted: ''
+      selfhosted: '',
+      courtListener: ''
     }
   };
 }
@@ -70,7 +71,9 @@ function loadInitialSettings(): ProviderSettings {
       (keyStorageMode === 'session' ? sessionKeys?.anthropic : saved?.keys?.anthropic) || '',
     openai: (keyStorageMode === 'session' ? sessionKeys?.openai : saved?.keys?.openai) || '',
     selfhosted:
-      (keyStorageMode === 'session' ? sessionKeys?.selfhosted : saved?.keys?.selfhosted) || ''
+      (keyStorageMode === 'session' ? sessionKeys?.selfhosted : saved?.keys?.selfhosted) || '',
+    courtListener:
+      (keyStorageMode === 'session' ? sessionKeys?.courtListener : saved?.keys?.courtListener) || ''
   };
 
   const validDepth =
@@ -174,13 +177,26 @@ class SettingsStore {
     return false;
   }
 
+  get courtListenerToken(): string {
+    return (this.data.keys.courtListener || '').trim();
+  }
+
+  get hasCourtListenerToken(): boolean {
+    return this.courtListenerToken.length >= 8;
+  }
+
+  setCourtListenerToken(token: string): void {
+    this.data.keys.courtListener = token.trim();
+    this.persist();
+  }
+
   persist(): void {
     const toLocal: ProviderSettings = {
       ...this.data,
       keys:
         this.data.keyStorageMode === 'local'
           ? { ...this.data.keys }
-          : { gemini: '', openrouter: '', anthropic: '', openai: '', selfhosted: '' }
+          : { gemini: '', openrouter: '', anthropic: '', openai: '', selfhosted: '', courtListener: '' }
     };
     safeWriteJSON(getLocalStorage(), STORAGE_KEYS.settings, toLocal);
 

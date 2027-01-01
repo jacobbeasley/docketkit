@@ -60,6 +60,15 @@ function loadConsentRecord(): ConsentRecord | null {
   return null;
 }
 
+function loadOnboardingDismissed(): boolean {
+  const rec = safeReadJSON<{ dismissed?: boolean } | null>(
+    getLocalStorage(),
+    STORAGE_KEYS.onboarding,
+    null
+  );
+  return Boolean(rec?.dismissed);
+}
+
 class AppStateStore {
   activeTab = $state<AppTab>('workspace');
   projectSubView = $state<ProjectSubView>('overview');
@@ -84,6 +93,8 @@ class AppStateStore {
   settingsModalOpen = $state<boolean>(false);
   settingsModalTab = $state<SettingsModalTab>('providers');
   consentModalOpen = $state<boolean>(false);
+  quickStartOpen = $state<boolean>(false);
+  onboardingDismissed = $state<boolean>(loadOnboardingDismissed());
   mobileThreadsOpen = $state<boolean>(false);
   mobileWorkbenchOpen = $state<boolean>(false);
 
@@ -125,6 +136,18 @@ class AppStateStore {
     this.settingsModalOpen = true;
   }
 
+  openQuickStart(): void {
+    this.quickStartOpen = true;
+  }
+
+  dismissQuickStart(permanent = false): void {
+    this.quickStartOpen = false;
+    if (permanent) {
+      this.onboardingDismissed = true;
+      safeWriteJSON(getLocalStorage(), STORAGE_KEYS.onboarding, { dismissed: true });
+    }
+  }
+
   acceptConsent(): void {
     const rec: ConsentRecord = {
       version: CONSENT_VERSION,
@@ -139,6 +162,9 @@ class AppStateStore {
     this.consent = rec;
     this.consentModalOpen = false;
     safeWriteJSON(getLocalStorage(), STORAGE_KEYS.consent, rec);
+    if (!this.onboardingDismissed) {
+      this.quickStartOpen = true;
+    }
     this.announce('Legal disclaimer acknowledged. DocketKit Workspace unlocked.');
   }
 

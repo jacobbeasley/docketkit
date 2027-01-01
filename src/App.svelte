@@ -2,6 +2,7 @@
   import { onMount } from 'svelte';
   import ConsentModal from './components/ConsentModal.svelte';
   import Header from './components/Header.svelte';
+  import QuickStartModal from './components/QuickStartModal.svelte';
   import SettingsModal from './components/SettingsModal.svelte';
   import LibraryWorkspace from './components/library/LibraryWorkspace.svelte';
   import ProjectsWorkspace from './components/projects/ProjectsWorkspace.svelte';
@@ -84,6 +85,10 @@
     initialTab={appState.settingsModalTab}
     onClose={() => (appState.settingsModalOpen = false)}
   />
+{/if}
+
+{#if appState.quickStartOpen && !needsBlockingConsent}
+  <QuickStartModal />
 {/if}
 
 <style>

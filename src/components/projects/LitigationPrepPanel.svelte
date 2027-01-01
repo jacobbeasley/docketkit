@@ -1,6 +1,7 @@
 <script lang="ts">
   import { appState } from '../../lib/stores/appState.svelte';
   import { projectsStore } from '../../lib/stores/projects.svelte';
+  import { settingsStore } from '../../lib/stores/settings.svelte';
   import type { LegalProject, ProjectDocument } from '../../lib/types/legal';
   import { downloadTextFile } from '../../lib/utils/exportLegal';
   import {
@@ -32,14 +33,15 @@
   let recapResult = $state<RecapSearchResponse | null>(null);
 
   async function runRecapSearch() {
-    if (!recapQuery.trim()) return;
+    if (!recapQuery.trim() || !settingsStore.hasCourtListenerToken) return;
     recapLoading = true;
     recapError = '';
     try {
       recapResult = await searchCourtListenerRecapDockets({
         query: recapQuery,
         court: recapCourt || undefined,
-        limit: 10
+        limit: 10,
+        apiToken: settingsStore.courtListenerToken
       });
     } catch (err) {
       recapError = err instanceof Error ? err.message : String(err);
@@ -138,14 +140,26 @@
       Search free, public-domain U.S. federal PACER/RECAP dockets by party name, docket number, or legal topic directly from your browser.
     </p>
 
+    {#if !settingsStore.hasCourtListenerToken}
+      <div class="err-box" style="background: var(--bg-subtle); color: var(--text-primary); border-color: var(--border-subtle); display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
+        <span>
+          <strong>CourtListener API Token Required:</strong> CourtListener RECAP v4 requires a free personal API token. Live docket search is disabled until configured.
+        </span>
+        <button type="button" class="btn btn-sm btn-primary" onclick={() => appState.openSettings('mcp')}>
+          🔑 Configure Free Token →
+        </button>
+      </div>
+    {/if}
+
     <div class="search-bar">
       <input
         class="field-input flex-1"
         placeholder="Search federal case name, party, or docket # (e.g., Apple v. Epic, 3:20-cv-05640)..."
+        disabled={!settingsStore.hasCourtListenerToken}
         bind:value={recapQuery}
         onkeydown={(e) => e.key === 'Enter' && void runRecapSearch()}
       />
-      <select class="field-select court-sel" bind:value={recapCourt}>
+      <select class="field-select court-sel" disabled={!settingsStore.hasCourtListenerToken} bind:value={recapCourt}>
         <option value="">All Federal Courts</option>
         <option value="cand">N.D. Cal. (cand)</option>
         <option value="nysd">S.D.N.Y. (nysd)</option>
@@ -156,7 +170,7 @@
         <option value="flsd">S.D. Fla. (flsd)</option>
         <option value="dcd">D.D.C. (dcd)</option>
       </select>
-      <button type="button" class="btn btn-sm btn-primary" disabled={recapLoading || !recapQuery.trim()} onclick={() => void runRecapSearch()}>
+      <button type="button" class="btn btn-sm btn-primary" disabled={!settingsStore.hasCourtListenerToken || recapLoading || !recapQuery.trim()} onclick={() => void runRecapSearch()}>
         {recapLoading ? 'Searching RECAP…' : '🔍 Search Federal Dockets'}
       </button>
     </div>

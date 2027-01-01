@@ -13,6 +13,7 @@
   } from '../../lib/kb/unifiedSearch';
   import { appState } from '../../lib/stores/appState.svelte';
   import { projectsStore } from '../../lib/stores/projects.svelte';
+  import { settingsStore } from '../../lib/stores/settings.svelte';
   import type { ProjectDocument, StateLawProfile } from '../../lib/types/legal';
 
   let query = $state('');
@@ -77,13 +78,14 @@
 
   async function runLiveCourtListenerSearch() {
     const q = query.trim();
-    if (!q) return;
+    if (!q || !settingsStore.hasCourtListenerToken) return;
     loadingLive = true;
     liveError = '';
     try {
+      const token = settingsStore.courtListenerToken;
       const [opinions, recap] = await Promise.all([
-        searchCourtListenerOpinions({ query: q, limit: 6 }),
-        searchCourtListenerRecapDockets({ query: q, limit: 5 })
+        searchCourtListenerOpinions({ query: q, limit: 6, apiToken: token }),
+        searchCourtListenerRecapDockets({ query: q, limit: 5, apiToken: token })
       ]);
       liveOpinions = opinions;
       liveDockets = recap.hits;
@@ -192,7 +194,10 @@
     <button
       type="button"
       class="btn btn-sm btn-primary"
-      disabled={!query.trim() || loadingLive}
+      disabled={!query.trim() || loadingLive || !settingsStore.hasCourtListenerToken}
+      title={settingsStore.hasCourtListenerToken
+        ? 'Search live CourtListener Case Law & Federal RECAP Dockets'
+        : 'Configure a free CourtListener API token in Settings → MCP & Search to enable live search'}
       onclick={() => {
         void runLocalOmnisearch();
         void runLiveCourtListenerSearch();
@@ -200,6 +205,16 @@
     >
       {loadingLive ? 'Searching Live…' : '🌐 Search Live Case Law & RECAP'}
     </button>
+    {#if !settingsStore.hasCourtListenerToken}
+      <button
+        type="button"
+        class="btn btn-sm"
+        onclick={() => appState.openSettings('mcp')}
+        title="Add a free CourtListener token to unlock live Case Law & RECAP search"
+      >
+        🔑 Setup CourtListener Token
+      </button>
+    {/if}
   </div>
 
   {#if !query.trim()}

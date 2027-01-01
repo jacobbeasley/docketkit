@@ -77,13 +77,18 @@ function buildLocalKbCorpus(): string {
 async function queryCourtListenerCase(
   citation: string,
   fetchImpl: typeof fetch = fetch,
-  signal?: AbortSignal
+  signal?: AbortSignal,
+  apiToken?: string
 ): Promise<{ matched: boolean; court?: string; dateFiled?: string; url?: string; caseName?: string } | null> {
   try {
     const url = `https://www.courtlistener.com/api/rest/v4/search/?q=${encodeURIComponent(citation)}&type=o`;
+    const headers: Record<string, string> = { Accept: 'application/json' };
+    if (apiToken?.trim()) {
+      headers.Authorization = `Token ${apiToken.trim()}`;
+    }
     const res = await fetchImpl(url, {
       method: 'GET',
-      headers: { Accept: 'application/json' },
+      headers,
       signal
     });
     if (!res.ok) return null;
@@ -128,6 +133,7 @@ export async function verifyCitationsInText(
   options?: {
     vaultText?: string;
     liveCourtListener?: boolean;
+    courtListenerToken?: string;
     fetchImpl?: typeof fetch;
     signal?: AbortSignal;
   }
@@ -180,7 +186,12 @@ export async function verifyCitationsInText(
     // 2. Optional live CourtListener lookup for unverified cases (capped at 6 per click)
     if (options?.liveCourtListener && f.kind === 'case' && liveLookups < 6) {
       liveLookups++;
-      const cl = await queryCourtListenerCase(f.citation, options.fetchImpl ?? fetch, options.signal);
+      const cl = await queryCourtListenerCase(
+        f.citation,
+        options.fetchImpl ?? fetch,
+        options.signal,
+        options.courtListenerToken
+      );
       if (cl?.matched) {
         items.push({
           citation: f.citation,

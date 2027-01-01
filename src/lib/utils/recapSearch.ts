@@ -29,6 +29,7 @@ export async function searchCourtListenerRecapDockets(params: {
   court?: string;
   filedAfter?: string;
   limit?: number;
+  apiToken?: string;
   fetchImpl?: typeof fetch;
   signal?: AbortSignal;
 }): Promise<RecapSearchResponse> {
@@ -50,9 +51,13 @@ export async function searchCourtListenerRecapDockets(params: {
   if (params.filedAfter?.trim()) sp.set('filed_after', params.filedAfter.trim());
 
   const url = `https://www.courtlistener.com/api/rest/v4/search/?${sp.toString()}`;
+  const headers: Record<string, string> = { Accept: 'application/json' };
+  if (params.apiToken?.trim()) {
+    headers.Authorization = `Token ${params.apiToken.trim()}`;
+  }
   const res = await fetchFn(url, {
     method: 'GET',
-    headers: { Accept: 'application/json' },
+    headers,
     signal: params.signal
   });
   if (!res.ok) {

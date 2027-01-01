@@ -50,6 +50,7 @@
     type ContractLintReport
   } from '../../lib/utils/legalLinters';
   import { renderLegalMarkdown } from '../../lib/utils/markdown';
+  import { loadSampleLegalMatter } from '../../lib/utils/sampleMatter';
   import ExtractionMatrixTab from './ExtractionMatrixTab.svelte';
   import MatterToolboxTab from './MatterToolboxTab.svelte';
   import RedlineStudioPanel from './RedlineStudioPanel.svelte';
@@ -61,6 +62,7 @@
 
   // New project form
   let showNewProj = $state(false);
+  let loadingSampleCase = $state(false);
   let newProjName = $state('');
   let newProjType = $state<MatterType>('contract_review');
   let newProjState = $state('CA');
@@ -367,7 +369,8 @@
     verifyingCites = true;
     try {
       citeReport = await verifyCitationsInText(editorMarkdown, {
-        liveCourtListener: useLiveCourtListener
+        liveCourtListener: useLiveCourtListener && settingsStore.hasCourtListenerToken,
+        courtListenerToken: settingsStore.courtListenerToken
       });
     } finally {
       verifyingCites = false;
@@ -427,6 +430,22 @@
     }
   }
 
+  async function handleLoadSampleMatter() {
+    loadingSampleCase = true;
+    try {
+      const { project: sampleProj, alreadyExisted } = await loadSampleLegalMatter();
+      await refreshProjectVaultData();
+      appState.projectSubView = 'matrix';
+      appState.announce(
+        alreadyExisted
+          ? `Switched to sample matter: ${sampleProj.name}`
+          : `Loaded sample matter "${sampleProj.name}" with 4 Bates exhibits, deadlines & Proof Matrix.`
+      );
+    } finally {
+      loadingSampleCase = false;
+    }
+  }
+
   const subTabs: Array<{ id: ProjectSubView; label: string }> = [
     { id: 'overview', label: 'Overview & Docket' },
     { id: 'tools', label: '🧰 Tool Suite' },
@@ -442,9 +461,20 @@
   <aside class="card proj-sidebar">
     <div class="side-head">
       <h2>Legal Projects</h2>
-      <button type="button" class="btn btn-sm btn-primary" onclick={() => (showNewProj = !showNewProj)}>
-        + New
-      </button>
+      <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+        <button
+          type="button"
+          class="btn btn-sm"
+          disabled={loadingSampleCase}
+          onclick={() => void handleLoadSampleMatter()}
+          title="Load a realistic fictional California SaaS breach matter with 4 exhibits & billing contradiction"
+        >
+          {loadingSampleCase ? 'Loading…' : '📂 Sample'}
+        </button>
+        <button type="button" class="btn btn-sm btn-primary" onclick={() => (showNewProj = !showNewProj)}>
+          + New
+        </button>
+      </div>
     </div>
 
     {#if showNewProj}
@@ -1234,10 +1264,20 @@
           >
             {verifyingCites ? 'Verifying…' : '🔍 Verify Citations'}
           </button>
-          <label class="chk-line live-cl-chk">
-            <input type="checkbox" bind:checked={useLiveCourtListener} />
+          <label
+            class="chk-line live-cl-chk"
+            title={settingsStore.hasCourtListenerToken
+              ? 'Verify ungrounded case citations against live CourtListener API'
+              : 'Configure a free CourtListener token in Settings → MCP & Search to enable'}
+          >
+            <input type="checkbox" disabled={!settingsStore.hasCourtListenerToken} bind:checked={useLiveCourtListener} />
             <span>CourtListener</span>
           </label>
+          {#if !settingsStore.hasCourtListenerToken}
+            <button type="button" class="btn btn-ghost btn-sm" onclick={() => appState.openSettings('mcp')} title="Configure free CourtListener API token">
+              🔑
+            </button>
+          {/if}
         </div>
 
         {#if activeArtifact}

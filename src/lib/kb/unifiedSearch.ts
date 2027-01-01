@@ -402,6 +402,7 @@ export async function searchCourtListenerOpinions(params: {
   query: string;
   court?: string;
   limit?: number;
+  apiToken?: string;
   fetchImpl?: typeof fetch;
   signal?: AbortSignal;
 }): Promise<LiveCaseOpinionHit[]> {
@@ -411,9 +412,13 @@ export async function searchCourtListenerOpinions(params: {
   const sp = new URLSearchParams({ q, type: 'o' });
   if (params.court?.trim()) sp.set('court', params.court.trim().toLowerCase());
 
+  const headers: Record<string, string> = { Accept: 'application/json' };
+  if (params.apiToken?.trim()) {
+    headers.Authorization = `Token ${params.apiToken.trim()}`;
+  }
   const res = await fetchFn(`https://www.courtlistener.com/api/rest/v4/search/?${sp.toString()}`, {
     method: 'GET',
-    headers: { Accept: 'application/json' },
+    headers,
     signal: params.signal
   });
   if (!res.ok) {

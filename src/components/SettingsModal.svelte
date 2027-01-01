@@ -426,6 +426,36 @@
           Never include real client names or SSNs in external search queries.
         </div>
 
+        <div class="bridge-card" style="flex-direction: column; align-items: stretch; gap: 8px;">
+          <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+            <strong>🏛️ CourtListener Free API Token (Optional)</strong>
+            <span class={['badge', settingsStore.hasCourtListenerToken ? 'tier-5' : '']}>
+              {settingsStore.hasCourtListenerToken ? '✓ Configured' : 'Disabled until configured'}
+            </span>
+            <a
+              href="https://www.courtlistener.com/profile/tokens/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-sm"
+              style="margin-left: auto;"
+            >
+              Get Free Token ↗
+            </a>
+          </div>
+          <div style="font-size: 0.82rem; color: var(--text-muted);">
+            Enables live Case Law search, Federal RECAP docket lookup, and live citation verification against CourtListener REST API v4. Stored locally in your browser only.
+          </div>
+          <input
+            id="courtlistener-token"
+            type="password"
+            class="field-input"
+            autocomplete="off"
+            placeholder="Paste free CourtListener API token (leave blank to keep live CourtListener features disabled)"
+            value={settingsStore.courtListenerToken}
+            oninput={(e) => settingsStore.setCourtListenerToken((e.target as HTMLInputElement).value)}
+          />
+        </div>
+
         <div class="bridge-card">
           <div>
             <strong>Built-In Keyless DuckDuckGo State &amp; Web Search Bridge:</strong>

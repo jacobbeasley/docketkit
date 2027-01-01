@@ -34,6 +34,17 @@
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
       e.preventDefault();
       appState.openUnifiedResearch(appState.activeTab === 'workspace');
+      return;
+    }
+    if (
+      e.key === '?' &&
+      !e.ctrlKey &&
+      !e.metaKey &&
+      !e.altKey &&
+      !(e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLSelectElement)
+    ) {
+      e.preventDefault();
+      appState.openQuickStart();
     }
   }
 </script>
@@ -123,6 +134,16 @@
         <span class={['status-dot', providerReady && 'ready']} aria-hidden="true"></span>
         <span class="pill-label">{providerMeta.shortLabel}</span>
         <span class="pill-sub">{settingsStore.activeModel}</span>
+      </button>
+
+      <button
+        type="button"
+        class="btn btn-sm icon-btn"
+        onclick={() => appState.openQuickStart()}
+        aria-label="Open Quick-Start Tour & Keyboard Shortcuts"
+        title="Quick-Start Tour & Shortcuts (?)"
+      >
+        ?
       </button>
 
       <button

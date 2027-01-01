@@ -615,4 +615,31 @@ describe('PII Redactor, AES-256 Encrypted Backup, RECAP Docket Search, Depositio
     expect(opinions[0].caseName).toBe('Celotex Corp. v. Catrett');
     expect(opinions[0].citation).toBe('477 U.S. 317');
   });
+
+  it('injects Authorization Token header for CourtListener API v4 calls when token is configured', async () => {
+    let seenAuth = '';
+    const captureFetch = async (_input: RequestInfo | URL, init?: RequestInit) => {
+      const hdrs = init?.headers as Record<string, string> | undefined;
+      seenAuth = hdrs?.Authorization || '';
+      return new Response(JSON.stringify({ count: 0, results: [] }), {
+        status: 200,
+        headers: { 'Content-Type': 'application/json' }
+      });
+    };
+
+    await searchCourtListenerOpinions({
+      query: 'Twombly',
+      apiToken: 'test-token-123',
+      fetchImpl: captureFetch as typeof fetch
+    });
+    expect(seenAuth).toBe('Token test-token-123');
+
+    seenAuth = '';
+    await searchCourtListenerRecapDockets({
+      query: 'Apple v. Epic',
+      apiToken: 'recap-token-456',
+      fetchImpl: captureFetch as typeof fetch
+    });
+    expect(seenAuth).toBe('Token recap-token-456');
+  });
 });
