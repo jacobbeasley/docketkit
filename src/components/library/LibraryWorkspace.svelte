@@ -123,10 +123,10 @@
 
   const subViews: Array<{ id: LibrarySubView; label: string }> = [
     { id: 'research', label: '🔎 Unified Search' },
+    { id: 'templates', label: '📄 Contract Templates' },
     { id: 'playbooks', label: `⚖️ Playbooks (${LEGAL_PLAYBOOKS.length})` },
     { id: 'states', label: '🏛️ 50 States + D.C.' },
     { id: 'rules', label: '📜 Federal Rules' },
-    { id: 'templates', label: '📄 Templates & Clauses' },
     { id: 'glossary', label: '📖 Glossary & Citations' },
     { id: 'skills', label: `📋 Legal Skills (${LEGAL_SKILLS.length})` },
     { id: 'calculators', label: '🧮 Calculators (11)' }
