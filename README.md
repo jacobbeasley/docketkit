@@ -1,9 +1,65 @@
 # DocketKit ⚖️
 
-**100% client-side, zero-backend BYOK legal analysis workspace, Bates-numbered Discovery Vault, Work Product Drafting Studio, 5-tier public-domain Legal Library (including all 50 U.S. States + D.C.), and Browser MCP Search Client.**
+**100% client-side, zero-backend BYOK legal analysis workspace, Bates-numbered Discovery Vault, 14-Tool Matter Suite, 51-Jurisdiction Personal & Business Contract Library (2,346 state-tailored contracts), Work Product Studio, and Browser MCP Search Client.**
+
+[![Launch DocketKit Live](https://img.shields.io/badge/Launch%20App-GitHub%20Pages-1e3a5f?style=for-the-badge&logo=github)](https://jacobbeasley.github.io/docketkit/)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue?style=for-the-badge)](LICENSE)
+
+👉 **Launch Live in Browser (Zero Install, Zero Backend):** **[https://jacobbeasley.github.io/docketkit/](https://jacobbeasley.github.io/docketkit/)**
+
+<p align="center">
+  <img src="docs/demo.gif" alt="DocketKit live demo showing 51-State Contract Template Library, Statutory Compliance Alerts, and Matter Tool Suite" width="760" />
+</p>
 
 > **IMPORTANT DISCLAIMER (EDUCATIONAL & RESEARCH USE ONLY — NOT LEGAL ADVICE):**
 > **DocketKit is an experimental open-source software toolkit — NOT a law firm, NOT an attorney, and NOT a substitute for licensed legal counsel.** Using DocketKit does not create an attorney-client relationship or attorney-client privilege. Every AI-generated brief, contract draft, redline, or statutory summary is **unverified work product** and must be independently Shepardized/KeyCited and reviewed by a licensed attorney admitted in the governing jurisdiction before relying on it or filing in court.
+
+---
+
+## High-Level Architecture
+
+```mermaid
+flowchart TB
+    subgraph Browser["100% Client-Side Browser App (Pure Svelte 5 + TypeScript + Vite · Zero Backend)"]
+        direction TB
+        subgraph UI["Interactive Legal Workspace UI"]
+            WS["AI Legal Workspace + Matter Workbench<br/>(Risk Tier 1-5 · IRAC · Citations · Turn Inspector)"]
+            PROJ["Multi-Project Matter Studio<br/>(Bates Vault · Legal Tables · Proof Matrix · Redline .docx)"]
+            TOOLS["14-Tool Matter Suite<br/>(Audio-to-Text · PII Redactor · E-Sign SHA-256 · RECAP · Intake)"]
+            LIB["5-Tier Legal Library<br/>(44 Playbooks · 51 States · 64 Rules · 46x51 Contracts · 11 Calculators)"]
+        end
+
+        subgraph Harness["3-Layer Legal Safety & Grounding Agent Harness"]
+            L1["Layer 1: Pre-LLM Hard-Stop<br/>(<1 ms Crisis / Illegal / Spoliation Block)"]
+            L2["Layer 2: Negation-Aware Risk Pre-Screener<br/>+ <5 ms Compact Pre-Grounding"]
+            LOOP["19-Tool Agent Loop + 11 Skills<br/>(Deterministic Calculators · State Contract Engine · Vault BM25)"]
+            L3["Layer 3: Streaming Watchdog<br/>+ Bluebook Citation Auditor & CourtListener Verifier"]
+            L1 --> L2 --> LOOP --> L3
+        end
+
+        subgraph Storage["Local-Only Privacy Storage"]
+            LS["localStorage / sessionStorage<br/>(docketkit_v1_* · API Keys & Settings)"]
+            IDB["IndexedDB (docketkit_v1_db)<br/>(Bates PDFs · .docx · .eml · Audio · Draft Revisions)"]
+            ENC["AES-256-GCM Encrypted Backups<br/>(.docketkit.enc.json via Web Crypto API)"]
+        end
+
+        UI <--> Harness
+        UI <--> Storage
+        Harness <--> Storage
+    end
+
+    subgraph AI["Direct Browser AI & Search Backends (User-Selected)"]
+        LOCAL["100% Local On-Device<br/>WebLLM WebGPU · Chrome Built-in AI · Offline Whisper WASM"]
+        SELF["Local / Self-Hosted<br/>Ollama (Qwen3.5 4B/9B) · LM Studio · Faster-Whisper"]
+        CLOUD["Cloud BYOK (Direct fetch SSE)<br/>Google Gemini · Anthropic Claude · OpenAI · OpenRouter"]
+        MCP["Optional Browser MCP & Public APIs<br/>Keyless DuckDuckGo .gov Bridge · CourtListener / RECAP v4"]
+    end
+
+    Harness <-->|"Zero-Server WebGPU/WASM"| LOCAL
+    Harness <-->|"Localhost HTTP"| SELF
+    Harness <-->|"Direct Browser fetch()"| CLOUD
+    Harness <-->|"MCP Streamable HTTP + Injection Guard"| MCP
+```
 
 ---
 
