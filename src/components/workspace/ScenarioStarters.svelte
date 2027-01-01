@@ -251,12 +251,11 @@
 
   <div class="accordion-stack">
     {#each groups as group (group.id)}
-      {@const isOpen = openGroupIds.includes(group.id)}
-      <section class={['acc-section', isOpen && 'open']}>
+      <section class={['acc-section', openGroupIds.includes(group.id) && 'open']}>
         <button
           type="button"
           class="acc-trigger"
-          aria-expanded={isOpen}
+          aria-expanded={openGroupIds.includes(group.id)}
           onclick={() => toggleGroup(group.id)}
         >
           <span class="acc-icon" aria-hidden="true">{group.icon}</span>
@@ -265,10 +264,10 @@
             <span class="acc-sub">{group.subtitle}</span>
           </span>
           <span class="acc-count">{group.items.length}</span>
-          <span class="acc-chev" aria-hidden="true">{isOpen ? '▾' : '▸'}</span>
+          <span class="acc-chev" aria-hidden="true">{openGroupIds.includes(group.id) ? '▾' : '▸'}</span>
         </button>
 
-        {#if isOpen}
+        {#if openGroupIds.includes(group.id)}
           <div class="acc-body">
             {#each group.items as item}
               <button
