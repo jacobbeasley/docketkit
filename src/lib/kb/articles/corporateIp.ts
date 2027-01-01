@@ -193,9 +193,66 @@ export const CORPORATE_IP_PLAYBOOKS: LegalPlaybook[] = [
     },
     practiceNotes: ['Notify your cyber-liability insurer promptly — late notice can jeopardize coverage.'],
     calculators: [],
-    templateIds: ['tpl-saas-terms', 'tpl-litigation-hold'],
+    templateIds: ['tpl-saas-terms', 'tpl-dpa-privacy-addendum', 'tpl-litigation-hold'],
     relatedRuleIds: ['fre-502'],
     references: ['CCPA/CPRA (Cal. Civ. Code § 1798.100)', '50-State Breach Notification Statutes'],
     relatedIds: ['saas-software-licensing', 'privilege-work-product-fre502']
+  },
+  {
+    id: 'corporate-ma-due-diligence',
+    title: 'M&A & Financing Legal Due Diligence Checklist',
+    category: 'corporate_ip',
+    riskRange: 'Tier 3–4 (Deal-Blocking Diligence Red Flags)',
+    defaultMaxTier: 3,
+    jurisdictionScope: 'Delaware Corporate / General U.S. Commercial & IP Law',
+    aliases: ['due diligence', 'M&A', 'acquisition', 'change of control', 'anti-assignment', 'cap table', 'PIIA', 'open source', 'reps and warranties'],
+    summary:
+      'Structured legal due diligence checklist for mergers, acquisitions, and venture financings covering IP chain-of-title (PIIA/contractor assignments), change-of-control anti-assignment traps, open-source copyleft exposure, cap-table defects, and litigation/employment liabilities.',
+    elementsOrTest: [
+      'IP Chain-of-Title Audit: Verify signed present-tense IP assignments ("hereby assigns") from EVERY founder, employee, and independent contractor — missing contractor assignments leave copyright with the freelancer under 17 U.S.C. § 204(a)!',
+      'Material Contracts & Change-of-Control Traps: Audit top customer/vendor agreements and leases for anti-assignment clauses triggered by a merger or >50% ownership change (requiring pre-closing third-party consents).',
+      'Open-Source Software (OSS) License Audit: Flag viral copyleft licenses (GPL/AGPL) linked into proprietary distributed/SaaS code.',
+      'Corporate & Cap-Table Hygiene: Reconcile charter/bylaws, board & stockholder consents, 83(b) elections, 409A valuations, SAFEs/convertible notes, and foreign state qualifications.'
+    ],
+    keyAuthorities: [
+      'Delaware General Corporation Law (DGCL §§ 251, 271)',
+      '17 U.S.C. §§ 101, 204(a) (Copyright Assignments)',
+      'HSR Act (15 U.S.C. § 18a — antitrust pre-merger threshold verification)'
+    ],
+    affirmativeDefenses: [
+      'Pre-closing curative confirmatory IP assignments & founder releases',
+      'Disclosure Schedules carving known exceptions out of Representations & Warranties',
+      'Specific Indemnities, Escrow Holdbacks, and Representation & Warranty Insurance (RWI)'
+    ],
+    criticalDeadlinesAndTraps: [
+      'Stock/reverse-triangular mergers vs. asset purchases trigger anti-assignment clauses differently depending on Delaware vs. California contract language ("by operation of law" / "change of control").',
+      'Unresolved worker misclassification (1099 contractors), unpaid sales tax nexus, or missing California/state non-compete repeal notices can trigger purchase-price adjustments or special escrows.'
+    ],
+    intakeQuestions: [
+      'Is the transaction structured as an asset purchase, stock purchase, or reverse triangular merger?',
+      'Which Vault contracts or corporate records need change-of-control, IP assignment, or liability-cap review?'
+    ],
+    discoveryChecklist: [
+      'Signed PIIAs & contractor IP assignments for all contributors, top-20 customer/vendor contracts, cap table & 409A, pending disputes/threatened claims, and data privacy/DPAs'
+    ],
+    draftingAndArgumentGuidance: [
+      'Compile findings into a structured Red-Flag Diligence Report Matrix (Issue, Bates/Doc Ref, Severity, Pre-Closing Cure vs. Disclosure Schedule vs. Special Indemnity) and save via save_work_product_draft.'
+    ],
+    counterarguments: [
+      { label: 'Sandbagging & Knowledge Qualifiers', distinction: 'Delaware generally permits pro-sandbagging (buyer can recover for known rep breaches unless expressly disclaimed); negotiate express anti-sandbagging and materiality-scrape language carefully.' }
+    ],
+    escalationCriteria: {
+      criticalImmediate: ['Signing or closing within days with unaddressed IP title gap, required third-party consent, or undisclosed lawsuit'],
+      highCounselUrgent: ['Active LOI/term sheet signed and formal diligence room open'],
+      moderateActiveMatter: ['Pre-sale / pre-financing cleanup audit'],
+      planningDrafting: ['Building diligence request list or disclosure schedule outline'],
+      informationalReference: ['Educational overview of M&A legal due diligence']
+    },
+    practiceNotes: ['Use DocketKit’s Discovery Vault to batch-upload diligence room contracts and search across all exhibits for "change of control", "assign", "exclusiv", or "uncapped".'],
+    calculators: ['contract_risk_scorer', 'worker_classification_check'],
+    templateIds: ['tpl-mutual-nda', 'tpl-msa', 'tpl-independent-contractor'],
+    relatedRuleIds: ['usc-17-101-204-wmfh', 'usc-18-1836'],
+    references: ['DGCL §§ 251, 271', '17 U.S.C. § 204(a)'],
+    relatedIds: ['entity-formation-fiduciary', 'ip-assignment-work-for-hire', 'indemnification-liability-caps']
   }
 ];

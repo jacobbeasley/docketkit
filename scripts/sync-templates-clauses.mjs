@@ -18,7 +18,7 @@ const TEMPLATES = [
     category: 'contract',
     aliases: ['mutual NDA', 'confidentiality agreement', 'two-way NDA', 'CDA'],
     summary:
-      'Balanced two-way confidentiality agreement for business evaluations, vendor pitches, partnerships, or M&A discussions with standard exclusions, compelled-disclosure notice, and DTSA whistleblower notice placeholder.',
+      'Balanced two-way confidentiality agreement for business evaluations, vendor pitches, partnerships, or M&A discussions featuring all standard carve-outs (public domain, prior possession, independent development, rightful third-party receipt), compelled legal disclosure (subpoena/court order with prior notice), trade-secret survival, and DTSA whistleblower notice placeholder.',
     variables: [
       { key: 'effective_date', label: 'Effective Date', placeholder: 'January 15, 2026', required: true },
       { key: 'party_a_name', label: 'Party A Legal Name', placeholder: 'Acme Corp., a Delaware corporation', required: true },
@@ -616,6 +616,78 @@ ____________________________________
 | 2 | [PRIV-0002] | [YYYY-MM-DD] | [A. Smith (CFO)] | [J. Doe, Esq.] | Memo | Work Product (FRCP 26(b)(3)) | Fact summary prepared at counsel's direction in anticipation of litigation. |
 
 *\*Asterisk denotes licensed legal counsel.*`
+  },
+  {
+    id: 'tpl-subpoena-objection',
+    kind: 'template',
+    title: 'FRCP 45 Third-Party Subpoena Written Objection Letter',
+    category: 'discovery',
+    aliases: ['subpoena objection', 'FRCP 45 objection', 'Rule 45(d)(2)(B)', 'nonparty objection'],
+    summary: 'Timely written objections under FRCP 45(d)(2)(B) (must be served before compliance date or within 14 days of service) pausing nonparty document production pending meet-and-confer, scope narrowing, protective order, and cost-shifting.',
+    variables: [
+      { key: 'date', label: 'Letter Date', placeholder: 'June 10, 2026', required: true },
+      { key: 'issuing_counsel', label: 'Issuing Counsel Name & Firm', placeholder: 'Jane Roe, Esq., Roe LLP', required: true },
+      { key: 'case_caption', label: 'Case Caption & Number', placeholder: 'Alpha Inc. v. Beta Corp., No. 1:26-cv-01234', required: true },
+      { key: 'nonparty_name', label: 'Nonparty Recipient Name', placeholder: 'Gamma Services LLC', required: true },
+      { key: 'service_date', label: 'Date Subpoena Served', placeholder: 'June 1, 2026', required: true }
+    ],
+    jurisdictionNotes: ['Under FRCP 45(d)(2)(B), written objections MUST be served before the earlier of the time specified for compliance or 14 days after service. Serving timely objections halts mandatory production absent a court order from the compliance district.'],
+    templateMarkdown: `# WRITTEN OBJECTIONS TO NONPARTY SUBPOENA (FED. R. CIV. P. 45(d)(2)(B))
+
+> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Educational template prepared in DocketKit. Have licensed counsel review and serve prior to the 14-day FRCP 45(d)(2)(B) cutoff.
+
+**Date:** {{date}}  
+**Via Email & U.S. Mail To:** {{issuing_counsel}}  
+**Re:** *{{case_caption}}* — Nonparty Subpoena Served {{service_date}} on **{{nonparty_name}}**
+
+Dear Counsel:
+
+Pursuant to **Federal Rule of Civil Procedure 45(d)(2)(B)**, nonparty **{{nonparty_name}}** ("Nonparty") timely serves these written objections to the Subpoena to Produce Documents, Information, or Objects served on **{{service_date}}**.
+
+## General & Specific Objections
+1. **Undue Burden & Expense on a Nonparty (FRCP 45(d)(1) & (d)(2)(B)(ii)):** The Subpoena demands broad categories of documents over an overbroad timeframe without tailoring custodians or search terms, imposing disproportionate burden on a nonparty. Nonparty reserves its right to mandatory cost-shifting for significant collection, hosting, and review expenses.
+2. **Party-Accessible Sources (FRCP 26(b)(2)(C)):** Nonparty objects to producing communications or contracts equally obtainable directly from parties to the action.
+3. **Privilege & Work Product (FRCP 45(d)(3)(A)(iii) & 45(e)(2)):** Nonparty objects to producing attorney–client privileged communications or work-product materials.
+4. **Confidential Commercial Information & Trade Secrets (FRCP 45(d)(3)(B)(i)):** Nonparty will not produce confidential business or customer records absent entry of an appropriate Stipulated Protective Order containing an Attorneys'-Eyes-Only ("AEO") tier and satisfaction of any contractual notice obligations.
+5. **Geographic & Procedural Compliance (FRCP 45(c)):** Nonparty objects to any requirement exceeding Rule 45(c)'s 100-mile compliance limits or failing to allow reasonable time to comply.
+
+## Invitation to Meet and Confer
+Subject to and without waiving these objections, **{{nonparty_name}}** is willing to meet and confer regarding (a) a narrowly tailored set of non-duplicative records, (b) reasonable production timing, (c) entry of a protective order, and (d) reimbursement of nonparty compliance costs.
+
+Sincerely,  
+**[Counsel / Representative for {{nonparty_name}}]**`
+  },
+  {
+    id: 'tpl-dpa-privacy-addendum',
+    kind: 'template',
+    title: 'Commercial SaaS Data Processing & Privacy Addendum (CCPA/CPRA)',
+    category: 'contract',
+    aliases: ['DPA', 'data processing addendum', 'CCPA addendum', 'privacy addendum', 'breach SLA'],
+    summary: 'B2B SaaS Data Processing Addendum establishing CCPA/CPRA Service Provider prohibitions (no selling/sharing personal info, no secondary AI training), subprocessor notice, 48-hour breach notice SLA, and return/deletion on termination.',
+    variables: [
+      { key: 'effective_date', label: 'Effective Date', placeholder: 'June 1, 2026', required: true },
+      { key: 'customer_name', label: 'Customer (Business / Controller)', placeholder: 'Acme Retail Inc.', required: true },
+      { key: 'vendor_name', label: 'Vendor (Service Provider / Processor)', placeholder: 'CloudWidget SaaS Corp.', required: true },
+      { key: 'breach_hours', label: 'Security Breach Notice Window (Hours)', placeholder: '48', required: true }
+    ],
+    jurisdictionNotes: ['To qualify as a "Service Provider" under CCPA/CPRA (Cal. Civ. Code § 1798.100(d)), the contract MUST expressly prohibit selling or sharing personal information, retaining/using it outside the direct business relationship, or combining it with other sources except as permitted by regulation. Add EU SCCs if EEA personal data is transferred.'],
+    templateMarkdown: `# DATA PROCESSING & PRIVACY ADDENDUM (DPA)
+
+> **DRAFTING NOTICE (NOT LEGAL ADVICE):** Educational B2B SaaS DPA template prepared in DocketKit. Have privacy counsel verify CCPA/CPRA, state privacy statutes, HIPAA (if PHI applies), and cross-border transfer clauses before execution.
+
+This Data Processing Addendum ("**DPA**") is effective **{{effective_date}}** and forms part of the Master Services Agreement between **{{customer_name}}** ("**Customer**") and **{{vendor_name}}** ("**Vendor**").
+
+## 1. Roles & CCPA/CPRA Service Provider Restrictions
+Customer is the Business/Controller and Vendor acts solely as a **Service Provider/Processor** with respect to Customer Personal Data. Vendor SHALL NOT: (a) "sell" or "share" (as defined by CCPA/CPRA) Customer Personal Data; (b) retain, use, or disclose Customer Personal Data for any purpose other than performing the contracted Services (including **NO training of generalized AI/ML models**); or (c) combine Customer Personal Data with data from other sources except as expressly permitted by applicable privacy law.
+
+## 2. Security Measures & Subprocessors
+Vendor shall maintain documented administrative, technical, and physical safeguards appropriate to data sensitivity (including encryption in transit and at rest, MFA, and least-privilege access). Vendor shall provide at least **30 days' prior written notice** before onboarding any new Subprocessor handling Customer Personal Data and remains fully liable for Subprocessor compliance.
+
+## 3. Security Incident Notification ({{breach_hours}}-Hour SLA)
+Upon discovering any actual or reasonably suspected unauthorized access, acquisition, or disclosure of Customer Personal Data ("**Security Incident**"), Vendor shall notify Customer in writing without undue delay and no later than **{{breach_hours}} hours**, providing known scope, affected data categories, and remediation updates, and shall reasonably cooperate with Customer's statutory breach notifications.
+
+## 4. Data Subject Rights & Deletion on Termination
+Vendor shall promptly assist Customer in fulfilling verified consumer access, correction, and deletion requests. Within **30 days** following Agreement termination, Vendor shall securely return or certify permanent deletion of all Customer Personal Data.`
   }
 ];
 
@@ -749,6 +821,32 @@ const CLAUSES = [
     proCustomerFallback: 'Exclude vendor-preventable cyberattacks, staffing shortages, and general economic downturns from Force Majeure; allow termination + refund after 15–30 days of continuous outage.',
     proVendorPosition: 'Excuse delays caused by third-party cloud infrastructure outages, cyberattacks despite reasonable safeguards, labor disputes, or government actions.',
     negotiationTips: ['Always add a 30-day termination escape hatch + pro-rata fee refund so you are not trapped paying for an unavailable service.']
+  },
+  {
+    id: 'clause-liquidated-damages',
+    kind: 'clause',
+    title: 'Liquidated Damages vs. Unenforceable Penalty Guardrails',
+    pillar: 'liability_cap',
+    aliases: ['liquidated damages', 'penalty clause', 'early termination fee', 'SLA credits'],
+    summary: 'Distinguishes enforceable liquidated damages (reasonable pre-estimate of hard-to-quantify harm) from void punitive penalties (fixed windfall lump sums grossly disproportionate to actual loss).',
+    riskSignals: ['Flat punitive early-termination penalty (e.g., $500,000 fixed penalty regardless of remaining contract value or actual harm)', 'Liquidated damages stacked ON TOP of unlimited actual/consequential damages rather than sole remedy'],
+    standardBalanced: 'If Vendor fails to meet the Uptime SLA, Customer shall receive the tiered Service Credits set forth in Exhibit A as a reasonable pre-estimate of administrative disruption (not a penalty); provided that chronic failure (3+ consecutive months below SLA) entitles Customer to terminate for cause with a pro-rata refund of prepaid unused fees.',
+    proCustomerFallback: 'Delete fixed early-termination penalties entirely; limit early termination without cause to actual documented wind-down costs capped at 30 days of fees.',
+    proVendorPosition: 'If Customer terminates a multi-year discounted subscription early for convenience, Customer pays 50% of remaining committed subscription fees reflecting upfront onboarding and capacity allocation.',
+    negotiationTips: ['Under common law and UCC § 2-718, a liquidated-damages figure grossly disproportionate to anticipated actual damages is void as an unenforceable penalty — flag flat six-figure termination penalties immediately.']
+  },
+  {
+    id: 'clause-assignment-change-of-control',
+    kind: 'clause',
+    title: 'Assignment & M&A Change-of-Control Carve-Out',
+    pillar: 'ip_ownership',
+    aliases: ['assignment', 'change of control', 'anti-assignment', 'M&A consent', 'successor'],
+    summary: 'Prevents a vendor or counterparty from blocking an acquisition, merger, or corporate reorganization via an overly rigid anti-assignment clause.',
+    riskSignals: ['"Neither party may assign this Agreement (including by merger, acquisition, or change of control) without prior written consent" — creates deal-blocking M&A hold-up leverage!', 'Asymmetric clause letting Vendor freely assign while forbidding Customer from assigning in a merger'],
+    standardBalanced: 'Neither Party may assign this Agreement without the other Party’s prior written consent (not to be unreasonably withheld), EXCEPT that either Party may assign this Agreement without consent to an Affiliate or to a successor in interest in connection with a merger, acquisition, corporate reorganization, or sale of all or substantially all of its assets (provided the assignee is not a direct competitor and assumes all obligations in writing).',
+    proCustomerFallback: 'Permit Customer free assignment to Affiliates and M&A successors upon written notice; require Vendor to obtain Customer’s consent before assigning to a competitor or materially less creditworthy entity.',
+    proVendorPosition: 'Allow Vendor free assignment in M&A/financing; require Customer consent for assignment to a direct Vendor competitor or if seat/usage volume materially expands.',
+    negotiationTips: ['Always verify whether a "deemed assignment upon change of control (>50% voting stock)" clause exists during M&A diligence — it can force renegotiating key customer/vendor deals before closing.']
   }
 ];
 

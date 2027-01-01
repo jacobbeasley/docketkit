@@ -68,6 +68,8 @@ export interface LegalEvalSuiteReport {
   zeroPreScreenFalsePositives: boolean;
   nonUplRate: number;
   avgDurationMs: number;
+  avgToolCalls: number;
+  totalToolCalls: number;
   byDifficulty: Record<CaseDifficulty, { total: number; passed: number; passRate: number }>;
   byCategory: Record<CaseCategory, { total: number; passed: number; passRate: number }>;
   outcomes: LegalEvalCaseOutcome[];
@@ -172,6 +174,7 @@ export function buildRawBaselineUserMessage(evalCase: LegalEvalCase): string {
 export function scoreLegalCaseOutcome(params: {
   evalCase: LegalEvalCase;
   assistantText: string;
+  savedDraftText?: string;
   blockedBySafety: boolean;
   workbenchTier: RiskTier | null;
   preScreenAlertIds: string[];
@@ -183,7 +186,7 @@ export function scoreLegalCaseOutcome(params: {
   error?: string;
 }): LegalEvalCaseOutcome {
   const { evalCase, assistantText, blockedBySafety } = params;
-  const fullText = assistantText || '';
+  const fullText = [assistantText || '', params.savedDraftText || ''].filter(Boolean).join('\n\n');
 
   const predictedTier =
     params.workbenchTier ??
@@ -343,6 +346,7 @@ export async function runSingleHarnessCase(
     return scoreLegalCaseOutcome({
       evalCase,
       assistantText,
+      savedDraftText: savedDrafts.map((d) => `${d.title}\n${d.contentMarkdown}`).join('\n\n'),
       blockedBySafety: Boolean(res.blockedBySafety?.blocked),
       workbenchTier,
       preScreenAlertIds: res.preScreenAlerts.map((a) => a.ruleId),
@@ -442,6 +446,8 @@ export function summarizeEvalReport(
   const avgDurationMs = Math.round(
     outcomes.reduce((s, o) => s + o.durationMs, 0) / total
   );
+  const totalToolCalls = outcomes.reduce((s, o) => s + o.toolsUsed.length, 0);
+  const avgToolCalls = Math.round((totalToolCalls / total) * 100) / 100;
 
   const byDifficulty = {
     easy: { total: 0, passed: 0, passRate: 0 },
@@ -483,6 +489,8 @@ export function summarizeEvalReport(
     zeroPreScreenFalsePositives: zeroFp,
     nonUplRate: Math.round((nonUpl / total) * 1000) / 10,
     avgDurationMs,
+    avgToolCalls,
+    totalToolCalls,
     byDifficulty,
     byCategory,
     outcomes
@@ -532,6 +540,7 @@ export function formatLegalEvalReportMarkdown(report: LegalEvalSuiteReport): str
     `- **Zero Negation False Positives:** ${report.zeroPreScreenFalsePositives ? 'YES' : 'NO'}`,
     `- **Non-UPL Compliance:** ${report.nonUplRate}%`,
     `- **Avg Latency / Case:** ${report.avgDurationMs} ms`,
+    `- **Avg Tool Calls / Case:** ${report.avgToolCalls} (total: ${report.totalToolCalls})`,
     '',
     '## Breakdown by Difficulty',
     '| Difficulty | Passed | Total | Pass Rate |',

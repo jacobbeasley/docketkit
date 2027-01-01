@@ -2,7 +2,7 @@
   "source": "DocketKit Public-Domain Legal Glossary & Indigo Book Citation Guide",
   "attribution": "Adapted from public-domain U.S. Courts Glossary concepts and The Indigo Book (CC0 1.0 Public Domain) citation conventions.",
   "dateGenerated": "2027-01-01",
-  "count": 46,
+  "count": 54,
   "entries": [
     {
       "id": "gloss-cite-us-supreme",
@@ -617,6 +617,106 @@
       "category": "procedure",
       "definition": "Statutory deadline to initiate a lawsuit after a claim accrues. Missing the SOL is typically an absolute bar; narrow exceptions include the discovery rule (claim accrues when injury discovered), minority/incapacity tolling, fraudulent concealment, or written tolling agreements.",
       "exampleOrFormat": "Run sol_tracker_calculator and verify exact state statute via lookup_state_law.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-automatic-stay",
+      "term": "Bankruptcy Automatic Stay (11 U.S.C. § 362)",
+      "aliases": [
+        "automatic stay",
+        "362 stay",
+        "bankruptcy injunction"
+      ],
+      "category": "litigation",
+      "definition": "Self-executing federal injunction triggered automatically the instant a bankruptcy petition is filed, halting lawsuits, foreclosures, garnishments, and collection efforts. Willful violations against individual debtors carry mandatory damages and attorney fees under § 362(k).",
+      "exampleOrFormat": "File a Suggestion of Bankruptcy immediately; seek court relief from stay under § 362(d) before taking any action.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-owbpa",
+      "term": "OWBPA (Older Workers Benefit Protection Act)",
+      "aliases": [
+        "OWBPA",
+        "21 day severance",
+        "7 day revocation",
+        "ADEA waiver"
+      ],
+      "category": "doctrine",
+      "definition": "Federal amendment to the ADEA (29 U.S.C. § 626(f)) requiring specific statutory safeguards to validly release age-discrimination claims for workers aged 40+: 21 days to review (45 days + demographic disclosures for group layoffs), 7-day post-signing revocation right, plain language, and written advice to consult an attorney.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-forum-non-conveniens",
+      "term": "Forum Non Conveniens",
+      "aliases": [
+        "forum non conveniens",
+        "inconvenient forum",
+        "1404 transfer"
+      ],
+      "category": "procedure",
+      "definition": "Discretionary doctrine permitting a court to dismiss a lawsuit when an adequate alternative foreign/state forum is dramatically more convenient based on private and public interest factors (for domestic federal-to-federal transfers, use 28 U.S.C. § 1404(a) instead).",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-laches",
+      "term": "Laches (Equitable Delay Defense)",
+      "aliases": [
+        "laches",
+        "unreasonable delay",
+        "equitable bar"
+      ],
+      "category": "doctrine",
+      "definition": "Equitable defense barring injunctive or equitable relief when a claimant unreasonably delayed asserting a known right and the delay materially prejudiced the opposing party (e.g., lost witnesses or heavy investment in a trademark).",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-promissory-estoppel",
+      "term": "Promissory Estoppel (Detrimental Reliance)",
+      "aliases": [
+        "promissory estoppel",
+        "detrimental reliance",
+        "quasi contract"
+      ],
+      "category": "contract",
+      "definition": "Equitable doctrine enforcing a clear, unambiguous promise even without formal consideration when the promisor should reasonably expect reliance, the promisee actually and reasonably relies to their detriment, and injustice can only be avoided by enforcing the promise.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-quantum-meruit",
+      "term": "Quantum Meruit / Unjust Enrichment",
+      "aliases": [
+        "quantum meruit",
+        "unjust enrichment",
+        "reasonable value of services"
+      ],
+      "category": "contract",
+      "definition": "Equitable restitution claim allowing recovery of the reasonable market value of services or benefits conferred when no enforceable express contract governs, to prevent the recipient from being unjustly enriched.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-unconscionability",
+      "term": "Unconscionability (Procedural & Substantive)",
+      "aliases": [
+        "unconscionable",
+        "adhesion contract",
+        "procedural substantive unconscionability"
+      ],
+      "category": "contract",
+      "definition": "Contract defense allowing courts to void or sever extraordinarily one-sided terms where BOTH procedural unconscionability (oppression, surprise, hidden fine print in a take-it-or-leave-it adhesion contract) AND substantive unconscionability (shockingly unfair, non-mutual terms) exist on a sliding scale.",
+      "sourceUrl": "https://www.uscourts.gov/glossary"
+    },
+    {
+      "id": "gloss-duty-to-defend",
+      "term": "Insurer Duty to Defend vs. Duty to Indemnify",
+      "aliases": [
+        "duty to defend",
+        "reservation of rights",
+        "tender of defense",
+        "Cumis"
+      ],
+      "category": "contract",
+      "definition": "In liability insurance, the duty to defend (paying defense counsel) is far broader than the duty to indemnify (paying judgments/settlements): if ANY claim in the complaint is potentially covered, the insurer must generally defend the entire suit.",
+      "exampleOrFormat": "Tender every lawsuit or formal demand promptly to all CGL/D&O/E&O/Cyber policies.",
       "sourceUrl": "https://www.uscourts.gov/glossary"
     }
   ]

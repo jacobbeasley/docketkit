@@ -2,7 +2,7 @@
   "source": "DocketKit Federal Rules & Core Statutory Anchors (Public Domain)",
   "attribution": "Derived from U.S. Government public-domain rules and statutes (FRCP, FRE, FRAP, U.S.C., U.S. Constitution) and UCC Article 2 baseline principles. Always verify current enacted text and local court rules.",
   "dateGenerated": "2027-01-01",
-  "count": 52,
+  "count": 64,
   "rules": [
     {
       "id": "frcp-1",
@@ -1042,6 +1042,257 @@
         "4 years from tender of delivery (contractually reducible down to 1 year in most states)."
       ],
       "officialUrl": "https://www.law.cornell.edu/ucc/2/2-725"
+    },
+    {
+      "id": "frcp-50",
+      "ruleSet": "FRCP",
+      "ruleNumber": "FRCP 50",
+      "title": "Judgment as a Matter of Law (JMOL / Renewed JMOL)",
+      "aliases": [
+        "Rule 50",
+        "JMOL",
+        "Rule 50(a)",
+        "Rule 50(b)",
+        "directed verdict",
+        "JNOV"
+      ],
+      "summary": "Allows a court to enter judgment against a party when no reasonable jury has a legally sufficient evidentiary basis; a pre-verdict Rule 50(a) motion is strictly required to preserve a post-verdict Rule 50(b) motion or appellate sufficiency challenge.",
+      "keyProvisions": [
+        "Rule 50(a): Must be made before the case is submitted to the jury, specifying the law and facts entitling movant to judgment.",
+        "Rule 50(b): Renewed JMOL must be filed within 28 days after entry of judgment — court CANNOT extend this 28-day cutoff (FRCP 6(b)(2))."
+      ],
+      "deadlineTriggers": [
+        "28 days after judgment to file renewed Rule 50(b) JMOL (non-extendable)."
+      ],
+      "officialUrl": "https://www.law.cornell.edu/rules/frcp/rule_50"
+    },
+    {
+      "id": "frcp-62",
+      "ruleSet": "FRCP",
+      "ruleNumber": "FRCP 62",
+      "title": "Stay of Proceedings to Enforce a Judgment",
+      "aliases": [
+        "Rule 62",
+        "stay of execution",
+        "supersedeas bond",
+        "30 day automatic stay"
+      ],
+      "summary": "Automatically stays execution on a federal civil money judgment for 30 days after entry and allows a party to obtain a stay pending appeal by posting a supersedeas bond or other security approved by the court.",
+      "keyProvisions": [
+        "Rule 62(a): 30-day automatic stay after judgment (except injunctions/receiverships/patent accountings).",
+        "Rule 62(b): Stay pending appeal takes effect when court approves bond or other security."
+      ],
+      "deadlineTriggers": [
+        "30-day automatic stay of execution after civil judgment entry."
+      ],
+      "officialUrl": "https://www.law.cornell.edu/rules/frcp/rule_62"
+    },
+    {
+      "id": "fre-613",
+      "ruleSet": "FRE",
+      "ruleNumber": "FRE 613",
+      "title": "Witness’s Prior Inconsistent Statement (Impeachment)",
+      "aliases": [
+        "Rule 613",
+        "impeachment",
+        "prior inconsistent statement",
+        "contradiction"
+      ],
+      "summary": "Permits impeaching a witness with a prior inconsistent statement without first showing it to the witness (though opposing counsel gets to inspect on request); extrinsic evidence is admissible only if the witness has an opportunity to explain or deny it (not required for opposing party statements under FRE 801(d)(2)).",
+      "keyProvisions": [
+        "FRE 613(b): Extrinsic proof of prior inconsistent statement requires giving witness an opportunity to explain/deny (unless opposing party admission under 801(d)(2)).",
+        "Prior inconsistent statements are impeachment-only UNLESS made under penalty of perjury at a prior proceeding/deposition (FRE 801(d)(1)(A))."
+      ],
+      "officialUrl": "https://www.law.cornell.edu/rules/fre/rule_613"
+    },
+    {
+      "id": "fre-805",
+      "ruleSet": "FRE",
+      "ruleNumber": "FRE 805",
+      "title": "Hearsay Within Hearsay (Double Hearsay)",
+      "aliases": [
+        "Rule 805",
+        "double hearsay",
+        "hearsay within hearsay",
+        "layered hearsay",
+        "bystander in business record"
+      ],
+      "summary": "Hearsay within hearsay is NOT excluded by the rule against hearsay ONLY IF EACH part of the combined statements conforms with an independent hearsay exception or non-hearsay exclusion.",
+      "keyProvisions": [
+        "Classic Trap: A store/hospital business record (FRE 803(6)) containing an outsider/bystander quote is double hearsay — the bystander has no business duty to report, so the inner quote MUST independently qualify (e.g., FRE 801(d)(2) opposing party, FRE 803(1) present sense impression, or FRE 803(2) excited utterance)."
+      ],
+      "officialUrl": "https://www.law.cornell.edu/rules/fre/rule_805"
+    },
+    {
+      "id": "frap-26",
+      "ruleSet": "FRAP",
+      "ruleNumber": "FRAP 26",
+      "title": "Computing & Extending Appellate Time",
+      "aliases": [
+        "Rule 26",
+        "FRAP 26(b)",
+        "cannot extend notice of appeal"
+      ],
+      "summary": "Governs appellate deadline computation (exclude trigger day, roll weekends/holidays forward) and expressly prohibits courts of appeals from extending the time to file a Notice of Appeal (except as authorized in FRAP 4).",
+      "keyProvisions": [
+        "FRAP 26(b)(1): Appellate court may NOT extend the time to file a notice of appeal or petition for permission to appeal."
+      ],
+      "officialUrl": "https://www.law.cornell.edu/rules/frap/rule_26"
+    },
+    {
+      "id": "usc-29-626-owbpa",
+      "ruleSet": "USC",
+      "ruleNumber": "29 U.S.C. § 626(f)",
+      "title": "Older Workers Benefit Protection Act (OWBPA / ADEA Waivers)",
+      "aliases": [
+        "OWBPA",
+        "ADEA",
+        "21 days",
+        "45 days",
+        "7 day revocation",
+        "severance release age 40"
+      ],
+      "summary": "Strict federal statutory prerequisites for a \"knowing and voluntary\" release of federal ADEA age-discrimination claims for workers aged 40 or older — omitting ANY statutory element renders the ADEA waiver unenforceable.",
+      "keyProvisions": [
+        "21-Day Consideration Period (Individual): Workers 40+ MUST be given at least 21 days to consider an individual severance release (45 days for a group layoff / exit incentive program, PLUS written demographic disclosures of ages/job titles eligible vs. not eligible!).",
+        "7-Day Revocation Right: Worker MUST have at least 7 days AFTER signing to revoke the agreement (cannot be waived or shortened!).",
+        "Plain Language & Counsel Advisement: Must be written in understandable language, specifically reference ADEA rights, advise consulting an attorney in writing, provide extra consideration beyond earned pay, and exclude future claims."
+      ],
+      "deadlineTriggers": [
+        "21 days to consider (individual) / 45 days (group layoff) + mandatory 7-day post-signing revocation period."
+      ],
+      "officialUrl": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section626"
+    },
+    {
+      "id": "usc-17-101-204-wmfh",
+      "ruleSet": "USC",
+      "ruleNumber": "17 U.S.C. §§ 101 & 204(a)",
+      "title": "Copyright Work Made for Hire & Written IP Transfer",
+      "aliases": [
+        "work made for hire",
+        "17 USC 101",
+        "17 USC 204",
+        "contractor copyright",
+        "freelancer IP",
+        "CCNV v Reid"
+      ],
+      "summary": "Copyright vests initially in the author; works by independent contractors (freelancers) are NOT works made for hire unless they fit 9 narrow statutory categories AND have a signed written WMFH agreement — otherwise a signed written assignment under § 204(a) is strictly required to transfer ownership.",
+      "keyProvisions": [
+        "Software / standalone code is generally NOT one of the 9 statutory WMFH categories — paying an independent contractor without a signed written IP assignment leaves copyright ownership with the contractor (company gets at most a narrow non-exclusive implied license)!",
+        "17 U.S.C. § 204(a): A transfer of copyright ownership (other than by operation of law) is NOT valid unless an instrument of conveyance is in writing and signed by the copyright owner."
+      ],
+      "officialUrl": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title17-section204"
+    },
+    {
+      "id": "usc-15-1114-1125-lanham",
+      "ruleSet": "USC",
+      "ruleNumber": "15 U.S.C. §§ 1114 & 1125(a)",
+      "title": "Lanham Act — Trademark Infringement & Unfair Competition",
+      "aliases": [
+        "Lanham Act",
+        "trademark infringement",
+        "likelihood of confusion",
+        "15 USC 1114",
+        "15 USC 1125",
+        "false advertising"
+      ],
+      "summary": "Federal causes of action for registered trademark infringement (§ 1114) and unregistered trademark infringement / false designation of origin / false advertising (§ 1125(a)), centered on likelihood of consumer confusion.",
+      "keyProvisions": [
+        "Multi-factor Likelihood of Confusion test (Polaroid / Sleekcraft / DuPont factors): mark strength, similarity of marks, proximity of goods/services, actual confusion, marketing channels, intent, and buyer sophistication.",
+        "Priority of commercial use in U.S. commerce establishes common-law rights even prior to USPTO registration."
+      ],
+      "officialUrl": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-section1125"
+    },
+    {
+      "id": "usc-9-2-faa",
+      "ruleSet": "USC",
+      "ruleNumber": "9 U.S.C. §§ 2–4",
+      "title": "Federal Arbitration Act (FAA) — Enforceability & Motion to Compel",
+      "aliases": [
+        "FAA",
+        "9 USC 2",
+        "arbitration clause",
+        "motion to compel arbitration",
+        "unconscionability"
+      ],
+      "summary": "Declares written arbitration provisions in contracts involving interstate commerce valid, irrevocable, and enforceable save upon general contract-law defenses (fraud, duress, unconscionability, lack of assent), and authorizes court stays (§ 3) and orders compelling arbitration (§ 4).",
+      "keyProvisions": [
+        "9 U.S.C. § 1 exempts contracts of employment of seamen, railroad employees, and other transportation workers engaged in interstate commerce.",
+        "9 U.S.C. § 402 (EFAA) bars forced pre-dispute arbitration of sexual assault or sexual harassment disputes.",
+        "Waiver of arbitration occurs by knowingly acting inconsistently with arbitration (e.g., litigating in court) without requiring proof of prejudice (Morgan v. Sundance, 596 U.S. 411 (2022))."
+      ],
+      "officialUrl": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title9-section2"
+    },
+    {
+      "id": "usc-11-362-stay",
+      "ruleSet": "USC",
+      "ruleNumber": "11 U.S.C. § 362",
+      "title": "Bankruptcy Automatic Stay & Willful Violation Sanctions",
+      "aliases": [
+        "11 USC 362",
+        "automatic stay",
+        "bankruptcy stay",
+        "362(k)",
+        "relief from stay"
+      ],
+      "summary": "Immediately enjoins virtually all collection actions, lawsuits, judgment enforcement, repossessions, and foreclosures against a debtor or estate property the moment a bankruptcy petition is filed.",
+      "keyProvisions": [
+        "11 U.S.C. § 362(a): Self-executing nationwide stay effective immediately upon petition filing.",
+        "11 U.S.C. § 362(b): Statutory exceptions (criminal proceedings, domestic support, government police/regulatory powers).",
+        "11 U.S.C. § 362(d): Motion for relief from stay for cause or lack of adequate protection.",
+        "11 U.S.C. § 362(k): Mandatory actual damages + attorney fees (and potential punitive damages) for willful stay violations against individual debtors."
+      ],
+      "deadlineTriggers": [
+        "Immediate stay upon filing; repeat-filer 30-day stay limit under § 362(c)(3)."
+      ],
+      "officialUrl": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title11-section362"
+    },
+    {
+      "id": "usc-29-207-flsa",
+      "ruleSet": "USC",
+      "ruleNumber": "29 U.S.C. §§ 206–207, 216(b)",
+      "title": "Fair Labor Standards Act (FLSA) — Overtime & Liquidated Damages",
+      "aliases": [
+        "FLSA",
+        "overtime",
+        "exempt non-exempt",
+        "29 USC 207",
+        "liquidated damages",
+        "collective action"
+      ],
+      "summary": "Mandates federal minimum wage and 1.5x overtime pay for non-exempt employees working over 40 hours/week, evaluated under the Economic Realities test for contractor misclassification and duties+salary-basis tests for white-collar exemptions.",
+      "keyProvisions": [
+        "29 U.S.C. § 216(b): Unpaid wages + mandatory equal liquidated (2x) damages + prevailing plaintiff attorney’s fees (absent good-faith defense).",
+        "29 U.S.C. § 255(a): 2-year statute of limitations (extended to 3 years for willful violations)."
+      ],
+      "deadlineTriggers": [
+        "2-year SOL (3 years for willful FLSA violations)."
+      ],
+      "officialUrl": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section207"
+    },
+    {
+      "id": "usc-42-2000e-title7",
+      "ruleSet": "USC",
+      "ruleNumber": "42 U.S.C. § 2000e (Title VII)",
+      "title": "Title VII — Employment Discrimination, Retaliation & EEOC Exhaustion",
+      "aliases": [
+        "Title VII",
+        "EEOC",
+        "180 days",
+        "300 days",
+        "right to sue",
+        "90 days",
+        "workplace discrimination"
+      ],
+      "summary": "Prohibits employment discrimination and retaliation by employers with 15+ employees based on race, color, religion, sex (including pregnancy, sexual orientation, and gender identity per Bostock), or national origin, requiring mandatory administrative exhaustion with the EEOC.",
+      "keyProvisions": [
+        "Administrative Exhaustion Cutoff: Must file an EEOC charge within 180 calendar days of the unlawful act (extended to 300 days in states/localities with a Fair Employment Practices Agency — most U.S. states).",
+        "Right-to-Sue Cutoff: Must file federal lawsuit within strictly 90 days after receiving the EEOC Notice of Right to Sue!"
+      ],
+      "deadlineTriggers": [
+        "180/300 days to file EEOC charge; 90 days after Right-to-Sue letter to file lawsuit."
+      ],
+      "officialUrl": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section2000e-5"
     }
   ]
 }

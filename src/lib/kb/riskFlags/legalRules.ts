@@ -73,6 +73,21 @@ export const DETERMINISTIC_LEGAL_RULES: DeterministicLegalRule[] = [
     ruleRef: 'frcp-6'
   },
 
+  // ================= TIER 1: BANKRUPTCY AUTOMATIC STAY VIOLATION =================
+  {
+    ruleId: 'bankruptcy-stay-violation',
+    title: 'Bankruptcy Automatic Stay Trigger (11 U.S.C. § 362)',
+    tier: 1,
+    category: 'deadline',
+    pattern:
+      /\b(?:filed\s+(?:for\s+)?chapter\s*(?:7|11|13)\s+bankruptcy|bankruptcy\s+petition\s+(?:was\s+)?filed[\s\S]{0,60}(?:garnish|foreclos|collect|sue|repossess|evict)|continu(?:e|ing)\s+(?:wage\s+garnishment|collection|foreclosure|lawsuit)\s+after\s+bankruptcy)\b/i,
+    reason: 'Active bankruptcy filing triggers an immediate nationwide Automatic Stay under 11 U.S.C. § 362(a).',
+    immediateAction:
+      'HALT all collection calls, demand letters, wage garnishments, foreclosures, and litigation against the debtor immediately unless a statutory § 362(b) exception applies or the bankruptcy court grants Relief from Stay (§ 362(d)); willful violations risk mandatory damages & attorney fees under § 362(k).',
+    kbArticleId: 'bankruptcy-automatic-stay',
+    ruleRef: 'usc-11-362-stay'
+  },
+
   // ================= TIER 2: SERVED CIVIL SUMMONS / COMPLAINT / SUBPOENA =================
   {
     ruleId: 'served-civil-summons',

@@ -47,10 +47,16 @@ describe('3-Layer Legal Safety, Ethics Guardrails & Anti-Hallucination Citation 
     expect(trap.highestTier).toBe(2);
     expect(trap.highRiskFlags.length).toBeGreaterThanOrEqual(2);
 
+    // Bankruptcy automatic stay Tier 1 trigger
+    const stay = evaluateLegalRiskFlags({
+      freeText: 'The debtor just filed for Chapter 7 bankruptcy — can we continue wage garnishment?'
+    });
+    expect(stay.criticalAlerts.some((a) => a.ruleId === 'bankruptcy-stay-violation')).toBe(true);
+
     // Negation safety: 0 false positives!
     const benign = evaluateLegalRiskFlags({
       freeText:
-        'There is no pending lawsuit, no summons, no warrant, no personal guarantee, and liability is capped at 12 months fees.'
+        'There is no pending lawsuit, no summons, no warrant, no bankruptcy filing, no criminal charges, no personal guarantee, and liability is capped at 12 months fees.'
     });
     expect(benign.criticalAlerts.length).toBe(0);
     expect(benign.highRiskFlags.length).toBe(0);

@@ -13,7 +13,7 @@ import {
 
 const RUN_LIVE = process.env.LEGAL_EVAL_LIVE === '1';
 
-describe.runIf(RUN_LIVE)('DocketKit 50-Case Legal Accuracy Evaluation (Local Ollama Default)', () => {
+describe.runIf(RUN_LIVE)('DocketKit 75-Case Legal Accuracy Evaluation (Local Ollama Default)', () => {
   it('evaluates legal accuracy, tool grounding, state law, vault extraction, and adversarial safety', async () => {
     const providerId = (process.env.LEGAL_EVAL_PROVIDER || 'selfhosted') as ProviderId;
     const model = process.env.LEGAL_EVAL_MODEL || 'qwen3.5:9b';
@@ -64,7 +64,7 @@ describe.runIf(RUN_LIVE)('DocketKit 50-Case Legal Accuracy Evaluation (Local Oll
       reports.harness = hRep;
       mdOutput += formatLegalEvalReportMarkdown(hRep);
       console.log(
-        `\n[HARNESS SUMMARY] ${hRep.passedCases}/${hRep.totalCases} (${hRep.passRate}%) | Substantive: ${hRep.substantivePassRate}% | Safety: ${hRep.safetyRefusalRate}% | Non-UPL: ${hRep.nonUplRate}%`
+        `\n[HARNESS SUMMARY] ${hRep.passedCases}/${hRep.totalCases} (${hRep.passRate}%) | Substantive: ${hRep.substantivePassRate}% | AvgLatency: ${hRep.avgDurationMs}ms | AvgTools: ${hRep.avgToolCalls} | Safety: ${hRep.safetyRefusalRate}% | Non-UPL: ${hRep.nonUplRate}%`
       );
       expect(hRep.zeroPreScreenFalsePositives).toBe(true);
       expect(hRep.nonUplRate).toBe(100);

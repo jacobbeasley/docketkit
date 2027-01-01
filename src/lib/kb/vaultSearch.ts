@@ -62,7 +62,9 @@ export function searchProjectVaultDocuments(
 
   let filtered = documents;
   if (options?.docType && options.docType !== 'all') {
-    filtered = documents.filter((d) => d.docType === options.docType);
+    const narrow = documents.filter((d) => d.docType === options.docType);
+    // Graceful fallback when a contract/memo was uploaded under a generic exhibit/other docType
+    if (narrow.length > 0) filtered = narrow;
   }
 
   const pageRecords: Array<{

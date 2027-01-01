@@ -252,7 +252,8 @@ export const CONTRACTS_COMMERCIAL_PLAYBOOKS: LegalPlaybook[] = [
     elementsOrTest: [
       'Federal Arbitration Act (9 U.S.C. § 2): Written arbitration agreements in interstate commerce are valid and enforceable save upon general contract defenses (unconscionability, fraud in execution, lack of assent).',
       'FAA Carve-Outs: Transportation workers engaged in interstate commerce (§ 1 exemption); Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act (EFAA, 9 U.S.C. § 402).',
-      'Forum Selection (Atlantic Marine, 571 U.S. 49): Mandatory court forum clauses are enforced via 28 U.S.C. § 1404(a) transfer except in extraordinary circumstances.'
+      'Forum Selection (Atlantic Marine, 571 U.S. 49): Mandatory court forum clauses are enforced via 28 U.S.C. § 1404(a) transfer except in extraordinary circumstances.',
+      'California Employee Choice-of-Law / Forum Protection (Cal. Lab. Code § 925): Employers cannot require employees who primarily reside and work in California to adjudicate claims outside California or apply non-California law — any such clause is VOIDABLE by the employee unless the employee was independently represented by legal counsel in negotiating the clause.'
     ],
     keyAuthorities: ['9 U.S.C. §§ 1–16, 401–402', 'AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011)', 'Atlantic Marine Constr. Co. v. U.S. Dist. Ct., 571 U.S. 49 (2013)'],
     affirmativeDefenses: [
@@ -278,8 +279,63 @@ export const CONTRACTS_COMMERCIAL_PLAYBOOKS: LegalPlaybook[] = [
     practiceNotes: ['Under Morgan v. Sundance (2022), a party that litigates inconsistently with arbitration waives it without the opponent needing to prove prejudice.'],
     calculators: ['contract_risk_scorer'],
     templateIds: ['tpl-msa'],
-    relatedRuleIds: ['usc-28-1391', 'frcp-12'],
+    relatedRuleIds: ['usc-28-1391', 'frcp-12', 'usc-9-2-faa'],
     references: ['9 U.S.C. § 1 et seq.', 'Atlantic Marine (2013)', 'Morgan v. Sundance (2022)'],
     relatedIds: ['federal-jurisdiction-removal', 'indemnification-liability-caps']
+  },
+  {
+    id: 'insurance-coverage-duty-to-defend',
+    title: 'Commercial Insurance Coverage, Tender of Defense & Reservation of Rights',
+    category: 'contracts_commercial',
+    riskRange: 'Tier 2–3 (Late-Notice Forfeiture Risk)',
+    defaultMaxTier: 2,
+    jurisdictionScope: 'State Insurance Contract Law (CGL, D&O, E&O, Cyber, EPL)',
+    aliases: ['insurance', 'duty to defend', 'reservation of rights', 'tender of defense', 'Cumis counsel', 'bad faith', 'claims-made', 'CGL', 'D&O'],
+    summary:
+      'Analyzes commercial liability policies (CGL, D&O, E&O, Cyber, EPL), the broad duty to defend vs. narrower duty to indemnify, strict claims-made notice cutoffs, reservation-of-rights conflicts, and insurer bad-faith exposure.',
+    elementsOrTest: [
+      'Duty to Defend Is Broader Than Duty to Indemnify: Under the "eight-corners" / potentiality rule in most states, an insurer MUST defend the entire suit if ANY single allegation in the complaint is potentially covered.',
+      'Occurrence vs. Claims-Made Policies: Claims-made policies (D&O, E&O, Cyber, EPL) typically require notice BOTH during the policy period (or Extended Reporting Period) AND promptly after a "claim" (often including a demand letter or subpoena!).',
+      'Reservation of Rights (ROR) & Independent Counsel: When an insurer defends under an ROR that creates an actual conflict of interest over covered vs. uncovered facts, many states (e.g., CA Civ. Code § 2860 Cumis counsel) entitle the policyholder to insurer-funded independent counsel.',
+      'Ambiguities Construed Against Insurer (Contra Proferentem): Exclusions are interpreted narrowly and ambiguities generally resolved in favor of coverage.'
+    ],
+    keyAuthorities: [
+      'State Insurance Codes (e.g., Cal. Civ. Code § 2860 — independent Cumis counsel)',
+      'Restatement of the Law, Liability Insurance (persuasive reference)'
+    ],
+    affirmativeDefenses: [
+      'Notice-Prejudice Rule: For occurrence policies (CGL), most states require the insurer to prove actual prejudice from late notice — BUT many states do NOT apply notice-prejudice to claims-made-and-reported policy expiration cutoffs!',
+      'Voluntary-Payments Clause: Settling or incurring major legal fees BEFORE tendering to the insurer can forfeit pre-tender reimbursement.'
+    ],
+    criticalDeadlinesAndTraps: [
+      'Tender EVERY lawsuit, written demand letter, EEOC charge, or regulatory subpoena immediately to ALL potentially responsive insurers (CGL, D&O, E&O, Cyber, EPL) — missing a claims-made policy renewal cutoff can permanently extinguish coverage!',
+      'Check whether defense costs erode policy limits ("burning limits" / wasting policies common in D&O/E&O/Cyber).'
+    ],
+    intakeQuestions: [
+      'Which insurance policies (CGL, E&O, D&O, Cyber, EPL, Umbrella) are active, and when do current claims-made policy periods expire?',
+      'Has the insurer issued a Reservation of Rights letter or coverage denial?'
+    ],
+    discoveryChecklist: [
+      'Complete policy declarations, endorsements, exclusions, notice-of-claim instructions, and all broker/insurer correspondence'
+    ],
+    draftingAndArgumentGuidance: [
+      'Send a formal written Tender of Defense referencing policy number, date of first receipt of demand/complaint, and requesting immediate confirmation of defense.'
+    ],
+    counterarguments: [
+      { label: 'Breach of Contract Exclusion', distinction: 'Standard CGL policies cover bodily injury, property damage, and personal/advertising injury, NOT pure breach of contract — check E&O / Professional Liability policies for service-performance claims.', critical: true }
+    ],
+    escalationCriteria: {
+      criticalImmediate: ['Claims-made policy period expiring within days after receiving a claim/demand/lawsuit'],
+      highCounselUrgent: ['Insurer denied defense or issued a Reservation of Rights letter on a high-exposure lawsuit'],
+      moderateActiveMatter: ['Auditing indemnity + insurance requirements in vendor/customer MSA'],
+      planningDrafting: ['Drafting tender notice or reviewing policy renewal endorsements'],
+      informationalReference: ['Educational overview of duty to defend and insurance coverage']
+    },
+    practiceNotes: ['Never assume a vendor indemnity replaces insurance — check Additional Insured (AI) endorsements and Waiver of Subrogation clauses.'],
+    calculators: ['contract_risk_scorer'],
+    templateIds: ['tpl-demand-letter'],
+    relatedRuleIds: ['frcp-26'],
+    references: ['State Insurance Coverage Law', 'FRCP 26(a)(1)(A)(iv) (mandatory disclosure of insurance agreements)'],
+    relatedIds: ['indemnification-liability-caps', 'data-privacy-breach-response', 'settlement-demand-strategy']
   }
 ];

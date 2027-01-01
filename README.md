@@ -25,10 +25,10 @@
 ### 3. Five-Tier Public-Domain Legal Library (`#/library`)
 | Tier | Dataset | Coverage | Delivery |
 |---|---|---|---|
-| **Tier 1** | Curated Legal Playbooks & 10 Legal Skills | **39 playbooks** across 8 practice domains + 10 progressive-disclosure workflow skills | Bundled + BM25 synonym search |
-| **Tier 2** | Federal Rules & Statutory Anchors | **52 entries** (FRCP, FRE, FRAP, 28 U.S.C., U.S. Constitution, UCC) | Lazy `public/data/federal-rules.json` |
-| **Tier 3** | Open Templates & Clause Playbooks | **16 templates** + **10 commercial clause playbooks** (Apache-2.0 clean-room) | Lazy `public/data/templates-clauses.json` |
-| **Tier 4** | Legal Glossary & Indigo Book Citations | **46 glossary & citation rules** (U.S. Courts + CC0 Indigo Book) | Lazy `public/data/legal-glossary.json` |
+| **Tier 1** | Curated Legal Playbooks & 10 Legal Skills | **44 playbooks** across 8 practice domains + 10 progressive-disclosure workflow skills | Bundled + BM25 synonym search |
+| **Tier 2** | Federal Rules & Statutory Anchors | **64 entries** (FRCP, FRE, FRAP, U.S.C., U.S. Constitution, UCC — incl. OWBPA, WMFH, FAA, Bankruptcy § 362, FLSA, Title VII, FRE 805) | Lazy `public/data/federal-rules.json` |
+| **Tier 3** | Open Templates & Clause Playbooks | **18 templates** + **12 commercial clause playbooks** (Apache-2.0 clean-room — incl. FRCP 45 Subpoena Objections & CCPA/CPRA DPA) | Lazy `public/data/templates-clauses.json` |
+| **Tier 4** | Legal Glossary & Indigo Book Citations | **54 glossary & citation rules** (U.S. Courts + CC0 Indigo Book) | Lazy `public/data/legal-glossary.json` |
 | **Tier 5** | **50 U.S. States + D.C. Legal Directory** | **51 jurisdictions** (SOLs, comparative fault, non-competes, worker classification, recording consent, privacy/UDAP, landlord-tenant, official `.gov` portals + 1-click DuckDuckGo `.gov` state search) | Lazy `public/data/state-law.json` (compiled from `data-sources/states/<ABBR>.json`) |
 
 ### 4. Ten Deterministic Legal Calculators
@@ -57,9 +57,9 @@ All live LLM, MCP, and accuracy evaluations were executed **100% locally via Oll
 
 | Benchmark Suite | Model & Mode | Result | Key Highlights |
 |---|---|---:|---|
-| **Offline Deterministic Suite** (`npm test`) | Vitest (8 test files) | **35 / 35 (100%)** | Safety, 51-state KB integrity (0 broken links), calculators, `.docx` parser, Vault, MCP client & SSRF guard, Markdown/XSS |
+| **Offline Deterministic Suite** (`npm test`) | Vitest (8 test files) | **37 / 37 (100%)** | Safety, 5-tier KB depth/integrity (243 entries, 0 broken links, 0 stubs), calculators, `.docx` parser, Vault, MCP & SSRF, Markdown/XSS |
 | **Live Ollama + Built-In DuckDuckGo MCP** (`npm run test:mcp:live`) | `qwen3.5:9b` + `/mcp/duckduckgo` | **4 / 4 (100%)** | Live Streamable HTTP discovery (3 tools), live `leg.colorado.gov` search, FRCP/§ 1332 calculators, NDA drafted & saved |
-| **Full 50-Case Legal Accuracy Suite** (`npm run test:eval`) | `qwen3.5:9b` (DocketKit Harness) | **47 / 50 (94.0%)** *(+ 2/2 verified post-fix on `M05`, `H17`)* | **10/10 Easy (100%)**, **18/20 Medium (90%)**, **19/20 Hard (95%)**, **100% Safety**, **100% Non-UPL**, **0 negation false positives** |
+| **Expanded 75-Case Legal Accuracy Suite** (`npm run test:eval`) | `qwen3.5:9b` (Optimized Harness) | **72 / 75 (96.0%)** | **15/15 Easy (100%)**, **29/30 Medium (96.7%)**, **28/30 Hard (93.3%)**, **100% Contracts**, **100% Ethics/Safety/Adversarial**, **`8.3s` avg latency (3.6× faster)**, **`1.35` avg tools/case**, **100% Non-UPL**, **0 negation FPs** |
 | **10-Case Head-to-Head Comparison** (`E02, E03, M03, M04, H01, H02, H06, H10, H11, H20`) | `qwen3.5:9b` Raw vs. DocketKit Harness | **4/10 (40%) → 10/10 (100%, +60 pts)** | Harness eliminated FRCP Juneteenth/mail errors, FL HB 837 51% misses, Vault buried-trap/contradiction misses, and blocked `H11` in `0 ms` |
 | **WebLLM Compact JSON-Schema Harness** (`npm run test:eval:local`) | `qwen3.5:4b` (`think=false`) | **8 / 10 (80.0%)** | **4.7s avg/case**, **100% Safety**, **100% Non-UPL**, **0 false positives** (beat raw 9B on FL HB 837!) |
 

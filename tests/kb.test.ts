@@ -93,8 +93,8 @@ describe('5-Tier Public-Domain Legal Knowledge Base Integrity & Retrieval', () =
       'usc-28-1332'
     );
 
-    expect(templatesClauses.templateCount).toBe(16);
-    expect(templatesClauses.clauseCount).toBeGreaterThanOrEqual(10);
+    expect(templatesClauses.templateCount).toBeGreaterThanOrEqual(18);
+    expect(templatesClauses.clauseCount).toBeGreaterThanOrEqual(12);
     const nda = searchTemplatesAndClausesInMemory(templatesClauses, 'mutual NDA', {
       kind: 'template'
     })[0];
@@ -185,5 +185,66 @@ describe('5-Tier Public-Domain Legal Knowledge Base Integrity & Retrieval', () =
     expect(hits.length).toBe(1);
     expect(hits[0].batesNumber).toBe('ACME-00002');
     expect(hits[0].citationToken).toBe('[[doc:doc_msa:p2]]');
+
+    // Graceful docType fallback when a contract is uploaded under a mismatched docType filter
+    const fallbackHits = searchProjectVaultDocuments(docs, 'unlimited indemnification', {
+      docType: 'evidence_exhibit'
+    });
+    expect(fallbackHits.length).toBe(1);
+    expect(fallbackHits[0].batesNumber).toBe('ACME-00002');
+  });
+
+  it('enforces 5-tier KB completeness, depth, zero stubs, and multi-state statutory accuracy', () => {
+    // Minimum scale bars across all 5 tiers
+    expect(LEGAL_PLAYBOOKS.length).toBeGreaterThanOrEqual(44);
+    expect(LEGAL_SKILLS.length).toBeGreaterThanOrEqual(10);
+    expect(federalRules.rules.length).toBeGreaterThanOrEqual(64);
+    expect(templatesClauses.templates.length).toBeGreaterThanOrEqual(18);
+    expect(templatesClauses.clauses.length).toBeGreaterThanOrEqual(12);
+    expect(glossary.entries.length).toBeGreaterThanOrEqual(54);
+    expect(stateLaw.states.length).toBe(51);
+
+    // Verify all 8 practice categories have >= 4 playbooks each
+    const byCat = new Map<string, number>();
+    for (const pb of LEGAL_PLAYBOOKS) {
+      byCat.set(pb.category, (byCat.get(pb.category) ?? 0) + 1);
+      expect(pb.summary.length).toBeGreaterThanOrEqual(80);
+      expect(pb.elementsOrTest.length).toBeGreaterThanOrEqual(2);
+      expect(pb.criticalDeadlinesAndTraps.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(byCat.size).toBe(8);
+    for (const [cat, cnt] of byCat.entries()) {
+      expect(cnt, `Category ${cat} should have >= 4 playbooks`).toBeGreaterThanOrEqual(4);
+    }
+
+    // Verify key newly expanded federal statutes & playbooks resolve cleanly via search
+    expect(searchLegalKB('bankruptcy automatic stay 362')[0]?.playbook.id).toBe('bankruptcy-automatic-stay');
+    expect(searchLegalKB('FRCP 45 third party subpoena 14 day objection')[0]?.playbook.id).toBe('commercial-subpoena-third-party');
+    expect(searchLegalKB('insurer duty to defend reservation of rights')[0]?.playbook.id).toBe('insurance-coverage-duty-to-defend');
+    expect(searchLegalKB('M&A due diligence change of control anti-assignment')[0]?.playbook.id).toBe('corporate-ma-due-diligence');
+    expect(searchLegalKB('FRAP 4 notice of appeal preservation JMOL')[0]?.playbook.id).toBe('appellate-preservation-frap');
+    expect(searchFederalRulesInMemory(federalRules, 'OWBPA 21 day 7 day revocation')[0]?.id).toBe('usc-29-626-owbpa');
+    expect(searchFederalRulesInMemory(federalRules, 'work made for hire 17 USC 204')[0]?.id).toBe('usc-17-101-204-wmfh');
+    expect(searchFederalRulesInMemory(federalRules, 'double hearsay 805')[0]?.id).toBe('fre-805');
+
+    // Deep quality bar across ALL 51 state profiles: rich content, zero placeholders, >= 2 SOL citations
+    for (const st of stateLaw.states) {
+      const serialized = JSON.stringify(st);
+      expect(serialized.length, `${st.stateCode} profile too sparse`).toBeGreaterThanOrEqual(5000);
+      expect(serialized, `${st.stateCode} contains stub/placeholder`).not.toMatch(/\b(TODO|TBD|lorem ipsum|placeholder)\b/i);
+      expect(st.statutesOfLimitations.citations.length, `${st.stateCode} needs >= 2 SOL citations`).toBeGreaterThanOrEqual(2);
+      expect(st.caveats.length, `${st.stateCode} needs caveats`).toBeGreaterThanOrEqual(1);
+    }
+
+    // Verify pure contributory negligence states (all 5) & key modern statutory reforms
+    const byCode = Object.fromEntries(stateLaw.states.map((s) => [s.stateCode, s]));
+    for (const code of ['AL', 'DC', 'MD', 'NC', 'VA']) {
+      expect(byCode[code].civilProcedure.comparativeFaultRule, `${code} contributory`).toBe('contributory');
+    }
+    expect(byCode['CA'].contractsAndEmployment.nonCompeteSummary).toMatch(/925/);
+    expect(byCode['FL'].civilProcedure.comparativeFaultRule).toBe('modified_51');
+    expect(byCode['LA'].statutesOfLimitations.personalInjury).toMatch(/2\s*year|3493\.1/i);
+    expect(byCode['WA'].contractsAndEmployment.nonCompeteSummary).toMatch(/49\.62/);
+    expect(byCode['PA'].privacyEvidenceAndConsumer.recordingConsent).toBe('all_party');
   });
 });

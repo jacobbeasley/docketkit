@@ -64,6 +64,9 @@ export async function runOpenAiCompatibleTurn(
   signal?: AbortSignal
 ): Promise<ProviderTurnResult> {
   const isReasoningModel = /(?:^|\/)(?:o[134](?:-|$)|gpt-5|deepseek-r1|qwq)/i.test(request.model);
+  const isLocalQwen3 =
+    /(?:^|\/)qwen3(?:\.\d+)?(?:[:\-]|$)/i.test(request.model) &&
+    /^https?:\/\/(localhost|127\.0\.0\.1|\[::1\])(?::\d+)?\//i.test(endpointUrl);
   const isOpenRouter = endpointUrl.includes('openrouter.ai');
 
   const body: Record<string, unknown> = {
@@ -94,6 +97,14 @@ export async function runOpenAiCompatibleTurn(
     body.max_completion_tokens = request.maxOutputTokens ?? 16384;
     if (request.thinkingLevel) {
       body.reasoning_effort = request.thinkingLevel;
+    }
+  } else if (isLocalQwen3) {
+    body.max_tokens = request.maxOutputTokens ?? 6144;
+    body.temperature = 0.15;
+    // Ollama's Qwen3/3.5 OpenAI endpoint honors reasoning_effort: 'none' to disable
+    // runaway multi-thousand-token <think> loops on fast tool-dispatch / low-depth turns.
+    if (request.thinkingLevel === 'low') {
+      body.reasoning_effort = 'none';
     }
   } else {
     body.max_tokens = request.maxOutputTokens ?? 8192;

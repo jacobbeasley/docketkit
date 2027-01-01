@@ -361,6 +361,10 @@ function calcDiversityJurisdiction(params: Record<string, unknown>): LegalCalcul
     breakdown.push(
       `FORUM-DEFENDANT RULE BAR (28 U.S.C. § 1441(b)(2)): Removal based solely on diversity is barred because a properly joined and served defendant is a citizen of the forum state (${forumState}).`
     );
+  } else {
+    breakdown.push(
+      'REMOVAL CAVEAT — FORUM-DEFENDANT RULE (28 U.S.C. § 1441(b)(2)): Even where complete diversity and >$75,000 exist, a properly joined and served home-state defendant sued in its own state court CANNOT remove to federal court solely on diversity.'
+    );
   }
 
   const passes = completeDiversity && amountSatisfied && !forumDefendantBar;

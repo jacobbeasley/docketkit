@@ -170,7 +170,31 @@ const ENTRIES = [
     ''),
   g('gloss-statute-of-limitations', 'Statute of Limitations (SOL) & Discovery Rule', ['SOL', 'statute of limitations', 'tolling', 'discovery rule'], 'procedure',
     'Statutory deadline to initiate a lawsuit after a claim accrues. Missing the SOL is typically an absolute bar; narrow exceptions include the discovery rule (claim accrues when injury discovered), minority/incapacity tolling, fraudulent concealment, or written tolling agreements.',
-    'Run sol_tracker_calculator and verify exact state statute via lookup_state_law.')
+    'Run sol_tracker_calculator and verify exact state statute via lookup_state_law.'),
+  g('gloss-automatic-stay', 'Bankruptcy Automatic Stay (11 U.S.C. § 362)', ['automatic stay', '362 stay', 'bankruptcy injunction'], 'litigation',
+    'Self-executing federal injunction triggered automatically the instant a bankruptcy petition is filed, halting lawsuits, foreclosures, garnishments, and collection efforts. Willful violations against individual debtors carry mandatory damages and attorney fees under § 362(k).',
+    'File a Suggestion of Bankruptcy immediately; seek court relief from stay under § 362(d) before taking any action.'),
+  g('gloss-owbpa', 'OWBPA (Older Workers Benefit Protection Act)', ['OWBPA', '21 day severance', '7 day revocation', 'ADEA waiver'], 'doctrine',
+    'Federal amendment to the ADEA (29 U.S.C. § 626(f)) requiring specific statutory safeguards to validly release age-discrimination claims for workers aged 40+: 21 days to review (45 days + demographic disclosures for group layoffs), 7-day post-signing revocation right, plain language, and written advice to consult an attorney.',
+    ''),
+  g('gloss-forum-non-conveniens', 'Forum Non Conveniens', ['forum non conveniens', 'inconvenient forum', '1404 transfer'], 'procedure',
+    'Discretionary doctrine permitting a court to dismiss a lawsuit when an adequate alternative foreign/state forum is dramatically more convenient based on private and public interest factors (for domestic federal-to-federal transfers, use 28 U.S.C. § 1404(a) instead).',
+    ''),
+  g('gloss-laches', 'Laches (Equitable Delay Defense)', ['laches', 'unreasonable delay', 'equitable bar'], 'doctrine',
+    'Equitable defense barring injunctive or equitable relief when a claimant unreasonably delayed asserting a known right and the delay materially prejudiced the opposing party (e.g., lost witnesses or heavy investment in a trademark).',
+    ''),
+  g('gloss-promissory-estoppel', 'Promissory Estoppel (Detrimental Reliance)', ['promissory estoppel', 'detrimental reliance', 'quasi contract'], 'contract',
+    'Equitable doctrine enforcing a clear, unambiguous promise even without formal consideration when the promisor should reasonably expect reliance, the promisee actually and reasonably relies to their detriment, and injustice can only be avoided by enforcing the promise.',
+    ''),
+  g('gloss-quantum-meruit', 'Quantum Meruit / Unjust Enrichment', ['quantum meruit', 'unjust enrichment', 'reasonable value of services'], 'contract',
+    'Equitable restitution claim allowing recovery of the reasonable market value of services or benefits conferred when no enforceable express contract governs, to prevent the recipient from being unjustly enriched.',
+    ''),
+  g('gloss-unconscionability', 'Unconscionability (Procedural & Substantive)', ['unconscionable', 'adhesion contract', 'procedural substantive unconscionability'], 'contract',
+    'Contract defense allowing courts to void or sever extraordinarily one-sided terms where BOTH procedural unconscionability (oppression, surprise, hidden fine print in a take-it-or-leave-it adhesion contract) AND substantive unconscionability (shockingly unfair, non-mutual terms) exist on a sliding scale.',
+    ''),
+  g('gloss-duty-to-defend', 'Insurer Duty to Defend vs. Duty to Indemnify', ['duty to defend', 'reservation of rights', 'tender of defense', 'Cumis'], 'contract',
+    'In liability insurance, the duty to defend (paying defense counsel) is far broader than the duty to indemnify (paying judgments/settlements): if ANY claim in the complaint is potentially covered, the insurer must generally defend the entire suit.',
+    'Tender every lawsuit or formal demand promptly to all CGL/D&O/E&O/Cyber policies.')
 ];
 
 const dataset = {

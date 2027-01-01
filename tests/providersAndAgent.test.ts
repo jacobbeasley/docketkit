@@ -2,18 +2,23 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { runLegalAgentTurn } from '../src/lib/ai/agentLoop';
+import { executeLegalTool } from '../src/lib/ai/toolExecutor';
 import {
   buildLocalResponseSchema,
   parseLocalEnvelopeOutput
 } from '../src/lib/ai/providers/localToolEnvelope';
+import { setFederalRulesDatasetForTests } from '../src/lib/kb/federalRules';
 import { setStateLawDatasetForTests } from '../src/lib/kb/stateLaw';
 import { createConfigFromPreset, MCP_SERVER_PRESETS } from '../src/lib/mcp/presets';
 import { createEmptyProject } from '../src/lib/stores/projects.svelte';
 import type { ProviderAdapter, ProviderTurnRequest } from '../src/lib/types/ai';
-import type { StateLawDataset } from '../src/lib/types/legal';
+import type { FederalRulesDataset, StateLawDataset } from '../src/lib/types/legal';
 
 const stateLaw: StateLawDataset = JSON.parse(
   fs.readFileSync(path.resolve(process.cwd(), 'public', 'data', 'state-law.json'), 'utf8')
+);
+const federalRules: FederalRulesDataset = JSON.parse(
+  fs.readFileSync(path.resolve(process.cwd(), 'public', 'data', 'federal-rules.json'), 'utf8')
 );
 
 describe('Legal Agent Loop, Dynamic MCP Tool Calls, Compact Envelope & Citation Audit', () => {
@@ -186,5 +191,53 @@ describe('Legal Agent Loop, Dynamic MCP Tool Calls, Compact Envelope & Citation 
     expect(good.thinkingText).toContain('Checking CA');
     expect(good.structuredWorkbench?.riskTier).toBe(2);
     expect(good.text).toContain('[[state:ca]]');
+  });
+
+  it('flags out-of-range nonexistent Federal Rules and auto-syncs Risk Tier into Matter Workbench', async () => {
+    setFederalRulesDatasetForTests(federalRules);
+    const out = (await executeLegalTool(
+      'search_federal_rules',
+      { query: 'FRCP 99(c) mediation bond' },
+      {
+        compactMode: false,
+        includeProjectContext: false,
+        project: null,
+        serializeProject: () => ({}),
+        getProjectDocuments: async () => [],
+        getProjectDocumentById: async () => null,
+        saveWorkProductDraft: async () => null,
+        isCloudOrExternalMcp: false
+      }
+    )) as { rangeWarning?: string };
+    expect(out.rangeWarning).toContain('Rules 1–86 ONLY');
+    expect(out.rangeWarning).toContain('FRCP 99 DOES NOT EXIST');
+
+    let syncedTier: number | undefined;
+    const mockAdapter: ProviderAdapter = {
+      id: 'selfhosted',
+      async runTurn() {
+        return {
+          text: '**Risk & Urgency: Tier 2 — Prompt Counsel Review**\nCalifornia Labor Code § 925 applies.',
+          toolCalls: []
+        };
+      }
+    };
+    await runLegalAgentTurn({
+      userText: 'Explain CA Labor Code 925.',
+      priorMessages: [],
+      providerId: 'selfhosted',
+      model: 'qwen3.5:9b',
+      includeProjectContext: false,
+      project: null,
+      serializeProject: () => ({}),
+      getProjectDocuments: async () => [],
+      getProjectDocumentById: async () => null,
+      saveWorkProductDraft: async () => null,
+      onWorkbenchPatch: (patch) => {
+        if (patch.riskTier) syncedTier = patch.riskTier;
+      },
+      adapterOverride: mockAdapter
+    });
+    expect(syncedTier).toBe(2);
   });
 });

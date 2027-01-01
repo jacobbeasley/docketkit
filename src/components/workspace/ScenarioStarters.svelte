@@ -47,6 +47,20 @@
       tag: 'Brief Writing',
       prompt:
         'Draft a structured CREAC Federal Motion to Dismiss (FRCP 12(b)(6)) blueprint arguing that a bare-bones fraud claim fails FRCP 9(b) particularity and Twombly/Iqbal plausibility, grounded in Federal Rules and saved to my Work Product Studio.'
+    },
+    {
+      icon: '📨',
+      title: 'Rule 45 Third-Party Subpoena Objections',
+      tag: 'Subpoena / FRCP 45',
+      prompt:
+        'We were served as a nonparty with a broad FRCP 45 document subpoena 5 days ago demanding 5 years of customer records. Calculate our exact 14-day FRCP 45(d)(2)(B) objection cutoff, outline undue-burden & cost-shifting grounds, and draft written objections in Work Product Studio.'
+    },
+    {
+      icon: '🏢',
+      title: 'M&A Diligence & IP Title Audit',
+      tag: 'Corporate / M&A',
+      prompt:
+        'We are preparing for a reverse-triangular merger acquisition. Audit our top legal diligence risks: (1) a key customer contract barring assignment upon ">50% change of control", (2) core app code written by an independent contractor with no signed IP assignment, and (3) a California employee non-compete.'
     }
   ];
 </script>

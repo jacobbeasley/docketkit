@@ -297,6 +297,7 @@ export async function runLegalAgentTurn(
   let finalAssistantText = '';
   let continuationUsed = false;
   let emptyReplyRetried = false;
+  let draftRetryUsed = false;
   let forceSynthesis = false;
   let malformedRetries = 0;
 
@@ -502,6 +503,26 @@ export async function runLegalAgentTurn(
           });
           continue;
         }
+        const draftStillRequired =
+          /\b(?:save_work_product_draft|save\s+(?:the\s+|this\s+|a\s+|your\s+)?[\w\s-]{0,30}(?:draft|memo|brief|contract|nda|msa|letter|report|outline))\b/i.test(
+            options.userText
+          ) && createdArtifactIds.length === 0;
+        if (draftStillRequired && !draftRetryUsed && round < maxRounds - 1 && !compactMode) {
+          draftRetryUsed = true;
+          forceSynthesis = false;
+          agentMessages.push({
+            role: 'assistant',
+            content: turnResult.text,
+            rawGeminiSteps: turnResult.rawGeminiSteps,
+            rawAnthropicBlocks: turnResult.rawAnthropicBlocks
+          });
+          agentMessages.push({
+            role: 'user',
+            content:
+              'You drafted the analysis above, but did not yet call `save_work_product_draft`. Call `save_work_product_draft` ONCE now with the complete Markdown work product as requested, then give a concise confirmation.'
+          });
+          continue;
+        }
         if (turnResult.truncated && turnResult.text && !continuationUsed && round < maxRounds - 1) {
           continuationUsed = true;
           agentMessages.push({
@@ -695,11 +716,32 @@ export async function runLegalAgentTurn(
       const workbenchCallsSoFar = executedToolRecords.filter(
         (r) => r.name === 'update_matter_workbench'
       ).length;
-      if (allDuplicates || workbenchCallsSoFar >= 2) {
+      const searchToolCounts = new Map<string, number>();
+      for (const r of executedToolRecords) {
+        if (
+          r.name === 'search_legal_kb' ||
+          r.name === 'search_federal_rules' ||
+          r.name === 'search_templates_and_clauses' ||
+          r.name === 'lookup_legal_glossary'
+        ) {
+          searchToolCounts.set(r.name, (searchToolCounts.get(r.name) ?? 0) + 1);
+        }
+      }
+      const searchThrashing = Array.from(searchToolCounts.values()).some((c) => c >= 3);
+      const draftRequestedNotSaved =
+        /\b(?:save_work_product_draft|save\s+(?:the\s+|this\s+|a\s+|your\s+)?[\w\s-]{0,30}(?:draft|memo|brief|contract|nda|msa|letter|report|outline))\b/i.test(
+          options.userText
+        ) && createdArtifactIds.length === 0;
+      const overToolBudget =
+        !draftRequestedNotSaved &&
+        executedToolRecords.length >= 5 &&
+        !turnResult.toolCalls.some((tc) => tc.name === 'search_project_documents');
+
+      if (allDuplicates || workbenchCallsSoFar >= 2 || (searchThrashing && !draftRequestedNotSaved) || overToolBudget) {
         forceSynthesis = true;
         agentMessages.push({
           role: 'user',
-          content: 'Please provide your clear, structured legal response now without calling additional tools.'
+          content: 'You have sufficient grounded authorities above. Provide your complete, structured legal analysis now without calling additional tools.'
         });
       }
     }
@@ -707,6 +749,21 @@ export async function runLegalAgentTurn(
     const finalText =
       finalAssistantText ||
       'I gathered the legal authorities and project context above. Could you clarify the governing state or specific outcome you are looking for?';
+
+    // Auto-sync Risk & Urgency Tier from final answer into Matter Workbench when model omitted update_matter_workbench
+    const didUpdateWorkbench = executedToolRecords.some((r) => r.name === 'update_matter_workbench');
+    if (!didUpdateWorkbench && finalText) {
+      const tierMatch = finalText.match(/Risk\s*(?:&|and)\s*Urgency:\s*Tier\s*([1-5])\b(?:\s*[—–-]\s*([^\n*]+))?/i);
+      if (tierMatch) {
+        const parsedTier = Number(tierMatch[1]) as 1 | 2 | 3 | 4 | 5;
+        const summaryHint = tierMatch[2]?.trim().replace(/\*+$/, '').slice(0, 140);
+        options.onWorkbenchPatch?.({
+          workflowPhase: 'verify',
+          riskTier: parsedTier,
+          ...(summaryHint ? { riskSummary: summaryHint } : {})
+        });
+      }
+    }
 
     const citationAudit = auditLegalCitations(finalText, {
       kbText: kbGroundingParts.join('\n'),

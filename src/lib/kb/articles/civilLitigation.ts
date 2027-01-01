@@ -356,5 +356,121 @@ export const CIVIL_LITIGATION_PLAYBOOKS: LegalPlaybook[] = [
     relatedRuleIds: ['frcp-65', 'usc-28-1746', 'usc-18-1836'],
     references: ['Fed. R. Civ. P. 65', 'Winter v. NRDC, 555 U.S. 7 (2008)'],
     relatedIds: ['non-compete-trade-secrets', 'pleadings-rule12b6']
+  },
+  {
+    id: 'bankruptcy-automatic-stay',
+    title: 'Bankruptcy Automatic Stay (11 U.S.C. § 362) & Creditor Deadlines',
+    category: 'civil_litigation',
+    riskRange: 'Tier 1–2 (Immediate Federal Stay & Sanctions)',
+    defaultMaxTier: 1,
+    jurisdictionScope: 'U.S. Federal Bankruptcy Code (Title 11 U.S.C.) — Nationwide',
+    aliases: ['automatic stay', 'bankruptcy', '11 USC 362', 'Chapter 7', 'Chapter 11', 'Chapter 13', 'stay violation', 'proof of claim'],
+    summary:
+      'Governs the immediate, self-executing federal injunction under 11 U.S.C. § 362(a) halting virtually all lawsuits, foreclosures, garnishments, evictions, and collection calls the instant a bankruptcy petition is filed.',
+    elementsOrTest: [
+      'Automatic & Immediate (§ 362(a)): Takes effect at the exact minute a Chapter 7, 11, or 13 petition is filed — even before creditors receive formal mailed notice.',
+      'Actions Stayed: Commencement or continuation of civil lawsuits, enforcement of prepetition judgments, wage garnishments, repossessions, foreclosures, and collection letters/calls.',
+      'Statutory Exceptions (§ 362(b)): Criminal prosecutions, domestic support obligations (child support/alimony), police/regulatory enforcement actions, and certain tax audits.',
+      'Willful Violation Sanctions (§ 362(k)): Individual debtors injured by a willful stay violation SHALL recover actual damages, attorney’s fees, and in appropriate cases punitive damages.'
+    ],
+    keyAuthorities: [
+      '11 U.S.C. § 362(a), (b), (d), (k)',
+      '11 U.S.C. § 501–502 (Proof of Claim)',
+      'City of Chicago v. Fulton, 592 U.S. 154 (2021)'
+    ],
+    affirmativeDefenses: [
+      'Motion for Relief from Stay under 11 U.S.C. § 362(d) for "cause" (including lack of adequate protection) or lack of debtor equity in property unnecessary for reorganization',
+      'Non-dischargeability adversary proceeding under 11 U.S.C. § 523(a) (fraud, willful/malicious injury, fiduciary defalcation — strict 60-day Rule 4007(c) bar date!)'
+    ],
+    criticalDeadlinesAndTraps: [
+      'NEVER continue litigating, sending demand letters, or executing a judgment after learning of a bankruptcy filing without first obtaining bankruptcy-court relief from stay — actions taken in violation of § 362 are generally VOID or voidable and risk sanctions!',
+      'Creditor Proof of Claim bar dates (typically 70 days in Ch. 7/13) and § 523(c) nondischargeability deadlines (60 days after first § 341 meeting of creditors) are strictly enforced.'
+    ],
+    intakeQuestions: [
+      'When was the bankruptcy petition filed, under which Chapter (7, 11, or 13), and what is the bankruptcy case number?',
+      'Are you a creditor needing to pause collection and file a Proof of Claim, or a debtor facing a stay violation?'
+    ],
+    discoveryChecklist: [
+      'PACER bankruptcy petition filing timestamp and Notice of § 341 Meeting of Creditors',
+      'Exact Proof of Claim bar date and any post-petition collection communications'
+    ],
+    draftingAndArgumentGuidance: [
+      'Immediately file a Suggestion of Bankruptcy in any pending civil litigation to halt docket activity cleanly.',
+      'Evaluate whether non-debtor co-defendants or guarantors remain outside the automatic stay (except Ch. 13 co-debtor stay under § 1301).'
+    ],
+    counterarguments: [
+      { label: 'Repeat-Filer Stay Limits (§ 362(c)(3)–(4))', distinction: 'If a debtor had 1 prior bankruptcy dismissed within 1 year, the stay terminates after 30 days unless extended; with 2+ dismissed cases within 1 year, NO automatic stay goes into effect absent court order.', critical: true }
+    ],
+    escalationCriteria: {
+      criticalImmediate: ['Active foreclosure, repossession, garnishment, or lawsuit continuing AFTER a bankruptcy petition was filed'],
+      highCounselUrgent: ['Creditor Proof of Claim or 60-day § 523(c) fraud nondischargeability deadline approaching'],
+      moderateActiveMatter: ['Evaluating Chapter 7/11/13 impact on pending commercial dispute'],
+      planningDrafting: ['Drafting Suggestion of Bankruptcy or claim accounting'],
+      informationalReference: ['Educational overview of 11 U.S.C. § 362']
+    },
+    practiceNotes: ['Consult a licensed bankruptcy practitioner promptly — bankruptcy deadlines follow the Federal Rules of Bankruptcy Procedure (FRBP), not standard FRCP windows.'],
+    calculators: ['frcp_deadline_calculator'],
+    templateIds: ['tpl-litigation-hold'],
+    relatedRuleIds: ['usc-11-362-stay', 'frcp-62'],
+    references: ['11 U.S.C. § 362', 'Fed. R. Bankr. P. 3002, 4007'],
+    relatedIds: ['debt-collection-fdcpa', 'security-deposits-eviction', 'settlement-demand-strategy']
+  },
+  {
+    id: 'appellate-preservation-frap',
+    title: 'Federal Appeals, FRAP 4 Deadlines & Error Preservation',
+    category: 'civil_litigation',
+    riskRange: 'Tier 1–2 (Strict Jurisdictional Cutoffs)',
+    defaultMaxTier: 1,
+    jurisdictionScope: 'U.S. Federal Courts of Appeals (FRAP) + State Analogues',
+    aliases: ['appeal', 'notice of appeal', 'FRAP 4', '30 days appeal', 'JMOL', 'FRCP 50', 'standard of review', 'stay pending appeal'],
+    summary:
+      'Covers mandatory jurisdictional Notice of Appeal deadlines under FRAP 4(a), trial error preservation traps (FRCP 50(a)/(b) JMOL & Rule 51 jury instructions), standards of appellate review, and FRCP 62 judgment stays.',
+    elementsOrTest: [
+      'FRAP 4(a)(1)(A) Civil Deadline: 30 days after entry of final judgment (60 days if the U.S. or a federal officer/agency is a party) — mandatory and JURISDICTIONAL (Bowles v. Russell, 551 U.S. 205 (2007)).',
+      'FRAP 4(a)(4) Tolling Motions: Timely post-judgment motions under FRCP 50(b), 52(b), 59, or Rule 60 (within 28 days!) toll the 30-day appeal clock until the order disposing of the last motion.',
+      'Trial Preservation Mandate: Issues not raised below are forfeited; sufficiency-of-evidence challenges to a jury verdict REQUIRE both a pre-verdict FRCP 50(a) motion AND a renewed post-verdict FRCP 50(b) motion (Unitherm Food Sys. v. Swift-Eckrich).',
+      'Standards of Review: Legal questions (12(b)(6), MSJ, statutory interpretation) = De Novo; evidentiary/discovery/sanctions = Abuse of Discretion; bench-trial fact findings = Clearly Erroneous (FRCP 52(a)(6)).'
+    ],
+    keyAuthorities: [
+      'Fed. R. App. P. 4, 26, 28',
+      'Fed. R. Civ. P. 50, 59, 62',
+      '28 U.S.C. §§ 1291, 1292',
+      'Bowles v. Russell, 551 U.S. 205 (2007)'
+    ],
+    affirmativeDefenses: [
+      'FRAP 4(a)(5) motion for extension upon excusable neglect or good cause (must be filed within 30 days AFTER original deadline expires)',
+      'Interlocutory appeals as of right for injunctions (28 U.S.C. § 1292(a)(1)) or certified controlling questions (§ 1292(b))'
+    ],
+    criticalDeadlinesAndTraps: [
+      'FRCP 50(b) / 59(e) 28-day post-trial motion deadlines CANNOT be extended by the district court (FRCP 6(b)(2))!',
+      'Filing a Notice of Appeal does NOT automatically stay judgment enforcement beyond 30 days — obtain a supersedeas bond/stay under FRCP 62(b).'
+    ],
+    intakeQuestions: [
+      'On what exact date was the separate Final Judgment (FRCP 58) entered on the docket?',
+      'Is the federal government a party (60 days vs. 30 days), and were timely post-trial motions filed?'
+    ],
+    discoveryChecklist: [
+      'Final judgment entry date & docket sheet, trial transcript objections, FRCP 50(a)/(b) motions, and FRCP 51 jury-instruction objections'
+    ],
+    draftingAndArgumentGuidance: [
+      'Lead every appellate issue with its Standard of Review (FRAP 28(a)(8)(B)) and cite exact record-preservation pages.',
+      'Calculate the exact Notice of Appeal deadline via run_legal_calculator (frcp_deadline_calculator).'
+    ],
+    counterarguments: [
+      { label: 'Harmless Error Rule (FRCP 61 / 28 U.S.C. § 2111)', distinction: 'Even a clear trial-court mistake will not yield reversal unless the appellant proves the error affected substantial rights (prejudice).', critical: true }
+    ],
+    escalationCriteria: {
+      criticalImmediate: ['Final judgment entered and <= 14 days remain on the 30-day FRAP 4(a) jurisdictional Notice of Appeal clock (or 14-day criminal FRAP 4(b) window)'],
+      highCounselUrgent: ['Final judgment or appealable injunction order just entered — engage appellate counsel immediately'],
+      moderateActiveMatter: ['Evaluating preservation and post-trial motions before final judgment'],
+      planningDrafting: ['Structuring appellate issue list and standard-of-review outline'],
+      informationalReference: ['Educational overview of federal appellate procedure']
+    },
+    practiceNotes: ['Criminal appeals carry an even shorter 14-day deadline under FRAP 4(b)(1)(A)!'],
+    calculators: ['frcp_deadline_calculator'],
+    templateIds: ['tpl-motion-brief', 'tpl-research-memo'],
+    relatedRuleIds: ['frap-4', 'frap-26', 'frap-28', 'frcp-50', 'frcp-59', 'frcp-62'],
+    references: ['Fed. R. App. P. 4, 28', 'Bowles v. Russell, 551 U.S. 205 (2007)'],
+    relatedIds: ['summary-judgment-frcp56', 'pleadings-rule12b6', 'tro-preliminary-injunction']
   }
 ];

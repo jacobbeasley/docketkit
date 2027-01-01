@@ -198,5 +198,59 @@ export const EVIDENCE_PROCEDURE_PLAYBOOKS: LegalPlaybook[] = [
     relatedRuleIds: ['fre-502', 'frcp-26'],
     references: ['Upjohn (1981)', 'Hickman v. Taylor (1947)', 'Fed. R. Evid. 502'],
     relatedIds: ['discovery-scope-proportionality', 'ediscovery-spoliation-37e']
+  },
+  {
+    id: 'commercial-subpoena-third-party',
+    title: 'Third-Party Civil Subpoena Response & Objections (FRCP 45)',
+    category: 'evidence_procedure',
+    riskRange: 'Tier 2 (Strict 14-Day Written Objection Cutoff)',
+    defaultMaxTier: 2,
+    jurisdictionScope: 'U.S. Federal (FRCP 45) + State Subpoena Rules (UIDDA)',
+    aliases: ['Rule 45', 'FRCP 45', 'third party subpoena', 'subpoena duces tecum', '14 day objection', 'motion to quash', 'nonparty subpoena', '100 mile rule'],
+    summary:
+      'Guides nonparties served with civil subpoenas for documents or testimony (FRCP 45): strict 14-day written objection window, mandatory protection against undue burden/expense, 100-mile geographic limit, and motions to quash.',
+    elementsOrTest: [
+      'Strict 14-Day Written Objection Cutoff (FRCP 45(d)(2)(B)): Objections to a document subpoena MUST be served BEFORE the earlier of the compliance date or 14 days after service — serving timely written objections pauses production until the issuer obtains a court order!',
+      'Heightened Nonparty Protection (FRCP 45(d)(1) & (d)(2)(B)(ii)): Issuing party must take reasonable steps to avoid imposing undue burden or expense on a nonparty; courts MUST protect nonparties from significant compliance expense (cost shifting).',
+      '100-Mile Geographic Limit (FRCP 45(c)): Compliance (deposition or document production) generally cannot be commanded more than 100 miles from where the nonparty resides, is employed, or regularly transacts business in person.',
+      'Mandatory Grounds to Quash/Modify (FRCP 45(d)(3)(A)): Fails to allow reasonable time to comply, violates 100-mile limit, requires disclosure of privileged/protected matter, or subjects nonparty to undue burden.'
+    ],
+    keyAuthorities: ['Fed. R. Civ. P. 45', 'Fed. R. Civ. P. 26(b)(1)', 'Uniform Interstate Depositions and Discovery Act (UIDDA)'],
+    affirmativeDefenses: [
+      'Requesting party can obtain the same documents more conveniently from a party to the lawsuit (FRCP 26(b)(2)(C))',
+      'Trade secrets / confidential commercial information protection requiring protective order or AEO designation (FRCP 45(d)(3)(B)(i))',
+      'Defective service or failure to tender witness/mileage fees for attendance subpoenas (FRCP 45(b)(1))'
+    ],
+    criticalDeadlinesAndTraps: [
+      'Missing the 14-day Rule 45(d)(2)(B) written objection deadline generally WAIVES objections (other than privilege/undue burden in rare cases)!',
+      'Motions to quash or enforce are heard in the court for the DISTRICT WHERE COMPLIANCE IS REQUIRED (FRCP 45(d)(3)), not necessarily the issuing court!'
+    ],
+    intakeQuestions: [
+      'On what exact date was the subpoena served, what is the stated compliance date, and which district is listed as the place of compliance?',
+      'Does any NDA or customer agreement require prior notice to a third party before producing confidential records?'
+    ],
+    discoveryChecklist: [
+      'Subpoena face sheet, proof of service date, any governing NDA compelled-disclosure notice clauses, and estimated ESI vendor/review cost'
+    ],
+    draftingAndArgumentGuidance: [
+      'Calculate the exact 14-day objection cutoff via run_legal_calculator (frcp_deadline_calculator) and draft objections using tpl-subpoena-objection.',
+      'Immediately notify any party whose confidential information is implicated per NDA compelled-disclosure terms.'
+    ],
+    counterarguments: [
+      { label: 'Contempt Sanctions (FRCP 45(g))', distinction: 'Simply ignoring a valid federal subpoena without serving timely objections or moving to quash risks civil contempt sanctions.', critical: true }
+    ],
+    escalationCriteria: {
+      criticalImmediate: ['Compliance date or 14-day Rule 45(d)(2)(B) objection deadline within <= 5 days'],
+      highCounselUrgent: ['Served with civil subpoena seeking sensitive records, source code, or executive testimony'],
+      moderateActiveMatter: ['Negotiating narrowed scope, AEO protective order, and cost reimbursement with issuing counsel'],
+      planningDrafting: ['Drafting Rule 45 written objections'],
+      informationalReference: ['Educational overview of FRCP 45 nonparty subpoenas']
+    },
+    practiceNotes: ['Preservation still applies once served — suspend auto-deletion on responsive records while negotiating scope.'],
+    calculators: ['frcp_deadline_calculator', 'discovery_proportionality_scorer'],
+    templateIds: ['tpl-subpoena-objection', 'tpl-litigation-hold', 'tpl-privilege-log'],
+    relatedRuleIds: ['frcp-45', 'frcp-26', 'frcp-6', 'fre-502'],
+    references: ['Fed. R. Civ. P. 45 (2013 Amendments Advisory Notes)'],
+    relatedIds: ['discovery-scope-proportionality', 'subpoena-investigation-response', 'privilege-work-product-fre502']
   }
 ];
