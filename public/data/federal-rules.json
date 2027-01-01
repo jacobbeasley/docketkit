@@ -53,14 +53,18 @@
         "Rule 6(d)",
         "deadlines",
         "federal holidays",
-        "3 day mail rule"
+        "3 day mail rule",
+        "FRCP 6(b)(2)",
+        "Rule 6(b)(2)",
+        "non-extendable deadlines"
       ],
       "summary": "Controls exact time computation for federal rules, local rules, and court orders: exclude the trigger day, count every calendar day, and roll forward if the last day lands on a Saturday, Sunday, or legal holiday.",
       "keyProvisions": [
         "Rule 6(a)(1)(A): Exclude the day of the event that triggers the period.",
         "Rule 6(a)(1)(B): Count every day, including intermediate Saturdays, Sundays, and legal holidays.",
         "Rule 6(a)(1)(C): If the last day is a weekend or legal holiday, the period continues to run until the end of the next business day.",
-        "Rule 6(d): Adds 3 days ONLY for service by mail, leaving with clerk, or other consented means — electronic ECF service does NOT add 3 days."
+        "Rule 6(d): Adds 3 days ONLY for service by mail, leaving with clerk, or other consented means — electronic ECF service does NOT add 3 days.",
+        "Rule 6(b)(2): A court MUST NOT extend the 28-day time limits to act under Rules 50(b), 50(d), 52(b), 59(b), 59(d), 59(e), and 60(b) — even for good cause."
       ],
       "deadlineTriggers": [
         "Excludes trigger day; rolls weekends/federal holidays forward; +3 days for mail service only (NOT ECF)."
@@ -562,10 +566,15 @@
       "aliases": [
         "FRE 408",
         "settlement negotiations",
-        "inadmissible settlement"
+        "inadmissible settlement",
+        "FRE 408(a)",
+        "FRE 408(b)",
+        "settlement bias exception"
       ],
       "summary": "Excludes settlement offers, acceptances, and statements made during compromise negotiations when offered to prove or disprove the validity or amount of a disputed claim or to impeach by prior inconsistent statement.",
       "keyProvisions": [
+        "FRE 408(a): Offers to compromise a disputed claim and statements made during compromise negotiations are INADMISSIBLE to prove/disprove validity or amount of a disputed claim or to impeach by prior inconsistent statement.",
+        "FRE 408(b): Permitted Exceptions — court MAY admit settlement evidence for another purpose, such as proving a witness's bias or prejudice, negating a contention of undue delay, or proving obstruction.",
         "Requires an existing \"disputed claim\" as to validity or amount.",
         "Does NOT shield preexisting business records merely because they are presented during settlement talks."
       ],

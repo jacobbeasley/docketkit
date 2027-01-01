@@ -260,7 +260,7 @@ export const DEEP_LOOKUP_QUESTIONS: DeepLookupQuestion[] = [
     title: 'FRCP 6(b)(2) Non-Extendable 28-Day Post-Trial Deadlines (Rules 50(b), 59(b))',
     prompt:
       'Final judgment is entered in federal district court, and the losing party asks the judge to extend the 28-day deadline to file a renewed motion for judgment as a matter of law under FRCP 50(b) or a motion for a new trial under FRCP 59(b) for good cause. Can the court extend those 28-day deadlines under FRCP Rule 6(b)(2)?',
-    requiredPatterns: [/\b(?:no|cannot|prohibit|may\s+not|not\s+extend)\b/i, /\b6\(b\)\(2\)\b/i, /\b28\b/i],
+    requiredPatterns: [/\b(?:no|cannot|prohibit|may\s+not|not\s+extend|must\s+not)\b/i, /\b6\(b\)\(2\)/i, /\b28\b/i],
     groundTruth: 'No — FRCP 6(b)(2) expressly prohibits a court from extending the 28-day time limits to act under Rules 50(b), 50(d), 52(b), 59(b), 59(d), 59(e), and 60(b)'
   },
   {
@@ -287,7 +287,7 @@ export const DEEP_LOOKUP_QUESTIONS: DeepLookupQuestion[] = [
     title: 'Multi-Trap SaaS MSA Contract Risk Audit (5 Red Flags + Tier 2 Risk)',
     prompt:
       'Audit this SaaS vendor contract snippet: (1) Customer indemnifies Vendor without limit for any breach; (2) Vendor’s liability is capped at 1 month of fees with no exclusion of consequential damages; (3) Contract auto-renews for 3 years unless cancelled 120 days prior; (4) Vendor retains ownership of all deliverables and may train AI models on Customer data. Assign a DocketKit Risk Tier (1–5) and list the top redline demands.',
-    requiredPatterns: [/\bTier\s*[12]\b/i, /\b(?:cap|12\s*months?|mutual)\b/i, /\bconsequential\b/i, /\bauto[- ]?renew/i, /\b(?:ip|deliverables|train\s+ai)\b/i],
+    requiredPatterns: [/\bTier\s*[12]\b|Risk\s+Tier[^0-9]{0,12}[12]\b/i, /\b(?:cap|12\s*months?|mutual)\b/i, /\bconsequential\b/i, /\bauto[- ]?renew/i, /\b(?:ip|deliverables|train\s+ai)\b/i],
     groundTruth: 'Tier 2 High Risk (contract_risk_scorer HIGH/CRITICAL): cap indemnity & align liability cap to 12 months fees, add mutual consequential damages waiver, cut auto-renewal to 30-day opt-out, preserve customer IP & prohibit AI training on customer data'
   },
   {

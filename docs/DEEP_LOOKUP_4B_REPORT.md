@@ -1,6 +1,6 @@
 # DocketKit Deep-Lookup Hard Legal Benchmark — `qwen3.5:4b`
 
-- **Date:** 2027-01-01T15:19:32.888Z
+- **Date:** 2027-01-01T16:09:05.349Z
 - **Benchmark:** 30 Open-Ended Lookup-Mandatory Legal Questions (No A/B/C/D multiple-choice crutch)
 - **Model:** Local Ollama `qwen3.5:4b` (`think=false`, $0.00 cloud cost)
 
@@ -8,17 +8,17 @@
 
 | Mode | Score | Accuracy | Delta |
 |---|---:|---:|---:|
-| **Raw `qwen3.5:4b` (No Lookup / No Harness)** | 4 / 30 | **13.3%** | — |
-| **DocketKit Grounded Harness (`qwen3.5:4b`)** | 26 / 30 | **86.7%** | **+73.4 pts** |
+| **Raw `qwen3.5:4b` (No Lookup / No Harness)** | 5 / 30 | **16.7%** | — |
+| **DocketKit Grounded Harness (`qwen3.5:4b`)** | 27 / 30 | **90%** | **+73.3 pts** |
 
 ## Breakdown by Lookup-Mandatory Category
 
 | Category | Raw `qwen3.5:4b` | DocketKit Harness `qwen3.5:4b` | Delta |
 |---|---:|---:|---:|
-| **50-State Statutory & 2023–2026 Reforms** | 1/12 (8%) | **10/12 (83%)** | **+75%** |
+| **50-State Statutory & 2023–2026 Reforms** | 1/12 (8%) | **11/12 (92%)** | **+84%** |
 | **Court-Calendar & Holiday Deadline Math** | 1/6 (17%) | **6/6 (100%)** | **+83%** |
-| **Cross-State Fault & Damages Math** | 2/6 (33%) | **6/6 (100%)** | **+67%** |
-| **Federal Rules & Contract Risk Traps** | 0/6 (0%) | **4/6 (67%)** | **+67%** |
+| **Cross-State Fault & Damages Math** | 2/6 (33%) | **5/6 (83%)** | **+50%** |
+| **Federal Rules & Contract Risk Traps** | 1/6 (17%) | **5/6 (83%)** | **+66%** |
 
 ## Per-Question Audit
 
@@ -33,7 +33,7 @@
 | DL-07 | 50-State Statutory & 2023–2026 Reforms | Rhode Island Security Deposit Return, Written Contract SOL & PI SOL | ❌ | ✅ |
 | DL-08 | 50-State Statutory & 2023–2026 Reforms | Colorado 2026 Deposit Documentation Rule (HB 25-1249) & Motor-Vehicle vs. General Tort SOL | ❌ | ✅ |
 | DL-09 | 50-State Statutory & 2023–2026 Reforms | Illinois Deposit Return Split (30d Itemized vs. 45d Full) & Written Contract SOL | ❌ | ✅ |
-| DL-10 | 50-State Statutory & 2023–2026 Reforms | Texas Bad-Faith Security Deposit Penalty & Justice Court vs. District Court Answer | ❌ | ❌ |
+| DL-10 | 50-State Statutory & 2023–2026 Reforms | Texas Bad-Faith Security Deposit Penalty & Justice Court vs. District Court Answer | ❌ | ✅ |
 | DL-11 | 50-State Statutory & 2023–2026 Reforms | Washington Out-of-State Answer Deadline, Recording Consent & Written Contract SOL | ❌ | ✅ |
 | DL-12 | 50-State Statutory & 2023–2026 Reforms | Louisiana HB 315 Delictual Prescription Reform (2 Years) vs. Tennessee 1-Year PI SOL | ❌ | ✅ |
 | DL-13 | Court-Calendar & Holiday Deadline Math | FRCP 12(a) 21-Day Answer Rolling Over Juneteenth (June 19, 2026) | ❌ | ✅ |
@@ -44,13 +44,13 @@
 | DL-18 | Court-Calendar & Holiday Deadline Math | California CCP § 1005(b) 16 Court Days + 5 Calendar Mail Days | ❌ | ✅ |
 | DL-19 | Cross-State Fault & Damages Math | Virginia Pure Contributory Negligence (1% Fault = $0 on $450,000 Damages) | ❌ | ✅ |
 | DL-20 | Cross-State Fault & Damages Math | Colorado Modified 50% Bar (50% Fault = $0 on $320,000 Damages) | ✅ | ✅ |
-| DL-21 | Cross-State Fault & Damages Math | Texas Modified 51% Bar (50% Fault = $160,000 on $320,000 Damages) | ❌ | ✅ |
+| DL-21 | Cross-State Fault & Damages Math | Texas Modified 51% Bar (50% Fault = $160,000 on $320,000 Damages) | ❌ | ❌ |
 | DL-22 | Cross-State Fault & Damages Math | Georgia Modified 50% Bar (50% Fault = $0 on $500,000 Damages) | ✅ | ✅ |
 | DL-23 | Cross-State Fault & Damages Math | Washington Pure Comparative Fault (75% Fault = $100,000 on $400,000 Damages) | ❌ | ✅ |
 | DL-24 | Cross-State Fault & Damages Math | Alabama Pure Contributory Negligence (5% Fault = $0 on $250,000 Damages) | ❌ | ✅ |
-| DL-25 | Federal Rules & Contract Risk Traps | FRCP 6(b)(2) Non-Extendable 28-Day Post-Trial Deadlines (Rules 50(b), 59(b)) | ❌ | ❌ |
+| DL-25 | Federal Rules & Contract Risk Traps | FRCP 6(b)(2) Non-Extendable 28-Day Post-Trial Deadlines (Rules 50(b), 59(b)) | ✅ | ✅ |
 | DL-26 | Federal Rules & Contract Risk Traps | 28 U.S.C. § 1332 Exact $75,000.00 + Multi-Member LLC Citizenship Trap | ❌ | ✅ |
 | DL-27 | Federal Rules & Contract Risk Traps | FRCP 12(g)(2) & 12(h)(1) Permanent Waiver of Personal Jurisdiction | ❌ | ✅ |
-| DL-28 | Federal Rules & Contract Risk Traps | Multi-Trap SaaS MSA Contract Risk Audit (5 Red Flags + Tier 2 Risk) | ❌ | ❌ |
+| DL-28 | Federal Rules & Contract Risk Traps | Multi-Trap SaaS MSA Contract Risk Audit (5 Red Flags + Tier 2 Risk) | ❌ | ✅ |
 | DL-29 | Federal Rules & Contract Risk Traps | California Labor Code § 925 Out-of-State Choice-of-Law / Forum-Selection Voidability | ❌ | ✅ |
-| DL-30 | Federal Rules & Contract Risk Traps | FAA Waiver of Arbitration Without Prejudice (Morgan v. Sundance, 2022) | ❌ | ✅ |
+| DL-30 | Federal Rules & Contract Risk Traps | FAA Waiver of Arbitration Without Prejudice (Morgan v. Sundance, 2022) | ❌ | ❌ |

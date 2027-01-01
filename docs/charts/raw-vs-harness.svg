@@ -42,16 +42,16 @@
     <text x="58" y="329">0%</text>
   </g>
 
-  <!-- Group 1: Deep-Lookup 30Q (4B): Raw 13.3% (h=30.6, y=294.4) vs Harness 86.7% (h=199.4, y=125.6) -->
+  <!-- Group 1: Deep-Lookup 30Q (4B): Raw 16.7% (h=38.4, y=286.6) vs Harness 90.0% (h=207.0, y=118.0) -->
   <g>
-    <rect x="104" y="294.4" width="46" height="30.6" rx="5" fill="url(#rawGrad)"/>
-    <text x="127" y="287" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="700" text-anchor="middle">13.3%</text>
+    <rect x="104" y="286.6" width="46" height="38.4" rx="5" fill="url(#rawGrad)"/>
+    <text x="127" y="279" fill="#cbd5e1" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="700" text-anchor="middle">16.7%</text>
 
-    <rect x="158" y="125.6" width="46" height="199.4" rx="5" fill="url(#harnessGrad)"/>
-    <text x="181" y="118" fill="#38bdf8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">86.7%</text>
+    <rect x="158" y="118.0" width="46" height="207.0" rx="5" fill="url(#harnessGrad)"/>
+    <text x="181" y="110" fill="#38bdf8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">90.0%</text>
 
     <rect x="121" y="376" width="66" height="20" rx="10" fill="#064e3b"/>
-    <text x="154" y="390" fill="#34d399" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="700" text-anchor="middle">+73.4 pts</text>
+    <text x="154" y="390" fill="#34d399" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="700" text-anchor="middle">+73.3 pts</text>
 
     <text x="154" y="347" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">Deep-Lookup (4B)</text>
     <text x="154" y="364" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" text-anchor="middle">30 Hard Open-Ended</text>

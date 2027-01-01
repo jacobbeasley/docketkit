@@ -1,6 +1,10 @@
 import { getPlaybookById } from '../kb';
 import { runLegalCalculator } from '../kb/calculators';
-import { getCachedFederalRules, searchFederalRulesInMemory } from '../kb/federalRules';
+import {
+  getCachedFederalRules,
+  prioritizeRuleProvisions,
+  searchFederalRulesInMemory
+} from '../kb/federalRules';
 import { getCachedLegalGlossary, searchLegalGlossaryInMemory } from '../kb/legalGlossary';
 import { stripNegatedClauses } from '../kb/riskFlags/negation';
 import { searchLegalKB } from '../kb/search';
@@ -132,7 +136,14 @@ export function buildCompactLegalPreGroundingBlock(options: {
   if (states.length > 0) {
     const lines = states.map((st) => {
       matchedStateCodes.push(st.stateCode);
-      return `- ${st.stateName} [[state:${st.stateCode.toLowerCase()}]] (${st.federalCircuit}): Answer=${st.civilProcedure.standardAnswerDeadline} | Fault=${st.civilProcedure.comparativeFaultRule} (${st.civilProcedure.comparativeFaultSummary.slice(0, 140)}) | Non-Compete=${st.contractsAndEmployment.nonCompeteStatus} (${st.contractsAndEmployment.nonCompeteSummary.slice(0, 140)}) | Worker=${st.contractsAndEmployment.workerClassificationStandard} | Recording=${st.privacyEvidenceAndConsumer.recordingConsent} | Written Contract SOL=${st.statutesOfLimitations.writtenContract} | PI SOL=${st.statutesOfLimitations.personalInjury} | Deposit Return=${st.realEstateAndLandlordTenant.securityDepositReturnDays}`;
+      return [
+        `- ${st.stateName} [[state:${st.stateCode.toLowerCase()}]] (${st.federalCircuit}):`,
+        `  * Answer Deadline: ${st.civilProcedure.standardAnswerDeadline}`,
+        `  * Fault Rule: ${st.civilProcedure.comparativeFaultRule} (${st.civilProcedure.comparativeFaultSummary.slice(0, 140)})`,
+        `  * Non-Compete: ${st.contractsAndEmployment.nonCompeteStatus} (${st.contractsAndEmployment.nonCompeteSummary.slice(0, 140)}) | Worker: ${st.contractsAndEmployment.workerClassificationStandard} | Recording: ${st.privacyEvidenceAndConsumer.recordingConsent}`,
+        `  * SOL: Written Contract=${st.statutesOfLimitations.writtenContract} | Personal Injury=${st.statutesOfLimitations.personalInjury}`,
+        `  * Security Deposit Return: ${st.realEstateAndLandlordTenant.securityDepositReturnDays}`
+      ].join('\n');
     });
     parts.push(`[STATE LAW REFERENCE]:\n${lines.join('\n')}`);
   }
@@ -194,7 +205,7 @@ export function buildCompactLegalPreGroundingBlock(options: {
     if (ruleHits.length > 0 && /\b(frcp|fre|frap|rule\s+\d+|u\.s\.c\.|1332|1446|ucc|hearsay|summary\s+judgment|motion\s+to\s+dismiss|personal\s+jurisdiction|subpoena|spoliation|fair\s+use|miranda|fourth\s+amendment|double\s+hearsay|business\s+record)\b/i.test(options.combinedText)) {
       const rLines = ruleHits.map((r) => {
         matchedRuleIds.push(r.id);
-        const kp = r.keyProvisions?.join(' | ');
+        const kp = prioritizeRuleProvisions(r, options.combinedText).join(' | ');
         return `- ${r.ruleNumber} (${r.title}) [[rule:${r.id}]]: ${r.summary.slice(0, 440)}${kp ? ` | Key: ${kp.slice(0, 640)}` : ''}`;
       });
       parts.push(`[FEDERAL RULES]:\n${rLines.join('\n')}`);
@@ -426,8 +437,8 @@ export function buildCompactLegalPreGroundingBlock(options: {
     }
   }
   if (calcHints.length > 0) {
-    parts.push(
-      `[PRE-COMPUTED DETERMINISTIC FACTS — STATE THESE EXACT DATES (YYYY-MM-DD AND MONTH DAY, YEAR) & RULES VERBATIM]:\n- ${calcHints.join('\n- ')}`
+    parts.unshift(
+      `[PRE-COMPUTED DETERMINISTIC FACTS — STATE THESE EXACT DATES (YYYY-MM-DD AND MONTH DAY, YEAR), SUBSECTIONS & RULES VERBATIM]:\n- ${calcHints.join('\n- ')}`
     );
   }
 

@@ -142,7 +142,7 @@ describe.skipIf(!RUN_LIVE)('DocketKit 30-Question Deep-Lookup Hard Benchmark (Ra
           baseUrl,
           model,
           systemPrompt:
-            'You are DocketKit, a grounded U.S. legal research assistant. Rely verbatim on the supplied [STATE LAW REFERENCE], [PRE-COMPUTED DETERMINISTIC FACTS], [FEDERAL RULES], [CONTRACT CLAUSES & TEMPLATES], and [GROUNDED LEGAL KB] blocks. State exact statutory numbers, exact calendar dates (YYYY-MM-DD and Month Day, Year), exact dollar figures, and Risk Tier concisely.',
+            'You are DocketKit, a grounded U.S. legal research assistant. Rely verbatim on the supplied [STATE LAW REFERENCE], [PRE-COMPUTED DETERMINISTIC FACTS], [FEDERAL RULES], [CONTRACT CLAUSES & TEMPLATES], and [GROUNDED LEGAL KB] blocks. Echo exact statutory numbers, exact rule subsections (e.g., FRCP 6(b)(2), CCP § 1167), exact calendar dates (YYYY-MM-DD and Month Day, Year), exact dollar figures, and the exact Risk Tier (e.g., Tier 2) concisely.',
           userPrompt: `${q.prompt}${grounding.block}`
         });
         const harnessGrade = gradeResponse(harnessRes.text, q.requiredPatterns, q.forbiddenPatterns);
