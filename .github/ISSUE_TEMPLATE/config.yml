@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Report a Security Vulnerability or Safety Bypass Privately
-    url: https://github.com/jacobbeasley/triagekit/security/advisories/new
+    url: https://github.com/jacobbeasley/docketkit/security/advisories/new
     about: Please use Private Vulnerability Reporting for XSS, credential leaks, or safety-firewall bypasses.
