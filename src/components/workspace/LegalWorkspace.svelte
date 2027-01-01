@@ -797,22 +797,37 @@
           }}
         />
         <div class="composer-left-col">
-          <select
-            class="mode-select"
-            aria-label="AI Workspace Mode"
-            title="Switch between Agent (multi-step autonomous), Ask (read-only Q&A), and Plan (approval-first)"
-            disabled={sending}
-            value={session.workspaceMode ?? 'agent'}
-            onchange={(e) =>
-              sessionsStore.setWorkspaceMode(
-                session.id,
-                (e.target as HTMLSelectElement).value as 'ask' | 'agent' | 'plan'
-              )}
+          <div
+            class={['mode-select-wrap', sending && 'disabled']}
+            title={(session.workspaceMode ?? 'agent') === 'ask'
+              ? 'Ask Mode: Read-only Q&A & research (click to switch)'
+              : (session.workspaceMode ?? 'agent') === 'plan'
+                ? 'Plan Mode: Drafts execution plan for approval (click to switch)'
+                : 'Agent Mode: Multi-step autonomous execution (click to switch)'}
           >
-            <option value="agent">⚡ Agent</option>
-            <option value="ask">💬 Ask</option>
-            <option value="plan">📋 Plan</option>
-          </select>
+            <span class="mode-icon-face" aria-hidden="true">
+              {(session.workspaceMode ?? 'agent') === 'ask'
+                ? '💬'
+                : (session.workspaceMode ?? 'agent') === 'plan'
+                  ? '📋'
+                  : '⚡'}<span class="mode-caret">▾</span>
+            </span>
+            <select
+              class="mode-select-native"
+              aria-label="AI Workspace Mode"
+              disabled={sending}
+              value={session.workspaceMode ?? 'agent'}
+              onchange={(e) =>
+                sessionsStore.setWorkspaceMode(
+                  session.id,
+                  (e.target as HTMLSelectElement).value as 'ask' | 'agent' | 'plan'
+                )}
+            >
+              <option value="agent">⚡ Agent — Autonomous multi-step</option>
+              <option value="ask">💬 Ask — Read-only Q&amp;A</option>
+              <option value="plan">📋 Plan — Approval before edits</option>
+            </select>
+          </div>
           <button
             type="button"
             class="btn btn-sm attach-btn"
@@ -821,7 +836,7 @@
             disabled={parsingFiles || sending}
             onclick={() => fileInputEl?.click()}
           >
-            📎 <span class="attach-label">{parsingFiles ? 'Parsing…' : 'Attach'}</span>
+            {parsingFiles ? '⏳' : '📎'}
           </button>
         </div>
 
@@ -890,36 +905,67 @@
     flex-direction: column;
     gap: 5px;
     flex-shrink: 0;
+    width: 46px;
   }
 
-  .mode-select {
-    height: 32px;
-    padding: 2px 6px;
+  .mode-select-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 34px;
     border-radius: var(--radius-md);
     border: 1px solid var(--border-subtle);
     background: var(--bg-subtle);
     color: var(--text-primary);
-    font-size: 0.76rem;
-    font-weight: 700;
-    cursor: pointer;
-    width: 86px;
   }
 
-  .mode-select:focus {
-    outline: none;
+  .mode-select-wrap:focus-within {
     border-color: var(--brand);
+    box-shadow: 0 0 0 2px var(--brand-soft);
   }
 
-  .mode-select:disabled {
+  .mode-select-wrap.disabled {
     opacity: 0.55;
+  }
+
+  .mode-icon-face {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 0.92rem;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .mode-caret {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+  }
+
+  .mode-select-native {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  .mode-select-native:disabled {
     cursor: not-allowed;
   }
 
   .composer-left-col .attach-btn {
     flex: 1;
-    min-height: 36px;
+    width: 46px;
+    min-width: 46px;
+    min-height: 35px;
     justify-content: center;
-    padding: 4px 8px;
+    padding: 0;
+    font-size: 0.95rem;
   }
 
   .send-btn {
