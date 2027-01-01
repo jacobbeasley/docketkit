@@ -748,8 +748,10 @@
     display: flex;
     align-items: stretch;
     flex: 1;
-    min-height: calc(100dvh - 54px);
+    min-height: 0;
+    height: 100%;
     width: 100%;
+    overflow: hidden;
   }
 
   .workspace-shell.drag-active {
@@ -758,12 +760,9 @@
   }
 
   .conversations-pane {
-    position: sticky;
-    top: 54px;
-    align-self: flex-start;
     width: 256px;
     flex-shrink: 0;
-    height: calc(100dvh - 54px);
+    height: 100%;
     background: var(--bg-page);
     border-right: 1px solid var(--border-subtle);
     z-index: 15;
@@ -776,13 +775,15 @@
   .workspace-main {
     flex: 1;
     min-width: 0;
+    min-height: 0;
+    height: 100%;
     display: flex;
     flex-direction: column;
+    overflow: hidden;
   }
 
   .workspace-topbar {
-    position: sticky;
-    top: 54px;
+    flex-shrink: 0;
     z-index: 20;
     display: flex;
     flex-wrap: nowrap;
@@ -853,7 +854,8 @@
     grid-template-columns: minmax(0, 1fr) 336px;
     gap: 0;
     flex: 1;
-    min-height: calc(100dvh - 104px);
+    min-height: 0;
+    overflow: hidden;
   }
 
   .pane {
@@ -867,18 +869,18 @@
   .chat-stream-pane {
     background: var(--bg-surface);
     padding: 0;
-    height: calc(100dvh - 104px);
-    position: sticky;
-    top: 104px;
+    height: 100%;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
   }
 
   .workbench-pane {
     background: var(--bg-page);
     border-left: 1px solid var(--border-subtle);
     overflow-y: auto;
-    height: calc(100dvh - 104px);
-    position: sticky;
-    top: 104px;
+    height: 100%;
+    min-height: 0;
   }
 
   .pane-head {

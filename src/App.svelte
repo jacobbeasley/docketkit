@@ -44,7 +44,7 @@
   {appState.statusAnnouncement}
 </div>
 
-<div class="app-frame">
+<div class={['app-frame', appState.activeTab === 'workspace' && 'workspace-viewport']}>
   <Header />
 
   <main
@@ -60,22 +60,6 @@
       <LibraryWorkspace />
     {/if}
   </main>
-
-  <footer class="app-footer no-print">
-    <span>
-      <strong>DocketKit</strong> · 100% client-side BYOK legal research, discovery &amp; drafting toolkit —
-      <strong>NOT legal advice</strong> or an attorney–client relationship. Independently verify all citations &amp; deadlines.
-    </span>
-    <span class="footer-links">
-      <button type="button" class="foot-btn" onclick={() => (appState.consentModalOpen = true)}>
-        Legal Notice &amp; Terms
-      </button>
-      <span aria-hidden="true">·</span>
-      <span>50-State + Federal Public-Domain Reference</span>
-      <span aria-hidden="true">·</span>
-      <span>Apache-2.0 License</span>
-    </span>
-  </footer>
 </div>
 
 {#if needsBlockingConsent}
@@ -102,6 +86,11 @@
     flex-direction: column;
   }
 
+  .app-frame.workspace-viewport {
+    height: 100dvh;
+    overflow: hidden;
+  }
+
   .app-main {
     flex: 1;
     width: 100%;
@@ -116,36 +105,7 @@
     padding: 0;
     display: flex;
     flex-direction: column;
-  }
-
-  .app-footer {
-    border-top: 1px solid var(--border-subtle);
-    background: var(--bg-surface);
-    padding: 10px 16px;
-    font-size: 0.76rem;
-    color: var(--text-muted);
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px 16px;
-  }
-
-  .footer-links {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .foot-btn {
-    border: none;
-    background: transparent;
-    padding: 0;
-    color: var(--brand);
-    font-weight: 700;
-    text-decoration: underline;
-    cursor: pointer;
-    font-size: inherit;
+    min-height: 0;
+    overflow: hidden;
   }
 </style>

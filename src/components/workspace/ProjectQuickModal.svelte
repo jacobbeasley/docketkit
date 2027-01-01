@@ -347,7 +347,7 @@
     background: var(--bg-surface);
     padding: 20px 24px;
     overflow-y: auto;
-    min-height: calc(100dvh - 104px);
+    min-height: 0;
   }
 
   .pq-inner {

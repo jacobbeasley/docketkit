@@ -129,6 +129,29 @@
       <span><kbd>Esc</kbd> Close Modal</span>
     </div>
 
+    <div class="qs-legal">
+      <span>
+        <strong>DocketKit</strong> · 100% client-side BYOK legal research, discovery &amp; drafting toolkit —
+        <strong>NOT legal advice</strong> or an attorney–client relationship. Independently verify all citations &amp; deadlines.
+      </span>
+      <span class="qs-legal-links">
+        <button
+          type="button"
+          class="qs-link-btn"
+          onclick={() => {
+            closeModal(false);
+            appState.consentModalOpen = true;
+          }}
+        >
+          Legal Notice &amp; Terms
+        </button>
+        <span aria-hidden="true">·</span>
+        <span>50-State + Federal Public-Domain Reference</span>
+        <span aria-hidden="true">·</span>
+        <span>Apache-2.0 License</span>
+      </span>
+    </div>
+
     <div class="qs-foot">
       <label class="chk-line">
         <input type="checkbox" bind:checked={dontShowAgain} />
@@ -236,6 +259,38 @@
     font-family: var(--font-mono);
     font-size: 0.74rem;
     font-weight: 700;
+  }
+
+  .qs-legal {
+    font-size: 0.76rem;
+    line-height: 1.45;
+    color: var(--text-muted);
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+
+  .qs-legal-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .qs-link-btn {
+    border: none;
+    background: transparent;
+    padding: 0;
+    color: var(--brand);
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: inherit;
   }
 
   .qs-foot {

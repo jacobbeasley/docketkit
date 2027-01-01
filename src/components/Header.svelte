@@ -6,9 +6,9 @@
   import { settingsStore } from '../lib/stores/settings.svelte';
 
   const tabs: Array<{ id: AppTab; label: string; shortLabel: string }> = [
-    { id: 'workspace', label: 'Legal Workspace', shortLabel: 'Workspace' },
-    { id: 'projects', label: 'Projects & Discovery', shortLabel: 'Projects' },
-    { id: 'library', label: 'Legal Library', shortLabel: 'Library' }
+    { id: 'workspace', label: 'Workspace', shortLabel: 'Workspace' },
+    { id: 'projects', label: 'Projects', shortLabel: 'Projects' },
+    { id: 'library', label: 'Library', shortLabel: 'Library' }
   ];
 
   function handleTabKeydown(e: KeyboardEvent, idx: number) {
@@ -290,16 +290,21 @@
   .status-pill {
     display: inline-flex;
     align-items: center;
-    gap: 6px;
+    gap: 5px;
     min-height: 32px;
-    max-width: 210px;
-    padding: 4px 10px;
+    max-width: 190px;
+    padding: 4px 9px;
     border-radius: var(--radius-md);
     border: 1px solid var(--border-subtle);
     background: var(--bg-page);
     color: var(--text-primary);
-    font-size: 0.77rem;
+    font-size: 0.76rem;
     cursor: pointer;
+  }
+
+  .provider-pill {
+    max-width: 142px;
+    padding: 4px 8px;
   }
 
   .status-pill:hover {
