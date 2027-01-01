@@ -794,12 +794,21 @@
     border-bottom: 1px solid var(--border-subtle);
   }
 
-  .topbar-left,
-  .topbar-right {
+  .topbar-left {
     display: flex;
     flex-wrap: nowrap;
     align-items: center;
     gap: 6px;
+    flex-shrink: 0;
+  }
+
+  .topbar-right {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    flex: 1;
     min-width: 0;
   }
 
@@ -811,9 +820,10 @@
   .top-proj-sel {
     font-size: 0.82rem;
     min-height: 32px;
-    width: auto;
-    min-width: 110px;
-    max-width: 240px;
+    flex: 0 1 230px;
+    width: 100%;
+    min-width: 0;
+    max-width: 230px;
     padding: 3px 8px;
     text-overflow: ellipsis;
   }
