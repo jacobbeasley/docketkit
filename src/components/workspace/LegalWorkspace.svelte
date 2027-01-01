@@ -592,29 +592,32 @@
 
   <!-- RIGHT MAIN AREA: Workspace Top Bar + Chat Stream + Matter Workbench -->
   <div class="workspace-main">
-    <div class="workspace-topbar no-print">
+    <div class="workspace-topbar no-print" role="toolbar" aria-label="Workspace toolbar">
       <div class="topbar-left">
-        <button
-          type="button"
-          class={['btn btn-sm topbar-threads-btn', appState.threadsDocked && 'btn-primary']}
-          onclick={toggleThreadsSidebar}
-          aria-pressed={appState.threadsDocked}
-          title={appState.threadsDocked ? 'Collapse Threads sidebar' : 'Dock Threads sidebar on left'}
-        >
-          ☰ Threads
-        </button>
-        <button
-          type="button"
-          class="btn btn-sm topbar-icon-btn mobile-wb-btn"
-          aria-label="Toggle Matter Workbench"
-          title="Matter Workbench"
-          onclick={() => {
-            appState.mobileThreadsOpen = false;
-            appState.mobileWorkbenchOpen = !appState.mobileWorkbenchOpen;
-          }}
-        >
-          ⚖️
-        </button>
+        <div class="toolbar-seg-group">
+          <button
+            type="button"
+            class={['tb-btn topbar-threads-btn', appState.threadsDocked && 'tb-active']}
+            onclick={toggleThreadsSidebar}
+            aria-pressed={appState.threadsDocked}
+            title={appState.threadsDocked ? 'Collapse Threads sidebar' : 'Dock Threads sidebar on left'}
+          >
+            <span aria-hidden="true">☰</span>
+            <span class="threads-label">Threads</span>
+          </button>
+          <button
+            type="button"
+            class="tb-btn tb-icon mobile-wb-btn"
+            aria-label="Toggle Matter Workbench"
+            title="Matter Workbench"
+            onclick={() => {
+              appState.mobileThreadsOpen = false;
+              appState.mobileWorkbenchOpen = !appState.mobileWorkbenchOpen;
+            }}
+          >
+            ⚖️
+          </button>
+        </div>
       </div>
 
       <div class="topbar-right">
@@ -634,42 +637,44 @@
           {/each}
         </select>
 
-        <button
-          type="button"
-          class={['btn btn-sm topbar-icon-btn', session.includeProjectContext && 'ctx-on']}
-          onclick={() => sessionsStore.toggleIncludeProjectContext(session.id)}
-          aria-pressed={session.includeProjectContext}
-          aria-label={session.includeProjectContext
-            ? 'Project context included in AI prompts (click to disable)'
-            : 'Project context excluded from AI prompts (click to enable)'}
-          title={session.includeProjectContext
-            ? 'Project Context & Vault: ON (click to turn off)'
-            : 'Project Context & Vault: OFF (click to turn on)'}
-        >
-          🔗
-        </button>
+        <div class="toolbar-seg-group">
+          <button
+            type="button"
+            class={['tb-btn tb-icon', session.includeProjectContext && 'tb-ctx-on']}
+            onclick={() => sessionsStore.toggleIncludeProjectContext(session.id)}
+            aria-pressed={session.includeProjectContext}
+            aria-label={session.includeProjectContext
+              ? 'Project context included in AI prompts (click to disable)'
+              : 'Project context excluded from AI prompts (click to enable)'}
+            title={session.includeProjectContext
+              ? 'Project Context & Vault: ON (click to turn off)'
+              : 'Project Context & Vault: OFF (click to turn on)'}
+          >
+            🔗
+          </button>
 
-        <button
-          type="button"
-          class={['btn btn-sm topbar-icon-btn', workspaceMode === 'files' && 'btn-primary']}
-          onclick={() => (workspaceMode = workspaceMode === 'files' ? 'chat' : 'files')}
-          aria-pressed={workspaceMode === 'files'}
-          aria-label={`Matter Files & Drafts (${projectDocs.length + projectArtifacts.length})`}
-          title={`Matter Files & Drafts (${projectDocs.length + projectArtifacts.length})`}
-        >
-          📁
-        </button>
+          <button
+            type="button"
+            class={['tb-btn tb-icon', workspaceMode === 'files' && 'tb-active']}
+            onclick={() => (workspaceMode = workspaceMode === 'files' ? 'chat' : 'files')}
+            aria-pressed={workspaceMode === 'files'}
+            aria-label={`Matter Files & Drafts (${projectDocs.length + projectArtifacts.length})`}
+            title={`Matter Files & Drafts (${projectDocs.length + projectArtifacts.length})`}
+          >
+            📁
+          </button>
 
-        <button
-          type="button"
-          class={['btn btn-sm topbar-icon-btn', workspaceMode === 'settings' && 'btn-primary']}
-          onclick={() => (workspaceMode = workspaceMode === 'settings' ? 'chat' : 'settings')}
-          aria-pressed={workspaceMode === 'settings'}
-          aria-label="Project Settings"
-          title="Project Settings"
-        >
-          ⚙️
-        </button>
+          <button
+            type="button"
+            class={['tb-btn tb-icon', workspaceMode === 'settings' && 'tb-active']}
+            onclick={() => (workspaceMode = workspaceMode === 'settings' ? 'chat' : 'settings')}
+            aria-pressed={workspaceMode === 'settings'}
+            aria-label="Project Settings"
+            title="Project Settings"
+          >
+            ⚙️
+          </button>
+        </div>
       </div>
     </div>
 
@@ -998,6 +1003,7 @@
   }
 
   .workspace-topbar {
+    --tb-h: 34px;
     flex-shrink: 0;
     z-index: 20;
     display: flex;
@@ -1005,8 +1011,8 @@
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    padding: 6px 12px;
-    background: var(--bg-page);
+    padding: 5px 10px;
+    background: var(--bg-subtle);
     border-bottom: 1px solid var(--border-subtle);
   }
 
@@ -1014,7 +1020,6 @@
     display: flex;
     flex-wrap: nowrap;
     align-items: center;
-    gap: 6px;
     flex-shrink: 0;
   }
 
@@ -1028,36 +1033,76 @@
     min-width: 0;
   }
 
-  .topbar-threads-btn {
-    white-space: nowrap;
+  .toolbar-seg-group {
+    display: inline-flex;
+    align-items: center;
+    height: var(--tb-h);
+    border-radius: 7px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    overflow: hidden;
     flex-shrink: 0;
+  }
+
+  .tb-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    height: 100%;
+    min-height: 0;
+    padding: 0 10px;
+    border: none;
+    border-right: 1px solid var(--border-subtle);
+    background: transparent;
+    color: var(--text-primary);
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.14s ease, color 0.14s ease;
+  }
+
+  .tb-btn:last-child {
+    border-right: none;
+  }
+
+  .tb-btn:hover {
+    background: var(--bg-subtle);
+  }
+
+  .tb-btn.tb-icon {
+    width: 34px;
+    padding: 0;
+    font-size: 0.9rem;
+  }
+
+  .tb-btn.tb-active {
+    background: var(--brand);
+    color: var(--brand-text, #fff);
+  }
+
+  .tb-btn.tb-ctx-on {
+    background: var(--brand-soft);
+    color: var(--brand);
   }
 
   .top-proj-sel {
     font-size: 0.82rem;
-    min-height: 32px;
+    font-weight: 600;
+    height: var(--tb-h);
+    min-height: var(--tb-h);
+    max-height: var(--tb-h);
     flex: 0 1 230px;
     width: 100%;
     min-width: 0;
     max-width: 230px;
-    padding: 3px 8px;
+    padding: 0 8px;
+    border-radius: 7px;
+    background: var(--bg-surface);
     text-overflow: ellipsis;
-  }
-
-  .topbar-icon-btn {
-    min-width: 32px;
-    width: 32px;
-    height: 32px;
-    padding: 0;
-    flex-shrink: 0;
-    font-size: 0.92rem;
-    line-height: 1;
-  }
-
-  .topbar-icon-btn.ctx-on {
-    border-color: var(--brand);
-    background: var(--brand-soft);
-    color: var(--brand);
+    box-sizing: border-box;
   }
 
   .mobile-wb-btn {
@@ -1329,6 +1374,17 @@
   }
 
   @media (max-width: 768px) {
+    .workspace-topbar {
+      --tb-h: 36px;
+      padding: 5px 8px;
+      gap: 6px;
+    }
+
+    .top-proj-sel {
+      flex: 1;
+      max-width: none;
+    }
+
     .desktop-undock-btn {
       display: none;
     }
