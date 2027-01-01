@@ -624,7 +624,7 @@
   .mt-8 { margin-top: 8px; }
 
   @media (max-width: 820px) {
-    .results-grid { grid-template-columns: 1fr; }
+    .results-grid { grid-template-columns: minmax(0, 1fr); }
     .st-sel { max-width: none; width: 100%; }
   }
 </style>

@@ -521,7 +521,7 @@
 
   .cards-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(310px, 100%), 1fr));
     gap: 10px;
   }
 
@@ -534,6 +534,8 @@
     display: flex;
     flex-direction: column;
     gap: 6px;
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 
   .ref-card p {
@@ -572,13 +574,32 @@
   .mb-12 { margin-bottom: 12px; }
 
   @media (max-width: 900px) {
+    .lib-tabs {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .lib-tab {
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 8px 11px;
+    }
+
     .pb-grid,
     .two-col {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
 
     .pb-list {
       max-height: 220px;
+    }
+
+    .search-row .field-input,
+    .set-sel {
+      min-width: 0;
+      width: 100%;
     }
   }
 </style>

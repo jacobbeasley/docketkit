@@ -427,6 +427,9 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
   }
 
   .alerts-box {
@@ -436,6 +439,9 @@
     background: var(--tier2-bg);
     color: var(--tier2-text);
     font-size: 0.8rem;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
   }
 
   .alerts-box ul {
@@ -485,18 +491,21 @@
     border: 1px solid var(--border-subtle);
     background: var(--bg-surface);
     max-height: 540px;
-    overflow-y: auto;
+    overflow: auto;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
     font-size: 0.86rem;
   }
 
   @media (max-width: 860px) {
     .scg-split,
     .fields-grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
 
     .tpl-list {
-      max-height: 260px;
+      max-height: 220px;
     }
   }
 </style>
