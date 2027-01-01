@@ -46,8 +46,8 @@
   let projectDocs = $derived(activeProject ? (projectsStore.documentSummaries[activeProject.id] ?? []) : []);
   let projectArtifacts = $derived(activeProject ? (projectsStore.artifactSummaries[activeProject.id] ?? []) : []);
 
-  // Quick Project Files / Settings modal right inside Legal Workspace
-  let quickModalTab = $state<'files' | 'settings' | null>(null);
+  // Active main-pane view inside Legal Workspace ('chat' | 'files' | 'settings')
+  let workspaceMode = $state<'chat' | 'files' | 'settings'>('chat');
 
   function toggleThreadsSidebar() {
     if (typeof window !== 'undefined' && window.innerWidth <= 768) {
@@ -438,7 +438,7 @@
     <div class="pane-head">
       <strong>Threads ({sessionsStore.sessions.length})</strong>
       <div class="pane-head-actions">
-        <button type="button" class="btn btn-sm btn-primary" onclick={() => sessionsStore.createSession(projectsStore.activeProject.id, true)}>
+        <button type="button" class="btn btn-sm btn-primary" onclick={() => { sessionsStore.createSession(projectsStore.activeProject.id, true); workspaceMode = 'chat'; }}>
           + New
         </button>
         <button
@@ -463,12 +463,13 @@
 
     <div class="threads-list">
       {#each sessionsStore.sessions as s (s.id)}
-        <div class={['thread-item', s.id === session.id && 'active']}>
+        <div class={['thread-item', workspaceMode === 'chat' && s.id === session.id && 'active']}>
           <button
             type="button"
             class="thread-btn"
             onclick={() => {
               sessionsStore.selectSession(s.id);
+              workspaceMode = 'chat';
               appState.mobileThreadsOpen = false;
             }}
           >
@@ -506,7 +507,10 @@
         <button
           type="button"
           class="btn btn-sm"
-          onclick={() => sessionsStore.createSession(projectsStore.activeProject.id, true)}
+          onclick={() => {
+            sessionsStore.createSession(projectsStore.activeProject.id, true);
+            workspaceMode = 'chat';
+          }}
           title="Start a new conversation thread in this matter"
         >
           + New Thread
@@ -556,8 +560,9 @@
 
         <button
           type="button"
-          class="btn btn-sm"
-          onclick={() => (quickModalTab = 'files')}
+          class={['btn btn-sm', workspaceMode === 'files' && 'btn-primary']}
+          onclick={() => (workspaceMode = workspaceMode === 'files' ? 'chat' : 'files')}
+          aria-pressed={workspaceMode === 'files'}
           title="Browse Matter Files, Discovery Vault exhibits, and Work Product drafts"
         >
           📁 Files ({projectDocs.length + projectArtifacts.length})
@@ -572,8 +577,9 @@
         </button>
         <button
           type="button"
-          class="btn btn-sm"
-          onclick={() => (quickModalTab = 'settings')}
+          class={['btn btn-sm', workspaceMode === 'settings' && 'btn-primary']}
+          onclick={() => (workspaceMode = workspaceMode === 'settings' ? 'chat' : 'settings')}
+          aria-pressed={workspaceMode === 'settings'}
           aria-label="Open Project Settings"
           title="Edit active Project / Matter settings"
         >
@@ -582,6 +588,14 @@
       </div>
     </div>
 
+    {#if (workspaceMode === 'files' || workspaceMode === 'settings') && activeProject}
+      <ProjectQuickModal
+        project={activeProject}
+        mode={workspaceMode}
+        onSwitchMode={(m) => (workspaceMode = m)}
+        onBackToThread={() => (workspaceMode = 'chat')}
+      />
+    {:else}
     <div class="workspace-grid">
 
   <!-- CENTER PANE: Legal AI Chat & Discovery Composer -->
@@ -739,16 +753,9 @@
     />
   </aside>
     </div>
+    {/if}
   </div>
 </div>
-
-{#if quickModalTab && activeProject}
-  <ProjectQuickModal
-    project={activeProject}
-    initialTab={quickModalTab}
-    onClose={() => (quickModalTab = null)}
-  />
-{/if}
 
 <style>
   .workspace-shell {

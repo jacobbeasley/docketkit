@@ -8,13 +8,13 @@
 
   interface Props {
     project: LegalProject;
-    initialTab?: 'files' | 'settings';
-    onClose: () => void;
+    mode: 'files' | 'settings';
+    onSwitchMode: (mode: 'files' | 'settings') => void;
+    onBackToThread: () => void;
   }
 
-  let { project, initialTab = 'files', onClose }: Props = $props();
+  let { project, mode, onSwitchMode, onBackToThread }: Props = $props();
 
-  let activeTab = $state<'files' | 'settings'>('files');
   let states = $state<StateLawProfile[]>([]);
   let uploading = $state(false);
   let statusMsg = $state('');
@@ -34,10 +34,6 @@
 
   let docs = $derived(projectsStore.documentSummaries[project.id] ?? []);
   let artifacts = $derived(projectsStore.artifactSummaries[project.id] ?? []);
-
-  $effect(() => {
-    activeTab = initialTab;
-  });
 
   $effect(() => {
     name = project.name;
@@ -92,19 +88,10 @@
     statusMsg = 'Saved project settings.';
     appState.announce(`Updated settings for ${name.trim()}.`);
   }
-
-  function handleKeydown(e: KeyboardEvent) {
-    if (e.key === 'Escape') {
-      e.preventDefault();
-      onClose();
-    }
-  }
 </script>
 
-<svelte:window onkeydown={handleKeydown} />
-
-<div class="modal-backdrop" role="presentation" onclick={(e) => e.target === e.currentTarget && onClose()}>
-  <div class="modal-panel pq-modal" role="dialog" aria-modal="true" aria-labelledby="pq-title">
+<section class="pq-page" aria-labelledby="pq-title">
+  <div class="pq-inner">
     <div class="pq-head">
       <div>
         <h2 id="pq-title">📁 {project.name}</h2>
@@ -112,8 +99,8 @@
           {project.jurisdictionStateCode || project.jurisdiction} · Bates Prefix: <code>{project.batesPrefix}</code>
         </p>
       </div>
-      <button type="button" class="btn-close" aria-label="Close matter browser" onclick={onClose}>
-        ×
+      <button type="button" class="btn btn-sm" onclick={onBackToThread}>
+        ← Back to Thread
       </button>
     </div>
 
@@ -121,18 +108,18 @@
       <button
         type="button"
         role="tab"
-        aria-selected={activeTab === 'files'}
-        class={['btn btn-sm', activeTab === 'files' && 'btn-primary']}
-        onclick={() => (activeTab = 'files')}
+        aria-selected={mode === 'files'}
+        class={['pq-tab', mode === 'files' && 'active']}
+        onclick={() => onSwitchMode('files')}
       >
         📁 Files &amp; Drafts ({docs.length + artifacts.length})
       </button>
       <button
         type="button"
         role="tab"
-        aria-selected={activeTab === 'settings'}
-        class={['btn btn-sm', activeTab === 'settings' && 'btn-primary']}
-        onclick={() => (activeTab = 'settings')}
+        aria-selected={mode === 'settings'}
+        class={['pq-tab', mode === 'settings' && 'active']}
+        onclick={() => onSwitchMode('settings')}
       >
         ⚙️ Project Settings
       </button>
@@ -141,7 +128,7 @@
           type="button"
           class="btn btn-sm"
           onclick={() => {
-            onClose();
+            onBackToThread();
             appState.openTemplateOrClause();
           }}
         >
@@ -151,7 +138,7 @@
           type="button"
           class="btn btn-sm"
           onclick={() => {
-            onClose();
+            onBackToThread();
             appState.projectSubView = 'tools';
             appState.setTab('projects');
           }}
@@ -162,7 +149,7 @@
           type="button"
           class="btn btn-sm"
           onclick={() => {
-            onClose();
+            onBackToThread();
             appState.projectSubView = 'overview';
             appState.setTab('projects');
           }}
@@ -176,7 +163,7 @@
       <div class="pq-status">{statusMsg}</div>
     {/if}
 
-    {#if activeTab === 'files'}
+    {#if mode === 'files'}
       <div class="pq-body">
         <div class="pq-sec-head">
           <strong>Discovery Vault Exhibits ({docs.length})</strong>
@@ -200,7 +187,7 @@
               type="button"
               class="btn btn-sm"
               onclick={() => {
-                onClose();
+                onBackToThread();
                 appState.projectSubView = 'matrix';
                 appState.setTab('projects');
               }}
@@ -221,7 +208,7 @@
                 type="button"
                 class="pq-item"
                 onclick={() => {
-                  onClose();
+                  onBackToThread();
                   appState.openProjectVaultDoc(d.id, 1);
                 }}
               >
@@ -246,7 +233,7 @@
             type="button"
             class="btn btn-sm"
             onclick={() => {
-              onClose();
+              onBackToThread();
               appState.projectSubView = 'drafts';
               appState.setTab('projects');
             }}
@@ -266,7 +253,7 @@
                 type="button"
                 class="pq-item"
                 onclick={() => {
-                  onClose();
+                  onBackToThread();
                   appState.openProjectArtifact(art.id);
                 }}
               >
@@ -345,23 +332,29 @@
           <button type="button" class="btn btn-sm btn-primary" onclick={saveSettings}>
             ✓ Save Project Settings
           </button>
-          <button type="button" class="btn btn-sm" onclick={onClose}>
-            Close
+          <button type="button" class="btn btn-sm" onclick={onBackToThread}>
+            Back to Thread
           </button>
         </div>
       </div>
     {/if}
   </div>
-</div>
+</section>
 
 <style>
-  .pq-modal {
-    max-width: 780px;
-    width: calc(100% - 24px);
-    max-height: 88dvh;
+  .pq-page {
+    flex: 1;
+    background: var(--bg-surface);
+    padding: 20px 24px;
+    overflow-y: auto;
+    min-height: calc(100dvh - 104px);
+  }
+
+  .pq-inner {
+    max-width: 960px;
+    margin: 0 auto;
     display: flex;
     flex-direction: column;
-    padding: 18px 20px;
   }
 
   .pq-head {
@@ -369,28 +362,54 @@
     align-items: flex-start;
     justify-content: space-between;
     gap: 12px;
-    margin-bottom: 12px;
+    margin-bottom: 14px;
   }
 
   .pq-head h2 {
     margin: 0 0 2px;
-    font-size: 1.12rem;
+    font-size: 1.2rem;
   }
 
   .pq-head .muted {
     margin: 0;
-    font-size: 0.82rem;
+    font-size: 0.84rem;
     color: var(--text-muted);
   }
 
   .pq-tabs {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-    padding-bottom: 12px;
+    align-items: flex-end;
+    gap: 2px;
     border-bottom: 1px solid var(--border-subtle);
-    margin-bottom: 12px;
+    margin-bottom: 16px;
+  }
+
+  .pq-tab {
+    min-height: 38px;
+    padding: 8px 14px;
+    border: 1px solid transparent;
+    border-bottom: 2.5px solid transparent;
+    border-radius: 8px 8px 0 0;
+    margin-bottom: -1px;
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .pq-tab:hover {
+    color: var(--text-primary);
+    background: var(--bg-subtle);
+  }
+
+  .pq-tab.active {
+    background: var(--bg-surface);
+    color: var(--brand);
+    font-weight: 700;
+    border-color: var(--border-subtle);
+    border-bottom: 2.5px solid var(--brand);
   }
 
   .pq-quick-links {
@@ -398,6 +417,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
+    padding-bottom: 6px;
   }
 
   .pq-status {
