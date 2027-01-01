@@ -325,7 +325,7 @@
 
         {#if selectedProvider !== 'browser'}
           <div class="field-group">
-            <label class="field-label" for="model-select">Model</label>
+            <label class="field-label" for="model-select">Model Preset</label>
             <select
               id="model-select"
               class="field-select"
@@ -335,12 +335,24 @@
               {#each selectedProvider === 'webllm' ? compatibleWebLLMModels : activeMeta.presets as p}
                 <option value={p.id}>{p.label}</option>
               {/each}
+              {#if !(selectedProvider === 'webllm' ? compatibleWebLLMModels : activeMeta.presets).some((p) => p.id === settingsStore.data.models[selectedProvider])}
+                <option value={settingsStore.data.models[selectedProvider]}>
+                  Custom: {settingsStore.data.models[selectedProvider]}
+                </option>
+              {/if}
             </select>
+            <label class="field-label mt-6" for="model-custom-input">
+              {selectedProvider === 'openrouter'
+                ? 'Model ID (type any OpenRouter model name)'
+                : 'Or Custom Model ID'}
+            </label>
             <input
+              id="model-custom-input"
               type="text"
-              class="field-input mt-6"
-              aria-label="Custom model ID"
-              placeholder="Or type any exact model ID..."
+              class="field-input"
+              placeholder={selectedProvider === 'openrouter'
+                ? 'e.g., openrouter/free, meta-llama/llama-3.3-70b-instruct:free, anthropic/claude-sonnet-4.6'
+                : 'Type any exact model ID...'}
               value={settingsStore.data.models[selectedProvider]}
               oninput={(e) => settingsStore.setModel(selectedProvider, (e.target as HTMLInputElement).value)}
             />

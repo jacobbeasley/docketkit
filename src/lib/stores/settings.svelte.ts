@@ -22,7 +22,7 @@ export const DEFAULT_MODELS: Record<ProviderId, string> = {
   webllm: 'Qwen3.5-4B-q4f16_1-MLC',
   selfhosted: 'qwen3.5:9b',
   gemini: 'gemini-4-hydrogen',
-  openrouter: 'anthropic/claude-sonnet-4.6',
+  openrouter: 'openrouter/free',
   anthropic: 'claude-sonnet-4-6',
   openai: 'gpt-4.1'
 };

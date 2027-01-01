@@ -86,11 +86,13 @@ export const PROVIDER_META: Record<ProviderId, ProviderMetadata> = {
     keyPlaceholder: 'sk-or-v1-...',
     description: 'Access 100+ tool-calling models through one key with a searchable catalog.',
     presets: [
+      { id: 'openrouter/free', label: 'OpenRouter Free Auto-Router (Default — $0)' },
+      { id: 'meta-llama/llama-3.3-70b-instruct:free', label: 'Llama 3.3 70B Instruct (Free)' },
+      { id: 'google/gemma-3-27b-it:free', label: 'Gemma 3 27B IT (Free)' },
       { id: 'anthropic/claude-sonnet-4.6', label: 'Claude Sonnet 4.6' },
       { id: 'google/gemini-2.5-pro', label: 'Gemini 2.5 Pro' },
       { id: 'openai/gpt-4.1', label: 'GPT-4.1' },
-      { id: 'openai/gpt-4.1-mini', label: 'GPT-4.1 Mini (Fast)' },
-      { id: 'meta-llama/llama-3.3-70b-instruct', label: 'Llama 3.3 70B Instruct' }
+      { id: 'openai/gpt-4.1-mini', label: 'GPT-4.1 Mini (Fast)' }
     ]
   },
   anthropic: {
