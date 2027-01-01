@@ -783,53 +783,6 @@
         </div>
       {/if}
 
-      <div class="composer-mode-row">
-        <div class="mode-pill-group" role="radiogroup" aria-label="AI Workspace Mode">
-          <button
-            type="button"
-            class={['mode-pill', (session.workspaceMode ?? 'agent') === 'ask' && 'active']}
-            role="radio"
-            aria-checked={(session.workspaceMode ?? 'agent') === 'ask'}
-            title="Ask Mode: fast read-only legal research, Q&A, and calculators (no draft or project edits)"
-            disabled={sending}
-            onclick={() => sessionsStore.setWorkspaceMode(session.id, 'ask')}
-          >
-            💬 Ask
-          </button>
-          <button
-            type="button"
-            class={['mode-pill', (session.workspaceMode ?? 'agent') === 'agent' && 'active']}
-            role="radio"
-            aria-checked={(session.workspaceMode ?? 'agent') === 'agent'}
-            title="Agent Mode: plans multi-step tasks and executes all steps autonomously (with silent document versioning)"
-            disabled={sending}
-            onclick={() => sessionsStore.setWorkspaceMode(session.id, 'agent')}
-          >
-            ⚡ Agent
-          </button>
-          <button
-            type="button"
-            class={['mode-pill', (session.workspaceMode ?? 'agent') === 'plan' && 'active']}
-            role="radio"
-            aria-checked={(session.workspaceMode ?? 'agent') === 'plan'}
-            title="Plan Mode: researches read-only and drafts an execution plan for your approval before making edits"
-            disabled={sending}
-            onclick={() => sessionsStore.setWorkspaceMode(session.id, 'plan')}
-          >
-            📋 Plan
-          </button>
-        </div>
-        <span class="mode-hint">
-          {#if (session.workspaceMode ?? 'agent') === 'ask'}
-            Read-only Q&amp;A &amp; research
-          {:else if (session.workspaceMode ?? 'agent') === 'plan'}
-            Drafts plan for approval first
-          {:else}
-            Multi-step autonomous · auto-versioned
-          {/if}
-        </span>
-      </div>
-
       <div class="composer-row">
         <input
           bind:this={fileInputEl}
@@ -843,21 +796,39 @@
             (e.target as HTMLInputElement).value = '';
           }}
         />
-        <button
-          type="button"
-          class="btn btn-sm attach-btn"
-          aria-label="Attach legal document or image"
-          title="Attach PDF, Word .docx, email, text, or exhibit image"
-          disabled={parsingFiles || sending}
-          onclick={() => fileInputEl?.click()}
-        >
-          📎 <span class="attach-label">{parsingFiles ? 'Parsing…' : 'Attach'}</span>
-        </button>
+        <div class="composer-left-col">
+          <select
+            class="mode-select"
+            aria-label="AI Workspace Mode"
+            title="Switch between Agent (multi-step autonomous), Ask (read-only Q&A), and Plan (approval-first)"
+            disabled={sending}
+            value={session.workspaceMode ?? 'agent'}
+            onchange={(e) =>
+              sessionsStore.setWorkspaceMode(
+                session.id,
+                (e.target as HTMLSelectElement).value as 'ask' | 'agent' | 'plan'
+              )}
+          >
+            <option value="agent">⚡ Agent</option>
+            <option value="ask">💬 Ask</option>
+            <option value="plan">📋 Plan</option>
+          </select>
+          <button
+            type="button"
+            class="btn btn-sm attach-btn"
+            aria-label="Attach legal document or image"
+            title="Attach PDF, Word .docx, email, text, or exhibit image"
+            disabled={parsingFiles || sending}
+            onclick={() => fileInputEl?.click()}
+          >
+            📎 <span class="attach-label">{parsingFiles ? 'Parsing…' : 'Attach'}</span>
+          </button>
+        </div>
 
         <textarea
           bind:this={composerInputEl}
           class="field-textarea composer-input"
-          rows="2"
+          rows="3"
           placeholder={(session.workspaceMode ?? 'agent') === 'ask'
             ? 'Ask a read-only legal question, run a deadline/fault calculation, or search statutes — click Send...'
             : (session.workspaceMode ?? 'agent') === 'plan'
@@ -868,13 +839,13 @@
         ></textarea>
 
         {#if sending}
-          <button type="button" class="btn btn-danger" onclick={() => activeAbort?.abort()}>
+          <button type="button" class="btn btn-danger send-btn" onclick={() => activeAbort?.abort()}>
             Stop
           </button>
         {:else}
           <button
             type="button"
-            class="btn btn-primary"
+            class="btn btn-primary send-btn"
             disabled={(!draft.trim() && pendingAttachments.length === 0) || parsingFiles}
             onclick={() => void submitPrompt()}
           >
@@ -914,62 +885,47 @@
     outline-offset: -4px;
   }
 
-  .composer-mode-row {
+  .composer-left-col {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    padding: 0 0 6px;
+    flex-direction: column;
+    gap: 5px;
+    flex-shrink: 0;
   }
 
-  .mode-pill-group {
-    display: inline-flex;
-    align-items: center;
-    flex-shrink: 0;
-    gap: 2px;
-    padding: 2px;
-    border-radius: 999px;
+  .mode-select {
+    height: 32px;
+    padding: 2px 6px;
+    border-radius: var(--radius-md);
     border: 1px solid var(--border-subtle);
     background: var(--bg-subtle);
-  }
-
-  .mode-pill {
-    border: none;
-    background: transparent;
-    color: var(--text-muted);
+    color: var(--text-primary);
     font-size: 0.76rem;
-    font-weight: 600;
-    padding: 4px 10px;
-    border-radius: 999px;
+    font-weight: 700;
     cursor: pointer;
-    min-height: 28px;
-    white-space: nowrap;
-    flex-shrink: 0;
-    transition: background 0.15s ease, color 0.15s ease;
+    width: 86px;
   }
 
-  .mode-pill.active {
-    background: var(--brand);
-    color: var(--brand-text, #fff);
+  .mode-select:focus {
+    outline: none;
+    border-color: var(--brand);
   }
 
-  .mode-pill:disabled {
+  .mode-select:disabled {
     opacity: 0.55;
     cursor: not-allowed;
   }
 
-  .mode-hint {
-    font-size: 0.74rem;
-    color: var(--text-muted);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+  .composer-left-col .attach-btn {
+    flex: 1;
+    min-height: 36px;
+    justify-content: center;
+    padding: 4px 8px;
   }
 
-  @media (max-width: 560px) {
-    .mode-hint {
-      display: none;
-    }
+  .send-btn {
+    align-self: stretch;
+    min-height: 74px;
+    padding: 0 16px;
   }
 
   .conversations-pane {
@@ -1251,15 +1207,15 @@
 
   .composer-row {
     display: flex;
-    align-items: flex-end;
+    align-items: stretch;
     gap: 8px;
   }
 
   .composer-input {
     flex: 1;
     resize: vertical;
-    min-height: 42px;
-    max-height: 150px;
+    min-height: 74px;
+    max-height: 170px;
     font-size: 16px;
     line-height: 1.4;
     padding: 8px 11px;
