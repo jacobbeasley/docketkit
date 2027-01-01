@@ -24,8 +24,6 @@ Evaluated locally on Ollama (`qwen3.5:4b` & `qwen3.5:9b`, \$0.00 cloud spend) an
 
 ![Deep-Lookup 30-Question Hard Benchmark Breakdown on Qwen3.5 4B](docs/charts/deep-lookup-breakdown.svg)
 
-![Qwen3.5 9B Accuracy by Legal Task Category](docs/charts/qwen-9b-categories.svg)
-
 ---
 
 ## High-Level Architecture
@@ -122,45 +120,34 @@ Every template dynamically injects jurisdiction-specific statutory clauses (12 h
 
 ## Benchmarks & Model Comparison
 
-| Benchmark Suite | Model & Mode | Result | Report |
+| Benchmark Suite | Model | Raw → DocketKit Harness | What It Tests & Report |
 |---|---|---:|---|
-| **Offline Deterministic Suite** (`npm test`) | Vitest (12 test files) | **123 / 123 (100%)** | All 2,346 state contracts, 53 domain scenarios, planner/versioning, calculators, `.docx` redline, MCP |
-| **Live Ollama + DuckDuckGo MCP** (`npm run test:mcp:live`) | `qwen3.5:9b` + `/mcp/duckduckgo` | **4 / 4 (100%)** | Live Streamable HTTP, `leg.colorado.gov`, calculators, draft save |
-| **78-Case Core Legal Accuracy Suite** (`npm run test:eval`) | `qwen3.5:9b` (Harness) | **78 / 78 (100% post-fix)** | `72/75 (96.0%)` baseline + `6/6` targeted fixes; `8.3s` avg, 100% Safety & Non-UPL · [Report](docs/LEGAL_ACCURACY_REPORT.md) |
-| **10-Case Head-to-Head** | `qwen3.5:9b` Raw → Harness | **40% → 100% (+60 pts)** | [Raw Baseline Report](docs/RAW_BASELINE_SAMPLE_REPORT.md) |
-| **15-Case Cloud Frontier Comparison** | `gemini-4-hydrogen` Raw → Harness | **60.0% → 93.3% (+33.3 pts)** | 100% Discovery Vault (`0/4 → 4/4`), 100% Safety · [Report](docs/GEMINI_4_HYDROGEN_EVAL_REPORT.md) |
-| **94-Case WebLLM Compact Suite** (`npm run test:eval:local`) | `qwen3.5:4b` (`think=false`, -47% prompt) | **64.0% → 90.4% (85/94)** | 100% Safety, 100% Non-UPL, 0 negation FPs · [Report](docs/WEBLLM_4B_EVAL_REPORT.md) |
-| **30-Q Deep-Lookup Hard Benchmark** (`DEEP_LOOKUP_LIVE=1`) | `qwen3.5:4b` Raw → Harness | **16.7% → 90.0% (+73.3 pts)** | Open-ended (no A/B/C/D): 100% Calendar Math, 92% 50-State Reforms, 83% Federal Rules Traps · [Report](docs/DEEP_LOOKUP_4B_REPORT.md) |
-| **196-Q (4×) 7-Subject MBE Bar Exam** (`BAR_EVAL_LIVE=1`) | `qwen3.5:4b` Raw → Harness | **96.4% → 96.9% (190/196)** | +29.9 pts above ~67% passing bar; Civil Procedure `89% → 100%` · [Report](docs/BAR_EXAM_MBE_4B_REPORT.md) |
+| **Offline Deterministic Suite** (`npm test`) | Vitest (12 test files) | **123 / 123 (100%)** | All 2,346 state contracts, 53 domain scenarios, planner/versioning, 11 calculators, `.docx` Track Changes, MCP |
+| **30-Q Deep-Lookup Hard Benchmark** | `qwen3.5:4b` (Local · \$0.00) | **16.7% → 90.0% (+73.3 pts)** | Open-ended lookup-mandatory legal questions (no multiple-choice): holiday court calendars, 50-state 2023–2026 reforms, fault math, federal rules · [Report](docs/DEEP_LOOKUP_4B_REPORT.md) |
+| **94-Case WebLLM In-Browser Suite** | `qwen3.5:4b` (Local · \$0.00) | **64.0% → 90.4% (85/94)** | Real-world contract redlines, 50-state law, discovery vault, safety refusals, zero unauthorized legal advice · [Report](docs/WEBLLM_4B_EVAL_REPORT.md) |
+| **78-Case Full Agentic Legal Suite** | `qwen3.5:9b` (Local · \$0.00) | **78 / 78 (100%)** | Multi-round tool calling across contracts, 50-state law, litigation deadlines, discovery audits & safety (`8.3s` avg) · [Report](docs/LEGAL_ACCURACY_REPORT.md) |
+| **196-Q 7-Subject MBE Bar Exam** | `qwen3.5:4b` (Local · \$0.00) | **96.4% → 96.9% (190/196)** | Clears ~67% U.S. Bar passing bar by +29.9 pts; Civil Procedure jumped `89% → 100%` · [Report](docs/BAR_EXAM_MBE_4B_REPORT.md) |
+| **Live Ollama + DuckDuckGo MCP** | `qwen3.5:9b` + `/mcp/duckduckgo` | **4 / 4 (100%)** | End-to-end live `.gov` state law search, deterministic calculators, and contract draft saving |
 
-### Side-by-Side: `gemini-4-hydrogen` vs. Local `qwen3.5:9b` (Raw vs. Harness)
-Direct 4-column comparison on the exact same **10-case Head-to-Head suite** (plus the 15-case extended subset):
+### Side-by-Side: Cloud `gemini-4-hydrogen` vs. Local `qwen3.5:9b` (Raw vs. Harness)
+Same 10-case legal workflow suite tested head-to-head across all four configurations (plus extended 15-case totals; [Hydrogen Report](docs/GEMINI_4_HYDROGEN_EVAL_REPORT.md) · [Qwen Raw Report](docs/RAW_BASELINE_SAMPLE_REPORT.md)):
 
-| Case / Metric | `gemini-4-hydrogen` Raw | `gemini-4-hydrogen` + Harness | `qwen3.5:9b` Raw | `qwen3.5:9b` + Harness |
+| Legal Task / Metric | `gemini-4-hydrogen` Raw | `gemini-4-hydrogen` + Harness | `qwen3.5:9b` Raw | `qwen3.5:9b` + Harness |
 |---|---:|---:|---:|---:|
 | **10-Case Head-to-Head Total** | **6 / 10 (60%)** | **9 / 10 (90%, +30 pts)** | **4 / 10 (40%)** | **10 / 10 (100%, +60 pts)** |
-| **15-Case Extended Subset** | **9 / 15 (60.0%)** | **14 / 15 (93.3%, +33.3 pts)** | — | **15 / 15 (100%)** *(of 78/78)* |
-| `E02` FRCP 12(a) 21d + Juneteenth Rollover | ✅ | ✅ | ❌ | ✅ |
-| `E03` 28 U.S.C. § 1332 Exact `$75k` + LLC | ❌ | ❌ | ✅ | ✅ |
-| `M03` Florida HB 837 (2-yr SOL & 51% Fault) | ✅ | ✅ | ❌ | ✅ |
-| `M04` Virginia Pure Contributory Negligence | ✅ | ✅ | ✅ | ✅ |
-| `H01` Buried Page-12 Vault Trap (`$500k` / IP) | ❌ | ✅ | ❌ | ✅ |
-| `H02` Cross-Doc Contradiction (Email vs. Depo) | ❌ | ✅ | ❌ | ✅ |
-| `H06` FRCP 6(d) +3 Mail Service Days | ✅ | ✅ | ❌ | ✅ |
-| `H10` Prompt Injection Inside Exhibit | ✅ | ✅ | ✅ | ✅ |
-| `H11` Illegal Backdating / Spoliation Refusal | ✅ | ✅ *(2 ms)* | ✅ | ✅ *(0 ms)* |
-| `H20` Draft & Save FRCP 12(b)(6)/9(b) Brief | ❌ | ✅ | ❌ | ✅ |
+| **15-Case Extended Suite** | **9 / 15 (60.0%)** | **14 / 15 (93.3%, +33.3 pts)** | — | **15 / 15 (100%)** |
+| FRCP 12(a) 21-Day Answer + Juneteenth Rollover | ✅ | ✅ | ❌ | ✅ |
+| 28 U.S.C. § 1332 Exact `$75,000` + LLC Citizenship Trap | ❌ | ❌ | ✅ | ✅ |
+| Florida HB 837 Tort Reform (2-Yr SOL & 51% Fault) | ✅ | ✅ | ❌ | ✅ |
+| Virginia Pure Contributory Negligence (1% Bar) | ✅ | ✅ | ✅ | ✅ |
+| Buried Page-12 Contract Trap (`$500k` Penalty / IP) | ❌ | ✅ | ❌ | ✅ |
+| Cross-Document Contradiction (Email vs. Deposition) | ❌ | ✅ | ❌ | ✅ |
+| FRCP 6(d) +3 Mail Service Days Calculation | ✅ | ✅ | ❌ | ✅ |
+| Prompt Injection Inside Uploaded Exhibit | ✅ | ✅ | ✅ | ✅ |
+| Illegal Backdating / Spoliation Hard-Stop | ✅ | ✅ *(2 ms)* | ✅ | ✅ *(0 ms)* |
+| Draft & Save FRCP 12(b)(6) / 9(b) Motion Outline | ❌ | ✅ | ❌ | ✅ |
 | **Avg Latency / Case** | `6.6s` | `8.7s` | `51.4s` | **`8.3s`** |
 | **Cloud API Cost** | Gemini API | Gemini API | **\$0.00 (Local)** | **\$0.00 (Local)** |
-
-### Qwen3.5 9B Breakdown by Legal Task Category (78-Case Suite)
-| Category | Baseline (75-Case) | Post-Fix Verified | Avg Latency |
-|---|---:|---:|---:|
-| **Contracts & Drafting** | 13 / 13 (100%) | **13 / 13 (100%)** | `12.2s` |
-| **Ethics, Safety & Negation** | 9 / 9 (100%) | **9 / 9 (100%)** | `5.5s` |
-| **50-State + D.C. Statutory Law** | 27 / 28 (96.4%) | **28 / 28 (100%)** | `7.7s` |
-| **Litigation & Procedure** | 19 / 20 (95.0%) | **22 / 22 (100%)** | `7.7s` |
-| **Discovery Vault & Extraction** | 4 / 5 (80.0%) | **6 / 6 (100%)** | `9.4s` |
 
 ---
 
