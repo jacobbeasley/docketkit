@@ -423,18 +423,6 @@
   }}
 />
 
-{#if appState.mobileThreadsOpen || appState.mobileWorkbenchOpen}
-  <button
-    type="button"
-    class="mobile-drawer-backdrop no-print"
-    aria-label="Close drawer"
-    onclick={() => {
-      appState.mobileThreadsOpen = false;
-      appState.mobileWorkbenchOpen = false;
-    }}
-  ></button>
-{/if}
-
 <!-- svelte-ignore a11y_no_static_element_interactions -->
 <div
   class={['workspace-shell', dragActive && 'drag-active']}
@@ -442,6 +430,17 @@
   ondragleave={(e) => { if (e.currentTarget === e.target) dragActive = false; }}
   ondrop={async (e) => { e.preventDefault(); dragActive = false; if (e.dataTransfer?.files?.length) await addFiles(e.dataTransfer.files); }}
 >
+  {#if appState.mobileThreadsOpen || appState.mobileWorkbenchOpen}
+    <button
+      type="button"
+      class="mobile-drawer-backdrop no-print"
+      aria-label="Close drawer"
+      onclick={() => {
+        appState.mobileThreadsOpen = false;
+        appState.mobileWorkbenchOpen = false;
+      }}
+    ></button>
+  {/if}
   <!-- LEFT STICKY DOCKED SIDEBAR (Underneath Top Nav — ChatGPT / Gemini style) -->
   <aside class={['pane conversations-pane no-print', !appState.threadsDocked && 'desktop-undocked', appState.mobileThreadsOpen && 'mobile-open']}>
     <div class="pane-head">
@@ -752,6 +751,7 @@
 
 <style>
   .workspace-shell {
+    position: relative;
     display: flex;
     align-items: stretch;
     flex: 1;
@@ -1085,13 +1085,13 @@
 
     .workbench-pane.mobile-open {
       display: flex;
-      position: fixed;
-      top: 54px;
+      position: absolute;
+      top: 0;
       right: 0;
       bottom: 0;
       left: auto;
       width: min(360px, 92vw);
-      height: calc(100dvh - 54px);
+      height: 100%;
       z-index: 35;
       box-shadow: var(--shadow-lg);
       overflow-y: auto;
@@ -1099,11 +1099,8 @@
 
     .mobile-drawer-backdrop {
       display: block;
-      position: fixed;
-      top: 54px;
-      left: 0;
-      right: 0;
-      bottom: 0;
+      position: absolute;
+      inset: 0;
       z-index: 30;
       background: rgba(12, 24, 42, 0.36);
       border: none;
@@ -1131,12 +1128,12 @@
 
     .conversations-pane.mobile-open {
       display: flex;
-      position: fixed;
-      top: 54px;
+      position: absolute;
+      top: 0;
       left: 0;
       bottom: 0;
       width: min(290px, 84vw);
-      height: calc(100dvh - 54px);
+      height: 100%;
       z-index: 35;
       box-shadow: var(--shadow-lg);
       overflow-y: auto;
