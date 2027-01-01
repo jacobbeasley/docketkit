@@ -136,14 +136,34 @@ All live LLM, MCP, and accuracy evaluations were executed **100% locally via Oll
 
 | Benchmark Suite | Model & Mode | Result | Key Highlights |
 |---|---|---:|---|
-| **Offline Deterministic Suite** (`npm test`) | Vitest (10 test files) | **64 / 64 (100%)** | Safety, 5-tier KB integrity, **Unified KB+Vault+CaseLaw Search**, **all 46 templates × 51 states (2,346 contracts validated)**, 11 calculators, `.docx` Track Changes, Audio-to-Text, PII Redactor, AES-256-GCM Backup, RECAP Search & token auth, Deposition/Intake, Extraction Matrix, `.eml`/`.ics`, Linter/TOA/Conflicts, CourtListener verifier, MCP & SSRF |
+| **Offline Deterministic Suite** (`npm test`) | Vitest (11 test files) | **118 / 118 (100%)** | Safety, 5-tier KB integrity, **53 domain-grouped legal & multi-database discovery scenarios (7 domains)**, **Unified KB+Vault+Chats+CaseLaw Search**, **all 46 templates × 51 states (2,346 contracts validated)**, 11 calculators, `.docx` Track Changes, Audio-to-Text, PII Redactor, AES-256-GCM Backup, RECAP Search & token auth, Deposition/Intake, Extraction Matrix, `.eml`/`.ics`, Linter/TOA/Conflicts, CourtListener verifier, MCP & SSRF |
 | **Live Ollama + Built-In DuckDuckGo MCP** (`npm run test:mcp:live`) | `qwen3.5:9b` + `/mcp/duckduckgo` | **4 / 4 (100%)** | Live Streamable HTTP discovery (3 tools), live `leg.colorado.gov` search, FRCP/§ 1332 calculators, NDA drafted & saved |
 | **Expanded 78-Case Legal Accuracy Suite** (`npm run test:eval`) | `qwen3.5:9b` (Optimized Harness) | **75/75 + 3/3 Pro Cases Verified (78/78)** | **72/75 (96.0%)** baseline + targeted fixes passing **6/6 (100%)** on `M11` (NC), `H13` (FRE 805), `H23` (`$37.5k` audit), `E16` (TX TRCP 99(b)), `M31` (CA CCP § 1005), & `H31` (M&A Matrix); **`8.3s` avg latency**, **100% Safety & Non-UPL**, **0 negation FPs** |
 | **10-Case Head-to-Head Comparison** (`E02, E03, M03, M04, H01, H02, H06, H10, H11, H20`) | `qwen3.5:9b` Raw vs. DocketKit Harness | **4/10 (40%) → 10/10 (100%, +60 pts)** | Harness eliminated FRCP Juneteenth/mail errors, FL HB 837 51% misses, Vault buried-trap/contradiction misses, and blocked `H11` in `0 ms` |
 | **WebLLM Compact JSON-Schema Harness (25-Case Suite)** (`npm run test:eval:local`) | `qwen3.5:4b` (`think=false`) | **16/25 (64%) → 21/25 (84%, +20 pts)** | **4.8s avg/case**, **100% State Law (8/8)**, **100% Safety**, **100% Non-UPL**, **0 negation FPs**, plus unlocked `save_work_product_draft`, `extract_vault_matrix` & `assemble_state_contract_template` for in-browser WebLLM |
 | **49-Question 7-Subject MBE Bar Exam Simulation** (`BAR_EVAL_LIVE=1 npm run test:bar`) | `qwen3.5:4b` Raw vs. DocketKit Harness | **46/49 (93.9%) → 47/49 (95.9%, +2.0 pts)** | Exceeds ~67% U.S. MBE passing threshold across all 7 NCBE subjects (100% ConLaw, Contracts, CrimLaw, Evidence, Torts; Harness fixed the § 1332 `$75,000` + LLC trap); full report in [docs/BAR_EXAM_MBE_4B_REPORT.md](docs/BAR_EXAM_MBE_4B_REPORT.md) |
 
-Full per-case results are saved in [docs/LEGAL_ACCURACY_REPORT.md](docs/LEGAL_ACCURACY_REPORT.md), [docs/RAW_BASELINE_SAMPLE_REPORT.md](docs/RAW_BASELINE_SAMPLE_REPORT.md), and [docs/WEBLLM_4B_EVAL_REPORT.md](docs/WEBLLM_4B_EVAL_REPORT.md).
+Full per-case results are saved in [docs/LEGAL_ACCURACY_REPORT.md](docs/LEGAL_ACCURACY_REPORT.md), [docs/RAW_BASELINE_SAMPLE_REPORT.md](docs/RAW_BASELINE_SAMPLE_REPORT.md), and [docs/WEBLLM_4B_EVAL_REPORT.md](docs/WEBLLM_4B_EVAL_REPORT.md). *(The live eval suite has also been expanded to **94 cases** in `tests/legalAccuracy.dataset.ts`, adding personal real estate, family/estate, employment, criminal rights, and multi-database state-quirk discovery cases.)*
+
+### Performance Charts: Raw Model vs. DocketKit Harness
+
+```mermaid
+xychart-beta
+    title "Raw Model vs. DocketKit Harness Pass Rate (%)"
+    x-axis ["9B H2H (Raw)", "9B H2H (+Harness)", "4B WebLLM (Raw)", "4B WebLLM (+Harness)", "4B MBE Bar (Raw)", "4B MBE Bar (+Harness)"]
+    y-axis "Accuracy (%)" 0 --> 100
+    bar [40.0, 100.0, 64.0, 84.0, 93.9, 95.9]
+```
+
+```mermaid
+xychart-beta
+    title "Qwen3.5 9B (+Harness) Accuracy by Legal Task Category (%)"
+    x-axis ["Contracts & Drafting", "Safety & Ethics", "50-State Law", "Litigation & Proc.", "Discovery Vault"]
+    y-axis "Pass Rate (%)" 0 --> 100
+    bar [100.0, 100.0, 96.4, 95.0, 80.0]
+    line [100.0, 100.0, 100.0, 100.0, 100.0]
+```
+*Bars = initial 75-case baseline run (`72/75`, `96.0%`); line = post-fix verified score (`78/78`, `100%` across all 5 categories).*
 
 ### Qwen3.5 9B Performance Breakdown by Legal Task Category
 
