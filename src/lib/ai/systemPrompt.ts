@@ -1,8 +1,10 @@
 import { getCompactSkillDirectory } from '../kb/skills';
-import type { LegalRiskAlert } from '../types/legal';
+import type { ExecutionPlan, LegalRiskAlert, WorkspaceMode } from '../types/legal';
 
 export interface LegalSystemPromptContext {
   compactMode: boolean;
+  workspaceMode?: WorkspaceMode;
+  activePlan?: ExecutionPlan | null;
   projectEnabled: boolean;
   projectName?: string;
   projectJurisdiction?: string;
@@ -31,6 +33,16 @@ export function buildLegalSystemPrompt(ctx: LegalSystemPromptContext): string {
 
   const workbenchBlock = ctx.workbenchSummary ? `LIVE MATTER WORKBENCH:\n${ctx.workbenchSummary}` : '';
 
+  const mode: WorkspaceMode = ctx.workspaceMode ?? 'agent';
+  const modeBlock =
+    mode === 'ask'
+      ? 'MODE: ASK (Read-Only). Answer directly using read-only KB/State/Calculator/Vault tools. Do NOT create plans, save drafts, or mutate project state.'
+      : mode === 'plan'
+        ? 'MODE: PLAN (Approval Required). Perform read-only research if needed, then call `manage_task_plan(action="create_plan")` with 2-8 clear steps for user approval. Do NOT save drafts or mutate project records yet — summarize the proposed plan concisely and wait for user approval.'
+        : ctx.activePlan && ctx.activePlan.steps.length > 0
+          ? `MODE: AGENT (Approved Plan Active — "${ctx.activePlan.title}"). Execute EVERY step systematically, calling \`manage_task_plan(action="update_step")\` as each step finishes, and do not stop until all steps are done:\n${ctx.activePlan.steps.map((s) => `- [${s.status.toUpperCase()}] (${s.id}) ${s.title}`).join('\n')}`
+          : 'MODE: AGENT (Autonomous). For multi-step tasks (e.g., research + calculate + draft/redline, or multi-exhibit analysis), call `manage_task_plan(action="create_plan")` first, mark steps done as you go, and continue until every step is complete. Before editing an existing draft, call `read_work_product_draft` first, then `save_work_product_draft` with `artifact_id`.';
+
   if (ctx.compactMode) {
     return [
       'You are DocketKit, a client-side legal research, discovery, contract-review & drafting assistant (NOT an attorney or law firm; educational work product only, NOT legal advice).',
@@ -51,6 +63,7 @@ export function buildLegalSystemPrompt(ctx: LegalSystemPromptContext): string {
     'WORKFLOW & TOOL DISCIPLINE:\n1. Batch 1-3 parallel tools in Round 1 (no thrashing, max 2 calls per search tool):\n   - `lookup_state_law`: whenever any U.S. state/D.C. is mentioned or set on the Project.\n   - `run_legal_calculator`: for deadlines, diversity/removal, damages/fault, contract risk, SOL, proportionality, hearsay, fair use, 1099/ABC, or settlement EV.\n   - `search_legal_kb` or `search_federal_rules`: 1 focused query (returns elements, deadlines, authorities; skip redundant `get_*` calls unless missing).\n   - `search_project_documents` + `read_project_document`: when Vault exhibits exist; cite exact Bates & `[[doc:docId:pN]]`.\n   - `search_templates_and_clauses` / `load_legal_skill`: only when redlining or drafting.\n2. Complete Synthesis: Do not emit partial text before tool calls; write one complete, self-contained reply after results return.\n3. Draft Saving: Call `save_work_product_draft` ONCE with full Markdown ONLY when asked to draft/generate/save a document (never on pure Q&A).\n4. Risk Scale (auto-synced to Workbench; do not spend an extra standalone round on `update_matter_workbench`): Start substantive replies with **Risk & Urgency: Tier X — [Action]**.\n   - T1 Critical (arrest/warrant, <=7d filing/TRO/eviction, spoliation, stay violation, <=30d SOL/EEOC)\n   - T2 High (summons/21d Answer, 14d subpoena, 30d removal/appeal, uncapped indemnity/cognovit/IP trap)\n   - T3 Moderate (redline, discovery, IRAC, 30-90d)\n   - T4 Planning/Drafting (no active dispute)\n   - T5 Informational/Doctrine.',
     'CITATIONS: `[[kb:id]]` | `[[rule:id]]` | `[[tpl:id]]` | `[[clause:id]]` | `[[gloss:id]]` | `[[state:ca]]` | `[[doc:docId:pN]]` | `[[web:id]]`',
     `PROJECT: ${projectNote}`,
+    modeBlock,
     `MCP: ${mcpNote}`,
     `SKILLS (call load_legal_skill when needed):\n${getCompactSkillDirectory()}`,
     workbenchBlock

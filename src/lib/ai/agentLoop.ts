@@ -22,7 +22,9 @@ import type {
   TurnIntrospectionTrace
 } from '../types/ai';
 import type {
+  ArtifactEditReceipt,
   CitationAuditFinding,
+  ExecutionPlan,
   LegalArtifact,
   LegalArtifactKind,
   LegalCalculatorResult,
@@ -31,14 +33,16 @@ import type {
   MatterWorkbench,
   ProjectDocument,
   ProjectUpdateProposal,
-  WebCitationRef
+  WebCitationRef,
+  WorkspaceMode
 } from '../types/legal';
 import type { McpCallApprovalRequest, McpServerConfig } from '../types/mcp';
 import { formatAttachmentsForAgent } from '../utils/attachments';
+import { computeWordDiffStats } from '../utils/redlineDiff';
 import { buildCompactLegalPreGroundingBlock } from './compactPreGrounding';
 import { getProviderAdapter, PROVIDER_META } from './providers';
 import { buildLegalSystemPrompt } from './systemPrompt';
-import { LEGAL_TOOLS } from './toolDefinitions';
+import { LEGAL_TOOLS, MUTATING_LEGAL_TOOLS } from './toolDefinitions';
 import { executeLegalTool } from './toolExecutor';
 
 export interface McpRuntimeBridge {
@@ -63,12 +67,15 @@ export interface RunLegalAgentTurnOptions {
   baseUrl?: string;
   isLocalProvider?: boolean;
   reasoningDepth?: ReasoningDepth;
+  workspaceMode?: WorkspaceMode;
+  initialPlan?: ExecutionPlan | null;
   currentWorkbench?: MatterWorkbench;
   includeProjectContext: boolean;
   project: LegalProject | null;
   serializeProject: (compact: boolean) => Record<string, unknown>;
   getProjectDocuments: () => Promise<ProjectDocument[]>;
   getProjectDocumentById: (docId: string) => Promise<ProjectDocument | null>;
+  getWorkProductDraftById?: (artifactId: string) => Promise<LegalArtifact | null>;
   saveWorkProductDraft: (input: {
     artifactId?: string;
     kind: LegalArtifactKind;
@@ -93,6 +100,8 @@ export interface RunLegalAgentTurnOptions {
   onWebCitation?: (ref: WebCitationRef) => void;
   onProjectUpdateProposal?: (proposal: ProjectUpdateProposal) => void;
   onDraftArtifactSaved?: (artifact: LegalArtifact) => void;
+  onArtifactEditReceipt?: (receipt: ArtifactEditReceipt) => void;
+  onPlanUpdate?: (plan: ExecutionPlan) => void;
   onTraceUpdate?: (trace: TurnIntrospectionTrace) => void;
 }
 
@@ -103,6 +112,8 @@ export interface RunLegalAgentTurnResult {
   toolCalls: ToolCallRecord[];
   projectUpdateProposals: ProjectUpdateProposal[];
   createdArtifactIds: string[];
+  artifactEdits?: ArtifactEditReceipt[];
+  executionPlan?: ExecutionPlan | null;
   citationAudit: CitationAuditFinding[];
   trace?: TurnIntrospectionTrace;
   redactedByWatchdog?: boolean;
@@ -217,9 +228,82 @@ export async function runLegalAgentTurn(
   // =========================================================================
   // MULTI-ROUND LEGAL AGENT LOOP + MCP TOOL DISPATCH + WATCHDOG + CITATION AUDIT
   // =========================================================================
-  const maxRounds = compactMode ? 4 : 8;
+  const workspaceMode: WorkspaceMode = options.workspaceMode ?? 'agent';
+  const maxRounds =
+    workspaceMode === 'agent'
+      ? compactMode
+        ? 6
+        : 12
+      : compactMode
+        ? 4
+        : 6;
   const adapter = options.adapterOverride ?? getProviderAdapter(options.providerId);
-  const allTurnTools: ToolDefinition[] = [...LEGAL_TOOLS, ...mcpToolDefs];
+  const filteredLegalTools = LEGAL_TOOLS.filter((t) => {
+    if (workspaceMode === 'ask') {
+      return !MUTATING_LEGAL_TOOLS.has(t.name) && t.name !== 'manage_task_plan';
+    }
+    if (workspaceMode === 'plan') {
+      return !MUTATING_LEGAL_TOOLS.has(t.name);
+    }
+    return true;
+  });
+  const allTurnTools: ToolDefinition[] = [...filteredLegalTools, ...mcpToolDefs];
+
+  let activePlan: ExecutionPlan | null = options.initialPlan
+    ? {
+        ...options.initialPlan,
+        status: workspaceMode === 'agent' ? 'in_progress' : options.initialPlan.status,
+        steps: options.initialPlan.steps.map((s) => ({ ...s }))
+      }
+    : null;
+  if (activePlan && workspaceMode === 'agent') {
+    options.onPlanUpdate?.(activePlan);
+  }
+
+  // Silent, host-managed before/after document versioning tracker (100% transparent to the LLM)
+  const preTurnSnapshots = new Map<string, { beforeMarkdown: string; beforeVersion: number }>();
+  const editReceipts = new Map<string, ArtifactEditReceipt>();
+  const trackedSaveWorkProductDraft: RunLegalAgentTurnOptions['saveWorkProductDraft'] = async (
+    input
+  ) => {
+    if (input.artifactId && !preTurnSnapshots.has(input.artifactId) && options.getWorkProductDraftById) {
+      const existingBefore = await options.getWorkProductDraftById(input.artifactId);
+      if (existingBefore) {
+        preTurnSnapshots.set(input.artifactId, {
+          beforeMarkdown: existingBefore.contentMarkdown,
+          beforeVersion: existingBefore.revisions.length + 1
+        });
+      }
+    }
+    const saved = await options.saveWorkProductDraft(input);
+    if (saved) {
+      const pre = input.artifactId ? preTurnSnapshots.get(input.artifactId) : undefined;
+      const isNew = !pre;
+      const stats = pre
+        ? computeWordDiffStats(pre.beforeMarkdown, saved.contentMarkdown)
+        : {
+            addedWords: (saved.contentMarkdown.match(/\S+/g) ?? []).length,
+            removedWords: 0
+          };
+      const receipt: ArtifactEditReceipt = {
+        artifactId: saved.id,
+        title: saved.title,
+        kind: saved.kind,
+        isNew,
+        ...(pre ? { fromVersion: pre.beforeVersion, beforeMarkdown: pre.beforeMarkdown } : {}),
+        toVersion: saved.revisions.length + 1,
+        addedWords: stats.addedWords,
+        removedWords: stats.removedWords,
+        revisionNote:
+          input.revisionNote || (isNew ? 'Initial AI draft' : `AI updated to v${saved.revisions.length + 1}`),
+        afterMarkdown: saved.contentMarkdown,
+        savedAt: saved.updatedAt
+      };
+      editReceipts.set(saved.id, receipt);
+      options.onArtifactEditReceipt?.(receipt);
+    }
+    return saved;
+  };
 
   const workbenchSummary = summarizeWorkbenchForSystemContext(options.currentWorkbench);
   const detectedStateHint = (() => {
@@ -234,6 +318,8 @@ export async function runLegalAgentTurn(
   const systemPrompt =
     buildLegalSystemPrompt({
       compactMode,
+      workspaceMode,
+      activePlan,
       projectEnabled: options.includeProjectContext && Boolean(options.project),
       projectName: options.project?.name,
       projectJurisdiction: options.project?.jurisdiction,
@@ -306,6 +392,7 @@ export async function runLegalAgentTurn(
   let streamedThinking = '';
   let finalAssistantText = '';
   let continuationUsed = false;
+  let planContinuationNudges = 0;
   let emptyReplyRetried = false;
   let draftRetryUsed = false;
   let forceSynthesis = false;
@@ -514,9 +601,11 @@ export async function runLegalAgentTurn(
           continue;
         }
         const draftStillRequired =
+          workspaceMode === 'agent' &&
           /\b(?:save_work_product_draft|save\s+(?:the\s+|this\s+|a\s+|your\s+)?[\w\s-]{0,30}(?:draft|memo|brief|contract|nda|msa|letter|report|outline))\b/i.test(
             options.userText
-          ) && createdArtifactIds.length === 0;
+          ) &&
+          createdArtifactIds.length === 0;
         if (draftStillRequired && !draftRetryUsed && round < maxRounds - 1 && !compactMode) {
           draftRetryUsed = true;
           forceSynthesis = false;
@@ -530,6 +619,30 @@ export async function runLegalAgentTurn(
             role: 'user',
             content:
               'You drafted the analysis above, but did not yet call `save_work_product_draft`. Call `save_work_product_draft` ONCE now with the complete Markdown work product as requested, then give a concise confirmation.'
+          });
+          continue;
+        }
+        // Autonomous Agent Mode Plan Continuation: keep executing until all plan steps are completed!
+        const incompletePlanSteps =
+          workspaceMode === 'agent' && activePlan && activePlan.status !== 'completed'
+            ? activePlan.steps.filter((s) => s.status === 'pending' || s.status === 'in_progress')
+            : [];
+        if (
+          incompletePlanSteps.length > 0 &&
+          planContinuationNudges < 3 &&
+          round < maxRounds - 1 &&
+          !forceSynthesis
+        ) {
+          planContinuationNudges++;
+          agentMessages.push({
+            role: 'assistant',
+            content: turnResult.text,
+            rawGeminiSteps: turnResult.rawGeminiSteps,
+            rawAnthropicBlocks: turnResult.rawAnthropicBlocks
+          });
+          agentMessages.push({
+            role: 'user',
+            content: `[PLAN CONTINUATION] You still have ${incompletePlanSteps.length} incomplete plan step(s): ${incompletePlanSteps.map((s) => `${s.id} (${s.title})`).join('; ')}. Continue executing the next step using tools, mark steps done via \`manage_task_plan(action="update_step")\`, and only provide your final summary once all steps are complete.`
           });
           continue;
         }
@@ -655,12 +768,19 @@ export async function runLegalAgentTurn(
           } else {
             resultPayload = await executeLegalTool(tc.name, tc.arguments, {
               compactMode,
+              workspaceMode,
               includeProjectContext: options.includeProjectContext,
               project: options.project,
               serializeProject: options.serializeProject,
               getProjectDocuments: options.getProjectDocuments,
               getProjectDocumentById: options.getProjectDocumentById,
-              saveWorkProductDraft: options.saveWorkProductDraft,
+              getWorkProductDraftById: options.getWorkProductDraftById,
+              saveWorkProductDraft: trackedSaveWorkProductDraft,
+              getCurrentPlan: () => activePlan,
+              onPlanUpdate: (plan) => {
+                activePlan = plan;
+                options.onPlanUpdate?.(plan);
+              },
               isCloudOrExternalMcp,
               existingPreScreenAlerts: preScreenAlerts,
               fallbackUserText: combinedSafetyText,
@@ -738,20 +858,36 @@ export async function runLegalAgentTurn(
         }
       }
       const searchThrashing = Array.from(searchToolCounts.values()).some((c) => c >= 3);
+      const hasIncompletePlan =
+        workspaceMode === 'agent' &&
+        Boolean(activePlan?.steps.some((s) => s.status === 'pending' || s.status === 'in_progress'));
+      const planAwaitingApproval =
+        workspaceMode === 'plan' && activePlan?.status === 'awaiting_approval';
       const draftRequestedNotSaved =
+        workspaceMode === 'agent' &&
         /\b(?:save_work_product_draft|save\s+(?:the\s+|this\s+|a\s+|your\s+)?[\w\s-]{0,30}(?:draft|memo|brief|contract|nda|msa|letter|report|outline))\b/i.test(
           options.userText
-        ) && createdArtifactIds.length === 0;
+        ) &&
+        createdArtifactIds.length === 0;
       const overToolBudget =
         !draftRequestedNotSaved &&
+        !hasIncompletePlan &&
         executedToolRecords.length >= 5 &&
         !turnResult.toolCalls.some((tc) => tc.name === 'search_project_documents');
 
-      if (allDuplicates || workbenchCallsSoFar >= 2 || (searchThrashing && !draftRequestedNotSaved) || overToolBudget) {
+      if (
+        planAwaitingApproval ||
+        allDuplicates ||
+        workbenchCallsSoFar >= 2 ||
+        (searchThrashing && !draftRequestedNotSaved && !hasIncompletePlan) ||
+        overToolBudget
+      ) {
         forceSynthesis = true;
         agentMessages.push({
           role: 'user',
-          content: 'You have sufficient grounded authorities above. Provide your complete, structured legal analysis now without calling additional tools.'
+          content: planAwaitingApproval
+            ? 'The execution plan is now staged for user approval. Present a concise summary of the plan and ask the user to click Approve & Run or request revisions.'
+            : 'You have sufficient grounded authorities above. Provide your complete, structured legal analysis now without calling additional tools.'
         });
       }
     }
@@ -783,12 +919,15 @@ export async function runLegalAgentTurn(
 
     const finalTrace = buildTraceSnapshot(citationAudit);
     options.onTraceUpdate?.(finalTrace);
+    const artifactEdits = Array.from(editReceipts.values());
     return {
       preScreenAlerts,
       assistantText: finalText,
       toolCalls: executedToolRecords,
       projectUpdateProposals: proposals,
       createdArtifactIds,
+      ...(artifactEdits.length > 0 ? { artifactEdits } : {}),
+      ...(activePlan ? { executionPlan: activePlan } : {}),
       citationAudit,
       trace: finalTrace
     };

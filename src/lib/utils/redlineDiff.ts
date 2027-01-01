@@ -150,6 +150,14 @@ function escapeXml(s: string): string {
     .replace(/'/g, '&apos;');
 }
 
+export function computeWordDiffStats(
+  original: string,
+  revised: string
+): { addedWords: number; removedWords: number } {
+  const diff = computeWordDiff(original, revised);
+  return { addedWords: diff.insertions, removedWords: diff.deletions };
+}
+
 /**
  * Renders an accessible, XSS-safe visual redline HTML block showing green insertions
  * and red strikethrough deletions.

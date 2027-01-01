@@ -1,5 +1,10 @@
 import type { ToolDefinition } from '../types/ai';
 
+export const MUTATING_LEGAL_TOOLS = new Set([
+  'save_work_product_draft',
+  'propose_project_update'
+]);
+
 export const LEGAL_TOOLS: ToolDefinition[] = [
   {
     name: 'search_legal_kb',
@@ -457,6 +462,71 @@ export const LEGAL_TOOLS: ToolDefinition[] = [
         }
       },
       required: ['query']
+    }
+  },
+  {
+    name: 'read_work_product_draft',
+    description:
+      'Read the full current Markdown content and version number of an existing Work Product Studio draft by artifact_id before revising or redlining it.',
+    parameters: {
+      type: 'object',
+      properties: {
+        artifact_id: {
+          type: 'string',
+          description: 'Exact artifactId from get_project_context (e.g., "art_...").'
+        }
+      },
+      required: ['artifact_id']
+    }
+  },
+  {
+    name: 'manage_task_plan',
+    description:
+      'Create and track a structured multi-step execution plan for complex legal tasks (or propose a plan for user approval in Plan mode). Update each step as you complete it until all steps are done.',
+    parameters: {
+      type: 'object',
+      properties: {
+        action: {
+          type: 'string',
+          enum: ['create_plan', 'update_step', 'complete_plan'],
+          description: 'Plan action: create_plan to initialize steps, update_step to mark progress, complete_plan when finished.'
+        },
+        title: {
+          type: 'string',
+          description: 'Short plan title (required for create_plan).'
+        },
+        goal: {
+          type: 'string',
+          description: 'One-sentence objective of the plan.'
+        },
+        steps: {
+          type: 'array',
+          items: {
+            type: 'object',
+            properties: {
+              id: { type: 'string', description: 'Short step ID (e.g. "s1", "s2").' },
+              title: { type: 'string', description: 'Concise imperative step title (3-8 words).' },
+              detail: { type: 'string', description: 'Optional brief note on tool/deliverable.' }
+            },
+            required: ['title']
+          },
+          description: 'Ordered list of 2-8 distinct steps (for create_plan).'
+        },
+        step_id: {
+          type: 'string',
+          description: 'Step ID to update (for update_step, e.g. "s1").'
+        },
+        status: {
+          type: 'string',
+          enum: ['pending', 'in_progress', 'done', 'skipped', 'blocked'],
+          description: 'New step status (for update_step).'
+        },
+        output_note: {
+          type: 'string',
+          description: 'Optional 1-line summary of what this step produced.'
+        }
+      },
+      required: ['action']
     }
   }
 ];

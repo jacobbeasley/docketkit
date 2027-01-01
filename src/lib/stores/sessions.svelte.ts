@@ -1,4 +1,5 @@
 import type {
+  ExecutionPlan,
   IracNotes,
   IssueMatrixItem,
   LegalCalculatorResult,
@@ -6,7 +7,8 @@ import type {
   MatterWorkbench,
   RiskTier,
   WebCitationRef,
-  WorkflowPhase
+  WorkflowPhase,
+  WorkspaceMode
 } from '../types/legal';
 import type { ChatMessage, ChatSession, TurnIntrospectionTrace } from '../types/ai';
 import { compactAttachmentsForStorage } from '../utils/attachments';
@@ -55,13 +57,16 @@ export function createEmptyWorkbench(): MatterWorkbench {
 export function createNewSession(
   projectId: string | null = null,
   includeProjectContext = true,
-  title = 'New Legal Session'
+  title = 'New Legal Session',
+  workspaceMode: WorkspaceMode = 'agent'
 ): ChatSession {
   const now = new Date().toISOString();
   return {
     id: createId('chat'),
     projectId,
     includeProjectContext: projectId ? includeProjectContext : false,
+    workspaceMode,
+    activePlan: null,
     title,
     autoTitled: true,
     createdAt: now,
@@ -77,10 +82,16 @@ function migrateSession(raw: unknown): ChatSession | null {
   const obj = raw as Partial<ChatSession>;
   if (typeof obj.id !== 'string') return null;
   const emptyWb = createEmptyWorkbench();
+  const mode: WorkspaceMode =
+    obj.workspaceMode === 'ask' || obj.workspaceMode === 'plan' || obj.workspaceMode === 'agent'
+      ? obj.workspaceMode
+      : 'agent';
   return {
     id: obj.id,
     projectId: typeof obj.projectId === 'string' ? obj.projectId : null,
     includeProjectContext: obj.includeProjectContext !== false && Boolean(obj.projectId),
+    workspaceMode: mode,
+    activePlan: obj.activePlan ?? null,
     title: typeof obj.title === 'string' && obj.title.trim() ? obj.title : 'Legal Session',
     autoTitled: obj.autoTitled !== false,
     createdAt: typeof obj.createdAt === 'string' ? obj.createdAt : new Date().toISOString(),
@@ -399,6 +410,22 @@ class SessionsStore {
     const prop = msg?.projectUpdateProposals?.find((p) => p.id === proposalId);
     if (!prop) return;
     prop.status = status;
+    this.persist();
+  }
+
+  setWorkspaceMode(sessionId: string, mode: WorkspaceMode): void {
+    const session = this.sessions.find((s) => s.id === sessionId);
+    if (!session) return;
+    session.workspaceMode = mode;
+    session.updatedAt = new Date().toISOString();
+    this.persist();
+  }
+
+  setActivePlan(sessionId: string, plan: ExecutionPlan | null): void {
+    const session = this.sessions.find((s) => s.id === sessionId);
+    if (!session) return;
+    session.activePlan = plan ? { ...plan, steps: plan.steps.map((s) => ({ ...s })) } : null;
+    session.updatedAt = new Date().toISOString();
     this.persist();
   }
 

@@ -15,6 +15,7 @@ import type {
   ProjectParty
 } from '../types/legal';
 import { parseLegalDocumentText } from '../utils/legalDocumentParser';
+import { computeWordDiffStats } from '../utils/redlineDiff';
 import { splitTextIntoSyntheticPages } from '../utils/attachments';
 import {
   createId,
@@ -555,18 +556,43 @@ class ProjectsStore {
     templateId?: string;
     status?: LegalArtifact['status'];
     revisionNote?: string;
+    author?: 'user' | 'ai' | 'restore';
+    sessionId?: string;
   }): Promise<LegalArtifact> {
     const now = new Date().toISOString();
     const existing = input.artifactId ? await getVaultArtifact(input.artifactId) : null;
 
     let artifact: LegalArtifact;
     if (existing && existing.projectId === input.projectId) {
+      const normalizedPrev = existing.revisions.map((r, idx) => ({
+        id: r.id ?? `rev_${idx + 1}`,
+        versionNumber: r.versionNumber ?? idx + 1,
+        savedAt: r.savedAt,
+        author: r.author ?? ('user' as const),
+        note: r.note,
+        contentMarkdown: r.contentMarkdown,
+        ...(r.sessionId ? { sessionId: r.sessionId } : {}),
+        ...(r.diffSummary ? { diffSummary: r.diffSummary } : {})
+      }));
+      const prevVersionNum = normalizedPrev.length + 1;
+      const diffStats = computeWordDiffStats(existing.contentMarkdown, input.contentMarkdown);
       const revisions = [
-        ...existing.revisions.slice(-14),
+        ...normalizedPrev.slice(-29),
         {
+          id: createId('rev'),
+          versionNumber: prevVersionNum,
           savedAt: existing.updatedAt,
-          note: input.revisionNote || `Revision ${existing.revisions.length + 1}`,
-          contentMarkdown: existing.contentMarkdown
+          author: input.author ?? 'user',
+          note:
+            input.revisionNote ||
+            (input.author === 'ai'
+              ? `Before AI edit (v${prevVersionNum})`
+              : input.author === 'restore'
+                ? `Before restore (v${prevVersionNum})`
+                : `Revision v${prevVersionNum}`),
+          contentMarkdown: existing.contentMarkdown,
+          ...(input.sessionId ? { sessionId: input.sessionId } : {}),
+          diffSummary: diffStats
         }
       ];
       artifact = {
@@ -608,6 +634,31 @@ class ProjectsStore {
       this.persist();
     }
     return artifact;
+  }
+
+  async restoreArtifactRevision(
+    projectId: string,
+    artifactId: string,
+    revisionIndexOrId: number | string
+  ): Promise<LegalArtifact | null> {
+    const existing = await getVaultArtifact(artifactId);
+    if (!existing || existing.projectId !== projectId) return null;
+    const rev =
+      typeof revisionIndexOrId === 'number'
+        ? existing.revisions[revisionIndexOrId]
+        : existing.revisions.find((r, idx) => (r.id ?? `rev_${idx + 1}`) === revisionIndexOrId);
+    if (!rev) return null;
+    const targetLabel = rev.versionNumber ? `v${rev.versionNumber}` : 'previous version';
+    return this.saveArtifactDraft({
+      projectId,
+      artifactId,
+      kind: existing.kind,
+      title: existing.title,
+      contentMarkdown: rev.contentMarkdown,
+      status: existing.status,
+      author: 'restore',
+      revisionNote: `Restored ${targetLabel}`
+    });
   }
 
   async getProjectArtifacts(projectId: string): Promise<LegalArtifact[]> {

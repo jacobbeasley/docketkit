@@ -16,6 +16,7 @@
   import { sessionsStore } from '../../lib/stores/sessions.svelte';
   import { settingsStore } from '../../lib/stores/settings.svelte';
   import { wipeDocketKitStorage } from '../../lib/stores/storage';
+  import { buildTrackChangesDocxBytes, renderVisualRedlineHtml } from '../../lib/utils/redlineDiff';
   import type {
     LegalArtifact,
     LegalArtifactKind,
@@ -90,6 +91,19 @@
 
   // Work Product Studio
   let activeArtifact = $state<LegalArtifact | null>(null);
+  let compareRevIdx = $state<number | null>(null);
+  let reversedRevisions = $derived(
+    activeArtifact
+      ? activeArtifact.revisions
+          .map((rev, origIdx) => ({ rev, origIdx, vNum: rev.versionNumber ?? origIdx + 1 }))
+          .reverse()
+      : []
+  );
+  let comparedRevision = $derived(
+    activeArtifact && compareRevIdx !== null
+      ? activeArtifact.revisions[compareRevIdx] ?? null
+      : null
+  );
   let editorTitle = $state('');
   let editorMarkdown = $state('');
   let editorKind = $state<LegalArtifactKind>('research_memo');
@@ -1460,17 +1474,98 @@
           </div>
 
           {#if activeArtifact && activeArtifact.revisions.length > 0}
-            <div class="rev-strip">
-              <strong>Revisions:</strong>
-              {#each activeArtifact.revisions as rev, idx}
-                <button
-                  type="button"
-                  class="btn btn-sm"
-                  onclick={() => (editorMarkdown = rev.contentMarkdown)}
-                >
-                  Restore Rev {idx + 1}
-                </button>
-              {/each}
+            <div class="rev-history-panel">
+              <div class="rev-history-head">
+                <strong>🕒 Version History ({activeArtifact.revisions.length + 1} versions — current is v{activeArtifact.revisions.length + 1})</strong>
+                {#if compareRevIdx !== null}
+                  <button
+                    type="button"
+                    class="btn btn-sm"
+                    onclick={() => (compareRevIdx = null)}
+                  >
+                    Close Diff
+                  </button>
+                {/if}
+              </div>
+              <div class="rev-list">
+                {#each reversedRevisions as item (item.rev.id ?? item.origIdx)}
+                  <div class="rev-row">
+                    <div class="rev-info">
+                      <span class="badge">v{item.vNum}</span>
+                      <span class="badge badge-brand">
+                        {item.rev.author === 'ai' ? '⚡ AI' : item.rev.author === 'restore' ? '↩ Restore' : '👤 User'}
+                      </span>
+                      <span class="rev-note">{item.rev.note}</span>
+                      {#if item.rev.diffSummary}
+                        <span class="rev-delta-add">+{item.rev.diffSummary.addedWords}w</span>
+                        {#if item.rev.diffSummary.removedWords > 0}
+                          <span class="rev-delta-del">-{item.rev.diffSummary.removedWords}w</span>
+                        {/if}
+                      {/if}
+                      <span class="doc-meta">{new Date(item.rev.savedAt).toLocaleString()}</span>
+                    </div>
+                    <div class="rev-btns">
+                      <button
+                        type="button"
+                        class="btn btn-sm"
+                        onclick={() => (compareRevIdx = compareRevIdx === item.origIdx ? null : item.origIdx)}
+                      >
+                        {compareRevIdx === item.origIdx ? 'Hide Diff' : 'Diff vs Current'}
+                      </button>
+                      <button
+                        type="button"
+                        class="btn btn-sm"
+                        onclick={() => {
+                          const bytes = buildTrackChangesDocxBytes({
+                            title: `${activeArtifact!.title} (v${item.vNum} to Current)`,
+                            originalText: item.rev.contentMarkdown,
+                            revisedText: editorMarkdown,
+                            author: 'DocketKit'
+                          });
+                          const blob = new Blob([bytes.buffer as ArrayBuffer], {
+                            type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+                          });
+                          const url = URL.createObjectURL(blob);
+                          const a = document.createElement('a');
+                          a.href = url;
+                          a.download = `${activeArtifact!.title.replace(/[^a-z0-9-_]+/gi, '_').slice(0, 44)}_v${item.vNum}_diff.docx`;
+                          a.click();
+                          URL.revokeObjectURL(url);
+                        }}
+                      >
+                        .docx Diff
+                      </button>
+                      <button
+                        type="button"
+                        class="btn btn-sm btn-primary"
+                        onclick={async () => {
+                          const restored = await projectsStore.restoreArtifactRevision(
+                            project.id,
+                            activeArtifact!.id,
+                            item.rev.id ?? item.origIdx
+                          );
+                          if (restored) {
+                            activeArtifact = restored;
+                            editorMarkdown = restored.contentMarkdown;
+                            compareRevIdx = null;
+                          }
+                        }}
+                      >
+                        ↩ Restore v{item.vNum}
+                      </button>
+                    </div>
+                  </div>
+                {/each}
+              </div>
+
+              {#if comparedRevision && compareRevIdx !== null}
+                <div class="rev-diff-box">
+                  <div class="doc-meta" style="margin-bottom:6px">
+                    Comparing <strong>v{comparedRevision.versionNumber ?? compareRevIdx + 1}</strong> → <strong>Current (v{activeArtifact.revisions.length + 1})</strong>
+                  </div>
+                  {@html renderVisualRedlineHtml(comparedRevision.contentMarkdown, editorMarkdown).html}
+                </div>
+              {/if}
             </div>
           {/if}
         </div>
@@ -1485,6 +1580,86 @@
     grid-template-columns: 280px minmax(0, 1fr);
     gap: 14px;
     align-items: start;
+  }
+
+  .rev-history-panel {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+  }
+  .rev-history-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+  }
+  .rev-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .rev-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+  }
+  .rev-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+  }
+  .rev-note {
+    font-weight: 600;
+    color: var(--text);
+  }
+  .rev-delta-add {
+    color: #15803d;
+    font-weight: 700;
+  }
+  .rev-delta-del {
+    color: #b91c1c;
+    font-weight: 700;
+  }
+  .rev-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .rev-diff-box {
+    margin-top: 10px;
+    padding: 10px;
+    max-height: 320px;
+    overflow: auto;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg-surface);
+    font-size: 0.82rem;
+    line-height: 1.5;
+    white-space: pre-wrap;
+  }
+  .rev-diff-box :global(.redline-ins) {
+    background: #16a34a26;
+    color: #15803d;
+    text-decoration: underline;
+    padding: 0 2px;
+  }
+  .rev-diff-box :global(.redline-del) {
+    background: #dc262624;
+    color: #b91c1c;
+    text-decoration: line-through;
+    padding: 0 2px;
   }
 
   .proj-sidebar,
@@ -1826,15 +2001,6 @@
     max-height: 520px;
     overflow-y: auto;
     font-size: 0.86rem;
-  }
-
-  .rev-strip {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 6px;
-    margin-top: 8px;
-    font-size: 0.8rem;
   }
 
   .sub-head-row {

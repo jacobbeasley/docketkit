@@ -2,19 +2,41 @@
   import { appState } from '../../lib/stores/appState.svelte';
   import { projectsStore } from '../../lib/stores/projects.svelte';
   import type { ChatMessage } from '../../lib/types/ai';
-  import type { ProjectUpdateProposal, WebCitationRef } from '../../lib/types/legal';
+  import type {
+    ArtifactEditReceipt,
+    ExecutionPlan,
+    ProjectUpdateProposal,
+    WebCitationRef
+  } from '../../lib/types/legal';
   import { renderLegalMarkdown } from '../../lib/utils/markdown';
+  import ArtifactDiffCard from './ArtifactDiffCard.svelte';
+  import PlanApprovalCard from './PlanApprovalCard.svelte';
   import ToolCallTrace from './ToolCallTrace.svelte';
   import TurnInspector from './TurnInspector.svelte';
 
   interface Props {
     message: ChatMessage;
     webRefs?: WebCitationRef[];
+    busy?: boolean;
     onAcceptProposal?: (messageId: string, proposal: ProjectUpdateProposal) => void;
     onDismissProposal?: (messageId: string, proposalId: string) => void;
+    onApprovePlan?: (plan: ExecutionPlan) => void;
+    onRevisePlan?: (plan: ExecutionPlan) => void;
+    onDismissPlan?: (plan: ExecutionPlan) => void;
+    onRevertArtifactEdit?: (receipt: ArtifactEditReceipt) => Promise<void> | void;
   }
 
-  let { message, webRefs = [], onAcceptProposal, onDismissProposal }: Props = $props();
+  let {
+    message,
+    webRefs = [],
+    busy = false,
+    onAcceptProposal,
+    onDismissProposal,
+    onApprovePlan,
+    onRevisePlan,
+    onDismissPlan,
+    onRevertArtifactEdit
+  }: Props = $props();
   let inspectorOpen = $state(false);
 
   let htmlContent = $derived(
@@ -96,6 +118,16 @@
         <ToolCallTrace toolCalls={message.toolCalls} />
       {/if}
 
+      {#if message.executionPlan}
+        <PlanApprovalCard
+          plan={message.executionPlan}
+          {busy}
+          onApprove={onApprovePlan}
+          onRevise={onRevisePlan}
+          onDismiss={onDismissPlan}
+        />
+      {/if}
+
       <!-- svelte-ignore a11y_click_events_have_key_events -->
       <!-- svelte-ignore a11y_no_static_element_interactions -->
       <div class="md-body" onclick={handleMarkdownClick}>
@@ -106,8 +138,18 @@
         <span class="stream-cursor" aria-label="Streaming response">▍</span>
       {/if}
 
-      <!-- Created Work Product Draft Cards -->
-      {#if message.createdArtifactIds?.length}
+      <!-- Transparent Before/After AI Document Edit Receipts -->
+      {#if message.artifactEdits?.length}
+        <div class="draft-cards">
+          {#each message.artifactEdits as receipt (receipt.artifactId + '_' + receipt.toVersion)}
+            <ArtifactDiffCard
+              {receipt}
+              onOpenStudio={(artId) => appState.openProjectArtifact(artId)}
+              onRevert={onRevertArtifactEdit}
+            />
+          {/each}
+        </div>
+      {:else if message.createdArtifactIds?.length}
         <div class="draft-cards">
           {#each message.createdArtifactIds as artId}
             <div class="draft-card">

@@ -180,7 +180,76 @@
     sessionsStore.updateProposalStatus(session.id, messageId, proposalId, 'dismissed');
   }
 
-  async function submitPrompt(overrideText?: string) {
+  async function handleApprovePlan(plan: import('../../lib/types/legal').ExecutionPlan) {
+    if (sending) return;
+    const approved: import('../../lib/types/legal').ExecutionPlan = {
+      ...plan,
+      status: 'approved',
+      updatedAt: new Date().toISOString(),
+      steps: plan.steps.map((s) => ({ ...s }))
+    };
+    sessionsStore.setWorkspaceMode(session.id, 'agent');
+    sessionsStore.setActivePlan(session.id, approved);
+    // Mark plan on the message that proposed it as approved too
+    for (const msg of session.messages) {
+      if (msg.executionPlan?.id === plan.id) {
+        msg.executionPlan = approved;
+      }
+    }
+    sessionsStore.persist();
+    await submitPrompt(
+      `Execute the approved plan ("${plan.title}") step-by-step and complete every step.`,
+      approved
+    );
+  }
+
+  function handleRevisePlan(plan: import('../../lib/types/legal').ExecutionPlan) {
+    draft = `Please revise the "${plan.title}" plan: `;
+    requestAnimationFrame(() => composerInputEl?.focus());
+  }
+
+  function handleDismissPlan(plan: import('../../lib/types/legal').ExecutionPlan) {
+    const cancelled: import('../../lib/types/legal').ExecutionPlan = {
+      ...plan,
+      status: 'cancelled',
+      updatedAt: new Date().toISOString()
+    };
+    for (const msg of session.messages) {
+      if (msg.executionPlan?.id === plan.id) {
+        msg.executionPlan = cancelled;
+      }
+    }
+    if (session.activePlan?.id === plan.id) {
+      sessionsStore.setActivePlan(session.id, null);
+    }
+    sessionsStore.persist();
+  }
+
+  async function handleRevertArtifactEdit(
+    receipt: import('../../lib/types/legal').ArtifactEditReceipt
+  ) {
+    const targetProject =
+      (session.includeProjectContext
+        ? projectsStore.getProjectById(session.projectId) ?? projectsStore.activeProject
+        : projectsStore.activeProject) ?? null;
+    if (!targetProject || !receipt.fromVersion) return;
+    const current = await projectsStore.getArtifactById(receipt.artifactId);
+    if (!current) return;
+    const targetRev =
+      current.revisions.find((r) => r.versionNumber === receipt.fromVersion) ??
+      current.revisions[current.revisions.length - 1];
+    if (!targetRev) return;
+    await projectsStore.restoreArtifactRevision(
+      targetProject.id,
+      receipt.artifactId,
+      targetRev.id ?? current.revisions.indexOf(targetRev)
+    );
+  }
+
+  async function submitPrompt(
+    overrideText?: string,
+    approvedPlanOverride?: import('../../lib/types/legal').ExecutionPlan | null
+  ) {
     const rawText = (overrideText ?? draft).trim();
     const attachmentsToSend = overrideText ? [] : [...pendingAttachments];
     if ((!rawText && attachmentsToSend.length === 0) || sending || parsingFiles) return;
@@ -276,6 +345,8 @@
         baseUrl: settingsStore.activeBaseUrl,
         isLocalProvider: settingsStore.isLocalProvider,
         reasoningDepth: settingsStore.data.reasoningDepth,
+        workspaceMode: session.workspaceMode ?? 'agent',
+        initialPlan: approvedPlanOverride ?? null,
         currentWorkbench: session.workbench,
         includeProjectContext: Boolean(boundProject),
         project: boundProject,
@@ -284,12 +355,15 @@
         getProjectDocuments: () =>
           boundProject ? projectsStore.getProjectDocuments(boundProject.id) : Promise.resolve([]),
         getProjectDocumentById: (docId) => projectsStore.getDocumentById(docId),
+        getWorkProductDraftById: (artId) => projectsStore.getArtifactById(artId),
         saveWorkProductDraft: async (input) => {
           const targetProject = boundProject ?? projectsStore.activeProject;
           if (!targetProject) return null;
           return projectsStore.saveArtifactDraft({
             projectId: targetProject.id,
-            ...input
+            ...input,
+            author: 'ai',
+            sessionId
           });
         },
         mcpBridge:
@@ -360,6 +434,23 @@
           if (m && !(m.createdArtifactIds ?? []).includes(art.id)) {
             m.createdArtifactIds = [...(m.createdArtifactIds ?? []), art.id];
           }
+        },
+        onArtifactEditReceipt: (receipt) => {
+          ensureAssistantMsg();
+          const m = getAssistantMsg();
+          if (m) {
+            const others = (m.artifactEdits ?? []).filter((r) => r.artifactId !== receipt.artifactId);
+            m.artifactEdits = [...others, receipt];
+          }
+        },
+        onPlanUpdate: (plan) => {
+          sessionsStore.setActivePlan(sessionId, plan);
+          ensureAssistantMsg();
+          const m = getAssistantMsg();
+          if (m) {
+            m.executionPlan = { ...plan, steps: plan.steps.map((s) => ({ ...s })) };
+          }
+          scrollToBottom();
         },
         onTraceUpdate: (trace) => {
           if (assistantMsgId) sessionsStore.updateMessageTrace(sessionId, assistantMsgId, trace);
@@ -607,8 +698,13 @@
           <MessageBubble
             message={msg}
             webRefs={session.workbench.citedWebRefs}
+            busy={sending}
             onAcceptProposal={handleAcceptProposal}
             onDismissProposal={handleDismissProposal}
+            onApprovePlan={handleApprovePlan}
+            onRevisePlan={handleRevisePlan}
+            onDismissPlan={handleDismissPlan}
+            onRevertArtifactEdit={handleRevertArtifactEdit}
           />
         {/each}
       {/if}
@@ -687,6 +783,53 @@
         </div>
       {/if}
 
+      <div class="composer-mode-row">
+        <div class="mode-pill-group" role="radiogroup" aria-label="AI Workspace Mode">
+          <button
+            type="button"
+            class={['mode-pill', (session.workspaceMode ?? 'agent') === 'ask' && 'active']}
+            role="radio"
+            aria-checked={(session.workspaceMode ?? 'agent') === 'ask'}
+            title="Ask Mode: fast read-only legal research, Q&A, and calculators (no draft or project edits)"
+            disabled={sending}
+            onclick={() => sessionsStore.setWorkspaceMode(session.id, 'ask')}
+          >
+            💬 Ask
+          </button>
+          <button
+            type="button"
+            class={['mode-pill', (session.workspaceMode ?? 'agent') === 'agent' && 'active']}
+            role="radio"
+            aria-checked={(session.workspaceMode ?? 'agent') === 'agent'}
+            title="Agent Mode: plans multi-step tasks and executes all steps autonomously (with silent document versioning)"
+            disabled={sending}
+            onclick={() => sessionsStore.setWorkspaceMode(session.id, 'agent')}
+          >
+            ⚡ Agent
+          </button>
+          <button
+            type="button"
+            class={['mode-pill', (session.workspaceMode ?? 'agent') === 'plan' && 'active']}
+            role="radio"
+            aria-checked={(session.workspaceMode ?? 'agent') === 'plan'}
+            title="Plan Mode: researches read-only and drafts an execution plan for your approval before making edits"
+            disabled={sending}
+            onclick={() => sessionsStore.setWorkspaceMode(session.id, 'plan')}
+          >
+            📋 Plan
+          </button>
+        </div>
+        <span class="mode-hint">
+          {#if (session.workspaceMode ?? 'agent') === 'ask'}
+            Read-only Q&amp;A &amp; research
+          {:else if (session.workspaceMode ?? 'agent') === 'plan'}
+            Drafts plan for approval first
+          {:else}
+            Multi-step autonomous · auto-versioned
+          {/if}
+        </span>
+      </div>
+
       <div class="composer-row">
         <input
           bind:this={fileInputEl}
@@ -715,7 +858,11 @@
           bind:this={composerInputEl}
           class="field-textarea composer-input"
           rows="2"
-          placeholder="Ask a legal question, paste a contract clause, or pick a workflow above — click Send when ready..."
+          placeholder={(session.workspaceMode ?? 'agent') === 'ask'
+            ? 'Ask a read-only legal question, run a deadline/fault calculation, or search statutes — click Send...'
+            : (session.workspaceMode ?? 'agent') === 'plan'
+              ? 'Describe a multi-step legal task to draft an execution plan for your approval — click Send...'
+              : 'Ask a legal question, paste a contract clause, or request a multi-step brief/redline — click Send...'}
           bind:value={draft}
           onpaste={handlePaste}
         ></textarea>
@@ -765,6 +912,64 @@
   .workspace-shell.drag-active {
     outline: 3px dashed var(--brand);
     outline-offset: -4px;
+  }
+
+  .composer-mode-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0 0 6px;
+  }
+
+  .mode-pill-group {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 2px;
+    padding: 2px;
+    border-radius: 999px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-subtle);
+  }
+
+  .mode-pill {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 0.76rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+    min-height: 28px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .mode-pill.active {
+    background: var(--brand);
+    color: var(--brand-text, #fff);
+  }
+
+  .mode-pill:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  .mode-hint {
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  @media (max-width: 560px) {
+    .mode-hint {
+      display: none;
+    }
   }
 
   .conversations-pane {

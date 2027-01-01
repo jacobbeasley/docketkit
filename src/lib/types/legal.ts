@@ -496,9 +496,51 @@ export type LegalArtifactKind =
   | 'other';
 
 export interface ArtifactRevision {
+  id?: string;
+  versionNumber?: number;
   savedAt: string;
+  author?: 'user' | 'ai' | 'restore';
   note: string;
   contentMarkdown: string;
+  sessionId?: string;
+  diffSummary?: { addedWords: number; removedWords: number };
+}
+
+export interface ArtifactEditReceipt {
+  artifactId: string;
+  title: string;
+  kind: LegalArtifactKind;
+  isNew: boolean;
+  fromVersion?: number;
+  toVersion: number;
+  addedWords: number;
+  removedWords: number;
+  revisionNote: string;
+  beforeMarkdown?: string;
+  afterMarkdown: string;
+  savedAt: string;
+}
+
+export type WorkspaceMode = 'ask' | 'agent' | 'plan';
+
+export type PlanStepStatus = 'pending' | 'in_progress' | 'done' | 'skipped' | 'blocked';
+
+export interface TaskPlanStep {
+  id: string;
+  title: string;
+  detail?: string;
+  status: PlanStepStatus;
+  outputNote?: string;
+}
+
+export interface ExecutionPlan {
+  id: string;
+  title: string;
+  goal: string;
+  status: 'awaiting_approval' | 'approved' | 'in_progress' | 'completed' | 'cancelled';
+  steps: TaskPlanStep[];
+  createdAt: string;
+  updatedAt: string;
 }
 
 export interface LegalArtifact {

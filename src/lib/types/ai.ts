@@ -1,10 +1,13 @@
 import type {
+  ArtifactEditReceipt,
   CitationAuditFinding,
+  ExecutionPlan,
   LegalRiskAlert,
   MatterWorkbench,
   ParsedLegalExtract,
   ProjectUpdateProposal,
-  RiskTier
+  RiskTier,
+  WorkspaceMode
 } from './legal';
 
 export type ProviderId =
@@ -125,6 +128,8 @@ export interface ChatMessage {
   safetyIntercept?: SafetyIntercept;
   projectUpdateProposals?: ProjectUpdateProposal[];
   createdArtifactIds?: string[];
+  artifactEdits?: ArtifactEditReceipt[];
+  executionPlan?: ExecutionPlan;
   citationAudit?: CitationAuditFinding[];
   streaming?: boolean;
   aborted?: boolean;
@@ -135,6 +140,8 @@ export interface ChatSession {
   id: string;
   projectId: string | null;
   includeProjectContext: boolean;
+  workspaceMode?: WorkspaceMode;
+  activePlan?: ExecutionPlan | null;
   title: string;
   autoTitled: boolean;
   createdAt: string;

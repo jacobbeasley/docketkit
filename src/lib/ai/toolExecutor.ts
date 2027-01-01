@@ -22,6 +22,7 @@ import {
 import type { LegalCitationKind, WorkbenchPatch } from '../stores/sessions.svelte';
 import { createId } from '../stores/storage';
 import type {
+  ExecutionPlan,
   FederalRuleEntry,
   LegalArtifact,
   LegalArtifactKind,
@@ -30,10 +31,12 @@ import type {
   LegalCategory,
   LegalProject,
   LegalRiskAlert,
+  PlanStepStatus,
   ProjectDocument,
   ProjectUpdateProposal,
   RiskTier,
-  WebCitationRef
+  WebCitationRef,
+  WorkspaceMode
 } from '../types/legal';
 import {
   coerceCalculatorParams,
@@ -43,11 +46,13 @@ import {
 
 export interface LegalToolExecutionContext {
   compactMode: boolean;
+  workspaceMode?: WorkspaceMode;
   includeProjectContext: boolean;
   project: LegalProject | null;
   serializeProject: (compact: boolean) => Record<string, unknown>;
   getProjectDocuments: () => Promise<ProjectDocument[]>;
   getProjectDocumentById: (docId: string) => Promise<ProjectDocument | null>;
+  getWorkProductDraftById?: (artifactId: string) => Promise<LegalArtifact | null>;
   saveWorkProductDraft: (input: {
     artifactId?: string;
     kind: LegalArtifactKind;
@@ -56,6 +61,8 @@ export interface LegalToolExecutionContext {
     templateId?: string;
     revisionNote?: string;
   }) => Promise<LegalArtifact | null>;
+  getCurrentPlan?: () => ExecutionPlan | null;
+  onPlanUpdate?: (plan: ExecutionPlan) => void;
   isCloudOrExternalMcp: boolean;
   existingPreScreenAlerts?: LegalRiskAlert[];
   fallbackUserText?: string;
@@ -637,7 +644,12 @@ export async function executeLegalTool(
       ctx.onCitation?.('state', stateProfile.stateCode);
 
       let savedArtifactId: string | undefined;
-      if (args.save_to_project && ctx.includeProjectContext && ctx.project) {
+      if (
+        args.save_to_project &&
+        ctx.includeProjectContext &&
+        ctx.project &&
+        (ctx.workspaceMode ?? 'agent') === 'agent'
+      ) {
         const saved = await ctx.saveWorkProductDraft({
           kind: 'contract_draft',
           title: `${tpl.title} (${stateProfile.stateCode})`,
@@ -714,6 +726,136 @@ export async function executeLegalTool(
         })),
         officialLinks: res.officialLinks
       };
+    }
+
+    case 'read_work_product_draft': {
+      if (!ctx.includeProjectContext || !ctx.project) {
+        return { error: 'Project Context is disabled. Enable Project Context to read saved drafts.' };
+      }
+      const artifactId = String(args.artifact_id ?? '').trim();
+      if (!artifactId) return { error: 'artifact_id is required.' };
+      const draft = ctx.getWorkProductDraftById ? await ctx.getWorkProductDraftById(artifactId) : null;
+      if (!draft) {
+        return { error: `Draft '${artifactId}' not found in the active project.` };
+      }
+      return {
+        artifactId: draft.id,
+        title: draft.title,
+        kind: draft.kind,
+        status: draft.status,
+        versionNumber: draft.revisions.length + 1,
+        updatedAt: draft.updatedAt,
+        contentMarkdown: ctx.compactMode
+          ? draft.contentMarkdown.slice(0, 5000)
+          : draft.contentMarkdown
+      };
+    }
+
+    case 'manage_task_plan': {
+      const action = String(args.action ?? 'create_plan');
+      const now = new Date().toISOString();
+      const existing = ctx.getCurrentPlan?.() ?? null;
+
+      if (action === 'create_plan') {
+        const rawSteps = Array.isArray(args.steps) ? args.steps : [];
+        const steps = rawSteps
+          .slice(0, 10)
+          .map((item, idx) => {
+            const obj =
+              item && typeof item === 'object'
+                ? (item as Record<string, unknown>)
+                : { title: String(item ?? '') };
+            const title = String(obj.title ?? '').trim() || `Step ${idx + 1}`;
+            return {
+              id: typeof obj.id === 'string' && obj.id.trim() ? obj.id.trim() : `s${idx + 1}`,
+              title,
+              ...(typeof obj.detail === 'string' && obj.detail.trim()
+                ? { detail: obj.detail.trim() }
+                : {}),
+              status: (idx === 0 && ctx.workspaceMode !== 'plan' ? 'in_progress' : 'pending') as PlanStepStatus
+            };
+          });
+        if (steps.length === 0) {
+          return { error: 'create_plan requires a non-empty steps array.' };
+        }
+        const plan: ExecutionPlan = {
+          id: existing?.id ?? createId('plan'),
+          title: String(args.title ?? '').trim() || 'Legal Task Plan',
+          goal: String(args.goal ?? '').trim() || 'Complete the requested legal workflow.',
+          status: ctx.workspaceMode === 'plan' ? 'awaiting_approval' : 'in_progress',
+          steps,
+          createdAt: existing?.createdAt ?? now,
+          updatedAt: now
+        };
+        ctx.onPlanUpdate?.(plan);
+        return {
+          planId: plan.id,
+          status: plan.status,
+          stepCount: plan.steps.length,
+          note:
+            plan.status === 'awaiting_approval'
+              ? 'Plan drafted and awaiting user approval. Present a concise overview and wait for the user to approve.'
+              : 'Plan created. Execute step 1 now and update each step via manage_task_plan as you finish.'
+        };
+      }
+
+      if (action === 'update_step') {
+        if (!existing) {
+          return { error: 'No active plan exists yet. Call manage_task_plan(action="create_plan") first.' };
+        }
+        const stepId = String(args.step_id ?? '').trim();
+        const nextStatus = (String(args.status ?? 'done').trim() as PlanStepStatus) || 'done';
+        const outputNote = typeof args.output_note === 'string' ? args.output_note.trim() : undefined;
+        let matched = false;
+        const updatedSteps = existing.steps.map((s) => {
+          if (s.id === stepId || s.title.toLowerCase() === stepId.toLowerCase()) {
+            matched = true;
+            return {
+              ...s,
+              status: nextStatus,
+              ...(outputNote ? { outputNote } : {})
+            };
+          }
+          return s;
+        });
+        if (!matched) {
+          return {
+            error: `Step '${stepId}' not found. Available step IDs: ${existing.steps.map((s) => s.id).join(', ')}`
+          };
+        }
+        const allFinished = updatedSteps.every((s) => s.status === 'done' || s.status === 'skipped');
+        const nextPlan: ExecutionPlan = {
+          ...existing,
+          steps: updatedSteps,
+          status: allFinished ? 'completed' : 'in_progress',
+          updatedAt: now
+        };
+        ctx.onPlanUpdate?.(nextPlan);
+        const remaining = updatedSteps.filter((s) => s.status === 'pending' || s.status === 'in_progress');
+        return {
+          planId: nextPlan.id,
+          status: nextPlan.status,
+          completedCount: updatedSteps.filter((s) => s.status === 'done').length,
+          totalSteps: updatedSteps.length,
+          remainingSteps: remaining.map((s) => `${s.id}: ${s.title}`)
+        };
+      }
+
+      if (action === 'complete_plan') {
+        if (!existing) return { ok: true, note: 'No active plan to complete.' };
+        const nextPlan: ExecutionPlan = {
+          ...existing,
+          steps: existing.steps.map((s) =>
+            s.status === 'pending' || s.status === 'in_progress' ? { ...s, status: 'done' as const } : s
+          ),
+          status: 'completed',
+          updatedAt: now
+        };
+        ctx.onPlanUpdate?.(nextPlan);
+        return { planId: nextPlan.id, status: 'completed', totalSteps: nextPlan.steps.length };
+      }
+
+      return { error: `Unknown manage_task_plan action '${action}'.` };
     }
 
     default:
