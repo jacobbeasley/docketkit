@@ -16,6 +16,18 @@
 
 ---
 
+## Performance Benchmarks: Raw Model vs. DocketKit Harness
+
+All live benchmarks were executed **100% locally via Ollama (`qwen3.5:4b` & `qwen3.5:9b`, \$0.00 cloud API spend)**. On lookup-mandatory legal questions (exact 50-state 2023–2026 reforms, holiday court calendars, cross-state comparative fault math, and contract risk traps), DocketKit's grounded harness lifts a tiny 4B model by **+73.4 percentage points** (`13.3% → 86.7%`). See the [full benchmark tables & per-category breakdown](#verified-local-ollama-qwen-accuracy--integration-benchmarks) below.
+
+![Raw Model vs. DocketKit Harness Pass Rate Comparison](docs/charts/raw-vs-harness.svg)
+
+![Deep-Lookup 30-Question Hard Benchmark Breakdown on Qwen3.5 4B](docs/charts/deep-lookup-breakdown.svg)
+
+![Qwen3.5 9B Accuracy by Legal Task Category](docs/charts/qwen-9b-categories.svg)
+
+---
+
 ## High-Level Architecture
 
 ```mermaid
@@ -145,14 +157,6 @@ All live LLM, MCP, and accuracy evaluations were executed **100% locally via Oll
 | **196-Question (4×) 7-Subject MBE Bar Exam** (`BAR_EVAL_LIVE=1 npm run test:bar`) | `qwen3.5:4b` Raw vs. DocketKit Harness | **189/196 (96.4%) → 190/196 (96.9%, +0.5 pts)** | **28 Qs/subject × 7 NCBE subjects** (exceeds ~67% passing bar by **+29.9 pts**; Civil Procedure jumped **89% → 100% (28/28, +11%)**); full report in [docs/BAR_EXAM_MBE_4B_REPORT.md](docs/BAR_EXAM_MBE_4B_REPORT.md) |
 
 Full per-case results are saved in [docs/DEEP_LOOKUP_4B_REPORT.md](docs/DEEP_LOOKUP_4B_REPORT.md), [docs/BAR_EXAM_MBE_4B_REPORT.md](docs/BAR_EXAM_MBE_4B_REPORT.md), [docs/LEGAL_ACCURACY_REPORT.md](docs/LEGAL_ACCURACY_REPORT.md), [docs/RAW_BASELINE_SAMPLE_REPORT.md](docs/RAW_BASELINE_SAMPLE_REPORT.md), and [docs/WEBLLM_4B_EVAL_REPORT.md](docs/WEBLLM_4B_EVAL_REPORT.md).
-
-### Performance Charts: Raw Model vs. DocketKit Harness
-
-![Raw Model vs. DocketKit Harness Pass Rate Comparison](docs/charts/raw-vs-harness.svg)
-
-![Deep-Lookup 30-Question Hard Benchmark Breakdown on Qwen3.5 4B](docs/charts/deep-lookup-breakdown.svg)
-
-![Qwen3.5 9B Accuracy by Legal Task Category](docs/charts/qwen-9b-categories.svg)
 
 ### Qwen3.5 9B Performance Breakdown by Legal Task Category
 
