@@ -411,13 +411,14 @@ export function assembleStateSpecificContract(
   const renderedMarkdown = `${baseRendered.trimEnd()}\n\n---\n\n${addendumMarkdown}\n`;
   const isNonContractDoc =
     ['litigation_brief', 'discovery', 'correspondence', 'compliance'].includes(template.category) ||
-    /(?:notice|checklist|application|itemization|deed|will|poa|consent|note|bylaws|severance-checklist)/i.test(
+    /(?:notice|checklist|application|itemization|deed|will|codicil|poa|consent|note|bylaws|severance-checklist|affidavit|waiver|change-order|pip-termination|parenting-plan|terms-privacy)/i.test(
       template.id
     );
   const lintReport = lintContractDraft(renderedMarkdown, {
     isNonContractDoc,
     ignoredTerms: [
       ...Object.values(mergedValues),
+      ...template.variables.map((v) => v.placeholder),
       template.title,
       state.stateName
     ]

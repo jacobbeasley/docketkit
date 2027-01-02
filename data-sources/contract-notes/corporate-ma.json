@@ -41,7 +41,7 @@
         {
           "caseName": "Andrews v. John E. Smith's Sons Co.",
           "citation": "369 So. 2d 781 (Ala. 1979)",
-          "holding": "Recognizes a continuity-of-enterprise exception under which an asset purchaser continuing the seller's product line and operations may inherit tort liability despite an contractual exclusion of liabilities."
+          "holding": "Recognizes a continuity-of-enterprise exception under which an asset purchaser continuing the seller's product line and operations may inherit tort liability despite a contractual exclusion of liabilities."
         }
       ],
       "draftingTraps": [
@@ -261,8 +261,8 @@
       "landmarkCases": [
         {
           "caseName": "Auriga Capital Corp. v. Gatz Properties, LLC",
-          "citation": "40 A.3d 839 (Del. Ch. 2012), aff'd, 59 A.3d 1206 (Del. 2012)",
-          "holding": "Default fiduciary duties apply to Delaware LLC managers unless the LLC agreement clearly and unambiguously restricts or eliminates them (codified in 6 Del. C. § 18-1104)."
+          "citation": "40 A.3d 839 (Del. Ch. 2012), aff'd on other grounds sub nom. Gatz Properties, LLC v. Auriga Capital Corp., 59 A.3d 1206 (Del. 2012)",
+          "holding": "Court of Chancery reasoned that default fiduciary duties apply to Delaware LLC managers unless clearly and unambiguously restricted or eliminated in the LLC agreement (affirmed on contractual grounds on appeal and later codified in 6 Del. C. § 18-1104)."
         },
         {
           "caseName": "Elf Atochem North America, Inc. v. Jaffari",
@@ -285,7 +285,7 @@
           "holding": "Under the internal affairs doctrine, Delaware law—not California Corp. Code § 2115—governs the internal corporate voting rights of a Delaware corporation."
         },
         {
-          "caseName": "Ainslie v. Cantor Fitzgerald, L.P.",
+          "caseName": "Cantor Fitzgerald, L.P. v. Ainslie",
           "citation": "312 A.3d 674 (Del. 2024)",
           "holding": "Forfeiture-for-competition clauses in Delaware limited partnership agreements are enforceable under freedom of contract without traditional employment non-compete reasonableness scrutiny."
         }
@@ -1442,7 +1442,7 @@
       "landmarkCases": [
         {
           "caseName": "Martin v. Abbott Laboratories",
-          "citation": "102 Wn.2d 581 (1984)",
+          "citation": "102 Wash. 2d 581 (1984)",
           "holding": "Adopts the product-line successor liability exception in Washington, exposing an asset purchaser continuing a seller's product line to legacy product-liability claims despite contractual exclusions."
         }
       ],
@@ -1547,8 +1547,8 @@
         "landmarkCases": [
           {
             "caseName": "Auriga Capital Corp. v. Gatz Properties, LLC",
-            "citation": "40 A.3d 839 (Del. Ch. 2012), aff'd, 59 A.3d 1206 (Del. 2012)",
-            "holding": "Default fiduciary duties govern Delaware LLC managers unless clearly and unambiguously disclaimed in the LLC agreement."
+            "citation": "40 A.3d 839 (Del. Ch. 2012), aff'd on other grounds sub nom. Gatz Properties, LLC v. Auriga Capital Corp., 59 A.3d 1206 (Del. 2012)",
+            "holding": "Court of Chancery reasoned that default fiduciary duties govern Delaware LLC managers unless clearly and unambiguously disclaimed in the LLC agreement (affirmed on contractual grounds and codified in 6 Del. C. § 18-1104)."
           },
           {
             "caseName": "Elf Atochem North America, Inc. v. Jaffari",

@@ -171,7 +171,7 @@
         { "citation": "O.C.G.A. § 44-7-7", "rule": "Requires 60 days' notice from the landlord (30 days from the tenant) to terminate a tenancy at will." }
       ],
       "landmarkCases": [
-        { "caseName": "Thompson v. Crownover", "citation": "259 Ga. 126, 381 S.E.2d 283 (1989)", "holding": "Held that a residential landlord's statutory duty to keep rented premises in repair under O.C.G.A. § 44-7-13 is a matter of public policy that cannot be waived by lease provisions." }
+        { "caseName": "Thompson v. Crownover", "citation": "259 Ga. 126, 381 S.E.2d 283 (1989)", "holding": "Held that a residential landlord's statutory duty to keep rented premises in repair under O.C.G.A. § 44-7-13 is a matter of public policy that cannot be avoided merely because a hazardous defect is patent or known to the tenant, rejecting the equal-knowledge bar to tort liability." }
       ],
       "draftingTraps": [
         "Using a symmetric 30-day termination clause in a month-to-month lease violates O.C.G.A. § 44-7-7, which requires landlords to give 60 days' notice to terminate a tenancy at will.",
@@ -442,7 +442,7 @@
         { "citation": "NRS 118A.210 & 118A.330", "rule": "Caps late fees at 5% of periodic rent (after a 3-day grace period for monthly tenancies) and requires 24 hours' advance notice for non-emergency entry." }
       ],
       "landmarkCases": [
-        { "caseName": "Paullin v. Sutton", "citation": "102 Nev. 421, 724 P.2d 749 (1986)", "holding": "Interpreted residential landlord habitability duties and tenant statutory remedies under Nevada's Residential Landlord and Tenant Act (NRS Ch. 118A)." }
+        { "caseName": "Paullin v. Sutton", "citation": "102 Nev. 421, 724 P.2d 749 (1986)", "holding": "Held that retaliatory eviction for a tenant's habitability complaints violates Nevada's Residential Landlord and Tenant Act (NRS 118A.510), while limiting statutory recovery to actual damages and disallowing punitive damages absent express statutory authorization." }
       ],
       "draftingTraps": [
         "Charging a nonrefundable pet fee or administrative fee violates NRS 118A.242, which permits only a reasonable nonrefundable cleaning charge.",
@@ -677,7 +677,7 @@
         { "citation": "Utah Code § 78B-6-802(1)(c)", "rule": "Requires a 3-business-day Notice to Pay or Vacate for nonpayment of rent and 15 days' notice before period-end for month-to-month termination." }
       ],
       "landmarkCases": [
-        { "caseName": "Wade v. Jobe", "citation": "818 P.2d 1006 (Utah 1991)", "holding": "Adopted the implied warranty of habitability in Utah residential leases alongside the Utah Fit Premises Act, allowing tenants to raise breach as a defense and counterclaim." }
+        { "caseName": "Wade v. Jobe", "citation": "818 P.2d 1006 (Utah 1991)", "holding": "Adopted the common-law implied warranty of habitability in Utah residential leases (for a tenancy predating the Utah Fit Premises Act), allowing tenants to raise breach as a defense and counterclaim." }
       ],
       "draftingTraps": [
         "Collecting an application fee without first providing written disclosure of rent, all non-rent fees, unit availability, and screening criteria violates Utah Code § 57-22-4(3)–(4).",

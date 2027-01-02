@@ -254,8 +254,8 @@
       "landmarkCases": [
         {
           "caseName": "Manley v. Kellar",
-          "citation": "94 A.2d 219 (Del. Super. Ct. 1952)",
-          "holding": "Addressed landlord remedies upon tenant vacatur, lease covenants restricting assignment/subletting, and damages accounting upon re-entry."
+          "citation": "47 Del. 511, 94 A.2d 219 (Del. Super. Ct. 1952)",
+          "holding": "Held that where a lease requires written consent to sublet and authorizes re-entry for the tenant's account, the landlord has no duty to accept a defaulting tenant's proffered subtenant and may re-let for the tenant's account without accepting surrender."
         }
       ],
       "draftingTraps": [
@@ -390,7 +390,7 @@
       "landmarkCases": [
         {
           "caseName": "Marco Kona Warehouse v. Sharmilo, Inc.",
-          "citation": "7 Haw. App. 383, 768 P.2d 796 (1989)",
+          "citation": "7 Haw. App. 383, 768 P.2d 247 (1989)",
           "holding": "A commercial landlord must make reasonable efforts to mitigate damages after tenant abandonment and credit net re-letting rents against the defaulting tenant's obligations."
         }
       ],
@@ -694,7 +694,7 @@
         {
           "caseName": "Krasne v. Tedeschi & Grasso",
           "citation": "436 Mass. 103, 762 N.E.2d 841 (2002)",
-          "holding": "Upheld a commercial lease liquidated damages clause only where it represents a reasonable forecast of damages and does not operate as an unconscionable penalty."
+          "holding": "Held that termination of a commercial lease ends the tenant's obligation to pay rent absent a survival or indemnity clause, and where a survival clause applies the landlord must mitigate damages (with sale of the property cutting off future rent recovery)."
         }
       ],
       "draftingTraps": [
@@ -837,7 +837,7 @@
       ],
       "landmarkCases": [
         {
-          "caseName": "Bronken's Good Time Co. v. J.W. Brown & Associates",
+          "caseName": "Bronken's Good Time Co. v. J.W. Brown Associates",
           "citation": "203 Mont. 427, 661 P.2d 861 (1983)",
           "holding": "Confirmed that Montana applies general contract mitigation principles to commercial agreements, barring recovery of avoidable damages."
         }
@@ -895,7 +895,7 @@
       ],
       "landmarkCases": [
         {
-          "caseName": "Connor v. Southern Nevada Paving, Inc.",
+          "caseName": "Conner v. Southern Nevada Paving, Inc.",
           "citation": "103 Nev. 353, 741 P.2d 800 (1987)",
           "holding": "Confirmed that Nevada applies the contract duty to mitigate damages, requiring non-breaching commercial parties to take reasonable steps to minimize losses."
         }
@@ -1251,13 +1251,13 @@
         {
           "caseName": "Bove v. Transcom Electronics, Inc.",
           "citation": "116 R.I. 210, 353 A.2d 613 (1976)",
-          "holding": "Addressed commercial lease surrender, trade-fixture removal rights, and tenant waste/restoration liabilities at lease expiration."
+          "holding": "Held that a commercial lease may be terminated prior to expiration by surrender and acceptance evidenced by the landlord's acceptance of keys and surrounding conduct, and the landlord bears the burden of proving property damage occurred before surrender."
         }
       ],
       "draftingTraps": [
         "Under R.I. Gen. Laws § 34-18.1-9, commercial landlords have a statutory remedy for eviction after 15 days' rent delinquency and 5 days' demand; harmonize contractual cure periods carefully.",
         "Record a Memorandum of Lease under R.I. Gen. Laws § 34-11-1 for any commercial lease exceeding one year to protect the tenant's interest against third parties.",
-        "Clearly define trade-fixture ownership and end-of-term restoration obligations to prevent disputes like Bove v. Transcom Electronics."
+        "Clearly specify surrender procedures, key-return terms, and move-out inspection documentation to prevent unintended surrender-by-acceptance and damage-timing disputes like Bove v. Transcom Electronics."
       ]
     },
     "SC": {
@@ -1309,7 +1309,7 @@
         {
           "caseName": "Safari, Inc. v. Verdoorn",
           "citation": "446 N.W.2d 44 (S.D. 1989)",
-          "holding": "Confirmed that South Dakota applies contract principles to commercial lease defaults and scrutinizes penalty clauses that fail to reflect actual mitigated loss."
+          "holding": "Invalidated a forfeiture/liquidated-damages clause in a combined business-sale and commercial-lease transaction as an unenforceable penalty, limiting recovery to actual provable damages."
         }
       ],
       "draftingTraps": [
@@ -1439,7 +1439,7 @@
       "landmarkCases": [
         {
           "caseName": "O'Brien v. Black",
-          "citation": "162 Vt. 448, 648 A.2d 1373 (1994)",
+          "citation": "162 Vt. 448, 648 A.2d 1374 (1994)",
           "holding": "Held that a commercial landlord has an affirmative duty to make reasonable efforts to mitigate damages as soon as the landlord has notice of tenant abandonment."
         }
       ],
@@ -1498,7 +1498,7 @@
         {
           "caseName": "Hargis v. Mel-Mad Corp.",
           "citation": "46 Wash. App. 146, 730 P.2d 76 (1986)",
-          "holding": "A commercial landlord has a duty to make reasonable efforts to mitigate damages upon tenant abandonment."
+          "holding": "Recognized a commercial landlord's qualified forfeiture and mitigation duty upon tenant abandonment, while holding that a defaulting tenant is not entitled to credit for excess rent obtained on re-letting."
         }
       ],
       "draftingTraps": [
@@ -1809,7 +1809,7 @@
           {
             "caseName": "Hargis v. Mel-Mad Corp.",
             "citation": "46 Wash. App. 146, 730 P.2d 76 (1986)",
-            "holding": "Commercial landlords have an affirmative duty to mitigate damages upon tenant abandonment."
+            "holding": "Recognized commercial landlord mitigation and qualified forfeiture upon tenant abandonment, while holding that a defaulting tenant receives no credit for excess rent on re-letting."
           }
         ],
         "draftingTraps": [

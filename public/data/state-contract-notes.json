@@ -1,7 +1,7 @@
 {
   "source": "DocketKit 51-Jurisdiction State Practice Notes & Case Law Appendix",
   "attribution": "Apache-2.0 educational legal commentary — reference only, strictly excluded from rendered contract text.",
-  "dateGenerated": "2027-01-01",
+  "dateGenerated": "2027-01-02",
   "domainCount": 10,
   "stateCount": 51,
   "templateDomainMap": {
@@ -3215,7 +3215,7 @@
           {
             "caseName": "Andrews v. John E. Smith's Sons Co.",
             "citation": "369 So. 2d 781 (Ala. 1979)",
-            "holding": "Recognizes a continuity-of-enterprise exception under which an asset purchaser continuing the seller's product line and operations may inherit tort liability despite an contractual exclusion of liabilities."
+            "holding": "Recognizes a continuity-of-enterprise exception under which an asset purchaser continuing the seller's product line and operations may inherit tort liability despite a contractual exclusion of liabilities."
           }
         ],
         "draftingTraps": [
@@ -3435,8 +3435,8 @@
         "landmarkCases": [
           {
             "caseName": "Auriga Capital Corp. v. Gatz Properties, LLC",
-            "citation": "40 A.3d 839 (Del. Ch. 2012), aff'd, 59 A.3d 1206 (Del. 2012)",
-            "holding": "Default fiduciary duties apply to Delaware LLC managers unless the LLC agreement clearly and unambiguously restricts or eliminates them (codified in 6 Del. C. § 18-1104)."
+            "citation": "40 A.3d 839 (Del. Ch. 2012), aff'd on other grounds sub nom. Gatz Properties, LLC v. Auriga Capital Corp., 59 A.3d 1206 (Del. 2012)",
+            "holding": "Court of Chancery reasoned that default fiduciary duties apply to Delaware LLC managers unless clearly and unambiguously restricted or eliminated in the LLC agreement (affirmed on contractual grounds on appeal and later codified in 6 Del. C. § 18-1104)."
           },
           {
             "caseName": "Elf Atochem North America, Inc. v. Jaffari",
@@ -3459,7 +3459,7 @@
             "holding": "Under the internal affairs doctrine, Delaware law—not California Corp. Code § 2115—governs the internal corporate voting rights of a Delaware corporation."
           },
           {
-            "caseName": "Ainslie v. Cantor Fitzgerald, L.P.",
+            "caseName": "Cantor Fitzgerald, L.P. v. Ainslie",
             "citation": "312 A.3d 674 (Del. 2024)",
             "holding": "Forfeiture-for-competition clauses in Delaware limited partnership agreements are enforceable under freedom of contract without traditional employment non-compete reasonableness scrutiny."
           }
@@ -4616,7 +4616,7 @@
         "landmarkCases": [
           {
             "caseName": "Martin v. Abbott Laboratories",
-            "citation": "102 Wn.2d 581 (1984)",
+            "citation": "102 Wash. 2d 581 (1984)",
             "holding": "Adopts the product-line successor liability exception in Washington, exposing an asset purchaser continuing a seller's product line to legacy product-liability claims despite contractual exclusions."
           }
         ],
@@ -5604,8 +5604,8 @@
         "landmarkCases": [
           {
             "caseName": "Tough Turtle Turf, LLC v. Scott",
-            "citation": "139 Nev. Adv. Op. 47, 537 P.3d 883 (2023)",
-            "holding": "Held that NRS 613.195 does not require courts to rewrite fundamentally deficient or wholly overbroad non-compete agreements."
+            "citation": "139 Nev. 459, 537 P.3d 883 (2023)",
+            "holding": "Held that under NRS 613.195(6), Nevada courts must revise (blue-pencil) overbroad non-compete covenants when possible to make them reasonable, rather than invalidating them outright, unless doing so would require rewriting a fundamentally deficient agreement."
           }
         ],
         "draftingTraps": [
@@ -5702,7 +5702,7 @@
         "landmarkCases": [
           {
             "caseName": "Vigil v. Arzola",
-            "citation": "101 N.M. 687, 687 P.2d 1038 (1984)",
+            "citation": "102 N.M. 682, 699 P.2d 613 (Ct. App. 1983), rev'd in part on other grounds, 101 N.M. 687, 687 P.2d 1038 (1984)",
             "holding": "Recognized a retaliatory discharge tort when an at-will employee is terminated for acts public policy authorizes or encourages."
           }
         ],
@@ -6614,7 +6614,7 @@
           {
             "caseName": "Thompson v. Crownover",
             "citation": "259 Ga. 126, 381 S.E.2d 283 (1989)",
-            "holding": "Held that a residential landlord's statutory duty to keep rented premises in repair under O.C.G.A. § 44-7-13 is a matter of public policy that cannot be waived by lease provisions."
+            "holding": "Held that a residential landlord's statutory duty to keep rented premises in repair under O.C.G.A. § 44-7-13 is a matter of public policy that cannot be avoided merely because a hazardous defect is patent or known to the tenant, rejecting the equal-knowledge bar to tort liability."
           }
         ],
         "draftingTraps": [
@@ -7136,7 +7136,7 @@
           {
             "caseName": "Paullin v. Sutton",
             "citation": "102 Nev. 421, 724 P.2d 749 (1986)",
-            "holding": "Interpreted residential landlord habitability duties and tenant statutory remedies under Nevada's Residential Landlord and Tenant Act (NRS Ch. 118A)."
+            "holding": "Held that retaliatory eviction for a tenant's habitability complaints violates Nevada's Residential Landlord and Tenant Act (NRS 118A.510), while limiting statutory recovery to actual damages and disallowing punitive damages absent express statutory authorization."
           }
         ],
         "draftingTraps": [
@@ -7578,7 +7578,7 @@
           {
             "caseName": "Wade v. Jobe",
             "citation": "818 P.2d 1006 (Utah 1991)",
-            "holding": "Adopted the implied warranty of habitability in Utah residential leases alongside the Utah Fit Premises Act, allowing tenants to raise breach as a defense and counterclaim."
+            "holding": "Adopted the common-law implied warranty of habitability in Utah residential leases (for a tenancy predating the Utah Fit Premises Act), allowing tenants to raise breach as a defense and counterclaim."
           }
         ],
         "draftingTraps": [
@@ -8013,8 +8013,8 @@
         "landmarkCases": [
           {
             "caseName": "Manley v. Kellar",
-            "citation": "94 A.2d 219 (Del. Super. Ct. 1952)",
-            "holding": "Addressed landlord remedies upon tenant vacatur, lease covenants restricting assignment/subletting, and damages accounting upon re-entry."
+            "citation": "47 Del. 511, 94 A.2d 219 (Del. Super. Ct. 1952)",
+            "holding": "Held that where a lease requires written consent to sublet and authorizes re-entry for the tenant's account, the landlord has no duty to accept a defaulting tenant's proffered subtenant and may re-let for the tenant's account without accepting surrender."
           }
         ],
         "draftingTraps": [
@@ -8149,7 +8149,7 @@
         "landmarkCases": [
           {
             "caseName": "Marco Kona Warehouse v. Sharmilo, Inc.",
-            "citation": "7 Haw. App. 383, 768 P.2d 796 (1989)",
+            "citation": "7 Haw. App. 383, 768 P.2d 247 (1989)",
             "holding": "A commercial landlord must make reasonable efforts to mitigate damages after tenant abandonment and credit net re-letting rents against the defaulting tenant's obligations."
           }
         ],
@@ -8453,7 +8453,7 @@
           {
             "caseName": "Krasne v. Tedeschi & Grasso",
             "citation": "436 Mass. 103, 762 N.E.2d 841 (2002)",
-            "holding": "Upheld a commercial lease liquidated damages clause only where it represents a reasonable forecast of damages and does not operate as an unconscionable penalty."
+            "holding": "Held that termination of a commercial lease ends the tenant's obligation to pay rent absent a survival or indemnity clause, and where a survival clause applies the landlord must mitigate damages (with sale of the property cutting off future rent recovery)."
           }
         ],
         "draftingTraps": [
@@ -8596,7 +8596,7 @@
         ],
         "landmarkCases": [
           {
-            "caseName": "Bronken's Good Time Co. v. J.W. Brown & Associates",
+            "caseName": "Bronken's Good Time Co. v. J.W. Brown Associates",
             "citation": "203 Mont. 427, 661 P.2d 861 (1983)",
             "holding": "Confirmed that Montana applies general contract mitigation principles to commercial agreements, barring recovery of avoidable damages."
           }
@@ -8654,7 +8654,7 @@
         ],
         "landmarkCases": [
           {
-            "caseName": "Connor v. Southern Nevada Paving, Inc.",
+            "caseName": "Conner v. Southern Nevada Paving, Inc.",
             "citation": "103 Nev. 353, 741 P.2d 800 (1987)",
             "holding": "Confirmed that Nevada applies the contract duty to mitigate damages, requiring non-breaching commercial parties to take reasonable steps to minimize losses."
           }
@@ -9010,13 +9010,13 @@
           {
             "caseName": "Bove v. Transcom Electronics, Inc.",
             "citation": "116 R.I. 210, 353 A.2d 613 (1976)",
-            "holding": "Addressed commercial lease surrender, trade-fixture removal rights, and tenant waste/restoration liabilities at lease expiration."
+            "holding": "Held that a commercial lease may be terminated prior to expiration by surrender and acceptance evidenced by the landlord's acceptance of keys and surrounding conduct, and the landlord bears the burden of proving property damage occurred before surrender."
           }
         ],
         "draftingTraps": [
           "Under R.I. Gen. Laws § 34-18.1-9, commercial landlords have a statutory remedy for eviction after 15 days' rent delinquency and 5 days' demand; harmonize contractual cure periods carefully.",
           "Record a Memorandum of Lease under R.I. Gen. Laws § 34-11-1 for any commercial lease exceeding one year to protect the tenant's interest against third parties.",
-          "Clearly define trade-fixture ownership and end-of-term restoration obligations to prevent disputes like Bove v. Transcom Electronics."
+          "Clearly specify surrender procedures, key-return terms, and move-out inspection documentation to prevent unintended surrender-by-acceptance and damage-timing disputes like Bove v. Transcom Electronics."
         ]
       },
       "SC": {
@@ -9068,7 +9068,7 @@
           {
             "caseName": "Safari, Inc. v. Verdoorn",
             "citation": "446 N.W.2d 44 (S.D. 1989)",
-            "holding": "Confirmed that South Dakota applies contract principles to commercial lease defaults and scrutinizes penalty clauses that fail to reflect actual mitigated loss."
+            "holding": "Invalidated a forfeiture/liquidated-damages clause in a combined business-sale and commercial-lease transaction as an unenforceable penalty, limiting recovery to actual provable damages."
           }
         ],
         "draftingTraps": [
@@ -9198,7 +9198,7 @@
         "landmarkCases": [
           {
             "caseName": "O'Brien v. Black",
-            "citation": "162 Vt. 448, 648 A.2d 1373 (1994)",
+            "citation": "162 Vt. 448, 648 A.2d 1374 (1994)",
             "holding": "Held that a commercial landlord has an affirmative duty to make reasonable efforts to mitigate damages as soon as the landlord has notice of tenant abandonment."
           }
         ],
@@ -9257,7 +9257,7 @@
           {
             "caseName": "Hargis v. Mel-Mad Corp.",
             "citation": "46 Wash. App. 146, 730 P.2d 76 (1986)",
-            "holding": "A commercial landlord has a duty to make reasonable efforts to mitigate damages upon tenant abandonment."
+            "holding": "Recognized a commercial landlord's qualified forfeiture and mitigation duty upon tenant abandonment, while holding that a defaulting tenant is not entitled to credit for excess rent obtained on re-letting."
           }
         ],
         "draftingTraps": [
@@ -10841,7 +10841,7 @@
         ]
       },
       "TX": {
-        "summary": "Texas is a community-property, non-disclosure, title-and-escrow, non-judicial deed-of-trust state with zero transfer tax and the nation's strictest constitutional homestead protections (Art. XVI, § 50). Quitclaim deeds strip subsequent buyers of bona fide purchaser status (Geodyne Energy), residential contracts for deed and lease-options >180 days are heavily penalized under Tex. Prop. Code Ch. 5 Subch. D, and homestead mechanics' liens are void unless both spouses sign a written contract recorded before work starts. Statutory lien waivers (Tex. Prop. Code § 53.284) must be notarized.",
+        "summary": "Texas is a community-property, non-disclosure, title-and-escrow, non-judicial deed-of-trust state with zero transfer tax and the nation's strictest constitutional homestead protections (Art. XVI, § 50). Quitclaim deeds strip subsequent buyers of bona fide purchaser status (Geodyne Energy), residential contracts for deed and lease-options >180 days are heavily penalized under Tex. Prop. Code Ch. 5 Subch. D, and homestead mechanics' liens are void unless both spouses sign a written contract recorded before work starts. Statutory lien waivers (Tex. Prop. Code § 53.284) must follow statutory forms (HB 2237 eff. Jan. 1, 2022 repealed notarization for post-2021 contracts).",
         "keyStatutes": [
           {
             "citation": "Tex. Const. Art. XVI, § 50; Tex. Fam. Code § 5.001",
@@ -10857,7 +10857,7 @@
           },
           {
             "citation": "Tex. Prop. Code §§ 53.056, 53.254, 53.281, 53.284",
-            "rule": "Monthly fund-trapping notices (15th of 2nd/3rd month); homestead liens require a written contract signed by BOTH spouses and recorded before work begins; statutory lien waivers MUST be notarized."
+            "rule": "Monthly fund-trapping notices (15th of 2nd/3rd month); homestead liens require a written contract signed by BOTH spouses and recorded before work begins; statutory lien waivers must use § 53.284 forms (HB 2237 eff. Jan. 1, 2022 repealed notarization for post-2021 contracts)."
           }
         ],
         "landmarkCases": [
@@ -10875,7 +10875,7 @@
         "draftingTraps": [
           "Using a Quitclaim Deed in Texas clouds title and blocks BFP protection for 4 years (Geodyne Energy; Tex. Prop. Code § 13.006)—use a Texas Deed Without Warranty instead.",
           "Using a residential lease-option >180 days or a contract for deed on mortgaged Texas property without complying with Tex. Prop. Code Ch. 5 Subch. D (§ 5.085) gives the buyer a statutory right to rescind and recover all payments plus $100–$250/day accounting penalties.",
-          "Failing to have BOTH spouses sign and RECORD a residential remodeling contract before work begins voids any mechanics' lien on a Texas homestead (Tex. Prop. Code § 53.254), and unnotarized Texas statutory lien waivers are invalid (§ 53.281).",
+          "Failing to have BOTH spouses sign and RECORD a residential remodeling contract before work begins voids any mechanics' lien on a Texas homestead (Tex. Prop. Code § 53.254), and non-statutory Texas lien waivers are invalid (§ 53.281; HB 2237 repealed notarization for post-2021 contracts).",
           "Using a generic private mortgage/deed of trust for a non-purchase-money loan on a Texas homestead violates Tex. Const. Art. XVI, § 50(a)(6) and forfeits all principal and interest."
         ]
       },
@@ -11253,7 +11253,7 @@
           {
             "caseName": "In re Estate of Epperson",
             "citation": "284 Ark. 35, 679 S.W.2d 792 (1984)",
-            "holding": "Interpreted Arkansas probate revocation and pretermitted-spouse protections for wills executed prior to marriage."
+            "holding": "Upheld Arkansas's statutory one-year continuous marriage requirement (Ark. Stat. Ann. § 60-501) as a valid legislative condition on a surviving spouse's right to elect against a pre-marriage will and claim dower."
           }
         ],
         "draftingTraps": [
@@ -11289,7 +11289,7 @@
         "landmarkCases": [
           {
             "caseName": "In re Marriage of Bonds",
-            "citation": "24 Cal. 4th 1, 99 Cal. Rptr. 2d 252, 6 P.3d 739 (2000)",
+            "citation": "24 Cal. 4th 1, 99 Cal. Rptr. 2d 252, 5 P.3d 815 (2000)",
             "holding": "Analyzed voluntariness of unrepresented prenups under the UPAA, prompting California's legislature to enact the strict 7-day waiting period and counsel rules in Cal. Fam. Code § 1615(c)."
           },
           {
@@ -11414,14 +11414,14 @@
         ],
         "landmarkCases": [
           {
-            "caseName": "Melson v. Allman",
-            "citation": "244 A.2d 85 (Del. 1968)",
-            "holding": "Established Delaware's foundational rules on will execution formalities, testamentary capacity, and the evidentiary burden to prove undue influence."
+            "caseName": "In re Estate of Melson",
+            "citation": "711 A.2d 783 (Del. 1998)",
+            "holding": "Established Delaware's foundational rules on testamentary capacity and undue influence, holding that the burden of persuasion shifts to a beneficiary who actively drafted or procured the will while in a confidential relationship with a susceptible testator."
           },
           {
             "caseName": "Husband, J. v. Wife, J.",
-            "citation": "413 A.2d 1267 (Del. Fam. 1979)",
-            "holding": "Evaluated fairness, financial disclosure, and voluntary execution requirements for prenuptial agreements in Delaware Family Court."
+            "citation": "413 A.2d 1267 (Del. Fam. Ct. 1979)",
+            "holding": "Interpreted Delaware's 'real and substantial change of circumstances' standard under 13 Del. C. § 1519 for modifying or terminating post-divorce alimony awards, shaping the undue-hardship/undue-benefit analysis."
           }
         ],
         "draftingTraps": [
@@ -11457,13 +11457,13 @@
         "landmarkCases": [
           {
             "caseName": "Burtoff v. Burtoff",
-            "citation": "390 A.2d 989 (D.C. 1978)",
+            "citation": "418 A.2d 1085 (D.C. 1980)",
             "holding": "Foundational D.C. decision upholding antenuptial agreements where fair and reasonable or supported by full and frank disclosure of assets."
           },
           {
             "caseName": "Mesa v. United States",
             "citation": "875 A.2d 79 (D.C. 2005)",
-            "holding": "Reaffirmed D.C.'s recognition of common-law marriage upon clear and convincing proof of express mutual agreement in words of the present tense plus cohabitation."
+            "holding": "Reaffirmed D.C.'s recognition of common-law marriage upon proof by a preponderance of the evidence of an express mutual agreement in words of the present tense followed by cohabitation."
           }
         ],
         "draftingTraps": [
@@ -11621,7 +11621,7 @@
           {
             "caseName": "Liebelt v. Liebelt",
             "citation": "125 Idaho 302, 870 P.2d 9 (Ct. App. 1994)",
-            "holding": "Evaluated premarital agreement execution, disclosure, and characterization of separate versus community property under Idaho law."
+            "holding": "Affirmed that a prenuptial agreement may be mutually abandoned or rescinded when the spouses' subsequent conduct during the marriage is inconsistent with the agreement's continued existence."
           }
         ],
         "draftingTraps": [
@@ -11904,8 +11904,8 @@
           },
           {
             "caseName": "Millay v. McKay",
-            "citation": "2017 ME 39, 156 A.3d 1045",
-            "holding": "Upheld a prenuptial agreement executed without independent counsel where the spouse voluntarily signed with fair disclosure."
+            "citation": "2017 ME 39, 157 A.3d 218",
+            "holding": "Affirmed a divorce court's equitable division of marital and nonmarital property conducted independently of a prenuptial agreement that had been signed days before the wedding without independent counsel."
           }
         ],
         "draftingTraps": [
@@ -12105,7 +12105,7 @@
         "landmarkCases": [
           {
             "caseName": "Mabus v. Mabus",
-            "citation": "890 So. 2d 806 (Miss. 2003)",
+            "citation": "847 So. 2d 815 (Miss. 2003)",
             "holding": "Upheld a prenuptial agreement under Mississippi common law, emphasizing fundamental fairness, voluntary execution, and full financial disclosure."
           },
           {
@@ -12358,7 +12358,7 @@
           {
             "caseName": "Rogers v. Gordon",
             "citation": "404 N.J. Super. 213, 961 A.2d 11 (App. Div. 2008)",
-            "holding": "Analyzed full financial disclosure and independent counsel standards under New Jersey's UPAA."
+            "holding": "Upheld property-waiver provisions in a pre-UPAA (1981) prenuptial agreement under New Jersey common law where there was full financial disclosure and independent counsel, while allowing future alimony modification upon changed circumstances."
           }
         ],
         "draftingTraps": [
@@ -12400,7 +12400,7 @@
           {
             "caseName": "Matter of Estate of McKim",
             "citation": "1991-NMSC-020, 111 N.M. 517, 807 P.2d 215",
-            "holding": "Foundational New Mexico Supreme Court decision governing estate administration and fiduciary claims."
+            "holding": "Affirmed the imposition of constructive trusts on marital-era property transfers to prevent unjust enrichment despite an antenuptial agreement declaring pre-existing and after-acquired property separate."
           }
         ],
         "draftingTraps": [
@@ -12716,7 +12716,7 @@
           {
             "caseName": "Marsocci v. Marsocci",
             "citation": "911 A.2d 690 (R.I. 2006)",
-            "holding": "Held that under R.I. Gen. Laws § 15-17-6, a party challenging a prenuptial agreement must prove involuntariness OR unconscionability plus lack of disclosure by clear and convincing evidence."
+            "holding": "Held that under R.I. Gen. Laws § 15-17-6's conjunctive standard, a party challenging a prenuptial agreement must prove by clear and convincing evidence BOTH involuntariness AND unconscionability coupled with lack of fair disclosure/waiver."
           }
         ],
         "draftingTraps": [
@@ -12984,8 +12984,8 @@
         "landmarkCases": [
           {
             "caseName": "Sims v. Sims",
-            "citation": "55 Va. App. 340, 687 S.E.2d 340 (2009)",
-            "holding": "Strictly applied Va. Code § 20-151's high clear-and-convincing burden to set aside a marital agreement, confirming that both unconscionability and lack of disclosure/waiver must be proved."
+            "citation": "55 Va. App. 340, 685 S.E.2d 869 (2009)",
+            "holding": "Reversed the trial court and held a property settlement agreement unconscionable under Virginia's clear-and-convincing standard where a gross disparity in asset division was coupled with severe infirmity, vulnerability, and pecuniary necessity."
           },
           {
             "caseName": "Galloway v. Galloway",
@@ -14318,7 +14318,7 @@
           {
             "caseName": "Wilborn v. Bank One Corp.",
             "citation": "121 Ohio St. 3d 546, 906 N.E.2d 396 (2009)",
-            "holding": "Confirmed Ohio's settled common-law rule that contractual provisions obligating a debtor to pay a lender's attorney's fees upon default in non-commercial loans are void as against public policy."
+            "holding": "Reaffirmed Ohio's common-law rule that provisions requiring a borrower to pay a lender's attorney's fees upon default in non-commercial debt instruments are generally void as against public policy, while holding that a residential mortgage provision requiring reasonable attorney's fees as a condition of voluntary loan reinstatement is enforceable."
           }
         ],
         "draftingTraps": [
@@ -14932,9 +14932,9 @@
         ],
         "landmarkCases": [
           {
-            "caseName": "Tomlinson v. Racz",
-            "citation": "2013 Ark. 71, 425 S.W.3d 830",
-            "holding": "Confirmed that spoliation in Arkansas is addressed through trial-court evidentiary sanctions and adverse inference instructions requiring a showing of intentional destruction rather than a standalone tort."
+            "caseName": "Goff v. Harold Ives Trucking Co., Inc.",
+            "citation": "342 Ark. 143, 27 S.W.3d 387 (2000)",
+            "holding": "Declined to recognize intentional spoliation of evidence as an independent tort in Arkansas, confining remedies to trial-court discovery sanctions and adverse evidentiary inferences."
           }
         ],
         "draftingTraps": [
@@ -15078,7 +15078,7 @@
             "holding": "Held that an adverse-inference spoliation instruction in Delaware requires a preliminary finding of intentional or reckless destruction of evidence, not mere negligence."
           },
           {
-            "caseName": "Garner v. Wolfinbarger / Wal-Mart Stores, Inc. v. Indiana Elec. Workers Pension Trust Fund IBEW",
+            "caseName": "Wal-Mart Stores, Inc. v. Indiana Electrical Workers Pension Trust Fund IBEW",
             "citation": "95 A.3d 1264 (Del. 2014)",
             "holding": "Adopted the Garner fiduciary exception in Delaware, allowing stockholders showing good cause to pierce corporate attorney-client privilege in plenary and § 220 actions."
           }
@@ -15284,7 +15284,7 @@
         ]
       },
       "IN": {
-        "summary": "Indiana civil practice is governed by the Indiana Rules of Trial Procedure (Ind. Trial Rules), with a mandatory pre-suit notice requirement for 'uncured' deceptive acts under the Indiana Deceptive Consumer Sales Act (Ind. Code § 24-5-0.5-5(a)) and 180-day/270-day tort-claim notices for government defendants (Ind. Code §§ 34-13-3-6, -8). Indiana's anti-SLAPP statute (Ind. Code § 34-7-7) treats a motion to dismiss as summary judgment, stays non-relevant discovery, and mandates fees for prevailing defendants, and Indiana has adopted UIDDA (Ind. Code §§ 34-44.5-1-1 to -11). Indiana rejects first-party spoliation torts, remedying intentional destruction via missing-evidence adverse inferences under Cahoon v. Cummings.",
+        "summary": "Indiana civil practice is governed by the Indiana Rules of Trial Procedure (Ind. Trial Rules), with a mandatory pre-suit notice requirement for 'uncured' deceptive acts under the Indiana Deceptive Consumer Sales Act (Ind. Code § 24-5-0.5-5(a)) and 180-day/270-day tort-claim notices for government defendants (Ind. Code §§ 34-13-3-6, -8). Indiana's anti-SLAPP statute (Ind. Code § 34-7-7) treats a motion to dismiss as summary judgment, stays non-relevant discovery, and mandates fees for prevailing defendants, and Indiana has adopted UIDDA (Ind. Code §§ 34-44.5-1-1 to -11). Indiana rejects first-party spoliation torts (Gribben v. Wal-Mart Stores, Inc.), remedying intentional destruction via discovery sanctions and missing-evidence adverse inferences.",
         "keyStatutes": [
           {
             "citation": "Ind. Code § 24-5-0.5-5(a)",
@@ -15301,9 +15301,9 @@
         ],
         "landmarkCases": [
           {
-            "caseName": "Cahoon v. Cummings",
-            "citation": "734 N.E.2d 535 (Ind. 2000)",
-            "holding": "Confirmed that Indiana does not recognize an independent first-party spoliation tort, instead permitting an adverse-inference instruction where a party intentionally destroys evidence in its exclusive control."
+            "caseName": "Gribben v. Wal-Mart Stores, Inc.",
+            "citation": "824 N.E.2d 349 (Ind. 2005)",
+            "holding": "Held that Indiana does not recognize an independent first-party spoliation tort, confining remedies against parties to Trial Rule 37 discovery sanctions and adverse evidentiary inferences."
           }
         ],
         "draftingTraps": [
@@ -15593,7 +15593,7 @@
           },
           {
             "caseName": "Energy Policy Advocates v. Ellison",
-            "citation": "978 N.W.2d 884 (Minn. 2022)",
+            "citation": "980 N.W.2d 146 (Minn. 2022)",
             "holding": "Formally recognized the common-interest doctrine in Minnesota, preserving privilege when separate parties share communications in furtherance of a common legal interest."
           }
         ],
@@ -15696,7 +15696,7 @@
         ]
       },
       "NE": {
-        "summary": "Nebraska civil litigation under Neb. Rev. Stat. Ch. 25 and the Nebraska Court Rules of Discovery (Neb. Ct. R. Disc. §§ 6-301 to 6-337) caps interrogatories at 50 (§ 6-333) and has only a narrow anti-SLAPP statute (Neb. Rev. Stat. §§ 25-21,241 to 25-21,246) limited to public-permit/licensing applicants. Nebraska has adopted UIDDA (Neb. Rev. Stat. §§ 25-1273.01 to 25-1273.09) and requires no general pre-suit demand under the Nebraska Consumer Protection Act (§ 59-1601 et seq.). Nebraska enforces strict statutory lawyer-client privilege under Neb. Rev. Stat. § 27-503 (with implied 'at-issue' waiver under Unland v. City of Lincoln) and requires proof of intentional bad-faith destruction for severe spoliation sanctions.",
+        "summary": "Nebraska civil litigation under Neb. Rev. Stat. Ch. 25 and the Nebraska Court Rules of Discovery (Neb. Ct. R. Disc. §§ 6-301 to 6-337) caps interrogatories at 50 (§ 6-333) and has only a narrow anti-SLAPP statute (Neb. Rev. Stat. §§ 25-21,241 to 25-21,246) limited to public-permit/licensing applicants. Nebraska has adopted UIDDA (Neb. Rev. Stat. §§ 25-1273.01 to 25-1273.09) and requires no general pre-suit demand under the Nebraska Consumer Protection Act (§ 59-1601 et seq.). Nebraska enforces strict statutory lawyer-client privilege under Neb. Rev. Stat. § 27-503 (requiring affidavit-backed privilege logs and in camera review under Greenwalt v. Wal-Mart Stores, Inc.) and requires proof of intentional bad-faith destruction for severe spoliation sanctions.",
         "keyStatutes": [
           {
             "citation": "Neb. Ct. R. Disc. §§ 6-326(b)(5), 6-333 & 6-334(A)",
@@ -15713,15 +15713,15 @@
         ],
         "landmarkCases": [
           {
-            "caseName": "Unland v. City of Lincoln",
-            "citation": "247 Neb. 837, 530 N.W.2d 624 (1995)",
-            "holding": "Held that a litigant impliedly waives statutory attorney-client privilege under Neb. Rev. Stat. § 27-503 by affirmatively placing privileged communications 'at issue' in the litigation."
+            "caseName": "Greenwalt v. Wal-Mart Stores, Inc.",
+            "citation": "253 Neb. 32, 567 N.W.2d 560 (1997)",
+            "holding": "Established Nebraska's procedural framework for asserting attorney-client privilege and work-product protection, requiring an affidavit-backed prima facie showing, a document index/privilege log, and in camera review."
           }
         ],
         "draftingTraps": [
           "Serving a Nebraska nonparty document subpoena without providing the mandatory 10-day advance notice to opposing parties under Neb. Ct. R. Disc. § 6-334(A)(c)(2).",
           "Assuming broad anti-SLAPP protection exists in Nebraska—§§ 25-21,241 to -246 apply only to public-permit/licensing disputes.",
-          "Accidentally triggering implied privilege waiver under Unland v. City of Lincoln by pleading 'advice of counsel' or good-faith reliance in a motion or answer."
+          "Accidentally triggering implied 'at-issue' privilege waiver by pleading 'advice of counsel' or good-faith reliance in a motion or answer."
         ]
       },
       "NV": {
@@ -15744,7 +15744,7 @@
           {
             "caseName": "Las Vegas Sands Corp. v. Eighth Judicial District Court",
             "citation": "130 Nev. 118, 319 P.3d 618 (2014)",
-            "holding": "Held that reviewing privileged documents to refresh a witness's recollection before or during a deposition results in mandatory waiver of attorney-client privilege and work product under NRS 50.125."
+            "holding": "Held that reviewing privileged documents to refresh a witness's recollection before or while testifying waives attorney-client privilege and work-product protection under NRS 50.125, provided the opposing party makes a timely demand."
           },
           {
             "caseName": "Bass-Davis v. Davis",
@@ -15753,7 +15753,7 @@
           },
           {
             "caseName": "Canarelli v. Eighth Judicial District Court",
-            "citation": "136 Nev. 168, 464 P.3d 114 (2020)",
+            "citation": "136 Nev. 247, 464 P.3d 114 (2020)",
             "holding": "Declined to adopt a common-law fiduciary exception to Nevada's statutory attorney-client privilege, restricting exceptions strictly to NRS 49.115."
           }
         ],
@@ -15846,7 +15846,7 @@
           {
             "caseName": "Torres v. El Paso Electric Co.",
             "citation": "1999-NMSC-029, 127 N.M. 729, 987 P.2d 386",
-            "holding": "Established the elements of New Mexico's independent tort of intentional spoliation of evidence, holding that the duty to preserve attaches upon knowledge of the probability of a future lawsuit."
+            "holding": "Clarified New Mexico's independent tort of intentional spoliation of evidence, holding that pre-litigation destruction is actionable only if done with a sole intent to maliciously defeat or disrupt a potential lawsuit."
           }
         ],
         "draftingTraps": [
@@ -16235,7 +16235,7 @@
         ]
       },
       "UT": {
-        "summary": "Utah civil litigation under the Utah Rules of Civil Procedure (URCP) operates under a strict three-tier proportional discovery framework (URCP 26(c)(5)) that ties interrogatory, RFP, and total fact-deposition hour limits directly to the dollar amount in controversy (Tier 1 ≤$50k: 0 interrogatories, 5 RFPs, 3 total deposition hours!). Utah enacted the Uniform Public Expression Protection Act (UPEPA, Utah Code § 78B-25-101 et seq., eff. May 2023) providing strong anti-SLAPP dismissal, automatic discovery stay, and mandatory fees, and has adopted UIDDA (Utah Code §§ 78B-17-101 to -302). Utah rejects an independent spoliation tort (Hills v. United Service, Inc.), confining remedies to URCP 37 discovery sanctions.",
+        "summary": "Utah civil litigation under the Utah Rules of Civil Procedure (URCP) operates under a strict three-tier proportional discovery framework (URCP 26(c)(5)) that ties interrogatory, RFP, and total fact-deposition hour limits directly to the dollar amount in controversy (Tier 1 ≤$50k: 0 interrogatories, 5 RFPs, 3 total deposition hours!). Utah enacted the Uniform Public Expression Protection Act (UPEPA, Utah Code § 78B-25-101 et seq., eff. May 2023) providing strong anti-SLAPP dismissal, automatic discovery stay, and mandatory fees, and has adopted UIDDA (Utah Code §§ 78B-17-101 to -302). Utah rejects an independent spoliation tort (Hills v. United Parcel Service, Inc.), confining remedies to URCP 37 discovery sanctions.",
         "keyStatutes": [
           {
             "citation": "URCP Rule 26(a) & 26(c)(5)",
@@ -16252,7 +16252,7 @@
         ],
         "landmarkCases": [
           {
-            "caseName": "Hills v. United Service, Inc.",
+            "caseName": "Hills v. United Parcel Service, Inc.",
             "citation": "2010 UT 39, 232 P.3d 1049",
             "holding": "Declined to recognize an independent civil tort for third-party spoliation of evidence, holding that spoliation remedies are confined to the Utah Rules of Civil Procedure."
           }
@@ -17521,8 +17521,8 @@
         "landmarkCases": [
           {
             "caseName": "Auriga Capital Corp. v. Gatz Properties, LLC",
-            "citation": "40 A.3d 839 (Del. Ch. 2012), aff'd, 59 A.3d 1206 (Del. 2012)",
-            "holding": "Default fiduciary duties govern Delaware LLC managers unless clearly and unambiguously disclaimed in the LLC agreement."
+            "citation": "40 A.3d 839 (Del. Ch. 2012), aff'd on other grounds sub nom. Gatz Properties, LLC v. Auriga Capital Corp., 59 A.3d 1206 (Del. 2012)",
+            "holding": "Court of Chancery reasoned that default fiduciary duties govern Delaware LLC managers unless clearly and unambiguously disclaimed in the LLC agreement (affirmed on contractual grounds and codified in 6 Del. C. § 18-1104)."
           },
           {
             "caseName": "Elf Atochem North America, Inc. v. Jaffari",
@@ -18655,7 +18655,7 @@
           {
             "caseName": "Somora v. Marriott Corp.",
             "citation": "812 F. Supp. 917 (D. Minn. 1993)",
-            "holding": "Applied Minn. Stat. § 363A.31's strict 15-day rescission notice requirement to evaluate the validity of a release of Minnesota Human Rights Act claims."
+            "holding": "Evaluated the validity of an employee's release of Minnesota Human Rights Act claims under contract principles and a knowing-and-voluntary totality-of-the-circumstances standard, enforcing a clear release despite a later rescission attempt."
           }
         ],
         "draftingTraps": [
@@ -18781,7 +18781,7 @@
           {
             "caseName": "Waterjet Technology, Inc. v. Flow International Corp.",
             "citation": "140 Wash. 2d 313, 996 P.2d 598 (2000)",
-            "holding": "Confirmed that under RCW 49.44.140, invention assignment agreements must provide written statutory notice and cannot reach protected off-duty employee inventions."
+            "holding": "Held that written statutory notice under RCW 49.44.140(3) may be provided within the employment agreement itself and that overbroad assignment provisions are severed rather than invalidating the entire agreement, while protected off-duty inventions remain excluded."
           }
         ],
         "draftingTraps": [
@@ -19719,7 +19719,7 @@
           {
             "caseName": "Hargis v. Mel-Mad Corp.",
             "citation": "46 Wash. App. 146, 730 P.2d 76 (1986)",
-            "holding": "Commercial landlords have an affirmative duty to mitigate damages upon tenant abandonment."
+            "holding": "Recognized commercial landlord mitigation and qualified forfeiture upon tenant abandonment, while holding that a defaulting tenant receives no credit for excess rent on re-letting."
           }
         ],
         "draftingTraps": [
@@ -19986,7 +19986,7 @@
         ]
       },
       "TX": {
-        "summary": "A contractor CANNOT obtain a valid mechanics' lien on a Texas homestead unless the written contract sets forth the terms, is signed by BOTH spouses BEFORE work begins, and is recorded with the County Clerk (Tex. Prop. Code § 53.254). Residential contracts must also include statutory disclosure statements (§ 53.255) and RCLA notices (Ch. 27), and statutory lien waivers MUST be notarized.",
+        "summary": "A contractor CANNOT obtain a valid mechanics' lien on a Texas homestead unless the written contract sets forth the terms, is signed by BOTH spouses BEFORE work begins, and is recorded with the County Clerk (Tex. Prop. Code § 53.254). Residential contracts must also include statutory disclosure statements (§ 53.255) and RCLA notices (Ch. 27), and statutory lien waivers must substantially comply with § 53.284 forms (HB 2237 eff. Jan. 1, 2022 repealed notarization for post-2021 contracts).",
         "keyStatutes": [
           {
             "citation": "Tex. Prop. Code §§ 53.254, 53.255",
@@ -19994,12 +19994,12 @@
           },
           {
             "citation": "Tex. Prop. Code §§ 53.281, 53.284; Ch. 27 (RCLA)",
-            "rule": "Statutory conditional/unconditional lien waivers must be notarized; RCLA notice required in residential construction contracts."
+            "rule": "Statutory conditional/unconditional lien waivers must follow § 53.284 forms (HB 2237 repealed notarization for post-2021 contracts); RCLA notice required in residential construction contracts."
           }
         ],
         "draftingTraps": [
           "Having only one spouse sign a Texas residential remodeling contract—or failing to record it before starting work—completely voids the contractor's homestead lien.",
-          "Collecting unnotarized lien waivers violates Tex. Prop. Code § 53.281 and leaves the waiver unenforceable."
+          "Using non-statutory lien waiver forms violates Tex. Prop. Code § 53.281 and leaves the waiver unenforceable (notarization is still required only for pre-2022 contracts and recorded Releases of Lien)."
         ]
       },
       "NY": {
@@ -20590,7 +20590,7 @@
         "landmarkCases": [
           {
             "caseName": "In re Marriage of Bonds",
-            "citation": "24 Cal. 4th 1, 99 Cal. Rptr. 2d 252, 6 P.3d 739 (2000)",
+            "citation": "24 Cal. 4th 1, 99 Cal. Rptr. 2d 252, 5 P.3d 815 (2000)",
             "holding": "Prompted the California Legislature to enact Cal. Fam. Code § 1615(c)'s bright-line 7-day waiting period and independent-counsel safeguards."
           },
           {
@@ -22019,9 +22019,9 @@
         ],
         "landmarkCases": [
           {
-            "caseName": "First USA Management, Inc. v. Esmond",
-            "citation": "960 S.W.2d 625 (Tex. 1997)",
-            "holding": "Texas courts give effect to usury savings clauses when the contract is ambiguous, but a savings clause will not defeat usury when the contract's unambiguous terms exact an unlawful rate."
+            "caseName": "Nevels v. Harris",
+            "citation": "129 Tex. 190, 102 S.W.2d 1046 (1937)",
+            "holding": "Established Texas's interest-spreading doctrine and held that a properly drafted usury savings clause is given effect to avoid usury where contingent contract provisions might otherwise yield excess interest."
           }
         ],
         "draftingTraps": [
@@ -22092,9 +22092,9 @@
         ],
         "landmarkCases": [
           {
-            "caseName": "Grayson v. Platis",
-            "citation": "95 Wash. App. 824, 978 P.2d 1105 (1999)",
-            "holding": "A suretyship or guaranty obligation signed by one spouse does not bind community property unless the creditor proves the guaranty was undertaken for a genuine community benefit."
+            "caseName": "Nichols Hills Bank v. McCool",
+            "citation": "104 Wash. 2d 78, 701 P.2d 1114 (1985)",
+            "holding": "Held that a guaranty signed by one spouse without community benefit (such as guaranteeing an adult child's loan out of parental affection) is a gift of community credit under RCW 26.16.030(2) and does not bind marital community property absent both spouses' express or implied consent."
           }
         ],
         "draftingTraps": [
@@ -22115,9 +22115,9 @@
         ],
         "landmarkCases": [
           {
-            "caseName": "Bank One, Appleton, NA v. Reynolds",
-            "citation": "176 Wis. 2d 218, 500 N.W.2d 337 (Ct. App. 1993)",
-            "holding": "Confirmed that marital property recovery under a personal guaranty turns on compliance with Wis. Stat. § 766.55 and statutory marital-purpose / spousal-notice requirements."
+            "caseName": "Park Bank-West v. Mueller",
+            "citation": "151 Wis. 2d 476, 444 N.W.2d 754 (Ct. App. 1989)",
+            "holding": "Held under the Wisconsin Marital Property Act that a creditor's failure to provide spousal notice under Wis. Stat. § 766.56(3)(b) triggers the statutory penalty rather than barring classification as a family-purpose obligation or marital-property recovery under Wis. Stat. § 766.55."
           }
         ],
         "draftingTraps": [

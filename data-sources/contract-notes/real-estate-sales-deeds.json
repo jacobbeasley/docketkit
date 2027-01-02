@@ -1502,7 +1502,7 @@
       ]
     },
     "TX": {
-      "summary": "Texas is a community-property, non-disclosure, title-and-escrow, non-judicial deed-of-trust state with zero transfer tax and the nation's strictest constitutional homestead protections (Art. XVI, § 50). Quitclaim deeds strip subsequent buyers of bona fide purchaser status (Geodyne Energy), residential contracts for deed and lease-options >180 days are heavily penalized under Tex. Prop. Code Ch. 5 Subch. D, and homestead mechanics' liens are void unless both spouses sign a written contract recorded before work starts. Statutory lien waivers (Tex. Prop. Code § 53.284) must be notarized.",
+      "summary": "Texas is a community-property, non-disclosure, title-and-escrow, non-judicial deed-of-trust state with zero transfer tax and the nation's strictest constitutional homestead protections (Art. XVI, § 50). Quitclaim deeds strip subsequent buyers of bona fide purchaser status (Geodyne Energy), residential contracts for deed and lease-options >180 days are heavily penalized under Tex. Prop. Code Ch. 5 Subch. D, and homestead mechanics' liens are void unless both spouses sign a written contract recorded before work starts. Statutory lien waivers (Tex. Prop. Code § 53.284) must follow statutory forms (HB 2237 eff. Jan. 1, 2022 repealed notarization for post-2021 contracts).",
       "keyStatutes": [
         {
           "citation": "Tex. Const. Art. XVI, § 50; Tex. Fam. Code § 5.001",
@@ -1518,7 +1518,7 @@
         },
         {
           "citation": "Tex. Prop. Code §§ 53.056, 53.254, 53.281, 53.284",
-          "rule": "Monthly fund-trapping notices (15th of 2nd/3rd month); homestead liens require a written contract signed by BOTH spouses and recorded before work begins; statutory lien waivers MUST be notarized."
+          "rule": "Monthly fund-trapping notices (15th of 2nd/3rd month); homestead liens require a written contract signed by BOTH spouses and recorded before work begins; statutory lien waivers must use § 53.284 forms (HB 2237 eff. Jan. 1, 2022 repealed notarization for post-2021 contracts)."
         }
       ],
       "landmarkCases": [
@@ -1536,7 +1536,7 @@
       "draftingTraps": [
         "Using a Quitclaim Deed in Texas clouds title and blocks BFP protection for 4 years (Geodyne Energy; Tex. Prop. Code § 13.006)—use a Texas Deed Without Warranty instead.",
         "Using a residential lease-option >180 days or a contract for deed on mortgaged Texas property without complying with Tex. Prop. Code Ch. 5 Subch. D (§ 5.085) gives the buyer a statutory right to rescind and recover all payments plus $100–$250/day accounting penalties.",
-        "Failing to have BOTH spouses sign and RECORD a residential remodeling contract before work begins voids any mechanics' lien on a Texas homestead (Tex. Prop. Code § 53.254), and unnotarized Texas statutory lien waivers are invalid (§ 53.281).",
+        "Failing to have BOTH spouses sign and RECORD a residential remodeling contract before work begins voids any mechanics' lien on a Texas homestead (Tex. Prop. Code § 53.254), and non-statutory Texas lien waivers are invalid (§ 53.281; HB 2237 repealed notarization for post-2021 contracts).",
         "Using a generic private mortgage/deed of trust for a non-purchase-money loan on a Texas homestead violates Tex. Const. Art. XVI, § 50(a)(6) and forfeits all principal and interest."
       ]
     },
@@ -1844,7 +1844,7 @@
         ]
       },
       "TX": {
-        "summary": "A contractor CANNOT obtain a valid mechanics' lien on a Texas homestead unless the written contract sets forth the terms, is signed by BOTH spouses BEFORE work begins, and is recorded with the County Clerk (Tex. Prop. Code § 53.254). Residential contracts must also include statutory disclosure statements (§ 53.255) and RCLA notices (Ch. 27), and statutory lien waivers MUST be notarized.",
+        "summary": "A contractor CANNOT obtain a valid mechanics' lien on a Texas homestead unless the written contract sets forth the terms, is signed by BOTH spouses BEFORE work begins, and is recorded with the County Clerk (Tex. Prop. Code § 53.254). Residential contracts must also include statutory disclosure statements (§ 53.255) and RCLA notices (Ch. 27), and statutory lien waivers must substantially comply with § 53.284 forms (HB 2237 eff. Jan. 1, 2022 repealed notarization for post-2021 contracts).",
         "keyStatutes": [
           {
             "citation": "Tex. Prop. Code §§ 53.254, 53.255",
@@ -1852,12 +1852,12 @@
           },
           {
             "citation": "Tex. Prop. Code §§ 53.281, 53.284; Ch. 27 (RCLA)",
-            "rule": "Statutory conditional/unconditional lien waivers must be notarized; RCLA notice required in residential construction contracts."
+            "rule": "Statutory conditional/unconditional lien waivers must follow § 53.284 forms (HB 2237 repealed notarization for post-2021 contracts); RCLA notice required in residential construction contracts."
           }
         ],
         "draftingTraps": [
           "Having only one spouse sign a Texas residential remodeling contract—or failing to record it before starting work—completely voids the contractor's homestead lien.",
-          "Collecting unnotarized lien waivers violates Tex. Prop. Code § 53.281 and leaves the waiver unenforceable."
+          "Using non-statutory lien waiver forms violates Tex. Prop. Code § 53.281 and leaves the waiver unenforceable (notarization is still required only for pre-2022 contracts and recorded Releases of Lien)."
         ]
       },
       "NY": {

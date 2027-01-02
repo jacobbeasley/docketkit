@@ -134,7 +134,7 @@
         {
           "caseName": "In re Estate of Epperson",
           "citation": "284 Ark. 35, 679 S.W.2d 792 (1984)",
-          "holding": "Interpreted Arkansas probate revocation and pretermitted-spouse protections for wills executed prior to marriage."
+          "holding": "Upheld Arkansas's statutory one-year continuous marriage requirement (Ark. Stat. Ann. § 60-501) as a valid legislative condition on a surviving spouse's right to elect against a pre-marriage will and claim dower."
         }
       ],
       "draftingTraps": [
@@ -212,7 +212,7 @@
       "landmarkCases": [
         {
           "caseName": "In re Marriage of Bonds",
-          "citation": "24 Cal. 4th 1, 99 Cal. Rptr. 2d 252, 6 P.3d 739 (2000)",
+          "citation": "24 Cal. 4th 1, 99 Cal. Rptr. 2d 252, 5 P.3d 815 (2000)",
           "holding": "Analyzed voluntariness of unrepresented prenups under the UPAA, prompting California's legislature to enact the strict 7-day waiting period and counsel rules in Cal. Fam. Code § 1615(c)."
         },
         {
@@ -338,13 +338,13 @@
       "landmarkCases": [
         {
           "caseName": "Burtoff v. Burtoff",
-          "citation": "390 A.2d 989 (D.C. 1978)",
+          "citation": "418 A.2d 1085 (D.C. 1980)",
           "holding": "Foundational D.C. decision upholding antenuptial agreements where fair and reasonable or supported by full and frank disclosure of assets."
         },
         {
           "caseName": "Mesa v. United States",
           "citation": "875 A.2d 79 (D.C. 2005)",
-          "holding": "Reaffirmed D.C.'s recognition of common-law marriage upon clear and convincing proof of express mutual agreement in words of the present tense plus cohabitation."
+          "holding": "Reaffirmed D.C.'s recognition of common-law marriage upon proof by a preponderance of the evidence of an express mutual agreement in words of the present tense followed by cohabitation."
         }
       ],
       "draftingTraps": [
@@ -379,14 +379,14 @@
       ],
       "landmarkCases": [
         {
-          "caseName": "Melson v. Allman",
-          "citation": "244 A.2d 85 (Del. 1968)",
-          "holding": "Established Delaware's foundational rules on will execution formalities, testamentary capacity, and the evidentiary burden to prove undue influence."
+          "caseName": "In re Estate of Melson",
+          "citation": "711 A.2d 783 (Del. 1998)",
+          "holding": "Established Delaware's foundational rules on testamentary capacity and undue influence, holding that the burden of persuasion shifts to a beneficiary who actively drafted or procured the will while in a confidential relationship with a susceptible testator."
         },
         {
           "caseName": "Husband, J. v. Wife, J.",
-          "citation": "413 A.2d 1267 (Del. Fam. 1979)",
-          "holding": "Evaluated fairness, financial disclosure, and voluntary execution requirements for prenuptial agreements in Delaware Family Court."
+          "citation": "413 A.2d 1267 (Del. Fam. Ct. 1979)",
+          "holding": "Interpreted Delaware's 'real and substantial change of circumstances' standard under 13 Del. C. § 1519 for modifying or terminating post-divorce alimony awards, shaping the undue-hardship/undue-benefit analysis."
         }
       ],
       "draftingTraps": [
@@ -586,7 +586,7 @@
         {
           "caseName": "Liebelt v. Liebelt",
           "citation": "125 Idaho 302, 870 P.2d 9 (Ct. App. 1994)",
-          "holding": "Evaluated premarital agreement execution, disclosure, and characterization of separate versus community property under Idaho law."
+          "holding": "Affirmed that a prenuptial agreement may be mutually abandoned or rescinded when the spouses' subsequent conduct during the marriage is inconsistent with the agreement's continued existence."
         }
       ],
       "draftingTraps": [
@@ -911,8 +911,8 @@
         },
         {
           "caseName": "Millay v. McKay",
-          "citation": "2017 ME 39, 156 A.3d 1045",
-          "holding": "Upheld a prenuptial agreement executed without independent counsel where the spouse voluntarily signed with fair disclosure."
+          "citation": "2017 ME 39, 157 A.3d 218",
+          "holding": "Affirmed a divorce court's equitable division of marital and nonmarital property conducted independently of a prenuptial agreement that had been signed days before the wedding without independent counsel."
         }
       ],
       "draftingTraps": [
@@ -1070,7 +1070,7 @@
       "landmarkCases": [
         {
           "caseName": "Mabus v. Mabus",
-          "citation": "890 So. 2d 806 (Miss. 2003)",
+          "citation": "847 So. 2d 815 (Miss. 2003)",
           "holding": "Upheld a prenuptial agreement under Mississippi common law, emphasizing fundamental fairness, voluntary execution, and full financial disclosure."
         },
         {
@@ -1313,7 +1313,7 @@
         {
           "caseName": "Rogers v. Gordon",
           "citation": "404 N.J. Super. 213, 961 A.2d 11 (App. Div. 2008)",
-          "holding": "Analyzed full financial disclosure and independent counsel standards under New Jersey's UPAA."
+          "holding": "Upheld property-waiver provisions in a pre-UPAA (1981) prenuptial agreement under New Jersey common law where there was full financial disclosure and independent counsel, while allowing future alimony modification upon changed circumstances."
         }
       ],
       "draftingTraps": [
@@ -1355,7 +1355,7 @@
         {
           "caseName": "Matter of Estate of McKim",
           "citation": "1991-NMSC-020, 111 N.M. 517, 807 P.2d 215",
-          "holding": "Foundational New Mexico Supreme Court decision governing estate administration and fiduciary claims."
+          "holding": "Affirmed the imposition of constructive trusts on marital-era property transfers to prevent unjust enrichment despite an antenuptial agreement declaring pre-existing and after-acquired property separate."
         }
       ],
       "draftingTraps": [
@@ -1639,7 +1639,7 @@
         {
           "caseName": "Marsocci v. Marsocci",
           "citation": "911 A.2d 690 (R.I. 2006)",
-          "holding": "Held that under R.I. Gen. Laws § 15-17-6, a party challenging a prenuptial agreement must prove involuntariness OR unconscionability plus lack of disclosure by clear and convincing evidence."
+          "holding": "Held that under R.I. Gen. Laws § 15-17-6's conjunctive standard, a party challenging a prenuptial agreement must prove by clear and convincing evidence BOTH involuntariness AND unconscionability coupled with lack of fair disclosure/waiver."
         }
       ],
       "draftingTraps": [
@@ -1870,8 +1870,8 @@
       "landmarkCases": [
         {
           "caseName": "Sims v. Sims",
-          "citation": "55 Va. App. 340, 687 S.E.2d 340 (2009)",
-          "holding": "Strictly applied Va. Code § 20-151's high clear-and-convincing burden to set aside a marital agreement, confirming that both unconscionability and lack of disclosure/waiver must be proved."
+          "citation": "55 Va. App. 340, 685 S.E.2d 869 (2009)",
+          "holding": "Reversed the trial court and held a property settlement agreement unconscionable under Virginia's clear-and-convincing standard where a gross disparity in asset division was coupled with severe infirmity, vulnerability, and pecuniary necessity."
         },
         {
           "caseName": "Galloway v. Galloway",
@@ -2094,7 +2094,7 @@
         "landmarkCases": [
           {
             "caseName": "In re Marriage of Bonds",
-            "citation": "24 Cal. 4th 1, 99 Cal. Rptr. 2d 252, 6 P.3d 739 (2000)",
+            "citation": "24 Cal. 4th 1, 99 Cal. Rptr. 2d 252, 5 P.3d 815 (2000)",
             "holding": "Prompted the California Legislature to enact Cal. Fam. Code § 1615(c)'s bright-line 7-day waiting period and independent-counsel safeguards."
           },
           {

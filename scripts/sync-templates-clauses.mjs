@@ -303,7 +303,7 @@ Dear {{candidate_name}},
 
 - **Compensation & Classification:** **{{base_salary}}**, paid on the Company's standard payroll schedule, subject to required tax withholdings. *[Verify federal FLSA & {{state_name}} exempt salary threshold!]*
 - **Benefits & Equity:** Eligible for standard company benefits per plan documents *[and separate Board-approved Equity Grant Agreement, if applicable]*.
-- **At-Will Employment:** Your employment with {{company_name}} is **at-will**, meaning either you or the Company may end the employment relationship at any time, with or without cause or advance notice (except where modified by {{state_name}} statute). Only a written agreement signed by the CEO may alter at-will status.
+- **At-Will Employment & Governing Law:** Your employment with {{company_name}} is governed by **{{state_name}}** law and is **at-will**, meaning either you or the Company may end the employment relationship at any time, with or without cause or advance notice (except where modified by {{state_name}} statute — for example, Montana's Wrongful Discharge from Employment Act, MCA § 39-2-901 et seq., requires an explicit written probationary period of up to 12–18 months, after which termination requires "good cause"). Stated annual compensation is for convenience only and does not imply a fixed term. Only a written agreement signed by the CEO may alter at-will status.
 - **Conditions:** Contingent upon I-9 work authorization verification and signing the Company's Confidentiality & Invention Assignment Agreement *[stripped of any unenforceable non-compete under {{state_name}} law]*.
 
 **Accepted & Agreed:** ___________________________  **Date:** _______________`
@@ -336,11 +336,11 @@ Dear {{candidate_name}},
 1. **Final Wages (Unconditional):** All earned wages and accrued payable PTO will be paid by the statutory deadline in **{{governing_state}}** regardless of whether Employee signs this Agreement.
 2. **Severance Consideration:** Conditioned on signing and not revoking this Agreement, Employer will pay **{{severance_amount}}** (less payroll withholdings) *[plus COBRA subsidy if applicable]*.
 3. **General Release & Mandatory Agency Carve-Outs:** Releases waivable claims through the execution date, **EXPRESSLY EXCLUDING**: workers' compensation, unemployment insurance, vested retirement benefits, and the protected right to file a charge, participate in an investigation, or receive a whistleblower award from the **EEOC, NLRB, SEC, or state civil rights agencies**.
-4. **OWBPA / ADEA Protections (If Employee is Age 40+):**
-   - Advised in writing to consult with an attorney prior to signing.
-   - **[21 days individual / 45 days group layoff + OWBPA decisional-unit disclosure]** to consider this Agreement.
-   - **7 calendar days** following execution to revoke in writing (Agreement is not effective until revocation period expires).
-5. **State-Specific Statutory Provisions ({{governing_state}}):** *[Insert Cal. Civ. Code § 1542 waiver / state-required language if applicable.]*`
+4. **OWBPA / ADEA & State Review/Revocation Protections:**
+   - Advised in writing to consult with an attorney prior to signing (required for **all ages** in CA SB 331 >=5 business days, NY GOL § 5-336, IL WTA, and OR).
+   - **21 calendar days** (individual age 40+) or **45 calendar days** (group layoff + OWBPA decisional-unit disclosure) to consider this Agreement.
+   - **7 calendar days** following execution to revoke in writing under OWBPA (**15 calendar days** by hand delivery or certified mail for **all ages** releasing Minnesota Human Rights Act claims under **Minn. Stat. § 363A.31**). Agreement is not effective until the applicable revocation period expires.
+5. **State-Specific Statutory Provisions ({{governing_state}}):** Express statutory unknown-claims waiver applies where required (**Cal. Civ. Code § 1542**, **Mont. Code Ann. § 28-1-1602**, **N.D. Cent. Code § 9-13-02**, **S.D. Codified Laws § 20-7-11**). Nothing in any confidentiality or non-disparagement clause restricts lawful reporting of unlawful employment practices or NLRA Section 7 protected concerted activity (CA SB 331, NY GOL § 5-336, WA RCW 49.44.211, CO POWR Act).`
   },
   {
     id: 'tpl-demand-letter',

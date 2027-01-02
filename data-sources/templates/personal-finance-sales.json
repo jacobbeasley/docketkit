@@ -634,7 +634,8 @@
     "summary": "A release of liability, assumption-of-risk, and emergency medical consent waiver signed by an adult participant prior to engaging in a recreational, fitness, volunteer, or community event. Waives claims for ordinary negligence while explicitly carving out gross negligence, reckless conduct, and intentional harm.",
     "stateClauseHooks": [
       "governing_law",
-      "consumer_udap"
+      "consumer_udap",
+      "jury_waiver"
     ],
     "notarizationOrWitnessNote": "Notarization is not typically required, but organizers should collect a clearly dated signature before the activity begins and retain signed copies for at least the duration of the state's personal-injury statute of limitations.",
     "variables": [

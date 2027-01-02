@@ -1,7 +1,7 @@
 {
   "source": "DocketKit 50-State + D.C. Public-Domain State Law Reference",
   "attribution": "Compiled reference pointers to official U.S. State Legislature, Judiciary, and State Bar portals. Statutory limits, filing deadlines, and case law change frequently — always verify current codified law via official state portals or live DuckDuckGo state search before relying on them.",
-  "dateGenerated": "2027-01-01",
+  "dateGenerated": "2027-01-02",
   "count": 51,
   "states": [
     {
@@ -5005,7 +5005,7 @@
         "constructionAndLiens": {
           "preliminaryNoticeRule": "Monthly fund-trapping notices required for subcontractors and suppliers (Tex. Prop. Code § 53.056): written notice must be sent to owner and original contractor by the 15th day of the 3rd month (commercial) or 2nd month (residential) after each month unpaid work was furnished. Homestead liens also require a written contract signed by both spouses and recorded before work begins (Tex. Prop. Code § 53.254).",
           "statutoryLienWaiverForms": true,
-          "statutoryLienCitation": "Tex. Prop. Code Ch. 53 (§ 53.001 et seq.) and Tex. Prop. Code § 53.284 (mandatory statutory conditional/unconditional progress and final lien waiver and release forms; must be notarized under § 53.281).",
+          "statutoryLienCitation": "Tex. Prop. Code Ch. 53 (§ 53.001 et seq.) and Tex. Prop. Code §§ 53.281, 53.284 (mandatory statutory conditional/unconditional progress and final lien waiver forms; HB 2237 eff. Jan. 1, 2022 repealed notarization for post-2021 original contracts).",
           "contractorLicenseAndDepositRule": "No statewide general residential contractor license (electrical, plumbing, and HVAC trades are licensed statewide via TDLR/TSBPE). No statewide residential deposit cap, but Tex. Prop. Code Ch. 162 (Texas Construction Trust Fund Act) imposes fiduciary and criminal liability for misapplying construction trust funds."
         }
       }

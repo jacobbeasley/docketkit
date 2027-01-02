@@ -462,7 +462,7 @@
         { "citation": "NRS § 608.0155", "rule": "Creates a conclusive presumption of independent contractor status for state wage-and-hour law when EIN/tax filing, licensing/insurance, and 3 of 5 independence criteria are satisfied." }
       ],
       "landmarkCases": [
-        { "caseName": "Tough Turtle Turf, LLC v. Scott", "citation": "139 Nev. Adv. Op. 47, 537 P.3d 883 (2023)", "holding": "Held that NRS 613.195 does not require courts to rewrite fundamentally deficient or wholly overbroad non-compete agreements." }
+        { "caseName": "Tough Turtle Turf, LLC v. Scott", "citation": "139 Nev. 459, 537 P.3d 883 (2023)", "holding": "Held that under NRS 613.195(6), Nevada courts must revise (blue-pencil) overbroad non-compete covenants when possible to make them reasonable, rather than invalidating them outright, unless doing so would require rewriting a fundamentally deficient agreement." }
       ],
       "draftingTraps": [
         "Having an hourly-paid Nevada employee sign a standard non-compete violates NRS 613.195(3) and triggers mandatory employee attorney's fees if the employer attempts enforcement.",
@@ -510,7 +510,7 @@
         { "citation": "NMSA 1978, § 50-4-36", "rule": "Prohibits employers from requiring NDAs as a condition of employment regarding sexual harassment, discrimination, or retaliation, and limits settlement NDAs unless requested by the employee." }
       ],
       "landmarkCases": [
-        { "caseName": "Vigil v. Arzola", "citation": "101 N.M. 687, 687 P.2d 1038 (1984)", "holding": "Recognized a retaliatory discharge tort when an at-will employee is terminated for acts public policy authorizes or encourages." }
+        { "caseName": "Vigil v. Arzola", "citation": "102 N.M. 682, 699 P.2d 613 (Ct. App. 1983), rev'd in part on other grounds, 101 N.M. 687, 687 P.2d 1038 (1984)", "holding": "Recognized a retaliatory discharge tort when an at-will employee is terminated for acts public policy authorizes or encourages." }
       ],
       "draftingTraps": [
         "Missing the 5-day final paycheck deadline for fixed wages upon involuntary discharge triggers continuing wage penalties up to 60 days under NMSA 1978, § 50-4-4(C).",
@@ -1032,7 +1032,7 @@
           { "citation": "Minn. Stat. § 181.13", "rule": "Mandates payment of unpaid final wages within 24 hours of a discharged employee's written demand." }
         ],
         "landmarkCases": [
-          { "caseName": "Somora v. Marriott Corp.", "citation": "812 F. Supp. 917 (D. Minn. 1993)", "holding": "Applied Minn. Stat. § 363A.31's strict 15-day rescission notice requirement to evaluate the validity of a release of Minnesota Human Rights Act claims." }
+          { "caseName": "Somora v. Marriott Corp.", "citation": "812 F. Supp. 917 (D. Minn. 1993)", "holding": "Evaluated the validity of an employee's release of Minnesota Human Rights Act claims under contract principles and a knowing-and-voluntary totality-of-the-circumstances standard, enforcing a clear release despite a later rescission attempt." }
         ],
         "draftingTraps": [
           "Using only OWBPA's 7-day revocation period in a Minnesota severance agreement leaves all Minnesota Human Rights Act claims completely unreleased.",
@@ -1105,7 +1105,7 @@
           { "citation": "Wash. Rev. Code § 49.44.211", "rule": "Silenced No More Act: voids confidentiality provisions restricting disclosure of reasonably believed illegal discrimination, harassment, retaliation, sexual assault, or wage-and-hour violations ($10,000 penalty per violation)." }
         ],
         "landmarkCases": [
-          { "caseName": "Waterjet Technology, Inc. v. Flow International Corp.", "citation": "140 Wash. 2d 313, 996 P.2d 598 (2000)", "holding": "Confirmed that under RCW 49.44.140, invention assignment agreements must provide written statutory notice and cannot reach protected off-duty employee inventions." }
+          { "caseName": "Waterjet Technology, Inc. v. Flow International Corp.", "citation": "140 Wash. 2d 313, 996 P.2d 598 (2000)", "holding": "Held that written statutory notice under RCW 49.44.140(3) may be provided within the employment agreement itself and that overbroad assignment provisions are severed rather than invalidating the entire agreement, while protected off-duty inventions remain excluded." }
         ],
         "draftingTraps": [
           "Omitting the written RCW 49.44.140(3) notification or omitting the 'relates directly to the business of the employer' phrasing risks invalidating the assignment clause.",

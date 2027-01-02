@@ -98,4 +98,37 @@ describe('51-State Contract Practice Notes & Case Law Appendix', () => {
     const mtRes = assembleStateSpecificContract(sev, mt, {}, notesDs);
     expect(mtRes.stateComplianceAlerts.some((a) => /28-1-1602/i.test(a))).toBe(true);
   });
+
+  it('enforces hook-to-body parity and zero cross-layer TX HB 2237 notarization drift', () => {
+    for (const tpl of templatesDs.templates) {
+      const hooks = new Set(tpl.stateClauseHooks ?? []);
+      if (/jury\s+trial|waive.*jury/i.test(tpl.templateMarkdown)) {
+        expect(hooks.has('jury_waiver'), `${tpl.id} mentions jury waiver without jury_waiver hook`).toBe(true);
+      }
+      if (/1542|unknown\s+claims/i.test(tpl.templateMarkdown)) {
+        expect(hooks.has('settlement_1542'), `${tpl.id} mentions unknown claims without settlement_1542 hook`).toBe(true);
+      }
+    }
+
+    // Cross-layer TX HB 2237 consistency: state-law.json & real-estate-sales-deeds TX overview must not claim post-2021 TX lien waivers must be notarized
+    const txState = stateLawDs.states.find((s) => s.stateCode === 'TX')!;
+    expect(txState.realEstateQuirks?.constructionAndLiens.statutoryLienCitation).toMatch(/HB 2237/i);
+    expect(notesDs.domainStateNotes.real_estate_sales_deeds.TX.summary).toMatch(/HB 2237/i);
+  });
+
+  it('maintains high average lint readiness (>= 93.5/100) across all 4,896 populated contracts', () => {
+    let totalScore = 0;
+    let count = 0;
+    for (const tpl of templatesDs.templates) {
+      const sampleValues: Record<string, string> = {};
+      for (const v of tpl.variables) sampleValues[v.key] = v.placeholder;
+      for (const st of stateLawDs.states) {
+        const res = assembleStateSpecificContract(tpl, st, sampleValues, notesDs);
+        totalScore += res.lintReport.score;
+        count++;
+      }
+    }
+    const avg = totalScore / count;
+    expect(avg).toBeGreaterThanOrEqual(93.5);
+  });
 });

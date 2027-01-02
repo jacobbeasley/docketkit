@@ -586,7 +586,7 @@
       ],
       "landmarkCases": [
         { "caseName": "Zivich v. Mentor Soccer Club, Inc.", "citation": "82 Ohio St. 3d 367, 696 N.E.2d 201 (1998)", "holding": "Upheld a clear pre-injury liability waiver for ordinary negligence, including a parental release on behalf of a minor participating in a nonprofit community sport." },
-        { "caseName": "Wilborn v. Bank One Corp.", "citation": "121 Ohio St. 3d 546, 906 N.E.2d 396 (2009)", "holding": "Confirmed Ohio's settled common-law rule that contractual provisions obligating a debtor to pay a lender's attorney's fees upon default in non-commercial loans are void as against public policy." }
+        { "caseName": "Wilborn v. Bank One Corp.", "citation": "121 Ohio St. 3d 546, 906 N.E.2d 396 (2009)", "holding": "Reaffirmed Ohio's common-law rule that provisions requiring a borrower to pay a lender's attorney's fees upon default in non-commercial debt instruments are generally void as against public policy, while holding that a residential mortgage provision requiring reasonable attorney's fees as a condition of voluntary loan reinstatement is enforceable." }
       ],
       "draftingTraps": [
         "CRITICAL LOAN TRAP: Private personal loans ≤$100,000 between individuals in Ohio are capped at 8% APR under Ohio Rev. Code § 1343.01, and unilateral/default attorney's fee shifting in personal notes is unenforceable under Wilborn.",
@@ -1057,7 +1057,7 @@
           { "citation": "Tex. Fin. Code §§ 305.001, 305.002", "rule": "Penalizes usury by the greater of 3x excess interest or $2,000/20% of principal, and forfeits all principal if interest exceeds twice the lawful ceiling." }
         ],
         "landmarkCases": [
-          { "caseName": "First USA Management, Inc. v. Esmond", "citation": "960 S.W.2d 625 (Tex. 1997)", "holding": "Texas courts give effect to usury savings clauses when the contract is ambiguous, but a savings clause will not defeat usury when the contract's unambiguous terms exact an unlawful rate." }
+          { "caseName": "Nevels v. Harris", "citation": "129 Tex. 190, 102 S.W.2d 1046 (1937)", "holding": "Established Texas's interest-spreading doctrine and held that a properly drafted usury savings clause is given effect to avoid usury where contingent contract provisions might otherwise yield excess interest." }
         ],
         "draftingTraps": [
           "Keep private personal loan rates at or below 10% (or explicitly reference compliance with the Tex. Fin. Code Ch. 303 weekly ceiling, never exceeding 18% without verifying current OCCC published rates)."
@@ -1099,7 +1099,7 @@
           { "citation": "Wash. Rev. Code § 4.84.330", "rule": "Ensures prevailing-party reciprocity for contractual attorney's fee provisions." }
         ],
         "landmarkCases": [
-          { "caseName": "Grayson v. Platis", "citation": "95 Wash. App. 824, 978 P.2d 1105 (1999)", "holding": "A suretyship or guaranty obligation signed by one spouse does not bind community property unless the creditor proves the guaranty was undertaken for a genuine community benefit." }
+          { "caseName": "Nichols Hills Bank v. McCool", "citation": "104 Wash. 2d 78, 701 P.2d 1114 (1985)", "holding": "Held that a guaranty signed by one spouse without community benefit (such as guaranteeing an adult child's loan out of parental affection) is a gift of community credit under RCW 26.16.030(2) and does not bind marital community property absent both spouses' express or implied consent." }
         ],
         "draftingTraps": [
           "Add a spousal joinder/consent signature line when the guarantor is married in Washington, especially if guaranteeing a third party's or family member's debt."
@@ -1112,7 +1112,7 @@
           { "citation": "Wis. Stat. § 241.02(1)(b)", "rule": "A written guaranty must express the consideration on its face to satisfy the Statute of Frauds." }
         ],
         "landmarkCases": [
-          { "caseName": "Bank One, Appleton, NA v. Reynolds", "citation": "176 Wis. 2d 218, 500 N.W.2d 337 (Ct. App. 1993)", "holding": "Confirmed that marital property recovery under a personal guaranty turns on compliance with Wis. Stat. § 766.55 and statutory marital-purpose / spousal-notice requirements." }
+          { "caseName": "Park Bank-West v. Mueller", "citation": "151 Wis. 2d 476, 444 N.W.2d 754 (Ct. App. 1989)", "holding": "Held under the Wisconsin Marital Property Act that a creditor's failure to provide spousal notice under Wis. Stat. § 766.56(3)(b) triggers the statutory penalty rather than barring classification as a family-purpose obligation or marital-property recovery under Wis. Stat. § 766.55." }
         ],
         "draftingTraps": [
           "Preserve Section 1's express consideration recital (mandatory under Wis. Stat. § 241.02(1)(b)) and add a Wisconsin Marital Property Statement / spousal joinder block if the guarantor is married."

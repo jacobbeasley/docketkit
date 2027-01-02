@@ -157,7 +157,8 @@
     "summary": "Clean-room periodic residential rental agreement designed specifically for ongoing month-to-month tenancies. Addresses automatic monthly renewal, rent payment and late fees, security deposit compliance, notice procedures for rent adjustments or termination, habitability, right of entry, and statutory disclosures.",
     "stateClauseHooks": [
       "governing_law",
-      "residential_lease"
+      "residential_lease",
+      "auto_renewal"
     ],
     "notarizationOrWitnessNote": "Notarization is not required for month-to-month residential rental agreements; however, both Landlord and Tenant should retain signed copies along with any legally required move-in disclosures.",
     "variables": [
